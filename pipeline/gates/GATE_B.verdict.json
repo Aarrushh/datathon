@@ -1,0 +1,67 @@
+{
+ "gate": "B",
+ "reviewed": "2026-11-15",
+ "pass": true,
+ "did": [
+  "NB1_lines_fleet.ipynb executed: 57 cells (29 text, 28 code, strictly alternating), counts 1-28, no error or stderr output, no API key or personal path.",
+  "Line coverage recounted from transitemt.zip (services LA+LJ on 20261118): 234 routes with >=1 trip = 234 rows in lines_core.csv; none dropped; line_id = route_short_name for all.",
+  "daily_km, peak_buses, km_per_bus_day, energy, CO2 and Rule 2 recomputed for all 234 lines with independent code (check_B_lines.py): max differences 0.0 km, 0 buses, 0.0005 t; ten-line table in gates/check_B_ten_lines.csv.",
+  "Fleet re-derived from vehicles.csv: 2,210 buses (CNG 1,748, BEV 452, H2 10), ZE 462, articulated 85; history 2020-2025 matches; Carta 2026 total 2,210 confirmed live.",
+  "15 citations re-opened (citation_audit_B.csv): 11 confirmed live, 4 diario.madrid.es pages return 403 (quotes present in frozen copies); assumptions register merged to 96 rows (18 new, AS-079..AS-096)."
+ ],
+ "story": {
+  "line": "Supported. 228/234 lines pass the brief's depot screen (6 Opportunity, 0 Not_feasible); 2,032/2,106 duties (96.5%) and 208/234 lines fit range at block level; with +20 km depot running per duty 94.7% of duties fit (33 lines affected).",
+  "depot": "Not yet tested at this gate (NB2 / Gate C).",
+  "city": "Not yet tested. Inputs ready: ZE baseline 462 of 2,210 (20.9%), historic pace 77.2/yr (76.2 if plug-in hybrids count as ZE in 2020), full-electric avoided CO2 137,911 t/yr."
+ },
+ "assumptions": [
+  {"assumption": "Duty km excludes depot pull-out/pull-in runs", "why": "Adds km per duty; more lines over range", "test": "NB2 adds depot distance; reviewer sweep +10/20/30 km gives 94/112/133 duties over range (31/33/36 lines)", "status": "open"},
+  {"assumption": "Opportunity rule: <=5 min top-up per terminal arrival at 360 kW (charger power not a brief parameter)", "why": "Labels lines 88, 112, 164, 179, 200, 203", "test": "Report both extremes (all Opportunity / all Not_feasible); team picks", "status": "needs-team-decision"},
+  {"assumption": "Articulated in-service cap 76 = floor(85 x 2000/2210)", "why": "Energy and CO2 of articulated lines", "test": "Rerun with cap ~65 if 20 articulated still serve the Metro L6 replacement", "status": "open"},
+  {"assumption": "Lines 70 (Wikipedia infobox), 136 and 141 (demand proxy) are articulated", "why": "Energy per bus on 3 of 5 articulated lines", "test": "Bus-size sweep in NB2", "status": "open"},
+  {"assumption": "Plug-in CNG hybrids not counted as ZE in 2020", "why": "S0 pace 77.2 vs 76.2 vs 76 in research/s0_pace_options.csv", "test": "NB2 picks one and states it", "status": "needs-team-decision"},
+  {"assumption": "30 Sep 2026 supply date stands in for 18 Nov 2026", "why": "peak_buses for File 2", "test": "Same-gap test 2025: 0.07%; supply file ends 30 Sep 2026", "status": "tested-holds"},
+  {"assumption": "Terminal recovery time inside trip times can absorb 0.1-1.9 min top-ups", "why": "Opportunity feasibility", "test": "Feed has no layovers (median gap 13 s); needs external evidence", "status": "open"}
+ ],
+ "problems": [
+  "Line 27 bus_type_evidence tagged V although its sources are Wikipedia (P) and a 2012 trade-press article; P is fairer.",
+  "Line 34 'V' rests on notes about future electric articulated buses for line 34; current articulated CNG operation is inferred, not stated.",
+  "Lines 200 and 203 (Opportunity) run until about 24:00, overlapping the 23:00-06:00 charging window.",
+  "NB1 line types: 32 night / 5 university vs Carta 2026: 30 night / 6 university (labels only).",
+  "Cell 12: a 'pandas 3 fix' comment swallowed the statement setting km_source='shape geometry'; no trip uses the fallback, so no number changes.",
+  "Mann-Whitney p reproduces as 0.00005 vs 0.0001 printed (method difference, conclusion unchanged).",
+  "Not verified by reviewer: pandas 2.2 run, fleet age bands, off-peak and span views, logistic regression.",
+  "Colab first cell assumes Drive path MyDrive/Datathon/pipeline; document it.",
+  "4 diario.madrid.es citations unreachable live (403); verified only against frozen copies in data_raw/fleet_press."
+ ],
+ "blocking": [],
+ "stops": [
+  {"id": "f_trips", "status": "done", "note": "38,396 reference-day trips, 234 lines, km reproduced"},
+  {"id": "f_xwalk", "status": "done", "note": "line_id = route_short_name for 234; supply Linea = route_id for 232"},
+  {"id": "f_shapes", "status": "part", "note": "468 features, 234 lines x 2 directions; geometry not inspected visually"},
+  {"id": "f_rider", "status": "done", "note": "1,804,139 passengers on 30 Sep 2026, 232 lines, reproduced exactly"},
+  {"id": "f_fleet25", "status": "done", "note": "2,210 / ZE 462 / articulated 85 re-derived; age bands not re-derived"},
+  {"id": "f_hist", "status": "done", "note": "ZE 76,125,175,265,380,462 reproduced; hybrid treatment open"},
+  {"id": "f_params", "status": "done", "note": "Fixed parameters respected; 0.108393 and 2.787 confirmed live"},
+  {"id": "m1", "status": "done", "note": "daily_km 338,944.7 reproduced"},
+  {"id": "m2", "status": "done", "note": "max over bands for 232 lines; 2 proxies tagged P"},
+  {"id": "m3", "status": "done", "note": "2,106 duties rebuilt; depot runs missing (open)"},
+  {"id": "m4", "status": "part", "note": "76 <= 85 holds; 3 of 5 articulated lines are proxies; cap ignores L6 replacement"},
+  {"id": "m5", "status": "part", "note": "Rule 2 exact; Opportunity rule needs team decision"},
+  {"id": "m6", "status": "done", "note": "137,910.7 t/yr reproduced from stated factors"},
+  {"id": "m7", "status": "part", "note": "Reconciliation and duty view reproduced; regression and span views not"}
+ ],
+ "key_numbers": [
+  {"name": "Lines on reference day", "value": "234 (232 with official peak, 2 proxy)"},
+  {"name": "Daily service km", "value": "338,944.7"},
+  {"name": "Sum of peak buses", "value": "2,000"},
+  {"name": "Charging strategy", "value": "Depot 228, Opportunity 6, Not_feasible 0"},
+  {"name": "Duties within range", "value": "2,032 of 2,106 (96.5%); 208 of 234 lines fully within"},
+  {"name": "CO2 avoided, all lines electric", "value": "137,911 t/yr"},
+  {"name": "Fleet 31 Dec 2025", "value": "2,210 buses, 462 zero-emission (20.9%)"},
+  {"name": "Historic ZE pace 2020-2025", "value": "77.2 per year (76.2 with hybrids)"},
+  {"name": "Emission factors", "value": "electricity 0.108393 t/MWh (REE 2025); CNG 2.787 kg CO2e/kg (MITECO 2025)"}
+ ],
+ "next": "GO. Gate C: NB2 builds depot allocation, depot energy/power and readiness, priority ranking and years, fleet ledger, Files 2-4; it must add depot runs to duties, decide the Opportunity rule and the S0 pace.",
+ "brief_path": "pipeline/gates/GATE_B.md"
+}

@@ -1,0 +1,26 @@
+pipeline/data_raw/peers/web_text/stib_entreprise.txt	https://2025.stib-activityreports.brussels/entreprise	93 electric buses|scheduled for 2035|opportunity charging|Seven terminus|recharged overnight|up to 300|47% of the planned|substation
+pipeline/data_raw/peers/web_text/stib_responsabilites.txt	https://2025.stib-activityreports.brussels/responsabilites	electric|hybrid|CO2|2035
+pipeline/data_raw/peers/brussels_docs/STIB_statistic_report_2025_en.pdf	https://2025.stib-activityreports.brussels/img/STIB_statistic_report_en.pdf	Articulated electric buses|Electric standard buses|Electric midibus|TaxiBus|Bus depot
+pipeline/data_raw/peers/web_text/belgmob.txt	https://data.belgianmobility.io/en/data.html?agency=stibmivb	STIB-MIVB GTFS|Anonymous access|Updated: Daily
+pipeline/data_raw/peers/web_text/belgmob_terms.txt	https://data.belgianmobility.io/en/terms.html	Creative Commons|CC BY
+pipeline/data_raw/peers/web_text/newmobility_stib_300.txt	https://newmobility.news/en/2025/06/17/brussels-mivb-stib-goes-for-300-additional-new-e-buses/	2035|300|hybrid|88|depot
+pipeline/data_raw/peers/paris_docs/ratp_prochain_arret_2026_dp_20251216.pdf	https://ratpgroup.com/api/media/20251216---dp---prochain-arret-2026.pdf	700 v.hicules|15 centres bus|biom.thane et 1
+pipeline/data_raw/peers/paris_docs/ratp_resultats_annuels_2025_cp_20260313.pdf	https://ratpgroup.com/api/media/20260313---cp---resultats-annuels-2025-du-groupe-ratp.pdf	75 % de bus propres|smart charging dynamique|75 %  72 %
+pipeline/data_raw/peers/paris_docs/ratp_cp_20250205_point_du_jour_1000e_bus.pdf	https://ratpgroup.com/api/media/20250205-CP-CB-Point-du-Jour-1000e-bus-electrique-1.pdf	1 000 bus .lectriques et 1 320|100 % propre|haute tension|28,6 M|entrepris par la RATP en 2021|8 centres bus sont
+pipeline/data_raw/peers/paris_docs/ratp_cp_20250306_pavillons_biomethane.pdf	https://ratpgroup.com/api/media/06032025_CP_CONVERSION-COB-PAVILLONS_SOUS_BOIS_BIOMETHANE.pdf	18 centres sur 25|227 bus|100 % du gaz|18,15
+pipeline/data_raw/peers/paris_docs/idfm_transition_energetique_bus_paris_pc.pdf	https://iledefrance-mobilites.fr/medias/portail-idfm/82709a6f-0dfe-4390-9ce2-6c0b4e47fc40_Transition%20energétique%20des%20bus%20Paris%20et%20petite%20couronne.pdf	10 . 15 MW|13 centres bus|mod.le de r.f.rence|sans pertubation|mars 2018
+pipeline/data_raw/peers/web_text/ratp_competition.txt	https://ratpgroup.com/en/business-cases/opening-up-the-bus-network-to-competition/	12 lots|1 November 2025|70%
+pipeline/data_raw/peers/web_text/transbus_202511.txt	https://www.transbus.org/actualite/actu-2025-11-idfm-ratp-ouverture-concurrence-lignes-de-bus.html	5 000 bus|115 bus|300 v.hicules|280 v.hicules|29 lignes|19 lignes
+pipeline/data_raw/peers/web_text/transbus_202611.txt	https://www.transbus.org/actualite/actu-2026-11-idfm-concurrence-rive-gauche-rive-droite.html	5 500 bus|EPIC|lignes|bus
+pipeline/data_raw/peers/web_text/ratp_bus2025.txt	https://www.ratp.fr/groupe-ratp/programmebus2025	centres|biom.thane|.lectrique|2026|4 700
+pipeline/data_raw/peers/web_text/ratp_energy_transition.txt	https://ratpgroup.com/en/heart-of-ratp-groups-csr-commitments/energy-transition-unprecedented-programme-europe/	4,700|biomethane|electric|depots
+pipeline/data_raw/peers/web_text/connexion_bluebus_2022.txt	https://www.connexionfrance.com/practical/149-electric-buses-suspended-in-paris-area-after-two-fires-in-a-month/265070	149|fire|4,700|500 electric
+pipeline/data_raw/peers/web_text/afp_bluebus_return_2024.txt	https://www.connaissancedesenergies.org/afp/les-bus-electriques-bollore-sont-de-retour-sur-le-reseau-de-la-ratp-apres-2-ans-darret-240415	deux ans|148|149|retour|indemn
+pipeline/data_raw/peers/web_text/idfm_gtfs_dataset_api.txt	https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/offre-horaires-tc-gtfs-idfm	license|licen[cs]e_url|modified|30 prochains jours
+pipeline/data_raw/peers/web_text/iamexpat_bvg70.txt	https://www.iamexpat.de/expat-info/germany-news/bvg-pulls-70-e-buses-out-service	70 of its 270|Ebusco|warranty|other vehicles
+pipeline/data_raw/peers/web_text/electrive_ebusco_20260107.txt	https://www.electrive.com/2026/01/07/small-cracks-bvg-withdraws-70-ebusco-e-euses-from-service	70|90 Ebusco|warranty|cracks
+pipeline/data_raw/peers/web_text/vbb_datasets.txt	https://unternehmen.vbb.de/digitale-services/datensaetze/	CC BY 4.0|2x w.chentlich
+pipeline/data_raw/peers/berlin_docs/berliner-mobilitaetsgesetz-mit-begruendungen.pdf	https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrspolitik/mobilitaetsgesetz/berliner-mobilitaetsgesetz-mit-begruendungen.pdf	sp.testens 2030 schrittwei
+pipeline/data_raw/peers/berlin_docs/gvbl_20260709_mobg_aenderung3.pdf	https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/gvbl/g26250713.pdf	2030|2035|fossil|. 26
+pipeline/data_raw/peers/web_text/hsl_news_2024.txt	https://www.hsl.fi/en/hsl/news/news/2024/01/new-operators-for-crosstown-bus-routes-and-bus-routes-in-vantaa-and-vuosaari	93 percent|74 percent|53 buses
+pipeline/data_raw/peers/helsinki_docs/hsl_kokous_2025294-4.pdf	https://hslfi.oncloudos.com/kokous/2025294-4.PDF	46 %|s.hk.bussi|p..st.t.n|90 %

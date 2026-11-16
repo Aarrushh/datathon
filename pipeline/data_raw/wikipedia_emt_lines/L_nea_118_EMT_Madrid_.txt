@@ -1,0 +1,246 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 118 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Embajadores|Embajadores]]
+|fin = [[Estación de La Peseta|La Peseta]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,1 km
+|paradas = 36 (Ida)<br/>35 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6118H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6118H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__118___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L118.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''118''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Glorieta de Embajadores]] con [[La Peseta (Madrid)|La Peseta]] ([[Carabanchel]]).
+
+== Características ==
+En la conexión de [[Carabanchel Alto]] con el centro de [[Madrid]], la línea 118 se complementa con otras dos líneas, [[Línea 47 (EMT Madrid)|47]] y [[Línea 35 (EMT Madrid)|35]]. Junto con la línea 47 presta servicio a los barrios de Abrantes y Puerta Bonita, mientras que la línea 35 atiende el barrio de [[Vista Alegre (Madrid)|Vista Alegre]]. Las tres prestan servicio al barrio de [[Buenavista (Madrid)|Buenavista]] ([[Carabanchel Alto]]), centrándose las líneas 35 y 47 más en el casco histórico y la 118 en la zona industrial y confluyendo las líneas 35 y 118 en el PAU y el centro comercial Islazul, aunque otras líneas como la [[Línea 108 (EMT Madrid)|108]] o la [[Línea 155 (EMT Madrid)|155]] también pasan muy cerca del mismo.
+
+La línea comenzó el 30 de abril de 1980 al sustituir la línea periférica P-18, de la empresa Nogueira, entre Pirámides y Colonia San Francisco circulando por Glorieta Embajadores, Pº Acacias, Puente de Toledo, General Ricardos, Av. de Oporto, Cº Viejo de Leganés, Colonia Pan Bendito y Colonia San Francisco.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>
+
+Originalmente, la línea 118 de la [[Empresa Municipal de Transportes de Madrid|EMT]] realizaba el trayecto ''Embajadores - Carabanchel Alto'', que fue ampliado el 10 de diciembre de 2008 a través del Polígono Aguacate hasta el PAU de Carabanchel, cambiando la denominación de la cabecera periférica por ''Avenida de la Peseta'', al tener su cabecera junto a la [[estación de La Peseta]].<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=1084|título=EMT - The Municipal Transport Company, S.A. - Service info & latest news|fechaacceso=7 de agosto de 2020|fecha=17 de diciembre de 2008|sitioweb=web.archive.org|fechaarchivo=17 de diciembre de 2008|urlarchivo=https://web.archive.org/web/20081217105638/http://www.emtmadrid.es/novelties/novelties.html?id=1084|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-16 minutos
+|-
+| De 08:00 a 22:00 || cada 7-9 minutos
+|-
+| De 22:00 a 23:00 || cada 8-13 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 13-27 minutos
+|-
+| De 10:00 a 22:00 || cada 9-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-16 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 12:00 || cada 12-24 minutos
+|-
+| De 12:00 a 22:00 || cada 10-12 minutos
+|-
+|De 22:00 a 23:00
+|cada 10-15 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido La Peseta ===
+[[Archivo:2112BusMadrid.2jpg.webp|miniaturadeimagen|Dos autobuses de las líneas 118 y 116, respectivamente.]]
+La línea inicia su recorrido en la Glorieta de Embajadores. Desde aquí sale por el paseo de las Acacias, que recorre entero hasta llegar a la Glorieta de las Pirámides, que abandona para cruzar sobre el río Manzanares llegando a la Glorieta del Marqués de Vadillo. Desde esta glorieta sale por la calle General Ricardos, que recorre hasta llegar a la Glorieta del Valle de Oro, donde gira a la izquierda para tomar la avenida de Oporto.
+
+A continuación la línea recorre esta avenida hasta la intersección con el Camino Viejo de Leganés, girando a la derecha para incorporarse a éste. Circula por esta vía hasta el final, incorporándose a la avenida de Abrantes brevemente para girar poco después a la derecha por la calle Besolla, que recorre entera girando al final a la izquierda para circular por la calle Carcastillo, al final de la cual gira a la izquierda de nuevo para circular por la calle Belzunegui, a través de la cual sale a la avenida de los Poblados girando a la derecha.
+
+A continuación, la línea circula brevemente por la avenida de los Poblados hasta girar a la izquierda por la calle Antonia Rodríguez Sacristán, que abandona girando a la izquierda por la calle Guayaba, al final de la cual gira a la izquierda otra vez para circular por la calle Aguacate. Al final de la calle Aguacate sigue de frente por la calle del Thaler, que recorre hasta llegar a la primera rotonda, donde toma la calle de la Calderilla (donde se encuentra el C.C Islazul), que recorre entera girando al final a la derecha por la calle del Real.
+
+Circula por la calle del Real hasta el final, siguiendo de frente por la avenida de la Peseta, donde tiene su cabecera junto a la [[estación de La Peseta]] de [[Metro de Madrid]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''La Peseta'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3126}}|| EMBAJADORES || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|324}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|326}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4669}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|327}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|329}}|| Marqués de Vadillo || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5624}}|| General Ricardos-Iglesia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4239}}|| General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|5560}}|| General Ricardos-Camino Viejo Leganés || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|3032}}|| Urgel || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small>||
+|-
+| {{Parada CRTM|337}}|| Clarisas || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|5601}} || Oporto || {{Línea/EMT Madrid|55}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3033}} || Avenida de Oporto-Camino Viejo Leganés || || || 
+|-
+| {{Parada CRTM|4609}} || Camino Viejo Leganés-Pelícano || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3036}} ||Camino Viejo Leganés-Falcinelo
+| || || 
+|-
+| {{Parada CRTM|3038}} ||Camino Viejo Leganés-Carrero Juan Ramón
+| || || 
+|-
+| {{Parada CRTM|3040}} ||Camino Viejo Leganés-Carcastillo
+| || || 
+|-
+| {{Parada CRTM|4595}} || Abrantes-Camino Viejo Leganés || || || 
+|-
+| {{Parada CRTM|2446}}|| Besolla || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small>||
+|-
+| {{Parada CRTM|2448}}|| Carcastillo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|2450}}|| Belzuneguí || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2452}}|| Metro San Francisco || {{Línea/EMT Madrid|47}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2453}}|| Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || ||
+|-
+| {{Parada CRTM|2456}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3048}} || Aguacate-Centro de Salud || {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|3050}} || Aguacate-Secoya || {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|4181}} || Euro-Aguacate || {{Línea/EMT Madrid|108}} || ||
+|-
+| {{Parada CRTM|4183}} || Cementerio Carabanchel || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4185}} || Thaler-Centro Comercial || || || 
+|-
+| {{Parada CRTM|4187}} || Calderilla-Centro Comercial ||{{Línea/EMT Madrid E|E1}} || || 
+|-
+| {{Parada CRTM|4084}}|| Carabanchel Alto || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|4092}}|| La Peseta-Vía Lusitana || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|2964}}|| La Peseta-Maravedí || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|2965}}|| La Peseta-Corona || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|649}}|| La Peseta-Avenida Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4180}} || LA PESETA (Av. La Peseta) || || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Embajadores ===
+El recorrido de vuelta es igual a la ida pero en sentido contrario con algunas excepciones:
+* El paso por la calle Belzunegui y la avenida de los Poblados lo hace a la vuelta por las calles Aliseda, Albares de la Ribera y Belzunegui.
+* Circula por todo el Camino Viejo de Leganés, incorporándose al final del mismo a la calle General Ricardos, en vez de pasar por la avenida de Oporto y la Glorieta del Valle de Oro.
+* Al franquear el [[río Manzanares]] lo hace por el túnel bajo la [[M-30]] en vez del puente paralelo al [[Puente de Toledo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Embajadores'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4180}}|| LA PESETA (Av. La Peseta) || || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|562}}|| Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1169}}|| La Peseta-Corona || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|4090}}|| La Peseta-Maravedí || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|4091}}|| La Peseta-Via Lusitana || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|4188}} || Calderilla-Centro Comercial ||{{Línea/EMT Madrid E|E1}}
+| || 
+|-
+| {{Parada CRTM|4186}} || Thaler-Centro Comercial || || || 
+|-
+| {{Parada CRTM|4184}} || Cementerio Carabanchel || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4182}} || Euro-Aguacate || {{Línea/EMT Madrid|108}} || ||
+|-
+| {{Parada CRTM|3051}} || Aguacate-Secoya || {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|5059}} || Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|2457}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2454}}|| Plaza de los Navarros || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2455}}|| Albares de la Rivera-Belzuneguí || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2451}}|| Belzuneguí || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2449}}|| Carcastillo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|2447}}|| Besolla || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small>||
+|-
+| {{Parada CRTM|2445}} || Abrantes-Camino Viejo Leganés || || || 
+|-
+| {{Parada CRTM|3041}} ||Camino Viejo Leganés-Carcastillo
+| || || 
+|-
+| {{Parada CRTM|3039}} ||Camino Viejo Leganés-Carrero Juan Ramón
+| || || 
+|-
+| {{Parada CRTM|3037}} ||Camino Viejo Leganés-Falcinelo
+| || || 
+|-
+| {{Parada CRTM|2470}} || Camino Viejo Leganés-Pelícano || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|3034}} || Avenida de Oporto-Camino Viejo Leganés || || || 
+|-
+| {{Parada CRTM|3060}} || Camino Viejo Leganés-Valle del Oro || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3061}} || Camino Viejo Leganés-Alejandro Sánchez || || || 
+|-
+| {{Parada CRTM|3062}} || General Ricardos-<u>Camino Viejo Leganés</u>|| || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small>||
+|-
+| {{Parada CRTM|334}}|| General Ricardos-Camino Viejo Leganés || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|5625}}|| General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|331}}|| General Ricardos-Iglesia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|330}}|| Marqués de Vadillo || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|328}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|380}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|381}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|325}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|3126}}|| EMBAJADORES || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''118'''.
+Archivo:Acacias Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Acacias|Acacias]] con los recorridos de las líneas de autobuses, entre las que aparece el '''118'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|118]]

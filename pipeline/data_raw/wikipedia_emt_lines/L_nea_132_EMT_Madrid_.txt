@@ -1,0 +1,264 @@
+{{Ficha de transporte público/Bus
+|imagen = 132_EMT_Madrid.jpg
+|pie = En Moncloa, agosto de 2020
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Hospital Universitario La Paz|Hospital de La Paz]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,5 km (Ida)<br/>10,8 km (Vuelta)
+|paradas = 43 (Ida)<br/>40 (Vuelta)
+|primera_expedición = 06:35 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6132H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6132H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__132___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L132.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=13 de enero de 1990|depósitos=C.O. Fuencarral}}
+La línea '''132''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Moncloa|Moncloa]] con el [[Hospital Universitario La Paz|Hospital La Paz]].
+
+== Características ==
+Esta línea, creada el 13 de enero de 1990, sustituyendo al ramal de la línea 82 (Moncloa-Colonia Peña Chica), conecta el intercambiador multimodal de [[Moncloa (Metro de Madrid)|Moncloa]] con la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]], el barrio de [[Valdezarza]], el [[Barrio del Pilar]] y la Ciudad Sanitaria del Hospital La Paz.
+
+Su recorrido apenas se ha visto modificado desde que empezara a prestar servicio, exceptuando la modificación llevada a cabo en octubre de 2008, añadiendo nuevas paradas en la calle Isaac Peral y la Avenida de los Reyes Católicos frente a la Clínica de la Concepción.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 7-13 minutos
+|-
+| De 08:00 a 20:00 || cada 7-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 7-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 14-22 minutos
+|-
+| De 10:00 a 20:00 || cada 14-16 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 19-38 minutos
+|-
+| De 10:00 a 19:00 || cada 19-23 minutos
+|-
+|De 19:00 a 23:00
+|cada 22-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital La Paz ===
+La línea inicia su recorrido en la calle Meléndez Valdés, al final de la misma junto a la [[Calle de la Princesa (Madrid)|calle de la Princesa]], por la que gira a la derecha nada más salir. Pasa por delante del Cuartel General del Ejército del Aire y la Junta Municipal de Distrito de [[Moncloa-Aravaca]] y toma la calle Isaac Peral girando a la izquierda.
+
+Sube esta calle hasta la Plaza de Cristo Rey, donde se dirige hacia la Avenida de los Reyes Católicos, por la que se incorpora momentáneamente a la [[Autovía del Noroeste|A-6]] hasta desviarse hacia la Glorieta del Cardenal Cisneros, por donde toma la Avenida Complutense.
+
+La línea recorre la avenida hasta llegar al inicio del Paraninfo, donde gira a la derecha para tomar la calle José Antonio Novais, que recorre hasta el final girando a la izquierda para tomar la Avenida de Gregorio del Amo, que recorre entera, girando al final de la misma de nuevo a la izquierda por el Paseo de Juan XXIII, que abandona posteriormente girando una vez más a la izquierda por la calle Ramiro de Maeztu. Baja entonces por esta calle hasta girar a la derecha por la calle de Bernardo de la Torre Rojas, a través de la cual abandona la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] entrando en el barrio de Valdezarza por la calle del Arquitecto Sánchez Arcas. Recorre esta calle entera desembocando en la Avenida de Pablo Iglesias, que recorre hasta el final.
+
+Al final de esta avenida, llega a la Glorieta de Rocío Dúrcal, donde se incorpora brevemente a la calle de Francos Rodríguez hacia el oeste abandonándola en el cruce siguiente girando a la derecha por la Avenida del Santo Ángel de la Guarda, que recorre entera al igual que su continuación, la calle del Alcalde Martín de Alzaga. Al final, gira a la derecha por la calle de Antonio Machado.
+
+Recorre la calle de Antonio Machado hasta el final, siguiendo de frente por la calle de César Manrique, que recorre casi entera, girando poco antes del final a la derecha por la calle Juan Sánchez, que recorre entera siguiendo de frente por la calle La Bañeza hasta llegar a la intersección con la Vereda de Ganapanes, que toma girando a la izquierda y abandona poco después girando a la derecha por la Avenida de Monforte de Lemos. 
+
+Ya en el [[Barrio del Pilar]], la línea circula por la Avenida Monforte de Lemos hasta girar a la izquierda por la calle Finisterre, que recorre hasta el final, girando a la derecha por la calle Pedro Rico, que recorre brevemente hasta girar a la derecha de nuevo por la calle Arzobispo Morcillo. A través de esta calle entra en la Ciudad Sanitaria del Hospital La Paz, donde tiene su cabecera junto a la Maternidad, en la calle Pedro Rico.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital La Paz'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1329}}|| MONCLOA (C/ Meléndez Valdés, 72) || || rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3688}}|| Moncloa || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} 
+|-
+| {{Parada CRTM|4021}}|| Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|743}}|| Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1">El acceso se encuentra a unos 200-300 m de la parada en la calle Cea Bermúdez</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4175}}|| Fundación Jiménez Díaz || {{Línea/EMT Madrid|82}} || ||
+|-
+| {{Parada CRTM|1684}}|| Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1686}}|| Escuela Agronómica || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1687}}|| Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small>||
+|-
+| {{Parada CRTM|1689}}|| Avenida Complutense-Ciencias Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1691}}|| Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|3273}} || Ciencias Biológicas y Geológicas || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|3276}} || Gregorio del Amo || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|3277}} || Vicente Aleixandre || ||{{FFCC|MM 6|M}} <small>[[Estación de Vicente Aleixandre|Vicente Aleixandre]]</small>
+|
+|-
+| {{Parada CRTM|3278}} || Ramiro de Maeztu-Juan XXIII || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|5140}} || Ramiro de Maeztu-Bernardo Torre Rojas || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|3281}} || Colegio Mayor Alfonso X El Sabio || || ||
+|-
+| {{Parada CRTM|3283}} || Sánchez Arcas-Bernardo Torre Rojas || || ||
+|-
+| {{Parada CRTM|3285}} || Sánchez Arcas-Rubio y Galí || || ||
+|-
+| {{Parada CRTM|1674}}|| Metro Francos Rodríguez (Av, Pablo Iglesias, 92) || {{Línea/EMT Madrid|127}} || rowspan="2" | {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>||
+|-
+| {{Parada CRTM|1577}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1643}}|| Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1645}}|| Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1647}}|| Martín Alzaga-Altea || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1649}}|| Martín Alzaga-Artajona || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1651}}|| Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1653}}|| Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1655}}|| Antonio Machado-Centro Cultural || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1657}}|| Metro Antonio Machado || {{Línea/EMT Madrid|127}} || {{FFCC|MM 7|M}} <small>[[Estación de Antonio Machado|Antonio Machado]]</small>||
+|-
+| {{Parada CRTM|1516}}|| César Manrique-La Cabrera || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1514}}|| César Manrique-Chantada || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1512}}|| La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1510}}|| Metro Peñagrande || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1786}}|| Monforte de Lemos-Ganapanes || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1364}}|| Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1366}}|| Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1368}}|| Monforte de Lemos-La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1370}} || Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1372}} || Pedro Rico-Finisterre || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1373}} || Pedro Rico-Arzobispo Morcillo || {{Línea/EMT Madrid|83}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|3288}} || Arzobispo Morcillo-Parque Norte || || ||
+|-
+| {{Parada CRTM|3290}} || Arzobispo Morcillo-Julio Palacios || || ||
+|-
+| {{Parada CRTM|1605}} || Arzobispo Morcillo-Facultad Medicina || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1602}} || HOSPITAL LA PAZ (C/ Pedro Rico) || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|}
+
+=== Sentido Moncloa ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* Circula por la calle Antonio López Aguado en vez de por Pedro Rico, dado que el tramo de Pedro Rico por el que circula a la ida es de sentido único.
+* Dentro de la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]], no circula por el Paseo de Juan XXIII ni la Avenida de Gregorio del Amo, sino que directamente baja por la calle Ramiro de Maeztu hasta la calle José Antonio Novais.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros 
+|-
+| {{Parada CRTM|1602}}|| HOSPITAL LA PAZ (C/ Pedro Rico) || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1604}} || Arzobispo Morcillo-Facultad Medicina || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|3291}} || Arzobispo Morcillo-Julio Palacios || || ||
+|-
+| {{Parada CRTM|3289}} || Arzobispo Morcillo-Parque Norte || {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|1379}} || López Aguado-Arzobispo Morcillo || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1380}} || López Aguado-Finisterre || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1371}} || Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|93}}|| La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1367}}|| Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1365}}|| Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|3287}}|| Monforte de Lemos-Ganapanes || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1509}}|| Metro Peñagrande || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1511}}|| La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1513}}|| César Manrique-Chantada || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1515}}|| César Manrique-La Cabrera || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1658}}|| Metro Antonio Machado || {{Línea/EMT Madrid|127}} || [[Archivo:Madrid-MetroLinea7.svg|15px]] <small>[[Estación de Antonio Machado|Antonio Machado]]</small> ||
+|-
+| {{Parada CRTM|1656}}|| Antonio Machado-Centro Cultural || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1654}}|| Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|4643}}|| Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1652}}|| Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1650}}|| Martín Alzaga-Artajona || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1648}}|| Martín Alzaga-Altea || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1646}}|| Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1644}}|| Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1578}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} || rowspan="2" | {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1675}}
+|Metro Francos Rodríguez (Av. Pablo Iglesias)
+|{{Línea/EMT Madrid|127}}
+|-
+| {{Parada CRTM|51018}}|| Sánchez Arcas-Rubio y Galí || || ||
+|-
+| {{Parada CRTM|3284}}|| Sánchez Arcas-Bernardo Torre Rojas || || ||
+|-
+| {{Parada CRTM|3282}}|| Colegio Mayor Alfonso X El Sabio || || ||
+|-
+| {{Parada CRTM|3280}}|| Ramiro de Maeztu-Bernardo Torre Rojas || || ||
+|-
+| {{Parada CRTM|3292}} || Ing. Montes y Medio Natural || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|3274}} || Ciencias Biológicas y Geológicas || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|1692}}|| Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1690}}|| Avenida Complutense-Ciencias Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1688}}|| Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small>||
+|-
+| {{Parada CRTM|1685}}|| Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1331}}|| Avenida de la Memoria || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|4514}}|| Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]<ref name="ref_duplicada_1" /></small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4022}}|| Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|1329}}|| MONCLOA (C/ Meléndez Valdés, 72) ||
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|132]]

@@ -1,0 +1,184 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 128 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Cuatro Caminos|Cuatro Caminos]]
+|fin = Barrio del Pilar
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,7 km (Ida)<br/>4,8 km (Vuelta)
+|paradas = 21 (Ida)<br/>18 (Vuelta)
+|primera_expedición = 06:20 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6128H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6128H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__128___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L128.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''128''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Cuatro Caminos|Glorieta de Cuatro Caminos]] con el [[Barrio del Pilar]].
+
+== Características ==
+Esta línea hereda el recorrido de una antigua línea periférica (P-28) que unía Madrid con el Barrio del Pilar partiendo de Cuatro Caminos, la cual da servicio a la parte central del [[Barrio del Pilar]] y el [[La Vaguada (centro comercial)|Centro Comercial La Vaguada]]. En su recorrido pasa por los barrios de Bellas Vistas y [[Berruguete (Madrid)|Berruguete]] ([[Tetuán (Madrid)|Tetuán]]).
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-15 minutos
+|-
+| De 08:00 a 20:00 || cada 7-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 7-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 12-20 minutos
+|-
+| De 10:00 a 22:00 || cada 9-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 10-15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 13-28 minutos
+|-
+| De 10:00 a 22:00 || cada 9-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 11-19 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio del Pilar ===
+La línea inicia su recorrido en la Glorieta de Cuatro Caminos junto al número 3, saliendo de ella por la [[calle de Bravo Murillo]], que recorre hasta girar a la izquierda por la calle Lope de Haro, que recorre entera siguiendo al final por la calle de Francos Rodríguez.
+
+A continuación, abandona la calle de Francos Rodríguez al llegar a la Glorieta de Rocío Dúrcal girando a la derecha por la calle de Ofelia Nieto, que recorre hasta llegar a la intersección con la calle Villaamil, por la que circula girando a la izquierda. Recorre brevemente esta calle hasta girar a la derecha por el Camino del Chorrillo, que recorre entero.
+
+Al final del Camino del Chorrillo, la línea llega a la Glorieta de Piedrafita del Cebrero. Desde esta glorieta toma la Avenida de Betanzos, que recorre hasta girar a la derecha por la Avenida de Monforte de Lemos.
+
+Una vez rebasado el Centro Comercial La Vaguada, recorre dicha avenida hasta girar a la derecha por la calle Finisterre, que recorre entera siguiendo por la calle de Villa de Marín. Finalmente, establece su cabecera realizando un giro a la derecha, al inicio de la calle Ginzo de Limia.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio del Pilar'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2482}} || Cuatro Caminos (junto al Nº3) || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1568}} || Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1569}} || Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1571}} || Estrecho || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|126}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>||
+|-
+| {{Parada CRTM|1572}} || Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1573}} || Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1575}} || Francos Rodríguez-Numancia || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1676}} || Metro Francos Rodríguez || {{Línea/EMT Madrid|44}}|| {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1678}} || Ofelia Nieto || {{Línea/EMT Madrid|44}}|| ||
+|-
+| {{Parada CRTM|1680}} || Villaamil-San Restituto || || ||
+|-
+| {{Parada CRTM|1682}} || Camino del Chorrillo || || ||
+|-
+| {{Parada CRTM|1542}} || Piedrafita del Cebrero || {{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|1503}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1505}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1364}} || Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1366}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1368}} || Monforte de Lemos-La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|51247}} || Finisterre-Melchor Fernández Almagro ||
+| ||
+|-
+|{{Parada CRTM|51246}}
+|Finisterre-Villa de Marín
+|
+|
+|
+|-
+|{{Parada CRTM|5212}}
+|Metro Barrio del Pilar
+|
+|{{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+|{{Parada CRTM|51304}}
+|Ginzo de Limia-Melchor Fernández Almagro
+|
+|
+|
+|}
+
+=== Sentido Cuatro Caminos ===
+La línea inicia su recorrido en la calle de Ginzo de Limia, que recorre hasta llegar a su intersección con la avenida de Monforte de Lemos, dirigiéndose por ella hacia el Centro Comercial La Vaguada.
+
+A partir de aquí, el recorrido de vuelta es igual al de ida pero en sentido contrario exceptuando el paso por Lope de Haro, que lo hace por el tramo inicial de la calle de Francos Rodríguez, de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|51304}}
+|Ginzo de Limia-Melchor Fernández Almagro
+|
+|
+|
+|-
+|{{Parada CRTM|5213}}
+|Metro Barrio del Pilar
+|
+|{{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+| {{Parada CRTM|1369}} || Barrio del Pilar || || ||
+|-
+| {{Parada CRTM|1367}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1365}} || Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1506}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1504}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1543}} || Piedrafita del Cebrero || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1683}} || Camino del Chorrillo || || ||
+|-
+| {{Parada CRTM|1681}} || Villaamil-San Restituto || || ||
+|-
+| {{Parada CRTM|1679}} || Ofelia Nieto || {{Línea/EMT Madrid|44}}|| ||
+|-
+| {{Parada CRTM|1677}} || Metro Francos Rodríguez || {{Línea/EMT Madrid|44}}|| {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1576}} || Francos Rodríguez-Numancia || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1574}} || Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1599}} || Estrecho || {{Línea/EMT Madrid|64}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>||
+|-
+| {{Parada CRTM|1570}} || Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1600}} || Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|2482}}|| Cuatro Caminos (junto al Nº3) || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+{{Relación OSM|1760542|128: Cuatro Caminos - Barrio del Pilar}}
+{{Relación OSM|1760543|128: Barrio del Pilar - Cuatro Caminos}}
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|128]]

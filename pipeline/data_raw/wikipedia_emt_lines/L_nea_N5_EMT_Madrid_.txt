@@ -1,0 +1,474 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N5 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = Fin de Semana
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 15,8 km
+|paradas = 47 (Ida)<br>46 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br>23:30 (Vuelta)
+|última_expedición = 05:15 (Ida) 05:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6505H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6505H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_505___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN5.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N5''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con la Colonia Fin de Semana ([[San Blas-Canillejas]]). Tiene un recorrido similar al de las líneas diurnas 77 y 146.
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo.
+
+A pesar de realizar la mayor parte de su recorrido por la [[calle de Alcalá]], se desvía de la misma al llegar al barrio de [[Canillejas (Madrid)|Canillejas]] para atender al mismo reincorporándose de nuevo tras pasar por varias calles del mismo.
+
+La primitiva línea N5 (creada en octubre de 1974) unía la [[Puerta del Sol (Madrid)|Puerta del Sol]] con [[San Cristóbal de los Ángeles]] a través del barrio de Delicias, la avenida de Córdoba (con la vuelta por la calle Antonio López) y la avenida de Andalucía. En aquel momento tenía la línea [[Línea N2 (EMT Madrid)|N2]] un itinerario parecido al de la actual N5 combinado con parte del itinerario de la actual línea [[Línea N6 (EMT Madrid)|N6]]. En mayo de 1994, al ampliarse la red de 11 a 20 líneas, la línea N5 pasó a tener el itinerario ''Pza. Cibeles - Ciudad Pegaso'', que mantuvo hasta el 18 de mayo de 2009, fecha en que se amplió su recorrido para dar servicio a más población de la [[Ciudad Pegaso]], parte del Polígono de las Mercedes y la Colonia Fin de Semana. El 9 de marzo de 2026 modificó su recorrido para prestar servicio a más población de la Colonia Fin de Semana, realizando el mismo recorrido que la línea diurna 77.<ref>{{Cita web|url=https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09032026-mejoras-en-la-red-de-autobuses-urbanos-emt/|título=El CRTM y la EMT implementan nuevas mejoras en la red de autobuses urbanos para reforzar la accesibilidad, la conexión con hospitales y la cobertura en nuevos desarrollos urbanos|fechaacceso=2026-03-09|autor=Consorcio Regional de Transportes de Madrid|fecha=9 de marzo de 2026}}</ref>
+
+Tiene conexiones con las líneas interurbanas [[Línea N202 (Interurbanos Madrid)|N202]] (en Canillejas), [[Línea N203 (Interurbanos Madrid)|N203]] (en Ciudad Lineal) y [[Línea N204 (Interurbanos Madrid)|N204]] (en Canillejas).
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Col. Fin de Semana'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Col. Fin de Semana > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|30
+|15
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Col. Fin de Semana'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Col. Fin de Semana > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511"|<span style="color:red">'''00'''</span>
+|30<br>55
+|15<br>35<br>55
+|15<br>35<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>30<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Colonia Fin de Semana ===
+Partiendo de la [[Plaza de Cibeles]], la línea se dirige hacia la [[calle de Alcalá]] en dirección al este. Recorre esta calle durante varios km. hasta que se desvía a la derecha por la calle San Romualdo.
+
+A partir de este punto la línea circula por las siguientes vías: Miguel Yuste, Avenida de Arcentales, Avenida de Canillejas a Vicálvaro, Lucano, San Mariano, Néctar y de nuevo avenida de Canillejas a Vicálvaro.
+
+Desde este lugar, sale por la [[calle de Alcalá]] en dirección este, calle que recorre pasando por el nudo de [[Canillejas (Madrid)|Canillejas]] hasta llegar casi al final, donde gira a la derecha para entrar en [[Ciudad Pegaso]].
+
+Dentro de [[Ciudad Pegaso]], la línea entra por la calle Uno, que enseguida abandona girando a la izquierda por la avenida Cuarta, que recorre entera. Al final de la misma, gira a la derecha por la calle Seis y enseguida a la derecha por la avenida Quinta, que recorre entera igualmente y sigue de frente al final de la misma por la calle Once. Por esta calle sale de [[Ciudad Pegaso]] girando al final de la misma a la derecha para circular por la carretera de Acceso a la Estación de O'Donnell.
+
+A los pocos metros, la línea gira a la izquierda para tomar la calle Deyanira, por la que cruza bajo la autovía [[M-14]] y entra en el Polígono Industrial de Las Mercedes. Dentro de dicho polígono circula por las siguientes calles: Campezo, Samaniego, Arcaute y Yécora, por la cual sale del polígono y entra en la Colonia Fin de Semana.
+
+Dentro de la Colonia Fin de Semana, la línea circula por la calle Fuentelviejo, que abandona girando a la derecha para tomar la calle de Septiembre hasta llegar al cruce con la avenida de Fermina Sevillano, donde tiene su cabecera.
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Colonia Fin de Semana'''
+! Código !! Parada !! Común con !! Conexiones con Metro
+!Otros
+|-
+| {{Parada CRTM|70}} || CIBELES ||{{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N7}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N6}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|751}} || Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|-
+| {{Parada CRTM|755}}||Felipe II
+| {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|680}} || Alcalá-Hermosilla || {{Línea/EMT Madrid N|N7}} ||
+|
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid N|N7}} ||
+|
+|-
+| {{Parada CRTM|756}} || Ventas || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>
+|
+|-
+| {{Parada CRTM|758}} || El Carmen || || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>
+|
+|-
+| {{Parada CRTM|2330}} || Alcalá-Mateo García || ||
+|
+|-
+| {{Parada CRTM|2332}} || Quintana || || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small>
+|
+|-
+| {{Parada CRTM|2334}} || Pueblo Nuevo || || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small>
+|
+|-
+| {{Parada CRTM|2336}} || Alcalá-Arcones Gil || ||
+|
+|-
+| {{Parada CRTM|5076}} || Alcalá-General Aranaz || || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>
+|[[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|5077}} || Alcalá-Santa Leonor || ||
+|
+|-
+| {{Parada CRTM|2945}} || Alcalá-Alfonso Gómez || ||
+|
+|-
+| {{Parada CRTM|2947}} || Suanzes || || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small>
+|
+|-
+| {{Parada CRTM|2949}} || Alcalá-25 de Septiembre || ||
+|
+|-
+| {{Parada CRTM|4531}} || San Romualdo-Albasanz || ||
+|
+|-
+| {{Parada CRTM|3762}} || Emilio Muñoz-Miguel Yuste || ||
+|
+|-
+| {{Parada CRTM|3016}} || Arcentales-San Romualdo || ||
+|
+|-
+| {{Parada CRTM|3018}} || Arcentales-Avenida de Canillejas || ||
+|
+|-
+| {{Parada CRTM|4497}} || Avenida de Canillejas-Fenelón|| ||
+|
+|-
+| {{Parada CRTM|3941}} || Lucano-Fenelón || ||
+|
+|-
+| {{Parada CRTM|3942}} || Lucano-Canal del Bósforo || ||
+|
+|-
+| {{Parada CRTM|4423}}|| Canal del Bósforo-Avenida de Canillejas || ||
+|
+|-
+| {{Parada CRTM|4425}}|| Avenida de Canillejas-Néctar || ||
+|
+|-
+| {{Parada CRTM|2951}} || Alcalá-Avenida Canillejas || || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small>
+|
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano || ||
+|
+|-
+| {{Parada CRTM|2955}} || Alcalá-Esfinge || ||
+|
+|-
+| {{Parada CRTM|2956}} || Canillejas || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|3398}} || Alcalá-Avenida Séptima || ||
+|
+|-
+| {{Parada CRTM|3403}} || Alcalá-Ciudad Pegaso || ||
+|
+|-
+| {{Parada CRTM|3508}} || Avenida Quinta || ||
+|
+|-
+| {{Parada CRTM|3509}} || Avenida Quinta-Calle Diez || ||
+|
+|-
+| {{Parada CRTM|3510}} || Calle Once-Avenida Segunda || ||
+|
+|-
+| {{Parada CRTM|1396}} || Deyanira-Euterpe || ||
+|
+|-
+| {{Parada CRTM|1412}} || Deyanira-Pirra || ||
+|
+|-
+| {{Parada CRTM|4065}} || Deyanira-Campezo || ||
+|
+|-
+| {{Parada CRTM|3513}} || Samaniego-Campezo || ||
+|
+|-
+| {{Parada CRTM|3672}} || Arcaute || ||
+|
+|-
+|{{Parada CRTM|3674}}
+|Yécora-Invierno
+|
+|
+|
+|-
+|{{Parada CRTM|3678}}
+|Yécora-Fuentelviejo
+|
+|
+|
+|-
+|{{Parada CRTM|3524}}
+|Fuentelviejo
+|
+|
+|
+|-
+|{{Parada CRTM|5528}}
+|Fermina Sevillano-Octubre
+|
+|
+|
+|-
+|{{Parada CRTM|5781}}
+|Fermina Sevillano-Diciembre
+|
+|
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+
+* Dentro de la Colonia Fin de Semana circula por las calles Diciembre, Gascueña y Fuembellida en lugar de las calles Septiembre y Fuentelviejo, puesto que todas ellas son de sentido único.
+* Dentro del Polígono de Las Mercedes circula por las calles Aramayona y Nanclares de Oca, que no recorre en sentido ida.
+* Dentro de la Ciudad Pegaso, circula por la avenida Segunda y la avenida Tercera en lugar de circular por las Avenidas Quinta y Cuarta, igualmente son todas de sentido único.
+* A partir de la calle Alcalá circula por el barrio de [[Canillejas (Madrid)|Canillejas]] a través de las siguientes calles: Néctar, San Mariano, Lucano, Etruria, Avenida de Arcentales y Miguel Yuste. Al final de esta última se reincorpora a la [[calle de Alcalá]] en dirección oeste, por la que circula hasta llegar a la [[plaza de Cibeles]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro
+!Otros
+|-
+| {{Parada CRTM|3527}} || Fin de Semana (Av. Fermina Sevilano) || ||
+|
+|-
+|{{Parada CRTM|3526}}
+|Diciembre-Febrero
+|
+|
+|
+|-
+|{{Parada CRTM|3528}}
+|Gascueña
+|
+|
+|
+|-
+|{{Parada CRTM|3679}}
+|Yécora-Fuentelviejo
+|
+|
+|
+|-
+|{{Parada CRTM|4077}}
+|Yécora-Invierno
+|
+|
+|
+|-
+| {{Parada CRTM|3673}} || Arcaute || ||
+|
+|-
+| {{Parada CRTM|3514}} || Samaniego-Campezo || ||
+|
+|-
+| {{Parada CRTM|4066}} || Deyanira-Campezo || ||
+|
+|-
+| {{Parada CRTM|1426}} || Deyanira-Pirra || ||
+|
+|-
+| {{Parada CRTM|1400}} || Deyanira-Euterpe || ||
+|
+|-
+| {{Parada CRTM|3530}} || Avenida Segunda-Calle Diez || ||
+|
+|-
+| {{Parada CRTM|3531}} || Avenida Segunda-Calle Ocho || ||
+|
+|-
+| {{Parada CRTM|3405}} || Avenida Tercera-Calle Tres || ||
+|
+|-
+| {{Parada CRTM|3404}} || Alcalá-Ciudad Pegaso || ||
+|
+|-
+| {{Parada CRTM|3406}} || Alcalá-Avenida Séptima || ||
+|
+|-
+| {{Parada CRTM|3533}} || Canillejas || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|3407}} || Alcalá-Esfinge || ||
+|
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano || ||
+|
+|-
+|{{Parada CRTM|2952}}
+|Alcalá-Avenida Canillejas
+|
+|{{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small>
+|
+|-
+| {{Parada CRTM|990}} || Avenida de Canillejas-Néctar || ||
+|
+|-
+| {{Parada CRTM|4046}} || San Mariano-Néctar || ||
+|
+|-
+| {{Parada CRTM|4047}} || San Mariano-Canal del Bósforo || ||
+|
+|-
+| {{Parada CRTM|994}} || Lucano-Aquiles || ||
+|
+|-
+| {{Parada CRTM|2491}} || Lucano-Fenelón || ||
+|
+|-
+| {{Parada CRTM|2489}} || Etruria-Troya || ||
+|
+|-
+| {{Parada CRTM|3019}} || Arcentales-Avenida de Canillejas || ||
+|
+|-
+| {{Parada CRTM|3017}} || Arcentales-Sna Romualdo || ||
+|
+|-
+| {{Parada CRTM|3015}} || Emilio Muñoz-Miguel Yuste || ||
+|
+|-
+| {{Parada CRTM|4959}} || Miguel Yuste-Albasanz || ||
+|
+|-
+| {{Parada CRTM|2948}} || Suanzes || || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small>
+|
+|-
+| {{Parada CRTM|2946}} || Alcalá-Alfonso Gómez || ||
+|
+|-
+| {{Parada CRTM|3534}} || Alcalá-Santa Leonor || ||
+|
+|-
+| {{Parada CRTM|2977}} || Ciudad Lineal-Alcalá || || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>
+|[[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|2337}} || Alcalá-Arcones Gil || ||
+|
+|-
+| {{Parada CRTM|2335}} || Pueblo Nuevo || || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small>
+|
+|-
+| {{Parada CRTM|2333}} || Quintana || || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small>
+|
+|-
+| {{Parada CRTM|2331}} || Alcalá-Mateo García || ||
+|
+|-
+| {{Parada CRTM|759}}|| El Carmen || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>
+|
+|-
+| {{Parada CRTM|757}} || Ventas || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>
+|
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid N|N7}} ||
+|
+|-
+| {{Parada CRTM|683}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|681}} || Alcalá-Hermosilla || {{Línea/EMT Madrid N|N7}} ||
+|
+|-
+| {{Parada CRTM|754}} || Felipe II || {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá || {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|70}}|| CIBELES ||{{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N7}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+Archivo:Quintana Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Quintana|Quintana]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+Archivo:Pueblo Nuevo Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Pueblo Nuevo|Pueblo Nuevo]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ciudad Lineal|Ciudad Lineal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+Archivo:Suanzes Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Suanzes|Suanzes]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N5'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N5]]

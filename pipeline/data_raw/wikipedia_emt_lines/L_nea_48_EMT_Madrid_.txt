@@ -1,0 +1,257 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 48 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Manuel Becerra|Manuel Becerra]]
+|fin = [[Canillejas|Barrio de Canillejas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,2 km (Ida)<br/>9,6 km (Vuelta)
+|paradas = 37 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6048H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6048H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__48___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L48.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''48''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con el barrio de [[Canillejas (Madrid)|Canillejas]] ([[San Blas-Canillejas]]).
+
+== Características ==
+La línea comunica esta plaza con el barrio de [[Canillejas]], atravesando el corazón de los barrios de [[La Guindalera|Guindalera]] ([[Salamanca (Madrid)|Salamanca]]), [[Concepción (Madrid)|Concepción]] y [[Quintana (Madrid)|Quintana]] ([[Ciudad Lineal]]), además de circular por la [[calle de los Hermanos García Noblejas]] y otras vías importantes del distrito de [[San Blas-Canillejas]], como la calle Pobladura del Valle y la avenida de Canillejas a Vicálvaro.
+
+Fue creada en 1966, con el recorrido ''Pueblo Nuevo - San Blas''. En 1968, fue ampliada por las calles Arturo Soria, José del Hierro, Avenida Donostiarra y Martínez Izquierdo hasta Diego de León, sustituyendo así a la línea 75 del tranvía (anteriormente denominado 5) ''Ventas - San Blas'', que se creó para unir Ventas con la Ciudad Lineal y San Blas, además de dar servicio a la nueva zona de viviendas de la ampliación del [[Concepción (Madrid)|Barrio de la Concepción]].
+
+Años después, se ampliaría al Barrio de Canillejas y en 1998 se mueve la cabecera de Diego de León a Manuel Becerra, recibiendo la actual denominación de ''Pza. Manuel Becerra - Barrio de Canillejas''. 
+
+En 2007 se vio modificado el recorrido dentro del barrio de [[Canillejas (Madrid)|Canillejas]] para hacer coincidir la cabecera de esta línea con la [[Línea 28 (EMT Madrid)|línea 28]]. La línea tiene circuito neutralizado dentro de Canillejas (Lucano > San Mariano > Néctar > Esfinge > Fenelón).
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 9-17 minutos
+|-
+|De 08:00 a 20:00
+|cada 9-13 minutos
+|-
+| De 20:00 a 23:00 || cada 10-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 18-37 minutos
+|-
+| De 09:00 a 21:00 || cada 15-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 19-27 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-34 minutos
+|-
+| De 10:00 a 22:00 || cada 17-19 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Canillejas ===
+La línea inicia su recorrido en la dársena central de la calle Francisco Silvela situada en la intersección con la [[calle de José Ortega y Gasset]], punto desde el cual sale por la calle Francisco Silvela hacia el norte y gira enseguida a la derecha por la calle Martínez Izquierdo entrando en el barrio de La Guindalera.
+
+Dentro de este barrio, la línea circula por la calle de Martínez Izquierdo en su totalidad hasta llegar a la [[M-30]], que franquea por el Puente de Calero para entrar al barrio de la Concepción por la avenida Donostiarra.
+
+Al final de dicha avenida, llega a la Plaza de José Banús, donde sale por la calle Virgen del Lluc, circulando brevemente hasta girar a la izquierda por la calle José del Hierro, que recorre entera girando al final a la derecha para tomar la [[calle de Arturo Soria]].
+
+La línea recorre la [[calle de Arturo Soria]] hasta llegar a la Plaza de Ciudad Lineal o Cruz de los Caídos, donde continúa de frente por la [[calle de los Hermanos García Noblejas]], que recorre hasta girar a la izquierda por la calle Pobladura del Valle, que recorre entera hasta que desemboca en la avenida de Canillejas a Vicálvaro.
+
+Circulando por esta avenida se dirige hacia el barrio de [[Canillejas (Madrid)|Canillejas]], dentro del cual circula y tiene paradas en las calles Lucano, San Mariano, Néctar y Esfinge, estando su cabecera en la esquina de esta última con la calle San Faustino.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio de Canillejas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3759}} || MANUEL BECERRA (frente C/ J. Ortega y Gasset) || || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small><ref name="manuelbecerra">El acceso se encuentra en la Plaza de Manuel Becerra, a unos 200 m de la parada</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5311}} || Francisco Silvela-Juan Bravo || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2369}} || Martínez Izquierdo || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2370}} || Villafranca || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2475}} || Puente Calero || || ||
+|-
+| {{Parada CRTM|1236}} || Avenida Donostiarra || {{Línea/EMT Madrid|21}} || || 
+|-
+| {{Parada CRTM|2477}} || José Banús || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|764}}|| Parque Calero || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|766}}|| José del Hierro-Polideportivo || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|768}}|| Hermanos de Pablo || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|769}}|| José del Hierro-Mandarina || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|771}}|| Arturo Soria-José del Hierro || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|236}} || Ciudad Lineal (C/ Arturo Soria, 5) || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|5458}} || Ciudad Lineal || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|240}}|| Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|242}}|| Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|244}}|| Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|246}}|| Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|4708}}|| Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|109}} || ||
+|-
+| {{Parada CRTM|250}}|| Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|2338}}|| Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2340}}|| Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2342}}|| Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|3408}} || Pobladura del Valle-Alconera ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|2353}}|| Metro San Blas || {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| {{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>||
+|-
+| {{Parada CRTM|4389}} || Pobladura del Valle-Avenida Canillejas || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|4522}} || Avenida Canillejas-Pobladura Valle ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3023}} || Avenida Canillejas-Julia García Boután ||{{Línea/EMT Madrid|167}}
+| || 
+|-
+| {{Parada CRTM|3021}} || Avenida de Canillejas-Hinojal ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|4390}} || Avenida de Canillejas-Albaida ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|4497}} || Avenida de Canillejas-Fenelón || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|3941}}|| Lucano-Fenelón || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|3942}}|| Lucano-Canal del Bósforo || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|993}} || San Mariano-Néctar || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|4048}} || Néctar-Esfinge || || ||
+|-
+| {{Parada CRTM|4049}} || Esfinge-Canal del Bósforo || || ||
+|-
+| {{Parada CRTM|3944}}|| BARRIO CANILLEJAS (C/ Esfinge, 76) || {{Línea/EMT Madrid|28}} || ||
+|}
+
+=== Sentido Plaza de Manuel Becerra ===
+La línea inicia su recorrido en la calle Esfinge esquina San Faustino, circulando dentro del barrio de [[Canillejas (Madrid)|Canillejas]] por las calles Fenelón, Lucano y Etruria hasta salir a la avenida de Canillejas a Vicálvaro.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario con dos salvedades:
+* La línea circula por la calle Virgen del Portillo al llegar a la intersección de la calle José del Hierro con la misma hasta desembocar en la Plaza de José Banús.
+* Al entrar en el barrio de Guindalera, la línea circula por la avenida de Brasilia y las calles de Brescia y Azcona en lugar de la calle Martínez Izquierdo.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3944}}|| BARRIO CANILLEJAS (C/ Esfinge, 76) || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|3945}} || Fenelón-Las Musas || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|2491}}|| Lucano-Fenelón || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|2489}}|| Etruria-Troya || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|2485}} || Avenida de Canillejas-Albaida ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|2486}} || Avenida de Canillejas-Hinojal ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|4523}} || Avenida Canillejas-Pobladura Valle ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|2483}} || Pobladura del Valle-Avenida Canillejas || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2352}}|| Metro San Blas || {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| {{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>||
+|-
+| {{Parada CRTM|2354}} || Pobladura del Valle-Alconera ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|2343}}|| Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2341}}|| Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2339}}|| Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|252}}|| Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|248}}|| Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|247}}|| Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|245}}|| Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small>||
+|-
+| {{Parada CRTM|243}}|| Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|241}}|| Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|239}}|| Ciudad Lineal || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|237}} || Ciudad Lineal (C/ Arturo Soria, 8) || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|4511}}|| Arturo Soria-José del Hierro || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|770}}|| José del Hierro-Mandarina || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|577}}|| Hermanos de Pablo || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|776}}|| Virgen del Portillo-Polideportivo || {{Línea/EMT Madrid|146}} || {{FFCC|MM 7|M}} <small>[[Estación de Barrio de la Concepción|Barrio de la Concepción]]</small><ref>El acceso se encuentra a unos 200 m en la calle Virgen del Sagrario</ref> ||
+|-
+| {{Parada CRTM|777}}|| Parque Calero || {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|2478}}|| José Banús || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|1237}}|| Avenida Donostiarra || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|2476}} || Brescia || || ||
+|-
+| {{Parada CRTM|2373}}|| Villafranca || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2372}}|| Azcona || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2371}}|| Azcona-Francisco Silvela || {{Línea/EMT Madrid|43}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|811}}|| Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|210}}|| ||
+|-
+| {{Parada CRTM|3759}} || MANUEL BECERRA (frente C/ J. Ortega y Gasset) || || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small><ref name="manuelbecerra" />|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''48'''.
+Archivo:Barrio de la Concepción Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Barrio de la Concepción|Barrio de la Concepción]] con los recorridos de las líneas de autobuses, entre las que aparece el '''48'''.
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la [[estación de Ciudad Lineal]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''48'''.
+Archivo:Barrio de Pueblo Nuevo Autobuses.svg|Mapa de los autobuses en el [[Pueblo Nuevo (Ciudad Lineal)|barrio de Pueblo Nuevo]], entre los que aparece el '''48'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|48]]

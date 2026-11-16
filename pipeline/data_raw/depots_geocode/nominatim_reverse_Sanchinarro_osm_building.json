@@ -1,0 +1,32 @@
+{
+ "place_id": 293210426,
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "osm_type": "way",
+ "osm_id": 630476977,
+ "lat": "40.4846471",
+ "lon": "-3.6473877",
+ "category": "highway",
+ "type": "tertiary",
+ "place_rank": 26,
+ "importance": 0.053419141680018274,
+ "addresstype": "tertiary",
+ "name": "Avenida de Niceto Alcalá Zamora",
+ "display_name": "Avenida de Niceto Alcalá Zamora, Valdefuentes, Hortaleza, Madrid, Comunidad de Madrid, 28033, España",
+ "address": {
+  "road": "Avenida de Niceto Alcalá Zamora",
+  "quarter": "Valdefuentes",
+  "suburb": "Hortaleza",
+  "city": "Madrid",
+  "state": "Comunidad de Madrid",
+  "ISO3166-2-lvl4": "ES-MD",
+  "postcode": "28033",
+  "country": "España",
+  "country_code": "es"
+ },
+ "boundingbox": [
+  "40.4842490",
+  "40.4853133",
+  "-3.6477005",
+  "-3.6467855"
+ ]
+}

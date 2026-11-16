@@ -1,0 +1,156 @@
+=== page 1 ===
+321023-2025 Page 1/4
+See the notice on TED website
+321023-2025 - Resultados
+España – Electricidad – Suministro de energía eléctrica renovable en alta y baja tensión
+OJ S 95/2025 19/05/2025
+Anuncio de adjudicación de contrato o concesión. Régimen normal
+Suministros
+1. Comprador
+1.1.  Comprador
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Naturaleza jurídica del comprador: Empresa pública bajo el control de una autoridad local
+Actividad de la entidad adjudicadora: Servicios de ferrocarriles urbanos, tranvías, trolebuses o 
+autobuses
+2. Procedimiento
+2.1.  Procedimiento
+Título: Suministro de energía eléctrica renovable en alta y baja tensión
+Descripción: Suministro de energía eléctrica renovable en alta y baja tensión
+Identificador del procedimiento: cc78614b-d36b-4569-9ffb-83e4f6be3174
+Anuncio anterior: 4adae7b3-a297-4243-a0fb-e3a77eba12a7-01
+Identificador interno: 24/141/2
+Tipo de procedimiento: Abierto
+2.1.1.  Finalidad
+Naturaleza del contrato: Suministros
+Clasificación principal (cpv): 09310000 Electricidad
+2.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+2.1.4.  Información general
+Base jurídica: 
+Directiva 2014/25/UE
+5. Lote
+5.1.  Lote: LOT-0000
+Título: Suministro de energía eléctrica renovable en alta y baja tensión
+Descripción: Suministro de energía eléctrica renovable en alta y baja tensión
+Identificador interno: 24/141/2
+5.1.1.  Finalidad
+Naturaleza del contrato: Suministros
+Clasificación principal (cpv): 09310000 Electricidad
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+=== page 2 ===
+321023-2025 Page 2/4
+País: España
+5.1.6.  Información general
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Precio
+Descripción: PRECIO.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 100
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública de la 
+Comunidad de Madrid
+Información sobre los plazos de revisión: 15 días hábiles desde la notificación de la 
+adjudicación para recurso especial ante TACP de Madrid
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+6. Resultados
+Valor de todos los contratos adjudicados en este aviso: 11 333 839,33 EUR
+6.1.  Resultados: identificador de lotes: LOT-0000
+Estado de selección del ganador: Se ha escogido al menos un ganador.
+6.1.2.  Información de los ganadores
+Ganador: 
+Denominación oficial: IBERDROLA CLIENTES SAU
+Oferta: 
+Identificador de la oferta: REF TEN-0001/LOT-0000
+Identificador del lote o el grupo de lotes: LOT-0000
+Valor de la licitación: 11 333 839,33 EUR
+La oferta se ha posicionado: no
+La oferta es una variante: no
+País de origen del producto o servicio: España
+Subcontratación: No
+Información del contrato: 
+Identificador del contrato: 2025-262
+Fecha de elección del ganador: 26/03/2025
+Fecha de celebración del contrato: 14/05/2025
+6.1.4.  Información estadística
+=== page 3 ===
+321023-2025 Page 3/4
+Ofertas o solicitudes de participación recibidas: 
+Tipo de presentaciones recibidas: Ofertas de licitadores que son microempresas, pequeñas o 
+medianas empresas
+Número de ofertas o solicitudes de participación recibidas: 0
+Tipo de presentaciones recibidas: Ofertas
+Número de ofertas o solicitudes de participación recibidas: 2
+8. Organizaciones
+8.1.  ORG-0001
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Número de registro: 51011200144880
+Número de registro: A28046316
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Punto de contacto: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Teléfono: +34 912093839
+Dirección de internet: http://www.emtmadrid.es
+Perfil de comprador: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+Otros puntos de contacto: 
+Denominación oficial: Tribunal Administrativo de Contratación Pública de la Comunidad de 
+Madrid
+Localidad: Madrid
+Código postal: 28010
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Teléfono: 917206346
+Otros puntos de contacto: 
+Denominación oficial: Info Adicional
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Funciones de esta organización: 
+Comprador
+Organización que proporciona información adicional sobre el procedimiento de contratación
+Organización encargada de los procedimientos de recurso
+8.1.  ORG-0002
+Denominación oficial: IBERDROLA CLIENTES SAU
+Tamaño del operador económico: Gran empresa
+Número de registro: A95758389
+Localidad: BILBAO
+Código postal: 48009
+Subdivisión del país (NUTS): Bizkaia (ES213)
+País: España
+=== page 4 ===
+321023-2025 Page 4/4
+Correo electrónico: age2015@iberdrola.es
+Teléfono: 649564260
+Funciones de esta organización: 
+Licitador
+Propietario beneficiario: 
+Nacionalidad del titular: España
+Ganador de estos lotes: LOT-0000
+Información del anuncio
+Identificador/versión del anuncio: eeb1d328-fde5-4e90-96ca-05c536af3e84  -  01
+Tipo de formulario: Resultados
+Tipo de anuncio: Anuncio de adjudicación de contrato o concesión. Régimen normal
+Subtipo de anuncio: 30
+Fecha de envío del anuncio: 16/05/2025 09:32:55 (UTC+02:00) Hora de Europa Oriental, hora 
+de verano de Europa Central
+Lenguas en las que este anuncio está disponible oficialmente: español
+Número de publicación del anuncio: 321023-2025
+Número de la edición del DO S: 95/2025
+Fecha de publicación: 19/05/2025

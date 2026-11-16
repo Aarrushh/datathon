@@ -1,0 +1,143 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #DF7626
+|imagen = La EMT conectará San Blas-Canillejas con el Hospital Ramón y Cajal (01).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Valderrivas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,2 km (Ida)<br/>9,8 km (Vuelta)
+|paradas = 11 (Ida)<br/>13 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6403H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6403H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__403___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE3.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral|inauguración=2 de diciembre de 2009}}
+La línea '''E3''' (a efectos de numeración interna, ''403'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de la [[Estación de Goya (Metro de Madrid)|avenida de Felipe II]] con [[Valderrivas]] ([[Vicálvaro]]).
+
+== Características ==
+Antes de la creación de esta línea el 2 de diciembre de 2009, existió entre junio de 2004 y septiembre de 2006 una línea E3 que circulaba entre Legazpi y Argüelles. Sólo circulaba en verano, debido al cierre de la [[Línea 3 (Metro de Madrid)|línea 3]] de [[Metro de Madrid|Metro]] por sus obras de ampliación de andenes y remodelación de estaciones.
+
+La actual línea E3 se creó junto con la línea [[Línea E2 (EMT Madrid)|E2]], tras la inauguración del carril bus de la Calle de O'Donnell entre el Puente de La Elipa y el cruce con la Calle del Doctor Esquerdo. Anteriores a las citadas, sólo existía como exprés la línea [[Línea E1 (EMT Madrid)|E1]].<ref>{{Cita web|url=http://emtmadrid.es/novelties/novelties.html?id=1501|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=11 de diciembre de 2009|sitioweb=web.archive.org|fechaarchivo=11 de diciembre de 2009|urlarchivo=https://web.archive.org/web/20091211071548/http://emtmadrid.es/novelties/novelties.html?id=1501|deadurl=}}</ref>
+
+Esta nueva línea se enmarcaba en el programa de creación de líneas lanzadera exprés de la EMT, previsto dentro del plan de actuaciones para el cuatrienio 2008-2011. Las líneas exprés conectaban de manera rápida áreas intermodales periféricas de transporte con puntos estratégicos de la ciudad y se caracterizaban por tener pocas paradas. Además de ser una línea exprés, utilizaba una plataforma exclusiva de circulación, lo que permitía un considerable ahorro de tiempo en los trayectos, especialmente en aquellos realizados hacia la Avenida de Felipe II.
+
+Esta línea une rápidamente Vicálvaro con la almendra central, siendo un complemento al servicio de la [[Línea 9 (Metro de Madrid)|línea 9]] del [[Metro de Madrid|metro]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#DF7626;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 5-12 minutos
+|-
+| De 07:00 a 21:00 || cada 4-8 minutos
+|-
+| De 21:00 a 23:00 || cada 7-13 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 11-17 minutos
+|-
+| De 10:00 a 21:00 || cada 8-12 minutos
+|-
+| De 21:00 a 23:00 || cada 10-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 11-17 minutos
+|-
+| De 11:00 a 20:00 || cada 11-14 minutos
+|-
+| De 20:00 a 23:00 || cada 11-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valderrivas ===
+La línea inicia su recorrido en la [[Calle de Alcalá]], entre las intersecciones con la Avenida de Felipe II y la Calle de Goya. Desde aquí se dirige hacia la Calle de Narváez, por la que circula hasta la Calle de O'Donnell, donde gira a la izquierda para efectuar su primera parada. Sigue por la misma calle y efectúa su segunda parada en el cruce con la Calle del Doctor Esquerdo, dando acceso al Hospital Gregorio Marañón y a la estación de metro de [[Estación de O'Donnell|O'Donnell]]
+
+Continúa por la autovía [[M-23]] o Prolongación de O'Donnell hasta el kilómetro 3, donde toma la salida de Vicálvaro, incorporándose a la Avenida de Daroca, donde establece su siguiente parada (Casalarreina).
+
+Sigue por la Calle de San Cipriano efectuando 3 paradas más hasta llegar a la Calle de Gran Vía del Este, donde se encuentra la parada de la estación de [[Estación de Puerta de Arganda|Puerta de Arganda]].
+
+Sube por la Calle Titanio hasta la Calle Minerva, donde gira a la izquierda y sigue por esta donde tiene 2 paradas más hasta llegar a la cabecera de Valderrivas.
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" |Sentido: '''Valderrivas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|755}}|| FELIPE II (C/ Alcalá, 96) || {{Línea/EMT Madrid E|E2}}|| {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|5618}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E2}} || || 
+|-
+| {{Parada CRTM|153}} || Metro O'Donnell || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|1064}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid E|E5}}|| || 
+|-
+| {{Parada CRTM|4546}}|| Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]] ||
+|-
+| {{Parada CRTM|4552}} || San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]] ||
+|-
+| {{Parada CRTM|5321}} || San Cipriano-Minerva || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}}|| || 
+|-
+| {{Parada CRTM|5833}} || Puerta de Arganda || || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|5112}} || Minerva-Omega || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5114}} || Minerva-Caliza || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|100}} ||  || 
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS || {{Línea/EMT Madrid|100}} || || 
+|}
+
+=== Sentido Felipe II ===
+El recorrido de vuelta es igual al de ida, salvo con algunas excepciones. La primera es en la cabecera cuando da la vuelta por la calle Molino Viejo para ir a la calle Marmolina y posteriormente a la calle del Campo de la Torre. Después recorre la calle Minerva hasta llegar a la confluencia con la avenida Aurora Boreal. Al final del trayecto, circula por la calle Narváez y alcanza la avenida de Felipe II, gira a la izquierda por ésta hasta llegar a la calle de Alcalá, donde gira a la derecha para, inmediatamente, establecer su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Avenida de Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5118}} || Marmolina || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5115}} || Minerva-Caliza || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|4575}} || Aurora Boreal-Minerva || || || 
+|-
+| {{Parada CRTM|4585}} || Puerta de Arganda || || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|5322}} || San Cipriano-Minerva || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || || 
+|-
+| {{Parada CRTM|1069}} || San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small> ||
+|-
+| {{Parada CRTM|1074}} || Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> ||
+|-
+| {{Parada CRTM|1065}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E5}}|| || 
+|-
+| {{Parada CRTM|5620}} || Metro O'Donnell || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>||[[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|5619}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| || 
+|-
+|{{Parada CRTM|5034}}
+|Felipe II ''(solo descenso de viajeros)''
+|{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid E|E2}}
+|
+|
+|-
+| {{Parada CRTM|755}}|| FELIPE II (C/ Alcalá, 96) || {{Línea/EMT Madrid E|E2}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas exprés de la EMT Madrid|E3]]

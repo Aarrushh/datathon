@@ -1,0 +1,133 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #EEE936
+|color_texto = #717174
+|imagen = Bus línea SE712 EMT Madrid.jpg
+|mapa = Mapa línea SE712 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[estación de Sol|Sol]] / [[estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[estación de Puerta de Toledo|Puerta de Toledo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 10 (Ida)<br/>16 (Vuelta)
+|primera_expedición = 07:50 (Ida); 07:30 (Vuelta) (<abbr title="de lunes a viernes">L-V</abbr>)<br/>08:20 (Ida); 08:00 (Vuelta) (<abbr title="sábados, domingos y festivos">SDF</abbr>)
+|última_expedición = 21:30 (Ida); 21:10 (Vuelta) (<abbr title="de lunes a viernes">L-V</abbr>)<br/>21:00 (Ida); 20:40 (Vuelta) (<abbr title="sábados, domingos y festivos">SDF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6603H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6603H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__M3___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LM3.kmz KMZ Rutas CRTM]
+|nº_autobuses=2
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Carabanchel|flota=Rampini E60}}
+La línea '''M3''' (a efectos de numeración interna, ''603'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Sol|Sol]] / [[estación de Sevilla (Metro de Madrid)|Sevilla]] con [[estación de Puerta de Toledo|Puerta de Toledo]].
+
+== Características ==
+La línea entró en servicio el 7 de octubre de 2020, con la denominación ''SE712'', para suplir la demanda que cubría la [[línea 3 (EMT Madrid)|línea 3]] antes de ser desviada por la peatonalización de la [[Puerta del Sol]]. Opera con minibuses eléctricos que permiten circular por calles pequeñas, igual que las líneas [[Línea M1 (EMT Madrid)|M1]] y [[Línea 002 (EMT Madrid)|002]].<ref>{{Cita web|url=https://archive.org/download/DossierSE712EMTMadrid/20201007-SE-Sol-Sevilla-Puerta-Toledo.pdf|título=Dossier Nueva Línea SE712|fecha=7 de octubre de 2020|sitioweb=EMT Madrid|fechaarchivo=10 de octubre de 2020}}</ref>
+
+Desde el 15 de enero de 2024, la línea pasó a denominarse M3.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/Los-Servicios-Especiales-Sol-Puerta-de-Toledo-y-Ca.aspx|título=Los Servicios Especiales Sol-Puerta de Toledo y Canillejas-Rejas se consolidan como líneas convencionales de EMT|fechaacceso=2024-01-12|sitioweb=EMT Madrid|idioma=es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#EEE936;color:#717174" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 07:00 a 21:00 || cada 22-30 minutos
+|- align=center
+| colspan=2 | '''Sábados, domingos y festivos'''
+|-
+| De 08:00 a 21:00 || cada 22-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Puerta de Toledo ===
+{| class="wikitable center"
+|+ style="background-color:#EEE936;border-bottom:4px solid;color:#717174" | Sentido: '''Puerta de Toledo'''
+! Código !! Parada !! Común con !! Conexiones con Metro
+|-
+| {{Parada CRTM|4040}}|| SOL/SEVILLA (Canalejas) || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+|-
+| {{Parada CRTM|51181}}|| San Sebastián-Atocha || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}}||
+|-
+| {{Parada CRTM|4042}} || Benavente || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} ||
+|-
+| {{Parada CRTM|5156}} || Toledo-Colegiata San Isidro || {{Línea/EMT Madrid 0|002}}
+|
+|-
+| {{Parada CRTM|545}} || La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}||{{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small>
+|-
+|{{Parada CRTM|2246}}
+|San Francisco el Grande-Plaza de los Carros
+|
+|
+|-
+| {{Parada CRTM|1879}} || San Francisco El Grande ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}}
+|
+|-
+| {{Parada CRTM|1881}} || La Paloma ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}}
+|
+|-
+| {{Parada CRTM|1883}} || Puerta de Toledo ||{{Línea/EMT Madrid|148}}
+| rowspan="2" | {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|-
+| {{Parada CRTM|51047}}|| PUERTA DE TOLEDO (junto Biblioteca Pedro Salinas) ||
+|}
+
+=== Sentido Sol / Sevilla ===
+{| class="wikitable center"
+|+ style="background-color:#EEE936;border-bottom:4px solid;color:#717174" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro
+|-
+|{{Parada CRTM|51047}}
+|PUERTA DE TOLEDO (junto Biblioteca Pedro Salinas)
+|
+| rowspan="2" |{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|-
+| {{Parada CRTM|1884}} || Puerta de Toledo || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|60}} 
+|-
+| {{Parada CRTM|1882}} || La Paloma || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|60}}||
+|-
+| {{Parada CRTM|1880}} || San Francisco el Grande ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}}
+|
+|-
+| {{Parada CRTM|1878}} || Las Vistillas ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}}
+|
+|-
+| {{Parada CRTM|1876}} || Palacio Real ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}}
+|
+|-
+| {{Parada CRTM|1886}} || Plaza de la Villa || ||
+|-
+| {{Parada CRTM|5749}} || Mayor-Siete de Julio || ||
+|-
+| {{Parada CRTM|1887}} || Plaza Mayor || ||
+|-
+| {{Parada CRTM|2115}} || Plaza Santa Cruz-Plaza Mayor || ||
+|-
+| {{Parada CRTM|913}} || Plaza Mayor || ||
+|-
+| {{Parada CRTM|4058}} || Colegiata || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} ||
+|-
+| {{Parada CRTM|51146}}|| Colegiata-Tirso de Molina || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>
+|-
+| {{Parada CRTM|4025}} || Benavente || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} ||
+|-
+| {{Parada CRTM|4039}} || Canalejas || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} ||
+|-
+| {{Parada CRTM|4040}}|| SOL/SEVILLA (Canalejas) || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Jacinto Benavente Autobuses.svg|Mapa de la Plaza de Jacinto Benavente con los recorridos de las líneas de autobuses, entre las que aparece el '''M3'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|M3]]

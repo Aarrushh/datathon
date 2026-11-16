@@ -1,0 +1,175 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #76470C
+|imagen = EMT conectará Puerta de Arganda y Sainz de Baranda durante las obras de la línea 9 de Metro 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Puerta de Arganda|Puerta de Arganda]]
+|fin = Polígono industrial de Vicálvaro
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 1,8 km (Ida)<br/>2,1 km (Vuelta)
+|paradas = 6 (Ida)<br/>7 (Vuelta)
+|primera_expedición = 06:30 (Ida)<br/>06:40 (Vuelta)
+|última_expedición = 23:20 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6452H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6452H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__452___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LT23.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|estado=En servicio
+|depósitos=C.O. Fuencarral|inauguración=18 de diciembre de 2007}}
+La línea '''T23''' (a efectos de numeración interna, ''452'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de [[Estación de Vicálvaro / Puerta de Arganda|Puerta de Arganda]] con el Polígono industrial de [[Vicálvaro]].
+
+== Características ==
+La línea forma parte de la subred ''TCT'' ([[Transporte al Centro de Trabajo]]) de la [[Empresa Municipal de Transportes de Madrid|EMT]] que se puso en marcha a partir de 2007, en el marco de los convenios suscritos con la Agencia Madrid Emprende que preveían el establecimiento de una serie de líneas de autobús destinadas a mejorar la movilidad en las principales áreas de actividad empresarial de la ciudad.
+
+Esta línea se puso en servicio el 18 de diciembre de 2007 con la denominación ''Puerta de Arganda - Polígono Industrial Las Gallegas'', cambiando la denominación a la actual el 10 de enero de 2009.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#76470C;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="36" style="background-color:BurlyWood" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="18" style="background-color:#76470C;color:white;border-right: solid 4px BurlyWood" |'''Puerta de Arganda > Polígono industrial Vicálvaro'''
+| colspan="18" style="background-color:#76470C;color:white" |'''Polígono industrial Vicálvaro > Puerta de Arganda'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px BurlyWood" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>35
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+| style="border-right: solid 4px BurlyWood" |00<br>20
+|40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>25<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30<br>50
+|10<br>30
+|}
+== Recorrido y paradas ==
+=== Sentido Polígono industrial de Vicálvaro ===
+La línea inicia su recorrido en la calle San Cipriano, junto al área intermodal de [[Estación de Vicálvaro / Puerta de Arganda|Puerta de Arganda]], donde tiene correspondencia con la red de [[Metro de Madrid]], [[Cercanías Madrid]] y varias líneas de autobús urbanas e interurbanas. Desde aquí gira a la izquierda y sube por la Gran Vía del Este hasta la intersección con la calle Rivas.
+
+A continuación, la línea gira a la derecha para circular por la calle Rivas, dando servicio por la misma al polígono industrial de Vicálvaro. Tiene su cabecera en la intersección de la calle Rivas y la avenida del Parque.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Polígono Industrial de Vicálvaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4011}} || Puerta de Arganda || {{Línea/EMT Madrid|SE718}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4012}} || Rivas-Gran Vía del Este ||{{Línea/Interurbanos Madrid|287}}
+| || 
+|-
+| {{Parada CRTM|4014}} || Rivas-Boyer || || || 
+|-
+| {{Parada CRTM|4016}} || Rivas-Forjas || || || 
+|-
+| {{Parada CRTM|5684}}|| Rivas-Avenida del Parque || || || 
+|-
+|{{Parada CRTM|5683}}
+|Polígono Industrial Vicálvaro
+|
+|
+|
+|}
+
+=== Sentido Puerta de Arganda ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Puerta de Arganda'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|5683}}
+|Polígono Industrial Vicálvaro
+|
+|
+|
+|-
+| {{Parada CRTM|4018}}|| Rivas-Avenida del Parque || || ||
+|-
+| {{Parada CRTM|4017}}|| Rivas-Forjas || || ||
+|-
+| {{Parada CRTM|4015}}|| Rivas-Boyer || || ||
+|-
+| {{Parada CRTM|4013}}|| Rivas-Gran Vía del Este ||{{Línea/Interurbanos Madrid|287}}
+| ||
+|-
+|{{Parada CRTM|5839}}
+|Puerta Arganda ''(sólo descenso)''
+| rowspan="2" |{{Línea/EMT Madrid|SE718}}
+| rowspan="2" |{{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Vicálvaro]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4011}} || Puerta de Arganda 
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas trabajo de la EMT Madrid|T23]]

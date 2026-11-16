@@ -1,0 +1,137 @@
+{
+ "query": "Calle de Mauricio Legendre 38, 28046 Madrid, España",
+ "results": [
+  {
+   "place_id": 294389920,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 247960201,
+   "lat": "40.4709252",
+   "lon": "-3.6863740",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "residential",
+   "name": "Calle de Mauricio Legendre",
+   "display_name": "Calle de Mauricio Legendre, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",
+   "address": {
+    "road": "Calle de Mauricio Legendre",
+    "quarter": "Castilla",
+    "suburb": "Chamartín",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28046",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4694353",
+    "40.4724158",
+    "-3.6867898",
+    "-3.6859577"
+   ]
+  },
+  {
+   "place_id": 300670452,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 31723393,
+   "lat": "40.4822199",
+   "lon": "-3.6828249",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "tertiary",
+   "name": "Calle de Mauricio Legendre",
+   "display_name": "Calle de Mauricio Legendre, Begoña, Castilla, Chamartín, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28046, España",
+   "address": {
+    "road": "Calle de Mauricio Legendre",
+    "neighbourhood": "Begoña",
+    "quarter": "Castilla",
+    "suburb": "Chamartín",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28046",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4809679",
+    "40.4834718",
+    "-3.6831262",
+    "-3.6825236"
+   ]
+  },
+  {
+   "place_id": 294525506,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 31723390,
+   "lat": "40.4754844",
+   "lon": "-3.6842348",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "residential",
+   "name": "Calle de Mauricio Legendre",
+   "display_name": "Calle de Mauricio Legendre, Colonia de San Cristóbal, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",
+   "address": {
+    "road": "Calle de Mauricio Legendre",
+    "neighbourhood": "Colonia de San Cristóbal",
+    "quarter": "Castilla",
+    "suburb": "Chamartín",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28046",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4747713",
+    "40.4763595",
+    "-3.6846329",
+    "-3.6840185"
+   ]
+  },
+  {
+   "place_id": 294388195,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 31723697,
+   "lat": "40.4755687",
+   "lon": "-3.6844739",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "tertiary",
+   "name": "Calle de Mauricio Legendre",
+   "display_name": "Calle de Mauricio Legendre, Colonia de San Cristóbal, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",
+   "address": {
+    "road": "Calle de Mauricio Legendre",
+    "neighbourhood": "Colonia de San Cristóbal",
+    "quarter": "Castilla",
+    "suburb": "Chamartín",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28046",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4747713",
+    "40.4763598",
+    "-3.6846329",
+    "-3.6842891"
+   ]
+  }
+ ]
+}

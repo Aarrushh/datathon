@@ -1,0 +1,229 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 153 (EMT Madrid) - 3352.jpg
+|ciudad = [[Madrid]]
+|distritos = [[San Blas-Canillejas]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Rosas (Madrid)|Las Rosas]]
+|fin = [[Estación de Mar de Cristal|Mar de Cristal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,2 km (Ida)<br/>10,4 km (Vuelta)
+|paradas = 33 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 05:55 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 22:50 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6153H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6153H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__153___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L153.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Fuencarral
+|inauguración=23 de octubre de 2004|flota=Solaris Urbino 12 GNC}}
+La línea '''153''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Rosas (Madrid)|Las Rosas]] ([[San Blas-Canillejas]]) con la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]] ([[Hortaleza]]).
+
+== Características ==
+La línea 153 comenzó a prestar servicio el 23 de octubre de 2004.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=150|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=2 de noviembre de 2004|sitioweb=web.archive.org|fechaarchivo=2 de noviembre de 2004|urlarchivo=https://web.archive.org/web/20041102183925/http://www.emtmadrid.es/novelties/novelties.html?id=150|deadurl=}}</ref> Une la glorieta de Mar de Cristal con el barrio de Las Rosas (Paseo de Ginebra), discurriendo además por [[La Piovera]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 19:00 || cada 10-15 minutos
+|-
+| De 19:00 a 23:00 || cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 20-26 minutos
+|-
+|De 09:00 a 21:00
+|cada 20-21 minutos
+|-
+|De 21:00 a 23:00
+|cada 21-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-36 minutos
+|-
+|De 10:00 a 20:00
+|cada 20-21 minutos
+|-
+| De 20:00 a 23:00 || cada 21-30 minutos
+|}
+
+=== Material asignado ===
+MAN NL263F Hispano Habit (7851-7858) (año 2017)
+
+MAN NL263F Castrosua CS40 City II (7951-7964) (año 2018)
+
+MAN NL273F Noge Cittour (años 2019-2022)
+
+Solaris Urbino 12 CNG (año 2022)
+
+== Recorrido y paradas ==
+=== Sentido Mar de Cristal ===
+La línea inicia su recorrido en el Paseo de Ginebra. Una vez pasada la [[estación de Las Rosas]], la línea se mete por la calle Suecia, donde realiza 3 paradas. Luego, se mete por la Avenida de Canillejas a Vicálvaro (donde no realiza una parada), para luego seguir por Albericia, Arcos de Jalón y Pobladura del Valle, en donde se incorpora a la Avenida de Hellín (donde realiza dos paradas). Abandona esta avenida por Albaida, donde se incorpora a la Avenida de los Arcentales (allí realiza dos paradas). Prosigue su recorrido por San Romualdo, Cronos, Plaza de Cronos e Inocenta de Mesa donde gira la izquierda por av. Canillejas a Vicálvaro donde hace 1 parada , luego incorpora a la [[Calle Alcalá]] (allí realiza dos paradas). Luego, gira por Gutiérrez Canales, para continuar por Vizconde de Uzqueta y Conde de las Posadas, siguiendo por la Avenida de los Prunos (efectúa dos paradas), Arroyo del Santo, donde gira a la Avenida del Machupichu (cinco paradas), la cual sigue hasta la calle Emigrantes (dos paradas) y la Glorieta Mar de Cristal, donde establece su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1070}} ||  LAS ROSAS (Pº Ginebra entre calles Niza y Guadalajara) || ||  || 
+|-
+| {{Parada CRTM|1072}} || Ginebra-Suecia || || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]  ||
+|-
+| {{Parada CRTM|4410}} || Suecia-Francfort || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4408}} || Suecia-Romanía || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|51011}}|| Suecia-Avenida de Canillejas || {{Línea/EMT Madrid|140}}|| ||
+|-
+| {{Parada CRTM|1209}} || Avenida de Guadalajara-Albericia || || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]] ||
+|-
+| {{Parada CRTM|1087}} || Arcos de Jalón-Albericia || || ||
+|-
+| {{Parada CRTM|2483}} || Pobladura del Valle-Avenida Canillejas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2351}} || Hellín-Alberique || {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|2349}} || Hellín-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2484}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|3019}} || Arcentales-Avenida de Canillejas || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}}|| ||
+|-
+| {{Parada CRTM|3017}} || Arcentales-San Romualdo || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}}|| ||
+|-
+| {{Parada CRTM|1088}} || San Romualdo-Cronos || ||  || 
+|-
+| {{Parada CRTM|986}} || Cronos-San Romualdo || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|5155}}|| Plaza de Cronos || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|5998}}|| Avenida de Canillejas-Néctar || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|165}}|| || 
+|-
+| {{Parada CRTM|2951}} || Alcalá-Avenida Canillejas || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|SE721}}|| {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|165}} || || 
+|-
+| {{Parada CRTM|2976}} || Gutiérrez Canales || {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|1185}} || Glorieta de la Medusa || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1249}} || Conde de las Posadas || ||  || 
+|-
+| {{Parada CRTM|1258}} || Prunos-Sándalo  || ||  || 
+|-
+| {{Parada CRTM|1259}}|| Prunos-Petunias || ||  || 
+|-
+| {{Parada CRTM|1305}} || Arroyo del Santo || ||  || 
+|-
+| {{Parada CRTM|3587}} || Machupichu-Papa Negro || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3585}} || Machupichu-Florencio Castillo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4914}} || Machupichu-Manuel Rodrigo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3583}} || Machupichu-Silvano || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4912}} || Machupichu-Mota del Cuervo || {{Línea/EMT Madrid|112}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|475}} || Emigrantes-Carretera de Canillas || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|477}} || Emigrantes-Tribaldos || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|5847}} || MAR DE CRISTAL || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Las Rosas ===
+El recorrido es el mismo que en sentido opuesto, pero con algunas salvedades.
+* En vez de ir por Arroyo del Santo, Avenida de los Prunos, Conde de las Posadas y Vizconde de Uzqueta; lo hace por la Avenida de los Andes, Boj, Sándalo y Guadalajara, respectivamente.
+* Circula por la Calle Aquitania.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Las Rosas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5847}} || MAR DE CRISTAL || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4910}} || Arequipa-Emigrantes || {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|478}} || Emigrantes-Tribaldos || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|476}} || Emigrantes-Carretera de Canillas || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|120}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4911}} || Machupichu-Mota del Cuervo || {{Línea/EMT Madrid|112}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>||
+|-
+| {{Parada CRTM|3582}} || Machupichu-Silvano || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4913}} || Machupichu-Manuel Rodrigo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3584}} || Machupichu-Florencio Castillo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3586}} || Machupichu-Papa Negro || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3588}} || Avenida de los Andes-Machupichu || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|1326}}|| Boj || ||  || 
+|-
+| {{Parada CRTM|1328}} || Prunos-Sándalo || ||  || 
+|-
+| {{Parada CRTM|1253}} || Conde de las Posadas || ||  || 
+|-
+| {{Parada CRTM|1291}} || Guadalajara || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|2975}} || Gutiérrez Canales || {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|4427}} || Torre Arias || {{Línea/EMT Madrid|140}} || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|1133}} || Avenida de Canillejas-Néctar || ||  || 
+|-
+| {{Parada CRTM|989}} || Plaza de Cronos || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|987}} || Cronos-San Romualdo || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|1089}} || San Romualdo-Cronos || ||  ||
+|-
+| {{Parada CRTM|3016}} || Arcentales-San Romualdo || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}}|| ||
+|-
+| {{Parada CRTM|3018}} || Arcentales-Avenida de Canillejas || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}}|| ||
+|-
+| {{Parada CRTM|4393}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2348}} || Hellín-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2350}} || Hellín-Alberique || {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|4389}} || Pobladura del Valle-Avenida de Canillejas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|1337}} || Arcos de Jalón-Instituto || || ||
+|-
+| {{Parada CRTM|1208}} || Avenida de Guadalajara-Albericia || || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]] ||
+|-
+| {{Parada CRTM|4210}} || Aquitania-Toscana || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| || 
+|-
+| {{Parada CRTM|4407}} || Suecia-Romanía || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4409}} || Suecia-Francfort || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4411}} || Metro Las Rosas || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E2}} || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small> ||
+|-
+| {{Parada CRTM|1070}} || LAS ROSAS (Pº Ginebra entre calles Niza y Guadalajara) || ||  || 
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Mar de Cristal Autobuses.svg|Mapa de la [[estación de Mar de Cristal]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''153'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|153]]

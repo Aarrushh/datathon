@@ -1,0 +1,213 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 143 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]], [[Moratalaz]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Manuel Becerra|Manuel Becerra]]
+|fin = [[Villa de Vallecas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,1 km (Ida)<br/>9,3 km (Vuelta)
+|paradas = 27 (Ida)<br/>26 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:02 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6143H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6143H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__143___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L143.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=27 de junio de 1988|depósitos=C.O. Entrevías}}
+[[Archivo:EMT 6170 - Flickr - antoniovera1.jpg|thumb|Autobús de la línea en 2007]]
+[[Archivo:143_EMT_Madrid.jpg|thumb|En Buenos Aires, agosto de 2020]]
+La línea '''143''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con el distrito de [[Villa de Vallecas]].
+
+== Características ==
+La línea 143 fue creada el 27 de junio de 1988 junto al resto de líneas entre la 141 y la 145. Estas tenían el fin de mejorar las conexiones en los barrios del sureste de la periferia madrileña, entre ellos y con el centro de la ciudad.<ref>http://www.anden1.org/foro/viewtopic.php?p=36448&sid=c4ab22794bddcb880c59433dc6b97fe7#p36448 {{Wayback|url=http://www.anden1.org/foro/viewtopic.php?p=36448&sid=c4ab22794bddcb880c59433dc6b97fe7#p36448 |date=20160404231229 }} Líneas creadas y desaparecidas en la red de EMT Madrid - Foro Andén 2</ref>
+
+Da cobertura a parte del barrio de [[Villa de Vallecas]] y lo une con los distritos de [[Salamanca (Madrid)|Salamanca]] y [[Retiro (Madrid)|Retiro]]. Además, discurre por el [[Puente de Vallecas]] y por el final de la autopista [[A-3]] hasta llegar a la [[calle Doctor Esquerdo]], realizando además una pequeña parte del mismo por la calle Arroyo Fontarrón perteneciente a [[Moratalaz]].
+
+Su recorrido es coincidente con la [[Línea 1 (Metro de Madrid)|línea 1]] de [[Metro de Madrid|Metro]] entre [[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] y [[Estación de Villa de Vallecas|Villa de Vallecas]], y la [[Línea 6 (Metro de Madrid)|línea 6]] entre [[Estación de Conde de Casal|Conde de Casal]] y [[Estación de Manuel Becerra|Manuel Becerra]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00
+| cada 8-15 minutos
+|-
+| De 07:00 a 20:00 || cada 7-12 minutos
+|-
+|De 20:00 a 23:00
+|cada 11-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 17-28 minutos
+|-
+| De 10:00 a 23:00 || cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 19-32 minutos
+|-
+| De 11:00 a 21:00 || cada 19-22 minutos
+|-
+| De 21:00 a 23:00 || cada 22-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villa de Vallecas ===
+La línea comienza en la plaza de Manuel Becerra, perteneciente al distrito de [[Salamanca (Madrid)|Salamanca]]. Allí comparte cabecera con la [[Línea 156 (EMT Madrid)|156]] y además realiza parada cerca de las cabeceras de las líneas [[Línea 2 (EMT Madrid)|2]], [[Línea 38 (EMT Madrid)|38]], [[Línea 48 (EMT Madrid)|48]], [[Línea 71 (EMT Madrid)|71]], [[Línea 106 (EMT Madrid)|106]] y [[Línea 110 (EMT Madrid)|110]]. Desde ahí, baja por la [[calle Doctor Esquerdo]] hasta la plaza [[Estación de Conde de Casal|Conde de Casal]].
+
+A continuación, gira hacia la Avenida del Mediterráneo y toma la salida 4 para subir por la calle El Bosco. Posteriormente gira a la calle Pío Felipe. La línea continúa por la [[Avenida de la Albufera]] y realiza parada en el Intercambiador de [[Estación de Vallecas / Sierra de Guadalupe|Sierra de Guadalupe]]. Finalmente, continúa bajando por la calle del mismo nombre hasta finalizar su recorrido en la plaza de Juan de Malasaña ([[Villa de Vallecas]]).
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villa de Vallecas'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|147}}|| MANUEL BECERRA || {{Línea/EMT Madrid|156}} ||{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1427}}|| Manuel Becerra || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid E|E5}}|| ||
+|-
+| {{Parada CRTM|148}}|| Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|156}} || || 
+|-
+| {{Parada CRTM|150}}|| Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1256}}|| Hospital Gregorio Marañón || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || || 
+|-
+| {{Parada CRTM|4712}}|| Metro Sainz de Baranda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4714}}
+|Samaria
+|{{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|
+|
+|-
+|{{Parada CRTM|1431}}
+|Nazaret
+|{{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|
+|
+|-
+|{{Parada CRTM|1433}}
+|Metro Conde de Casal
+|{{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2605}} || El Bosco-Maruja García Romero || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2606}} || El Bosco-Pérez de Ayala || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2607}} || Pérez de Ayala-El Bosco || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|3355}} || Pío Felipe-Jadraque || || || 
+|-
+| {{Parada CRTM|2517}} || Pío Felipe-Benjamín Palencia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|2515}} || Buenos Aires || {{Línea/EMT Madrid|54}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] </small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1011}} || Instituto Tirso de Molina || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1013}} || Alto del Arenal || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1015}} || Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1017}} || Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] ||
+|-
+| {{Parada CRTM|1019}} || Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|4680}} || Polideportivo Palomeras || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1023}} || Avenida de la Albufera-Cocherón de la Villa || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|4682}} || Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1027}} || Sierra de Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5163}} || Sierra de Guadalupe-San Jaime || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1030}} ||VILLA VALLECAS (Pza. Juan de Malasaña)
+| || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]] ||
+|}
+
+=== Sentido Manuel Becerra ===
+Su recorrido es igual que el de ida con la excepción de que en lugar de ir por la Avenida de la Democracia y Sierra de Guadalupe, lo hace por Jesús del Pino. Además, no pasa por calle El Bosco, sino que hace una parada en Arroyo de Fontarrón y luego se incorpora a la A-3.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1030}} || VILLA VALLECAS (Pza. Juan de Malasaña) || || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]] ||
+|-
+| {{Parada CRTM|4367}} || Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4683}} || Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|51176}}|| Avenida de la Albufera-Cocherón de la Villa || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|51189}}|| Polideportivo Palomeras || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1020}} || Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1018}} || Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] ||
+|-
+| {{Parada CRTM|1016}} || Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1014}} || Alto del Arenal || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1012}} || Instituto Tirso de Molina || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|2514}} ||Buenos Aires || {{Línea/EMT Madrid|54}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2516}} || Pío Felipe-Buenos Aires || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|3356}} || Pío Felipe-Benjamín Palencia || || || 
+|-
+| {{Parada CRTM|4601}} || Arroyo Fontarrón-Encomienda de Palacios || {{Línea/EMT Madrid|63}} || || 
+|-
+|{{Parada CRTM|2611}}
+|Mediterráneo-Arroyo Fontarrón
+|{{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}}
+|
+|[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|1434}}
+|Metro Conde de Casal
+|{{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|1432}}
+|Nazaret
+|{{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|
+|
+|-
+| {{Parada CRTM|4715}}|| Samaria || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || || 
+|-
+| {{Parada CRTM|4713}}|| Metro Sainz de Baranda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1257}}|| Hospital Gregorio Marañón|| {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || || 
+|-
+| {{Parada CRTM|5822}}|| Doctor Esquerdo-O'Donnell || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|151}}|| Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|156}} 
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|149}}|| Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|1428}}|| Manuel Becerra || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|147}}|| MANUEL BECERRA|| {{Línea/EMT Madrid|156}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|143]]

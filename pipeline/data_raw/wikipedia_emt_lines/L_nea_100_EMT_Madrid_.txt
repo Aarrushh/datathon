@@ -1,0 +1,188 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 100 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Moratalaz]]
+|fin = [[Valderrivas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,0 km (Ida)<br/>8,6 km (Vuelta)
+|paradas = 27 (Ida)<br/>29 (Vuelta)
+|primera_expedición = 06:20 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6100H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6100H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__100___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L100.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías}}
+La línea '''100''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Moratalaz]] con [[Valderrivas]] ([[Vicálvaro]]).
+
+== Características ==
+Desde la Plaza del Encuentro, situada en uno de los núcleos comerciales del distrito de [[Moratalaz]], la línea 100 lo une con el casco histórico de [[Vicálvaro]], la [[Estación de Vicálvaro / Puerta de Arganda|estación de ferrocarril]] y el barrio de [[Valderrivas]].
+
+Al principio de su existencia, la línea circulaba de Mercamadrid a Vicálvaro, posteriormente circuló de Moratalaz a Vicálvaro, posteriormente fue ampliada a la [[Estación de Vicálvaro / Puerta de Arganda|estación de Vicálvaro]], siendo ampliada de nuevo cuando el barrio de Valderrivas empezó a urbanizarse y crecer hasta el mismo.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 15-24 minutos
+|-
+| De 08:00 a 21:00 || cada 15-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-30 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 23:00 || cada 32-35 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 30-35 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valderrivas ===
+La línea inicia su recorrido en la Plaza del Encuentro, desde la cual sale por la calle Hacienda de Pavones. Recorre esta calle hasta la intersección con la calle Fuente Carrantona, a la que se incorpora girando a la izquierda. Circula por ella hasta girar a la derecha por la Avenida del Doctor García Tapia, por la que se dirige hacia Vicálvaro, pasando sobre la autopista de circunvalacion M-40 y entrando al casco histórico por el Camino Viejo de Vicálvaro.
+
+Dentro del casco histórico de Vicálvaro, la línea circula por la calle Casalarreina, la Avenida de Daroca y el Paseo de los Artilleros hasta llegar a la Plaza de la Vicalvarada. En esta plaza sale por la calle Villablanca, ya dentro del barrio de Ambroz. Recorre esta calle entera y al final gira a la derecha para circular por la Gran Vía del Este hasta pasar junto a la [[Estación de Vicálvaro / Puerta de Arganda|estación de ferrocarril]] de [[Vicálvaro]].
+
+A continuación, gira a la derecha para tomar la calle San Cipriano, que abandona enseguida girando a la izquierda para circular por la calle Minerva, por la que circula hasta la intersección con la calle del Molino Viejo, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valderrivas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3504}} || MORATALAZ (Pza. del Encuentro, 10) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|853}} || Plaza del Encuentro || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|837}} || Hacienda de Pavones-Alonso de Tobar || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|838}} || Hacienda de Pavones-Cañada || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|51015}}|| Hacienda de Pavones-Corregidor Conde Maceda || {{Línea/EMT Madrid|71}}|| || 
+|-
+| {{Parada CRTM|1052}} || Hacienda de Pavones 204 || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1054}} || Fuente Carrantona-Hacienda de Pavones || {{Línea/EMT Madrid|140}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1056}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|1058}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|4757}} || García Tapia-Laponia || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|4973}} || García Tapia-M40 || || || 
+|-
+| {{Parada CRTM|1070}} || Plaza Alosno || || || 
+|-
+| {{Parada CRTM|4576}} || Casalarreina-Gallo || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1064}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}}|| || 
+|-
+| {{Parada CRTM|1066}} || Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1067}} || Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|130}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> ||
+|-
+| {{Parada CRTM|1075}} || Artilleros-Campus Universitario ||{{Línea/Interurbanos Madrid|287}}
+| || 
+|-
+| {{Parada CRTM|4548}} || Plaza de la Vicalvarada || {{Línea/EMT Madrid|106}} {{Línea/Interurbanos Madrid|287}}|| || 
+|-
+| {{Parada CRTM|4559}} || Villablanca-Lago Van || {{Línea/EMT Madrid|159}}  || || 
+|-
+| {{Parada CRTM|4561}} || Villablanca-Jardín de la Duquesa || {{Línea/EMT Madrid|159}}  || || 
+|-
+| {{Parada CRTM|4563}} || Villablanca-Sepiolita || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}}  || || 
+|-
+| {{Parada CRTM|3875}} || Villablanca-Gran Vía del Este || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} || || 
+|-
+| {{Parada CRTM|5108}} || Puerta Arganda || {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5110}} || San Cipriano-Minerva || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5112}} || Minerva-Omega || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5114}} || Minerva-Caliza || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS (C/ Minerva-C/ Molino Viejo) || {{Línea/EMT Madrid E|E3}} || || 
+|}
+
+=== Sentido Moratalaz ===
+El recorrido de la línea es igual al de la ida pero en sentido contrario con dos excepciones:
+* Nada más iniciar viaje, la línea circula por las calles Molino Viejo, Marmolina y Campo de la Torre antes de retomar la calle Minerva.
+* Dentro del casco histórico de [[Vicálvaro]] circula por la calle Calahorra en vez de por Casalarreina.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moratalaz'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS (C/ Minerva-C/ Molino Viejo) || {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5118}} || Marmolina || {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5115}} || Minerva-Caliza || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5113}} || Minerva-Omega || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5111}} || San Cipriano-Minerva || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5109}} || Puerta Arganda ||{{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}}
+| {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3876}} || Villablanca-Gran Vía del Este || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}}  || || 
+|-
+| {{Parada CRTM|4564}} || Villablanca-Sepiolita || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} || || 
+|-
+| {{Parada CRTM|4562}} || Villablanca-Polideportivo || {{Línea/EMT Madrid|159}} || || 
+|-
+| {{Parada CRTM|4560}} || Villablanca-Lago Van || {{Línea/EMT Madrid|159}} || || 
+|-
+| {{Parada CRTM|3758}} || Plaza de la Vicalvarada || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} || || |
+|-
+| {{Parada CRTM|1213}} || Artilleros-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/Interurbanos Madrid|287}}|| || |
+|-
+| {{Parada CRTM|4547}} || Artilleros-Campus Universitario ||{{Línea/Interurbanos Madrid|287}}
+| || 
+|-
+| {{Parada CRTM|4565}} || Metro Vicálvaro || || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> ||
+|-
+| {{Parada CRTM|4647}} || Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|4549}} || Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|1835}} || Calahorra-Gallo || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1062}} || Plaza Alosno || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1061}} || Plaza Alosno-Caminio Viejo Vicálvaro || || || 
+|-
+| {{Parada CRTM|4974}} || García Tapia-M40 || || || 
+|-
+| {{Parada CRTM|4758}} || García Tapia-Laponia || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1059}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|1057}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|1055}} || Fuente Carrantona-Hacienda de Pavones || {{Línea/EMT Madrid|140}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1053}} || Hacienda de Pavones 155 || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|842}} || Corregidor Conde Maceda || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|839}} || Hacienda de Pavones-Cañada || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|851}} || Hacienda de Pavones-Alonso de Tobar || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|3504}} || MORATALAZ (Pza. del Encuentro, 10) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|100]]

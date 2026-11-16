@@ -1,0 +1,297 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen =EMT Madrid 5665 - Línea NC2.jpg 
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamberí]], [[Chamartín]], [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Arganzuela]], [[Centro (Madrid)|Centro]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]<ref group="nota" name="iniciofin">Puesto que la línea es circular, no tiene inicio ni final propiamente dichos. No obstante, las paradas de Cuatro Caminos y Atocha son utilizadas como cabeceras de regulación.</ref>
+|fin = [[Estación de Atocha|Atocha]]<ref group="nota" name="iniciofin"/>
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 18,09 km
+|paradas = 34
+|primera_expedición = 23:25 (Ida) 00:00 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>23:15 (Ida) 23:50 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 04:40 (Ida) 05:15 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:00 (Ida) 05:40 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>06:20 (Ida) 06:30 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6530H1.pdf Horario CRTM]<br>[https://www.crtm.es/6_N_530___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LNC2.kmz KMZ Rutas CRTM]
+|otro1 = Notas
+|otro_contenido1 = <references group="nota"/>
+|nº_autobuses=2 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>5 (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)|circula=Todos los días|estado=En servicio|inauguración=29 de noviembre de 2023|depósitos=C.O. Fuencarral}}
+La línea '''NC2''' (a efectos internos, línea ''530'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] es una línea nocturna circular que une diversos puntos de Madrid en el sentido contrario al de las agujas del reloj. El sentido contrario lo proporciona la [[Línea NC1 (EMT Madrid)|línea NC1]].
+
+== Historia ==
+La primitiva línea NC2 se puso en servicio en 2002, con un recorrido circular relativamente corto que no salía del centro de la ciudad. Recorría la [[Gran Vía]], [[Calle de la Princesa (Madrid)|calle Princesa]], [[Los Bulevares de Madrid|Los Bulevares]] y el [[Paseo de Recoletos]]. Tenía sus cabeceras de regulación en [[Plaza de Cibeles|Cibeles]] y [[Estación de Argüelles|Argüelles]]. Sólo prestaba servicio noches de viernes, sábados y vísperas de festivos, y su frecuencia oscilaba entre los 16 y 17 minutos durante toda la noche.
+
+Fue suprimida en octubre de 2013.<ref>{{cita noticia|apellidos1=Fernández Carrasco|nombre1=Adrián|título=Nueva red de autobuses nocturnos ('Búhos') a partir de octubre|url=https://ecomovilidad.net/madrid/asi-sera-la-red-de-autobuses-nocturnos-buhos-a-partir-de-octubre/|fechaacceso=4 de abril de 2020|obra=ecomovilidad.net|fecha=25 de septiembre de 2013}}</ref>
+
+== Características ==
+Esta línea comenzó a prestar servicio el 29 de noviembre de 2023, mallando la red de [[Líneas nocturnas de la EMT Madrid|líneas nocturnas]] y uniendo entre sí la mayoría de los principales intercambiadores de la ciudad.
+
+Su recorrido es idéntico al de la C2, excepto en el tramo comprendido entre Mariano de Cavia y Manuel Becerra. En vez de ir por Menéndez Pelayo, Doce de Octubre, Narváez y Jorge Juan, circula por la Avenida del Mediterráneo, Conde de Casal y Doctor Esquerdo.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cuatro Caminos > Atocha'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Atocha > Cuatro Caminos'''
+|- align="center"
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+| style="border-right: solid 4px  #ffd511" |'''06'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|25
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|
+| style="border-right: solid 4px  #ffd511" |
+|
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cuatro Caminos > Atocha'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Atocha > Cuatro Caminos'''
+|- align="center"
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+| style="border-right: solid 4px  #ffd511" |'''06'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|15<br>40
+|05<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40
+|00<br><span style="color:red">'''20'''</span><br><span style="color:red">'''50'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''20'''</span>
+|50
+|15<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>40
+|<span style="color:red">'''00'''</span><br><span style="color:red">'''30'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+== Recorrido y paradas ==
+'''NOTA 1:''' En las paradas marcadas en gris, puede ser necesario cambiarse al autobús de delante.
+
+'''NOTA 2:''' Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.
+{| class="wikitable center"
+|+ style="background:#000000;color:#ffd511" | '''Línea NC2: Cuatro Caminos > Pza. España > Atocha > Manuel Becerra > Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- bgcolor="#CCCCCC"
+| {{Parada CRTM|1940}}|| CUATRO CAMINOS (C/ Raimundo Fdez. Villaverde, 1) || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>||{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N23}}
+|-
+| {{Parada CRTM|1416}}|| Ibáñez Ibero || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>||
+|-
+| {{Parada CRTM|5141}}|| Vicente Aleixandre ||
+| {{FFCC|MM 6|M}} <small>[[Estación de Vicente Aleixandre|Vicente Aleixandre]]</small>||
+|-
+| {{Parada CRTM|2705}}||  Hospital Clínico ||
+|{{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small>||
+|- 
+| {{Parada CRTM|3687}}||  Moncloa || {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>||{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N28}} {{Línea/EMT Madrid N|N31}} [[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|link=]]
+|-
+| {{Parada CRTM|737}}|| Altamirano || {{Línea/EMT Madrid N|N21}}|| ||
+|-
+|{{Parada CRTM|735}}
+|Argüelles
+|{{Línea/EMT Madrid N|N21}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|
+|-
+| {{Parada CRTM|173}}|| Ventura Rodríguez || {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+| {{Parada CRTM|741}}|| Plaza de España (C/ Princesa, 1) || {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>||
+|-
+| {{Parada CRTM|599}}|| Jardines de Sabatini || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}|| ||
+|- 
+| {{Parada CRTM|4070}}|| Glorieta de San Vicente ||{{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+|[[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|link=]]
+|-
+| {{Parada CRTM|2367}}|| Parque de Atenas || || ||
+|-
+| {{Parada CRTM|2364}}|| Ronda de Segovia-Paseo Imperial || || ||
+|-
+| {{Parada CRTM|2360}}|| Puerta de Toledo || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>||{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|2358}}|| El Rastro || || ||
+|-
+| {{Parada CRTM|5104}}|| Embajadores || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>||
+|-
+| {{Parada CRTM|85}}|| Teatro Circo Price || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}}|| ||
+|-
+| {{Parada CRTM|4985}}|| Reina Sofía || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}}|| ||{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N14}} [[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|link=]]
+|- bgcolor="#CCCCCC"
+|{{Parada CRTM|5710}}
+|Estación de Atocha
+|
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N25}} [[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|link=]]
+|- bgcolor=Salmon
+|{{Parada CRTM|2046}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid N|N9}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|1402}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid N|N9}}
+|
+|
+|-
+|{{Parada CRTM|2048}}
+|Reina Cristina
+|{{Línea/EMT Madrid N|N9}}
+|
+|
+|- bgcolor=Salmon
+|{{Parada CRTM|2130}}
+|Mariano de Cavia
+|{{Línea/EMT Madrid N|N9}}
+|
+|
+|- bgcolor=Salmon
+|{{Parada CRTM|2126}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid N|N9}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|{{FFCC|Andando|20}}{{Línea/Interurbanos Madrid N|N301}} {{Línea/Interurbanos Madrid N|N302}} {{Línea/Interurbanos Madrid N|N303}}
+|- bgcolor=Orange
+|{{Parada CRTM|2050}}
+|Mariano de Cavia
+|
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|4717}}
+|Conde de Casal-Doctor Esquerdo
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|
+|-
+|{{Parada CRTM|1432}}
+|Nazaret
+|
+|
+|
+|-
+|{{Parada CRTM|4713}}
+|Metro Sainz de Baranda
+|{{Línea/EMT Madrid N|N8}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>
+|
+|-
+|{{Parada CRTM|5822}}
+|Doctor Esquerdo-O'Donnell
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N27}}
+|-
+|{{Parada CRTM|1428}}
+|Manuel Becerra
+|
+|{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}
+|-
+|{{Parada CRTM|784}}
+|Francisco Silvela-Juan Bravo
+|
+|{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N3}}
+|-
+|{{Parada CRTM|788}}
+|Intercambiador de Avenida de América
+|
+|{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|261}} {{Línea/Interurbanos Madrid N|282}} {{Línea/Interurbanos Madrid N|N202}}
+|-
+|{{Parada CRTM|2701}}
+|Francisco Silvela-Príncipe de Vergara
+|
+|
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N2}}
+|-
+|{{Parada CRTM|4999}}
+|Joaquín Costa-Velázquez
+|
+|
+|
+|-
+|{{Parada CRTM|419}}
+|República Argentina
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N1}}
+|-
+|{{Parada CRTM|2697}}
+|Nuevos Ministerios
+|
+|{{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2}} {{FFCC|CM 3}} {{FFCC|CM 4}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}}
+|-
+|{{Parada CRTM|2694}}
+|Fernández Villaverde-Aviador Zorita
+|
+|
+|
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''NC2'''.
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la [[estación de Guzmán el Bueno]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''NC2'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|NC2]]

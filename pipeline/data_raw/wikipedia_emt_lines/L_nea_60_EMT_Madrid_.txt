@@ -1,0 +1,220 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT potencia el servicio de otras nueve líneas 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de la Cebada]]
+|fin = [[Orcasitas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,3 km (Ida)<br/>8,5 km (Vuelta)
+|paradas = 28 (Ida)<br/>29 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6060H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6060H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__60___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L60.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=14 de febrero de 1971|depósitos=C.O. Carabanchel}}
+La línea '''60''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de la Cebada]] con la estación de [[Orcasitas]].
+
+== Características ==
+Esta línea radial comunica [[Orcasitas]] con el centro de [[Madrid]] al igual que lo hace la línea [[Línea 6 (EMT Madrid)|6]]. La diferencia entre ambas está en que la línea 6 une [[Orcasitas]] con los intercambiadores de [[Estación de Legazpi|Legazpi]] y [[Estación de Atocha|Atocha]] y da servicio al corazón del barrio de [[Almendrales]] ([[Usera]]), mientras que la línea 60 une [[Orcasitas]] con el intercambiador de [[Estación de Plaza Elíptica|Plaza Elíptica]], atiende la zona industrial de [[Orcasitas]] y el Paseo de Santa María de la Cabeza dentro del distrito de [[Usera]].
+
+Esta línea fue creada el 14 de febrero de 1971, después de que la periférica P-14 fuese municipalizada, con el trayecto ''Embajadores-Orcasitas.''<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=29 de septiembre de 2019}}</ref>
+
+Debido al mercado de [[El Rastro de Madrid|El Rastro]] los domingos y festivos entre las 9h y las 16 horas la línea tenía su cabecera en Puerta de Toledo junto la [[Estación de Puerta de Toledo|estación de metro]]. Esta restricción fue levantada en marzo de 2020 y desde entonces la línea presta servicio en su totalidad del recorrido todos los días.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 6-11 minutos
+|-
+| De 07:00 a 19:00 || cada 5-9 minutos
+|-
+|De 19:00 a 23:00
+|cada 8-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 13-22 minutos
+|-
+|De 09:00 a 23:00
+|cada 10-15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 11-22 minutos
+|-
+| De 10:00 a 20:00 || cada 11-13 minutos
+|-
+| De 20:00 a 23:00 || cada 12-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Orcasitas ===
+La línea inicia su recorrido en la Plaza de la Cebada. Desde aquí gira a la derecha para tomar la calle de Toledo bajando hasta la [[Puerta de Toledo (Madrid)|Puerta de Toledo]], donde sale por la Ronda de Toledo, que recorre entera hasta la Glorieta de Embajadores.
+
+En esta glorieta se dirige hacia el sureste por la calle Embajadores, por la que baja hasta la Glorieta de Santa María de la Cabeza, donde gira a la derecha para incorporarse al Paseo de Santa María de la Cabeza, que recorre hasta el final, en la Plaza Elíptica cruzando sobre el [[río Manzanares]].
+
+Al llegar a la Plaza Elíptica, toma la salida hacia la calle Marcelo Usera, adentrándose en el distrito de [[Usera]]. Poco después de entrar por Marcelo Usera, gira a la derecha por la avenida de Rafaela Ybarra. A continuación la línea circula por esta avenida en dirección sur hasta entrar en el barrio de [[Orcasitas]], dentro del cual da servicio a la calle Leiza girando a la derecha, gira a la izquierda para incorporarse a la calle Guetaria, de nuevo a la izquierda por la calle Ordicia y al final de esta sigue de frente por la calle Simca, donde tiene su cabecera, cerca de la [[Estación de Orcasitas|estación de cercanías homónima]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Orcasitas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|2588}}
+|PLAZA DE LA CEBADA
+|
+|{{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small>
+|
+|-
+|{{Parada CRTM|547}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+|{{Parada CRTM|2589}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+| {{Parada CRTM|2358}} || El Rastro ||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}||  || 
+|-
+| {{Parada CRTM|2356}} || Embajadores-Ronda de Toledo ||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" |{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]] || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2591}} || Embajadores ||{{Línea/EMT Madrid|148}}
+|-
+| {{Parada CRTM|2818}} || Embajadores-Santa María de la Cabeza ||{{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|5623}} || Santa María de la Cabeza-Puente de Praga ||{{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|2536}} || Santa María de la Cabeza-Parque Bomberos ||{{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|2538}} || Puente de los Capuchinos ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid E|E1}} || || 
+|-
+| {{Parada CRTM|2540}} || Santa María de la Cabeza-Zújar ||{{Línea/EMT Madrid|55}} || ||
+|-
+| {{Parada CRTM|3135}} || Plaza Elíptica ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5050}} || Plaza Elíptica-Marcelo Usera ||{{Línea/EMT Madrid|81}} || ||
+|-
+| {{Parada CRTM|2429}} || Marcelo Usera-Rafaela Ybarra ||{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1947}} || Junta Municipal Usera || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1949}} || Rafaela Ybarra-Marina Vega || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1951}} || Rafaela Ybarra-Pradolongo ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1953}} || Polideportivo Orcasitas ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1955}} || Avenida de los Poblados-Rafaela Ybarra ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1957}} || Rafaela Ybarra-Cestona ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3075}} || Leiza-Rafaela Ybarra ||  || || 
+|-
+| {{Parada CRTM|3152}} || Guetaria-Leiza ||  || || 
+|-
+| {{Parada CRTM|3154}}|| Guetaria-Alzola ||  || || 
+|-
+| {{Parada CRTM|3171}} || Guetaria-Ordicia ||  || || 
+|-
+| {{Parada CRTM|3189}} || Rafaela Ybarra-Centro Comercial ||  || || 
+|-
+| {{Parada CRTM|5008}} || Simca-Talbot ||  || || 
+|-
+| {{Parada CRTM|5010}} || Simca-Horizon ||  || || 
+|-
+| {{Parada CRTM|5012}} || ORCASITAS (C/ Simca, 18) || || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small>||
+|}
+
+=== Sentido Plaza de la Cebada ===
+La línea inicia su recorrido en la calle de Simca, que recorre hasta el final girando a la derecha por la avenida de Rafaela Ybarra, que abandona poco después girando a la izquierda por la calle Alzola y al final de esta a la derecha por la calle Guetaria, que recorre hasta el final girando a la derecha por la avenida de los Poblados.
+
+En la siguiente intersección gira a la izquierda por la avenida de Rafaela Ybarra saliendo ya del barrio de [[Orcasitas]] para adentrarse en Pradolongo ([[Usera]]). A partir de aquí el recorrido de vuelta es igual al de ida hasta llegar a la Puerta de Toledo, donde sale por la Gran Vía de San Francisco hasta pasar junto a la [[Basílica de San Francisco el Grande|iglesia de San Francisco El Grande]], donde gira a la derecha subiendo por la [[carrera de San Francisco]] hasta llegar a la [[plaza de la Cebada]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Cebada'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5012}} || ORCASITAS (C/ Simca, 18) || || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small>||
+|-
+| {{Parada CRTM|5011}} || Simca-Horizon ||  || || 
+|-
+| {{Parada CRTM|5009}} || Simca-Dodge ||  || || 
+|-
+| {{Parada CRTM|3736}} || Rafaela Ybarra-Centro Comercial ||{{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|5007}} || Rafaela Ybarra-Alzola ||  || || 
+|-
+| {{Parada CRTM|1960}} || Guetaria-Alzola ||  || || 
+|-
+| {{Parada CRTM|1961}} || Guetaria-Leiza ||{{Línea/EMT Madrid|6}} || || 
+|-
+| {{Parada CRTM|1962}} || Guetaria-Tolosa ||{{Línea/EMT Madrid|6}} || || 
+|-
+| {{Parada CRTM|1963}} || Avenida de los Poblados-Rafaela Ybarra ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|4814}} || Avenida de los Poblados-Rafaela Ybarra ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|4815}} || Polideportivo Orcasitas ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|5288}}|| Rafaela Ybarra-Parque de la Paloma ||{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1950}} || Rafaela Ybarra-Marina Vega || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1948}} || Junta Municipal Usera || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2428}} || Marcelo Usera-Rafaela Ybarra ||{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2596}} || Plaza Elíptica||  || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2541}} || Santa María de la Cabeza-Zújar ||{{Línea/EMT Madrid|55}} || ||
+|-
+| {{Parada CRTM|2539}} || Puente de los Capuchinos ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid E|E1}} || || 
+|-
+| {{Parada CRTM|2537}} || Santa María de la Cabeza-Parque Bomberos ||{{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|2535}} || Santa María de la Cabeza-Puente Praga ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid E|E1}} || ||
+|-
+| {{Parada CRTM|5335}} || Santa María de la Cabeza-Cáceres ||{{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|2819}} || Embajadores-Santa María de la Cabeza ||{{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|2592}} || Embajadores ||{{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} || rowspan=2 | {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]] || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2355}} || Embajadores (Ronda de Toledo, 11) ||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}
+|-
+| {{Parada CRTM|2357}} ||El Rastro||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|1884}} || Puerta de Toledo || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}
+|  {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>||
+|-
+| {{Parada CRTM|1882}} || La Paloma ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|2590}} || San Francisco El Grande ||  || || 
+|-
+|{{Parada CRTM|2588}}
+|PLAZA CEBADA
+|
+|{{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small>
+|
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''60'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|60]]

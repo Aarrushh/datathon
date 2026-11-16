@@ -1,0 +1,220 @@
+{{Ficha de transporte público/Bus
+|imagen = 4 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Ciudad Lineal]], [[San Blas-Canillejas]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Ciudad Lineal]]
+|fin = [[Estación de Puerta de Arganda|Puerta de Arganda]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,3 km (Ida)<br/>8,5 km (Vuelta)
+|paradas = 26 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 05:45 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6004H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6004H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__4___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L4.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=19 de agosto de 1973|depósitos=C.O. Fuencarral}}
+La línea '''4''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la plaza de [[Estación de Ciudad Lineal|Ciudad Lineal]] con el área intermodal de [[Estación de Puerta de Arganda|Puerta de Arganda]].
+
+== Historia ==
+=== Primer itinerario por el centro ===
+En 1948 se inauguraba la primitiva línea 4 de la [[Empresa Municipal de Transportes de Madrid|EMT]]. Su itinerario trasladaba a los usuarios desde la Glorieta de la Iglesia (Sorolla) por Eloy Gonzalo, Quevedo, Fuencarral, Montera, Sol y Carretas hasta su cabecera en la Plaza de Benavente, regresando por el mismo itinerario que la línea 3 hasta Hortaleza y siguiendo por Mejía Lequerica, Barceló, Fuencarral, Quevedo, Eloy Gonzalo y Glorieta de la Iglesia.
+
+Con una primera prolongación en 1951 hasta San Francisco y una segunda en 1953 hasta la calle General Sanjurjo, su denominación pasaría a ser ''General Sanjurjo – San Francisco''.
+
+Ese mismo año, 1953, se pondría en servicio una línea complementaria con el disco 104 para unir la calle de General Sanjurjo con la plaza de la Provincia, servicio que sería suprimido 4 años más tarde, en noviembre de 1957.
+
+En septiembre de 1958 prolonga su recorrido por el extremo norte hasta Cuatro Caminos. El final del recorrido quedaba emplazado en la calle Maudes, entre Bravo Murillo y Joaquín García Morato, pasando a denominarse ''San Francisco – Cuatro Caminos''.
+
+Su última prolongación vino en marzo de 1967, por el extremo sur hasta Palacio y la Puerta de Toledo. El 6 de agosto de 1972 la línea fue refundida con la línea 3 por la similitud de su recorrido, quedando suprimida.<ref>{{Cita web|url=https://blog.emtmadrid.es/2024/04/04/nuestras-dos-lineas-4/|título=Nuestras dos líneas 4 {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2024-04-04|idioma=es}}</ref>
+
+=== Actual itinerario por San Blas ===
+La actual línea 4 apareció el 19 de agosto de 1973,<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2008/12/los-tranvas-de-pueblo-nuevo-2-parte.html|título=Los Tranvías de Pueblo Nuevo (2ª parte)|fechaacceso=6 de agosto de 2020}}</ref> cuando ya no quedaban tranvías en la [[Ciudad Lineal]] ni en [[San Blas-Canillejas|San Blas]], con el recorrido ''Cruz de los Caídos - Vicálvaro''. Esta línea tenía el mismo recorrido que en la actualidad pero se quedaba en el casco histórico de [[Vicálvaro]] sin llegar a la estación de ferrocarril.
+
+Años más tarde, la línea amplió su recorrido hasta la estación de ferrocarril de Vicálvaro, por lo que pasó a ser ''Cruz de los Caídos - Estación de Vicálvaro''. Esta denominación de las cabeceras cambió en 1999, cuando las líneas con cabecera en Cruz de los Caídos adoptaron el nombre con el que se había rebautizado el enclave, Plaza de Ciudad Lineal. En cuanto a la estación de Vicálvaro, al llegar a ella la red de [[Metro de Madrid]], los autobuses pasaron a indicar Puerta de Arganda, en nombre con que se había bautizado a la nueva estación de metro. El día 26 de enero de 2004 la línea pasó de ser ''4 Plaza Ciudad Lineal - Estación de Vicalvaro'' a ''4 Plaza Ciudad Lineal - Puerta de Arganda'', sin ningún cambio de recorrido.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=90|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=8 de febrero de 2004|sitioweb=web.archive.org|urlarchivo=https://web.archive.org/web/20040208141235/http://www.emtmadrid.es/novelties/novelties.html?id=90|fechaarchivo=8 de febrero de 2004|deadurl=}}</ref>
+
+El 13 de diciembre de 2008 modificó su recorrido por el barrio de San Blas. En sentido Puerta de Arganda, los autobuses de la línea 4 continuaban por Arcos del Jalón a Pobladura del Valle y avenida de Canillejas a Vicálvaro, a su ruta habitual y en sentido Ciudad Lineal continuaban por avenida de Canillejas a Vicálvaro a Pobladura del Valle y Arcos del Jalón, a su ruta habitual.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=1087|título=EMT - The Municipal Transport Company, S.A. - Service info & latest news|fechaacceso=7 de agosto de 2020|fecha=17 de diciembre de 2008|sitioweb=web.archive.org|urlarchivo=https://web.archive.org/web/20081217105643/http://www.emtmadrid.es/novelties/novelties.html?id=1087|fechaarchivo=17 de diciembre de 2008|deadurl=}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Características ==
+Esta línea es una de las líneas periféricas más importante, ya que conecta dos intercambiadores multimodales del este de [[Madrid]], Ciudad Lineal y Puerta de Arganda. Ambos quedan unidos gracias a esta línea con el casco histórico de Vicálvaro, la Facultad de Ciencias Jurídicas y Sociales de la [[Universidad Rey Juan Carlos]], el barrio de Arcos ([[San Blas-Canillejas]]) y gran parte de la [[calle de los Hermanos García Noblejas]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-17 minutos
+|-
+| De 08:00 a 20:00 || cada 8-12 minutos
+|-
+| De 20:00 a 23:00 || cada 10-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 18-30 minutos
+|-
+| De 10:00 a 21:00 || cada 17-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 18-24 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 21-30 minutos
+|-
+| De 09:00 a 21:00 || cada 17-21 minutos
+|-
+|De 21:00 a 23:00
+|cada 17-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Puerta de Arganda ===
+La línea inicia su recorrido en la Plaza de Ciudad Lineal, en el conjunto de dársenas situadas entre la acera de los pares de la [[calle de Arturo Soria]] y la acera de los impares de la [[calle de Alcalá]]. Aquí tienen también su cabecera las líneas [[Línea 77 (EMT Madrid)|77]], [[Línea 104 (EMT Madrid)|104]], [[Línea 109 (EMT Madrid)|109]] y [[Línea 113 (EMT Madrid)|113]], existe correspondencia con la [[estación de Ciudad Lineal]] del [[Metro de Madrid]] y cerca paran las líneas [[Línea 38 (EMT Madrid)|38]], [[Línea 48 (EMT Madrid)|48]], [[Línea 70 (EMT Madrid)|70]] y [[Línea 105 (EMT Madrid)|105]]. Tienen además su cabecera en esta área las líneas interurbanas [[Línea 286 (Interurbanos Madrid)|286]], [[Línea 288 (Interurbanos Madrid)|288]] y [[Línea 289 (Interurbanos Madrid)|289]].
+
+Nada más salir, la línea toma la [[calle de los Hermanos García Noblejas]], por la que circula hasta girar a la izquierda para incorporarse a la calle Pobladura del Valle y,  en seguida, a la derecha por Arcos de Jalón, que recorre entera desembocando de nuevo en la calle Pobladura del Valle, al final de la cual gira a la derecha para incorporarse a la avenida de Canillejas a Vicálvaro, por la cual llega a [[Vicálvaro]], tras pasar dos puentes sobre las autopistas [[M-40]] y [[R-3 (autopista)|R-3]].
+
+Entrando en [[Vicálvaro]], la línea llega a la plaza de la Vicalvarada, donde sigue de frente por el paseo de los Artilleros, que abandona en la siguiente intersección girando a la derecha para circular por la calle de Calahorra, por la cual llega a la avenida de Daroca, bordeando el campus de Vicálvaro de la [[Universidad Rey Juan Carlos]]. Al final de la avenida de Daroca, continúa de frente su recorrido por la calle de San Cipriano.
+
+A continuación, la línea recorre entera la calle de San Cipriano, llegando a la [[Estación de Vicálvaro / Puerta de Arganda|estación de Puerta de Arganda]], donde tiene su cabecera en el área intermodal en común con las líneas [[Línea 71 (EMT Madrid)|71]], [[Línea SE718 (EMT Madrid)|SE718]] y [[Línea T23 (EMT Madrid)|T23]] y cerca del paso de las líneas [[Línea 100 (EMT Madrid)|100]], [[Línea E3 (EMT Madrid)|E3]], [[Línea E5 (EMT Madrid)|E5]], [[Línea N7 (EMT Madrid)|N7]], [[Línea 287 (Interurbanos Madrid)|287]] y N203, teniendo aquí correspondencia con las redes del [[Metro de Madrid]] y [[Cercanías Madrid]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puerta de Arganda'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1199}} ||CIUDAD LINEAL (dársenas plaza)
+| {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|240}} || Vital Aza-Albasanz || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|242}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|244}} || Metro García Noblejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|246}} || Castillo de Arévalo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|4708}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|109}} || ||
+|-
+| {{Parada CRTM|250}} || Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|1200}} || Pobladura del Valle-Arcos de Jalón || || || 
+|-
+| {{Parada CRTM|1202}} || Arcos de Jalón-San Román del Valle || || || 
+|-
+| {{Parada CRTM|1204}} || Arcos de Jalón-Amposta || || ||
+|-
+| {{Parada CRTM|1206}} || Arcos de Jalón-Albericia || || || 
+|-
+| {{Parada CRTM|5650}}|| Arcos de Jalón-Avenida de Canillejas || || || 
+|-
+| {{Parada CRTM|4195}} || Avenida de Canillejas-Rusia || || || 
+|-
+| {{Parada CRTM|4197}} || Avenida de Canillejas-Aquitania || || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]] ||
+|-
+| {{Parada CRTM|1210}} || Avenida de Canillejas-Toscana || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || || 
+|-
+| {{Parada CRTM|4612}} || Avenida de Canillejas-M40 || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| || 
+|-
+| {{Parada CRTM|3758}} || Plaza de la Vicalvarada || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|1213}} || Artilleros-Calahorra || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} {{Línea/Interurbanos Madrid|287}} || || 
+|-
+| {{Parada CRTM|1076}} || Calahorra|| {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1066}} || Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1067}} || Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|4546}} || Metro Vicálvaro || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> ||
+|-
+| {{Parada CRTM|4552}} || San Cipriano || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small> ||
+|-
+| {{Parada CRTM|4555}} || San Cipriano-Forges || {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|5321}} || San Cipriano-Minerva || {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|1073}} || PUERTA ARGANDA (Área Intermodal) || || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Vicálvaro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Ciudad Lineal ===
+El  recorrido de vuelta es igual al de ida pero en sentido contrario con una salvedad dentro de [[Vicálvaro]], la línea circula por la calle Casalarreina en vez del Paseo de los Artilleros y la calle de Calahorra.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1073}}  || PUERTA ARGANDA (Área Intermodal) || || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro / Puerta de Arganda|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5322}} || San Cipriano-Minerva || {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|4556}} || San Cipriano-Forges|| {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|1069}} || San Cipriano || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small>||
+|-
+| {{Parada CRTM|1074}} || Metro Vicálvaro || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small>||
+|-
+| {{Parada CRTM|4647}} || Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|4549}} || Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|1065}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}}|| || 
+|-
+| {{Parada CRTM|1214}} || Casalarreina-Daroca || || ||
+|-
+| {{Parada CRTM|1215}} || Plaza de la Vicalvarada  || || ||
+|-
+| {{Parada CRTM|4613}} || Avenida de Canillejas-M40 || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|1211}} || Avenida de Canillejas-Toscana || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4611}} || Avenida de Canillejas-Suecia|| {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]] ||
+|-
+| {{Parada CRTM|4196}} || Avenida de Canillejas-Rusia || || ||
+|-
+| {{Parada CRTM|4192}} || Arcos de Jalón-Avenida de Canillejas || || ||
+|-
+| {{Parada CRTM|1207}} || Arcos de Jalón-Albericia || || ||
+|-
+| {{Parada CRTM|1205}} || Arcos de Jalón-Amposta || || ||
+|-
+| {{Parada CRTM|1203}} || Arcos de Jalón-San Román del Valle || || ||
+|-
+| {{Parada CRTM|1201}} || Pobladura del Valle-Arcos de Jalón|| || ||
+|-
+| {{Parada CRTM|252}} || Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|248}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|247}} || Castillo de Arévalo|| {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|245}} || Metro García Noblejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small>||
+|-
+| {{Parada CRTM|243}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|241}} || Vital Aza-Albasanz|| {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|239}} || Ciudad Lineal || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|1199}} || CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ciudad Lineal Autobuses.svg|Intercambiador de autobuses de '''Ciudad Lineal''', una de las cabeceras de la línea '''4'''.
+Archivo:Barrio de Pueblo Nuevo Autobuses.svg|Red de autobuses dentro del barrio de [[Pueblo Nuevo (Ciudad Lineal)|Pueblo Nuevo]]. Atravesando el barrio por la calle Hermanos García Noblejas, al este, (en color rojo) aparece la línea '''4'''.
+Archivo:Bus línea 4 EMT Madrid.jpg|Un bus en Ciudad Lineal.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|4]]

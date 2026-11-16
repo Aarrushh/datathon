@@ -1,0 +1,193 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 210 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]] y [[Ciudad Lineal (Madrid)|Ciudad Lineal]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Diego de León|Diego de León]]
+|fin = [[La Elipa]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,9 km (Ida)<br/>4,7 km (Vuelta)
+|paradas = 20 (Ida)<br/>21 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6210H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6210H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__210___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L210.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''210''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Diego de León|Diego de León]] con [[La Elipa]].
+
+== Características ==
+La línea 210 empezó como una variante de la [[línea 110 (EMT Madrid)|línea 110]] que reforzaba el servicio de la misma entre la [[Plaza de Manuel Becerra]] y el barrio de [[La Elipa (Madrid)|La Elipa]] sin entrar en la necrópolis.<ref>{{Cita web|url=https://ia601401.us.archive.org/34/items/esquema210emtmadrid/LINEA210A.PDF|título=Esquema línea 210|fecha=Julio de 2009}}</ref> Tiene unos horarios de servicio más amplios que los de la línea 110 y unas frecuencias más altas de paso.
+
+El 27 de noviembre de 2018 se amplió la línea desde Manuel Becerra hasta el [[Hospital de La Princesa|Hospital de la Princesa]], en el entorno de la estación de [[Estación de Diego de León|Diego de León]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-15 minutos
+|-
+| De 08:00 a 20:00 || cada 8-11 minutos
+|-
+|De 20:00 a 23:00
+|cada 10-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-27 minutos
+|-
+| De 10:00 a 20:00 || cada 15-17 minutos
+|-
+|De 20:00 a 23:00
+|cada 16-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-27 minutos
+|-
+| De 10:00 a 20:00 || cada 15-18 minutos
+|-
+|De 20:00 a 23:00
+|cada 17-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido La Elipa ===
+La línea inicia su recorrido en la calle Conde de Peñalver, desde la cual se dirige a la calle de Juan Bravo para luego tomar Francisco Silvela. Sale de la misma por la [[calle de Alcalá]], circulando por la misma pasar el Puente de las Ventas sobre la [[M-30]], girando entonces a la derecha para incorporarse a la avenida de Daroca.
+
+Circula brevemente por esta avenida y gira a la derecha por la calle de Ricardo Ortiz, que recorre hasta desembocar en la avenida del Marqués de Corbera, a la que se incorpora girando a la izquierda.
+
+Llegando al final de la avenida, la línea gira a la derecha para circular por la calle Santa Felicidad, que recorre entera siguiendo de frente al final por su continuación natural, la calle José Luis de Arrese, que recorre hasta girar a la izquierda por la calle Santa Irene, al final de la cual tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''La Elipa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|5452}}
+|DIEGO DE LEÓN (C/ Conde de Peñalver frente al N.º 88)
+|
+|{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1247}}
+|Juan Bravo-Francisco Silvela
+|{{Línea/EMT Madrid|56}}
+|
+|
+|-
+|{{Parada CRTM|811}}
+|Francisco Silvela-Juan Bravo
+|{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+|{{Parada CRTM|3829}}|| Manuel Becerra ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C1}}||{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque de Bomberos|| {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|756}} || Ventas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> ||
+|-
+| {{Parada CRTM|1078}} || Avenida de Daroca-Ricardo Ortiz || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>||
+|-
+| {{Parada CRTM|3063}} || Ricardo Ortiz-San Marcelo || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3065}} || Ricardo Ortiz-San Emilio || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3067}} || Ricardo Ortiz-San Secundino || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|958}} || Marqués de Corbera-Ricardo Ortiz || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|960}} || Marqués de Corbera-Montejurra || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|962}} || Marqués de Corbera-Gerardo Cordón || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>||
+|-
+| {{Parada CRTM|3069}} || Santa Felicidad-Iglesia || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3071}} || Santa Felicidad || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3073}} || Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|4473}} || Blas de Otero-Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3076}} || Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3077}} || Santa Irene-Trece Rosas || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|}
+
+=== Sentido Diego de León ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario salvo que circula por la calle José María Fernández Lanseros en vez de la avenida de Daroca, y en Diego de León va directo a su cabecera en Conde de Peñalver desde Francisco Silvela, sin tomar la calle Juan Bravo.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Diego de León'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3078}} || LA ELIPA (C/ Santa Irene con Av. Trece Rosas) || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3735}} || Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3091}} || Blas de Otero-Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3074}} || Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3072}} || Santa Felicidad || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|3070}} || Santa Felicidad-Iglesia || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|965}} || Metro La Elipa || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>||
+|-
+| {{Parada CRTM|963}} || Marqués de Corbera-Gerardo Cordón || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|961}} || Marqués de Corbera-Montejurra || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|959}} || Marqués de Corbera-Ricardo Ortiz || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3068}} || Ricardo Ortiz-San Secundino || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3066}} || Ricardo Ortiz-San Emilio || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3064}} || Ricardo Ortiz-San Marcelo || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3093}} || Avenida de Daroca-Ricardo Ortiz || {{Línea/EMT Madrid|110}} || ||
+|-
+| {{Parada CRTM|3092}} || El Carmen || {{Línea/EMT Madrid|110}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small> ||
+|-
+| {{Parada CRTM|757}} || Ventas || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>||
+|-
+| {{Parada CRTM|5146}} || Alcalá-Parque de Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} ||{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|782}}|| Parque Eva Duarte ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C2}}||  || 
+|-
+|{{Parada CRTM|784}}
+|Francisco Silvela-Juan Bravo
+|{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C2}}
+|
+|
+|-
+|{{Parada CRTM|5452}}
+|DIEGO DE LEÓN (C/ Conde de Peñalver frente al N.º 88)
+|
+|{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''210'''.
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''210'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''210'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|210]]

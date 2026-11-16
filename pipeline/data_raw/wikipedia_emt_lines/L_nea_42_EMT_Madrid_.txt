@@ -1,0 +1,174 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 42 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Peñagrande]]
+|por = [[Almenara (Madrid)|Almenara]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,3 km (Ida)<br/>5,7 km (Vuelta)
+|paradas = 22
+|primera_expedición = 06:00 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6042H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6042H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__42___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L42.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''42''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla (Madrid)|Plaza de Castilla]] con el barrio de [[Peñagrande]].
+
+== Características ==
+Esta línea sirve para comunicar el intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]] con el barrio de la Ventilla y la zona sur del [[Barrio del Pilar]] así como la parte sur del barrio de [[Peñagrande]]. Antiguamente, tenía la cabecera central en Nuevos Ministerios, bajando por Bravo Murillo, Cuatro Caminos y Raimundo Fernández Villaverde.
+
+Fue creada en 1965 entre Cuatro Caminos y El Pilar, siendo la primera línea en prestar servicio a este barrio.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 9-14 minutos
+|-
+| De 07:00 a 20:00 || cada 8-11 minutos
+|-
+| De 20:00 a 23:00 || cada 9-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 14-28 minutos
+|-
+| De 10:00 a 22:00 || cada 14-20 minutos
+|-
+| De 22:00 a 23:00 || cada 17-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 19-28 minutos
+|-
+| De 10:00 a 22:00 || cada 18-20 minutos
+|-
+|De 22:00 a 23:00
+|cada 20-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Peñagrande ===
+La línea inicia su recorrido en la dársena 42 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]], desde la cual sale a la [[Plaza de Castilla]] para tomar la salida de la calle San Aquilino, doblando a la izquierda, yendo por el Paseo de la Castellana hasta llegar al cruce con la [[avenida de Asturias]], recorriéndola entera dando servicio al Barrio de la Ventilla.
+
+Al final de esta avenida, la línea gira a la izquierda y se incorpora a la calle Sinesio Delgado, que deja poco después continúa a la derecha por la calle Ribadavia, que recorre entera hasta desembocar en la avenida de Betanzos.
+
+A continuación, la línea gira a la derecha y baja por la avenida de Betanzos hasta la intersección con la calle La Bañeza, por la que continúa hasta la intersección con la calle Cándido Mateos. Desde allí se incorpora posteriormente a la calle Chantada.
+
+La línea circula por esta calle hasta la intersección con la calle César Manrique, girando a la izquierda para circular por esta última hasta el siguiente cruce, donde gira a la derecha por la calle Joaquín Lorenzo, que recorre hasta que se ve interrumpida por la calle Doctor Castroviejo, la cual recorre para cruzar la [[M-30]] en la glorieta de Mariano Salvador Maella tomando de nuevo, al otro lado de la trinchera de la autovía, la continuación de la calle Joaquín Lorenzo.
+
+La línea se dirige por esta calle hacia el oeste hasta la intersección con la calle Islas Aleutianas, donde gira a la izquierda, teniendo su cabecera en la intersección de la calle López Ibor con la calle Joaquín Lorenzo.
+
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Barrio de Peñagrande'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5611}}|| PLAZA CASTILLA (intercambiador - dársena 42) || {{Línea/EMT Madrid|49}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3568}} || Plaza Castilla || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|5016}} || Avenida de Asturias-Cañaveral || || ||
+|-
+| {{Parada CRTM|5018}} || Metro La Ventilla || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small> ||
+|-
+| {{Parada CRTM|5020}} || Avenida de Asturias-Pinos Baja || {{Línea/EMT Madrid|177}} || ||
+|-
+| {{Parada CRTM|1494}} || Sinesio Delgado-Ginzo de Limia || || ||
+|-
+| {{Parada CRTM|1496}} || Sinesio Delgado-Ribadavia || || ||
+|-
+| {{Parada CRTM|1498}} || Ribadavia || || ||
+|-
+| {{Parada CRTM|1500}} || Ribadavia-Chantada || || ||
+|-
+| {{Parada CRTM|1501}}|| Betanzos-Chantada || || ||
+|-
+| {{Parada CRTM|1503}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1505}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1507}} || La Bañeza-Ponferrada || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1509}} || Metro Peñagrande || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1511}} || La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|3578}} || Chantada-Cándido Mateos || || ||
+|-
+| {{Parada CRTM|3580}} || César Manrique-Chantada || || ||
+|-
+| {{Parada CRTM|1515}} || César Manrique-La Cabrera || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1517}} || Joaquín Lorenzo-Isla Malaita || || ||
+|-
+| {{Parada CRTM|3733}} || Joaquín Lorenzo-Doctor Castroviejo || {{Línea/EMT Madrid|64}} || ||
+|-
+| {{Parada CRTM|51244}}|| Joaquín Lorenzo-Islas Marquesas || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|5996}}|| BARRIO PEÑAGRANDE (C/ López Ibor, 41) || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|137}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+La línea inicia su recorrido en la calle López Ibor esquina Joaquín Lorenzo. Recorre dicha calle hasta llegar a la Glorieta de Isaac Rabín, donde da la vuelta para tomar la calle Doctor Castroviejo hacia el norte, girando en la siguiente intersección a la derecha por la calle Joaquín Lorenzo.
+
+A partir de aquí el recorrido es igual a la ida en sentido contrario (César Manrique, Chantada, La Bañeza, Avenida de Betanzos, Ribadavia, Sinesio Delgado y avenida de Asturias) exceptuando el paso de la avenida de Betanzos a la calle Ribadavia, donde recorre un breve tramo de la calle Chantada.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5996}}|| BARRIO PEÑAGRANDE (C/ López Ibor, 41) || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|137}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1523}} || Doctor Castroviejo-López Ibor || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1520}} || Joaquín Lorenzo-Doctor Castroviejo || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1518}} || Joaquín Lorenzo-Isla Malaita || || ||
+|-
+| {{Parada CRTM|4149}}|| Joaquín Lorenzo-César Manrique || || ||
+|-
+| {{Parada CRTM|3581}} || César Manrique-Chantada || || ||
+|-
+| {{Parada CRTM|3579}} || Chantada-Cándido Mateos || || ||
+|-
+| {{Parada CRTM|1512}} || La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1510}} || Metro Peñagrande || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1508}} || La Bañeza-Ponferrada || || ||
+|-
+| {{Parada CRTM|1506}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1504}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1502}}|| Betanzos-Chantada || || ||
+|-
+| {{Parada CRTM|1524}} || Ribadavia-Chantada || || ||
+|-
+| {{Parada CRTM|1499}} || Ribadavia || || ||
+|-
+| {{Parada CRTM|1497}} || Sinesio Delgado-Ribadavia || || ||
+|-
+| {{Parada CRTM|1495}} || Sinesio Delgado-Ginzo de Limia || || ||
+|-
+| {{Parada CRTM|5021}} || Avenida de Asturias-Pinos Baja || || ||
+|-
+| {{Parada CRTM|5019}} || Metro La Ventilla || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small> ||
+|-
+| {{Parada CRTM|5017}} || Avenida de Asturias-Cañaveral || || ||
+|-
+| {{Parada CRTM|5015}} || Avenida de Asturias-Plaza Castilla || || ||
+|-
+| {{Parada CRTM|5611}}|| PLAZA CASTILLA (intercambiador - dársena 42) || {{Línea/EMT Madrid|49}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|42]]

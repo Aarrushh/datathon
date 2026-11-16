@@ -1,0 +1,234 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 29 (EMT Madrid) - 2294.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Manoteras]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,3 km (Ida)<br/>9,2 km (Vuelta)
+|paradas = 30 (Ida)<br/>35 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6029H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6029H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__29___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L29.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=15 de agosto de 1959|depósitos=C.O. Sanchinarro}}
+La línea '''29''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de la [[Estación de Goya (Metro de Madrid)|avenida de Felipe II]] con [[Manoteras]] ([[Hortaleza]]).
+
+== Características ==
+La línea 29 circula a través de grandes ejes viarios como son la [[calle del Príncipe de Vergara]], la avenida de Pío XII o la [[Calle de Arturo Soria|calle Arturo Soria]]. Esta línea vertebra la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]] al recorrerla entera, complementándose con la [[Línea 9 (Metro de Madrid)|línea 9]] de [[Metro de Madrid]].
+
+Esta línea se creó el 15 de agosto de 1959 con el itinerario ''General Mola - Chamartín'' y venía a sustituir la línea 114 Velázquez - Chamartín, con parecido recorrido pero la nueva 29 circulaba por General Mola (actual Príncipe de Vergara) en lugar de Velázquez.<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1932/12/07/pagina-7/32738878/pdf.html?search=nueva%20l%C3%ADnea%20autobus|título=Edición del viernes, 14 agosto 1959, página 7 - Hemeroteca - Lavanguardia.es|fechaacceso=2021-03-19|sitioweb=hemeroteca.lavanguardia.com}}</ref> 
+
+Desde su creación apenas ha visto modificado su recorrido respecto al original. Tan solo se vio ampliada a los nuevos desarrollos urbanísticos de [[Manoteras]] (cambió ''Arturo Soria'' por ''Santiago Apóstol'') y la cabecera central que estaba en la calle de Jorge Juan pasó a las nuevas dársenas de la avenida de Felipe II (cambió ''General Mola'' por ''Avda. Felipe II''). Igualmente ha visto cambiar más recientemente la denominación de la cabecera periférica de ''Santiago Apóstol'' a ''Manoteras''. La línea tiene circuito neutralizado por dentro de Manoteras (Dalia > Bacares > Cuevas de Almanzora > Alicún > Vélez Rubio).
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 9-15 minutos
+|-
+| De 20:00 a 23:00 || cada 9-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00<br/>De 20:00 a 23:00
+| cada 13-22 minutos
+|-
+| De 11:00 a 20:00 || cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 16-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Manoteras ===
+La línea inicia su recorrido en el área intermodal de la avenida de Felipe II, junto a la [[Estación de Goya (Metro de Madrid)|estación de Goya]]. Desde aquí gira a la izquierda por la [[calle de Alcalá]], circulando por ésta hasta la intersección con la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]], donde gira a la derecha para incorporarse a esta última.
+
+La línea recorre entera esta calle y continúa, tras atravesar la Plaza del Perú, por la avenida de Pío XII, prolongación natural de Príncipe de Vergara, llegando hasta la intersección con la calle Caídos de la División Azul, donde gira a la derecha por ella para dirigirse hacia la Cuesta del Sagrado Corazón, que pasa sobre la [[M-30]].
+
+Al final de dicha cuesta, se incorpora a la [[calle de Arturo Soria]] girando a la izquierda, calle por la que circula hasta llegar a la intersección con la calle Dalia, ya en el [[Costillares (Madrid)|Pinar de Chamartín]], calle por la que circula a continuación girando a la derecha.
+
+La línea recorre esta calle entera y su continuación natural, la calle Bacares, hasta la intersección con la calle Vélez Rubio, donde tiene su cabecera junto a la [[estación de Manoteras]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manoteras'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|5075}}
+|FELIPE II (C/ Alcalá)
+|
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5034}}
+|Felipe II
+|{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}}
+|-
+| {{Parada CRTM|2225}}|| Príncipe de Vergara-Jorge Juan || {{Línea/EMT Madrid|52}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+| {{Parada CRTM|2227}}|| Príncipe de Vergara-Goya || {{Línea/EMT Madrid|52}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2229}}|| Príncipe de Vergara-Ayala || {{Línea/EMT Madrid|52}} || ||
+|-
+| {{Parada CRTM|4052}}|| Marqués de Salamanca || {{Línea/EMT Madrid|52}} || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small><ref name="balboa">El acceso se encuentra en la [[Plaza del Marqués de Salamanca]]</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2233}}|| Príncipe de Vergara-Diego de León || {{Línea/EMT Madrid|52}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5787}}|| Príncipe de Vergara-María de Molina || {{Línea/EMT Madrid|52}} || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5237}}|| Príncipe de Vergara-Francisco Silvela || {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|73}}|| ||
+|-
+| {{Parada CRTM|2239}}|| Príncipe de Vergara-López de Hoyos || {{Línea/EMT Madrid|52}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2241}}|| Junta Municipal Chamartín || {{Línea/EMT Madrid|52}} || {{FFCC|MM 9|M}} <small>[[Estación de Cruz del Rayo|Cruz del Rayo]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2243}}|| Auditorio Nacional || {{Línea/EMT Madrid|52}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|414}}|| Plaza de Cataluña || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|52}} || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> ||
+|-
+| {{Parada CRTM|517}} || Concha Espina || {{Línea/EMT Madrid|16}} 
+| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|515}} || Príncipe de Vergara-Serrano || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|4849}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|1124}} || Colombia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|4832}} || República Dominicana || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|112}} || Plaza del Perú || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|115}} || Pio XII-Centro Comercial || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|117}} || Pio XII-Comandante Franco || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|210}} || Caídos División Azul || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|214}} || Arturo Soria-Añastro || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|497}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|499}} || Ingenieros Navales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|134}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || ||
+|-
+| {{Parada CRTM|136}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|4946}} || Pinar de Chamartín || || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|4948}} || Bacares-Golfo de Salónica || || ||
+|-
+| {{Parada CRTM|511}} || MANOTERAS (C/ Bacares) || {{Línea/EMT Madrid|7}} || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Avenida de Felipe II ===
+La línea inicia su recorrido en la calle Bacares esquina Vélez Rubio, junto a la [[estación de Manoteras]]. Desde aquí sube por la calle hacia el este hasta desembocar en la calle Cuevas de Almanzora, donde gira a la izquierda.
+
+A continuación, la línea hace un recorrido circular por [[Manoteras]] en el que vuelve a pasar junto a la cabecera circulando por las calles Alicún y Vélez Rubio. Al volver a la intersección de las calles Bacares y Vélez Rubio, toma esta vez la calle Bacares hacia el oeste.
+
+A partir de aquí, el recorrido es igual a la ida pero en sentido contrario (Bacares, Dalia, Arturo Soria, Cuesta del Sagrado Corazón, Caídos de la División Azul, Avenida de Pío XII y Príncipe de Vergara), hasta que llega a la intersección de Príncipe de Vergara con la calle Jorge Juan, donde gira a la izquierda para subir por ésta hasta el área intermodal de la avenida de Felipe II, donde está su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|511}} || MANOTERAS (C/ Bacares) || {{Línea/EMT Madrid|7}} || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|507}} || Almanzora-Bacares || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|508}} || Almanzora || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|509}} || Alicún || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|510}} || Vélez Rubio || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|4949}} || Bacares-Vélez Rubio || || ||
+|-
+| {{Parada CRTM|4950}} || Bacares-Golfo de Salónica || || ||
+|-
+| {{Parada CRTM|4947}} || Pinar de Chamartín || || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|135}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|133}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || ||
+|-
+| {{Parada CRTM|513}} || Cuartel de la Marina || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|500}} || Ingenieros Navales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|498}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|1836}}|| Arturo Soria-Añastro || {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|211}} || Caídos División Azul || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|116}} || Pío XII-Comandante Franco || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|114}} || Pío XII-Centro Comercial || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|111}} || Plaza del Perú || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|4831}} || República Dominicana || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|440}} || Colombia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|4850}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || ||
+|-
+|{{Parada CRTM|514}}
+|Príncipe de Vergara-Serrano
+|{{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}}
+|
+|
+|-
+| {{Parada CRTM|516}}|| Concha Espina || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|415}}|| Plaza de Cataluña || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|52}}
+|{{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small>||
+|-
+| {{Parada CRTM|2244}}|| Auditorio Nacional || {{Línea/EMT Madrid|52}}|| ||
+|-
+| {{Parada CRTM|2242}}|| Junta Municipal Chamartín || {{Línea/EMT Madrid|52}}|| {{FFCC|MM 9|M}} <small>[[Estación de Cruz del Rayo|Cruz del Rayo]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2240}}|| Príncipe de Vergara-López de Hoyos || {{Línea/EMT Madrid|52}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2238}}|| Príncipe de Vergara-Francisco Silvela || {{Línea/EMT Madrid|52}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2236}}|| Príncipe de Vergara-María de Molina || {{Línea/EMT Madrid|52}}|| {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2234}}|| Príncipe de Vergara-Diego de León || {{Línea/EMT Madrid|52}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2232}}|| Marqués de Salamanca || {{Línea/EMT Madrid|52}}|| {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small><ref name="balboa" />|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2230}}|| Príncipe de Vergara-Ayala || {{Línea/EMT Madrid|52}}|| ||
+|-
+| {{Parada CRTM|2228}}|| Príncipe de Vergara-Goya || {{Línea/EMT Madrid|52}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2226}}|| Príncipe de Vergara-Jorge Juan || || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+|{{Parada CRTM|5075}}
+|FELIPE II (C/ Alcalá)
+|
+|{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''29'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Núñez de Balboa|Núñez de Balboa]] con los recorridos de las líneas de autobuses, entre las que aparece el '''29'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|29]]

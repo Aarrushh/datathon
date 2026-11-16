@@ -1,0 +1,174 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea SE709 EMT Madrid 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Barajas]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[estación de Feria de Madrid|Feria de Madrid]]
+|fin = [[Valdebebas]]
+|inauguración = 2 de diciembre de 2020
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 9 (Ida)<br>8 (Vuelta)
+|primera_expedición = 06:25 (Ida); 06:00 (Vuelta) (<abbr title="lunes a sábados laborables">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6709H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6709H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__709___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LSE709.kmz KMZ Rutas CRTM]
+|nº_autobuses=3
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro
+|ampliación=30 de septiembre de 2026}}
+El Servicio Especial (S.E.) codificado como '''''SE709''''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Feria de Madrid]] con [[Valdebebas]].
+
+== Características ==
+[[File:Bus línea SE709 EMT Madrid 02.jpg|thumb|Autobús en la cabecera del hospital]]
+La línea fue puesta en servicio el 2 de diciembre de 2020, con el recorrido ''Feria de Madrid - Hospital Isabel Zendal''. Dicha ruta servía de lanzadera para unir el [[hospital Enfermera Isabel Zendal]] con la red de transporte público. Su recorrido era breve y solo tenía una parada intermedia, en las inmediaciones del [[estación de Valdebebas|intercambiador de Valdebebas]], servida por la línea [[Línea C-1 (Cercanías Madrid)|C-1]] de [[Cercanías Madrid|Cercanías]].<ref>{{Cita web|título=''Dossier de la línea''|url=https://www.emtmadrid.es/getattachment/5a096889-3697-451a-9e91-bf1c1ca55e62/20201202-SE-Hospital-Valdebebas.aspx|obra=EMT Madrid|fecha=1 de diciembre de 2020|fechaacceso=1 de diciembre de 2020|urlarchivo=https://web.archive.org/web/20201201172840/https://www.emtmadrid.es/getattachment/5a096889-3697-451a-9e91-bf1c1ca55e62/20201202-SE-Hospital-Valdebebas.aspx|fechaarchivo=1 de diciembre de 2020|deadurl=no}}</ref>
+
+Del 1 de diciembre de 2022 al 29 de septiembre de 2026, compartía todo su recorrido con la línea interurbana [[Línea 828 (Interurbanos Madrid)|828]].
+
+El 30 de septiembre de 2026, la línea amplió su recorrido por el barrio de [[Valdebebas]].<ref>{{Cita web|url=https://www.telemadrid.es/noticias/madrid/La-linea-SE709-de-EMT-amplia-desde-este-miercoles-su-recorrido-para-conectar-Feria-de-Madrid-con-Valdebebas-0-2930107000--20260929075241.html|título=La línea SE709 de EMT amplía desde este miércoles su recorrido para conectar Feria de Madrid con Valdebebas|fechaacceso=2026-09-29|apellido=Telemadrid|fecha=2026-09-29|sitioweb=Telemadrid|idioma=es}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 23:00 || cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 23:00 || cada 18-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 22-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebebas ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valdebebas'''
+! Código !! Denominación EMT 
+!Denominación completa
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+| {{Parada CRTM|407}} || [[Estación de Feria de Madrid|Feria de Madrid]]
+|Avenida del [[Partenón]] - [[Campo de las Naciones]]
+|Avenida del [[Partenón]] Nº11|| {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|SE709}} || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small>
+|-
+| {{Parada CRTM|2911}} || [[Estación de Valdebebas|Valdebebas Cercanías]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] - Avenida de [[Juan Antonio Samaranch]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] Nº400|| {{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}|| {{FFCC|CM 1|M}} <small>[[Estación de Valdebebas|Valdebebas]]</small>
+|-
+| {{Parada CRTM|4888}} || [[Hospital Enfermera Isabel Zendal|Hospital Isabel Zendal]]
+|Glorieta de [[Antoñete]] - Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] Nº9|| {{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}||
+|-
+|{{Parada CRTM|5493}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Fernando Higueras]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[Fernando Higueras]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] S/N.º
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}
+|
+|-
+|{{Parada CRTM|5441}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Estanislao Pérez Pita|Estanislao Pérez]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[José Antonio Fernández Ordóñez]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] S/N.º
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}
+|
+|-
+|{{Parada CRTM|5439}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Jordi Solé Tura]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[Jordi Solé Tura]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] S/N.º
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}}
+|
+|-
+|{{Parada CRTM|4397}}
+|[[Félix Candela]]
+|Calle de [[Félix Candela]] - Calle de [[Josefina Aldecoa]]
+|Calle de [[Félix Candela]] S/N.º
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid|SE709}}
+|
+|-
+|{{Parada CRTM|3545}}
+|[[Félix Candela]] - [[Manuel Gutiérrez Mellado|Gutiérrez Mellado]]
+|Calle de [[Félix Candela]] - Avenida de [[Manuel Gutiérrez Mellado]]
+|Calle de [[Félix Candela]] S/N.º
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE709}}
+|
+|-
+|{{Parada CRTM|51318}}
+|[[Valdebebas]]
+|Avenida de [[Francisco Javier Sáenz de Oiza]] - Calle de [[Fina de Calderón]]
+|Avenida de [[Francisco Javier Sáenz de Oiza]] S/N.º
+|{{Línea/EMT Madrid|SE709}}
+|
+|}
+
+=== Sentido Feria de Madrid ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Feria de Madrid'''
+! Código !! Denominación EMT 
+!Denominación completa
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+|{{Parada CRTM|51318}}
+|[[Valdebebas]]
+|Avenida de [[Francisco Javier Sáenz de Oiza]] - Calle de [[Fina de Calderón]]
+|Avenida de [[Francisco Javier Sáenz de Oiza]] S/N.º
+|{{Línea/EMT Madrid|SE709}}
+|
+|-
+|{{Parada CRTM|5887}}
+|[[Félix Candela]]
+|Calle de [[Félix Candela]] - Calle de [[Josefina Aldecoa]]
+|Calle de [[Félix Candela]] S/N.º
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid|SE709}}
+|
+|-
+|{{Parada CRTM|5440}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Jordi Solé Tura]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[Jordi Solé Tura]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] S/N.º
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}}
+|
+|-
+|{{Parada CRTM|5494}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Fernando Higueras]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[José Antonio Fernández Ordóñez]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] S/N.º
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}
+|
+|-
+|{{Parada CRTM|5496}}
+|[[Manuel Fraga|Manuel Fraga Iribarne]] - [[Estanislao Pérez Pita|Estanislao Pérez]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] - Calle de [[Fernando Higueras]]
+|Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]] Nº115
+|{{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}
+|
+|-
+| {{Parada CRTM|5973}} || Glorieta de [[Antoñete]]
+|Glorieta de [[Antoñete]] - Avenida de [[Manuel Fraga|Manuel Fraga Iribarne]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] Nº115|| {{Línea/EMT Madrid|SE709}} {{Línea/EMT Madrid|BR1}} {{Línea/Interurbanos Madrid|828}}||
+|-
+| {{Parada CRTM|51118}}|| [[Estación de Valdebebas|Intercambiador Valdebebas]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] - [[Estación de Valdebebas|Intercambiador de Valdebebas]]
+|Avenida de las [[Fuerzas armadas|Fuerzas Armadas]] Nº400|| {{Línea/EMT Madrid|SE709}}|| {{FFCC|CM 1|M}} <small>[[Estación de Valdebebas|Valdebebas]]</small>
+|-
+| {{Parada CRTM|407}}|| [[Estación de Feria de Madrid|Feria de Madrid]]
+|Avenida del [[Partenón]] - [[Campo de las Naciones]]
+|Avenida del [[Partenón]] Nº11|| {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|SE709}} || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small>
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

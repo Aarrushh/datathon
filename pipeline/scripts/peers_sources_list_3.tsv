@@ -1,0 +1,13 @@
+pipeline/data_raw/peers/helsinki_docs/hsl_sahkobussivarikot_2022.pdf	https://staticfiles.hsl.fi/globalassets/hsl/uutisten-pdf-liitteet/sahkobussivarikot_2022.pdf	s.hk.liittym|liittym.teho|toimitusaika|MW|muuntam|kuukau
+pipeline/data_raw/peers/helsinki_docs/hsl_kaytonaikaisen_latauksen_jarjestaminen_2021.pdf	https://staticfiles.hsl.fi/globalassets/hsl/uutisten-pdf-liitteet/sahkobussien-kaytonaikaisen-latauksen-jarjestaminen_2021.pdf	omist|vastuu|p..tepys.k|terminaal|kW
+pipeline/data_raw/peers/helsinki_docs/hsl_kokous_2025258-2-58873.pdf	https://hslfi.oncloudos.com/kokous/2025258-2-58873.PDF	1 ?170|93 milj|autoa|bussia|s.hk.buss
+pipeline/data_raw/peers/helsinki_docs/hsl_kokous_2025258-4.pdf	https://hslfi.oncloudos.com/kokous/2025258-4.PDF	42 %|runsaat 500|s.hk.buss|bussia
+pipeline/data_raw/peers/helsinki_docs/hsl_kokous_2025257-5-57579.pdf	https://hslfi.oncloudos.com/kokous/2025257-5-57579.PDF	42 %|runsaat 500|s.hk.buss|bussia|1 ?170
+pipeline/data_raw/peers/web_text/hsl_news_2024.txt	https://www.hsl.fi/en/hsl/news/news/2024/new-operators-for-crosstown-bus-routes-and-bus-routes-in-vantaa-and-vuosaari	93 percent|74 percent|53 buses|15.5 percent
+pipeline/data_raw/peers/web_text/cal_fi.txt	https://www.oph.fi/fi/uutiset/2026/koulujen-tyo-ja-loma-ajat-lukuvuonna-2026-2027	Helsinki|syysloma|viikolla 42|joululoma
+pipeline/data_raw/peers/web_text/cal_fi_hel.txt	https://www.hel.fi/fi/kasvatus-ja-koulutus/koulujen-ja-oppilaitosten-tyo-ja-loma-ajat	2026|syysloma|joululoma
+pipeline/data_raw/peers/web_text/cal_de.txt	https://www.kalenderpedia.de/ferien/ferien-berlin-schuljahr-2026-2027.html	Herbstferien|19\. Oktober 2026|Weihnachtsferien|Bu.- und Bettag
+pipeline/data_raw/peers/web_text/cal_de_kmk.txt	https://www.kmk.org/service/ferienregelung/ferienkalender.html	Berlin|2026/2027
+pipeline/data_raw/peers/web_text/cal_be.txt	https://www.jeminforme.be/conges-scolaires	2026 . 2027|19 au vendredi 30 octobre 2026|Armistice Mercredi 11 novembre 2026|21 d.cembre 2026
+pipeline/data_raw/peers/web_text/cal_fr.txt	https://www.onisep.fr/vacances-scolaires-calendrier-2026-2027	Toussaint|17 octobre|2 novembre|19 d.cembre|zone C
+pipeline/data_raw/peers/web_text/cal_fr_sp.txt	https://www.service-public.gouv.fr/particuliers/actualites/A18563	Toussaint|17 octobre|2 novembre|19 d.cembre|zone C

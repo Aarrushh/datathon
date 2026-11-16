@@ -1,0 +1,172 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 176 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Fuencarral-El Pardo]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Las Tablas (Madrid)|Las Tablas]] Sur
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,1 km (Ida)<br/>9,3 km (Vuelta)
+|paradas = 21 (Ida)<br/>22 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6176H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6176H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__176___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L176.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''176''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Las Tablas (Madrid)|Las Tablas]] (sur).
+
+== Características ==
+[[File:Nueva línea 175 de la EMT a Las Tablas (03).jpg|thumb|Autobús prestando servicio en la línea]]
+La línea 176 comenzó a operar en octubre de 2006, sustituyendo al servicio especial 751 que realizaba un recorrido similar desde el 17 de julio de 2004 hasta ese momento.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=128|título=SE Plaza de Castilla - Las Tablas|autor=EMT Madrid|fecha=13 de julio de 2004|fechaacceso=5 de diciembre de 2020|fechaarchivo=10 de agosto de 2004|urlarchivo=https://web.archive.org/web/20040810123630/http://www.emtmadrid.es/novelties/novelties.html?id=128|deadurl=}}</ref> El 13 de marzo de 2017, la línea sufrió una modificación de su recorrido en Las Tablas, dentro de la reorganización de la red en esa zona que también trajo consigo cambios en la línea [[Línea 172 (EMT Madrid)|172]] y la creación de la [[Línea 175 (EMT Madrid)|175]].<ref>{{Cita web|url=https://ia601405.us.archive.org/3/items/20170307-reordenacion-las-tablas-dossier-v-1.3/20170307_Reordenaci%C3%B3n_Las_Tablas_Dossier_V1.3.pdf|título=Reordenación líneas de bus Las Tablas|autor=EMT Madrid|fecha=7 de marzo de 2017}}</ref> Esta última absorbió su recorrido en la zona norte del barrio, incluyendo la ampliación efectuada en octubre de 2015 desde la Glorieta del Monte del Gozo hasta la Glorieta de Lalín.
+
+Esta línea sirve para comunicar el Intercambiador de Plaza de Castilla con el PAU de Las Tablas. También da servicio a la Avenida de Burgos.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00
+| cada 6-14 minutos
+|-
+| De 07:00 a 21:00 || cada 5-10 minutos
+|-
+| De 21:00 a 23:00 || cada 8-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 15-24 minutos
+|-
+| De 11:00 a 20:00 || cada 15 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-25 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 15-30 minutos
+|-
+| De 11:00 a 21:00 || cada 15 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Las Tablas Sur ===
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Las Tablas Sur'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5607}} || PLAZA CASTILLA (intercambiador - dársena 49) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}} || Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|1488}} || Castellana-Marqués Torrelaguna || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2653}} || Cuatro Torres || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|3252}} || Castellana-Hospital La Paz || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}}|| {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3253}} || Castellana-Nudo Norte || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|3566}} || Avenida de Burgos-Avenida de Manoteras || {{Línea/EMT Madrid|173}} {{Línea/Interurbanos Madrid|151}} {{Línea/Interurbanos Madrid|154C}}|| || 
+|-
+| {{Parada CRTM|3261}} || Avenida de Burgos-Pi y Margall || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} || || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|269}} || Quintanavides || || || 
+|-
+| {{Parada CRTM|271}} || Foresta || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3778}} || Camino de Santiago-Valcarlos || || || 
+|-
+| {{Parada CRTM|3869}} || Camino de Santiago-Atapuerca || {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|3790}} || Castiello de Jaca-Puente la Reina || || || 
+|-
+| {{Parada CRTM|3791}} || Castiello de Jaca-Burguete || || || 
+|-
+| {{Parada CRTM|3671}} || Santo Domingo Calzada-Castiello de Jaca || || || 
+|-
+| {{Parada CRTM|3794}} || Santo Domingo Calzada-Rabanal || || || 
+|-
+| {{Parada CRTM|402}} || Camino de Santiago-Palas de Rey || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|175}} || {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small> ||
+|-
+| {{Parada CRTM|1866}} || Monte del Gozo || || || 
+|-
+| {{Parada CRTM|3874}} || Tierra de Melide-Atapuerca || || || 
+|-
+| {{Parada CRTM|3872}} || Valcarlos-Tierra de Melide || || || 
+|-
+| {{Parada CRTM|4495}} || LAS TABLAS SUR (C/ Palas de Rey) || ||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4495}} || LAS TABLAS SUR (C/ Valcarlos Con Viloria De La Rioja) || ||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|
+|-
+| {{Parada CRTM|3873}} || Valcarlos-Atapuerca || || || 
+|-
+| {{Parada CRTM|3805}} || Camino De Santiago-San Millán Cogolla ||{{Línea/EMT Madrid|175}} || || 
+|-
+| {{Parada CRTM|4493}} || rowspan="2" | Metro Las Tablas || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|175}} || rowspan="2" | {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small> ||
+|-
+| {{Parada CRTM|3797}} || ||
+|-
+| {{Parada CRTM|3795}} || Santo Domingo de la Calzada-Viloria De La Rioja || || || 
+|-
+| {{Parada CRTM|3793}} || Santo Domingo Calzada-Castiello de Jaca || || || 
+|-
+| {{Parada CRTM|5535}} || Castiello de Jaca-Berdún || || || 
+|-
+| {{Parada CRTM|3792}} || Castiello de Jaca-Burguete || || || 
+|-
+| {{Parada CRTM|3789}} || Castiello de Jaca-Puente la Reina || || || 
+|-
+| {{Parada CRTM|3787}} || Camino de Santiago-Atapuerca || || || 
+|-
+| {{Parada CRTM|496}} || Camino de Santiago-Valcarlos || || || 
+|-
+| {{Parada CRTM|272}} || Quintanadueñas || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|270}} || Quintanavides || || || 
+|-
+| {{Parada CRTM|3602}} || Avenida de Burgos 93 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3264}} || Avenida de Burgos 89 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3265}} || Avenida de Burgos-Avenida de Manoteras || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| || rowspan="2" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5521}} || Castellana-Hospital La Paz || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> 
+|-
+| {{Parada CRTM|3933}} || Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1526}} || Castellana-Luis Esteban || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1527}} || Castellana-Matilde Landa || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|5607}} || PLAZA CASTILLA (intercambiador - dársena 49) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Estación de Las Tablas.svg|Mapa de la [[estación de Las Tablas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''176'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|176]]

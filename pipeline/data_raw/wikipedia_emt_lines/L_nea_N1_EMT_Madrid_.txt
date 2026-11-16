@@ -1,0 +1,307 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N1 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Sanchinarro]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 16,3 km (Ida)<br/>11,2 km (Vuelta)
+|paradas = 42 (Ida)<br/>28 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6501H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6501H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_501___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN1.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Sanchinarro}}
+La línea '''N1''' de la [[Empresa Municipal de Transportes de Madrid|Empresa Municipal de Transportes (EMT)]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el PAU de [[Sanchinarro]].
+
+== Características ==
+La línea, como muchas otras líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo.
+
+La primera línea N1 que existió en la red nocturna empezó a circular en octubre de 1974 entre la [[Puerta del Sol (Madrid)|Puerta del Sol]] y [[Hortaleza]] con un recorrido similar al de la actual línea [[Línea N2 (EMT Madrid)|N2]] pero con un circuito neutralizado por [[Estación de Canillas|Canillas]]. En esa primera red nocturna, la línea [[Línea N11 (EMT Madrid)|N11]] hacía un recorrido similar al de la actual N1, circulando entre la [[Plaza de Cibeles (Madrid)|Cibeles]] y [[Manoteras]].
+
+Cuando se amplió la red nocturna en mayo de 1994 de 11 a 20 líneas, partiendo todos los autobuses de la [[Plaza de Cibeles]], la línea N1 adoptó el recorrido que hasta entonces tenía la N11.
+
+Tras la reorganización de la red nocturna en 2002 para pasar de 20 a 26 líneas, se prolongó el recorrido de la línea N1 hasta la Colonia [[Virgen del Cortijo]], creando un circuito neutralizado en [[Manoteras]] y dentro de la colonia.
+
+El 18 de mayo de 2009 se amplió de nuevo el recorrido hasta el PAU de [[Sanchinarro]], cambiando el sentido de paso por la Avenida de Manoteras y añadiendo nuevas paradas en dicho PAU siguiendo también un circuito neutralizado.
+
+En su camino hacia Sanchinarro, la línea atraviesa el [[Paseo de Recoletos]], buena parte del [[Paseo de la Castellana]], el corazón de los barrios de El Viso, Nueva España e Hispanoamérica del distrito de [[Chamartín]], el barrio de [[Pinar de Chamartín|Costillares]] de [[Ciudad Lineal]], [[Manoteras]] y [[Virgen del Cortijo]] ([[Hortaleza]]).
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Sanchinarro'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Sanchinarro > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Sanchinarro'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Sanchinarro > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511"|<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Sanchinarro ===
+Partiendo de la [[Plaza de Cibeles]], la línea sale por el [[Paseo de Recoletos]], que recorre entero, continuando por el [[Paseo de la Castellana]] tras atravesar la [[Plaza de Colón (Madrid)|Plaza de Colón]].
+
+Al llegar a la Plaza de Gregorio Marañón, la línea se incorpora a la calle de María de Molina girando a la derecha, subiendo por ésta hasta la intersección con la calle de López de Hoyos, donde gira a la izquierda para incorporarse a ésta y de nuevo a la izquierda por la calle de Velázquez, que recorre hasta el final, incorporándose a la Avenida del Doctor Arce. Al final de esta avenida, la línea llega a la Plaza de Cataluña, donde toma la [[Calle Príncipe de Vergara (Madrid)|calle del Príncipe de Vergara]] hacia el norte.
+
+A continuación, la línea circula por esta calle hasta atravesar la Plaza del Perú, continuando por la Avenida de Pío XII hasta la intersección con la calle de los Caídos de la División Azul, por la que circula girando a la derecha y se dirige a la Cuesta del Sagrado Corazón.
+
+Al final de la cuesta se incorpora a la [[calle de Arturo Soria]] girando a la izquierda, calle por la que circula hasta la intersección con la Avenida de San Luis, por la que se mete girando a la derecha. Varios metros después gira a la izquierda por la calle de Cuevas de Almanzora.
+
+La línea circula por Cuevas de Almanzora hasta el final, donde gira a la izquierda por la calle de Roquetas de Mar, que recorre hasta llegar a la intersección con la calle Golfo de Salónica, donde continúa de frente por la calle del Jazmín hasta salir de nuevo a la [[calle de Arturo Soria]] girando a la derecha para dirigirse hacia el PAU de [[Sanchinarro]].
+
+En la rotonda de intersección con la [[M-11]] (Avenida de Manuel Azaña) continúa de frente por la Avenida del Alcalde Conde de Mayalde y poco después gira a la izquierda entrando en la Colonia [[Virgen del Cortijo]] por la Avenida de Manoteras, que recorre entera incorporándose al final a la vía de servicio de la [[A-1]].
+
+Por la vía de servicio circula hasta la primera salida hacia [[Sanchinarro]], entrando en el barrio por la Avenida de Francisco Pi y Margall. Dentro del barrio recorre las siguientes vías en orden: Avenida de Francisco Pi y Margall (2 paradas), Ana de Austria (3 paradas), Avenida del Alcalde Conde de Mayalde (1 parada), Príncipe Carlos (1 parada), Avenida de Francisco Pi y Margall (2 paradas) y Avenida de Niceto Alcalá Zamora (1 parada), teniendo su cabecera en esta última en la intersección con la Avenida de Francisco Pi y Margall.<ref name=":0">{{cita web|url=http://www.emtmadrid.es/mapaweb/emt.html|título=Aplicación para localizar el recorrido y las paradas de la línea N1 de la EMT Madrid|fechaacceso=31 de marzo de 2015|obra=EMT NavegaPorMadrid|idioma=castellano|nombre1=EMT Madrid}}</ref>
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Sanchinarro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|72}} || CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || [[Archivo:Madrid-MetroLinea2.svg|15px|link=Línea 2 (Metro de Madrid)]] <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|65}} || Biblioteca Nacional || {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|66}} || Colón || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || [[Archivo:Madrid-MetroLinea4.svg|15px|link=Línea 4 (Metro de Madrid)]] <small>[[Estación de Colón|Colón]]</small> ||
+|-
+| {{Parada CRTM|62}} || Castellana-Ministerio Interior || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || ||
+|-
+| {{Parada CRTM|60}} || Castellana-Rubén Darío || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || [[Archivo:Madrid-MetroLinea5.svg|15px|link=Línea 5 (Metro de Madrid)]] <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|5333}} || Emilio Castelar || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || ||
+|-
+| {{Parada CRTM|51242}}|| María de Molina-Serrano || || ||
+|-
+| {{Parada CRTM|430}} || Velázquez-López de Hoyos || || ||
+|-
+| {{Parada CRTM|432}} || Velázquez-Rodríguez Marín || || ||{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|418}} || Doctor Arce || || ||
+|-
+| {{Parada CRTM|416}} || Santa Gema || || ||
+|-
+| {{Parada CRTM|414}} || Plaza de Cataluña || || [[Archivo:Madrid-MetroLinea9.svg|15px|link=Línea 9 (Metro de Madrid)]] <small>[[Estación de Concha Espina|Concha Espina]]</small> ||
+|-
+| {{Parada CRTM|515}} || Príncipe de Vergara-Serrano || || ||
+|-
+| {{Parada CRTM|439}} || Colombia || || [[Archivo:Madrid-MetroLinea8.svg|15px|link=Línea 8 (Metro de Madrid)]] [[Archivo:Madrid-MetroLinea9.svg|15px|link=Línea 9 (Metro de Madrid)]] <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|112}} || Plaza del Perú || || ||
+|-
+| {{Parada CRTM|115}} || Pío XII-Centro Comercial || || [[Archivo:Madrid-MetroLinea9.svg|15px|link=Línea 9 (Metro de Madrid)]] <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|117}} || Pío XII-Comandante Franco || || ||
+|-
+| {{Parada CRTM|210}} || Caídos División Azul || || ||
+|-
+| {{Parada CRTM|214}} || Arturo Soria-Añastro || || ||
+|-
+| {{Parada CRTM|497}} || Arturo Soria-Julio Dánvila || || ||
+|-
+| {{Parada CRTM|501}} || San Luis-Arturo Soria || || ||
+|-
+| {{Parada CRTM|503}} || San Luis-Mesena || || ||
+|-
+| {{Parada CRTM|505}} || San Luis-Almanzora || || ||
+|-
+| {{Parada CRTM|507}} || Almanzora-Bacares || || ||
+|-
+| {{Parada CRTM|508}} || Almanzora || || ||
+|-
+| {{Parada CRTM|3250}} || Mojácar || || ||
+|-
+| {{Parada CRTM|3248}} || Roquetas de Mar || || ||
+|-
+| {{Parada CRTM|3246}} || Jazmín-Golfo de Salónica || || ||
+|-
+| {{Parada CRTM|5661}} || Ingeniero Herrera-Príncipe Carlos || || ||
+|-
+| {{Parada CRTM|5404}} || Metro Virgen del Cortijo || || [[Archivo:Madrid MetroLigero1.svg|15px|link=Metro Ligero 1]] <small>[[Estación de Virgen del Cortijo|Virgen del Cortijo]]</small> ||
+|-
+| {{Parada CRTM|5405}} || Avenida de Manoteras-Fuente de la Mora || || ||
+|-
+| {{Parada CRTM|5657}} || Virgen del Cortijo || || ||
+|-
+| {{Parada CRTM|5409}} || Avenida de Manoteras-Oña || || ||
+|-
+| {{Parada CRTM|3603}} || Pi y Margall-Ana de Austria || || ||
+|-
+| {{Parada CRTM|3605}} || Pi y Margall-Isabel de Valois || || ||
+|-
+| {{Parada CRTM|5926}}|| Ana de Austria-Princesa de Éboli || || ||
+|-
+| {{Parada CRTM|5943}}|| Niceto Alcalá Zamora-Ana de Austria || || ||
+|-
+| {{Parada CRTM|4220}} || Ingeniero Herrera-Príncipe Carlos || || ||
+|-
+| {{Parada CRTM|4221}} || Álvarez de Villaamil || || [[Archivo:Madrid MetroLigero1.svg|15px|link=Metro Ligero 1]] <small>[[Estación de Álvarez de Villaamil|Álvarez de Villaamil]]</small> ||
+|-
+| {{Parada CRTM|5397}} || Pi y Margall-Príncipe Carlos || || ||
+|-
+| {{Parada CRTM|5399}} || Pi y Margall-Alcalá Zamora || || ||
+|-
+| {{Parada CRTM|5401}} || SANCHINARRO (Gta. A. H. Rafael Ortega López) || || ||
+|}
+
+=== Sentido Plaza de Cibeles ===
+La línea inicia su recorrido en la Avenida de Niceto Alcalá Zamora junto a la intersección con la Avenida de Francisco Pi y Margall, girando a la derecha para circular por esta última hasta la Plaza del Alcalde Moreno Torres, donde gira a la izquierda para incorporarse a la Avenida del Alcalde Conde de Mayalde, que recorre hasta la intersección con la Avenida de Manuel Azaña ([[M-11]]), donde toma la salida de la calle de Arturo Soria en la rotonda situada bajo dicha autovía.
+
+La línea circula a continuación por la [[calle de Arturo Soria]] hasta llegar a la Cuesta del Sagrado Corazón, por la que pasa sobre la [[M-30]] y toma la calle de los Caídos de la División Azul.
+
+A partir de aquí el recorrido es igual a la ida hasta llegar a la Plaza de la República del Ecuador, donde se desvía por la calle Serrano, por la que circula hasta llegar al cruce con la calle María de Molina, donde gira a la derecha para bajar por esta calle hasta el Paseo de la Castellana, a la altura de la Plaza del Doctor Marañón.
+
+De nuevo el recorrido es igual a la ida hasta llegar a la cabecera en la [[Plaza de Cibeles]].<ref name=":0" />
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5401}} || SANCHINARRO (Gta. A. H. Rafael Ortega López) || || ||
+|-
+| {{Parada CRTM|5398}} || Pi y Margall-Príncipe Carlos || || ||
+|-
+| {{Parada CRTM|5402}} || Alcalde Moreno Torres || || ||
+|-
+| {{Parada CRTM|5403}} || Ingeniero Herrera-Moreno Torres || || ||
+|-
+| {{Parada CRTM|139}} || Arturo Soria-M11 || || ||
+|-
+| {{Parada CRTM|137}} || Pinar de Chamartín || || [[Archivo:Madrid-MetroLinea1.svg|15px|link=Línea 1 (Metro de Madrid)]] [[Archivo:Madrid-MetroLinea4.svg|15px|link=Línea 4 (Metro de Madrid)]] [[Archivo:Madrid MetroLigero1.svg|15px|link=Metro Ligero 1]] <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|4935}} || Arturo Soria-Caleruega || || ||
+|-
+| {{Parada CRTM|513}} || Cuartel de la Marina || || ||
+|-
+| {{Parada CRTM|498}} || Arturo Soria-Julio Dánvila || || ||
+|-
+| {{Parada CRTM|1836}} || Arturo Soria-Añastro || || ||
+|-
+| {{Parada CRTM|211}} || Caídos División Azul || || ||
+|-
+| {{Parada CRTM|116}} || Pío XII-Comandante Franco || || ||
+|-
+| {{Parada CRTM|114}} || Pío XII-Centro Comercial || || [[Archivo:Madrid-MetroLinea9.svg|15px|link=Línea 9 (Metro de Madrid)]] <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|4831}} || República Dominicana || || ||
+|-
+| {{Parada CRTM|440}} || Colombia || || [[Archivo:Madrid-MetroLinea8.svg|15px|link=Línea 8 (Metro de Madrid)]] [[Archivo:Madrid-MetroLinea9.svg|15px|link=Línea 9 (Metro de Madrid)]] <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|438}} || Príncipe de Vergara-Serrano || || ||
+|-
+| {{Parada CRTM|436}} || Hospital San Rafael || || ||
+|-
+| {{Parada CRTM|441}} || Segre || || ||
+|-
+| {{Parada CRTM|442}} || Guadiana || || ||
+|-
+| {{Parada CRTM|443}} || República Argentina || || [[Archivo:Madrid-MetroLinea6.svg|15px|link=Línea 6 (Metro de Madrid)]] <small>[[Estación de República Argentina|República Argentina]]</small> ||{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|444}} || Ramiro de Maeztu || || ||
+|-
+| {{Parada CRTM|446}} || Serrano-María de Molina || || ||
+|-
+| {{Parada CRTM|57}} || Emilio Castelar || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || ||
+|-
+| {{Parada CRTM|59}} || Castellana-Rubén Darío || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} || [[Archivo:Madrid-MetroLinea5.svg|15px|link=Línea 5 (Metro de Madrid)]] <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|61}} || Castellana-Ministerio Interior || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || ||
+|-
+| {{Parada CRTM|63}} || Colón || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || [[Archivo:Madrid-MetroLinea4.svg|15px|link=Línea 4 (Metro de Madrid)]] <small>[[Estación de Colón|Colón]]</small> ||
+|-
+| {{Parada CRTM|5626}} || Biblioteca Nacional || {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|72}} || CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || [[Archivo:Madrid-MetroLinea2.svg|15px|link=Línea 2 (Metro de Madrid)]] <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Sanchinarro]]
+* [[Empresa Municipal de Transportes de Madrid]]
+* [[Líneas nocturnas de la EMT Madrid]]
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N1]]

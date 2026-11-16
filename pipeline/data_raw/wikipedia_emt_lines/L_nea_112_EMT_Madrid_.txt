@@ -1,0 +1,211 @@
+{{Ficha de transporte público/Bus
+|imagen = 2071_Línea_112_EMT.jpg
+|mapa = Mapa línea 112 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Mar de Cristal|Mar de Cristal]]
+|fin = [[Aeropuerto (Madrid)|Barrio del Aeropuerto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,5 km (Ida)<br/>12,1 km (Vuelta)
+|paradas = 29 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6112H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6112H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__112___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L112.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro|inauguración=Abril de 1998}}
+La línea '''112''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]] con el [[Aeropuerto (Madrid)|Barrio del Aeropuerto]] (distrito de [[Barajas]]).
+
+== Características ==
+La línea 112 original tenía como itinerario ''Atocha - Entrevías'', herencia de una antigua línea periférica. Este itinerario nada tenía que ver con el actual, y circuló como tal hasta febrero de 1996, momento en que se suprimió esta línea absorbiendo la línea [[Línea 102 (EMT Madrid)|102]] parte de su recorrido.
+
+En abril de 1998 reapareció la línea 112 en la red de autobuses de la [[Empresa Municipal de Transportes de Madrid|EMT]], pero esta vez con el recorrido ''Mar de Cristal - Alameda de Osuna''. Esta línea unía la glorieta del Mar de Cristal con el barrio de la Alameda de Osuna pasando por los nuevos desarrollos de [[Canillas (Madrid)|Canillas]] y Piovera, el Campo de las Naciones y a través de la autovía [[M-11]] y la avenida de Logroño llegaba al barrio de la Alameda de Osuna.<ref>{{Cita web|url=https://ia601501.us.archive.org/13/items/esquema112emtmadrid/Esquema%20112B.pdf|título=Esquema L112|autor=EMT Madrid|año=2002}}</ref>
+
+El 19 de mayo de 2007, la línea vio ampliado su recorrido hasta el [[Aeropuerto (Madrid)|barrio del Aeropuerto]], al otro lado de la autovía [[M-14]] respecto de la Alameda de Osuna, siendo la segunda línea en servir el mismo después de la línea [[Línea 114 (EMT Madrid)|114]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 14-25 minutos
+|-
+|De 08:00 a 20:00
+| cada 13-19 minutos
+|-
+| De 20:00 a 23:00
+|cada 16-24 minutos
+|- align=center
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 18-32 minutos
+|-
+|De 11:00 a 21:00
+|cada 18-20 minutos
+|-
+| De 21:00 a 23:00 || cada 19-29 minutos
+|- align=center
+| colspan="2" | '''Domingos y festivos'''
+|-
+|De 07:00 a 10:00
+|cada 23-30 minutos
+|-
+|De 10:00 a 20:00
+|cada 23-25 minutos
+|-
+|De 20:00 a 23:00
+|cada 25-35 minutos
+|}
+
+== Recorrido y paradas ==
+[[Archivo:EMT Madrid 8477 - L112.jpg|miniaturadeimagen|Autobús en el final en Bº Aeropuerto en 2020]]
+=== Sentido Barrio del Aeropuerto ===
+La línea inicia su recorrido en la Glorieta del Mar de Cristal. Aquí tienen también su cabecera las líneas [[Línea 104 (EMT Madrid)|104]], [[Línea 125 (EMT Madrid)|125]], [[Línea 153 (EMT Madrid)|153]], [[Línea 171 (EMT Madrid)|171]], [[Línea 172 (EMT Madrid)|172]] y [[Línea T11 (EMT Madrid)|T11]], y existe correspondencia con la [[estación de Mar de Cristal]] de [[Metro de Madrid]]. Desde este lugar, sale por la calle Emigrantes, que recorre entera siguiendo de frente al final por la avenida de Machupichu, que también recorre entera, girando al final a la izquierda para circular por la avenida de los Andes.
+
+Circulando por esta avenida, llega al final y cruza sobre la autopista [[M-40]], entrando al [[Barajas|distrito de Barajas]] por la Glorieta de Juan de Borbón, donde sale por la avenida del Consejo de Europa entrando en el Campo de las Naciones. Dentro de este recinto, la línea circula por la avenida mencionada, abandonándola al girar a la izquierda para circular por la avenida de la Capital de España, que recorre entera, girando al final a la derecha por la avenida del Partenón, que recorre hasta el final desembocando en la Vía de Dublín, calle por la que sale del recinto incorporándose a la autovía M-11 en dirección al [[Aeropuerto de Madrid-Barajas]].
+
+La línea sale de la autovía para llegar a la Glorieta de la Ermita de la Virgen de la Soledad, donde toma la avenida de Logroño hacia el sur. Circula por esta avenida hasta la intersección con la calle Manuel Aguilar Muñoz, a la que se incorpora girando a la izquierda para entrar en el barrio de la Alameda de Osuna. Circula por esta calle entera y al final de la misma gira a la derecha para tomar la avenida de Cantabria, que recorre hasta que llega al final a la Plaza del Mar.
+
+Al llegar a esta plaza, sale por la avenida de la Hispanidad hasta cruzar sobre la autovía M-14, al otro lado de la cual toma la Cañada Real de Merinas para dirigirse hacia el [[Aeropuerto (Madrid)|barrio del Aeropuerto]], entrando en el mismo por la calle Trespaderne, que recorre hasta el final, donde gira a la izquierda por la calle Medina de Pomar. Recorre esta calle entera, girando de nuevo a la izquierda al final por la calle Salinas del Rocío, al final de la cual de nuevo gira a la izquierda para tomar la calle Trespaderne, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio del Aeropuerto'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|24}} || MAR DE CRISTAL ||{{Línea/EMT Madrid|125}} || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4910}} || Arequipa-Emigrantes ||{{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|478}} || Emigrantes-Tribaldos ||{{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|476}} || Emigrantes-Carretera de Canillas ||{{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|153}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4911}} || Machupichu-Mota del Cuervo ||{{Línea/EMT Madrid|153}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>||
+|-
+| {{Parada CRTM|3582}}|| Machupichu-Silvano ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4913}}|| Machupichu-Manuel Rodrigo ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3584}}|| Machupichu-Florencio Castillo ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3586}}|| Machupichu-Papa Negro ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3588}}|| Avenida de los Andes-Machupichu ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4885}}|| Avenida de los Andes-Centro Comercial ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|5022}}|| Consejo de Europa-Juan de Borbón ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}}|| ||
+|-
+| {{Parada CRTM|405}}|| Parque Juan Carlos I ||{{Línea/EMT Madrid|122}} {{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|4915}} || Feria de Madrid ||{{Línea/Interurbanos Madrid|828}} || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4916}} || Partenón-Hamburgo ||{{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|3819}} || Feria de Madrid-Puerta Norte ||{{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|4920}} || Ermita Virgen de la Soledad || || ||
+|-
+| {{Parada CRTM|1314}} || Avenida de Logroño-San Severo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|4921}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1312}} || Avenida de Logroño-Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1310}} || Manuel Aguilar-Avenida de Logroño ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|5428}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2974}} || Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1303}} || Plaza del Navío ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1301}} || Plaza del Mar ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|3636}} || Cañada Real de Merinas ||{{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|5390}} || Medina de Pomar ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|2969}} || BARRIO AEROPUERTO (C/ Trespaderne) ||{{Línea/EMT Madrid|114}}|| ||
+|}
+
+=== Sentido Mar de Cristal ===
+La línea empieza su recorrido en la calle Trespaderne, por la cual sale a la Cañada Real de Merinas saliendo por ella del [[Aeropuerto (Madrid)|barrio del Aeropuerto]] en dirección al barrio Alameda de Osuna por la avenida de la Hispanidad. Al llegar a la Plaza del Mar, toma la salida de la avenida de Cantabria, por la que circula hasta la Plaza del Navío, donde toma la calle de la Carabela, girando en la siguiente intersección a la izquierda por la calle Corbeta, que recorre hasta el final siguiendo de frente por la calle Manuel Aguilar Muñoz. Abandona esta calle en la siguiente intersección girando a la derecha para circular por el Paseo de la Alameda de Osuna. Al final de este paseo, gira a la derecha por la calle de los Brezos, que recorre entera para desembocar en la avenida de Logroño, a la que se incorpora girando a la derecha.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario hasta llegar a la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2969}} || BARRIO AEROPUERTO (C/ Trespaderne) ||{{Línea/EMT Madrid|114}}|| ||
+|-
+| {{Parada CRTM|3902}} || Cañada Real de Merinas ||  || ||
+|-
+| {{Parada CRTM|5331}} || Plaza del Mar ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1302}} || Plaza del Navío ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|3028}}|| Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|5422}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1308}} || Paseo de la Alameda de Osuna 80 ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1309}} || Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1311}} || Avenida de Logroño-Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|4922}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1313}} || Avenida de Logroño-San Severo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|4923}} || Ermita Virgen de la Soledad ||  || ||
+|-
+| {{Parada CRTM|3820}} || Feria de Madrid-Puerta Norte ||{{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|4917}} || Partenón-Hamburgo ||{{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|5097}} || Feria de Madrid ||{{Línea/EMT Madrid|122}} || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|406}} || Parque Juan Carlos I ||{{Línea/EMT Madrid|122}} {{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|5023}} || Consejo de Europa-Juan de Borbón ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}} {{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|4886}} || Avenida de los Andes-Centro Comercial ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4902}} || Avenida de los Andes-Machupichu ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3587}} || Machupichu-Papa Negro ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3585}} || Machupichu-Florencio Castillo ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4914}} || Machupichu-Manuel Rodrigo ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3583}} || Machupichu-Silvano ||{{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4912}} || Machupichu-Mota del Cuervo ||{{Línea/EMT Madrid|153}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small> ||
+|-
+| {{Parada CRTM|475}} || Emigrantes-Carretera de Canillas ||{{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|153}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|477}} || Emigrantes-Tribaldos ||{{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|24}} || MAR DE CRISTAL ||{{Línea/EMT Madrid|125}} || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Mar de Cristal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Mar de Cristal|Mar de Cristal]] con los recorridos de las líneas de autobuses, entre los que aparece la línea '''112'''.
+Archivo:Campo de las Naciones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Feria de Madrid|Feria de Madrid]] con los recorridos de las líneas de autobuses, entre los que aparece el '''112'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|112]]

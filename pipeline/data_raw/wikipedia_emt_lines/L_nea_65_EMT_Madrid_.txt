@@ -1,0 +1,260 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 65 (EMT Madrid) - 209.png
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Latina (Madrid)]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Jacinto Benavente|Jacinto Benavente]]
+|fin = Gran Capitán
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,4 km (Ida)<br/>8,4 km (Vuelta)
+|paradas = 26 (Ida)<br/>25 (Vuelta)
+|primera_expedición = 07:00 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6065H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6065H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__65___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L65.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''65''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Jacinto Benavente]] con la Colonia Gran Capitán (distrito [[Latina (Madrid)|Latina]]).
+
+== Características ==
+Esta línea une el eje de la carretera de Boadilla del barrio de [[Campamento (Latina)|Campamento]], con el barrio de Batán, la [[Casa de Campo]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 11-15 minutos
+|-
+|De 08:00 a 20:00
+|cada 10-14 minutos
+|-
+| De 20:00 a 23:00 || cada 11-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 13-22 minutos
+|-
+|De 10:00 a 21:00
+|cada 12-16 minutos
+|-
+| De 21:00 a 23:00 || cada 13-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 15-22 minutos
+|-
+|De 09:00 a 22:00
+|cada 11-17 minutos
+|-
+| De 22:00 a 23:00 || cada 15-20 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de soterramiento de la autovía A-5, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo, desde el 15 de enero de 2025 hasta fin de obras.''
+
+=== Sentido Colonia Gran Capitán ===
+[[Archivo:Bus línea 65 EMT Madrid.jpg|miniaturadeimagen|Autobús de línea circulando por el centro de Madrid.]]
+La línea parte de las dársenas de la [[Plaza de Jacinto Benavente]], de la cual sale por la calle de la Concepción Jerónima, que recorre entera, siguiendo al final de la misma de frente por la calle Tintoreros hasta la [[Plaza de la Puerta Cerrada]].
+
+En dicha plaza, la línea sale por la [[Calle de Segovia (Madrid)|calle Segovia]], que recorre entera saliendo del centro de Madrid por el [[Puente de Segovia]] sobre el [[río Manzanares]]. Al otro lado del puente sube por el [[Paseo de Extremadura]], recorriendo la parte urbana y posteriormente incorporándose a la parte en que el paseo se convierte en la [[A-5]], circulando hasta la segunda salida del barrio de Batán, en la que se incorpora a la calle Villamanín.
+
+Al final de la calle Villamanín, la línea pasa junto a la [[estación de Batán]] y toma el Camino Viejo de Campamento, por el que circula junto a la vía del tren hasta llegar al intercambiador multimodal de la [[estación de Casa de Campo]]. En esta plaza toma la calle San Manuel y sale de nuevo a la [[A-5]].
+
+Circula por esta autovía hasta la salida de Boadilla del Monte, donde se incorpora a la carretera de Boadilla del Monte ([[M-511]]) recorriendo todo el tramo urbano de la misma. Al final de este tramo, en la rotonda situada bajo la carretera [[M-502]], sale por la misma en dirección a Aluche, circulando hasta las inmediaciones de la [[estación de Colonia Jardín]], donde gira a la derecha para tomar la calle Sanchidrián.
+
+Circula por la calle Sanchidrián dentro ya de la Colonia Gran Capitán hasta la intersección con la calle Adanero, girando por la misma, donde tiene su cabecera.
+
+En su recorrido entre la carretera de Boadilla del Monte y la estación de Colonia Jardín, se adentra en el término municipal de [[Pozuelo de Alarcón]] dado que dicha rotonda se encuentra en el mismo. Sin embargo a pesar de encontrarse 2 paradas de autobuses interurbanos en la misma, no efectúa parada en ellas dado que se encuentran en la zona tarifaria B1.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia Gran Capitán'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Metro Ligero !! Otros
+|-
+| {{Parada CRTM|1918}} || BENAVENTE || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2247}} || Puerta Cerrada ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2249}} || Plaza de la Paja ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2251}} || Cuesta de la Vega ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2253}} || Puente de Segovia ||{{Línea/EMT Madrid|31}} || ||
+|-
+| {{Parada CRTM|871}} || Puente de Segovia-Paseo de Extremadura ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|873}} || Puerta del Ángel ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|-
+| {{Parada CRTM|875}} || Paseo de Extremadura-Guadarrama ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|-
+| {{Parada CRTM|877}} || Paseo de Extremadura-Albéniz ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|-
+| {{Parada CRTM|879}} || Alto de Extremadura ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|- bgcolor=Salmon
+| {{Parada CRTM|881}} || Paseo de Extremadura-El Greco||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/Interurbanos Madrid|511}} {{Línea/Interurbanos Madrid|512}} {{Línea/Interurbanos Madrid|513}} {{Línea/Interurbanos Madrid|514}} {{Línea/Interurbanos Madrid|516}} {{Línea/Interurbanos Madrid|518}} {{Línea/Interurbanos Madrid|521}} {{Línea/Interurbanos Madrid|522}} {{Línea/Interurbanos Madrid|523}} {{Línea/Interurbanos Madrid|524}} {{Línea/Interurbanos Madrid|525}} {{Línea/Interurbanos Madrid|528}} {{Línea/Interurbanos Madrid|534}} {{Línea/Interurbanos Madrid|538}} {{Línea/Interurbanos Madrid|539}} {{Línea/Interurbanos Madrid|541}} {{Línea/Interurbanos Madrid|545}} {{Línea/Interurbanos Madrid|546}} {{Línea/Interurbanos Madrid|547}} {{Línea/Interurbanos Madrid|548}} {{Línea/Interurbanos Madrid|551}} {{Línea/Interurbanos Madrid|581}}|| ||
+|- bgcolor=Salmon
+| {{Parada CRTM|882}} || Paseo de Extremadura-Villamanín||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|884}} || Surbatán||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|- bgcolor=Orange
+|{{Parada CRTM|2255}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51130}}
+|Cebreros-Higueras
+|{{Línea/EMT Madrid|36}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51129}}
+|Cebreros-Sepúlveda
+|{{Línea/EMT Madrid|SE3}}
+|
+|
+|-
+| {{Parada CRTM|2625}} || Villamanín ||  || ||
+|-
+| {{Parada CRTM|2626}} || Batán ||  {{Línea/EMT Madrid|SE3}}|| {{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2628}} || Camino de Campamento-Villagarcía ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|SE3}}|| ||
+|-
+| {{Parada CRTM|2630}} || Camino de Campamento-Colonia Lourdes ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|SE3}}|| ||
+|-
+| {{Parada CRTM|2632}} || Camino de Campamento-San Roberto ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|SE3}}|| ||
+|-
+| {{Parada CRTM|5336}} || Casa de Campo ||{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|SE3}}|| {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3877}} || Carretera de Boadilla-Villaviciosa ||  || ||
+|-
+| {{Parada CRTM|2636}} || Carretera de Boadilla-Mirlo ||  || ||
+|-
+| {{Parada CRTM|2637}} || Carretera de Boadilla-Galicia ||  || ||
+|-
+| {{Parada CRTM|2638}} || Carretera de Boadilla-Centro Cultural ||  || ||
+|-
+| {{Parada CRTM|5325}} || Colonia Jardín ||{{Línea/EMT Madrid|H}} || {{FFCC|MM 10|M}} {{FFCC|MLM 2|M}} {{FFCC|MLM 3|M}} <small>[[Estación de Colonia Jardín|Colonia Jardín]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2641}} || Sanchidrián ||  || ||
+|-
+| {{Parada CRTM|51248}}|| GRAN CAPITÁN (C/ Adanero, 3) || || ||
+|}
+
+=== Sentido Plaza de Jacinto Benavente ===
+[[Archivo:Linea65Puertadelangel.2jpg.webp|miniaturadeimagen|Autobús eléctrico de línea en el [[Paseo de Extremadura]].]]
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas salvedades:
+* Al terminar su recorrido por la calle Sanchidrián, sigue de frente por la calle Villaviciosa hasta el final de ésta saliendo a la carretera de Boadilla del Monte muy cerca del enlace con la [[A-5]]. No circula por tanto por la carretera M-502 ni tiene paradas en el tramo urbano de la carretera de Boadilla del Monte.
+* Al final de su recorrido por la calle Tintoreros, la línea circula por la calle Colegiata hasta llegar a la Plaza de Tirso de Molina, donde toma la calle Doctor Cortezo que desemboca en la Plaza de Jacinto Benavente, la cabecera de la línea.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Jacinto Benavente'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Metro Ligero !! Otros
+|-
+| {{Parada CRTM|51248}}|| GRAN CAPITÁN (C/ Adanero, 3) || || ||
+|-
+| {{Parada CRTM|2642}} || Sanchidrián || || ||
+|-
+| {{Parada CRTM|2640}} || Colonia Jardín ||  || {{FFCC|MM 10|M}} {{FFCC|MLM 2|M}} {{FFCC|MLM 3|M}} <small>[[Estación de Colonia Jardín|Colonia Jardín]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|2644}}
+|Villaviciosa-Galicia
+|
+|
+|
+|-
+|{{Parada CRTM|2645}}
+|Villaviciosa-Carabias
+|
+|
+|
+|-
+|{{Parada CRTM|3592}}
+|Avenida de los Poblados-Empalme
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|H}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Empalme|Empalme]]</small>
+|
+|-
+|{{Parada CRTM|1479}}
+|Valmojado-Camarena
+|{{Línea/EMT Madrid|138}}
+|
+|
+|-
+|{{Parada CRTM|1477}}
+|Valmojado-Seseña
+|{{Línea/EMT Madrid|138}}
+|
+|
+|-
+| {{Parada CRTM|2635}} || Casa de Campo ||{{Línea/EMT Madrid|55}} || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2633}} || Camino de Campamento-San Roberto ||{{Línea/EMT Madrid|55}} || ||
+|-
+| {{Parada CRTM|2631}} || Camino de Campamento-Colonia Lourdes ||{{Línea/EMT Madrid|55}} || ||
+|-
+| {{Parada CRTM|2629}} || Camino de Campamento-Villagarcía ||{{Línea/EMT Madrid|55}} || ||
+|-
+| {{Parada CRTM|2627}} || Batán ||{{Línea/EMT Madrid|33}} || {{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2305}} || Villamanín ||{{Línea/EMT Madrid|33}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|2306}} || Surbatán||{{Línea/EMT Madrid|33}} || || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|883}} || El Olivillo||{{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|911}} || Avenida de Portugal||{{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|- bgcolor=Orange
+|{{Parada CRTM|51128}}
+|Cebreros-Sepúlveda
+|{{Línea/EMT Madrid|33}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51131}}
+|Cebreros-Higueras
+|{{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2256}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}}
+|
+|
+|-
+| {{Parada CRTM|880}} || Alto de Exremadura ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|-
+| {{Parada CRTM|878}} || Paseo de Extremadura-Albéniz ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|-
+| {{Parada CRTM|876}} || Paseo de Extremadura-Guadarrama ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} || ||
+|-
+| {{Parada CRTM|874}} || Puerta del Ángel ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|-
+| {{Parada CRTM|872}} || Puente de Segovia-Paseo de Extremadura ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|2254}} || Puente de Segovia ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2252}} || Cuesta de la Vega ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2250}} || Plaza de la Paja ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|2248}} || Puerta Cerrada ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|50}} || ||
+|-
+| {{Parada CRTM|51146}}|| Colegiata-Tirso de Molina ||{{Línea/EMT Madrid|50}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1918}} || BENAVENTE || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Jacinto Benavente Autobuses.svg|Plano de la Plaza de Jacinto Benavente con las líneas de autobús que por ella pasan, incluyendo la línea '''65'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|65]]

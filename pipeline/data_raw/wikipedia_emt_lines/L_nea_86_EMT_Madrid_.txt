@@ -1,0 +1,209 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 86 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Villaverde Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,9 km (Ida)<br/>9,4 km (Vuelta)
+|paradas = 24 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6086H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6086H2.pdf Horario Vuelta CRTM] <br>[https://www.crtm.es/6__86___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L86.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''86''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con [[Villaverde Alto]].
+
+== Características ==
+La línea comunica el intercambiador multimodal de [[estación de Atocha]] con la avenida de Córdoba, el Hospital 12 de Octubre, la avenida de Andalucía, la [[Los Ángeles (Madrid)|Ciudad de Los Ángeles]] y [[Villaverde Alto]].
+
+Su recorrido se complementa con las líneas [[Línea 18 (EMT Madrid)|18]], [[Línea 22 (EMT Madrid)|22]], [[Línea 59 (EMT Madrid)|59]], [[Línea 79 (EMT Madrid)|79]] y [[Línea 85 (EMT Madrid)|85]] con las que comparte recorrido entre Legazpi y la entrada a la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]]. Con la línea 22 comparte además recorrido entre la calle Alcocer y [[Villaverde Alto]] y con la línea 18 por dentro de la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]].
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Atocha por "Atocha Renfe".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=https://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 3 de enero de 2021, vuelve a cambiar el nombre de la cabecera de Atocha Renfe por "Estación de Atocha".
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 10-15 minutos
+|-
+|De 20:00 a 23:00
+|cada 14-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00
+| cada 19-24 minutos
+|-
+|De 09:00 a 23:00
+|cada 17-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 16-30 minutos
+|-
+| De 09:00 a 21:00 || cada 15-22 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Alto ===
+La línea inicia su recorrido en el intercambiador de Atocha, en las dársenas situadas en torno al acceso de cercanías de la [[estación de Atocha]]. Desde este punto sale al Paseo de la Infanta Isabel para dirigirse por él hacia la [[Plaza del Emperador Carlos V]].
+
+Desde esta plaza toma el [[Paseo de Santa María de la Cabeza]], por el que baja hasta la intersección con la calle Batalla del Salado, girando a la izquierda para bajar por esta hasta el final, girando de nuevo a la izquierda para tomar la [[calle Embajadores]] en dirección sureste. Recorre esta calle hasta la Plaza de la Beata María Ana de Jesús, donde toma el [[paseo de las Delicias (Madrid)|paseo de las Delicias]] hasta llegar a la [[Plaza de Legazpi]].
+
+Desde esta plaza sale por el [[puente de la Princesa|puente de Andalucía]], que franquea el [[río Manzanares]] y llega a la Glorieta de Cádiz, en la cual toma la avenida de Córdoba, que recorre en su totalidad hasta pasar junto al Hospital 12 de Octubre, en la Glorieta de Málaga, donde se incorpora a la avenida de Andalucía.
+
+A continuación, la línea circula por la avenida de Andalucía hasta franquear la autopista [[M-40]], momento en que se desvía a la derecha para entrar en la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]] por la avenida de La Verbena de la Paloma.
+
+Dentro de este barrio, la línea circula por dicha avenida, la calle Bohemios, la calle del Manojo de Rosas y la calle Virgen de los Desamparados, al final de la cual gira a la derecha para circular por la calle Alcocer, por la que se dirige hacia el casco antiguo de [[Villaverde]].
+
+Al final de la calle Alcocer toma la avenida Real de Pinto, para enseguida girar a la derecha por la calle Doctor Pérez Domingo, que lleva a la Plaza de Ágata, donde la línea tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5707}} || ESTACIÓN DE ATOCHA (Intercambiador) || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|4839}} || Batalla del Salado-Delicias || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|45}} || || 
+|-
+| {{Parada CRTM|1976}} || Centro Dotacional Arganzuela || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small><ref name="delicias">Acceso en el paseo de las Delicias, a unos 200-300 m de la parada</ref>||
+|-
+| {{Parada CRTM|1186}} || Ferrocarril || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} || ||
+|-
+| {{Parada CRTM|1187}} || Batalla del Salado-Embajadores || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1188}} || Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1170}} || Legazpi || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5718}} || Glorieta de Cádiz || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|5719}} || Almendrales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5720}} || Avenida de Córdoba || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || || 
+|-
+| {{Parada CRTM|1132}} || Hospital 12 de Octubre || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5378}} || Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|121}}|| || 
+|-
+| {{Parada CRTM|1135}} || San Fermín-Orcasur || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small>||
+|-
+| {{Parada CRTM|1137}} || Avenida de Andalucía-Avenida los Rosales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || || 
+|-
+| {{Parada CRTM|1139}} || Verbena de la Paloma-La Chulapona || {{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|1141}} || Verbena de la Paloma-Soto del Parral || {{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|1143}} || Bohemios-La del Manojo de Rosas || {{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|1144}} || La del Manojo de Rosas-Doña Francisquita || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1145}} || La del Manojo de Rosas-Anoeta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1189}} || Virgen de los Desamparados-Totanes || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1191}} || Alcocer-Paseo Talleres || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1193}} || Puente Alcocer || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1195}}|| Doctor Pérez Domínguez || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1196}} || VILLAVERDE ALTO (Pza. Ágata, 6) || {{Línea/EMT Madrid|131}} || || 
+|}
+
+=== Sentido Estación de Atocha ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario, con tres excepciones:
+* Nada más empezar, circula por la calle Doctor Martín Arévalo en vez de Doctor Pérez Domínguez, pues ambas son de sentido único.
+* Dentro de la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]], la línea circula por las calles Anoeta y La Alegría de la Huerta en vez de la del Manojo de Rosas y Bohemios.
+* Tras pasar la Plaza de la Beata María Ana de Jesús, sube por el paseo de las Delicias hasta la plaza del Emperador Carlos V en vez de circular por las calles de Embajadores, Batalla del Salado y el Paseo de Santa María de la Cabeza.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1196}} || VILLAVERDE ALTO (Pza. Ágata, 6) || {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1197}} || Plaza de Ágata || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|1198}} || Doctor Martín Arévalo || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1194}} || Puente Alcocer || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1192}} || Alcocer-Paseo Talleres || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1190}} || Virgen de los Desamparados-Totanes || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1146}}|| Anoeta-Arechavaleta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1147}} || Alegría de la Huerta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1148}} || Alegría de la Huerta-Bohemios || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|1142}} || Verbena de la Paloma-Soto del Parral || {{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|1140}} || Verbena de la Paloma-La Chulapona || {{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|4728}} || Avenida de Andalucía-Centro Comercial || {{Línea/EMT Madrid|18}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1138}} || Avenida de Andalucía-Avenida los Rosales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || || 
+|-
+| {{Parada CRTM|1136}} || San Fermín-Orcasur || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small>||
+|-
+| {{Parada CRTM|1134}} || Avenida de Andalucía-San Fermín || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || || 
+|-
+| {{Parada CRTM|5379}} || Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || || 
+|-
+| {{Parada CRTM|5380}} || Hospital 12 Octubre || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5702}} || Avenida de Córdoba || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || || 
+|-
+| {{Parada CRTM|5703}} || Almendrales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5704}} || Glorieta de Cádiz || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3858}} || Legazpi || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}} || Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|5036}} || Delicias-Cáceres || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1183}} || Estación de Delicias || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias ''(metro)'']]</small><br/>{{FFCC|CM 10}} <small>[[Estación de Delicias (Cercanías Madrid)|Delicias ''(Cercanías)'']]</small> ||
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]] 
+|
+|-
+|{{Parada CRTM|5360}}
+|Delicias-Atocha
+|{{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid E|E1}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5707}} || ESTACIÓN DE ATOCHA (Intercambiador) || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Almendrales Autobuses.svg|Mapa zonal de la [[estación de Almendrales]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''86'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|86]]

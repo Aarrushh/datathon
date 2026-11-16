@@ -1,0 +1,69 @@
+{
+ "query": "Calle Ventura Díaz Bernardo, 28054 Madrid, España",
+ "results": [
+  {
+   "place_id": 294484786,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1338361600,
+   "lat": "40.3709645",
+   "lon": "-3.7263909",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "residential",
+   "name": "Calle Ventura Díaz Bernardo",
+   "display_name": "Calle Ventura Díaz Bernardo, Buenavista, Carabanchel, Madrid, Comunidad de Madrid, 28025, España",
+   "address": {
+    "road": "Calle Ventura Díaz Bernardo",
+    "quarter": "Buenavista",
+    "suburb": "Carabanchel",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28025",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.3706187",
+    "40.3713093",
+    "-3.7264063",
+    "-3.7263701"
+   ]
+  },
+  {
+   "place_id": 294001304,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1113321320,
+   "lat": "40.3733590",
+   "lon": "-3.7262884",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "residential",
+   "name": "Calle Ventura Díaz Bernardo",
+   "display_name": "Calle Ventura Díaz Bernardo, Abrantes, Carabanchel, Madrid, Comunidad de Madrid, 28025, España",
+   "address": {
+    "road": "Calle Ventura Díaz Bernardo",
+    "quarter": "Abrantes",
+    "suburb": "Carabanchel",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28025",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.3733240",
+    "40.3733940",
+    "-3.7263112",
+    "-3.7262657"
+   ]
+  }
+ ]
+}

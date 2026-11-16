@@ -1,0 +1,1088 @@
+=== page 1 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA 
+MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 51 
+ANEXO IX 
+PLIEGO DE CONDICIONES TÉCNICAS 
+1.- OBJETO        
+El objeto de este Anexo es determinar las características técnicas, y de contratación en el mercado, más relevantes 
+de las instalaciones a las que se debe proveer de suministro eléctrico en alta y baja tensión, al objeto de que el 
+licitador pueda realizar su mejor oferta  
+ 
+En el caso del lote 10 (puntos de suministro con tarifa de acceso 2.0A), por motivos de rentabilidad económica EMT 
+se reserva el derecho de declararlo desierto si el precio ofertado por los licitadores es superior al PVPC vigente en el 
+momento de la adjudicación. 
+ 
+El servicio a contratar se prestará en las instalaciones y dependencias de EMT referidas anteriormente. En el 
+supuesto de traslado de dichas instalaciones a un nuevo emplazamiento, siempre en el ámbito territorial del 
+municipio de Madrid, el adjudicatario estará obligado a mantener las mismas condiciones económicas de 
+adjudicación. 
+ 
+ En el Anexo XI se incluye el desglose mensual por períodos horarios del consumo de energía activa para un 
+período anual de cada punto de suministro. En caso de que el oferente esté interesado, se le proporcionará en los 
+casos en los que se disponga de ellas, en soporte informático, previa petición a EMT, las curvas de carga 
+correspondientes a dicho período. 
+ 
+El adjudicatario del  suministro de energía eléctrica de cada lote: 
+ 
+ Será el gestor global del suministro, siendo el único canal de comunicación con la sociedad distribuidora. 
+ Prestará servicios de valor añadido, principalmente orientados a la gestión del servicio, a disminuir el coste del 
+suministro a EMT y a optimizar el consumo. 
+ Proporcionará a EMT durante toda la vigencia del contrato información técnica y de gestión del suministro. 
+ 
+2.- MODALIDAD DEL SUMINISTRO 
+ 
+El suministro de energía eléctrica a cada punto de suministro, lo será en la modalidad de precio fijo por períodos 
+horarios, por lo que el/los adjudicatario/s asegura/n las condiciones de suministro contra las variaciones del precio 
+de la energía eléctrica en el Mercado de Producción. 
+ 
+El precio estará basado en periodos en los que se divide la totalidad de las horas del año, y el número de los 
+mismos dependerá de la tarifa de acceso a las redes que sea de aplicación. La estructura del precio será binómica, 
+constando de un término de facturación de potencia y un término de facturación de energía, que se determinarán 
+como a continuación se indica: 
+ 
+Término de potencia: Será el resultante de aplicar a las potencias contratadas ante la Sociedad Distribuidora, la 
+tarifa de acceso a redes vigente en cada momento, incrementada con el Impuesto de Electricidad (excepto IVA). 
+Dicha tarifa es un componente regulado, por lo que no es objeto de oferta del presente procedimiento de 
+contratación.  
+ 
+Término de energía: Los precios unitarios correspondientes a este término se compondrán de dos partes:  
+ 
+ La primera, que se denominará “componente de acceso a redes”, y que corresponde, para cada período 
+horario, con la tarifa de acceso a redes a las redes de transporte y distribución de energía eléctrica vigente 
+en cada momento, incrementada con el Impuesto de Electricidad (excepto IVA). Dicha tarifa, al igual que en 
+el caso de la potencia, es un componente regulado, por lo que no es objeto de oferta del presente 
+procedimiento de contratación.  
+ 
+ La segunda, que se denominará “componente de suministro”, SÍ es objeto de oferta del presente 
+procedimiento, y se ofertará con arreglo al modelo del Anexo II. 
+El precio del kilovatio-hora que se oferte para la “componente de suministro” incluirá la moratoria nuclear, las 
+pérdidas, el impuesto de la electricidad, pagos por capacidad, coste de interrumpibilidad  y cualquier otro impuesto o 
+concepto que sea de aplicación en el ámbito del Mercado de Producción de energía eléctrica. La valoración de estos 
+conceptos que el oferente haya realizado para la presentación de su oferta podrá ser requerida por EMT tanto en la 
+fase previa a la adjudicación, como una vez adjudicado el contrato, caso de resultar adjudicatario. 
+ 
+=== page 2 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 52 
+La suma de ambas componentes, determinará el precio a aplicar al consumo efectivo realizado en cada punto de 
+suministro.  
+ 
+Asimismo, el oferente podrá incluir cuantas mejoras económicas consideren oportunas, sobre los mínimos exigidos 
+en el presente Pliego de Condiciones (por ejemplo: descuento adicional por volumen de energía activa consumida), 
+y que no suponga ningún coste adicional para EMT.  
+ 
+Si la demanda de potencia superara la potencia contratada ante la Sociedad Distribuidora, o si se produjeran 
+excesos de energía reactiva, EMT asumirá el coste de dichos excesos según lo establecido en las disposiciones 
+reglamentarias que regulen las tarifas de acceso en cada momento.  
+ 
+3.- CONDICIONES DE FACTURACION 
+ 
+El Adjudicatario facturará a EMT  todos los servicios incluidos en el Contrato de forma mensual, dentro de los 10 
+primeros días hábiles del mes siguiente a la medición y deberá incluir las mediciones entre las 0 horas del primer día 
+del mes y las 24 horas del último día del mes. 
+ 
+Se facilitara mensualmente la relación-resumen en soporte ofimático, un fichero anexo en formato compatible con 
+Excel® con el desglose de la facturación que contendrá el detalle que se especifica en el punto 3.2 del presente 
+ANEXO XI. 
+ 
+Se emitirán facturas individuales por punto de suministro y facturas agrupadas de varios puntos de suministro según 
+la condición que tenga dicho punto  en el ANEXO XII en el campo GRUPO. 
+ 
+La factura agrupada deberá llevar el respaldo de la factura individual o documento similar para la comprobación de 
+los datos facturados. 
+ 
+Cualquier gasto que se produzca como consecuencia de un error en la facturación será de exclusiva cuenta del 
+adjudicatario. 
+ 
+EMT se reserva el derecho de devolver la factura cuando ésta no incluya los datos y anexos indicados, con la 
+implicación que ello supone respecto a los plazos de pago e intereses de demora. 
+ 
+EMT suspenderá la tramitación de las facturas que incumplan cualquiera de los requisitos expresados o que 
+contengan datos que se consideren erróneos y procederá a la devolución de las mismas para su corrección, sin que 
+quepa reclamación de intereses de cualquier tipo por parte del adjudicatario por este motivo. 
+ 
+3.1- CARACTERISTICAS GENERALES DE FACTURACION 
+ 
+En la facturación mensual deberán figurar los datos correspondientes a cada punto de suministro detallando como 
+mínimo la información siguiente: 
+ 
+1. DATOS FACTURA. 
+    a. Código Identificación fiscal del titular. 
+    b. Fecha factura. 
+    c. Número factura. 
+    d. Periodo de facturación 
+    e. Importe total factura. 
+ 
+2. DATOS DEL TITULARY DEL PUNTO DE SUMINISTRO 
+    a. Razón social. 
+    b. Dirección del suministro 
+    c. Población y código postal del suministro 
+    d. Tarifa contratada 
+    e. Contrato ATR 
+    f.  Numero de contador 
+    g. Categoría de la factura: INDIVIDUAL/AGRUPADA 
+    h. CUPS 
+    i.  Potencias Contratada pos periodo 
+ 
+3. DATOS DE FACTURACIÓN 
+=== page 3 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 53 
+   a. Término de potencia. Potencia contratada periodo kW * €/kW periodo. 
+   b. Termino de energía: Consumo mensual periodo kWh * c€/kWh periodo. 
+   c.  Penalización/bonificación por consumo de reactiva 
+   d.  Penalización por exceso de potencia. 
+   e.  Impuesto eléctrico 
+   f.   Alquiler equipo de medida 
+   g.  IVA. 
+ 
+4. DATOS DE CONSUMO y LECTURAS 
+  a. Consumo de energía activa en cada periodo, con indicación de fecha y lecturas iniciales y finales del   
+periodo  facturado. 
+  b. Consumo de energía reactiva en cada periodo, con indicación de fechas y lecturas iniciales y finales del 
+periodo facturado. 
+   c.  Potencias máximas medidas en cada periodo tarifario 
+ 
+3.2- FICHERO RESUMEN DE FACTURACION 
+ 
+Mensualmente se remitirá a EMT, para su tratamiento, un resumen de la facturación en forma de hojas de cálculo, 
+que incluyen una fila para cada uno de los puntos de suministro facturados ese mes, con los datos que a 
+continuación se relacionan distribuidos en las correspondientes columnas: 
+ 
+ 
+NumeroAlbaran
+Cif/Dni
+Titular del suministro
+CUPS
+Cód. Contrato
+Categoria Suministro
+CIF Comercializadora
+Tarifa
+Pot. Contratada 1
+Pot. Contratada 2
+Pot. Contratada 3
+Pot. Contratada 4
+Pot. Contratada 5
+Pot. Contratada 6
+Dirección
+Código Postal
+Población
+Provincia
+DATOS DEL PUNTO DE SUMINISTRO
+=== page 4 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 54 
+ 
+ 
+Numero Factura
+Fecha factura
+Fecha desde
+Fecha hasta
+Consumo Total (Kwh)
+Base IVA (€)
+porcentaje IVA
+Importe IVA (€)
+Total (€)DATOS FACTURA MES
+DATOS ENERGIA ACTIVA CONSUMIDA MES
+Lect Anterior P1
+Lect Actual P1
+Consumo P1
+Lect Anterior P2
+Lect Actual P2
+Consumo P2
+Lect Anterior P3
+Lect Actual P3
+Consumo P3
+Lect Anterior P4
+Lect Actual P4
+Consumo P4
+Lect Anterior P5
+Lect Actual P5
+Consumo P5
+Lect Anterior P6
+Lect Actual P6
+Consumo P6
+DATOS ENERGIA ACTIVA CONSUMIDA MES
+=== page 5 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 55 
+ 
+ 
+ 
+ 
+Consumo Reactiva Total
+Consumo Reactiva Facturat
+Lect Reactiva Ant P1
+Lect Reactiva Act P1
+Consumo Reactiva P1
+Lect Reactiva Ant P2
+Lect Reactiva Act P2
+Consumo Reactiva P2
+Lect Reactiva Ant P3
+Lect Reactiva Act P3
+Consumo Reactiva P3
+Lect Reactiva Ant P4
+Lect Reactiva Act P4
+Consumo Reactiva P4
+Lect Reactiva Ant P5
+Lect Reactiva Act P5
+Consumo Reactiva P5
+Lect Reactiva Ant P6
+Lect Reactiva Act P6
+Consumo Reactiva P6
+DATOS ENERGIA REACTIVA MES
+Maximetro P1
+Maximetro P2
+Maximetro P3
+Maximetro P4
+Maximetro P5
+Maximetro P6POTENCIAS MAXIMAS
+DETALLE CONCEPTOS FACTURADOS
+Importe Energía
+Importe Potencia
+Importe Reactiva
+Importe exceso potencias
+Base IE
+Coeficiente IE
+% Impuesto Electrico
+Total IE
+Importe Alquiler
+Derechos Acceso
+Derechos Enganche
+Derechos Extension
+Núm. Factura Abonada
+Num relación
+Consumo Facturado Total
+DETALLE CONCEPTOS FACTURADOS
+=== page 6 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 56 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Precio Energia P1
+Precio Energia P2
+Precio Energia P3
+Precio Energia P4
+Precio Energia P5
+Precio Energia P6
+Importe Energia P1
+Importe Energia P2
+Importe Energia P3
+Importe Energia P4
+Importe Energia P5
+Importe Energia P6DETALLE ENERGIA ACTIVA FACTURADA
+DETALLE REACTIVA
+Exceso Reactiva Punta
+Exceso Reactiva Llano
+Exceso Reactiva total
+Importe Reactiva Punta
+Precio Reactiva Punta
+Importe Reactiva Llano
+Precio Reactiva LLanoDETALLE REACTIVA
+DETALLE POTENCIA FACTURADA
+Potencia a Facturar P1
+Potencia a Facturar P2
+Potencia a Facturar P3
+Potencia a Facturar P4
+Potencia a Facturar P5
+Potencia a Facturar P6
+Precio Pot P1
+Precio Pot P2
+Precio Pot P3
+Precio Pot P4
+Precio Pot P5
+Precio Pot P6
+Importe Pot P1
+Importe Pot P2
+Importe Pot P3
+Importe Pot P4
+Importe Pot P5
+Importe Pot P6
+DETALLE POTENCIA FACTURADA
+=== page 7 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 57 
+ 
+4.- EQUIPOS DE MEDIDA 
+ 
+EMT instalará y mantendrá a su cargo, cuando sea necesario, una línea telefónica, que se utilizará exclusivamente 
+para transmitir las medidas de los consumos, siendo a cargo del adjudicatario de cada punto de suministro los 
+gastos de las correspondientes llamadas, gastos que EMT facturará a dicho adjudicatario al recibir las facturas del 
+operador telefónico, adjuntando copias de las mismas. 
+ 
+5.- LECTURA DE CONSUMOS Y POTENCIA DEMANDADA 
+ 
+El adjudicatario de cada punto de suministro realizará la lectura y validación de los registros horarios de consumo en 
+el punto correspondiente (vía módem, salvo imponderables). 
+ 
+Si se produjera un fallo o avería en el equipo de medida, de forma que no se disponga de datos para cualquier 
+período horario, se considerará como consumo para dicho período la media del consumo real en el citado período 
+en los 60 días precedentes al día del fallo, salvo que se dispusiera de datos históricos de consumo para períodos de 
+tiempo homogéneos, en cuyo caso se facturará la media de los consumos habidos en los dos períodos de tiempo 
+homogéneos inmediatamente anteriores. 
+ 
+EMT podrá modificar las potencias contratadas para cada punto de suministro cuando se estime oportuno según sus 
+necesidades económicas o de actividad. 
+ 
+6.- CALIDAD DEL SUMINISTRO 
+ 
+El adjudicatario de cada punto de suministro realizará las gestiones oportunas para que el suministro de energía 
+eléctrica se lleve a cabo con los niveles mínimos de calidad exigidos reglamentariamente. 
+ 
+De conformidad con lo anterior, el adjudicatario de cada punto de suministro llevará a cabo las gestiones necesarias 
+ante la Sociedad Distribuidora correspondiente para minimizar todas aquellas incidencias que puedan producirse en 
+la red eléctrica de su propiedad y, en este sentido, deberá proporcionar a requerimiento de EMT la información de la 
+calidad del suministro eléctrico facilitada por dicha Sociedad, a efectos de que pueda EMT reclamar los descuentos 
+procedentes en la facturación por incumplimiento de la calidad del servicio individual. En todo caso,  los descuentos 
+que a su vez hayan podido ser aplicados por la Sociedad Distribuidora al adjudicatario, según lo establecido en el 
+Real Decreto 1955/2000 por el que se regulan las actividades de Transporte, Suministro y Procedimientos de 
+Autorización de Instalaciones de Energía Eléctrica, serán trasladados a EMT en su totalidad.  
+ 
+7.- OBLIGACIONES MÍNIMAS DEL ADJUDICATARIO DE CADA PUNTO DE 
+SUMINISTRO 
+El adjudicatario de cada punto de suministro asume las siguientes obligaciones, sin cargo adicional alguno para 
+EMT: 
+a) Proceder, de acuerdo con la legislación vigente, al suministro de la totalidad de la energía eléctrica que 
+EMT consuma en cada punto de suministro. 
+b) Adquisición de la energía en el mercado de producción de energía eléctrica y las correspondientes 
+liquidaciones al Operador del Mercado. 
+c) Suscripción en nombre de EMT del correspondiente contrato de tarifa de acceso a  las redes de la 
+Sociedad Distribuidora, así como el pago de las facturas que por este concepto se presenten al 
+adjudicatario, cumpliendo éste con todas  las obligaciones  que de acuerdo con lo establecido  en la 
+normativa vigente le correspondan. 
+Durante el período de vigencia del contrato, o de cualquiera de sus prórrogas, el adjudicatario tramitará 
+ante la Sociedad Distribuidora cualquier modificación solicitada por EMT en la potencia contratada para la 
+tarifa de acceso, siendo a cargo de EMT el pago de los correspondientes derechos de acometida, derechos 
+de enganche, y cualesquiera otros conceptos que fuera preciso abonar. 
+El adjudicatario tendrá la obligación de informar a EMT de las gestiones que realice ante la empresa 
+distribuidora en su nombre. 
+d) Participación en los procedimientos de actuación del Mercado Eléctrico, adquisición y liquidación de la 
+energía suministrada a EMT. 
+=== page 8 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 58 
+e) El adjudicatario deberá realizar durante toda la vigencia del contrato y de todas sus prorrogas, a petición de 
+EMT y sin coste alguno para esta, los estudios de adecuación de potencias que se soliciten para cada 
+punto de suministro que sea necesario. 
+f) Realizar por sí mismo, o a través de la Sociedad Distribuidora a la que pertenezca la red de transporte y 
+distribución a la que estén conectadas las instalaciones de EMT, visitas de inspección a las instalaciones 
+receptoras, con la periodicidad definida reglamentariamente.  
+g) Mantener por sí mismo, o a través de la Sociedad Distribuidora a la que pertenezca la red de transporte y 
+distribución a la que estén conectadas las instalaciones de EMT, un sistema operativo que asegure la 
+atención permanente y la resolución de incidencias que, con carácter de urgencia, puedan presentarse en 
+las instalaciones receptoras del usuario. 
+h) Resolver cualquier tipo de reclamación presentada por EMT en relación a la medida de consumos, facturas 
+emitidas, cortes indebidos, etc.  
+i) Definir y llevar a cabo el proceso de control de gestión de las reclamaciones presentadas, actualizando en 
+todo momento el estado de cada reclamación. Será imprescindible el acuse de recibo de cada reclamación 
+presentada y el aviso de cierre de la misma, una vez efectuada su resolución. 
+j) Desarrollar los trabajos con estricta sujeción a las estipulaciones contenidas en el presente pliego, así 
+como las instrucciones que, en su caso, le diere por escrito por parte de EMT el responsable del suministro 
+objeto del contrato. 
+k) Indemnizar todos los daños y perjuicios que se causen, por sí o por personal o medios dependientes del 
+mismo, a terceros como consecuencia de las operaciones que requiera la ejecución del contrato. 
+l) Aportar el personal técnico, equipo y medios auxiliares precisos para la buena ejecución del servicio 
+contratado. Todo el personal que sea necesario para cumplir las obligaciones que se deriven del contrato, 
+tanto fijo como eventual, tendrá el título facultativo o profesional adecuado a su cometido, y dependerá 
+exclusivamente de la empresa adjudicataria que tendrá todos los derechos y deberes inherentes a su 
+condición de empresario. 
+m) Guardar sigilo respecto a los datos o antecedentes que, no siendo públicos o notorios, estén relacionados 
+con el objeto del contrato y haya llegado a su conocimiento con ocasión del mismo. Todo ello sin perjuicio 
+de lo establecido en las cláusulas 23 y 24 del Pliego de Condiciones Generales. 
+n) Mantener un sistema de información de actuaciones, guardando un histórico de las mismas. Esta 
+información deberá ser suministrada a EMT en el formato electrónico que éste exija, dentro de los 
+estándares del mercado.  
+o) Asesorar de forma gratuita a EMT en los aspectos técnicos relacionados con las instalaciones de conexión 
+a la red de transporte y distribución, incluso manteniendo las conversaciones necesarias con la Sociedad 
+Distribuidora, tanto a las instalaciones objeto de este procedimiento como a aquellas de nueva creación 
+que EMT decidiera acometer, en este o en cualquier otro emplazamiento siempre dentro del término 
+municipal de Madrid. 
+p) Facturar mensualmente, con inclusión de curva de carga, consumos por períodos horarios, energía 
+reactiva, desglose de potencias máximas demandadas en cada uno de los períodos horarios y potencia 
+máxima mensual demandada. Asimismo, se deberá proporcionar el desglose de potencias cuarto horarias, 
+bien indicando sitio en Internet para consulta, bien enviando los datos por correo electrónico a la dirección 
+que EMT indique. 
+q) Designará un Gestor de Cuenta única con los siguientes cometidos:  
+a. Ser responsable máximo de la gestión del contrato objeto de esta licitación. Asimismo deberá 
+estar designada por el Adjudicatario la persona que realizará la coordinación operativa del 
+suministro para: 
+i. Garantizar la adecuada atención, información y resolución de las posibles incidencias 
+relacionadas con el suministro eléctrico, 
+ii. Proporcionar a EMT asistencia y asesoramiento en materia de contratación, facturación, 
+calidad de suministro y demás aspectos, 
+iii. Realizar las gestiones de modificación de potencia, tarifas y gestión de nuevas 
+acometidas o bajas para los suministros con titularidad de la EMT y bajo la supervisión 
+de ésta. 
+iv. Proporcionar a EMT toda la información que se requiera para optimizar la gestión del 
+suministro eléctrico (consumo total y por periodos horarios de energía activa y reactiva, 
+excesos de potencias, facturación) y en particular, las curvas de carga de potencias 
+=== page 9 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE 
+TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Página | 59 
+cuarto-horarias activas o las lecturas del maxímetro de potencia y las curvas de carga de 
+consumos horarios de energía activa y de reactiva. 
+r) El Adjudicatario pondrá a disposición de EMT un teléfono de atención al cliente disponible 24 horas todos 
+los días del año para resolver cualquier anomalía del suministro. 
+s) El Adjudicatario pondrá a disposición de EMT un servicio Web / plataforma online, propio a la que EMT 
+tendrá acceso permanente. Conteniendo a título orientativo: 
+• Curvas de carga. Información diaria y desagregada por horario, para cada punto de suministro. 
+• Potencia activa y reactiva (cuarto horaria). 
+• Energía activa y reactiva (horaria). 
+• Tablas y gráficas, para cada suministro. 
+• Consumo energía activa horaria acumulada al mes. 
+• Consumo de energía activa diaria para cada mes. 
+• Gráfica que recoja los máximo de potencia demandada. 
+• Facturas previstas, para cada punto de suministro y mes de facturación, como elemento de consulta, no 
+considerándose sustitutivo de la facturación. 
+• Estudio de potencias adecuada para cada punto de suministro. 
+• Informes de consumos (kWh) y de costos (€): 
+- Para cada mes y punto de suministro. 
+- En el año vigente, por mes y acumulado a la fecha del informe, 
+- Para años vencidos, para cada mes y acumulado al año 
+8. CONDICIONES DE CARÁCTER SOCIAL. 
+ 
+1º) Los bienes y servicios objeto del contrato se deben producir y desarrollar respetando las normas socio laborales 
+españolas, de la Unión Europea y de la Organización Internacional del Trabajo. 
+2º) En toda la documentación, publicidad, imagen o materiales que se aporte o sean necesarios para la ejecución del 
+contrato, deberá hacerse un uso no sexista del lenguaje, evitar cualquier imagen discriminatoria de las mujeres o 
+estereotipos sexistas, y fomentar con valores de igualdad la presencia equilibrada, la diversidad y la corresponsabilidad. 
+3º) La empresa adjudicataria tiene la obligación de adoptar las medidas de seguridad y salud en el trabajo que sean 
+obligatorias para prevenir de manera rigurosa los riesgos que puedan afectar a la vida, integridad y salud de las personas 
+trabajadoras, debiendo acreditar antes del inicio de la ejecución del contrato: 
+• Que las personas adscritas a la ejecución del contrato tienen formación e información en prevención. 
+• Justificar que los trabajadores han recibido los EPI,s. 
+• Que cuenta con una evaluación de riesgos y planificación de la actividad preventiva a aplicar durante la ejecución 
+del contrato. 
+4º) La empresa adjudicataria deberá acreditar mediante declaración responsable la afiliación y el alta en la Seguridad 
+Social de las personas trabajadoras destinadas a la ejecución del contrato, así como de las personas que participen en el 
+contrato como subcontratistas, en su caso.  
+La empresa adjudicataria deberá aportar la documentación que acredite el cumplimiento de lo indicado en los puntos 3 y 
+4, antes de la formalización del contrato. 
+Asimismo, a la firma del acta de recepción, deberá aportar informe relativo al cumplimiento durante la ejecución del 
+contrato, de las obligaciones sociales que le son de aplicación.  
+La no presentación del informe o si del mismo se deduce incumplimiento de dichas obligaciones, se penalizará conforme 
+se indica en el Apartado N del ANEXO I CCE. 
+ 
+=== page 10 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ANEXO X 
+PUNTOS DE SUMINISTRO POR LOTE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+=== page 11 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ 
+ 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 1 INDIVIDUAL EC Fuencarral C/ MAURICIO LEGENDRE, 52-1 ES0021000012940077XK0F 6.1A 300 800 800 800 800 1560 4.011.858
+P1 P2 P3 P4 P5 P6
+LOTE 2 INDIVIDUAL EC Carabanchel C/ VENTURA DIAZ BERNARDO, 4 ES0021000016799160NA0F 6.1A 900 1000 1000 1000 1000 1700 2.126.500
+P1 P2 P3 P4 P5 P6
+LOTE 3 INDIVIDUAL EC Entrevias CTRA ACCESO A ESTACIÓN DE AUTOBUSES, 11 ES0022000009127265AR1P 6.1A 1000 1000 1000 1000 1000 2200 2.179.374
+P1 P2 P3 P4 P5 P6
+LOTE 4 INDIVIDUAL Base / Ap. Recuerdo Plza DUQUE DE PASTRANA, 5, Sotano1 1 ES0021000015333923QG0F 6.1A 225 225 225 225 225 750 637.386
+P1 P2 P3 P4 P5 P6
+LOTE 5 INDIVIDUAL APARCAMIENTO Av. De Portugal AV AVENIDA PORTUGAL 00107 MT AP AR CA ES0022000008863912YK1P 6.1A 45 45 45 45 45 451 273.865
+P1 P2 P3 P4 P5 P6
+LOTE 6 INDIVIDUAL AGRUPACION DEPORTIVA C/ VIEJAS, 1, Bajo 1 ES0021000004822482FT1P 3.1A 55 55 55 0 0 0 58.463
+LOTE 6 INDIVIDUAL APARCAMIENTO Av. De Portugal AV AVENIDA PORTUGAL 00107 AT SO CO RR ES0022000008863931FV1P 3.1A 30 30 250 0 0 0 8.008
+LOTE 6 INDIVIDUAL APARCAMIENTO Marques Salam. Plza MARQUES DE SALAMANCA, 6-PROX , Bajo ES0021000004715290SB0F 3.1A 60 60 60 0 0 0 54.793
+LOTE 6 INDIVIDUAL APARCAMIENTO PLAZA MAYOR CALLE MAYOR, 90 ES0022000005731487CN1P 3.1A 60 60 140 0 0 0 63.967
+LOTE 6 BASES GRUAS BASE Mediodia CN CAMINO CHINA A VALLECAS 09999 TI AL MA CE ES0022000008208028XM1P 3.1A 31 31 31 0 0 0 55.568
+LOTE 6 BASES GRUAS BASE Mediodia CR CARRETERA VILLAVERDE VALLECAS 00004 *K AP AR CA ES0022000007244102YD1P 3.1A 13,2 13,2 13,2 0 0 0 61.733
+LOTE 6 INDIVIDUAL TELEFERICO DE MADRID C/CASA DE CAMPO,98 BAJO ES0021000004838116LV0F 3.1A 90 90 95 0 0 0 91.581
+LOTE 6 INDIVIDUAL TELEFERICO DE MADRID PSO DE PINTOR ROSALES 33, BAJO ES0021000004952129PL0F 3.1A 60 60 60 0 0 0 91.535
+LOTE GRUPO DENOMINACION DIRECCION
+LOTE GRUPO DENOMINACION DIRECCION
+LOTE GRUPO DENOMINACION DIRECCION
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+TARIFA 
+ACCESOLOTE GRUPO DENOMINACION DIRECCION CUPS
+CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑO
+CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+=== page 12 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ 
+ 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 7 INDIVIDUAL APARCAMIENTO Almagro C/ ALMAGRO, 15-1, Bajo ES0021000004989719XG0F 3.0A 144 144 144 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO Almagro CL CALLE ALMAGRO 00030 *A AP AR C ES0022000006173332AG1P 3.0A 66 66 66 0 0 0 250.685
+LOTE 7 INDIVIDUAL APARCAMIENTO Chueca Plza VAZQUEZ DE MELLA, 9-PROX ES0021000004746454JX0F 3.0A 28,8 28,8 28,8 0 0 0 62.528
+LOTE 7 INDIVIDUAL APARCAMIENTO Chueca PZ PLAZA VAZQUEZ DE MELLA 00012 *C SO CO RR ES0022000007890489GG1P 3.0A 25 25 25 0 0 0 4
+LOTE 7 INDIVIDUAL APARCAMIENTO J. Benavente Plza JACINTO BENAVENTE, 1-2, Bajo ES0021000005280178BL1P 3.0A 55 55 55 0 0 0 131.473
+LOTE 7 INDIVIDUAL APARCAMIENTO J. Benavente PZ PLAZA JACINTO BENAVENTE 00003 *C SO CO RR ES0022000007898796CP1P 3.0A 60 60 60 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO Marques Salam. Plza MARQUES DE SALAMANCA, 6-PROX , Bajo A ES0021000004715291SN0F 3.0A 41,5 41,5 41,5 0 0 0 45
+LOTE 7 INDIVIDUAL APARCAMIENTO Mdo. Barceló BARCELO 00006  PA RK IN ES0022000009053539VJ1P 3.0A 150 150 150 0 0 0 213.035
+LOTE 7 INDIVIDUAL APARCAMIENTO Mdo. Barceló BARCELO 00006  SO PA RK ES0022000009053494SZ1P 3.0A 45 45 45 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO Montalban C/ MONTALBAN, 3-PROX 1 esc. 2, Bajo ES0021000004716828JP1P 3.0A 34,64 34,64 34,64 0 0 0 123.903
+LOTE 7 INDIVIDUAL APARCAMIENTO Orense AV AVENIDA BRASIL 00003 *C AP AR C2 ES0022000007666698AA1P 3.0A 35 35 35 0 0 0 42.971
+LOTE 7 INDIVIDUAL APARCAMIENTO Orense AV AVENIDA BRASIL 00004 *C SO CO R2 ES0022000007666695AT1P 3.0A 16,5 16,5 16,5 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO Plaza Colon C/GOYA, 2 ES0022000009110932MK1P 3.0A 150 150 150 0 0 0 9.538
+LOTE 7 INDIVIDUAL APARCAMIENTO Plaza de España Plza ESPAÑA, 1-1, Bajo C ES0021000005010019HH0F 3.0A 90 90 155 0 0 0 226.967
+LOTE 7 INDIVIDUAL APARCAMIENTO Plaza de España Plza ESPAÑA, 1-1, Bajo D ES0021000005010020HL0F 3.0A 2 2 95 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO PLAZA MAYOR ZARAGOZA, 10 ES0022000007882016AH1P 3.0A 2 2 70 0 0 0 175
+LOTE 7 INDIVIDUAL APARCAMIENTO Recoletos P.º RECOLETOS, 10-1, Bajo 2 ES0021000004903879GT0F 3.0A 41,5 41,5 41,5 0 0 0 19
+LOTE 7 INDIVIDUAL APARCAMIENTO San Epifanio C/ SAN EPIFANIO, 9, Bajo GARA ES0021000012170452JE0F 3.0A 60 60 60 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO San Epifanio C/ SAN EPIFANIO, 9-1, Bajo GARA ES0021000011989306GR0F 3.0A 60 60 60 0 0 0 4.682
+LOTE 7 INDIVIDUAL APARCAMIENTO Villa de Paris CL CALLE MARQUES DE LA ENSENADA 00016 *P AP AR C ES0022000006180968JG1P 3.0A 22,94 22,94 22,94 0 0 0 68.343
+LOTE 7 INDIVIDUAL APARCAMIENTO Villa de Paris CL CALLE MARQUES DE LA ENSENADA 00016 *P SO CO RR ES0022000006180969JM1P 3.0A 42,9 42,9 42,9 0 0 0 0
+LOTE 7 INDIVIDUAL APARCAMIENTO WANDA AVDA. DE ARCENTALES, S/N ES0022000009121553FQ1P 3.0A 27,7 27,7 27,7 0 0 0 2.775
+LOTE 7 BASES GRUAS BASE Colón Plza COLON, 3, Bajo 2 ES0021000005280984TC0F 3.0A 19,8 19,8 19,8 0 0 0 0
+LOTE 7 BASES GRUAS BASE Colón PZ PLAZA COLON 00001 * GA RA J1 ES0022000006002884KD1P 3.0A 30 30 30 0 0 0 147.325
+LOTE 7 BASES GRUAS BASE Pso. Imperial C/ SANTA MARIA LA REAL DE NIEVA, 5 ES0021000005298492AW0F 3.0A 110 110 110 0 0 0 308.232
+LOTE 7 BASES GRUAS BASE Pso. Imperial C/ SANTA MARIA LA REAL DE NIEVA, 5-1 ES0021000005298493AA0F 3.0A 70 70 70 0 0 0 0
+LOTE 7 BASES GRUAS BASE Vicalvaro CL CALLE FORJAS 00014  PA RK IN ES0022000008847413WJ1P 3.0A 55 55 55 0 0 0 139.678
+LOTE 7 INDIVIDUAL CARGADORES WANDA AVDA. DE ARCENTALES, S/N ES0022000009121552FS1P 3.0A 30 30 30 0
+LOTE 7 BASES GRUAS GRUA Mar de Kara CL CALLE MAR DE KARA 00009 * OF IC NA ES0022000007210469QW1P 3.0A 15,1 15,1 15,1 0 0 0 472
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑOLOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 13 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 7 INDIVIDUAL LINEA INDUCCION C/OLAS 56, BIS ES0021000021683580LM0F 3.0A 100 100 100 0 0 0 79.655
+LOTE 7 INDIVIDUAL LINEA INDUCCION PLAZA BEATA MARIA ANA DE JESUS, 7 ES0021000021682519LW0F 3.0A 100 100 100 0 0 0 39.943
+LOTE 7 INDIVIDUAL PAR Altimiras C/ FRANCISCO ALTIMIRAS, 4-1 ES0021000013077843CV1P 3.0A 15,001 15,001 15,001 0 0 0 17.080
+LOTE 7 INDIVIDUAL PAR Elvira CL CALLE ELVIRA 00042 * PA RK IN ES0022000008726408PB1P 3.0A 75 75 75 0 0 0 29.233
+LOTE 7 INDIVIDUAL PAR Ginzo Limia C/ GINZO DE LIMIA, 66, Sotano1 GARJ ES0021000015771154MM0F 3.0A 55 55 55 0 0 0 23.162
+LOTE 7 INDIVIDUAL PAR Pradillo CL CALLE PRADILLO 00031  AP AR CA ES0022000008737503FC1P 3.0A 15,01 15,01 15,01 0 0 0 12.727
+P1 P2 P3 P4 P5 P6
+LOTE 8 BICIMAD BICIMAD ALCALA. CL CALLE ALCALA 00047 BI BI CI S ES0022000009054575QZ1P 2.1 DH A       10,39 10,392 0 0 0 0 3.618
+LOTE 8 BICIMAD BICIMAD CARRERA DE SAN JERONIMO C/ CARRERA DE SAN JERONIMO, 1-PROX 1 ES0021000019973655XS0F 2.1 DH A       10,39 10,392 0 0 0 0 6.324
+LOTE 8 BICIMAD BICIMAD CIUDAD DE BARCELONA AV AVENIDA CIUDAD DE BARCELONA 00002 BI BI CI CL ES0022000009055009NB1P 2.1 DH A       10,39 10,392 0 0 0 0 6.832
+LOTE 8 BICIMAD BICIMAD ESPAÑA PZ PLAZA ESPAÑA 00018 BI BI CI CL ES0022000009051517KS1P 2.1 DH A       10,39 10,392 0 0 0 0 6.353
+LOTE 8 BICIMAD BICIMAD MONTERA C/ MONTERA, 48-PROX 2 ES0021000019962305TG0F 2.1 DH A       10,39 10,392 0 0 0 0 5.573
+LOTE 8 BICIMAD BICIMAD SEGOVIA SEGOVIA, 26 ES0022000009101264EJ1P 2.1 DH A       10,39 10,392 0 0 0 0 3.523
+LOTE 8 BICIMAD BICIMAD VELAZQUEZ CL CALLE VELAZQUEZ 00134  BI CI S ES0022000009072180TR1P 2.1 DH A       10,39 10,392 0 0 0 0 3.837
+P1 P2 P3 P4 P5 P6
+LOTE 9 BICIMAD BICIMAD ALCALA CL CALLE ALCALA 00131 BI B IC IS ES0022000009054401DR1P 2.0 DH A       3,46 3,464 0 0 0 0 3.345
+LOTE 9 BICIMAD BICIMAD ALCALA. CL CALLE ALCALA 00095 BI B IC IS ES0022000009053865PV1P 2.0 DH A       3,46 3,464 0 0 0 0 3.976
+LOTE 9 BICIMAD BICIMAD ALCANTARA CL CALLE ALCANTARA 00004 BI B IC IS ES0022000009053834FD1P 2.0 DH A       3,46 3,464 0 0 0 0 3.763
+LOTE 9 BICIMAD BICIMAD ALFONSO XII CL CALLE ALFONSO XII 00056 BI BI CI S ES0022000009052416ZV1P 2.0 DH A       3,46 3,464 0 0 0 0 3.660
+LOTE 9 BICIMAD BICIMAD ALMADEN CL CALLE ALMADEN 00038 BI BI CI S ES0022000009053905XB1P 2.0 DH A       3,46 3,46 0 0 0 0 3.924
+LOTE 9 BICIMAD BICIMAD ALMAGRO CL CALLE ALMAGRO 00002 BI B IC IS ES0022000009054953XR1P 2.0 DH A       3,46 3,464 0 0 0 0 3.428
+LOTE 9 BICIMAD BICIMAD AYALA CL CALLE AYALA 00044 BI B IC IS ES0022000009054394PV1P 2.0 DH A       3,46 3,464 0 0 0 0 3.998
+LOTE 9 BICIMAD BICIMAD AYALA CL CALLE AYALA 00104 BI B IC IS ES0022000009054403DA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.727
+LOTE 9 BICIMAD BICIMAD BUSTAMANTE CL CALLE BUSTAMANTE 00020 BI BI CI CL ES0022000009054371FV1P 2.0 DH A       3,46 3,464 0 0 0 0 3.842
+LOTE 9 BICIMAD BICIMAD CARLOS CAMBRONERO PZ PLAZA CARLOS CAMBRONERO 00002 BI BI CI CL ES0022000009051533EP1P 2.0 DH A       3,46 3,46 0 0 0 0 3.256
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑO
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+LOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 14 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 9 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 9 BICIMAD BICIMAD CARMEN PZ PLAZA CARMEN 00001 BI BI CI S ES0022000009053839FZ1P 2.0 DH A       3,46 3,464 0 0 0 0 4.021
+LOTE 9 BICIMAD BICIMAD CARRERA SAN FRANCISCO CR CARRETERA SAN FRANCISCO 00001 BI BI CI S ES0022000009052846XX1P 2.0 DH A       3,46 3,464 0 0 0 0 3.599
+LOTE 9 BICIMAD BICIMAD CARRETAS CL CALLE CARRETAS 00008 BI BI CI S ES0022000009053399BB1P 2.0 DH A       3,46 3,46 0 0 0 0 3.614
+LOTE 9 BICIMAD BICIMAD CASTELLANA PE PASEO CASTELLANA 00043  BI CI S ES0022000009072187TP1P 2.0 DH A       3,464 3,464 0 0 0 0 5.001
+LOTE 9 BICIMAD BICIMAD CASTELLANA PE PASEO CASTELLANA 00044  BI CI S ES0022000009072177EK1P 2.0 DH A       5,2 5,196 0 0 0 0 3.087
+LOTE 9 BICIMAD BICIMAD CELENQUE PZ PLAZA CELENQUE 00001 BI PS RC BC ES0022000009051586RS1P 2.0 DH A       6,93 6,928 0 0 0 0 4.641
+LOTE 9 BICIMAD BICIMAD CERRO DE LA PLATA CL CALLE CERRO DE LA PLATA 00004 BI BI CI S ES0022000009052408ZD1P 2.0 DH A       3,46 3,464 0 0 0 0 3.770
+LOTE 9 BICIMAD BICIMAD CLAUDIO COELLO CL CALLE CLAUDIO COELLO 00019 BI B IC IS ES0022000009053870PE1P 2.0 DH A       3,46 3,464 0 0 0 0 3.831
+LOTE 9 BICIMAD BICIMAD COLOMBIA CL CALLE COLOMBIA 00009 W1 B IC IS ES0022000009072183TG1P 2.0 DH A       5,2 5,196 0 0 0 0 4.262
+LOTE 9 BICIMAD BICIMAD CONDE DE CASAL PZ PLAZA CONDE DE CASAL 00008 BI BI CI S ES0022000009052410ZB1P 2.0 DH A       3,46 3,464 0 0 0 0 3.486
+LOTE 9 BICIMAD BICIMAD CONDE DE ROMANONES CL CALLE CONDE DE ROMANONES 00002 BI BI CI S ES0022000009053869PK1P 2.0 DH A       3,46 3,464 0 0 0 0 3.987
+LOTE 9 BICIMAD BICIMAD CONDE DEL VALLE DE SUCHIL PZ PLAZA CONDE DEL VALLE DE SUCHIL 00004 BI B IC I ES0022000009053868PC1P 2.0 DH A       3,46 3,464 0 0 0 0 3.677
+LOTE 9 BICIMAD BICIMAD CORDON PZ PLAZA CORDON 00001 BI BI CI CL ES0022000009051593RE1P 2.0 DH A       3,46 3,464 0 0 0 0 3.649
+LOTE 9 BICIMAD BICIMAD DE LA CHOPERA PE PASEO CHOPERA 00002 W1 BI CI S ES0022000009072182TA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.768
+LOTE 9 BICIMAD BICIMAD DELICIAS. PE PASEO DELICIAS 00092 W1 BI CI S ES0022000009072184TM1P 2.0 DH A       3,46 3,464 0 0 0 0 3.361
+LOTE 9 BICIMAD BICIMAD DOCTOR ESQUERDO CL CALLE DOCTOR ESQUERDO 00161 BI BI CI CL ES0022000009053927BX1P 2.0 DH A       3,46 3,464 0 0 0 0 3.397
+LOTE 9 BICIMAD BICIMAD DOCTOR ESQUERDO CL CALLE DOCTOR ESQUERDO 00191 BI BI CI CL ES0022000009054135CB1P 2.0 DH A       3,46 3,464 0 0 0 0 3.365
+LOTE 9 BICIMAD BICIMAD ESPALTER CL CALLE ESPALTER 00003 BI BI CI CL ES0022000009054130CY1P 2.0 DH A       3,46 3,464 0 0 0 0 2.892
+LOTE 9 BICIMAD BICIMAD ESPIRITU SANTO CL CALLE ESPIRITU SANTO 00032 BI BI CI S ES0022000009053875DG1P 2.0 DH A       3,46 3,464 0 0 0 0 2.919
+LOTE 9 BICIMAD BICIMAD FELIPE II AV AVENIDA FELIPE II 00005 BI B IC IS ES0022000009053872DR1P 2.0 DH A       3,46 3,464 0 0 0 0 3.031
+LOTE 9 BICIMAD BICIMAD FERNANDO EL CATOLICO CL CALLE FERNANDO EL CATOLICO 00017 W1 BI CI S ES0022000009072328YB1P 2.0 DH A       5,2 5,196 0 0 0 0 4.517
+LOTE 9 BICIMAD BICIMAD FLORIDA. PE PASEO FLORIDA 00006  BI CI S ES0022000009072186TF1P 2.0 DH A       5,2 5,196 0 0 0 0 4.112
+LOTE 9 BICIMAD BICIMAD GENERAL PERON AV AVENIDA GENERAL PERON 00004 W1 BI CI S ES0022000009072176EC1P 2.0 DH A       3,46 3,464 0 0 0 0 3.783
+LOTE 9 BICIMAD BICIMAD GENERAL PERON AV AVENIDA GENERAL PERON 00036 W1 BI CI S ES0022000009074206LA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.035
+LOTE 9 BICIMAD BICIMAD GOYA CL CALLE GOYA 00018 BI B IC IS ES0022000009053850PW1P 2.0 DH A       3,46 3,464 0 0 0 0 4.294
+LOTE 9 BICIMAD BICIMAD GOYA CL CALLE GOYA 00103 BI B IC IS ES0022000009054391PZ1P 2.0 DH A       5,2 5,196 0 0 0 0 3.935
+LOTE 9 BICIMAD BICIMAD HERMOSILLA CL CALLE HERMOSILLA 00073 BI B IC IS ES0022000009053897XA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.491
+LOTE 9 BICIMAD BICIMAD JACINTO BENAVENTE PZ PLAZA JACINTO BENAVENTE 00003 BI BI CI S ES0022000009052850XZ1P 2.0 DH A       3,46 3,464 0 0 0 0 3.306
+LOTE 9 BICIMAD BICIMAD JESUS CL CALLE JESUS 00004 BI BI CI S ES0022000009053846FK1P 2.0 DH A       3,46 3,464 0 0 0 0 3.287
+LOTE 9 BICIMAD BICIMAD JORGE JUAN CL CALLE JORGE JUAN 00131 BI B IC IS ES0022000009053836FB1P 2.0 DH A       3,46 3,464 0 0 0 0 3.213
+LOTE 9 BICIMAD BICIMAD JOSE GUTIERREZ ABASCAL CL CALLE JOSE GUTIERREZ ABASCAL 00002 W1 BI CI S ES0022000009074203LT1P 2.0 DH A       5,2 5,196 0 0 0 0 3.493
+LOTE 9 BICIMAD BICIMAD JOSE ORTEGA Y GASSET CL CALLE JOSE ORTEGA Y GASSET 00034 BI B IC IS ES0022000009055646VG1P 2.0 DH A       3,46 3,464 0 0 0 0 4.084
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑOLOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 15 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 9 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 9 BICIMAD BICIMAD LA CEBADA CEBADA 00001 BI BI CI CL ES0022000009050436CS1P 2.0 DH A       5,2 5,196 0 0 0 0 3.943
+LOTE 9 BICIMAD BICIMAD MANUEL SILVELA CL CALLE MANUEL SILVELA 00020 W1 BI CI S ES0022000009074205LW1P 2.0 DH A       5,2 5,196 0 0 0 0 3.634
+LOTE 9 BICIMAD BICIMAD MARIA DE GUZMAN CL CALLE MARIA DE GUZMAN 00058  BI CI S ES0022000009072240WS1P 2.0 DH A       3,46 3,464 0 0 0 0 3.287
+LOTE 9 BICIMAD BICIMAD MARIA FRANCISCA CL CALLE MARIA FRANCISCA 00003 W1 BI CI S ES0022000009072330YJ1P 2.0 DH A       5,2 5,196 0 0 0 0 4.925
+LOTE 9 BICIMAD BICIMAD MARQUES DE LA ENSENADA CL CALLE MARQUES DE LA ENSENADA 00016 BI BI CI CL ES0022000009051528EA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.722
+LOTE 9 BICIMAD BICIMAD MARTIRES CONCEPCIONISTAS CL CALLE MARTIRES CONCEPCIONISTAS 00002 BI  BI CI ES0022000009053841FQ1P 2.0 DH A       5,2 5,196 0 0 0 0 4.645
+LOTE 9 BICIMAD BICIMAD MEDITERRANEO AV AVENIDA DEL MEDITERRANEO 00019 BI BI CI S ES0022000009052406ZF1P 2.0 DH A       3,46 3,464 0 0 0 0 3.521
+LOTE 9 BICIMAD BICIMAD MENDEZ ALVARO CL CALLE MENDEZ ALVARO 00007 BI BI CI CL ES0022000009054372FH1P 2.0 DH A       3,46 3,464 0 0 0 0 3.341
+LOTE 9 BICIMAD BICIMAD MENENDEZ PELAYO AV AVENIDA MENENDEZ PELAYO 00003 BI B IC IS ES0022000009053899XM1P 2.0 DH A       5,2 5,196 0 0 0 0 3.451
+LOTE 9 BICIMAD BICIMAD MENENDEZ PELAYO AV AVENIDA MENENDEZ PELAYO 00038 BI BI CI CL ES0022000009049948EX1P 2.0 DH A       5,2 5,196 0 0 0 0 4.310
+LOTE 9 BICIMAD BICIMAD MENENDEZ PELAYO CL CALLE ANUNCIACION 00002 DU BI CI CL ES0022000009054373FL1P 2.0 DH A       5,2 5,196 0 0 0 0 3.764
+LOTE 9 BICIMAD BICIMAD MENENDEZ PELAYO CL CALLE POETA ESTEBAN VILLEGAS 00020 BI BI CI CL ES0022000009049943EM1P 2.0 DH A       5,2 5,196 0 0 0 0 3.374
+LOTE 9 BICIMAD BICIMAD MIGUEL MOYA CL CALLE MIGUEL MOYA 00004 BI BI CI S ES0022000009053878DF1P 2.0 DH A       3,46 3,464 0 0 0 0 3.007
+LOTE 9 BICIMAD BICIMAD OLMOS PE PASEO OLMOS 00028 W1 BI CI S ES0022000009072245WC1P 2.0 DH A       5,2 5,196 0 0 0 0 4.197
+LOTE 9 BICIMAD BICIMAD ORENSE CL CALLE ORENSE 00012 W1 BI CI S ES0022000009072181TW1P 2.0 DH A       3,46 3,464 0 0 0 0 4.632
+LOTE 9 BICIMAD BICIMAD ORENSE CL CALLE ORENSE 00036 W1 BI CI S ES0022000009072185TY1P 2.0 DH A       5,2 5,196 0 0 0 0 3.452
+LOTE 9 BICIMAD BICIMAD PALOS DE LA FRONTERA CL CALLE PALOS DE LA FRONTERA 00044 BI BI CI CL ES0022000009049946EP1P 2.0 DH A       5,2 5,196 0 0 0 0 3.595
+LOTE 9 BICIMAD BICIMAD PINTOR ROSALES PE PASEO PINTOR ROSALES 00002 BI BI CI S ES0022000009053866PH1P 2.0 DH A       5,2 5,196 0 0 0 0 3.348
+LOTE 9 BICIMAD BICIMAD PRADO PE PASEO PRADO 00048 BI BI CI S ES0022000009053874DA1P 2.0 DH A       3,46 3,464 0 0 0 0 3.042
+LOTE 9 BICIMAD BICIMAD PROVINCIA PZ PLAZA PROVINCIA 00003 BI BI CI CL ES0022000009051521KL1P 2.0 DH A       3,46 3,464 0 0 0 0 3.510
+LOTE 9 BICIMAD BICIMAD QUINTANA. CL CALLE QUINTANA 00013 BI BI CI S ES0022000009052849XJ1P 2.0 DH A       3,46 3,464 0 0 0 0 3.174
+LOTE 9 BICIMAD BICIMAD RAIMUNDO FERNANDEZ VILLAVERDE. CL CALLE DULCINEA 00003 W1 BI CI S ES0022000009072179TT1P 2.0 DH A       3,46 3,464 0 0 0 0 3.367
+LOTE 9 BICIMAD BICIMAD SALESAS CL CALLE CONDE DE XIQUENA 00015 BI BI CI S ES0022000009053838FJ1P 2.0 DH A       3,46 3,464 0 0 0 0 3.252
+LOTE 9 BICIMAD BICIMAD SAN BERNARDO CL CALLE SAN BERNARDO 00024 BI BI CI S ES0022000009053847FE1P 2.0 DH A       3,46 3,464 0 0 0 0 2.732
+LOTE 9 BICIMAD BICIMAD SAN FRANCISCO PZ PLAZA SAN FRANCISCO 00005 BI BI CI S ES0022000009055222KV1P 2.0 DH A       5,2 5,196 0 0 0 0 3.608
+LOTE 9 BICIMAD BICIMAD SAN ILDEFONSO PZ PLAZA SAN ILDEFONSO 00004 BI BI CI S ES0022000009053864PQ1P 2.0 DH A       3,46 3,464 0 0 0 0 3.473
+LOTE 9 BICIMAD BICIMAD SAN JUAN DE LA CRUZ. PZ PLAZA SAN JUAN DE LA CRUZ 00011  BI CI S ES0022000009072244WL1P 2.0 DH A       5,2 5,196 0 0 0 0 3.859
+LOTE 9 BICIMAD BICIMAD SAN MIGUEL PZ PLAZA SAN MIGUEL 00001 BI BI CI S ES0022000009052839XA1P 2.0 DH A       3,46 3,464 0 0 0 0 2.723
+LOTE 9 BICIMAD BICIMAD SAN VICENTE FERRER CL CALLE SAN VICENTE FERRER 00064 BI BI CI S ES0022000009054572QB1P 2.0 DH A       3,46 3,464 0 0 0 0 3.750
+LOTE 9 BICIMAD BICIMAD SANTA ENGRACIA CL CALLE SANTA ENGRACIA 00012 BI B IC IS ES0022000009055596ST1P 2.0 DH A       3,46 3,464 0 0 0 0 3.218
+LOTE 9 BICIMAD BICIMAD SEGOVIA PRETIL DE LOS CONSEJOS, 11, W1 ES0022000009087649MZ1P 2.0 DH A       5,196 5,196 0 0 0 0 3.163
+LOTE 9 BICIMAD BICIMAD SERRANO CL CALLE SERRANO 00008  BI CI S ES0022000009055897MW1P 2.0 DH A       5,2 5,196 0 0 0 0 3.785
+LOTE 9 BICIMAD BICIMAD SERRANO CL CALLE SERRANO 00032 BI B IC IS ES0022000009055597SR1P 2.0 DH A       6,93 6,928 0 0 0 0 4.528
+LOTE 9 BICIMAD BICIMAD VENTURA RODRIGUEZ CL CALLE VENTURA RODRIGUEZ 00002 BI BI CI S ES0022000009055011NJ1P 2.0 DH A       3,46 3,464 0 0 0 0 4.011
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+=== page 16 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 1º 1 ES0021000008515139VF0F 2.0A 3,3 0 0 0 0 0 1.564
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 1º 2 ES0021000008515132VT0F 2.0A 3,3 0 0 0 0 0 1.209
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 2º 3 ES0021000008515141VD0F 2.0A 3,3 0 0 0 0 0 1.569
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 2º 4 ES0021000008515134VW0F 2.0A 3,3 0 0 0 0 0 1.070
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 3º 5 ES0021000008515143VB0F 2.0A 3,3 0 0 0 0 0 960
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 3º 6 ES0021000008515136VG0F 2.0A 3,3 0 0 0 0 0 1.034
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 4º 7 ES0021000008515145VJ0F 2.0A 3,3 0 0 0 0 0 1.124
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 4, 4º 8 ES0021000008515138VY0F 2.0A 3,3 0 0 0 0 0 644
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 1º 1 ES0021000008515147VS0F 2.0A 3,3 0 0 0 0 0 2.100
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 1º 2 ES0021000008515148VQ0F 2.0A 3,3 0 0 0 0 0 1.675
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 2º 3 ES0021000008515149VV0F 2.0A 3,3 0 0 0 0 0 1.439
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 2º 4 ES0021000008515150VH0F 2.0A 3,3 0 0 0 0 0 1.138
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 3º 5 ES0021000008515151VL0F 2.0A 3,3 0 0 0 0 0 1.142
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 3º 6 ES0021000008515152VC0F 2.0A 3,3 0 0 0 0 0 1.361
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 4º 7 ES0021000008515153VK0F 2.0A 3,3 0 0 0 0 0 624
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 5, 4º 8 ES0021000008515154VE0F 2.0A 3,3 0 0 0 0 0 815
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 1º 1 ES0021000008515156HR0F 2.0A 3,3 0 0 0 0 0 3.969
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 1º 2 ES0021000008515157HW0F 2.0A 3,3 0 0 0 0 0 1.174
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 2º 3 ES0021000008515158HA0F 2.0A 3,3 0 0 0 0 0 1.070
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 2º 4 ES0021000008515159HG0F 2.0A 3,3 0 0 0 0 0 1.311
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 3º 5 ES0021000008515160HM0F 2.0A 3,3 0 0 0 0 0 836
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 3º 6 ES0021000008515161HY0F 2.0A 3,3 0 0 0 0 0 1.155
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 4º 7 ES0021000008515162HF0F 2.0A 3,3 0 0 0 0 0 732
+LOTE 10 TAVERNES APARTAMENTO TAVERNES Avda MARINA, 53 esc. 6, 4º 8 ES0021000008515163HP0F 2.0A 3,3 0 0 0 0 0 672
+LOTE 10 ASEOS ASEO AGATA Plza AGATA, 1-PROX 1 ES0021000004503684SM1P 2.0A 6,6 0 0 0 0 0 1.424
+LOTE 10 ASEOS ASEO ALZOLA C/ ALZOLA, 1-PROX , Bajo ES0021000011582953TN0F 2.0A 7,7 0 0 0 0 0 1.564
+LOTE 10 ASEOS ASEO BACARES CL CALLE BACARES 00019 CC AS EO ES0022000008246163NY1P 2.0A 7,7 0 0 0 0 0 2.214
+LOTE 10 ASEOS ASEO BARCELO C/ BARCELO, 1-PROX , Bajo ES0021000017772524NF0F 2.0A 4,6 0 0 0 0 0 223
+LOTE 10 ASEOS ASEO BEATA MARIA ANA DE JESUS Plza BEATA MARIA ANA DE JESUS, 7-PROX 1, Bajo ES0021000011582987WT0F 2.0A 7,7 0 0 0 0 0 206
+LOTE 10 ASEOS ASEO CASTELLANA P.º CASTELLANA, 164-PROX , Bajo ES0021000012548471GJ0F 2.0A 6,9 0 0 0 0 0 2.654
+LOTE 10 ASEOS ASEO CASTILLA Plza CASTILLA, 20, Bajo ES0021000011586525VL0F 2.0A 3,45 0 0 0 0 0 11.381
+LOTE 10 ASEOS ASEO CONCEPCION DE LA OLIVA CL CALLE CONCEPCION DE LA OLIVA 00025  AS EO ES0022000008244377AZ1P 2.0A 7,7 0 0 0 0 0 201
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑOLOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 17 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 10 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 10 ASEOS ASEO COSTANILLA ANGELES CL CALLE DE LOS ANGELES 00015 CC AS EO ES0022000008204456SK1P 2.0A 7,7 0 0 0 0 0 238
+LOTE 10 ASEOS ASEO CUATRO CAMINOS GL GLORIETA CUATRO CAMINOS 00006 CC AS EO ES0022000007732774RT1P 2.0A 8,8 0 0 0 0 0 351
+LOTE 10 ASEOS ASEO CUATRO CAMINOS Glta CUATRO CAMINOS, 4-3, Bajo ES0021000004997782SV0F 2.0A 1,5 0 0 0 0 0 709
+LOTE 10 ASEOS ASEO DOCTOR ESQUERDO CL CALLE DOCTOR ESQUERDO 00186 CC AS EO ES0022000008239803BV1P 2.0A 6,9 0 0 0 0 0 206
+LOTE 10 ASEOS ASEO DUQUE DE RIVAS CL CALLE DUQUE DE RIVAS 00005 CC AS EO ES0022000008504569TF1P 2.0A 6,9 0 0 0 0 0 414
+LOTE 10 ASEOS ASEO EMBAJADORES Glta EMBAJADORES, 2-PROX , Bajo Dch ES0021000010647220AB1P 2.0A 8,8 0 0 0 0 0 323
+LOTE 10 ASEOS ASEO EMBAJADORES Glta EMBAJADORES, 8, Bajo ES0021000013785653KW0F 2.0A 4,6 0 0 0 0 0 1.610
+LOTE 10 ASEOS ASEO ESFINGE CL CALLE ESFINGE 00076 CC AS EO ES0022000008576948LM1P 2.0A 6,9 0 0 0 0 0 1.753
+LOTE 10 ASEOS ASEO FEDERICO GARCIA LORCA PE PASEO FEDERICO GARCIA LORCA 00001  KI OS CO ES0022000007099039RF1P 2.0A 2,2 0 0 0 0 0 1.040
+LOTE 10 ASEOS ASEO FRANCISCO SILVELA C/ FRANCISCO SILVELA, 52-PROX ES0021000011655014MZ0F 2.0A 7,7 0 0 0 0 0 1.228
+LOTE 10 ASEOS ASEO FUENTE DE LIMA C/ FUENTE DE LIMA, 22-PROX ES0021000013498694XZ0F 2.0A 6,9 0 0 0 0 0 1.313
+LOTE 10 ASEOS ASEO GENERAL RICARDOS C/ GENERAL RICARDOS, 155-PROX , Bajo ES0021000012582224TW0F 2.0A 6,9 0 0 0 0 0 1.164
+LOTE 10 ASEOS ASEO GRAN VIA DEL SURESTE AV AVENIDA GRAN VIA DEL SURESTE 09999 CD CA SE TA ES0022000008928480PM1P 2.0A 4,6 0 0 0 0 0 767
+LOTE 10 ASEOS ASEO HACIENDA DE PAVONES CL CALLE HACIENDA DE PAVONES 00215 C IN TE RC ES0022000008411445EX1P 2.0A 6,9 0 0 0 0 0 4.294
+LOTE 10 ASEOS ASEO JESUS DEL PINO CL CALLE JESUS DEL PINO 00001 CC AS EO ES0022000008481118SQ1P 2.0A 6,9 0 0 0 0 0 238
+LOTE 10 ASEOS ASEO LA BAÑEZA C/ LA BAÑEZA, 38-PROX , Bajo ES0021000012582221EE0F 2.0A 6,9 0 0 0 0 0 1.710
+LOTE 10 ASEOS ASEO LAGO MICHIGAN CL CALLE LAGO MICHIGAN 00002 CC EV AC UA ES0022000008578058KB1P 2.0A 6,9 0 0 0 0 0 1.588
+LOTE 10 ASEOS ASEO LEGAZPI PZ PLAZA LEGAZPI 00003 *C UR IN AR ES0022000007689897EH1P 2.0A 9,2 0 0 0 0 0 449
+LOTE 10 ASEOS ASEO MANUEL BECERRA PZ PLAZA MANUEL BECERRA 09999  AS EO ES0022000008758942CT1P 2.0A 6,9 0 0 0 0 0 2.180
+LOTE 10 ASEOS ASEO MAQUEDA C/ MAQUEDA, 72-PROX ES0021000010942078ND0F 2.0A 7,7 0 0 0 0 0 1.718
+LOTE 10 ASEOS ASEO MAR DE CRISTAL GL GLORIETA MAR DE CRISTAL 00008  AS EO S ES0022000008492025YK1P 2.0A 6,9 0 0 0 0 0 6.922
+LOTE 10 ASEOS ASEO MELENDEZ VALDES C/ MELENDEZ VALDES, 67-PROX ES0021000013614160QC0F 2.0A 6,9 0 0 0 0 0 2.344
+LOTE 10 ASEOS ASEO MORALZARZAL C/ Moralzarzal, prox 61 ES0021000021344354JY0F 2.0A 4,6 0 0 0 0 0 4.294
+LOTE 10 ASEOS ASEO PINTOR ROSALES P.º PINTOR ROSALES, 58-PROX ES0021000015530208VF0F 2.0A 6,9 0 0 0 0 0 1.833
+LOTE 10 ASEOS ASEO PIO XII Avda PIO XII, 81-PROX , Bajo ES0021000012846720EK0F 2.0A 6,9 0 0 0 0 0 1.970
+LOTE 10 ASEOS ASEO PSO INFANTA ISABEL PE PASEO INFANTA ISABEL 00011 CC AS EO ES0022000008487945JN1P 2.0A 6,9 0 0 0 0 0 321
+LOTE 10 ASEOS ASEO RIBERA DEL MANZANARES C/ RIBERA DEL MANZANARES, 153-PROX , Bajo 1 ES0021000016182266PS0F 2.0A 6,9 0 0 0 0 0 1.057
+LOTE 10 ASEOS ASEO SAN CUGAT DEL VALLES C/ SAN CUGAT DEL VALLES, 13-PROX , Bajo 1 ES0021000016182272PK0F 2.0A 4,6 0 0 0 0 0 1.733
+LOTE 10 ASEOS ASEO SAN ILLAN P.º SAN ILLAN, 59-PROX ES0021000017923964HS0F 2.0A 4,6 0 0 0 0 0 1.891
+LOTE 10 ASEOS ASEO SANTA ADELA CL CALLE SANTA ADELA 00015 CC AS EO ES0022000008246162NM1P 2.0A 7,7 0 0 0 0 0 2.238
+LOTE 10 ASEOS ASEO SANTA EUGENIA AV AVENIDA SANTA EUGENIA 00001 UR UR IN AR ES0022000008251894PX1P 2.0A 7,7 0 0 0 0 0 295
+LOTE 10 ASEOS ASEO SANTA PETRONILA CL CALLE SANTA PETRONILA 00009 CC AS EO ES0022000008568752FC1P 2.0A 5,75 0 0 0 0 0 323
+LOTE 10 ASEOS ASEO SESEÑA C/ SESEÑA, 93-PROX , Bajo ES0021000012582225TA0F 2.0A 6,9 0 0 0 0 0 1.476
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+=== page 18 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 10 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 10 ASEOS ASEO TORTOSA C/ TORTOSA, 8-PROX , Bajo ES0021000011583030AC0F 2.0A 7,7 0 0 0 0 0 422
+LOTE 10 ASEOS ASEO TREN DE ARGANDA TREN DE ARGANDA 00012 CC UR IN AR ES0022000008251887PA1P 2.0A 7,7 0 0 0 0 0 1.814
+LOTE 10 ASEOS ASEOS MARQUES DE VIANA C/ MARQUES DE VIANA, 99 1  , BAJO ES0021000021273809MW0F 2.0A 4,6 0 0 0 0 0 288
+LOTE 10 BICIMAD BICIMAD ALBERTO ALCOCER Avda ALBERTO ALCOCER, 26-PROX 1 ES0021000020637171VG0F 2.0A 3,46 0 0 0 0 0 3.131
+LOTE 10 BICIMAD BICIMAD ALCALA C/ ALCALA, 27-PROX 1 ES0021000019973668BM0F 2.0A 3,46 0 0 0 0 0 2.732
+LOTE 10 BICIMAD BICIMAD ALTAMIRANO C/ ALTAMIRANO, 24-PROX ES0021000019965707XW0F 2.0A 3,46 0 0 0 0 0 3.302
+LOTE 10 BICIMAD BICIMAD ANTONIO MAURA C/ ANTONIO MAURA, 13-PROX ES0021000020222917SA0F 2.0A 3,46 0 0 0 0 0 3.178
+LOTE 10 BICIMAD BICIMAD ARCIPRESTE DE HITA C/ ARCIPRESTE DE HITA, 3-PROX , Bajo ES0021000019958878NG0F 2.0A 6,93 0 0 0 0 0 5.414
+LOTE 10 BICIMAD BICIMAD ATOCHA C/ ATOCHA, 54-PROX ES0021000019958694GG0F 2.0A 5,2 0 0 0 0 0 4.039
+LOTE 10 BICIMAD BICIMAD ATOCHA Rnda ATOCHA, 34-PROX , Bajo Ext ES0021000020010631PF0F 2.0A 3,46 0 0 0 0 0 3.529
+LOTE 10 BICIMAD BICIMAD AUGUSTO FIGUEROA C/ AUGUSTO FIGUEROA, 33-PROX ES0021000019973674BB0F 2.0A 3,46 0 0 0 0 0 2.461
+LOTE 10 BICIMAD BICIMAD CARLOS III C/ CARLOS III, 3-PROX ES0021000019958688AK0F 2.0A 3,46 0 0 0 0 0 3.029
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 106-PROX 1, Bajo BICI ES0021000020640870VT0F 2.0A 5,2 0 0 0 0 0 2.743
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 110-PROX 3, Bajo ES0021000020772343YM0F 2.0A 5,2 0 0 0 0 0 3.142
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 122-PROX ES0021000020643942NJ0F 2.0A 5,2 0 0 0 0 0 3.098
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 135-PROX , Bajo BICI ES0021000020639088PN0F 2.0A 5,2 0 0 0 0 0 3.315
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 164-PROX 1 ES0021000020639276QQ0F 2.0A 5,2 0 0 0 0 0 3.874
+LOTE 10 BICIMAD BICIMAD CASTELLANA P.º CASTELLANA, 4-PROX ES0021000019970306AR0F 2.0A 5,2 0 0 0 0 0 2.535
+LOTE 10 BICIMAD BICIMAD CEA BERMUDEZ C/ CEA BERMUDEZ, 59-PROX 1, Bajo BICI ES0021000020644098LP0F 2.0A 3,46 0 0 0 0 0 3.677
+LOTE 10 BICIMAD BICIMAD CHURRUCA C/ CHURRUCA, 2-PROX , Bajo BICI ES0021000019958981QS0F 2.0A 3,46 0 0 0 0 0 3.735
+LOTE 10 BICIMAD BICIMAD CLAUDIO COELLO C/ CLAUDIO COELLO, 43-PROX ES0021000019970290WP0F 2.0A 3,46 0 0 0 0 0 2.381
+LOTE 10 BICIMAD BICIMAD COLOREROS C/ COLOREROS, 1-PROX ES0021000020256194NE0F 2.0A 3,46 0 0 0 0 0 2.892
+LOTE 10 BICIMAD BICIMAD CONDE DUQUE C/ CONDE DUQUE, 22-1 ES0021000019953605NK0F 2.0A 3,46 0 0 0 0 0 3.042
+LOTE 10 BICIMAD BICIMAD DIEGO DE LEON C/ DIEGO DE LEON, 54-PROX , Bajo BICI ES0021000020643913BF0F 2.0A 3,46 0 0 0 0 0 3.660
+LOTE 10 BICIMAD BICIMAD DOCE DE OCTUBRE C/ DOCE DE OCTUBRE, 30-PROX ES0021000019970270RB0F 2.0A 5,2 0 0 0 0 0 3.631
+LOTE 10 BICIMAD BICIMAD DOCTOR ARCE Avda DOCTOR ARCE, 45-BIS , Bajo ES0021000020783427MA0F 2.0A 3,46 0 0 0 0 0 2.910
+LOTE 10 BICIMAD BICIMAD DOCTOR ESQUERDO C/ DOCTOR ESQUERDO, 99-PROX ES0021000020039174FF0F 2.0A 3,46 0 0 0 0 0 3.640
+LOTE 10 BICIMAD BICIMAD EMBAJADORES Glta EMBAJADORES, 18-PROX ES0021000019973693NF0F 2.0A 3,46 0 0 0 0 0 3.439
+LOTE 10 BICIMAD BICIMAD EMBAJADORES Glta EMBAJADORES, 7-PROX , Bajo ES0021000019956413CT0F 2.0A 5,2 0 0 0 0 0 3.029
+LOTE 10 BICIMAD BICIMAD ESPERANZA P.º ESPERANZA, 2-PROX A, Bajo ES0021000020646755LC0F 2.0A 3,46 0 0 0 0 0 3.373
+LOTE 10 BICIMAD BICIMAD FUENCARRAL C/ FUENCARRAL, 106-PROX , Bajo ES0021000019956448KN0F 2.0A 3,46 0 0 0 0 0 3.742
+LOTE 10 BICIMAD BICIMAD GENERAL ALVAREZ DE CASTRO C/ GENERAL ALVAREZ DE CASTRO, 6-PROX ES0021000020644531SG0F 2.0A 3,46 0 0 0 0 0 4.047
+LOTE 10 BICIMAD BICIMAD GENERAL MARTINEZ CAMPOS P.º GENERAL MARTINEZ CAMPOS, 25-PROX 1, Bajo BICI ES0021000020644594VK0F 2.0A 3,46 0 0 0 0 0 3.454
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑOLOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 19 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 10 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 10 BICIMAD BICIMAD GENERAL YAGÜE C/ GENERAL YAGÜE, 57-PROX ES0021000020644528SR0F 2.0A 3,46 0 0 0 0 0 4.149
+LOTE 10 BICIMAD BICIMAD GOYA C/ GOYA, 1-PROX 3, Bajo ES0021000020222788DN0F 2.0A 5,75 0 0 0 0 0 2.628
+LOTE 10 BICIMAD BICIMAD GUZMAN EL BUENO C/ GUZMAN EL BUENO, 2-PROX ES0021000020147603YZ0F 2.0A 5,2 0 0 0 0 0 3.384
+LOTE 10 BICIMAD BICIMAD HORTALEZA C/ HORTALEZA, 63-PROX 1 ES0021000019969553QF0F 2.0A 3,46 0 0 0 0 0 2.758
+LOTE 10 BICIMAD BICIMAD HORTALEZA C/ HORTALEZA, 75-PROX 1 ES0021000019969684ET0F 2.0A 5,2 0 0 0 0 0 3.003
+LOTE 10 BICIMAD BICIMAD IBIZA C/ IBIZA, 64-PROX 1 ES0021000019962590NJ0F 2.0A 3,46 0 0 0 0 0 3.317
+LOTE 10 BICIMAD BICIMAD INDEPENDENCIA Plza INDEPENDENCIA, 8-PROX 2 ES0021000019962490PM0F 2.0A 3,46 0 0 0 0 0 3.510
+LOTE 10 BICIMAD BICIMAD JACOMETREZO C/ JACOMETREZO, 1-PROX 5 ES0021000019958669AW0F 2.0A 5,2 0 0 0 0 0 3.228
+LOTE 10 BICIMAD BICIMAD JOSE ABASCAL C/ JOSE ABASCAL, 33-PROX 2, Bajo BICI ES0021000020639514GR0F 2.0A 5,2 0 0 0 0 0 3.707
+LOTE 10 BICIMAD BICIMAD JOSE ORTEGA Y GASSET C/ JOSE ORTEGA Y GASSET, 6-PROX 1, Bajo PREC ES0021000020080459PF0F 2.0A 3,46 0 0 0 0 0 3.521
+LOTE 10 BICIMAD BICIMAD JOSE ORTEGA Y GASSET C/ JOSE ORTEGA Y GASSET, 87-PROX ES0021000020637141SC0F 2.0A 3,46 0 0 0 0 0 3.209
+LOTE 10 BICIMAD BICIMAD JUAN BRAVO C/ JUAN BRAVO, 50-PROX , Bajo 1 ES0021000020639064FB0F 2.0A 3,46 0 0 0 0 0 3.393
+LOTE 10 BICIMAD BICIMAD LA HABANA P.º LA HABANA, 42-PROX ES0021000020668255BS0F 2.0A 3,46 0 0 0 0 0 2.945
+LOTE 10 BICIMAD BICIMAD LA HABANA P.º LA HABANA, 63-PROX ES0021000020668259BL0F 2.0A 3,46 0 0 0 0 0 3.023
+LOTE 10 BICIMAD BICIMAD LAVAPIES C/ LAVAPIES, 36-PROX 1 ES0021000019970118VC0F 2.0A 5,2 0 0 0 0 0 3.178
+LOTE 10 BICIMAD BICIMAD LOS ASTROS C/ LOS ASTROS, 2-PROX 2, Bajo ES0021000019978670KQ0F 2.0A 5,98 0 0 0 0 0 3.508
+LOTE 10 BICIMAD BICIMAD MANUELA MALASAÑA C/ MANUELA MALASAÑA, 3-PROX ES0021000019965774JT0F 2.0A 5,2 0 0 0 0 0 2.899
+LOTE 10 BICIMAD BICIMAD MARQUES DE CUBAS C/ MARQUES DE CUBAS, 23-PROX ES0021000020222878JX0F 2.0A 3,46 0 0 0 0 0 2.990
+LOTE 10 BICIMAD BICIMAD MENENDEZ PELAYO Avda MENENDEZ PELAYO, 11-PROX 2 ES0021000019962719HG0F 2.0A 4,6 0 0 0 0 0 3.989
+LOTE 10 BICIMAD BICIMAD MENENDEZ PELAYO Avda MENENDEZ PELAYO, 63-PROX 1 ES0021000019985122AM0F 2.0A 5,2 0 0 0 0 0 3.436
+LOTE 10 BICIMAD BICIMAD MESON DE PAREDES C/ MESON DE PAREDES, 35-PROX 1 ES0021000019970164LC0F 2.0A 3,46 0 0 0 0 0 2.680
+LOTE 10 BICIMAD BICIMAD MONCLOA Plza MONCLOA, 1-PROX 2, Bajo ES0021000019957011TT0F 2.0A 5,98 0 0 0 0 0 2.914
+LOTE 10 BICIMAD BICIMAD MORET P.º MORET, 9-PROX ES0021000019965689DF0F 2.0A 5,98 0 0 0 0 0 2.548
+LOTE 10 BICIMAD BICIMAD O'DONNELL C/ O'DONNELL, 30-PROX ES0021000020018139NV0F 2.0A 3,46 0 0 0 0 0 3.748
+LOTE 10 BICIMAD BICIMAD O'DONNELL C/ O'DONNELL, 52-PROX 2 ES0021000019969711TG0F 2.0A 3,46 0 0 0 0 0 3.412
+LOTE 10 BICIMAD BICIMAD PAVIA C/ PAVIA, 4-PROX 1 ES0021000019965253JP0F 2.0A 5,2 0 0 0 0 0 3.055
+LOTE 10 BICIMAD BICIMAD PEDRO ZEROLO Plza VAZQUEZ DE MELLA, 1-PROX ES0021000019962525DV0F 2.0A 3,46 0 0 0 0 0 3.324
+LOTE 10 BICIMAD BICIMAD PINTOR ROSALES P.º PINTOR ROSALES, 38-PROX 1, Bajo ES0021000019992241JV0F 2.0A 5,2 0 0 0 0 0 1.848
+LOTE 10 BICIMAD BICIMAD PIO BAROJA CL-PIO BAROJA,8 ES0021000019970073SK0F 2.0A 5,2 0 0 0 0 0 2.749
+LOTE 10 BICIMAD BICIMAD PRADO P.º PRADO, 1-PROX ES0021000019973651XB0F 2.0A 5,98 0 0 0 0 0 2.882
+LOTE 10 BICIMAD BICIMAD PRIM C/ PRIM, 4-PROX , Bajo BICI ES0021000019956420CF0F 2.0A 3,46 0 0 0 0 0 3.009
+LOTE 10 BICIMAD BICIMAD PUERTA DE TOLEDO C/ PUERTA DE TOLEDO, 1-PROX ES0021000020005555VZ0F 2.0A 5,2 0 0 0 0 0 3.543
+LOTE 10 BICIMAD BICIMAD RECOLETOS P.º RECOLETOS, 22-PROX , Bajo ES0021000019958710GC0F 2.0A 3,46 0 0 0 0 0 2.763
+LOTE GRUPO DENOMINACION DIRECCION CUPS TARIFA ACCESO POTENCIA CONTRATADA ESTIMACION CONSUMO KWH AÑO
+=== page 20 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+Continuación LOTE 10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 10 BICIMAD BICIMAD REPUBLICA ARGENTINA Plza REPUBLICA ARGENTINA, 7-PROX 2, Bajo BICI ES0021000020639104DM0F 2.0A 3,46 0 0 0 0 0 3.447
+LOTE 10 BICIMAD BICIMAD RIBERA DE CURTIDORES C/ RIBERA DE CURTIDORES, 28-PROX PR, Bajo ES0021000020122879NS0F 2.0A 5,2 0 0 0 0 0 3.378
+LOTE 10 BICIMAD BICIMAD RIOS ROSAS C/ RIOS ROSAS, 2-PROX ES0021000020638893TR0F 2.0A 3,46 0 0 0 0 0 3.165
+LOTE 10 BICIMAD BICIMAD SAN ANDRES C/ SAN ANDRES, 20-PROX , Bajo ES0021000019956989ER0F 2.0A 3,46 0 0 0 0 0 3.135
+LOTE 10 BICIMAD BICIMAD SAN BERNARDO C/ SAN BERNARDO, 85-PROX , Bajo ES0021000019956437KR0F 2.0A 5,98 0 0 0 0 0 3.311
+LOTE 10 BICIMAD BICIMAD SANTA ANA Plza SANTA ANA, 9-PROX ES0021000019962458YL0F 2.0A 5,2 0 0 0 0 0 4.361
+LOTE 10 BICIMAD BICIMAD SANTA CRUZ DE MARCENADO C/ SANTA CRUZ DE MARCENADO, 28-PROX , Bajo ES0021000019956897HR0F 2.0A 5,2 0 0 0 0 0 2.667
+LOTE 10 BICIMAD BICIMAD SANTA ENGRACIA C/ SANTA ENGRACIA, 129-PROX , Bajo BICI ES0021000020643935NY0F 2.0A 5,2 0 0 0 0 0 3.153
+LOTE 10 BICIMAD BICIMAD SANTA ENGRACIA C/ SANTA ENGRACIA, 168-PROX 1, Bajo BICI ES0021000020639502AN0F 2.0A 5,2 0 0 0 0 0 3.989
+LOTE 10 BICIMAD BICIMAD SANTA ISABEL C/ SANTA ISABEL, 32-PROX ES0021000020116576ZZ0F 2.0A 3,46 0 0 0 0 0 3.753
+LOTE 10 BICIMAD BICIMAD SANTA ISABEL C/ SANTA ISABEL, 52-PROX 2 ES0021000019962439YT0F 2.0A 5,2 0 0 0 0 0 3.161
+LOTE 10 BICIMAD BICIMAD SANTA MARIA DE LA CABEZA P.º SANTA MARIA DE LA CABEZA, 2-PROX 2 ES0021000019976431QP0F 2.0A 5,2 0 0 0 0 0 3.187
+LOTE 10 BICIMAD BICIMAD SANTA MARIA DE LA CABEZA P.º SANTA MARIA DE LA CABEZA, 58-PROX 1 ES0021000019965757NY0F 2.0A 5,2 0 0 0 0 0 4.134
+LOTE 10 BICIMAD BICIMAD SANTO DOMINGO Plza SANTO DOMINGO, 1-PROX 2 ES0021000019965146PQ0F 2.0A 5,2 0 0 0 0 0 3.283
+LOTE 10 BICIMAD BICIMAD SERRANO C/ SERRANO, 210-PROX , Bajo BICI ES0021000020643977ZW0F 2.0A 3,46 0 0 0 0 0 2.676
+LOTE 10 BICIMAD BICIMAD SERRANO C/ SERRANO, 50-PROX ES0021000019965142PN0F 2.0A 3,46 0 0 0 0 0 3.031
+LOTE 10 BICIMAD BICIMAD VALENCIA C/ VALENCIA, 1-PROX 2 ES0021000019962537XY0F 2.0A 5,2 0 0 0 0 0 3.989
+LOTE 10 BICIMAD BICIMAD VELAZQUEZ C/ VELAZQUEZ, 75-PROX ES0021000019962733HH0F 2.0A 5,2 0 0 0 0 0 3.237
+LOTE 10 INDIVIDUAL CASETA LEGAZPI Plza LEGAZPI, 2-PROX ES0021000016605174HE0F 2.0A 5,75 0 0 0 0 0 9
+LOTE 10 INDIVIDUAL CASETA OCAÑA C/ OCAÑA, 2-PROX 2 ES0021000017563991FS0F 2.0A 4,6 0 0 0 0 0 739
+LOTE 10 INDIVIDUAL CENTRO OPERACIONES BUENAVISTA Avda CARABANCHEL ALTO, 21 ES0021000018657019NZ0F 2.0A 9,2 0 0 0 0 0 8.331
+LOTE 10 INDIVIDUAL PMV CASTELLANA P.º CASTELLANA, 138-PROX 1 ES0021000005094811WD0F 2.0A 1,15 0 0 0 0 0 3.989
+TARIFA 
+ACCESO
+POTENCIA CONTRATADA ESTIMACION 
+CONSUMO KWH AÑOLOTE GRUPO DENOMINACION DIRECCION CUPS
+=== page 21 ===
+ 
+DIRECCIÓN FINANCIERA – ÁREA DE APROVISIONAMIENTO 
+SUMINISTRO DE ENERGIA ELECTRICA EN ALTA Y BAJA TENSION A VARIOS PUNTOS DE SUMINISTRO DE LA EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+ 
+ 
+EMPRESA MUNICIPAL DE TRANSPORTES DE MADRID, S.A. 
+Cerro de la Plata, 4. 28007 Madrid. Tel. 91 209 38 39. 
+Web: www.emtmadrid.es 
+V1 – Suministro procedimiento abierto 
+ANEXO XI 
+ 
+DETALLE DE CONSUMO ANUAL ESTIMADO EN KWH POR LOTE Y PERIODO HORARIO 
+ 
+ 
+ 
+ 
+P1 P2 P3 P4 P5 P6
+LOTE 1 EC Fuencarral 6.1A 251.348 745.704 149.244 332.063 635.399 1.898.100 4.011.858
+LOTE 2 EC Carabanchel 6.1A 90.433 363.731 60.287 133.587 255.112 1.223.351 2.126.500
+LOTE 3 EC Entrevias 6.1A 76.027 279.740 87.374 213.487 232.071 1.290.673 2.179.374
+LOTE 4 Base / Ap. Recuerdo 6.1A 70.269 91.022 28.949 46.646 99.010 301.490 637.386
+LOTE 5 Aparcamiento Av. De Portugal 6.1A 18.874 29.495 12.591 20.585 41.238 151.082 273.865
+LOTE 6 Puntos Tarifa 3.1 A 3.1A 90.300 186.312 209.036 0 0 0 485.648
+LOTE 7 Puntos Tarifa 3.0A 3.0A 340.949 983.742 609.956 0 0 0 1.934.647
+LOTE 8 Puntos Tarifa 2.1 DH A 2.1 DH A       17.091 18.969 0 0 0 0 36.060
+LOTE 9 Puntos Tarifa 2.0 DH A 2.0 DH A       135.577 146.309 0 0 0 0 281.886
+LOTE 10 Puntos Tarifa 2.0 A 2.0A 377.602 0 0 0 0 0 377.602
+1.468.470 2.845.025 1.157.438 746.367 1.262.830 4.864.697 12.344.827
+LOTE Denominación Tarifa Acceso Energia Activa -  Estimacion de consumos por periodo Kwh Año Total Kwh Lote

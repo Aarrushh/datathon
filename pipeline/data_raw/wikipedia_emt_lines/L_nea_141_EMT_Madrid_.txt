@@ -1,0 +1,164 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 141 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Retiro (Madrid)|Retiro]], [[Arganzuela]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,0 km
+|paradas = 21
+|primera_expedición = 06:05 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:07 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6141H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6141H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__141___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L141.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías|inauguración=27 de junio de 1988}}
+La línea '''141''' de la [[EMT Madrid|EMT]] de [[Madrid]] une entre sí las estaciones de [[Estación de Atocha|Atocha]] y [[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]], vertebrando el barrio de [[Numancia (Madrid)|Numancia]] ([[Puente de Vallecas]]).
+
+== Características ==
+[[File:141_EMT_Madrid.jpg|thumb|En el final de Buenos Aires, agosto de 2020|275px]]
+[[File:141_EMT_Madrid_2.jpg|thumb|Junto a la estación de Atocha, agosto de 2020 |275px]]
+Esta línea comenzó a operar el 27 de junio de 1988 absorbiendo el recorrido de la línea 140 con raya roja (Gta. Emperador Carlos V - Polígono Fontarrón), esta vez prolongado hasta el barrio de [[Portazgo (Madrid)|Portazgo]]. Da cobertura a la zona de Puente de Vallecas y a la Colonia Buenos Aires. Además, comunica zonas del barrio de Nueva Numancia, tales como la Colonia de Fontarrón, las Marismas o la calle Baltasar Santos.
+
+El 26 de mayo de 2014 cambió el nombre de la cabecera de Atocha por "Atocha Renfe" para hacerlo más acorde con la ubicación de la misma.<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 3 de enero de 2021, vuelve a cambiar el nombre de la cabecera de Atocha Renfe por "Estación de Atocha".
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 12-23 minutos
+|-
+| De 07:00 a 21:00 || cada 11-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 16-30 minutos
+|-
+| De 10:00 a 21:00 || cada 16-17 minutos
+|-
+|De 21:00 a 23:00
+|cada 16-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-29 minutos
+|-
+| De 10:00 a 21:00 || cada 21-22 minutos
+|-
+|De 21:00 a 23:00
+|cada 21-33 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Buenos Aires ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Buenos Aires'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5717}} || ESTACIÓN DE ATOCHA (Intercambiador)|| || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1402}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1404}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1406}} || Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || || 
+|-
+| {{Parada CRTM|1408}} || Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4325}} || Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1980}} || Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|3314}} || Mendivil || || || 
+|-
+| {{Parada CRTM|3315}} || Sierra Toledana-Camino Valderribas || || || 
+|-
+| {{Parada CRTM|3330}} || Sierra Toledana-Baltasar Santos || || || 
+|-
+| {{Parada CRTM|3317}} || Baltasar Santos-Sierra Toledana || || || 
+|-
+| {{Parada CRTM|3333}} || Baltasar Santos-Navacerrada || || || 
+|-
+| {{Parada CRTM|3319}} || Marismas-Maruja García Romero || || || 
+|-
+| {{Parada CRTM|3321}} || Marismas-Pérez de Ayala || || || 
+|-
+| {{Parada CRTM|3323}} || El Bosco-Pérez de Ayala || || || 
+|-
+| {{Parada CRTM|3325}} || Pérez de Ayala-El Bosco || || || 
+|-
+| {{Parada CRTM|3327}} || Pérez de Ayala-Benjamín Palencia || || || 
+|-
+| {{Parada CRTM|2517}} || Pío Felipe-Benjamín Palencia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|5671}} || BUENOS AIRES || || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] ||
+|}
+
+=== Sentido Estación de Atocha ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5671}} || BUENOS AIRES || || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] ||
+|-
+| {{Parada CRTM|2516}} || Pío Felipe-Benjamín Palencia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|3328}} || Pérez de Ayala-Benjamín Palencia || || || 
+|-
+| {{Parada CRTM|3326}} || Pérez de Ayala-El Bosco || || || 
+|-
+| {{Parada CRTM|3324}} || El Bosco-Pérez de Ayala || || || 
+|-
+| {{Parada CRTM|3322}} || Marismas-Pérez de Ayala || || || 
+|-
+| {{Parada CRTM|3320}} || Marismas-Maruja García Romero || || || 
+|-
+| {{Parada CRTM|3318}} || Baltasar Santos-Navacerrada || || || 
+|-
+| {{Parada CRTM|3332}} || Baltasar Santos-Sierra Toledana || || || 
+|-
+| {{Parada CRTM|3331}} || Sierra Toledana-Baltasar Santos || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|3316}} || Sierra Toledana-Camino Valderribas || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|3329}} || Camino Valderribas || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|1981}} || Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1979}} || Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2057}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} 
+|-
+| {{Parada CRTM|1411}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1409}} || Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1407}} || Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || || 
+|-
+| {{Parada CRTM|1405}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1403}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} || || 
+|-
+| {{Parada CRTM|5717}} || ESTACIÓN DE ATOCHA (Intercambiador) || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|141]]

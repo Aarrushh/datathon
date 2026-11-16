@@ -1,0 +1,310 @@
+route_id,route_short_name,route_long_name,agency_20251231,perimeter_variant,in_current_feed,current_agency_id,current_agency_name,current_route_short_name,current_route_type
+IDFM:C01350,565,565,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,565,3
+IDFM:C01094,57,57,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,57,3
+IDFM:C01167,141,141,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,141,3
+IDFM:C01105,69,69,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,69,3
+IDFM:C01111,76,76,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,76,3
+IDFM:C01115,83,83,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,83,3
+IDFM:C01267,292,292,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,292,3
+IDFM:C01139,110,110,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,110,3
+IDFM:C01416,N16,N16,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N16,3
+IDFM:C01367,V6,V6,RATP,A_epic_ratp,no,,,,
+IDFM:C01369,595,595,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,595,3
+IDFM:C01266,291,291,RATP,A_epic_ratp,no,,,,
+IDFM:C01076,26,26,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,26,3
+IDFM:C01156,127,127,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,127,3
+IDFM:C01270,297,297,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,297,3
+IDFM:C01265,290,290,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,290,3
+IDFM:C01093,56,56,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,56,3
+IDFM:C01109,74,74,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,74,3
+IDFM:C01110,75,75,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,75,3
+IDFM:C01112,80,80,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,80,3
+IDFM:C01415,N11,N11,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N11,3
+IDFM:C01417,N15,N15,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N15,3
+IDFM:C01103,67,67,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,67,3
+IDFM:C02314,263,263,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,263,3
+IDFM:C01213,192,192,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,192,3
+IDFM:C01214,194,194,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,194,3
+IDFM:C01239,241,241,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,241,3
+IDFM:C01419,N13,N13,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N13,3
+IDFM:C01420,N12,N12,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,N12,3
+IDFM:C01164,138,138,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,138,3
+IDFM:C01165,139,139,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,139,3
+IDFM:C01166,140,140,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,140,3
+IDFM:C01170,145,145,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,145,3
+IDFM:C01395,N44,N44,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N44,3
+IDFM:C01418,N14,N14,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N14,3
+IDFM:C01071,TVM,TVM,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,TVM,3
+IDFM:C01078,28,28,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,28,3
+IDFM:C01079,29,29,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,29,3
+IDFM:C01080,30,30,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,30,3
+IDFM:C01414,N02,N02,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N02,3
+IDFM:C01132,103,103,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,103,3
+IDFM:C01138,109,109,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,109,3
+IDFM:C01163,137,137,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,137,3
+IDFM:C01185,163,163,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,163,3
+IDFM:C01186,164,164,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,164,3
+IDFM:C01215,195,195,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,195,3
+IDFM:C01216,196,196,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,196,3
+IDFM:C01392,N24,N24,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N24,3
+IDFM:C01394,N51,N51,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N51,3
+IDFM:C01400,N31,N31,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N31,3
+IDFM:C01402,N61,N61,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,N61,3
+IDFM:C01403,N62,N62,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,N62,3
+IDFM:C01276,306,306,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,306,3
+IDFM:C01404,N32,N32,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N32,3
+IDFM:C01406,N43,N43,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N43,3
+IDFM:C01407,N22,N22,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N22,3
+IDFM:C01396,N42,N42,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N42,3
+IDFM:C01397,N23,N23,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N23,3
+IDFM:C01398,N34,N34,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N34,3
+IDFM:C01399,N33,N33,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N33,3
+IDFM:C01401,N21,N21,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,N21,3
+IDFM:C01408,N63,N63,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,N63,3
+IDFM:C01409,N53,N53,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N53,3
+IDFM:C01410,N71,N71,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N71,3
+IDFM:C01411,N41,N41,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N41,3
+IDFM:C01412,N35,N35,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,N35,3
+IDFM:C01413,N01,N01,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N01,3
+IDFM:C01242,250,250,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,250,3
+IDFM:C01100,64,64,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,64,3
+IDFM:C01104,68,68,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,68,3
+IDFM:C01327,488,488,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,488,3
+IDFM:C01146,117,117,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,117,3
+IDFM:C01147,118,118,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,118,3
+IDFM:C01223,208,208,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,208,3
+IDFM:C01309,370,370,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,370,3
+IDFM:C01310,372,372,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,372,3
+IDFM:C01393,N52,N52,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N52,3
+IDFM:C01243,251,251,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,251,3
+IDFM:C01081,31,31,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,31,3
+IDFM:C01084,39,39,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,39,3
+IDFM:C01085,42,42,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,42,3
+IDFM:C01149,120,120,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,120,3
+IDFM:C01125,94,94,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,94,3
+IDFM:C01127,96,96,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,96,3
+IDFM:C01130,101,101,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,101,3
+IDFM:C01131,102,102,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,102,3
+IDFM:C01191,170,170,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,170,3
+IDFM:C01194,173,173,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,173,3
+IDFM:C01195,174,174,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,174,3
+IDFM:C01196,175,175,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,175,3
+IDFM:C01208,187,187,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,187,3
+IDFM:C01209,188,188,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,188,3
+IDFM:C01210,189,189,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,189,3
+IDFM:C01211,190,190,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,190,3
+IDFM:C01212,191,191,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,191,3
+IDFM:C01240,244,244,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,244,3
+IDFM:C01169,144,144,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,144,3
+IDFM:C01271,299,299,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,299,3
+IDFM:C01257,276,276,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,276,3
+IDFM:C01258,278,278,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,278,3
+IDFM:C01260,281,281,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,281,3
+IDFM:C01262,285,285,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,285,3
+IDFM:C01263,286,286,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,286,3
+IDFM:C01264,289,289,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,289,3
+IDFM:C01273,302,302,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,302,3
+IDFM:C01280,317,317,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,317,3
+IDFM:C01274,303,303,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,303,3
+IDFM:C01275,304,304,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,304,3
+IDFM:C01277,308,308,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,308,3
+IDFM:C01298,350,350,RATP,A_epic_ratp,yes,IDFM:1089,Express Roissy,350,3
+IDFM:C01322,399,399,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,399,3
+IDFM:C01324,467,467,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,467,3
+IDFM:C01326,485,485,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,485,3
+IDFM:C01328,492,492,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,492,3
+IDFM:C01337,AUDONIE,L'AUDONIENNE,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,AUDONIE,3
+IDFM:C01338,EOLIEN,EOLIEN,RATP,A_epic_ratp,yes,IDFM:Operator_1057,Bluestation,EOLIEN,3
+IDFM:C01488,471,471,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,471,3
+IDFM:C01086,43,43,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,43,3
+IDFM:C01253,270,270,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,270,3
+IDFM:C01245,253,253,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,253,3
+IDFM:C01246,255,255,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,255,3
+IDFM:C01247,256,256,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,256,3
+IDFM:C01248,258,258,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,258,3
+IDFM:C01249,261,261,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,261,3
+IDFM:C01197,176,176,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,176,3
+IDFM:C01198,177,177,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,177,3
+IDFM:C01252,269,269,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,269,3
+IDFM:C01254,272,272,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,272,3
+IDFM:C01255,274,274,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,274,3
+IDFM:C01807,N66,N66,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,N66,3
+IDFM:C01756,337,337,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,337,3
+IDFM:C01839,PORT,Le Bus du port,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,PORT,3
+IDFM:C01331,TILLBUS,TILLBUS,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,TILLBUS,3
+IDFM:C01303,356,356,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,356,3
+IDFM:C01304,360,360,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,360,3
+IDFM:C01282,319,319,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,319,3
+IDFM:C01095,58,58,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,58,3
+IDFM:C01098,62,62,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,62,3
+IDFM:C01099,63,63,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,63,3
+IDFM:C01102,66,66,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,66,3
+IDFM:C01114,82,82,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,82,3
+IDFM:C01120,88,88,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,88,3
+IDFM:C01121,89,89,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,89,3
+IDFM:C01134,105,105,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,105,3
+IDFM:C01135,106,106,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,106,3
+IDFM:C01136,107,107,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,107,3
+IDFM:C01072,20,20,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,20,3
+IDFM:C01137,108,108,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,108,3
+IDFM:C01142,113,113,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,113,3
+IDFM:C01144,115,115,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,115,3
+IDFM:C01145,116,116,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,116,3
+IDFM:C01292,340,340,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,340,3
+IDFM:C01294,341,341,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,341,3
+IDFM:C01150,121,121,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,121,3
+IDFM:C01151,122,122,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,122,3
+IDFM:C01152,123,123,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,123,3
+IDFM:C01153,124,124,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,124,3
+IDFM:C01154,125,125,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,125,3
+IDFM:C01155,126,126,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,126,3
+IDFM:C01157,128,128,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,128,3
+IDFM:C01158,129,129,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,129,3
+IDFM:C01159,131,131,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,131,3
+IDFM:C01160,132,132,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,132,3
+IDFM:C01161,133,133,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,133,3
+IDFM:C01171,146,146,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,146,3
+IDFM:C01172,147,147,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,147,3
+IDFM:C01182,159,159,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,159,3
+IDFM:C01183,160,160,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,160,3
+IDFM:C01184,162,162,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,162,3
+IDFM:C01187,165,165,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,165,3
+IDFM:C01188,166,166,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,166,3
+IDFM:C01244,252,252,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,252,3
+IDFM:C01189,167,167,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,167,3
+IDFM:C01217,197,197,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,197,3
+IDFM:C01218,199,199,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,199,3
+IDFM:C01220,203,203,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,203,3
+IDFM:C01230,216,216,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,216,3
+IDFM:C01231,217,217,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,217,3
+IDFM:C01193,172,172,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,172,3
+IDFM:C01330,BIEVRES,La Traverse Bièvre Montsouris,RATP,A_epic_ratp,yes,IDFM:Operator_1054,Grisel,BIEVRES,3
+IDFM:C01256,275,275,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,275,3
+IDFM:C01224,210,210,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,210,3
+IDFM:C01140,111,111,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,111,3
+IDFM:C02288,193,193,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,193,3
+IDFM:C01315,389,389,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,389,3
+IDFM:C01175,151,151,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,151,3
+IDFM:C01173,148,148,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,148,3
+IDFM:C01174,150,150,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,150,3
+IDFM:C01176,152,152,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,152,3
+IDFM:C01313,385,385,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,385,3
+IDFM:C02205,PC,PC,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,PC,3
+IDFM:C01695,247,247,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,247,3
+IDFM:C01696,248,248,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,248,3
+IDFM:C01359,V3,V3,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,V3,3
+IDFM:C01361,V2,V2,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,V2,3
+IDFM:C01362,V5,V5,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,V5,3
+IDFM:C01305,361,361,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,361,3
+IDFM:C01306,366,366,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,366,3
+IDFM:C01307,367,367,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,367,3
+IDFM:C01308,368,368,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,368,3
+IDFM:C01405,N45,N45,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,N45,3
+IDFM:C01083,38,38,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,38,3
+IDFM:C01073,21,21,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,21,3
+IDFM:C01074,22,22,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,22,3
+IDFM:C01075,24,24,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,24,3
+IDFM:C01096,60,60,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,60,3
+IDFM:C01097,61,61,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,61,3
+IDFM:C01122,91,91,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,91,3
+IDFM:C01123,92,92,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,92,3
+IDFM:C01124,93,93,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,93,3
+IDFM:C02007,168,168,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,168,3
+IDFM:C02008,353,353,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,353,3
+IDFM:C02027,260,260,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,260,3
+IDFM:C01314,388,388,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,388,3
+IDFM:C01316,390,390,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,390,3
+IDFM:C01148,119,119,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,119,3
+IDFM:C01192,171,171,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,171,3
+IDFM:C01228,214,214,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,214,3
+IDFM:C01272,301,301,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,301,3
+IDFM:C01107,72,72,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,72,3
+IDFM:C01108,73,73,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,73,3
+IDFM:C01126,95,95,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,95,3
+IDFM:C01268,294,294,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,294,3
+IDFM:C01680,35,35,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,35,3
+IDFM:C01200,179,179,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,179,3
+IDFM:C01087,46,46,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,46,3
+IDFM:C01088,47,47,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,47,3
+IDFM:C01089,48,48,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,48,3
+IDFM:C01090,52,52,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,52,3
+IDFM:C01092,54,54,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,54,3
+IDFM:C01202,181,181,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,181,3
+IDFM:C01203,182,182,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,182,3
+IDFM:C01204,183,183,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,183,3
+IDFM:C01205,184,184,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,184,3
+IDFM:C01206,185,185,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,185,3
+IDFM:C01207,186,186,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,186,3
+IDFM:C01241,249,249,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,249,3
+IDFM:C01332,BATIGNO,La Traverse Batignolles-Bichat,RATP,A_epic_ratp,yes,IDFM:Operator_1054,Grisel,BATIGNO,3
+IDFM:C01333,NEY-FLA,La Traverse Ney - Flandre,RATP,A_epic_ratp,yes,IDFM:Operator_1054,Grisel,NEY-FLA,3
+IDFM:C01334,520,520,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,520,3
+IDFM:C01082,32,32,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,32,3
+IDFM:C01342,TUB,TRANSPORT URBAIN BONDYNOIS,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,TUB,3
+IDFM:C01345,559,559,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,559A,3
+IDFM:C01347,V4,V4,RATP,A_epic_ratp,no,,,,
+IDFM:C01349,564,564,RATP,A_epic_ratp,no,,,,
+IDFM:C01363,V7,V7,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,V7,3
+IDFM:C01116,84,84,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,84,3
+IDFM:C01117,85,85,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,85,3
+IDFM:C01118,86,86,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,86,3
+IDFM:C01119,87,87,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,87,3
+IDFM:C01141,112,112,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,112,3
+IDFM:C01143,114,114,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,114,3
+IDFM:C01481,426,426,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,426,3
+IDFM:C01485,459,459,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,459,3
+IDFM:C01311,378,378,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,378,3
+IDFM:C01808,254,254,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,254,3
+IDFM:C01821,486,486,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,486,3
+IDFM:C01177,153,153,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,153,3
+IDFM:C01180,157,157,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,157,3
+IDFM:C01133,104,104,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,104,3
+IDFM:C01190,169,169,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,169,3
+IDFM:C01219,201,201,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,201,3
+IDFM:C01229,215,215,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,215,3
+IDFM:C01356,RIVER,RIVER PLAZA,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,RIVER,3
+IDFM:C01233,221,221,Bord de Marne,B_ratp_cap_lot,yes,IDFM:1091,Bord de Marne,221,3
+IDFM:C01236,237,237,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,237,3
+IDFM:C01234,234,234,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,234,3
+IDFM:C01235,235,235,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,235,3
+IDFM:C01237,238,238,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,238,3
+IDFM:C01238,239,239,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,239,3
+IDFM:C01181,158,158,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,158,3
+IDFM:C01199,178,178,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,178,3
+IDFM:C01281,318,318,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,318,3
+IDFM:C01317,391,391,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,391,3
+IDFM:C01320,395,395,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,395,3
+IDFM:C01321,396,396,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,396,3
+IDFM:C01286,322,322,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,322,3
+IDFM:C01287,323,323,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,323,3
+IDFM:C01288,325,325,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,325,3
+IDFM:C01289,330,330,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,330,3
+IDFM:C01295,346,346,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,346,3
+IDFM:C01299,351,351,RATP,A_epic_ratp,yes,IDFM:1089,Express Roissy,351,3
+IDFM:C01300,ROISSYBUS,ROISSYBUS,RATP,A_epic_ratp,no,,,,
+IDFM:C01302,355,355,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,355,3
+IDFM:C01318,393,393,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,393,3
+IDFM:C01319,394,394,RATP,A_epic_ratp,yes,IDFM:1093,Croix du Sud,394,3
+IDFM:C02244,45,45,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,45,3
+IDFM:C01077,27,27,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,27,3
+IDFM:C02243,25,25,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,25,3
+IDFM:C02245,59,59,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,59,3
+IDFM:C02246,71,71,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,71,3
+IDFM:C02251,77,77,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,77,3
+IDFM:C02254,40,40,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,40,3
+IDFM:C01106,70,70,RATP,A_epic_ratp,yes,IDFM:1100,Rive Gauche,70,3
+IDFM:C01710,487,487,RATP,A_epic_ratp,yes,IDFM:1092,Massy-Juvisy,487,3
+IDFM:C01168,143,143,RATP,A_epic_ratp,yes,IDFM:1094,Ourcq,143,3
+IDFM:C01329,CHARONNE,La Traverse de Charonne,RATP,A_epic_ratp,yes,IDFM:Operator_1054,Grisel,CHARONNE,3
+IDFM:C01201,180,180,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,180,3
+IDFM:C02000,259,259,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,259,3
+IDFM:C01251,268,268,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,268,3
+IDFM:C01809,380,380,RATP,A_epic_ratp,yes,IDFM:1098,Seine Orly,380,3
+IDFM:C01340,AS,AS AUTOBUS SURESNOIS,RATP,A_epic_ratp,yes,IDFM:Operator_1044,Origami / Paris Seine Mobilités,AS,3
+IDFM:C02404,BUS T1,Caméléon T1,RATP,A_epic_ratp,no,,,,
+IDFM:C02459,382,382,RATP,A_epic_ratp,yes,IDFM:1097,Pompadour,382,3
+IDFM:C02713,245,245,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,245,3
+IDFM:C02714,202,202,RATP,A_epic_ratp,yes,IDFM:1099,Rive Droite,202,3
+IDFM:C02744,277,277,RATP,A_epic_ratp,yes,IDFM:1096,La Défense - Saint Cloud,277,3
+IDFM:C02745,363,363,Boucles Nord de Seine,B_ratp_cap_lot,yes,IDFM:1090,Boucles Nord de Seine,363,3
+IDFM:C02834,240,240,RATP,A_epic_ratp,yes,IDFM:1095,Plaine Saint-Denis,240,3

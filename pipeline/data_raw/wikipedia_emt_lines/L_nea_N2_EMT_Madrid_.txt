@@ -1,0 +1,382 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Línea N2 (EMT Madrid) - 2535.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Valdebebas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 16 km (Ida)<br/>13 km (Vuelta) aprox.
+|paradas = 38
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6502H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6502H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_502___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN2.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días
+|anterior=[[Línea N1 (EMT Madrid)]]
+|siguiente=[[Línea N3 (EMT Madrid)]]}}
+La línea '''N2''' de la [[Empresa Municipal de Transportes de Madrid|Empresa Municipal de Transportes (EMT)]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Valdebebas]].
+
+== Características ==
+La línea, al igual que casi todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo.
+
+En su camino hacia [[Hortaleza]], la línea presta servicio a parte de la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]] así como el barrio de [[Prosperidad (barrio)|Prosperidad]], que atraviesa por la [[calle de López de Hoyos]]. Hasta 2017 tenía un circuito neutralizado dentro de [[Hortaleza]], prestando servicio a los barrios de Pinar del Rey, la U.V.A. Hortaleza y Las Cárcavas.
+
+En la primera red nocturna de la [[Empresa Municipal de Transportes de Madrid|EMT]] creada en octubre de 1974, la línea N2 hacía el recorrido ''Callao - Canillejas'' (posteriormente se amplió a la Ciudad Pegaso y se redujo su cabecera a la Plaza de Cibeles), combinando el recorrido la actual [[Línea N5 (EMT Madrid)|línea N5]] con el de la [[Línea N6 (EMT Madrid)|línea N6]], siendo la línea [[Línea N1 (EMT Madrid)|N1]] la que unía la [[Puerta del Sol (Madrid)|Puerta del Sol]] con [[Calle de Hortaleza|Hortaleza]] con un itinerario similar a la línea N2 actual.
+
+En la ampliación de 11 a 20 líneas nocturnas de mayo de 1994, la línea N2 pasó a hacer el recorrido ''Pza. Cibeles - Hortaleza'' como en la actualidad pero cubriendo tan sólo el casco histórico, los barrios de San Lorenzo y Santa María y la U.V.A. de [[Hortaleza]]. Posteriormente, en octubre de 2002, con la ampliación de 20 a 26 líneas nocturnas, la línea N2 pasó a realizar el circuito neutralizado que hace pasando por el casco histórico, San Lorenzo, Las Cárcavas, Santa María y la U.V.A. de [[Hortaleza]], pero manteniendo la denominación anterior.
+
+El 22 de mayo de 2017 la línea se amplia hasta el desarrollo urbanístico de [[Valdebebas]], dotando al nuevo barrio de un servicio nocturno de transporte.<ref>{{Cita web|url=https://www.espormadrid.es/2017/05/los-autobuses-nocturnos-de-la-emt.html|título=Los autobuses nocturnos llegan a Valdebebas}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Valdebebas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Valdebebas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Valdebebas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Valdebebas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebebas ===
+Partiendo de la [[Plaza de Cibeles]], la línea sale por la [[calle de Alcalá]], en dirección a la [[Puerta de Alcalá]], recorriendo esta calle hasta la intersección con la [[Calle Príncipe de Vergara (Madrid)|calle del Príncipe de Vergara]], donde gira a la izquierda para incorporarse a la misma.
+
+Circula por la [[Calle Príncipe de Vergara (Madrid)|calle del Príncipe de Vergara]] hasta la intersección con la calle de López de Hoyos, donde gira a la derecha para incorporarse a la misma entrando en el barrio de Prosperidad.
+
+La línea recorre entera esta calle hasta desembocar en la calle del Padre Claret, por la que sale a la avenida de Ramón y Cajal, cruzando sobre un puente la [[M-30]] para entrar en la Ciudad Lineal, y girando enseguida a la izquierda por la calle de Torrelaguna para tomar la parte periférica de la calle de López de Hoyos, que de nuevo recorre la línea hasta el final.
+
+Al llegar a la Plaza de Los Santos de la Humosa, la línea sale por la calle del Mar Caspio, que recorre entera así como su continuación, la calle del Mar de Béring, al final de la cual llega a la Glorieta de Charalá. En esta glorieta entra en el casco antiguo de [[Hortaleza]] circulando por las vías siguientes: Avenida de Bucaramanga, calle de Manizales y avenida de Celio Villalba. Al final de esta última gira a la derecha por la avenida de Barranquilla y acto seguido a la derecha por la calle de Gregorio Sánchez Herráez, por la que se dirige, prestando servicio a la zona de la Vía de los Poblados, hacia el barrio de Las Cárcavas.
+
+Dentro de Las Cárcavas, la línea circula por: Camino Viejo de Burgos, Camino de Montoro, calle de Emma Penella, para luego salir por la avenida de las Fuerzas Armadas.
+
+En el desarrollo urbanístico de Valdebebas, la línea circula por las calles de Juan Antonio Samaranch, Manuel Gutiérrez Mellado, Félix Candela, calle de César Cort Buti y calle de Leandro Silva, teniendo su cabecera en esta última.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" |Sentido: '''Valdebebas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|5727}}|| CIBELES (Paseo del Prado, 1) ||{{Línea/EMT Madrid N|N3}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> ||[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> ||
+|-
+| {{Parada CRTM|751}} || Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small> ||
+|-
+| {{Parada CRTM|2227}} || Príncipe de Vergara-Goya || || ||
+|-
+| {{Parada CRTM|2229}} || Príncipe de Vergara-Ayala || || ||
+|-
+| {{Parada CRTM|4052}}|| Marqués de Salamanca || || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small><ref name="balboa">El acceso se encuentra en la [[Plaza del Marqués de Salamanca]]</ref> ||
+|-
+| {{Parada CRTM|2233}} || Príncipe de Vergara-Diego de León || || ||
+|-
+| {{Parada CRTM|2235}} || Príncipe de Vergara-María de Molina || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small> ||{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N32}} [[Archivo:MadridBusInterurbanoBuho.svg|20px|Línea N202]]
+|-
+| {{Parada CRTM|2009}} || López de Hoyos-Príncipe de Vergara || || ||
+|-
+| {{Parada CRTM|2011}} || López de Hoyos-Cartagena || || ||
+|-
+| {{Parada CRTM|2013}} || Prosperidad || || {{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small> ||
+|-
+| {{Parada CRTM|2015}} || López de Hoyos-Cardenal Silíceo || || ||
+|-
+| {{Parada CRTM|2017}} || López de Hoyos-Pantoja || || ||
+|-
+| {{Parada CRTM|2020}} || Metro Alfonso XIII || || {{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> ||
+|-
+| {{Parada CRTM|4721}} || López de Hoyos-Padre Claret || || ||
+|-
+| {{Parada CRTM|2022}} || Padre Claret-Ramón y Cajal || || ||
+|-
+| {{Parada CRTM|408}} || Avenida de la Paz || || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|2024}} || López de Hoyos-Clínica San Juan de Dios || || ||
+|-
+| {{Parada CRTM|2026}} || López de Hoyos-Arturo Soria || {{Línea/EMT Madrid N|N3}} || ||
+|-
+| {{Parada CRTM|2029}} || Junta Municipal de Hortaleza || || ||
+|-
+| {{Parada CRTM|2033}} || López de Hoyos-Gran Vía de Hortaleza || || ||
+|-
+| {{Parada CRTM|2035}} || López de Hoyos-Ángel Luis Herrán || || ||
+|-
+| {{Parada CRTM|2037}} || Santos de la Humosa || || ||
+|-
+| {{Parada CRTM|1846}} || Mar Caspio || || ||
+|-
+| {{Parada CRTM|2734}} || Mar Caspio-Mar Negro || || ||
+|-
+| {{Parada CRTM|2736}} || Glorieta Charala || || ||
+|-
+| {{Parada CRTM|2742}} || Manizales || || ||
+|-
+| {{Parada CRTM|2744}} || San Lorenzo || || {{FFCC|MM 4|M}} <small>[[Estación de San Lorenzo|San Lorenzo]]</small> ||
+|-
+| {{Parada CRTM|2890}} || Gregorio Sánchez Herráez || || ||
+|-
+| {{Parada CRTM|5208}} || Camino Viejo de Burgos || || ||
+|-
+| {{Parada CRTM|4545}}|| Isidro González Velázquez|| || ||
+|-
+| {{Parada CRTM|5911}}|| Valdebebas Cercanías || || {{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]] </small>||
+|-
+| {{Parada CRTM|5892}}|| Samaranch-Pérez Pita || || ||
+|-
+| {{Parada CRTM|5894}}|| Samaranch-Josefina Aldecoa || || ||
+|-
+| {{Parada CRTM|4268}}|| Gutiérrez Mellado-Secundino Zuazo || || ||
+|-
+|{{Parada CRTM|5887}}
+|Félix Candela
+|
+|
+|
+|-
+|{{Parada CRTM|51023}}
+|César Cort Botí-Leandro Silva
+|
+|
+|
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|
+|
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+La línea inicia su recorrido en la calle de Leandro Silva, que recorre hasta girar a la derecha para tomar la avenida de Manuel Fraga Iribarne, que recorre ligeramente hasta desembocar en la calle de Félix Candela girando a la derecha. Por esta calle llega a la de Manuel Gutiérrez Mellado. Continua por ella hasta la calle de Juan Antonio Samaranch, que toma hasta alcanzar la avenida de las Fuerzas Armadas, girando a la derecha. Más tarde toma la calle de Emma Penella, calle Lavanda, camino de Valdehiguera, avenida Maruja Mallo y calle de Rafaela Aparicio, para luego tomar la calle de Gregorio Sánchez Herráez (saliendo ya de Valdebebas y Las Cárcavas).
+
+Continua hasta llegar a la calle de Santa Virgilia, que toma hasta alcanzar la calle de Santa Susana. Después toma la calle de Santa Adela, Mar de las Antillas y Mar Caspio, llegando hasta la Plaza de Santos de la Humosa.
+
+De esta plaza sale por la calle López de Hoyos, que recorre hasta la intersección con la calle Navarro Amandi, por la cual continúa debido a que la calle de López de Hoyos es de sentido contrario desde ese punto hasta la intersección con la [[calle de Arturo Soria]]. Al final de la misma gira a la izquierda por la [[calle de Arturo Soria]] la cual recorre durante unos pocos metros hasta que gira de nuevo para seguir por la calle de López de Hoyos hasta la intersección con la calle de Torrelaguna, por la cual continúa para incorporarse a la avenida de Ramón y Cajal.
+
+La línea circula a continuación por la citada avenida, pasando sobre la [[M-30]], y toma, pasado el puente, la avenida de Alfonso XIII girando a la izquierda. Tras recorrer unos 400 metros por dicha avenida, gira a la derecha por el tramo central de la calle de López de Hoyos.
+
+A partir de aquí el recorrido es igual a la ida hasta llegar a la [[Puerta de Alcalá]] (Plaza de la Independencia), donde se desvía por la calle de Alfonso XII, por la que circula hasta llegar al cruce con la calle de Antonio Maura, por la que baja hasta el Paseo del Prado, y gira a la derecha para circular por la calzada lateral de este paseo hasta llegar a la cabecera en la [[Plaza de Cibeles]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|
+|
+|
+|-
+|{{Parada CRTM|4397}}
+|Félix Candela
+|
+|
+|
+|-
+|{{Parada CRTM|4269}}
+|Gutiérrez Mellado-Samaranch
+|
+|
+|
+|-
+|{{Parada CRTM|5895}}
+|Samaranch-Josefina Aldecoa
+|
+|
+|
+|-
+|{{Parada CRTM|5893}}
+|Samaranch-Pérez Pita
+|
+|
+|
+|-
+|{{Parada CRTM|5912}}
+|Valdebebas Cercanías
+|
+|{{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]] </small>
+|
+|-
+|{{Parada CRTM|5891}}
+|Isidro González Velázquez
+|
+|
+|
+|-
+|{{Parada CRTM|5209}}
+|Rafaela Aparicio
+|
+|
+|
+|-
+|{{Parada CRTM|2891}}
+|Gregorio Sánchez Herráez
+|
+|
+|
+|-
+|{{Parada CRTM|3395}}
+|Santa Virgilia
+|
+|
+|
+|-
+|{{Parada CRTM|1851}}
+|Parque de Santa María
+|
+|{{FFCC|MM 4|M}} <small>[[Estación de Parque de Santa María|Parque de Santa María]]</small>
+|
+|-
+| {{Parada CRTM|1852}}|| Hortaleza || || ||
+|-
+| {{Parada CRTM|1853}}|| Mar de las Antillas-Abarzuza || || ||
+|-
+| {{Parada CRTM|1849}}|| Mar de las Antillas-Mar Negro || || ||
+|-
+| {{Parada CRTM|1847}}|| Mar Caspio || || ||
+|-
+| {{Parada CRTM|2038}}|| Santos de la Humosa || || ||
+|-
+| {{Parada CRTM|2036}}|| López de Hoyos-Ángel Luis Herrán || || ||
+|-
+| {{Parada CRTM|2034}}|| López de Hoyos-Gran Vía de Hortaleza || || ||
+|-
+| {{Parada CRTM|2030}}|| Junta Municipal de Hortaleza || || ||
+|-
+| {{Parada CRTM|218}}|| Arturo Soria-López de Hoyos ||{{Línea/EMT Madrid N|N3}}|| ||
+|-
+| {{Parada CRTM|2025}}|| López de Hoyos-Clínica San Juan de Dios || || ||
+|-
+| {{Parada CRTM|409}}|| Avenida de la Paz || || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small>||
+|-
+| {{Parada CRTM|462}}|| Padre Claret-Ramón y Cajal || || ||
+|-
+| {{Parada CRTM|310}}|| Alfonso XIII-Pradillo || || ||
+|-
+| {{Parada CRTM|2021}}|| Metro Alfonso XIII || ||{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>||
+|-
+| {{Parada CRTM|2018}}|| López de Hoyos-Pantoja || || ||
+|-
+| {{Parada CRTM|2016}}|| López de Hoyos-Cardenal Silíceo || || ||
+|-
+|{{Parada CRTM|2014}}|| Prosperidad || ||{{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small>||
+|-
+|{{Parada CRTM|268}}|| López de Hoyos-Cartagena || || ||
+|-
+|{{Parada CRTM|2010}}|| López de Hoyos-Príncipe de Vergara || || ||
+|-
+|{{Parada CRTM|2236}}|| Príncipe de Vergara-María de Molina || ||{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>||{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N32}} [[Archivo:MadridBusInterurbanoBuho.svg|20px|Línea N202]]
+|-
+|{{Parada CRTM|2234}}|| Príncipe de Vergara-Diego de León || || ||
+|-
+|{{Parada CRTM|2232}}|| Marqués de Salamanca || ||{{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small><ref name="balboa" />||
+|-
+|{{Parada CRTM|2230}}|| Príncipe de Vergara-Ayala || || ||
+|-
+|{{Parada CRTM|2228}}|| Príncipe de Vergara-Goya || || ||
+|-
+|{{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe ||{{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}||{{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+|{{Parada CRTM|2171}}|| Puerta de Alcalá ||{{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N8}}||{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>||
+|-
+|{{Parada CRTM|5727}}|| CIBELES (Paseo del Prado, 1) ||{{Línea/EMT Madrid N|N3}}||{{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>||[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería ==
+<gallery>
+Archivo:Prosperidad Autobuses.svg|Mapa zonal de la [[estación de Prosperidad]] con las líneas de autobús que pasan, entre las que se encuentra la '''N2'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la [[estación de Núñez de Balboa]] con las líneas de autobús que pasan, entre las que se encuentra la '''N2'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Hortaleza]]
+* [[Valdebebas]]
+* [[Empresa Municipal de Transportes de Madrid]]
+* [[Líneas nocturnas de la EMT Madrid]]
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N2]]

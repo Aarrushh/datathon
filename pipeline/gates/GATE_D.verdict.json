@@ -1,0 +1,69 @@
+{
+  "gate": "D",
+  "reviewed": "2026-11-15",
+  "pass": true,
+  "did": [
+    "Re-executed NB4_integration_sim.ipynb with File_1.csv in place: 24 code cells, 0 errors, 0 stderr; m19_checks.csv 75 PASS, 0 FAIL, 0 SKIPPED. NB3 (16 code cells) also clean (check_D_notebooks.py).",
+    "23 own checks on File_1.csv (schema and order, 5 rows, Madrid = File 2 sum and row count, = 31 Dec 2025 baseline 2,210 / 462, energy formula max gap 0.00044, share exact to one decimal, empties only in ze_target_year) and 15 on handoff/sim (completeness, fixed parameters, flags, File 3 energy, peaks): all pass (check_D_file1.py, check_D_sim.py).",
+    "Rebuilt Helsinki from the frozen HSL feed with own code: route types 701/702/704, 19,286 trips, 390 lines, 289,726.94 km; all 390 lines match NB3 within 0.005 km (check_D_helsinki.py).",
+    "Re-opened 23 peer citations live (fleet_total, ze_fleet, ze_target_year, charging, grid, published km): 22 confirmed, Berlin law page unreachable (HTTP 429) but frozen copy confirms (citation_audit_D.csv).",
+    "Merged 24 new assumptions into assumptions_register.csv as AS-144 to AS-167 (gate D) and updated 3 gate-A peer rows to tested-holds."
+  ],
+  "story": {
+    "line": "Supported. In S1 2030, 93 of 2,098 duties (4.4%) run short counting depot runs (72 on service km alone), a shortfall of 7.55 MWh/day = 1.6% of energy; one articulated duty. Network average 111-222 km per bus per day in all five cities, below the 240 km articulated range.",
+    "depot": "Supported. S1 2030 managed peaks exceed the File 3 connection at three depots: Entrevias 13.12 MW vs 2.65 (4.95x), Sanchinarro 12.12 vs 3.235 (3.75x), Fuencarral 18.50 vs 7.75 (2.39x); Carabanchel 0.93x and La Elipa 0.60x never exceed. Unmanaged, all five exceed by 2030.",
+    "city": "Supported with the gate C date correction. No peer with a zero-emission target aims before 2035 (Helsinki, Brussels; Berlin and Paris have clean-only targets). Madrid needs +15.8 points of ZE share a year from 20.9% to reach 2030; earliest credible year stays 2032. S1 vs S0 capex 1,273.2 vs 924.1 M EUR for 488.6 kt more CO2 avoided."
+  },
+  "assumptions": [
+    {"assumption": "Paris File 1 perimeter = reading B, RATP plus RATP Cap lots (AS-145, AS-044)", "why": "Reading A gives 254 lines and 449,719 km (-14.0%); Keolis lot is in neither", "test": "Team lead chooses; report both", "status": "needs-team-decision"},
+    {"assumption": "Madrid ze_target_year 2030, not 2033 (AS-150)", "why": "Sets Madrid's File 1 target; Nov 2024 wording covers the 2,000 buses in service", "test": "Team lead chooses the governing statement", "status": "needs-team-decision"},
+    {"assumption": "Helsinki fleet_total 1,304 = 600 / 0.46 (AS-048)", "why": "HSL's own table share 52% gives 1,154; ZE share 46.0% vs 52.0%", "test": "Disclose the 1,154-1,304 range in the annex", "status": "open"},
+    {"assumption": "Short duties are not topped up; shortfall left uncharged (AS-159)", "why": "7.55 MWh/day on 93 duties in S1 2030 is unserved", "test": "Price a midday top-up or extra buses for the 30 lines", "status": "open"},
+    {"assumption": "One bus per duty (AS-164)", "why": "2,106 duties vs 2,000 peak buses; unmanaged peak 12-23% below File 3", "test": "Disclose; compare with vehicle blocks if EMT data appear", "status": "open"},
+    {"assumption": "Fuencarral and Entrevias reinforced by 2028 (AS-120)", "why": "The 2032 earliest year depends on it", "test": "Find utility or EMT reinforcement plans", "status": "open"},
+    {"assumption": "Delivery capacity 382 electric buses a year (AS-143)", "why": "300 a year gives 2033", "test": "Compare with peer delivery rates", "status": "open"}
+  ],
+  "problems": [
+    "Paris km have no published annual figure (not_found); Paris perimeter still undecided.",
+    "Helsinki ze_target_year 2035 rests on 'completely emission-free' public transport by 2035 (confirmed live); reading it as a zero-tailpipe bus commitment is a judgement; HSL board replaced targets on 26.5.2026.",
+    "Grid factors: peers use EEA 2025, Madrid uses brief-fixed REE 108.4; the same EEA file gives Spain 116. Comparability caveat for the report.",
+    "Berlin fleet 1,532 is BVG-owned only while its km include subcontracted service (~8%); km per bus overstated.",
+    "HSL 93 M line-km is a rounded March 2025 run rate, labelled 'Published (2025)' in the builder report.",
+    "Managed charging leaves energy unmet by 06:00 in S1 2030: La Elipa 0.594 MWh, Entrevias 0.272 MWh.",
+    "Builder's managed-peak validation for Entrevias (+2.4%) comes from an all-electric run not saved in the tables; the S1 2035 table gives -1.0% (line 145 stays hydrogen). Range -4.7% to +3.9% holds.",
+    "research/peers.csv cites 'komplett fossilfrei' for BVG; the phrase is not on the cited 2026-03-18 press page. The empty Berlin target is still correct (page says alternative drives or non-fossil energy by 2035).",
+    "Berlin Mobility Act URL returned HTTP 429 on re-check; confirmed from frozen copy only.",
+    "Generalisability claim is honest for NB3: the engine has no city names; city logic sits in the CITIES settings block. It is a copy of the NB1 method (Madrid 338,944.76 vs 338,944.68 km), not the same function. NB4 is Madrid-specific by design.",
+    "Notebooks not run on pandas 2 or Colab."
+  ],
+  "blocking": [],
+  "stops": [
+    {"id": "f_peertrips", "status": "part", "note": "Helsinki trips and km recomputed and match; Berlin, Brussels, Paris engine runs not re-run by the reviewer"},
+    {"id": "m17", "status": "done", "note": "Engine city-neutral; Helsinki reproduced line by line; Madrid reproduces File 2 within 0.08 km"},
+    {"id": "m18", "status": "part", "note": "File 1 KPIs verified; annual-km validation confirmed for Helsinki and Berlin sources; Paris unvalidated; lessons register not audited"},
+    {"id": "file1", "status": "done", "note": "5 rows, schema, formulas, Madrid cross-checks, empties and citations verified"},
+    {"id": "m19", "status": "done", "note": "75 PASS after re-execution with File 1; reviewer checks agree"},
+    {"id": "m20", "status": "done", "note": "Fixed parameters, flags, File 3 energy and peak reconstruction recomputed"},
+    {"id": "o_sim", "status": "part", "note": "Tables and duty_timeline.json (2,106 duties, 38,396 trips, 1.13 MB) ready; HTML not built"},
+    {"id": "f_register", "status": "done", "note": "167 rows, ids AS-001 to AS-167, statuses assigned"}
+  ],
+  "key_numbers": [
+    {"name": "Short duties S1 2030", "value": "93 of 2,098 (4.4%); 7.55 MWh/day = 1.6% of energy"},
+    {"name": "S1 2030 managed peak vs connection", "value": "Entrevias 4.95x, Sanchinarro 3.75x, Fuencarral 2.39x; Carabanchel 0.93x, La Elipa 0.60x"},
+    {"name": "Madrid ZE share 2025 vs peers", "value": "20.9% vs Helsinki 46.0, Paris 23.4, Berlin 18.1, Brussels 10.8"},
+    {"name": "Peer ZE target years", "value": "Helsinki 2035, Brussels 2035; Berlin and Paris clean-only (empty)"},
+    {"name": "Madrid pace needed for 2030", "value": "+15.8 points of ZE share a year"},
+    {"name": "Earliest credible 100% year", "value": "2032 (gate C)"},
+    {"name": "Helsinki recompute", "value": "390 lines, 289,726.94 km, exact match"}
+  ],
+  "next": "GO. Next gate: HTML simulation (L4), analytical report and pitch. Team lead decides the Paris perimeter (AS-145) and Madrid target year (AS-150) before the report; disclose grid-factor and Helsinki-fleet caveats; run notebooks on pandas 2.",
+  "brief_path": "pipeline/gates/GATE_D.md",
+  "files": {
+    "brief": "pipeline/gates/GATE_D.md",
+    "story": "pipeline/gates/STORY.md",
+    "citation_audit": "pipeline/gates/citation_audit_D.csv (23 rows)",
+    "register": "pipeline/gates/assumptions_register.csv (167 rows)",
+    "check_outputs": ["pipeline/gates/check_D_file1.csv", "pipeline/gates/check_D_sim.csv", "pipeline/gates/check_D_helsinki_lines.csv", "pipeline/gates/_citation_live_D.json"],
+    "scripts": ["pipeline/scripts/check_D_notebooks.py", "pipeline/scripts/check_D_file1.py", "pipeline/scripts/check_D_helsinki.py", "pipeline/scripts/check_D_sim.py", "pipeline/scripts/check_D_citations.py", "pipeline/scripts/check_D_register.py"]
+  }
+}

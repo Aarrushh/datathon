@@ -1,0 +1,245 @@
+{{Ficha de transporte público/Bus
+|imagen = 54 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Estación de Congosto|Congosto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,4 km (Ida)<br/>10,2 km (Vuelta)
+|paradas = 36 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6054H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6054H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__54___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L54.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Entrevías}}
+La línea '''54''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con el barrio de Congosto ([[Villa de Vallecas]]).
+
+== Características ==
+[[Archivo:Autobus-6657-EMT.png|thumb|Un autobús de la línea con la antigua denominación|220px]]Esta línea se creó con el itinerario ''Pza. Emperador Carlos V - Vallecas (Pueblo)'' (luego cambiaría la nomenclatura por ''Atocha - Villa de Vallecas''), uniendo la [[Villa de Vallecas]] con este céntrico enclave a través de la [[avenida de la Ciudad de Barcelona]] y la [[avenida de la Albufera]].
+
+Con motivo de la reordenación de líneas de autobús en el distrito [[Puente de Vallecas]] en 1996 tras haber puesto en marcha la ampliación de la [[Línea 1 (Metro de Madrid)|línea 1]] del Metro de Madrid hasta la [[estación de Miguel Hernández]], se eliminó la línea [[Línea 140 (EMT Madrid)|140]] de entonces que, compartiendo cabecera con la línea 54, acababa en la Colonia El Sardinero ([[Palomeras Sureste]]) separándose a partir de la intersección de la avenida de la Albufera y la calle de Pío Felipe, por lo que el recorrido de la línea 54 se modificó para absorber la parte propia de esta línea, regresando a la avenida de la Albufera al final de su recorrido por la Colonia El Sardinero a través de la avenida de Rafael Alberti. Al mismo tiempo desapareció la variante de la línea 54 que estuvo funcionando algún tiempo para dar servicio a la Colonia Sandí, que ya quedaba atendida por la [[estación de Miguel Hernández]] de [[Metro de Madrid]] y por la línea [[Línea 144 (EMT Madrid)|144]].
+
+3 años más tarde, al desaparecer la variante de la línea [[Línea 58 (EMT Madrid)|58]] (''Puente de Vallecas - B.º Santa Eugenia''), adoptó su recorrido la línea [[Línea 58 (EMT Madrid)|58]], dejando de circular entre el casco histórico de Vallecas y el Barrio Vilano, por lo que la línea 54 amplió su recorrido hasta este barrio, adoptando la denominación de ''Atocha - B.º Vilano''.
+
+De este modo, hoy día la línea no recorre toda la avenida de la Albufera, sino que la abandona entre los cruces de Buenos Aires y Rafael Alberti para adentrarse en el corazón del B.º de Palomeras Sureste, especialmente en la Colonia El Sardinero, uniéndolos tanto con el centro de [[Madrid]] como con la [[Villa de Vallecas]].
+
+El 26 de mayo de 2014, la línea pasa a denominarse "Atocha Renfe - Congosto", tras una serie de reestructuraciones en las denominaciones de las diferentes líneas de EMT que tienen cabecera en intercambiadores como Sevilla o Atocha.<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref> El 3 de enero de 2021 volvió a cambiar su denominación, pasando a ser "Estación Atocha - Congosto".
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 9-18 minutos
+|-
+| De 09:00 a 20:00 || cada 11-15 minutos
+|-
+|De 20:00 a 23:00
+|cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 09:00
+| cada 15-20 minutos
+|-
+| De 09:00 a 21:00 || cada 12-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 14-25 minutos
+|-
+| De 09:00 a 21:00 || cada 14-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 17-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Congosto ===
+La línea inicia su recorrido en las dársenas situadas junto al acceso de [[Cercanías Madrid|cercanías]] de la [[estación de Atocha]], saliendo de las mismas para incorporarse a la [[avenida de la Ciudad de Barcelona]].
+
+Recorre esta avenida hasta pasar bajo el [[Puente de Vallecas]], entrando en el distrito homónimo por la avenida de la Albufera, que recorre hasta la intersección con la calle Pío Felipe, donde gira a la izquierda para incorporarse a la misma.
+
+Circula por esta calle hasta la intersección con la calle Benjamín Palencia, girando a la derecha para circular por ella hasta casi el final, girando de nuevo a la derecha por la calle Malgrat de Mar, que desemboca en la avenida de Pablo Neruda, donde gira a la derecha para poco después girar a la izquierda por la calle de los Andaluces.
+
+Adentrándose en la Colonia El Sardinero, circula por la calle de los Andaluces, la avenida de Rafael Alberti, la calle San Claudio, de nuevo la calle de los Andaluces y de nuevo la avenida de Rafael Alberti, por la que sale a la avenida de la Albufera en dirección al barrio de Cocherón de la Villa, y posteriormente en [[Villa de Vallecas]].
+
+Entrando en [[Villa de Vallecas]], pasa bajo la vía del tren para incorporarse a la calle Sierra de Guadalupe, que recorre entera para continuar de frente por la calle Real de Arganda hasta la intersección con la calle Montes de Barbanza, por la que circula a continuación recorriéndola entera.
+
+En la plaza situada al final de la calle Montes de Barbanza toma la calle de Congosto, por la que circula hasta la intersección con la calle Peña Cervera, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Congosto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5705}} || ESTACIÓN DE ATOCHA (Intercambiador) || {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1402}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1404}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1406}} || Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1408}} || Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1001}} || Junta Municipal Puente de Vallecas|| {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1003}} || Nueva Numancia || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small> ||
+|-
+| {{Parada CRTM|1005}} || Avenida de la Albufera-Sierra de Cadi || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1007}} || Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small> ||
+|-
+| {{Parada CRTM|1009}} || Buenos Aires || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|2514}} || Pío Felipe-Buenos Aires || {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2516}} || Pío Felipe-Benjamín Palencia || {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|2518}} || Benjamín Palencia-Humanes || || || 
+|-
+| {{Parada CRTM|5055}} || Benjamín Palencia-Tossa || || || 
+|-
+| {{Parada CRTM|2520}} || Malgrat de Mar || || || 
+|-
+| {{Parada CRTM|2522}} || Pablo Neruda-Malgrat de Mar || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2524}} || Andaluces-Pablo Neruda || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2526}} || Andaluces-Rafael Alberti || {{Línea/EMT Madrid|144}} || || 
+|-
+|{{Parada CRTM|4102}}
+|Rafael Alberti-San Claudio
+|
+|
+|
+|-
+| {{Parada CRTM|2528}}|| San Claudio-Fernández Hijicos || || ||
+|-
+| {{Parada CRTM|2530}}|| Andaluces-San Claudio || || ||
+|-
+| {{Parada CRTM|2532}}|| Rafael Alberti-San Claudio || {{Línea/EMT Madrid|144}}|| ||
+|-
+| {{Parada CRTM|1017}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}}|| {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small>||
+|-
+| {{Parada CRTM|1019}}|| Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}}|| ||
+|-
+| {{Parada CRTM|4725}}|| Polideportivo Palomeras || || ||
+|-
+| {{Parada CRTM|4727}}|| Cocherón de la Villa-Avenida de la Albufera || || ||
+|-
+| {{Parada CRTM|4682}}|| Democracia-Arboleda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}}|| ||
+|-
+| {{Parada CRTM|1027}}|| Sierra Guadalupe || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}}|| {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5163}}|| Sierra Guadalupe-San Jaime || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}}|| ||
+|-
+| {{Parada CRTM|4368}}|| Villa Vallecas || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}}|| {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small>||
+|-
+| {{Parada CRTM|4696}}|| Montes de Barbanza-Sierra del Eje || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}}|| ||
+|-
+| {{Parada CRTM|4684}}|| Congosto-Puerto Porzuna || || ||
+|-
+| {{Parada CRTM|4686}}|| Congosto-Peña Rivera || || ||
+|-
+| {{Parada CRTM|4697}}|| Congosto || || {{FFCC|MM 1|M}} <small>[[Estación de Congosto|Congosto]]</small>||
+|}
+
+=== Sentido Estación de Atocha ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Coincidente con Línea !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3663}} || CONGOSTO (C/ Congosto frente al Nº64) || || {{FFCC|MM 1|M}} <small>[[Estación de Congosto|Congosto]]</small> ||
+|-
+| {{Parada CRTM|4687}} || Congosto-Peña Rivera || || || 
+|-
+| {{Parada CRTM|4685}} || Congosto-Puerto Porzuna || || || 
+|-
+| {{Parada CRTM|1051}} || Montes de Barbanza || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1031}} || Villa Vallecas || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small> ||
+|-
+| {{Parada CRTM|4367}} || Sierra Guadalupe || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4683}} || Democracia-Arboleda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4729}}|| Cocherón de la Villa-Avenida de la Albufera || || ||
+|-
+| {{Parada CRTM|4726}}|| Polideportivo Palomeras || || || 
+|-
+| {{Parada CRTM|1020}} || Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1018}} || Metro Miguel Hernández || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small> ||
+|-
+| {{Parada CRTM|2533}} || Rafael Alberti-San Claudio || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|5985}}|| San Claudio-Andaluces || || || 
+|-
+| {{Parada CRTM|5965}}|| San Claudio-Rafael Fernández Hijicos || || || 
+|-
+|{{Parada CRTM|4103}}
+|Rafael Alberti-San Claudio
+|
+|
+|
+|-
+| {{Parada CRTM|2527}}|| Palomeras || {{Línea/EMT Madrid|144}}|| ||
+|-
+| {{Parada CRTM|2525}}|| Andaluces-Pablo Neruda || {{Línea/EMT Madrid|144}}|| ||
+|-
+| {{Parada CRTM|2523}}|| Pablo Neruda-Malgrat de Mar || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}}|| ||
+|-
+| {{Parada CRTM|2521}}|| Malgrat de Mar || || ||
+|-
+| {{Parada CRTM|5056}}|| Benjamín Palencia-Tossa || || ||
+|-
+| {{Parada CRTM|2519}}|| Benjamín Palencia-Humanes || || ||
+|-
+| {{Parada CRTM|2517}}|| Pío Felipe-Benjamín Palencia || {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|143}}|| ||
+|-
+| {{Parada CRTM|2515}}|| Buenos Aires || {{Línea/EMT Madrid|143}}|| {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1008}}|| Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}}|| {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small>||
+|-
+| {{Parada CRTM|1006}}|| Avenida de la Albufera-Sierra de Cadi || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}}|| ||
+|-
+| {{Parada CRTM|1004}}|| Nueva Numancia || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}}|| {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small>||
+|-
+| {{Parada CRTM|1002}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}}|| ||
+|-
+| {{Parada CRTM|2057}}|| Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}|| {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}}|| Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}}|| ||
+|-
+| {{Parada CRTM|1409}}|| Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1407}}|| Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}|| ||
+|-
+| {{Parada CRTM|1405}}|| Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}|| {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1403}}|| Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}|| ||
+|-
+| {{Parada CRTM|5705}} || ESTACIÓN DE ATOCHA (Intercambiador) || {{Línea/EMT Madrid|57}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|54]]

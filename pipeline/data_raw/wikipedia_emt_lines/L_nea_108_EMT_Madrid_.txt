@@ -1,0 +1,138 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 108 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Oporto|Oporto]]
+|fin = Cementerio de Carabanchel
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,4 km (Ida)<br/>5,7 km (Vuelta)
+|paradas = 20 (Ida)<br/>22 (Vuelta)
+|primera_expedición = 07:20 (Ida); 06:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 08:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6108H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6108H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__108___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L108.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''108''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Oporto]] con el Cementerio de [[Carabanchel]].
+
+== Características ==
+Esta línea vertebra el distrito de [[Carabanchel]], dando servicio a los barrios de [[Puerta Bonita (Madrid)|Puerta Bonita]], [[Abrantes]] y [[Carabanchel Alto]] (Polígono Aguacate), uniendo estos con el cementerio en último término.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 07:00 a 23:00 || cada 22-25 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables, domingos y festivos'''
+|-
+|De 07:00 a 10:00
+|cada 23-30 minutos
+|-
+| De 10:00 a 23:00 || cada 23-25 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Cementerio de Carabanchel ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cementerio de Carabanchel'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5550}}|| OPORTO (C/ Valle del Oro-Gta. Valle del Oro) || {{Línea/EMT Madrid|81}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2471}} || Avenida de Oporto-Camino Viejo Leganés || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || ||
+|-
+| {{Parada CRTM|5662}} || Portalegre-Avenida Oporto || ||{{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2438}}|| Abrantes-Pelícano || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2439}}|| Metro Abrantes || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|2441}}|| Abrantes-Carrero Juan Ramón || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2443}}|| Las Meninas || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2446}}|| Besolla || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small>||
+|-
+| {{Parada CRTM|2448}}|| Carcastillo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|5328}} || Padre Amigo || || ||
+|-
+| {{Parada CRTM|3043}} || María Odiaga-Padre Amigo || || ||
+|-
+| {{Parada CRTM|3044}} || María Odiaga-Witerico || || ||
+|-
+| {{Parada CRTM|3045}} || María Odiaga-Piedrahíta || || ||
+|-
+| {{Parada CRTM|4857}} || María Odiaga-Federico Grases || || ||
+|-
+| {{Parada CRTM|4858}} || Plaza de los Navarros || || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small> ||
+|-
+| {{Parada CRTM|2456}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || ||
+|-
+| {{Parada CRTM|3048}}|| Aguacate-Centro de Salud || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|3050}}|| Aguacate-Secoya || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|4181}}|| Euro-Aguacate || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|5099}} || CEMENTERIO CARABANCHEL (Ctra. Leganés) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Oporto ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Oporto'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5099}} || CEMENTERIO CARABANCHEL (Ctra. Leganés) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4182}}|| Euro-Aguacate || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|3051}}|| Aguacate-Secoya || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|5059}}|| Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|2457}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || ||
+|-
+| {{Parada CRTM|2454}}|| Plaza de los Navarros || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|3054}} || María Odiaga-Paseo de los Castellanos || || ||
+|-
+| {{Parada CRTM|3055}} || Alba de Tormes-Federico Grases || || ||
+|-
+| {{Parada CRTM|3056}} || Alba de Tormes-Época || || ||
+|-
+| {{Parada CRTM|3057}} || Alba de Tormes-Witerico || || ||
+|-
+| {{Parada CRTM|4653}} || Junta Municipal Carabanchel || || ||
+|-
+| {{Parada CRTM|5058}} || Padre Amigo || || ||
+|-
+| {{Parada CRTM|2449}}|| Carcastillo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|2447}}|| Besolla || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small> ||
+|-
+| {{Parada CRTM|2444}}|| Las Meninas || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2442}}|| Abrantes-Carrero Juan Ramón || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2440}}|| Metro Abrantes || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|5046}}|| Abrantes-Pelícano || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|484}}|| ||
+|-
+| {{Parada CRTM|2437}}|| Abrantes-Portalegre || {{Línea/EMT Madrid|47}} || ||
+|-
+| {{Parada CRTM|5663}} || Opañel || || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5549}}|| Camino Viejo Leganés-Valle del Oro || {{Línea/EMT Madrid|81}} || ||
+|-
+| {{Parada CRTM|5550}}|| OPORTO (C/ Valle del Oro-Gta. Valle del Oro) || {{Línea/EMT Madrid|81}} ||{{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|108]]

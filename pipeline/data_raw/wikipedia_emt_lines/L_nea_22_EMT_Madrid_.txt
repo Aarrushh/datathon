@@ -1,0 +1,189 @@
+{{Ficha de transporte público/Bus
+|imagen = 22 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Legazpi|Legazpi]]
+|fin = [[Villaverde Alto]]
+|por = calle Alcocer
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,0 km (Ida)<br/>8,1 km (Vuelta)
+|paradas = 23 (Ida)<br/>24 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="de lunes a sábado">L-S</abbr>) 07:30 (<abbr title="domingos y festivos">DF</abbr>) (Ida)<br/>05:30 (<abbr title="de lunes a sábado">L-S</abbr>) 07:00 (<abbr title="domingos y festivos">DF</abbr>) (Vuelta)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6022H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6022H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__22___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L22.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''22''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Legazpi]] con [[Villaverde Alto]].
+
+== Historia ==
+La primera línea 22 de EMT nació en noviembre de 1957, con el recorrido inicial de ''Diego de León – Avda. Peña Prieta ([[Estación de Puente de Vallecas|Puente de Vallecas]])''. Esta línea fue suprimida en marzo de 1960 fue sustituida por el trolebús 106.
+
+La numeración 22 volvió a la EMT en julio de ese mismo año, esta vez con un recorrido diferente, ''Plaza de Legazpi - Cruce de Villaverde'', siendo la primera línea en prestar servicio a este distrito. Tras ser prolongada al pueblo de Villaverde en 1961 y más tarde a Villaverde Alto, la línea fue ganando viajeros hasta convertirse en una de las más usadas, con más de {{esd|32 000}} viajeros.<ref>{{Cita web|url=https://blog.emtmadrid.es/2021/02/04/las-2-lineas-22-de-emt/|título=La línea 22, de efímera a exitosa.|fechaacceso=7 de febrero de 2021|autor=EMT Madrid|apellido=|nombre=|enlaceautor=|fecha=|año=|sitioweb=}}</ref>
+
+== Características ==
+La línea comunica el intercambiador multimodal de [[Estación de Legazpi|Legazpi]] con la avenida de Córdoba, el Hospital 12 de Octubre, gran parte de la avenida de Andalucía y [[Villaverde Alto]]. Desde el 10 de octubre de 2009 además llega hasta el área intermodal de la [[estación de Villaverde Alto]].
+
+Su recorrido se complementa con la [[Línea 79 (EMT Madrid)|línea 79]], con la que comparte buena parte de su recorrido, sin embargo las cabeceras en Villaverde Alto se encuentran en puntos diferentes y la línea 22 no presta servicio a [[San Cristóbal de los Ángeles]] ni el polígono industrial de Villaverde, zonas que sí cubre la [[Línea 79 (EMT Madrid)|línea 79]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 11-16 minutos
+|-
+| De 08:00 a 20:00 || cada 11-12 minutos
+|-
+| De 20:00 a 23:00 || cada 11-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 14-28 minutos
+|-
+| De 10:00 a 22:00 || cada 14-18 minutos
+|-
+| De 22:00 a 23:00 || cada 17-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-30 minutos
+|-
+| De 10:00 a 21:00 || cada 16-18 minutos
+|-
+| De 21:00 a 23:00 || cada 18-24 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Alto ===
+La línea inicia su recorrido en la Plaza de Legazpi, junto al antiguo Matadero. Desde esta plaza sale por el Puente de Andalucía, que franquea el [[río Manzanares]] y llega a la Glorieta de Cádiz.
+
+En esta glorieta, la línea toma la salida de la avenida de Córdoba, que recorre en su totalidad hasta pasar junto al Hospital 12 de Octubre, en la Glorieta de Málaga, donde se incorpora a la avenida de Andalucía.
+
+A continuación, la línea circula por la avenida de Andalucía hasta llegar al [[Cruce de Villaverde]] (intersección con la carretera de Villaverde a Vallecas), donde gira a la derecha para tomar la calle Alcocer, por la que se dirige hacia el casco antiguo de [[Villaverde]].
+
+Al final de la calle Alcocer toma la avenida Real de Pinto, para enseguida girar a la derecha por la calle Doctor Pérez Domínguez, que lleva a la Plaza de Ágata, que la línea franquea para continuar por el Paseo de Alberto Palacios, que recorre en su totalidad, girando al final a la izquierda por el Paseo de los Ferroviarios. Por este paseo llega al final, girando de nuevo a la izquierda por la calle Domingo Párraga, donde tiene su cabecera junto a la [[estación de Villaverde Alto]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1425}} || LEGAZPI || {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|123}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] </small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5718}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|5719}}|| Almendrales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5720}}|| Avenida de Córdoba || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1132}}|| Hospital 12 de Octubre || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5378}}|| Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|121}}|| || 
+|-
+| {{Parada CRTM|1135}}|| San Fermín-Orcasur || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small> ||
+|-
+| {{Parada CRTM|1137}}|| Avenida de Andalucía-Avenida los Rosales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1172}}|| Avenida de Andalucía-Centro Comercial || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ciudad de los Ángeles|Ciudad de los Ángeles]]</small> ||
+|-
+| {{Parada CRTM|4662}}|| Avenida de Andalucía-Felicidad || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| || 
+|-
+| {{Parada CRTM|1174}}|| Bohemios-Sáhara || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|4664}}|| Avenida de Andalucía-Anoeta || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || ||
+|-
+| {{Parada CRTM|1790}} || Alcocer-Villaverde Cruce || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1788}} || Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|1191}} || Alcocer-Paseo Talleres || {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1193}} || Puente Alcocer || {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||
+|-
+| {{Parada CRTM|1195}} || Doctor Pérez Domínguez || {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|5154}} || Plaza de Ágata || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|2179}} || Alberto Palacios-Aladierna || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|2181}} || Alberto Palacios-Juan Peñalver || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|5211}} || Alberto Palacios-Ferroviarios || || || 
+|-
+| {{Parada CRTM|3559}} || Domingo Párraga-Astillero || {{Línea/EMT Madrid T|T41}} {{Línea/Interurbanos Madrid|432}} || || 
+|-
+| {{Parada CRTM|3899}} || VILLAVERDE ALTO || {{Línea/EMT Madrid T|T41}} || {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Legazpi ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario excepto en un punto, la línea circula por la calle Doctor Martín Arévalo en vez de por Doctor Pérez Domínguez, puesto que cada una de estas vías es de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3899}} || VILLAVERDE ALTO || {{Línea/EMT Madrid T|T41}} || {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3562}} || Domingo Párraga-Astillero || {{Línea/EMT Madrid T|T41}} {{Línea/Interurbanos Madrid|432}} || || 
+|-
+| {{Parada CRTM|2183}} || Alberto Palacios-Ferroviarios || || || 
+|-
+| {{Parada CRTM|2182}} || Alberto Palacios-Juan Peñalver || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|2180}} || Alberto Palacios-Aladierna || {{Línea/EMT Madrid|79}} || || 
+|-
+| {{Parada CRTM|5339}} || Villaverde Alto || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1198}} || Doctor Martín Arévalo || {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1194}} || Puente Alcocer || {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||
+|-
+| {{Parada CRTM|1192}} || Alcocer-Paseo Talleres || {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1787}} || Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|1789}} || Alcocer-Escoriaza || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4665}}|| Avenida de Andalucía-Anoeta || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| ||
+|-
+| {{Parada CRTM|1175}}|| Bohemios-Sáhara || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|4663}}|| Avenida de Andalucía-Felicidad || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| || 
+|-
+| {{Parada CRTM|1173}}|| Avenida de Andalucía-Centro Comercial || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ciudad de los Ángeles|Ciudad de los Ángeles]]</small> ||
+|-
+| {{Parada CRTM|1138}}|| Avenida de Andalucía-Avenida los Rosales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || ||
+|-
+| {{Parada CRTM|1136}}|| San Fermín-Orcasur || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small> ||
+|-
+| {{Parada CRTM|1134}}|| Avenida de Andalucía-San Fermín || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} || || 
+|-
+| {{Parada CRTM|5379}}|| Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || ||
+|-
+| {{Parada CRTM|5380}}|| Hospital 12 Octubre || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5702}}|| Avenida de Córdoba || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|5703}}|| Almendrales || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5704}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|1425}}|| LEGAZPI || {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|123}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] </small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Villaverde Alto Autobuses.svg|Mapa zonal de la [[estación de Villaverde Alto]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''22'''.
+Archivo:Almendrales Autobuses.svg|Mapa zonal de la [[estación de Almendrales]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''22'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|22]]

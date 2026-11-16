@@ -1,0 +1,352 @@
+=== page 1 ===
+SMART CHARGING DE AUTOBUSES ELÉCTRICOS
+EMT MADRID 
+
+=== page 2 ===
+El proyecto en el marco de la 
+Estrategia de Transformación Digital
+Madrid, Capital Digital 
+2
+01.
+=== page 3 ===
+3
+Enmarcado en la Estrategia de Transformación Digital del Ayuntamiento de Madrid
+El proyecto en el marco de la Estrategia de Transformación Digital
+Objetivo estratégico 2. Inteligencia de 
+Ciudad
+Eje estratégico 3. Ciudad segura, 
+resiliente y capacitada
+Programa 5. Inteligencia digital y 
+sostenible en la gestión
+
+=== page 4 ===
+4
+Transformación energética
+EMT Madrid
+2021
+ 2022
+ 2023
+ 2024
+Electrificación 
+Infraestructuras
+Descarbonización 
+de Flota
+Infraestructura 
+para 50 
+Cargadores 
+por cable 
+autobús 
+Carabanchel 
+Infraestructura para 
+20 cargadores 
+autobús eléctrico por 
+cable Sanchinarro y 
+10 cargadores H2
+Estructuras de 
+puente de 
+carga para 60 
+autobuses - 
+Carabanchel
+Instalación 
+Fotovoltaica 
+Entrevías y 
+Carabanchel
+LED. Sustitución 
+1.300 luminarias
+Otras 
+Infraestructuras 
+Sostenibles
+Hidrogenera 
+Entrevías
+Adecuación 
+Aparcamiento 
+Recoletos
+Estructuras de 
+puente de carga 
+para 170 
+Pantógrafos 
+Invertidos 
+Carabanchel
+Smart Charging
+Smart Electrification 
+Infrastructure Sanchinarro 
+y La Elipa
+267 autobuses 
+eléctricos
+10 autobuses 
+hidrógeno
+100 autobuses 
+eléctricos
+Adaptación 
+autobuses a los 
+pantógrafos
+FEDER 40%
+ NEXT GEN 60-80%
+ CEF 40%
+8 M€
+ 147 M€
+ 15 M€
+Infraestructura 
+para 18 
+Cargadores por 
+cable autobús 
+Carabanchel 
+Movilidad
+MAAS.
+ Mobility 360
+BiciMAD. 
+Transformación: 465 
+estaciones y 7.036 bicis
+BiciMAD. 
+Ampliación: 165 estaciones y 1.462 bicis
+79 PDR 
+Aparcamiento
+s públicos
+Digitalización
+Electrolinera 
+Canalejas
+EMT Madrid
+170 M€
+Proyecto de electrificación
+Otros proyectos
+=== page 5 ===
+Hacia la flota 100% eléctrica
+5
+Combustible 2020 2021 2022 2023 2024 2025 2026 2027
+Diésel 388 196 0 0 0 0 0 0
+GNC 1.552 1.678 1.829 1.744 1.661 1.561 1.451 1.351
+Híbrido 47 47 17 17
+Hidrógeno 10 10 20 20
+Eléctrico 81 179 254 329 429 529 629 729
+Total 2.068 2.100 2.100 2.100 2.100 2.100 2.100 2.100
+% flota GNC 77,3% 82,1% 87,9% 84,3% 79,6% 74,8% 70,0% 65,3%
+% ELECTRICA flota 3,9% 8,5% 12,1% 15,7% 20,4% 25,2% 30,0% 34,7%
+Hitos:
+✓ 31/12/2022 enajenación del último vehículo Diesel de EMT Madrid
+✓ Año 2030, el 100% de su flota será eléctrica.
+
+=== page 6 ===
+6
+Nuevos centros de Operaciones
+Elipa
+Las Tablas
+=== page 7 ===
+7
+7
+EL RETO: 
+Repostaje vs Recarga Eléctrica
+Automatizar 
+proceso
+Gobernanza
+potencia
+Compatibilidad
+Multifabricante
+Disponibilidad
+Mantenimiento
+Carga según 
+Servicio 
+Continuidad de 
+Negocio
+Ciberseguridad 
+IT/OT PCI
+
+=== page 8 ===
+8
+4 Integración con Objetivos financieros  Políticas  de eficiencia energética y financiera, cuidado baterías, etc.
+3 Integración con Infraestructura eléctrica, PCI, distribuidora  Monitorización de la infraestructura y potencia disponible
+2 Integración Servicio de autobuses y procesos de mantenimiento  Hora de salida del autobús y jornada, ERP N2
+1 Integración embarcada con autobús Identificación del autobús, ERP N1
+0 Sin integración. Servicios  Carga de autobuses sin integración
+Niveles de Madurez de Transformación Digital
+
+=== page 9 ===
+Transformación Digital.
+La cuarta revolución converge entre IT y OT
+9
+02.
+=== page 10 ===
+10
+El Algoritmo
+
+=== page 11 ===
+11
+EMT se convierte en 
+operador electrico activo
+=== page 12 ===
+12
+Integración con PCI
+
+=== page 13 ===
+13
+Hacia el Gemelo Digital
+
+=== page 14 ===
+Modelo Publico-Privado
+14
+03.
+=== page 15 ===
+15
+ETRA dispone de una plataforma que se integra perfectamente en las instalaciones de recarga automática en las cocheras 
+de autobuses. Inteligente, escalable, segura y disponible, con un amplísimo abanico de posibilidades de interoperabilidad e 
+interfaces.
+ELECTRA tiene un potente y rápido algoritmo de optimización, sensible y adaptable a los cambios no previstos y con poca 
+antelación, que permite realizar la recarga inteligente (funciones de Peak Shaving y Peak Shifting), conforme a las 
+restricciones de la explotación del servicio.
+El modo degradado autónomo permite la operación en automático conforme al último plan realizado.
+Se hace uso de distintas normas, a distintos niveles, que es importante tener bien identificadas:
+• ISO 15118
+• OPPCharge
+• OCPP 1.6 y 2.0.1
+• VDV 463
+• VDV 261
+• Señales FMS y/o estándar J1939.
+Funcionalidades integradas con plataformas de gestión fotovoltaica y SCADA energéticos 
+ELECTRA es una plataforma modular adaptable a las necesidades del cliente
+=== page 16 ===
+16
+PROYECTO PARA LA AUTOMATIZACIÓN DE LA CARGA INTELIGENTE DE 20 
+AUTOBUSES ELÉCTRICOS EN FUENCARRAL
+Cliente: EMT de Madrid
+Adjudicatario: UTE ETRA – ENDESA X
+Importe:  4.012.233,68 €
+➢ Automatización de la recarga inteligente mediante 20 
+pantógrafos invertidos para  autobuses eléctricos.
+➢ Cargadores: ABB, Power Electronics, JEMA y HELIOX
+➢ Pantógrafos: Schunk y Stemmann
+➢ Autobuses: Irizar, BYD y Solaris
+➢ Instalación de BT y MT
+➢ Mantenimiento de toda la instalación durante 60 
+meses
+➢ Implementación ELECTRA en el C.O. de Fuencarral
+
+=== page 17 ===
+17
+PLATAFORMA SOFTWARE INTELIGENTE DE CARGA PARA CENTROS DE OPERACIONES EMT
+Cliente: EMT de Madrid
+Adjudicatario: ETRALUX
+Importe:  450.000 €
+➢ Implementación ELECTRA para gestión 
+de la recarga en todos los Centros de 
+Operaciones de la EMT de Madrid 
+(actualmente existen sistemas de carga 
+en Carabanchel, Fuencarral y 
+Sanchinarro)
+➢ Integración con todos los fabricantes de 
+cargadores, pantógrafos y autobuses 
+adquiridos por el cliente (más de 10 en 
+total).
+➢ Integración con sistemas externos 
+complementarios (FV, PCI, MT, SAE, 
+Cámaras termográficas…)
+
+=== page 18 ===
+18
+150 PUNTOS DE RECARGA PARA AUTOBUSES CON PANTÓGRAFO INVERTIDO EN EL C.O. DE 
+CARABANCHEL DE EMT
+Cliente: EMT de Madrid
+Adjudicatario: ETRALUX
+Importe:  3.980.000,00 €
+➢ Suministro, montaje y puesta en servicio de 
+150 puntos de recarga por pantógrafo 
+invertido marca JEMA (IRIZAR) en Centro 
+de Operaciones de Carabanchel.
+➢ Iterconexión con otros elementos 
+pantógrafo invertido, sistema PCI, red 
+eléctrica BT
+➢ Mantenimiento de la solución implantada 
+durante 10 años
+
+=== page 19 ===
+19
+SUMINISTRO DE ENERGÍA ELÉCTRICA Y DE LA INFRAESTRUCTURA NECESARIA 
+PARA LA RECARGA DE 23 AUTOBUSES ELÉCTRICOS
+Cliente: TUSSAM Sevilla
+Importe:  6.855.230,68 €
+Adjudicatario: UTE ETRALUX – ENDESA X – ENDESA ENERGIA
+➢ Instalación de 23 pantógrafos invertidos (SCHUNK/POWER 
+ELECTRONICS) para autobuses eléctricos (MERCEDES) en las 
+cocheras de TUSSAM. 
+➢ Implantación de plataforma de gestión  ELECTRA
+➢ Integración con SAE (Tecnología ETRA)
+➢ Instalación FV de 650 kW
+➢ Proyecto tipo concesión con suministro de energía durante 5 
+años incluyendo mantenimiento del sistema
+
+=== page 20 ===
+20
+INSTALACIÓN DE INFRAESTRUCTURA DE RECARGA PARA LA FLOTA DE E-BUSES 
+URBANOS EN LA COCHERA DE ALGESA-CTA DE LA CIUDAD ALGECIRAS
+Cliente: AYUNTAMIENTO DE ALGECIRAS
+Adjudicatario:  UTE ETRALUX-ELECTROMUR
+Importe:  1.013.314,28 €
+Infraestructura de carga de 12 cargadores 
+(EKOENERGETYKA) con posibilidad de ampliación a 
+pantógrafo invertido para autobuses (MAN) en las 
+cocheras de ALGESA-CTA
+➢ Trabajos de Obra civil
+➢ Media Tensión: Transformador de 400 kVA, celdas 
+de protección y medida e Interruptor automático 
+para anillo de MT
+➢ Trabajos de BT
+➢ Implementación ELECTRA en la cochera con 
+integración con SAE
+
+=== page 21 ===
+21
+EMT MÁLAGA - INSTALACIÓN DE CUARENTA CARGADORES PARA AUTOBUSES 
+ELÉCTRICOS MEDIANTE PANTÓGRAFO INVERTIDO Y MANGUERA DE CONEXIÓN
+Cliente: EMT MÁLAGA (EMTSAM)
+Adjudicatario:  ENDESA X (ETRA subcontratista 
+nominado solución SW y mantenimiento)
+Importe Adjudicación: 5.981.384, 00 €
+Importe Sistema ETRA:  600.000,00 €
+➢ Suministro, Explotación y Mantenimiento de 
+Plataforma tecnológica para la gestión y control de 
+40 cargadores mediante pantógrafo invertido 
+(SCHUNK/POWER ELECTRONICS) para autobuses 
+eléctricos en los Centro de Operaciones de EMT. 
+➢ Implementación ELECTRA en la cochera con 
+integración con SAE. Mantenimiento 10 años
+
+=== page 22 ===
+22
+REDACCIÓN DE PROYECTO Y POSTERIOR EJECUCIÓN DE LA OBRA, SUMINISTRO E INSTALACIÓN 
+NECESARIA PARA DOTAR A LAS COCHERAS DE EMTUSA DE CARGADORES PARA AUTOBUSES 
+ELÉCTRICOS, INCLUYENDO 6 CONJUNTOS DE CARGA
+Cliente: EMTUSA GIJON
+Importe:  1.674.112,21 €
+Adjudicatario: UTE ETRALUX – ETRA
+➢ Instalación de 6 cargadores con pantógrafo invertido
+➢ Ampliación de CT y red BT
+➢ Implantación sistema completo de PCI
+➢ Implantación de plataforma de gestión ELECTRA
+➢ Mantenimiento de la instalación y plataforma durante 5 años
+
+=== page 23 ===
+23
+SUMINISTRO, IMPLANTACIÓN Y ADAPTACIÓN DE UN SISTEMA GESTOR DE CARGAS PARA LA FLOTA 
+DE AUTOBUSES ELÉCTRICOS DE LA COMPAÑÍA DEL TRANVÍA DE SAN SEBASTIÁN, S.A.U.
+Cliente: DBUS 
+Adjudicatario: ETRALUX
+Importe:  150.000 €
+➢ Implementación ELECTRA para gestión 
+de la recarga para la flota eléctrica de 
+DBUS
+➢ Implementación SCADA energético 
+integrado
+➢ Integración con todos los fabricantes de 
+cargadores, pantógrafos y autobuses 
+adquiridos por el cliente 
+➢ Integración con sistemas externos 
+complementarios (FV, PCI, MT, SAE,…)
+➢ Mantenimiento integral del sistema 
+
+=== page 24 ===
+24
+Ignacio Uría Echevarría
+Jefe de División de Proyectos Tecnológicos
+ignacio.uria@emtmadrid.es 
+Gracias
+Iñigo Zarazaga Benavent
+Director de Oficina Estudios y Proyectos
+izarazaga.etralux@grupoetra.com  

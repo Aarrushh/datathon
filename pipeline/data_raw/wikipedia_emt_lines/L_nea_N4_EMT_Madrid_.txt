@@ -1,0 +1,374 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N4 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Barajas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 19,7 km (Ida)<br/>15,3 km (Vuelta)
+|paradas = 31 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6504H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6504H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_504___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN4.kmz KMZ Rutas CRTM]
+|siguiente=[[Línea N5 (EMT Madrid)]]|anterior=[[Línea N3 (EMT Madrid)]]|circula=Todos los días|estado=En servicio}}
+La línea '''N4''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Barajas]]. Realiza un recorrido similar al de las líneas diurnas 19 (en su recorrido por el distrito de Salamanca), 114 (entre Avenida de América y el barrio del Aeropuerto) y 115 (de Alameda de Osuna al centro de Barajas).
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo.
+
+La primera línea N4 que empezó a circular por las noches en octubre de 1974 unía la [[Puerta del Sol (Madrid)|Puerta del Sol]] con [[Vallecas]] (con un itinerario que combinaba los recorridos de las líneas actuales [[Línea N9 (EMT Madrid)|N9]], [[Línea N10 (EMT Madrid)|N10]] y [[Línea N11 (EMT Madrid)|N11]]), no existiendo línea alguna que atendiese a [[Barajas]] entonces. En mayo de 1994, al ampliar la red nocturna de 11 a 20 líneas, la línea N4 pasa a realizar el recorrido ''Plaza de Cibeles - Barajas'' circulando por las calles Velázquez (ida) y Serrano (vuelta), María de Molina y [[Avenida de América (Madrid)|Avenida de América]] y pasando por el barrio de la Alameda de Osuna antes de entrar en el casco histórico de [[Barajas]].
+
+En octubre de 2002, al ampliar la red de 20 a 26 líneas, la línea N4 cambia el recorrido para pasar por el barrio del Aeropuerto en sentido [[Barajas]], y a partir del 18 de mayo de 2009 se modifica el recorrido de la línea de nuevo para que pase en ambos sentidos por el Polígono Quinta de los Molinos.
+
+En la actualidad, presta servicio a todos los barrios del distrito de [[Barajas]] excepto Timón. El barrio del Aeropuerto y Corralejos solo queda cubierto en un sentido de la circulación, si bien la línea tiene circuito neutralizado.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Barajas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Barajas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Barajas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Barajas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barajas ===
+Partiendo de la [[Plaza de Cibeles]], la línea sale por el [[Paseo de Recoletos]], que recorre casi entero y llegando a la [[Plaza de Colón (Madrid)|Plaza de Colón]] gira a la derecha y sube por la calle Jorge Juan hasta la intersección con la calle Velázquez, girando a la izquierda para incorporarse a la misma.
+
+La línea circula por la calle Velázquez hasta el cruce con la calle María de Molina, donde gira a la derecha para circular por esta calle hasta el final, siguiendo de frente por la [[Avenida de América (Madrid)|Avenida de América]], por la que sale de la almendra central a través de la [[Autovía del Nordeste]], que abandona en la segunda salida de [[Calle de Arturo Soria|Arturo Soria]] tras cruzar sobre la [[M-30]]. En esta salida se incorpora a la calle Josefa Valcárcel.
+
+Circula por la calle Josefa Valcárcel hasta la siguiente intersección, donde gira a la derecha para entrar al Polígono Quinta de los Molinos, que atraviesa por la calle Juan Ignacio Luca de Tena hasta el final de la misma, donde atraviesa la Glorieta de Ricardo Velázquez Bosco saliendo por la calle Marquesado de Santa Marta hasta desembocar ésta de nuevo en la calle Josefa Valcárcel, que recorre hasta el final de la misma en el nudo de [[Canillejas (Madrid)|Canillejas]] (donde conecta con la línea [[Línea N5 (EMT Madrid)|N5]])
+
+En este punto sale a la [[Autovía del Nordeste]], por la que circula hasta el nudo de Eisenhower, donde sale en dirección al Barrio del Aeropuerto, que atraviesa por las calles Medina de Pomar y Trespaderne, saliendo por la avenida Central para cruzar bajo la M-14 y entrar en el barrio de la Alameda de Osuna por la calle Bergantín.
+
+Dentro de este barrio circula por la calle Bergantín hasta la intersección con la avenida de Cantabria, por la que circula a continuación hasta la intersección con la calle de la Corbeta, donde gira a la derecha para tomar ésta y su continuación natural, la calle de Manuel Aguilar Muñoz, que recorre hasta la intersección con el Paseo de la Alameda de Osuna, donde gira de nuevo a la derecha, girando a la izquierda en el siguiente cruce para tomar la calle de los Brezos, por la que sale a la avenida de Logroño, dejando atrás el barrio de la Alameda de Osuna al tomar esta avenida en dirección al casco histórico de [[Barajas]].
+
+Al llegar al casco histórico de [[Barajas]], la línea abandona la avenida de Logroño y toma la avenida General, que recorre hasta girar por la calle Gonzalo de Céspedes hacia la avenida de Logroño, la cual recorre hasta la plaza de los Pajarones, que toma para girar a la izquierda a la calle Playa de Riazor, donde tiene su cabecera junto a la estación de metro de [[Estación de Barajas|Barajas]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Barajas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|72}}|| CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|65}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||{{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|424}} || Velázquez-Goya || || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>
+|
+|-
+| {{Parada CRTM|426}} || Velázquez-Ortega y Gasset || ||
+|
+|-
+| {{Parada CRTM|427}} || Velázquez-Juan Bravo || || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small>
+|
+|-
+| {{Parada CRTM|428}} || Velázquez-Diego de León || ||
+|
+|-
+| {{Parada CRTM|793}} || Velázquez-María de Molina || ||
+|
+|-
+| {{Parada CRTM|791}} || María de Molina || ||
+|
+|-
+| {{Parada CRTM|5788}}|| Intercambiador de Avenida de América || {{Línea/Interurbanos Madrid N|N202}} || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N32}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|1284}} || Puente de CEA || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N202}} ||
+|
+|-
+| {{Parada CRTM|3563}} || Josefa Valcárcel-INE || ||
+|
+|-
+| {{Parada CRTM|3111}} || Diario ABC || ||
+|
+|-
+| {{Parada CRTM|3113}} || Juan Ignacio Luca de Tena-Juana I || ||
+|
+|-
+| {{Parada CRTM|3116}} || Juan Ignacio Luca de Tena-Botánico || ||
+|
+|-
+| {{Parada CRTM|4818}}|| Marquesado de Santa Marta-R. Velázquez Bosco || ||
+|
+|-
+| {{Parada CRTM|3119}} || Marquesado de Santa Marta || ||
+|
+|-
+| {{Parada CRTM|5317}} || Josefa Valcárcel-Gutiérrez Canales || ||
+|
+|-
+| {{Parada CRTM|5617}} || Canillejas || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N202}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N5}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|5390}} || Medina de Pomar || ||
+|
+|-
+| {{Parada CRTM|2969}} || Barrio Aeropuerto || ||
+|
+|-
+| {{Parada CRTM|2971}} || Galeón-Bergantín || ||
+|
+|-
+| {{Parada CRTM|2972}} || Plaza de la Goleta || ||
+|
+|-
+| {{Parada CRTM|2973}} || Avenida de Cantabria-Bergantín || ||
+|
+|-
+| {{Parada CRTM|5422}}|| Corbeta-La Rioja || ||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small>
+|
+|-
+| {{Parada CRTM|1308}} || Paseo de la Alameda de Osuna 80 || ||
+|
+|-
+| {{Parada CRTM|4922}} || Avenida de Logroño-Polideportivo || {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1313}} || Avenida de Logroño-San Severo || {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1315}} || Avenida de Logroño-Ariadna || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1317}} || Avenida General || ||
+|
+|-
+|{{Parada CRTM|1321}}
+|Avenida de Logroño-Algemesí
+|{{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N204}}
+|
+|
+|-
+|{{Parada CRTM|4169}}
+|BARAJAS (C/ Plaza de Riazor - Av. Logroño)
+|
+|{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+La línea inicia su recorrido en la calle Playa de Riazor, junto a la estación de metro de [[Estación de Barajas|Barajas]], continuando por la misma hasta llegar a la calle Playa de América, la cual toma hasta el cruce con la calle Aeronave, que recorre para llegar a la calle Timón y circular brevemente por ésta para salir a la plaza de Nuestra Señora de Loreto. Desde aquí, gira a la derecha para continuar por las calles de las Alas y Algemesí y desembocar en la avenida de Logroño, que toma en dirección a la [[Autovía del Nordeste]]. Recorre esta avenida hasta la intersección con la calle Manuel Aguilar Muñoz, girando a la izquierda para entrar por ella en la Alameda de Osuna. Al final de esta calle gira a la derecha y toma la avenida de Cantabria, por la que circula hasta la Plaza del Mar.
+
+En esta plaza, la línea sale por la avenida de la Hispanidad en dirección oeste, por la que desemboca en la [[Avenida de América (Madrid)|Avenida de América]] (vía de servicio de la [[Autovía del Nordeste|A-2]]), que recorre pasando por el nudo de [[Canillejas (Madrid)|Canillejas]] (donde conecta con la línea [[Línea N5 (EMT Madrid)|N5]]) y abandona poco después del nudo al desviarse a la derecha por la calle de las Peonías. Por esta calle llega a la Glorieta del Yucatán, donde toma el puente Felipe Juvara sobre la [[A-2]]. Al otro lado del puente se encuentra la glorieta de Ricardo Velázquez Bosco, donde sale por la calle Juan Ignacio Luca de Tena.
+
+La línea circula a continuación por esta calle atravesando el Polígono Quinta de los Molinos, y al final de la misma sigue de frente por la calle Telémaco y posteriormente la calle Angelita Cavero, por la que sale, girando a la derecha, a la [[calle de Arturo Soria]], circulando por ella hasta la intersección con la calle Emilio Vargas, donde gira a la izquierda para salir por esta calle a la [[Autovía del Nordeste]] en dirección al centro de [[Madrid]].
+
+Al terminar la autovía, la línea sigue por el tramo urbano de la [[Avenida de América (Madrid)|Avenida de América]] y su continuación, la calle María de Molina, hasta la intersección con la calle Serrano, donde gira a la izquierda para incorporarse a la misma. Recorre la calle Serrano hasta desembocar en la [[Puerta de Alcalá]], donde toma la [[calle de Alcalá]] en dirección al centro hasta llegar a la cabecera en la [[Plaza de Cibeles]], situada al inicio del [[Paseo de Recoletos]] junto al Palacio de Linares.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|4169}}|| BARAJAS (C/ Plaza de Riazor - Av. Logroño) || ||{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|
+|-
+|{{Parada CRTM|4165}}
+|Playa de América
+|
+|
+|
+|-
+|{{Parada CRTM|5825}}
+|Nuestra Señora de Loreto
+|
+|
+|
+|-
+| {{Parada CRTM|1322}} || Avenida de Logroño-Algemesí || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1316}} || Avenida de Logroño-Ariadna || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1314}} || Avenida de Logroño-San Severo || {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|4921}} || Avenida de Logroño-Polideportivo || {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz || ||
+|
+|-
+| {{Parada CRTM|5428}}|| Corbeta-La Rioja || ||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small>
+|
+|-
+| {{Parada CRTM|2974}} || Avenida de Cantabria-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|1303}} || Plaza del Navío || ||
+|
+|-
+| {{Parada CRTM|1301}} || Plaza del Mar || ||
+|
+|-
+| {{Parada CRTM|1299}} || Nudo Eisenhower || ||
+|
+|-
+| {{Parada CRTM|1297}}|| Avenida de América-Ciudad Pegaso || ||
+|
+|-
+| {{Parada CRTM|1295}}|| Avenida de América-Instituto Barajas || ||
+|
+|-
+| {{Parada CRTM|1293}} || Canillejas|| {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N202}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N5}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|5348}} || Glorieta del Yucatán || ||
+|
+|-
+| {{Parada CRTM|4435}}|| Los Molinos || ||
+|
+|-
+| {{Parada CRTM|3115}} || Juan Ignacio Luca de Tena-Botánico || ||
+|
+|-
+| {{Parada CRTM|3114}} || Juan Ignacio Luca de Tena-Juana I || ||
+|
+|-
+| {{Parada CRTM|3112}} || Diario ABC || ||
+|
+|-
+| {{Parada CRTM|4879}} || Telémaco-INE || ||
+|
+|-
+| {{Parada CRTM|4878}} || Angelita Cavero || ||
+|
+|-
+| {{Parada CRTM|229}} || Arturo Soria-Josefa Valcárcel || ||
+|
+|-
+| {{Parada CRTM|3125}} || Nuestra Señora de América || ||
+|
+|-
+| {{Parada CRTM|1283}} || Avenida de América-Parque Avenidas || {{Línea/Interurbanos Madrid N|N202}}||
+|
+|-
+| {{Parada CRTM|1282}} || Cartagena || ||{{FFCC|MM 7|M}} <small>[[Estación de Cartagena (Metro de Madrid)|Cartagena]]</small>
+|
+|-
+| {{Parada CRTM|1280}} || Intercambiador de Avenida de América || {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|N202}} || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|792}} || Velázquez-María de Molina || ||
+|
+|-
+| {{Parada CRTM|447}}|| Serrano-Diego de León || ||
+|
+|-
+| {{Parada CRTM|448}} || Serrano-Maldonado || ||
+|
+|-
+| {{Parada CRTM|449}} || Serrano-Ortega y Gasset || ||
+|
+|-
+| {{Parada CRTM|451}} || Metro Serrano || || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small>
+|
+|-
+| {{Parada CRTM|452}} || Museo Arqueológico || ||
+|
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá || {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N7}} ||{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|72}}|| CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería ==
+<gallery>
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la [[estación de Velázquez (Metro de Madrid)|estación de Velázquez]] con las líneas de autobús que pasan, entre las que se encuentra la '''N4'''.
+Archivo:Serrano Autobuses.svg|Mapa zonal de la [[estación de Serrano]] con las líneas de autobús que pasan, entre las que se encuentra la '''N4'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la [[estación de Núñez de Balboa]] con las líneas de autobús que pasan, entre las que se encuentra la '''N4'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N4]]

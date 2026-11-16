@@ -1,0 +1,220 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 146 (EMT Madrid) - 2160.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Callao|Callao]]
+|fin = Los Molinos
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,4 km (Ida)<br/>8,5 km (Vuelta)
+|paradas = 33 (Ida)<br/>31 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6146H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6146H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__146___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L146.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=1 de noviembre de 1989|depósitos=C.O. Sanchinarro}}
+La línea '''146''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza del Callao]] con Los Molinos, en el barrio de [[Salvador (Madrid)|Salvador]] ([[San Blas-Canillejas]]).
+
+== Características ==
+[[Archivo:146_EMT_Madrid.jpg|miniatura|En Plaza de Cibeles, agosto de 2020.|275px]]
+La línea 146 comunica la [[Plaza del Callao]] con el barrio de [[Salvador (Madrid)|Salvador]] ([[San Blas-Canillejas]]), siendo la denominación de la cabecera externa ''Los Molinos'', debido a la proximidad del [[Parque Quinta de los Molinos]]. En su recorrido abarca buena parte de la [[calle de Alcalá]] y el [[Concepción (Ciudad Lineal)|Barrio de la Concepción]].
+
+Fue puesta en servicio el 1 de noviembre de 1989, sustituyendo a las líneas M1 y M8. Originalmente, el recorrido se limitaba a la intersección de las calles José del Hierro y [[Calle de Arturo Soria|Arturo Soria]], siendo entonces su denominación ''Plaza del Callao-Arturo Soria''.<ref>{{Cita web|url=https://blog.emtmadrid.es/2021/08/18/las-lineas-de-microbuses-desaparicion/|título=Las líneas de microbuses, desaparición {{!}} El blog de la EMT {{!}} Nos mueve Madrid|fechaacceso=2021-08-29|fecha=2021-08-18|idioma=es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 7-12 minutos
+|-
+|De 08:00 a 22:00
+|cada 6-9 minutos
+|-
+| De 22:00 a 23:00 || cada 9-12 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 9-23 minutos
+|-
+|De 10:00 a 22:00
+|cada 8-11 minutos
+|-
+| De 22:00 a 23:00 || cada 10-14 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 9-22 minutos
+|-
+|De 11:00 a 21:00
+|cada 9-11 minutos
+|-
+| De 21:00 a 23:00 || cada 10-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Los Molinos ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Los Molinos'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- 
+| {{Parada CRTM|5568}}|| CALLAO (C/ Jacometrezo) || ||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small> ||
+|- 
+| {{Parada CRTM|723}}|| Gran Vía-Callao ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}}||{{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|- 
+|{{Parada CRTM|724}}
+|Gran Vía-Montera
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|-
+|{{Parada CRTM|5138}}|| Gran Vía-Pedro Zerolo ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|164}}|| Gran Vía-Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}|| || 
+|-
+| {{Parada CRTM|90}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|70}}||Cibeles  || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|751}} || Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|52}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small> ||
+|-
+| {{Parada CRTM|753}} || Felipe II || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|152}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|678}} || Alcalá-Goya || {{Línea/EMT Madrid|21}} || || 
+|-
+| {{Parada CRTM|680}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || || 
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos|| {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|756}} || Ventas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> ||
+|-
+| {{Parada CRTM|758}} || El Carmen || {{Línea/EMT Madrid|38}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small> ||
+|-
+| {{Parada CRTM|760}} || Alcalde López Casero || || || 
+|-
+| {{Parada CRTM|762}} || José Banús || || || 
+|-
+| {{Parada CRTM|764}} || Parque Calero || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|766}} || José del Hierro-Polideportivo || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|768}} || Hermanos de Pablo || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|769}} || José del Hierro-Mandarina || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|771}} || Arturo Soria-José del Hierro || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|773}} || Marqués de Hoyos || || || 
+|-
+| {{Parada CRTM|4428}} || López de Aranda || || || 
+|-
+| {{Parada CRTM|4430}} || López de Aranda-Tampico || || || 
+|-
+| {{Parada CRTM|4432}} || Tampico || || || 
+|-
+| {{Parada CRTM|3111}} || Diario ABC || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|3113}} || Juan Ignacio Luca de Tena-Juana I || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|3116}} || Juan Ignacio Luca de Tena-Botánico || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|4434}} || Los Molinos|| {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|4435}} || LOS MOLINOS (C/ Juan Ignacio Luca de Tena, 21) || || || 
+|}
+
+=== Sentido Callao ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Callao'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4435}} || LOS MOLINOS (C/ Juan Ignacio Luca de Tena, 21) || || || 
+|-
+| {{Parada CRTM|3115}} || Juan Ignacio Luca de Tena-Botánico || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|3114}} || Juan Ignacio Luca de Tena-Juana I || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|3112}} || Diario ABC || {{Línea/EMT Madrid|114}} || || 
+|-
+| {{Parada CRTM|4433}} || Tampico || || || 
+|-
+| {{Parada CRTM|4431}} || López de Aranda-Tampico || || || 
+|-
+| {{Parada CRTM|4429}}|| López de Aranda || || || 
+|-
+| {{Parada CRTM|4511}} || Arturo Soria-José del Hierro || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|770}} || José del Hierro-Mandarina || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|577}}|| Hermanos de Pablo || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|776}} || Virgen del Portillo-Polideportivo || {{Línea/EMT Madrid|48}} || {{FFCC|MM 7|M}} <small>[[Estación de Barrio de la Concepción|Barrio de la Concepción]]</small> ||
+|-
+| {{Parada CRTM|777}} || Parque Calero || {{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|763}} || José Banús || || || 
+|-
+| {{Parada CRTM|761}} || Alcalde López Casero || || || 
+|-
+| {{Parada CRTM|759}} || El Carmen || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small> ||
+|-
+| {{Parada CRTM|757}} || Ventas || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|683}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|681}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || || 
+|-
+| {{Parada CRTM|679}} || Alcalá-Goya || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || || 
+|-
+| {{Parada CRTM|754}} || Felipe II || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|778}} || Metro Príncipe de Vergara || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|152}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+| {{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe|| {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|52}} || || 
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|5135}} || Círculo de Bellas Artes || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} 
+| ||
+|- 
+| {{Parada CRTM|5137}} || Gran Vía-Pedro Zerolo|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} || || 
+|- 
+| {{Parada CRTM|4094}}|| Gran Vía-Montera ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}|| {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|- 
+|{{Parada CRTM|9}}
+|Gran Vía-Callao
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|- 
+|{{Parada CRTM|5568}}|| CALLAO (C/ Jacometrezo) || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''146'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''146'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|146]]

@@ -1,0 +1,237 @@
+{{Ficha de transporte público/Bus
+|mapa_plantilla = sí
+|mapa = {{map draw
+ | latitude = 40.445606   |frameless=yes | longitude = -3.695714 | zoom = 12
+ | marker-size = small | marker-color = #4682B4
+ | geotype1 = LineString  | stroke1 = #0000FF
+   | coordinates1 = 40.41795,-3.69856;40.41811,-3.69859;40.4183,-3.69789;40.41865,-3.69668;40.419,-3.69508;40.41918,-3.69403;40.41911,-3.69321;40.41924,-3.69272;40.41935,-3.69255;40.41997,-3.69236;40.42311,-3.69097;40.42434,-3.69042;40.42453,-3.69036;40.4255,-3.68995;40.42704,-3.68958;40.42889,-3.68906;40.43055,-3.68863;40.43299,-3.68801;40.4332,-3.68801;40.43473,-3.68828;40.43519,-3.68814;40.43538,-3.68819;40.43544,-3.68847;40.43539,-3.68886;40.4353,-3.68916;40.43519,-3.68954;40.43517,-3.69115;40.43503,-3.69601;40.43498,-3.69807;40.44653,-3.69711;40.45244,-3.69653;40.45242,-3.6956;40.4564,-3.69524;40.45619,-3.69092;40.45582,-3.69045;40.45582,-3.69013;40.45611,-3.68981;40.45651,-3.69017;40.45993,-3.68982;40.46297,-3.68954;40.46398,-3.68908;40.46489,-3.68908;40.46514,-3.6891;40.46556,-3.68912;40.46592,-3.68881;40.46612,-3.68869;40.46669,-3.68619;40.46869,-3.68676;40.47047,-3.68517;40.47157,-3.68419;40.4718,-3.68398;40.47184,-3.68394;40.47177,-3.68387;40.47152,-3.68265;40.47141,-3.68213
+ | geotype2 = LineString | stroke2 = #FF0000
+ | coordinates2 = 40.47141,-3.68213;40.47152,-3.68198;40.47184,-3.6834;40.47191,-3.68366;40.47176,-3.68411;40.47104,-3.68469;40.47032,-3.68537;40.46949,-3.68619;40.46919,-3.68646;40.4688,-3.68694;40.46867,-3.68686;40.46853,-3.68674;40.46675,-3.68617;40.46669,-3.68611;40.46622,-3.68845;40.46618,-3.68882;40.46638,-3.68904;40.46645,-3.68947;40.46623,-3.68989;40.46587,-3.68988;40.46568,-3.68972;40.46563,-3.68964;40.46551,-3.68963;40.46499,-3.68972;40.46481,-3.68984;40.46354,-3.68998;40.46169,-3.69018;40.45941,-3.69039;40.45916,-3.69054;40.45888,-3.69054;40.45867,-3.69042;40.45857,-3.69023;40.45801,-3.69029;40.45648,-3.69045;40.45618,-3.69092;40.45638,-3.69465;40.43504,-3.69652;40.43515,-3.69042;40.43517,-3.68925;40.43505,-3.68898;40.43463,-3.68883;40.43308,-3.68857;40.4256,-3.69055;40.41948,-3.69327;40.41888,-3.69636;40.41852,-3.69754;40.41787,-3.6994
+}}
+|imagen = Línea 5 (EMT Madrid) - 4852.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]] y [[Chamartín]]
+|sistema = [[Anexo:Líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[Estación de Madrid-Chamartín-Clara Campoamor|Chamartín]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,6 km (Ida)<br/>8,5 km (Vuelta)
+|paradas = 30 (Ida)<br/>29 (Vuelta)
+|primera_expedición = 07:02 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:58 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6005H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6005H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__5___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L5.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''5''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con la [[estación de Madrid-Chamartín-Clara Campoamor|estación de Chamartín]], atravesando el corazón de los distritos de [[Chamberí]] y [[Tetuán (Madrid)|Tetuán]].
+
+== Características ==
+[[File:Linea5EMTMadrid.JPG|thumb|Autobús prestando servicio en la línea, 2011]]
+La primera línea 5 de autobús unía la [[Puerta del Sol (Madrid)|Puerta del Sol]] con Raimundo Fernández Villaverde atravesando el corazón de los barrios del sur del distrito de [[Chamberí]] (especialmente Ríos Rosas). Con el paso del tiempo se amplió a la [[Plaza de Castilla]] por el corazón de los barrios situados al este del [[Tetuán (Madrid)|distrito de Tetuán]] y finalmente hasta la [[estación de Madrid-Chamartín-Clara Campoamor|estación de Chamartín]].
+
+Hasta 2006, la cabecera central estaba en las dársenas de la [[Puerta del Sol (Madrid)|Puerta del Sol]], pero con motivo de las obras para la construcción de la estación de cercanías, la cabecera de la línea se ha reubicado en la [[calle de Alcalá]], y posteriormente en la calle Cedaceros. Por otro lado, con motivo de las obras llevadas a cabo en la [[Plaza de Castilla]], se modificó su trazado de vuelta desde la [[Estación de Madrid-Chamartín-Clara Campoamor|estación de Chamartín]] circulando por las mismas calles que de ida.
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Sol por "Sol-Sevilla".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 07:00 a 20:00
+|cada 10-14 minutos
+|-
+|De 20:00 a 23:00 || cada 12-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 07:00 a 12:00
+|cada 19-28 minutos
+|-
+|De 12:00 a 23:00 || cada 17-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+|De 07:00 a 09:00 || cada 23-36 minutos
+|-
+|De 09:00 a 17:00
+|cada 21-24 minutos
+|-
+|De 17:00 a 23:00
+|cada 16-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Estación de Chamartín ===
+La línea inicia su recorrido en la calle Cedaceros, por la que circula hasta salir a la [[calle de Alcalá]].
+
+Por la calle de Alcalá baja hasta la Plaza de Cibeles, donde gira a la izquierda para incorporarse al [[Paseo de Recoletos]], que recorre en su totalidad continuando tras la Plaza de Colón por el [[Paseo de la Castellana]] hasta llegar a la Glorieta de Emilio Castelar.
+
+En esta glorieta gira a la izquierda para subir por el [[Paseo del General Martínez Campos]], que recorre en su totalidad hasta girar a la derecha por la calle Alonso Cano, que también recorre entera siguiendo por la calle de Edgar Neville, ya en el distrito de [[Tetuán (Madrid)|Tetuán]], su prolongación natural, hasta el final de la misma.
+
+En este punto la línea gira a la derecha por la Avenida del General Perón para girar poco después a la izquierda por la calle de Julián Besteiro, que recorre hasta la intersección con la calle San Germán, donde gira de nuevo a la izquierda para reincorporarse al [[Paseo de la Castellana]] al final de esta calle.
+
+Desde el [[Paseo de la Castellana]], llega a la [[Plaza de Castilla]], saliendo de la misma por la calle de Mateo Inurria, girando enseguida a la izquierda por la calle Enrique Larreta. Esta calle la recorre entera hasta incorporarse a la calle Agustín de Foxá, que da acceso a la estación de Chamartín, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Chamartín'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5907}}|| Sol-Sevilla (Calle de Cedaceros, 1) 
+|{{Línea/EMT Madrid|150}}|| {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5239}}|| Círculo de Bellas Artes 
+|{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|72}} || Cibeles-Casa de América ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|65}} || Biblioteca Nacional ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|66}} || Colón ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small><ref>El acceso se encuentra en la calle Génova, a unos 200 m de la parada</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|62}} || Castellana-Ministerio del Interior ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|60}} || Castellana-Rubén Darío ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} ||  {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|530}} || Emilio Castelar ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|1893}} || Museo Sorolla ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|528}} || Martínez Campos ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|1895}} || Iglesia-Alonso Cano ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small> ||
+|-
+| {{Parada CRTM|1896}} || Metro Alonso Cano || || {{FFCC|MM 7|M}} <small>[[Estación de Alonso Cano|Alonso Cano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1898}} || Alonso Cano-Ríos Rosas || || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small><ref>El acceso se encuentra a unos 200 m en la calle Ríos Rosas</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1900}} || Alonso Cano-María de Guzmán || || ||
+|-
+| {{Parada CRTM|1902}} || Alonso Cano-Fernández Villaverde || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3380}} || Hernani ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1904}} || Basílica ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1906}} || Edgar Neville ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1909}} || Julián Besteiro-Fortunata y Jacinta || || ||
+|-
+| {{Parada CRTM|1910}} || Julián Besteiro-San Germán || || ||
+|-
+| {{Parada CRTM|1912}} || Joan Maragall-San Germán ||{{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|5372}}|| Castellana-Profesor Waksman || || ||
+|-
+| {{Parada CRTM|35}} || Cuzco ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small> ||
+|-
+| {{Parada CRTM|33}} || Castellana-Rosario Pino ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|29}} || Juzgados Plaza Castilla ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|30}} || Plaza Castilla ||{{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1914}} || Enrique Larreta || || ||
+|-
+| {{Parada CRTM|1915}} || Agustín de Foxá || || ||
+|-
+| {{Parada CRTM|2788}}|| Chamartín (Vestíbulo)|| {{Línea/Interurbanos Madrid|154}} {{Línea/Interurbanos Madrid|815}}|| rowspan="2" | {{FFCC|MM 1|M}} {{FFCC|MM 10|M}} {{FFCC|CM 1|M}} {{FFCC|CM 2|M}} {{FFCC|CM 3|M}} {{FFCC|CM 4|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Madrid-Chamartín-Clara Campoamor|Chamartín]]</small>||
+|-
+|{{Parada CRTM|51249}}
+|Chamartín (Calle de la Hiedra)
+|
+|[[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Sol / Sevilla ===
+La línea inicia su recorrido en la [[Estación de Madrid-Chamartín-Clara Campoamor|estación de Chamartín]] saliendo de la misma por la calle Agustín de Foxá. Llegando al final del tramo no peatonal de la misma gira a la izquierda por la calle Enrique Larreta, que recorre en su totalidad hasta salir a la calle Mateo Inurria, por la que llega a la [[Plaza de Castilla]].
+
+Desde la [[Plaza de Castilla]] toma el [[Paseo de la Castellana]] hacia el sur, por el que circula hasta llegar a la intersección con la calle del General Yagüe, por la que gira, para poco después girar a la izquierda para incorporarse a la calle Orense, que recorre hasta el final, incorporándose entonces a la calle Modesto Lafuente, ya en el distrito de [[Chamberí]].
+
+Dentro de este distrito circula por la calle Modesto Lafuente en su totalidad y al final gira a la izquierda por el Paseo del General Martínez Campos, que recorre hasta llegar a la glorieta de Emilio Castelar.
+
+Desde dicha glorieta se incorpora al [[Paseo de la Castellana]] de nuevo, el cual recorre en dirección sur hasta llegar a la Plaza de Colón, siguiendo por el [[Paseo de Recoletos]] hasta la [[Plaza de Cibeles]], donde gira a la derecha y sube por la [[calle de Alcalá]] para después seguir por la calles Sevilla y Carrera de San Jerónimo, hasta su cabecera en la calle Cedaceros.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|51249}}|| Chamartín (Calle de la Hiedra) || || rowspan="2" |{{FFCC|MM 1|M}} {{FFCC|MM 10|M}} {{FFCC|CM 1|M}} {{FFCC|CM 2|M}} {{FFCC|CM 3|M}} {{FFCC|CM 4|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Madrid-Chamartín-Clara Campoamor|Chamartín]]</small>||[[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|51308}}
+|Chamartín (Vestíbulo)
+|{{Línea/Interurbanos Madrid|154}} {{Línea/Interurbanos Madrid|171}} {{Línea/Interurbanos Madrid|815}}
+|[[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1916}} || Agustín de Foxá || || ||
+|-
+| {{Parada CRTM|4194}}|| Enrique Larreta ||{{Línea/EMT Madrid|66}} || ||
+|-
+| {{Parada CRTM|31}} || Plaza Castilla ||{{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|28}} || Juzgados Plaza Castilla ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|32}} || Castellana-Rosario Pino ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|34}} || Cuzco ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|36}} || Castellana-San Germán ||{{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || 
+|-
+| {{Parada CRTM|1913}} || Joan Maragall-San Germán ||{{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1911}} || Orense-San Germán ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1908}} || Palacio de Congresos ||{{Línea/EMT Madrid|149}} ||  ||
+|-
+| {{Parada CRTM|1907}} || Orense-General Perón ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1905}} || Basílica ||{{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|1903}} || Nuevos Ministerios ||{{Línea/EMT Madrid|149}} || {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|M}} {{FFCC|CM 3|M}} {{FFCC|CM 4|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small><ref>Acceso a la estación de cercanías en la calle Raimundo Fernández Villaverde</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1901}} || Modesto Lafuente-María de Guzmán || || ||
+|-
+| {{Parada CRTM|1899}} || Modesto Lafuente-Ríos Rosas || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1897}}|| Modesto Lafuente-José Abascal || || {{FFCC|MM 7|M}} <small>[[Estación de Alonso Cano|Alonso Cano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|527}} || Martínez Campos ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|1894}} || Museo Sorolla ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|57}} || Emilio Castelar ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|59}} || Castellana-Rubén Darío ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|61}} || Castellana-Ministerio del Interior ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|63}} || Colón ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5626}} || Biblioteca Nacional ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|68}} || Recoletos ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|73}} || Cibeles ||{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref>El acceso se encuentra en la [[calle de Alcalá]], próximo a la Plaza</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3689}}|| Sevilla ''(sólo descenso)''||{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|002}}|| rowspan="2" |{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5907}}
+|Sol-Sevilla (Calle de Cedaceros, 1)
+|{{Línea/EMT Madrid|150}}
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Iglesia Autobuses.svg|Mapa zonal de la [[estación de Iglesia]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la '''línea 5'''.
+File:Alonso Cano Autobuses.svg|Mapa zonal de la [[estación de Alonso Cano]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la '''línea 5'''.
+</gallery>
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|5]]

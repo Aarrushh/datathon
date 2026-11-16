@@ -1,0 +1,179 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #76470C
+|imagen = Línea T31 (EMT Madrid) - 5616.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de El Pozo]]
+|fin = [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,3 km (Ida)<br/>3,7 km (Vuelta)
+|paradas = 12
+|primera_expedición = 06:00
+|última_expedición = 21:00
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6454H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6454H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__454___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LT31.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|estado=En servicio
+|nº_autobuses=2|depósitos=C.O. Entrevías|inauguración=10 de enero de 2009}}
+La línea '''T31''' (a efectos de numeración interna, ''454'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de El Pozo]] con el intercambiador de [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]].
+
+== Características ==
+La línea forma parte de la subred ''TCT'' ([[Transporte al Centro de Trabajo]]) de la [[Empresa Municipal de Transportes de Madrid|EMT]] que se puso en marcha a partir de 2007 para crear una serie de líneas de autobús que comunicasen los principales centros de trabajo de Madrid con el intercambiador multimodal más cercano a los mismos.
+
+Esta línea existe como T31 desde el 10 de enero de 2009, si bien su recorrido ya lo hacía antes un Servicio Especial ''Sierra de Guadalupe - El Pozo'', que fue suprimido al crear esta línea de la subred ''TCT''.
+
+Entre ambas cabeceras, situadas junto a estaciones de la red de [[Cercanías Madrid]], la línea atraviesa el Polígono Industrial de [[Vallecas]].
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#76470C;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="32" style="background-color:BurlyWood" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="16" style="background-color:#76470C;color:white;border-right: solid 4px BurlyWood" |'''FF.CC. El Pozo > Sierra de Guadalupe'''
+| colspan="16" style="background-color:#76470C;color:white" |'''Sierra de Guadalupe > FF.CC. El Pozo'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+| style="border-right: solid 4px BurlyWood" |'''21'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+| style="border-right: solid 4px BurlyWood" |00
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00
+|}
+== Recorrido y paradas ==
+=== Sentido Sierra de Guadalupe ===
+La línea inicia su recorrido junto a la [[estación de El Pozo]] de la red de [[Cercanías Madrid]], en la avenida de Entrevías, teniendo su cabecera junto a las líneas [[Línea 102 (EMT Madrid)|102]], [[Línea 103 (EMT Madrid)|103]] y [[Línea 310 (EMT Madrid)|310]]. Desde aquí sale en dirección al Polígono Industrial de Vallecas cruzando sobre la Autopista [[M-40]] y entrando en el mismo por el Camino del Pozo del Tío Raimundo.
+
+A continuación, la línea gira a la izquierda para circular por el Camino de Hormigueras en su totalidad, al final del cual llega a la Glorieta de Valdeperdices, donde sale por la calle San Jaime, que recorre hasta el final, teniendo su cabecera en las dársenas del intercambiador de [[Estación de Vallecas / Sierra de Guadalupe|Sierra de Guadalupe]] en la avenida de la Democracia.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white" | Sentido: '''Sierra de Guadalupe'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|310}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]] </small>||
+|-
+| {{Parada CRTM|2113}} || Camino del Pozo-Luis I || || || 
+|-
+| {{Parada CRTM|5039}} || Hormigueras-Camino del Pozo || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1805}} || Hormigueras-Torre Don Miguel || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1807}} || Hormigueras-Miravete || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1809}} || Hormigueras-González Dávila || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5326}} || Hormigueras-Correos || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5758}} || San Jaime-Sierra Vieja || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1813}} || San Jaime-Puerto Pozazal || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1815}} || San Jaime-Sierra Gádor || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|4693}} || Sierra Guadalupe || {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid H|H1}} || || 
+|-
+| {{Parada CRTM|51211}}|| SIERRA GUADALUPE (Av. Democracia) || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Estación El Pozo ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Estación El Pozo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|51211}}|| SIERRA GUADALUPE (Av. Democracia) || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4694}} || Sierra Guadalupe-San Jaime || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|4704}} || San Jaime-Sierra Gádor || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1814}} || San Jaime-Puerto Pozazal || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5759}} || San Jaime-Sierra Vieja || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5327}} || Hormigueras-Correos || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1810}} || Hormigueras-González Dávila || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1808}} || Hormigueras-Miravete || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1806}} || Hormigueras-Torre Don Miguel || {{Línea/EMT Madrid|130}} || || 
+|-
+|{{Parada CRTM|5038}}
+|Hormigueras-Camino del Pozo
+|
+|
+|
+|-
+| {{Parada CRTM|51057}}|| Camino del Pozo Tío Raimundo-Luis I || || ||
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|310}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]] </small> ||
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas trabajo de la EMT Madrid|T31]]

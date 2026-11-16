@@ -1,0 +1,6 @@
+id,topic,finding,possible_explanations,proposed_action_needs_your_OK
+1,Lines with no official peak,"2 lines kept: ['SE730', 'SE766']",seasonal lines (winter) whose supply record starts after the supply date; the feed lists them as active,peak_buses = timetable peak from GTFS blocks (P); list them in the report.
+2,Supply vs timetable date,"Supply data ends 2026-09-30, GTFS starts 20261114",EMT publishes supply monthly with a lag; GTFS was refreshed in Nov,Use 2026-09-30 for official peaks (documented). Re-check the portal for the October file (Wed 21 Oct 2026) before the freeze.
+3,Bus size per line,"5 articulated lines: ['27', '34', '70'] researched, ['136', '141'] by demand proxy",no source links the 85 articulated buses to lines except press and Wikipedia,Sweep in NB2 (all Standard / evidenced only).
+4,Deadheading,Duty km = passenger service km only,GTFS has no depot pull-out/pull-in trips,NB2 adds terminal-to-depot km after the depot allocation.
+5,Line categories,"{'day': 185, 'night': 32, 'temporary': 7, 'university': 5, 'special': 4, 'airport': 1} vs EMT 2025: 191 day / 30 night / 6 university / 1 airport",Naming rules and EMT line groups differ from EMT's own grouping; group 171 holds temporary services,Confirm grouping for the report.

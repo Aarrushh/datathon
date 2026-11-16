@@ -1,0 +1,137 @@
+{{Ficha de transporte público/Bus
+|imagen=
+|ciudad=[[Madrid]]
+|distritos=[[Chamartín]] y [[Tetuán (Madrid)|Tetuán]]
+|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio=[[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin=[[Estación de Nuevos Ministerios|Nuevos Ministerios]]
+|zonas_tarifarias=''Gratuita''
+|longitud=6,195 km (Total)
+|paradas=6
+|primera_expedición=06:05
+|última_expedición=01:47 (Ida)<br>02:02 (Vuelta)
+|operador=[[EMT Madrid]]
+|autoridad=[[CRTM]]
+|inauguración=28 de marzo de 2026
+|circula=Todos los días
+|estado=En servicio
+|color_texto=white
+|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6881H1.pdf Horario Ida CRTM]<br> [https://www.crtm.es/datos_lineas/horarios/6881H2.pdf Horario Vuelta CRTM]<br>[https://crtm.es/tu-transporte-publico/autobuses-emt/lineas/6_881___ Información línea CRTM]<br>[https://crtm.es/datos_lineas/KML/M6_LS10.kmz KMZ Rutas CRTM]
+|nº_autobuses=15
+|depósitos=C.O. Fuencarral}}
+El Servicio Especial codificado como '''<abbr title="léase «servicio especial 10»">S10</abbr>''', que a efectos de numeración interna es la línea '''881''', de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Plaza de Castilla|Plaza de Castilla]] con [[Estación de Nuevos Ministerios|Nuevos Ministerios]], cubriendo el trazado de la [[Línea 10 (Metro de Madrid)|línea 10]] de [[Metro de Madrid|Metro]] cerrado por obras, desde el 28 de marzo de 2026 hasta fin de año.
+
+== Características ==
+Fue puesta en servicio el 28 de marzo de 2026, cubriendo el tramo cerrado de la [[Línea 10 (Metro de Madrid)|línea 10]] de [[Metro de Madrid|Metro]], entre las estaciones de [[Estación de Cuzco|Cuzco]] y [[Estación de Nuevos Ministerios|Nuevos Ministerios]]. Dicho cierre se produce debido a las obras de remodelación de la [[estación de Santiago Bernabéu]], trabajos incompatibles con la circulación de trenes por dicha estación.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-fleta-autobuses-para-conectar-las-estaciones-de-plaza-de-castilla-y-nuevos-ministerios/|título=EMT Madrid fleta autobuses para conectar las estaciones de plaza de Castilla y Nuevos Ministerios|fechaacceso=2026-03-25|sitioweb=Diario del Ayuntamiento de Madrid|idioma=es}}</ref>
+
+Del 4 de julio al 24 de agosto, el corte se amplió hasta [[Estación de Plaza de Castilla|Plaza de Castilla]] debido a obras de desamiantado de la [[estación de Cuzco]].
+
+Tiene un dotación máxima de 15 autobuses.
+
+Es gratuita para los usuarios, al tratarse de un servicio consensuado entre ambos operadores de transporte.
+
+== Frecuencias ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 20:00
+|cada 2-3 minutos
+|-
+|De 20:00 a 22:00
+|cada 2-4 minutos
+|-
+|De 22:00 a fin
+|cada 4-8 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables, domingos y festivos'''
+|-
+|De 06:00 a 09:00<br>De 22:00 a fin
+|cada 4-8 minutos
+|-
+|De 09:00 a 22:00
+|cada 3-4 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Nuevos Ministerios ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Nuevos Ministerios'''
+!Estación sustituida
+!Código de parada
+!Ubicación
+!Conexiones con Metro y Cercanías
+|-
+| rowspan="2" |[[Estación de Plaza de Castilla|Plaza de Castilla]]
+|{{Parada CRTM|65001}}
+|Pº de la Castellana, 214 esq. Plaza de Castilla
+| rowspan="2" |{{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|-
+|{{Parada CRTM|28}}
+|Pº de la Castellana, 187 (Juzgados)
+|-
+|[[Estación de Cuzco|Cuzco]]
+|{{Parada CRTM|34}}
+|Pº de la Castellana, 123 (Pza. Cuzco)
+|{{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small>
+|-
+|[[Estación de Santiago Bernabéu|Santiago Bernabéu]]
+|{{Parada CRTM|41}}
+|Pº de la Castellana, 93 (Pza. de Lima)
+|
+|-
+| rowspan="2" |[[Estación de Nuevos Ministerios|Nuevos Ministerios]]
+|{{Parada CRTM|48}}
+|Pº de la Castellana, 81 con C/ R. Fdez. Villaverde
+| rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|-
+|{{Parada CRTM|5613}}
+|Pº de la Castellana, 67
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Plaza de Castilla'''
+!Estación sustituida
+!Código de parada
+!Ubicación
+!Conexiones con Metro y Cercanías
+|-
+| rowspan="2" |[[Estación de Nuevos Ministerios|Nuevos Ministerios]]
+|{{Parada CRTM|5613}}
+|Pº de la Castellana, 67
+| rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|-
+|{{Parada CRTM|2696}}
+|C/ R. Fdez. Villaverde esq. Pº de la Castellana
+|-
+| rowspan="2" |[[Estación de Santiago Bernabéu|Santiago Bernabéu]]
+|{{Parada CRTM|42}}
+|Pº de la Castellana, 136 (Pza. de Lima)
+|
+|-
+|{{Parada CRTM|44}}
+|Pº de la Castellana, 140
+|
+|-
+|[[Estación de Cuzco|Cuzco]]
+|{{Parada CRTM|35}}
+|Pº de la Castellana, 170 (Pza. Cuzco)
+|{{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small>
+|-
+|[[Estación de Plaza de Castilla|Plaza de Castilla]]
+|{{Parada CRTM|65001}}
+|Pº de la Castellana, 214 esq. Plaza de Castilla
+|{{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/Home Página oficial de la EMT Madrid]
+* [https://www.crtm.es/ Página oficial del Consorcio de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

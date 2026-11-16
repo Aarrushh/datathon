@@ -1,0 +1,184 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 129 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Manoteras]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,2 km
+|paradas = 24 (Ida)<br/>23 (Vuelta)
+|primera_expedición = 06:00 (Ida); 06:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6129H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6129H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__129_A__ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L129.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=9 de septiembre de 1980|depósitos=C.O. Sanchinarro}}
+La línea '''129''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Castilla]] con [[Manoteras]].
+
+== Características ==
+[[Archivo:Viejo esquema línea 229 EMT Madrid.jpg|thumb|Antiguo esquema de la línea 229 (Plaza de Castilla - Virgen del Cortijo)]]
+Esta línea surge el 9 de septiembre de 1980 tras la municipalización de la línea periférica P29, con el itinerario ''Pza. Castilla - Pinar de Chamartín''.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> El P29 tenía tres ramales: Plaza de Castilla a Pinar de Chamartín, Virgen del Cortijo y La Moraleja. Junto con las líneas P30 y P31, fue una de las tres últimas líneas periféricas privadas que pasaron a la [[Empresa Municipal de Transportes de Madrid|EMT]].
+
+A la par que la línea 129 principal (Pza. Castilla - Pinar Chamartín, se crearon dos variantes derivadas de las variantes de la línea P29 municipalizada, la línea 129 con raya roja (''Pza. Castilla - Virgen del Cortijo'') y la línea 129 con raya verde (''Pza. Castilla - La Moraleja''), las cuales compartían parte del recorrido con la línea 129.
+
+En 1990 desapareció la línea 129 con raya verde, que fue sustituida por las líneas interurbanas [[Línea 155 (Interurbanos Madrid)|155]] y [[Línea 155B (Interurbanos Madrid)|155B]], puesto que la línea excedía los límites del [[término municipal]] de [[Madrid]]. Unos años después, la línea 129 prolongó su recorrido hasta [[Manoteras]], adoptando el itinerario actual, y en 2000, la línea 129 con raya roja dio lugar a la línea 229. Esta última conexión es prestada hoy con la línea 174.
+
+En el año 2014 la línea 129 suspendió su servicio en domingos y festivos, fruto de una decisión del [[Consorcio Regional de Transportes de Madrid|Consorcio de Transportes]] que afectó a 8 líneas de [[Empresa Municipal de Transportes de Madrid|EMT Madrid]].<ref>{{Cita web|url=https://ecomovilidad.net/madrid/ocho-lineas-de-emt-madrid-dejaran-de-prestar-servicio-en-domingos-y-festivos/|título=Ocho líneas de EMT Madrid dejarán de prestar servicio en domingos y festivos|fecha=9 de julio de 2014|publicación=ecomovilidad.net}}</ref> Esta decisión fue revertida en 2018, cuando todas las líneas recuperaron el servicio habitual.<ref>{{Cita noticia|agencia=Europa Press|título=EMT reactivará el servicio en domingos y festivos de nueve líneas suprimidas en 2014|url=https://www.europapress.es/madrid/noticia-emt-reactivara-servicio-domingos-festivos-nueve-lineas-suprimidas-2014-20180302164338.html|fecha=2 de marzo de 2018|fechaacceso=8 de agosto de 2018|periódico=europapress.es|ubicación=|página=|número=}}</ref> 
+
+Hoy día, esta línea comunica de forma rápida el barrio de [[Manoteras]] con el intercambiador multimodal de la [[Estación de Plaza de Castilla|Plaza de Castilla]] pasando por el [[Pinar de Chamartín]]. Tiene circuito neutralizado dentro de [[Manoteras]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 12-22 minutos
+|-
+| De 08:00 a 20:00 || cada 12-15 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-24 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 07:00
+|cada 30-40 minutos
+|-
+| De 07:00 a 23:00 || cada 24-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 08:00 || cada 25-30 minutos
+|-
+|De 08:00 a 23:00
+|cada 25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Manoteras ===
+La línea inicia su recorrido en la dársena 50 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]], desde donde sale a la misma [[Plaza de Castilla]] y toma desde ella la calle Mateo Inurria. Recorre entera la citada calle hasta llegar a la Plaza del Duque de Pastrana, donde toma la avenida de Burgos, que recorre hasta llegar a la intersección con la avenida de San Luis, que toma girando a la derecha. Por esta avenida cruza sobre la [[M-30]] y entra en la [[Ciudad Lineal]] girando a la izquierda para incorporarse a la [[calle de Arturo Soria]].
+
+A continuación, la línea recorre la [[calle de Arturo Soria]] hasta llegar a la intersección con la calle Jazmín, donde gira a la derecha para incorporarse a la misma, que recorre hasta el final, siguiendo de frente por la calle Roquetas de Mar, que recorre hasta la intersección con la calle Cuevas de Almanzora, que toma girando a la derecha.
+
+Poco después, gira a la derecha por la calle Alicún, que deja en la siguiente intersección girando a la izquierda por la calle Vélez Rubio, que recorre hasta el final girando a la izquierda para tomar la calle Bacares, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manoteras'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5606}} || PLAZA CASTILLA (intercambiador - dársena 50) || {{Línea/EMT Madrid|177}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|30}}|| Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|SE833}}|| ||
+|-
+| {{Parada CRTM|203}}|| Mateo Inurria || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|205}}|| Avenida del Recuerdo|| {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|207}}|| Duque de Pastrana|| {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|SE833}}|| rowspan="2" | {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]] || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2148}}|| Duque de Pastrana || {{Línea/EMT Madrid|14}}
+|-
+| {{Parada CRTM|2150}}|| Marqués de Torroja || {{Línea/EMT Madrid|14}} || ||
+|-
+| {{Parada CRTM|146}}|| Pío XII-Avenida de Burgos || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|145}}|| Bambú  || {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|SE833}}|| ||
+|-
+| {{Parada CRTM|3594}}|| Avenida de Burgos-Yuca || {{Línea/EMT Madrid|150}} || {{FFCC|MM 1|M}} <small>[[Estación de Bambú|Bambú]]</small> ||
+|-
+| {{Parada CRTM|126}}|| Avenida de Burgos || {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|SE833}}|| ||
+|-
+| {{Parada CRTM|128}}|| San Luis-Avenida de Burgos || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|130}}|| Condado de Treviño || {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || ||
+|-
+| {{Parada CRTM|132}}||  Serrano Galvache || {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || ||
+|-
+| {{Parada CRTM|134}}|| San Luis-Arturo Soria || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || ||
+|-
+| {{Parada CRTM|136}}|| Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|138}}|| Pinar de Chamartín || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small>||
+|-
+| {{Parada CRTM|140}}|| Arturo Soria-M11 || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || ||
+|-
+| {{Parada CRTM|3245}} || Jazmín-Golfo de Salónica || || ||
+|-
+| {{Parada CRTM|3247}} || Roquetas de Mar || || ||
+|-
+| {{Parada CRTM|3249}} || Mojácar || || ||
+|-
+| {{Parada CRTM|509}} || Alicún || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|510}} || Vélez Rubio || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|5133}} || MANOTERAS (C/ Bacares) || || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+La línea inicia su recorrido en la calle Bacares, saliendo por la cual en dirección este llega al final y gira a la izquierda para incorporarse a la calle Cuevas de Almanzora.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario excepto en parte del recorrido por la avenida de Burgos, que lo hace por la calle Bambú y la avenida de Pío XII, pues ese tramo de la avenida de Burgos es de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5133}} || MANOTERAS (C/ Bacares) || || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|507}} || Almanzora-Bacares || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|508}} ||  Almanzora  || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|3250}} || Mojácar || || ||
+|-
+| {{Parada CRTM|3248}} || Roquetas de Mar || || ||
+|-
+| {{Parada CRTM|3246}} || Jazmín-Golfo de Salónica || || ||
+|-
+| {{Parada CRTM|139}}|| Arturo Soria-M11 || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || ||
+|-
+| {{Parada CRTM|137}}|| Pinar de Chamartín || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small>||
+|-
+| {{Parada CRTM|135}}|| Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|133}}|| San Luis-Arturo Soria || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || ||
+|-
+| {{Parada CRTM|131}}|| Serrano Galveche || {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || ||
+|-
+| {{Parada CRTM|129}}|| Condado de Treviño || {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || ||
+|-
+| {{Parada CRTM|127}}||  San Luis-Avenida de Burgos || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|125}}|| Avenida de Burgos  || {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|124}}|| Bambú-Yuca || {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 1|M}} <small>[[Estación de Bambú|Bambú]]</small> ||
+|-
+| {{Parada CRTM|123}}|| Bambú || {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|174}} {{Línea/Interurbanos Madrid|171}} || ||
+|-
+| {{Parada CRTM|3251}} || Buganvilla || {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|2151}}|| Marqués de Torroja || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|2149}}|| Duque de Pastrana || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|206}}|| Avenida del Recuerdo || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|204}}|| Mateo Inurria || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}}  {{Línea/EMT Madrid|174}}|| || 
+|-
+| {{Parada CRTM|31}}|| Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|5606}}|| PLAZA CASTILLA (intercambiador - dársena 50) || {{Línea/EMT Madrid|177}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+{{Relación OSM|1760544|129: Manoteras - Plaza de Castilla}}
+{{Relación OSM|1760545|129: Plaza de Castilla - Manoteras}}
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|129]]

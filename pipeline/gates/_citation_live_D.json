@@ -1,0 +1,188 @@
+[
+ {
+  "key": "hel_ze_target",
+  "url": "https://www.hsl.fi/en/hsl/electric-buses",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "text/html; charset=utf-8",
+  "found": {
+   "600": true,
+   "2035": true,
+   "completely emission-free by 2035": true,
+   "charged in bus depots at night": true,
+   "approximately 650": true
+  },
+  "ctx": {
+   "600": "ses, % 2018 10 1 2019 45 3 2020 60 5 2021 178 14 2022 316 24 2023 436 34 2024 547 34 2025 600 52 the clean vehicles directive paves way for more electric buses purpose of the directive legislation bas",
+   "2035": "our goal is for public transport in the helsinki region to be completely emission-free by 2035. in 2024, a total of 547 electric buses were in service in the region. in 2025, around half of the bus se",
+   "completely emission-free by 2035": " compared with 2010 levels. our goal is for public transport in the helsinki region to be completely emission-free by 2035. in 2024, a total of 547 electric buses were in service in the region. in 202",
+   "charged in bus depots at night": "uses are charged in bus depots and at the end of bus routes as a rule, electric buses are charged in bus depots at night and during daytime breaks. in addition, on some routes it is possible to charge",
+   "approximately 650": " half of the bus services we procured were operated with electric buses, corresponding to approximately 650 buses. the electricity used by electric buses must be sustainably produced in the nordic cou"
+  }
+ },
+ {
+  "key": "hel_fleet_share",
+  "url": "https://hslfi.oncloudos.com/kokous/2025294-4.PDF",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 2 pages",
+  "found": {
+   "46 %": true,
+   "sahkobussej": true
+  },
+  "ctx": {
+   "46 %": "l:n bussiliikenteessa on talla hetkella kaytossa paaasiassa paastottomia sahkobusseja (n. 46 % kalustosta) seka euro6-paastoluokan dieselbusseja. sahkobussien maaran arvioidaan ylittavan 90 % taman vu",
+   "sahkobussej": "t 87 euroa/tn. hsl:n bussiliikenteessa on talla hetkella kaytossa paaasiassa paastottomia sahkobusseja (n. 46 % kalustosta) seka euro6-paastoluokan dieselbusseja. sahkobussien maaran arvioidaan ylitta"
+  }
+ },
+ {
+  "key": "hel_km_93m",
+  "url": "https://hslfi.oncloudos.com/kokous/2025258-4.PDF",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 3 pages",
+  "found": {
+   "93 milj": true,
+   "1 170": true
+  },
+  "ctx": {
+   "93 milj": "metreista. hsl:n jarjestamassa bussiliikenteessa ajetaan talla hetkella vuositasolla noin 93 milj. linjakilometria ja liikenteeseen tarvitaan arkipaivina enimmillaan noin 1 170 autoa. bussiliikenteen ",
+   "1 170": "lla noin 93 milj. linjakilometria ja liikenteeseen tarvitaan arkipaivina enimmillaan noin 1 170 autoa. bussiliikenteen tarjouskilpailuun 60b/2024 sisaltyneet linjat kohde 301 linjat 108n kamppi – teek"
+  }
+ },
+ {
+  "key": "ber_fleet",
+  "url": "https://www.bvg.de/dam/jcr:b7825abf-7399-4ead-bdd1-5d315d94808a/BVG-in-Zahlen-2025.pdf",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 4 pages",
+  "found": {
+   "1.532": true,
+   "277": true,
+   "89,7": true,
+   "31.12.2025": true
+  },
+  "ctx": {
+   "1.532": "zuverlassigkeit (%)3 99,5 punktlichkeit (%) 87,3 fahrzeugbestand omnibus fahrzeuge gesamt 1.532 > davon doppeldecker 199 > davon eindecker 202 > davon gelenkbusse- und 15 m-busse 838 > davon elektrobu",
+   "277": "er 199 > davon eindecker 202 > davon gelenkbusse- und 15 m-busse 838 > davon elektrobusse 277 > davon sonderwagen 16 3 nach veroffentlichtem fahrplan, bereinigt um streik und externe faktoren, z. b. s",
+   "89,7": "eschwindigkeit (km/h) 17,9 linienlange (km) tag–nacht 1.819–908 nutzwagenkilometer (mio.) 89,7 zuverlassigkeit (%)3 99,5 punktlichkeit (%) 87,3 fahrzeugbestand omnibus fahrzeuge gesamt 1.532 > davon d",
+   "31.12.2025": "1bvg in zahlen stand 31.12.2025 berlin flachengroße 892 km2 einwohner in mio.1 3,91 fahrgastfahrten fahrgastfahrten in mio (ubf) 1."
+  }
+ },
+ {
+  "key": "ber_law",
+  "url": "https://www.berlin.de/sen/uvk/_assets/verkehr/verkehrspolitik/mobilitaetsgesetz/berliner-mobilitaetsgesetz-mit-begruendungen.pdf",
+  "accessed": "2026-11-15",
+  "status": 429,
+  "kind": "text/html; charset=utf-8",
+  "found": {
+   "nicht fossilen antriebsenergien": false,
+   "2030": false
+  },
+  "ctx": {}
+ },
+ {
+  "key": "ber_pm_2035",
+  "url": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/2026-03-18-voll-auf-kurs-zur-elektromoilitaet",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "text/html; charset=utf-8",
+  "found": {
+   "2035": true,
+   "fossilfrei": false
+  },
+  "ctx": {
+   "2035": " drittel der rund 1.500 fahrzeuge umfassenden gesamtflotte elektrisch unterwegs sein. bis 2035 wird die flotte schrittweise auf alternative antriebe bzw. nicht fossile antriebsenergien umgestellt, mit"
+  }
+ },
+ {
+  "key": "bru_fleet",
+  "url": "https://2025.stib-activityreports.brussels/img/STIB_statistic_report_en.pdf",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 26 pages",
+  "found": {
+   "862": true,
+   "taxibus": true
+  },
+  "ctx": {
+   "862": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 862 . . . . . . . . . . . . . . . . . . . . 857 20 network buildings and stations 2025 2024 tramway depot . . ",
+   "taxibus": ". . . . . . . . . . . . . . . . . . . . 123 .5 . . . . . . . . . . . . . . . . . . 122 .1 taxibus . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . "
+  }
+ },
+ {
+  "key": "bru_ze_target",
+  "url": "https://2025.stib-activityreports.brussels/entreprise",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "text/html; charset=UTF-8",
+  "found": {
+   "93 electric buses": true,
+   "full electrification": true,
+   "2035": true,
+   "recharged overnight at the depot": true
+  },
+  "ctx": {
+   "93 electric buses": "uses) and the 56 ecitaro articulated buses put into service in 2025, the stib already had 93 electric buses in circulation at the end of the year. their share of the fleet has thus increased from 4% i",
+   "full electrification": "ses. at the same time, the stib is adapting its infrastructure to prepare its network for full electrification, scheduled for 2035. its depots are gradually being converted, with marly as the first 10",
+   "2035": "dapting its infrastructure to prepare its network for full electrification, scheduled for 2035. its depots are gradually being converted, with marly as the first 100% electric depot, and the terminus ",
+   "recharged overnight at the depot": "ork. they have replaced the euro 5 buses still in service. these articulated vehicles are recharged overnight at the depot, but also during the day on the network. by the end of 2025, they had already"
+  }
+ },
+ {
+  "key": "par_fleet",
+  "url": "https://ratpgroup.com/api/media/20251216---dp---prochain-arret-2026.pdf",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 5 pages",
+  "found": {
+   "4 700": true,
+   "1 100": true,
+   "1 400": true
+  },
+  "ctx": {
+   "4 700": "tte de bus operee par la ratp pour le compte d'ile-de-france mobilites compte aujourd'hui 4 700 vehicules a faibles emissions, dont envir on 1 400 f onctionnant au biomethane et 1 100 a l' electrique.",
+   "1 100": "i 4 700 vehicules a faibles emissions, dont envir on 1 400 f onctionnant au biomethane et 1 100 a l' electrique. cette reussite est avant tout celle des equipes de la ratp, qui ont su mobiliser un sav",
+   "1 400": "oherence avec cette dynamique de croissance : r atp habitat poursuivra la construction de 1 400 logements en r egion ile-de-france ; le pr ojet ateliers de vaugirard continuera d'avancer. a terme, la "
+  }
+ },
+ {
+  "key": "par_target",
+  "url": "https://ratpgroup.com/api/media/20250205-CP-CB-Point-du-Jour-1000e-bus-electrique-1.pdf",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "pdf 4 pages",
+  "found": {
+   "100 % propre": true,
+   "1 000": true
+  },
+  "ctx": {
+   "100 % propre": "ehicules restants. l'objectif d'ile-de-france mobilites est d'atteindre une flotte de bus 100 % propre dans les zones denses d'ici 2025 et dans l'ensemble de la region d'ici 2029, ce qui fera de la re",
+   "1 000": "buent a l'acquisition des nouveaux materiels roulants. les chiffres cles (fevrier 2025) • 1 000 bus electriques et 1 320 bus biomethane sont exploites par la ratp en ile-de-france ; • 70 % du parc est"
+  }
+ },
+ {
+  "key": "par_lots",
+  "url": "https://ratpgroup.com/en/business-cases/opening-up-the-bus-network-to-competition/",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "text/html; charset=utf-8",
+  "found": {
+   "12 lots": true
+  },
+  "ctx": {
+   "12 lots": "wards competition, the model has changed significantly: bus routes have been divided into 12 lots, put out to tender and awarded to various operators—both public and private—following a competitive pr"
+  }
+ },
+ {
+  "key": "eea_grid",
+  "url": "https://www.eea.europa.eu/en/analysis/indicators/greenhouse-gas-emission-intensity-of-1/greenhouse-gas-emission-intensity-of-electricity-generation/@@download/file",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "kind": "text/csv; charset=utf-8",
+  "rows": [],
+  "header": "1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,Countries",
+  "found": {},
+  "ctx": {}
+ }
+]

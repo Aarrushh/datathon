@@ -1,0 +1,31 @@
+table,key,issue,action
+routes,"agency_id,route_desc,route_url,route_color,route_text_color","not needed (distinct values: {'agency_id': 1, 'route_desc': 1, 'route_url': 239, 'route_color': 1, 'route_text_color': 1})",column dropped
+stops,"stop_desc,stop_url,zone_id,location_type,parent_station,stop_code","not needed (distinct values: {'stop_desc': 1, 'stop_url': 4933, 'zone_id': 1, 'location_type': 1, 'parent_station': 1, 'stop_code': 4933})",column dropped
+stop_times,"stop_headsign,pickup_type,drop_off_type","not needed (distinct values: {'stop_headsign': 1, 'pickup_type': 1, 'drop_off_type': 1})",column dropped
+frequencies,-,99.5% of trips also have a frequency row; trips are already listed one by one (e.g. line 27: ~15 trips/hour = 3600/240 s headway),NOT expanded (would multiply service ~10x)
+lines,730 (SE730),no supply record on 2026-09-30,KEPT; peak_buses = timetable peak (P)
+lines,766 (SE766),no supply record on 2026-09-30,KEPT; peak_buses = timetable peak (P)
+ridership,730 (SE730),no ridership on 2026-09-30,left empty
+ridership,766 (SE766),no ridership on 2026-09-30,left empty
+vehicles,-,5675 exact duplicate rows,dropped
+supply,741,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,791,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,803,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,806,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,809,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,841,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,854,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,882,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,883,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,884,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,885,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,886,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,887,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,888,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,889,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+supply,890,line in supply file (Jan-Sep 2026) but not in Nov GTFS,not a reference-day line
+routes,372 (172SF),no trips on 20261118,not a reference-day line
+routes,702 (SE702),no trips on 20261118,not a reference-day line
+routes,704 (SE704),no trips on 20261118,not a reference-day line
+routes,721 (SE721),no trips on 20261118,not a reference-day line
+routes,842 (SE6),no trips on 20261118,not a reference-day line

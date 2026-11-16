@@ -1,0 +1,180 @@
+{{Ficha de transporte público/Bus
+|imagen = 107_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Hortaleza]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,7 km (Ida)<br/>6,4 km (Vuelta)
+|paradas = 24
+|primera_expedición = 06:15 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6107H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6107H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__107___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L107.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''107''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Hortaleza]].
+
+== Características ==
+[[Archivo:107 en el Intercambiador Plaza Castilla (Madrid) agosto 2021.jpg|alt=107 en el Intercambiador Plaza Castilla (Madrid) agosto 2021|miniaturadeimagen|277x277px|107 en el intercambiador de Plaza Castilla, agosto de 2021.]]
+Esta línea, surgida tras la división de la línea [[Línea 49 (EMT Madrid)|49]] en el año 1996 (entonces ''Bº Santa María - Barrio del Pilar'') con el itinerario que tiene en la actualidad, comunica de forma rápida el barrio de Santa María de [[Hortaleza]] con el intercambiador multimodal de la [[Estación de Plaza de Castilla|Plaza de Castilla]] pasando por el barrio Costillares de la [[Ciudad Lineal]]. Tiene circuito neutralizado dentro de la U.V.A. de Hortaleza.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 13-18 minutos
+|-
+|De 08:00 a 21:00
+|cada 11-14 minutos
+|-
+| De 21:00 a 23:00 || cada 12-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 15-25 minutos
+|-
+|De 08:00 a 22:00
+|cada 15-18 minutos
+|-
+| De 22:00 a 23:00 || cada 16-24 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 16-27 minutos
+|-
+|De 10:00 a 22:00
+|cada 16-19 minutos
+|-
+| De 22:00 a 23:00 || cada 17-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hortaleza ===
+La línea inicia su recorrido en la dársena 44 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]], desde donde sale a la misma [[Plaza de Castilla]] y toma desde ella la calle Mateo Inurria. Recorre entera la citada calle hasta llegar a la Plaza del Duque de Pastrana, donde toma la calle Caídos de la División Azul, que recorre igualmente entera hasta llegar a la Cuesta del Sagrado Corazón, por la cual cruza sobre la [[M-30]] y entra en la [[Ciudad Lineal]] girando a la izquierda para incorporarse a la [[calle de Arturo Soria]].
+
+A continuación, la línea recorre la [[calle de Arturo Soria]] hasta llegar a la intersección con la avenida de San Luis, donde gira a la derecha para incorporarse a la misma, que recorre hasta el final, en la Plaza de Los Santos de la Humosa, donde sale por la calle Mar Caspio.
+
+Poco después, gira a la izquierda para subir por la calle Mar de las Antillas, que abandona poco después girando a la derecha por la calle de Santa Susana, al final de la cual gira de nuevo a la derecha por la calle Santa Adela, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hortaleza'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5722}} || PLAZA CASTILLA (intercambiador - dársena 44) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|30}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| ||
+|-
+| {{Parada CRTM|203}} || Mateo Inurria || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|205}} || Avenida del Recuerdo || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|207}}|| Duque de Pastrana || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|208}} || Nunciatura || {{Línea/EMT Madrid|70}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|210}} || Caídos División Azul || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|214}} || Arturo Soria-Añastro || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|497}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|499}} || Ingenieros Navales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|501}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|125}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|503}} || San Luis-Mesena || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|1837}} || San Luis-Almanzora || {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|1839}} || San Luis-Añastro || {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|5337}} || San Luis-Estación Hortaleza || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|1841}} || Colonia Pinar del Rey || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|1843}} || San Luis-Solsona || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|1845}} || San Luis-Santos de la Humosa || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1846}} || Mar Caspio || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|1848}} || Mar de las Antillas-Mar Negro || {{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|1850}} || Mar de las Antillas-Santa Susana || || ||
+|-
+| {{Parada CRTM|1851}} || Parque Santa María || || {{FFCC|MM 4|M}} <small>[[Estación de Parque de Santa María|Parque de Santa María]]</small>||
+|-
+| {{Parada CRTM|4752}} || Santa Adela || || ||
+|-
+| {{Parada CRTM|1852}} || HORTALEZA (C/ Santa Adela, frente al Nº 13) || || ||
+|}
+
+=== Sentido Plaza de Castilla ===
+La línea inicia su recorrido en la calle Santa Adela, desde la cual gira a la izquierda para incorporarse a la calle Mar de las Antillas, circulando por la misma hasta desembocar en la calle Mar Caspio.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1852}} || HORTALEZA (C/ Santa Adela, frente al Nº 13) || || ||
+|-
+| {{Parada CRTM|1853}} || Mar de las Antillas-Abarzuza || || ||
+|-
+| {{Parada CRTM|2560}} || Mar de las Antillas-Santa Susana || {{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|1849}} || Mar de las Antillas-Mar Negro || {{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|1847}} || Mar Caspio || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|4931}} || San Luis-Santos de la Humosa || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1844}} || San Luis-Solsona || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|1842}} || Colonia Pinar del Rey || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|5338}} || San Luis-Estación Hortaleza || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|1840}} || San Luis-Añastro || {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|1838}} || San Luis-Almanzora || {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|504}} || San Luis-Mesena || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|502}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|7}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|513}} || Cuartel de la Marina || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|500}} || Ingenieros Navales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|498}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|1836}}|| Arturo Soria-Añastro || {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|211}} || Caídos División Azul || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|209}} || Nunciatura || {{Línea/EMT Madrid|70}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|266}} || Duque de Pastrana || {{Línea/EMT Madrid|70}} || {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|206}} || Avenida del Recuerdo || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|204}} || Mateo Inurria || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}}|| || 
+|-
+| {{Parada CRTM|31}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|5722}} || PLAZA CASTILLA (intercambiador - dársena 44) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|107]]

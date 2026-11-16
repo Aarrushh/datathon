@@ -1,0 +1,217 @@
+{{Ficha de transporte público/Bus
+|imagen = 19_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Plaza de Cataluña
+|fin = [[Plaza de Legazpi|Legazpi]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,9 km (Ida)<br/>7,3 km (Vuelta)
+|paradas = 25
+|primera_expedición = 06:15 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6019H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6019H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__19___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L19.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Entrevías
+|inauguración=2 de abril de 1958
+}}
+La línea '''19''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la plaza de Cataluña con la [[plaza de Legazpi]].
+
+== Historia ==
+Fue puesta en servicio el 2 de abril de 1958, en sustitución de la antigua línea 80 de tranvías, con el recorrido ''Velázquez - Glorieta Luca de Tena''.
+
+En agosto de 1960 es ampliada por su extremo sur hasta la [[plaza de Legazpi]].
+
+Durante unos años en la década de los 90, estuvo servida por vehículos articulados de 18 metros, en lugar de autobuses estándar.
+
+Anteriormente la línea se denominaba ''Pza. Legazpi - [[Calle de Velázquez|Velázquez]]'', teniendo su cabecera al final de la calle Velázquez, hasta que en 2002 se llevó hasta la cercana Plaza de Cataluña, cambiando así la denominación de la línea por ''Pza. Cataluña - Pza. Legazpi''.<ref>{{Cita web|url=https://blog.emtmadrid.es/2022/01/27/nuestra-linea-19-de-plaza-a-plaza/|título=Nuestra línea 19, de plaza a plaza. {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2026-02-13|apellido=EMTMadrid|fecha=2022-01-27|idioma=es}}</ref>
+
+== Características ==
+La línea comunica estas dos plazas atravesando el corazón del distrito de [[Salamanca (Madrid)|Salamanca]], sin tocar el [[Centro (Madrid)|distrito Centro]].
+
+En la mayor parte del recorrido de la línea, cada sentido de circulación se realiza por una vía diferente, coincidiendo tan solo ambos sentidos durante menos de 500 m en el inicio de las líneas ([[Paseo de las Delicias (Madrid)|paseo de las Delicias]] y avenida del Doctor Arce) y en su recorrido a través de la [[Plaza del Emperador Carlos V]], el Paseo de la Infanta Isabel y la [[calle Alfonso XII]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 6-10 minutos
+|-
+| De 09:00 a 21:00 || cada 4-6 minutos
+|-
+|De 21:00 a 23:00
+|cada 6-12 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 11-20 minutos
+|-
+| De 10:00 a 22:00 || cada 9-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 11-15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 12-28 minutos
+|-
+|De 10:00 a 21:00
+|cada 11-16 minutos
+|-
+| De 21:00 a 23:00 || cada 14-21 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Plaza de Legazpi ===
+La línea inicia su recorrido en la Plaza de Cataluña, en el distrito de [[Chamartín]], desde la cual sale por la avenida del Doctor Arce, que recorre en su totalidad hasta llegar a la Plaza de la República Argentina, donde toma la salida hacia la calle Serrano.
+
+A continuación, la línea recorre la calle Serrano hasta llegar a la [[Puerta de Alcalá]], en la Plaza de la Independencia, en la que toma la salida de la calle Alfonso XII recorriéndola entera. Al final de esta calle, gira a la derecha para incorporarse al Paseo de la Infanta Isabel, que recorre hasta la [[Plaza del Emperador Carlos V]], en la que toma la salida hacia el [[Paseo de Santa María de la Cabeza]].
+
+Una vez en este paseo, dentro del distrito de [[Arganzuela]], la línea se desvía unos m después a la izquierda por la calle Batalla del Salado, que recorre entera hasta desembocar en la calle Embajadores, que toma girando de nuevo a la izquierda, hasta la Plaza de la Beata María Ana de Jesús, donde toma el paseo de las Delicias, teniendo su cabecera al final del mismo, junto a la Plaza de Legazpi.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5167}} || PLAZA DE CATALUÑA || || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|417}} || Santa Gema || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|536}} || Doctor Arce || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|443}} || República Argentina || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small><ref>El acceso se encuentra próximo en la calle Joaquín Costa</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|444}}|| Ramiro de Maeztu || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|445}} || Residencia de Estudiantes || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|446}} || Serrano-María de Molina || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|447}} || Serrano-Diego de León || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|448}} || Serrano-Maldonado || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|4710}} || Serrano-Juan Bravo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|449}} || Serrano-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|451}} || Metro Serrano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> ||
+|-
+| {{Parada CRTM|452}} || Museo Arqueológico || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || ||
+|-
+| {{Parada CRTM|2171}} || Puerta de Alcalá || ||{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref name=":0" />
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2172}} || Casón del Buen Retiro || || || 
+|-
+| {{Parada CRTM|5005}}|| Alfonso XII-Jardín Botánico || || || 
+|-
+| {{Parada CRTM|2176}} || Cuesta de Moyano || || || 
+|-
+| {{Parada CRTM|5700}} || Alfonso XII-Estación de Atocha || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-
+| {{Parada CRTM|4839}} || Batalla del Salado-Delicias || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1976}} || Centro Dotacional Arganzuela || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small><ref name="delicias">Acceso en el paseo de las Delicias, a unos 200-300 m de la parada</ref>||
+|-
+| {{Parada CRTM|1186}} || Ferrocarril || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || ||
+|-
+| {{Parada CRTM|1187}} || Batalla del Salado-Embajadores || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1188}} || Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1170}} || Legazpi || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || rowspan=2 | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1171}} || LEGAZPI (Pº de las Delicias, 139) ||
+|}
+
+=== Sentido Plaza de Cataluña ===
+La línea inicia su recorrido en el paseo de las Delicias junto a la [[plaza de Legazpi]]. Desde aquí sale por el [[Paseo de las Delicias (Madrid)|paseo de las Delicias]] subiendo por el mismo hasta la Plaza del Emperador Carlos V, donde sale por el Paseo de la Infanta Isabel pasando frente a la [[estación de Atocha]] para inmediatamente girar a la izquierda por la calle Alfonso XII.
+
+Recorre esta calle en su totalidad saliendo hasta la [[Puerta de Alcalá]], donde gira a la derecha para incorporarse a la [[calle de Alcalá]], por la que circula hasta girar a la izquierda incorporándose a la calle Velázquez.
+
+A continuación, la línea recorre la calle Velázquez en su totalidad hasta desembocar en la avenida del Doctor Arce, por la que llega a la plaza de Cataluña, donde acaba su recorrido en este sentido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Cataluña'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1171}} || LEGAZPI (Pº de las Delicias, 139) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}} || Beata|| {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|5036}} || Delicias-Cáceres || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1183}} || Estación de Delicias || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias]]</small> <small>{{FFCC|CM 10}} [[Estación de Delicias (Cercanías Madrid)|Delicias]]</small>||
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]] 
+|
+|-
+|{{Parada CRTM|89}}
+|Delicias-Atocha
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1166}} || Estación de Atocha || {{Línea/EMT Madrid|SE766}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-
+| {{Parada CRTM|1567}} || Alfonso XII-Estación de Atocha || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2177}} || Cuesta de Moyano || || || 
+|-
+| {{Parada CRTM|2175}} || Alfonso XII-Jardín Botánico || || || 
+|-
+| {{Parada CRTM|2173}} || Casón del Buen Retiro || || || 
+|-
+| {{Parada CRTM|162}} || Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref name=":0">El acceso está en la calle Alcalá próximo esquina Claudio Coello, a 100-200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|423}}|| Velázquez-Villanueva|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|424}}|| Velázquez-Goya || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|425}} || Velázquez-Goya|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|426}} || Velázquez-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|427}} || Velázquez-Juan Bravo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small> ||
+|-
+| {{Parada CRTM|428}} || Velázquez-Diego de León || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5377}} || Velázquez-María de Molina || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|430}} || Velázquez-López de Hoyos || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|431}} || Velázquez-Joaquín Costa || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small> ||
+|-
+| {{Parada CRTM|432}} || Velázquez-Rodríguez Marín || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|418}} || Doctor Arce|| {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|416}} || Santa Gema || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|5167}} || PLAZA DE CATALUÑA || || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''19'''.
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''19'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Núñez de Balboa|Núñez de Balboa]] con los recorridos de las líneas de autobuses, entre las que aparece el '''19'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|19]]

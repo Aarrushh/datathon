@@ -1,0 +1,156 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #76470C
+|imagen =Línea T41 (EMT Madrid) - 4248.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Villaverde Alto]]
+|fin = Polígono industrial La Resina
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,1 km (Ida)<br/>3,7 km (Vuelta)
+|paradas = 13
+|primera_expedición = 06:30
+|última_expedición = 21:00
+|circula = Lunes a viernes laborables
+|estado = En servicio
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6456H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6456H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__456___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LT41.kmz KMZ Rutas CRTM]
+|nº_autobuses=2|inauguración=10 de enero de 2009|depósitos=C.O. Carabanchel}}
+La línea '''T41''' (a efectos de numeración interna, ''456'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Villaverde Alto]] con el polígono industrial La Resina.
+
+== Características ==
+La línea forma parte de la subred ''TCT'' ([[Transporte al Centro de Trabajo]]) de la [[Empresa Municipal de Transportes de Madrid|EMT]] que se puso en marcha a partir de 2007 para crear una serie de líneas de autobús que comunicasen los principales centros de trabajo de Madrid con el intercambiador multimodal más cercano a los mismos.
+
+Esta línea existe como T41 desde el 10 de enero de 2009, si bien su recorrido ya lo hacía antes un Servicio Especial ''Villaverde Alto - La Resina'', que fue suprimido al crear esta línea de la subred ''TCT''.
+
+No es la única que presta servicio al polígono industrial La Resina de [[Villaverde]], parte del mismo está cubierto por la [[Línea 79 (EMT Madrid)|línea 79]]. Además de atender el polígono, presta servicio a la Colonia Marconi, situada en un extremo del mismo junto a la [[estación de San Cristóbal Industrial]].
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#76470C;color:white" | '''Todo el año'''
+|- align=center
+| colspan="32" style="background-color:BurlyWood" | '''Lunes a viernes laborables'''
+|- align=center
+| colspan="16" style="background-color:#76470C;color:white;border-right: solid 4px BurlyWood" | '''FF.CC. Villaverde Alto > Polígono Industrial La Resina''' || colspan="16" style="background-color:#76470C;color:white" | '''Polígono Industrial La Resina > FF.CC. Villaverde Alto'''
+|- align=center
+| '''06'''
+|'''07'''|| '''08''' || '''09''' || '''10''' || '''11''' || '''12''' ||  '''13''' || '''14''' || '''15''' || '''16''' || '''17''' || '''18''' || '''19''' || '''20''' || style="border-right: solid 4px BurlyWood" | '''21''' || '''06'''|| '''07'''|| '''08'''|| '''09'''|| '''10'''|| '''11'''|| '''12'''||  '''13'''|| '''14'''|| '''15'''|| '''16'''|| '''17'''|| '''18'''|| '''19'''|| '''20'''||  '''21'''
+|- align=center style="vertical-align:top"
+|30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+| style="border-right: solid 4px BurlyWood" |00
+|30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00
+|}
+
+== Recorrido y paradas ==
+=== Sentido polígono industrial La Resina ===
+La línea inicia su recorrido junto a la [[estación de Villaverde Alto]], en la calle Domingo de Párraga. Desde aquí circula por dicha calle hacia el oeste hasta cruzar sobre las vías del tren, momento en que se desvía para entrar en el área industrial de [[Villaverde]] por la calle del Valle de Tobalina.
+
+A continuación, la línea gira a la derecha para circular por la calle Ciudad de Frías en su totalidad, al final de la cual gira a la izquierda por la calle San Ezequiel hasta el final de ésta, siguiendo de frente por la calle Laguna del Marquesado.
+
+La línea circula por esta calle hasta la intersección con la calle San Erasmo, girando a la izquierda para circular por ésta y en la siguiente intersección a la derecha por la calle Resina. Sigue por la calle Resina hasta la intersección con la calle San Eustaquio, girando a la derecha para incorporarse a la misma, que recorre hasta el final, girando a la izquierda para entrar en la Colonia Marconi, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Polígono Industrial La Resina'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3899}}|| VILLAVERDE ALTO || {{Línea/EMT Madrid|22}} || {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3562}}|| Domingo Párraga-Astillero || {{Línea/EMT Madrid|22}} {{Línea/Interurbanos Madrid|432}} || || 
+|-
+| {{Parada CRTM|3569}} || Domingo Párraga-Ferroviarios || || || 
+|-
+| {{Parada CRTM|3554}} || Valle de Tobalina-Ciudad de Frías || || ||
+|-
+| {{Parada CRTM|3552}} || Ciudad de Frías-Bascuñuelos || || || 
+|-
+| {{Parada CRTM|3505}} || Ciudad de Frías-Resina || || || 
+|-
+| {{Parada CRTM|3499}} || San Ezequiel-Real de Pinto || {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3490}} || Laguna del Marquesado-Real de Pinto || {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3486}} || Laguna del Marquesado-San Erasmo || {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3482}} || Resina-San Erasmo || || || 
+|-
+| {{Parada CRTM|3465}} || Resina-San Eustaquio || || || 
+|-
+| {{Parada CRTM|3617}} || San Eustaquio-Laguna del Marquesado || || || 
+|-
+| {{Parada CRTM|3464}} || POLÍGONO INDUSTRIAL LA RESINA (Colonia Marconi) || || {{FFCC|CM 3}} <small>[[Estación de San Cristóbal Industrial|San Cristóbal Industrial]]</small> ||
+|}
+
+=== Sentido estación de Villaverde Alto ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario salvo en el paso por la calle Ciudad de Frías, que en este caso lo hace por la calle del Valle de Tobalina.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Estación de Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3464}}|| POLÍGONO INDUSTRIAL LA RESINA (Colonia Marconi) || || {{FFCC|CM 3}} <small>[[Estación de San Cristóbal Industrial|San Cristóbal Industrial]]</small>||
+|-
+| {{Parada CRTM|3616}} || San Eustaquio-Laguna del Marquesado || || || 
+|-
+| {{Parada CRTM|3481}} || Resina-San Eustaquio || || || 
+|-
+| {{Parada CRTM|3484}} || Resina-San Erasmo || || || 
+|-
+| {{Parada CRTM|3488}} || Laguna del Marquesado-San Erasmo || {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3494}} || Laguna del Marquesado-Real de Pinto || {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3501}} || San Ezequiel-Real de Pinto || || || 
+|-
+| {{Parada CRTM|51261}}|| Valle de Tobalina-Montejo || || || 
+|-
+| {{Parada CRTM|3553}} || Valle de Tobalina-Bascuñuelos || || || 
+|-
+| {{Parada CRTM|3558}} || Valle de Tobalina-Acebeda || || || 
+|-
+| {{Parada CRTM|3574}} || Domingo Párraga-Ferroviarios || || || 
+|-
+| {{Parada CRTM|3559}}|| Domingo Párraga-Astillero || {{Línea/EMT Madrid|22}} {{Línea/Interurbanos Madrid|432}} || || 
+|-
+| {{Parada CRTM|3899}}|| VILLAVERDE ALTO || {{Línea/EMT Madrid|22}}|| {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Villaverde Alto Autobuses.svg|Mapa zonal de la [[estación de Villaverde Alto]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''T41'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas trabajo de la EMT Madrid|T41]]

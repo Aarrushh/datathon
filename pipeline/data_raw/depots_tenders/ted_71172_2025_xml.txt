@@ -1,0 +1,133 @@
+17
+http://www.emtmadrid.es
+ORG-0001
+Empresa Municipal de Transportes de Madrid, S.A.
+1
+Madrid
+28007
+Madrid
+ES300
+Cerro de la Plata, 4
+ESP
+España
+51011200144880
+A28046316
+Empresa Municipal de Transportes de Madrid, S.A.
++34 912093839
+contratacion@emtmadrid.es
+TPO-0001
+Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid
+1
+Madrid
+28010
+Plaza, Plaza de Chamberí, Nº8, Planta 5
+ESP
+España
+917206346
+TPO-0002
+Info Adicional
+1
+Madrid
+28007
+Calle, Cerro de la plata, Nº4
+ESP
+España
+00071172-202523/20252025-02-03+01:00
+2.3
+eforms-sdk-1.7
+4adae7b3-a297-4243-a0fb-e3a77eba12a7
+cc78614b-d36b-4569-9ffb-83e4f6be3174
+2025-01-31+01:00
+13:50:04+01:00
+01
+32014L0025
+cn-standard
+SPA
+https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+pub-undert-la
+urttb
+ORG-0001
+no-eu-funds
+nati-ground
+Motivos de exclusión exclusivamente nacionales
+open
+false
+24/141/2
+Suministro de energía eléctrica renovable en alta y baja tensión
+Suministro de energía eléctrica renovable en alta y baja tensión
+supplies
+27443978.83
+09310000
+ES300
+ESP
+12
+1
+LOT-0000
+sui-act
+Capacidad de obrar
+used
+sui-act
+No prohibición para contratar
+used
+sui-act
+No estar incurso en incompatibilidades
+used
+sui-act
+Cumplimiento con las obligaciones con la Seguridad Social
+used
+sui-act
+Cumplimiento con las obligaciones tributarias
+used
+ef-stand
+Cifra anual de negocio
+used
+tp-abil
+Trabajos realizados
+used
+no-eu-funds
+false
+Detalle_Licitacion
+non-restricted-document
+SPA
+official
+https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GwK8w6ZtYg7IGlsa0Wad%2Bw%3D%3D
+Las previstas en el apartado O Anexo I PCG
+true
+Indistintamente, persona física o persona jurídica.
+none
+no
+required
+performance
+El adjudicatario en la primera semana de ejecución del contrato deberá elaborar un informe detallado sobre la evolución del precio de la energía para el periodo de vigencia del contrato..
+not-allowed
+not-allowed
+poi-exa
+100
+price
+PRECIO.
+TPO-0002
+6
+TPO-0001
+SPA
+false
+true
+required
+false
+false
+2025-03-03+01:00
+23:59:00+01:00
+Detalle_Licitacion
+https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GwK8w6ZtYg7IGlsa0Wad%2Bw%3D%3D
+false
+2025-03-12+01:00
+10:00:00+01:00
+Apertura Ofertas
+false
+none
+none
+24/141/2
+Suministro de energía eléctrica renovable en alta y baja tensión
+Suministro de energía eléctrica renovable en alta y baja tensión
+supplies
+09310000
+1

@@ -1,0 +1,372 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N23 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Montecarmelo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 39
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6523H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6523H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_523___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN23.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio}}
+La línea '''N23''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Mirasierra]] y el PAU de [[Montecarmelo]]. Su recorrido es similar al de las líneas diurnas 37 (entre Cibeles y Cuatro Caminos), 66/124 (entre Cuatro Caminos y Plaza de Castilla), 42 (entre Plaza de Castilla y Barrio del Pilar), 133 (entre Herrera Oria y Mirasierra) y 134 (entre Mirasierra y Montecarmelo).
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Desde el 30 de septiembre de 2013 deja de circular por el Paseo de la Castellana, para hacerlo por Génova, Santa Engracia y Bravo Murillo.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Montecarmelo'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Montecarmelo > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Montecarmelo'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Montecarmelo > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511"|<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Montecarmelo ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Montecarmelo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|73}}|| CIBELES (Pº Recoletos, 1) || {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|65}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||{{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|1232}}|| Metro Colón || {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> 
+|
+|-
+| {{Parada CRTM|1230}} || Alonso Martínez (C/ Génova, 1) || || rowspan=2 | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>
+|
+|-
+| {{Parada CRTM|1865}} || Alonso Martínez (C/ Santa Engracia, 4) ||
+|
+|-
+| {{Parada CRTM|1868}}|| Plaza Chamberí || ||
+|
+|-
+| {{Parada CRTM|1869}}|| Iglesia || || {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small>
+|
+|-
+| {{Parada CRTM|1397}} || Santa Engracia-Bretón de los Herreros || ||
+|
+|-
+| {{Parada CRTM|1398}} || Metro Ríos Rosas || || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small>
+|
+|-
+| {{Parada CRTM|1420}} || Cuatro Caminos || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|1568}} || Alvarado || || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>
+|
+|-
+| {{Parada CRTM|1571}} || Estrecho || || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>
+|
+|-
+| {{Parada CRTM|4083}} || Bravo Murillo-María Zayas || || {{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small>
+|
+|-
+| {{Parada CRTM|2651}}|| Plaza de la Remonta || || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>
+|
+|-
+|{{Parada CRTM|1533}}
+|Junta Municipal Tetuán
+|{{Línea/EMT Madrid N|N22}}
+|
+|
+|-
+| {{Parada CRTM|5014}} || Avenida de Asturias-Plaza de Castilla || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N24}} [[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|Líneas N22, N23 y N24]]
+|-
+| {{Parada CRTM|5016}}|| Avenida de Asturias-Cañaveral || ||
+|
+|-
+| {{Parada CRTM|5018}}|| Metro La Ventilla || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small>
+|
+|-
+| {{Parada CRTM|5020}}|| Avenida de Asturias-Pinos Baja || ||
+|
+|-
+| {{Parada CRTM|5212}} || Metro Barrio del Pilar || || rowspan="2" |{{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+| {{Parada CRTM|5213}} 
+|Metro Barrio del Pilar (C/ Ginzo de Limia, 22)||
+|
+|-
+| {{Parada CRTM|1544}} || Ginzo de Limia-La Vaguada || ||
+|
+|-
+| {{Parada CRTM|1546}} || Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid N|N22}} ||
+|
+|-
+| {{Parada CRTM|1636}} || Valencia de Don Juan-Ginzo de Limia || || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small>
+|
+|-
+| {{Parada CRTM|5382}} || Valencia de Don Juan-Patones || ||
+|
+|-
+| {{Parada CRTM|1637}} || Valencia de Don Juan-Alfredo Marquerie || ||
+|
+|-
+| {{Parada CRTM|3293}} || Alfredo Marquerie || ||
+|
+|-
+| {{Parada CRTM|3294}} || Nuria-Peña Sirio || ||
+|
+|-
+| {{Parada CRTM|3571}} || La Masó-Nuria || ||
+|
+|-
+| {{Parada CRTM|1753}} || La Masó-Marbella || ||
+|
+|-
+| {{Parada CRTM|1762}} || Costa Brava-La Masó || ||
+|
+|-
+| {{Parada CRTM|3623}} || Paco de Lucía || ||{{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small>
+|
+|-
+| {{Parada CRTM|2864}}|| Monasterio Silos-Monasterio Huelgas || ||
+|
+|-
+| {{Parada CRTM|2968}}|| Monasterio Silos-Monasterio Montesclaros || ||
+|
+|-
+| {{Parada CRTM|2970}}|| Monasterio Silos-Avenida Montecarmelo || ||
+|
+|-
+| {{Parada CRTM|1021}}|| Metro Montecarmelo || || {{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small>
+|
+|-
+| {{Parada CRTM|1022}}|| Monasterio Silos-Monasterio Liébana || ||
+|
+|-
+| {{Parada CRTM|1025}}|| Monasterio Silos-Monasterio Sobrado || ||
+|
+|-
+| {{Parada CRTM|3279}}|| MONTECARMELO (C/ Monasterio de Arlanza) || ||
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|3279}}|| MONTECARMELO (C/ Monasterio de Arlanza) || ||
+|
+|-
+| {{Parada CRTM|1026}}|| Monasterio Escorial-Monasterio Sobrado || ||
+|
+|-
+| {{Parada CRTM|1028}}|| Monasterio Escorial-Monasterio Liébana || ||
+|
+|-
+| {{Parada CRTM|1029}}|| Metro Montecarmelo || || {{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small>
+|
+|-
+| {{Parada CRTM|3626}}|| Monasterio Escorial-Avenida Montecarmelo || ||
+|
+|-
+| {{Parada CRTM|3628}}|| Monasterio Escorial-Montesclaros || ||
+|
+|-
+| {{Parada CRTM|3625}} || Santuario Valverde-Monasterio Silos || ||
+|
+|-
+| {{Parada CRTM|3624}} || Monasterio Huelgas-Monasterio Silos || ||
+|
+|-
+| {{Parada CRTM|3622}} || Paco de Lucía || ||{{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small>
+|
+|-
+| {{Parada CRTM|1761}} || Costa Brava-La Masó || ||
+|
+|-
+| {{Parada CRTM|3996}} || La Masó-Marbella || ||
+|
+|-
+| {{Parada CRTM|3572}} || La Masó-Nuria || ||
+|
+|-
+| {{Parada CRTM|51091}}|| Nuria-Peña Sirio || ||
+|
+|-
+| {{Parada CRTM|3228}} || Alfredo Marquerie || ||
+|
+|-
+| {{Parada CRTM|3229}} || Valencia de Don Juan-Alfredo Marquerie || ||
+|
+|-
+| {{Parada CRTM|1612}} || Fermín Caballero-Patones || ||
+|
+|-
+| {{Parada CRTM|1547}} || Ginzo de Limia-Sangenjo || || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small>
+|
+|-
+| {{Parada CRTM|1545}} || Ginzo de Limia-La Vaguada || ||
+|
+|-
+| {{Parada CRTM|1778}} || Metro Barrio del Pilar || || {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+| {{Parada CRTM|1777}} || Ginzo de Limia-Ferrol || ||
+|
+|-
+| {{Parada CRTM|5021}}|| Avenida de Asturias-Pinos Baja || ||
+|
+|-
+| {{Parada CRTM|5019}}|| Metro La Ventilla || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small>
+|
+|-
+| {{Parada CRTM|5017}}|| Avenida de Asturias-Cañaveral || ||
+|
+|-
+| {{Parada CRTM|5015}} || Avenida de Asturias-Plaza de Castilla || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N24}} [[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|Líneas N22, N23 y N24]]
+|-
+| {{Parada CRTM|1532}}|| Junta Municipal Tetuán || {{Línea/EMT Madrid N|N22}}||
+|
+|-
+| {{Parada CRTM|4147}}|| Plaza de la Remonta || || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>
+|
+|-
+| {{Parada CRTM|569}} || Bravo Murillo-María Zayas || || {{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small>
+|
+|-
+| {{Parada CRTM|1859}} || Estrecho || || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>
+|
+|-
+| {{Parada CRTM|1600}} || Alvarado || || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>
+|
+|-
+| {{Parada CRTM|1419}} || Cuatro Caminos || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|4496}} || Juan Zorrilla || ||
+|
+|-
+| {{Parada CRTM|1383}} || Canal || || {{FFCC|MM 2|M}} {{FFCC|MM 7|M}} <small>[[Estación de Canal|Canal]]</small>
+|
+|-
+| {{Parada CRTM|3389}} || Bravo Murillo-Quevedo || || rowspan=2 | {{FFCC|MM 2|M}} <small>[[Estación de Quevedo (Metro de Madrid)|Quevedo]]</small>
+|
+|-
+| {{Parada CRTM|3379}} || Quevedo ||
+|
+|-
+| {{Parada CRTM|3375}} || Fuencarral-Bilbao || || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small>
+|
+|-
+| {{Parada CRTM|1227}} || Sagasta || ||
+|
+|-
+| {{Parada CRTM|1229}} || Alonso Martínez || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>
+|
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||{{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|73}}|| CIBELES (Pº Recoletos, 1) || {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Iglesia Autobuses.svg|Mapa zonal de la [[estación de Iglesia]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''N23'''.
+File:Ríos Rosas Autobuses.svg|Mapa zonal de la [[estación de Ríos Rosas]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''N23'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N23]]

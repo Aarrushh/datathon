@@ -1,0 +1,293 @@
+{{Ficha de transporte público/Bus|ciudad=[[Madrid]]|distritos=[[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]] y [[Latina (Madrid)|Latina]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Plaza de España (Madrid)|Plaza de España]]|fin=Los Cármenes|zonas_tarifarias={{ZtM|A}}|longitud=5,9 km (Ida)<br/>6,6 km (Vuelta)|paradas=23|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6158H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6158H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__158___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L158.kmz KMZ Rutas CRTM]|circula=Todos los días|estado=En servicio|inauguración=1 de diciembre de 2024|primera_expedición=06:20 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)|última_expedición=23:30 (Ida)<br/>23:00 (Vuelta)|imagen=EMT Madrid 2179 - Línea 158.png|depósitos=C.O. Carabanchel}}La línea '''158''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de España (Madrid)|Plaza de España]] con la Glorieta de Los Cármenes, en el distrito madrileño de [[Latina (Madrid)|Latina]], atravesando el barrio de [[Puerta del Ángel (Madrid)|Puerta del Ángel]].
+
+== Características ==
+Esta línea fue puesta en servicio el 1 de diciembre de 2024. Procede de la antigua concesión '''VCM-500 Madrid - Huerta de las Castañedas''', prestada por la empresa Autobuses Prisei. Heredó el recorrido de la [[Línea 500 (Interurbanos Madrid)|línea interurbana 500]].<ref>{{Cita web|url=https://www.eleconomista.es/transportes-turismo/noticias/13068180/11/24/emt-madrid-absorbe-las-operaciones-de-las-empresas-de-autobuses-prisei-y-alacuber.html|título=EMT Madrid absorbe las operaciones de las empresas de autobuses Prisei y Alacuber|fechaacceso=26 de noviembre de 2024|fecha=2024-11-07}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 07:00
+|cada 7-14 minutos
+|-
+|De 07:00 a 10:00
+|cada 7-11 minutos
+|-
+|De 10:00 a 19:00
+|cada 10-11 minutos
+|-
+|De 19:00 a 23:00
+|cada 10-20 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 06:00 a 10:00
+|cada 12-20 minutos
+|-
+|De 10:00 a 20:00
+|cada 12 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-15 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 09:00
+|cada 15-20 minutos
+|-
+|De 09:00 a 23:00
+|cada 12-15 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Los Cármenes ===
+[[Archivo:Bus de la línea 158.2jpg.webp|miniaturadeimagen|Autobús de línea circulando por el [[Paseo de Extremadura]].]]
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''Los Cármenes'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro y Cercanías
+|-
+|{{Parada CRTM|1747}}
+|Plaza de España-Terminal
+|
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|-
+|{{Parada CRTM|854}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}}
+|-
+|{{Parada CRTM|599}}
+|Jardines de Sabatini
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+|
+|-
+|{{Parada CRTM|601}}
+|Cuesta de San Vicente
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+|
+|-
+|{{Parada CRTM|603}}
+|Príncipe Pío
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+| rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+|-
+|{{Parada CRTM|4070}}
+|Glorieta de San Vicente
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+|-
+|{{Parada CRTM|608}}
+|Puente de Segovia
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}}
+|
+|-
+|{{Parada CRTM|871}}
+|Puente de Segovia-Paseo de Extremadura
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}
+|
+|-
+|{{Parada CRTM|873}}
+|Puerta del Ángel
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>
+|-
+|{{Parada CRTM|10774}}
+|Guadarrama-Grandeza Española
+|
+|
+|-
+|{{Parada CRTM|10775}}
+|Guadarrama-Paseo de los Jesuitas
+|
+|
+|-
+|{{Parada CRTM|10776}}
+|Galiana-Cerro Bermejo
+|
+|
+|-
+|{{Parada CRTM|10777}}
+|Paseo de los Jesuitas-Agila
+|
+|
+|-
+|{{Parada CRTM|51114}}
+|Paseo de los Jesuitas-Salvador Crespo
+|
+|
+|-
+|{{Parada CRTM|10779}}
+|Paseo de los Olivos-Costanilla de los Olivos
+|
+|
+|-
+|{{Parada CRTM|10780}}
+|Paseo de los Olivos-Avenida de los Apóstoles
+|
+|
+|-
+|{{Parada CRTM|10781}}
+|Huerta de Castañeda-Paseo de los Olivos
+|
+|
+|-
+|{{Parada CRTM|2255}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}
+|
+|-
+|{{Parada CRTM|5559}}
+|Lucero
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|39}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|-
+|{{Parada CRTM|2259}}
+|Achicoria
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|39}}
+|
+|-
+|{{Parada CRTM|5094}}
+|Laguna
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}}
+|{{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>
+|-
+|{{Parada CRTM|2555}}
+|Los Cármenes
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}}
+|
+|}
+
+=== Sentido Plaza de España ===
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''Plaza de España'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro y Cercanías
+|-
+|{{Parada CRTM|15695}}
+|Los Cármenes
+|
+|
+|-
+|{{Parada CRTM|2262}}
+|Laguna
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}}
+|{{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>
+|-
+|{{Parada CRTM|2260}}
+|Achicoria
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|39}}
+|
+|-
+|{{Parada CRTM|2258}}
+|Lucero
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|39}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|-
+|{{Parada CRTM|10790}}
+|Jaraíz de la Vera-Higueras
+|
+|
+|-
+|{{Parada CRTM|51111}}
+|Vicente Camarón-Huerta Castañeda
+|
+|
+|-
+|{{Parada CRTM|51112}}
+|Vicente Camarón-Avenida Apóstoles
+|
+|
+|-
+|{{Parada CRTM|51113}}
+|Vicente Camarón-Costanilla de los Olivos
+|
+|
+|-
+|{{Parada CRTM|10794}}
+|Paseo de los Olivos-Plaza Salvador Crespo
+|
+|
+|-
+|{{Parada CRTM|10795}}
+|Paseo de los Olivos-María del Carmen
+|
+|
+|-
+|{{Parada CRTM|10796}}
+|María del Carmen-Campillo
+|
+|
+|-
+|{{Parada CRTM|10797}}
+|María del Carmen-Jaime Tercero
+|
+|
+|-
+|{{Parada CRTM|10798}}
+|Galiana-Pericles
+|
+|
+|-
+|{{Parada CRTM|10799}}
+|Paseo de los Jesuitas-Santa Úrsula
+|
+|
+|-
+|{{Parada CRTM|10900}}
+|Santa Úrsula-Antonio Zamora
+|
+|
+|-
+|{{Parada CRTM|874}}
+|Puerta del Ángel
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>
+|-
+|{{Parada CRTM|872}}
+|Puente de Segovia-Paseo de Extremadura
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|138}}
+|
+|-
+|{{Parada CRTM|609}}
+|Puente de Segovia
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}
+|
+|-
+|{{Parada CRTM|607}}
+|Príncipe Pío-Campo del Moro
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+|-
+|{{Parada CRTM|5246}}
+|Cuesta de San Vicente
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}
+|
+|-
+|{{Parada CRTM|742}}
+|Jardines de Sabatini
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}
+|
+|-
+|{{Parada CRTM|855}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|-
+|{{Parada CRTM|1747}}
+|Plaza de España-Terminal
+|
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|158]]

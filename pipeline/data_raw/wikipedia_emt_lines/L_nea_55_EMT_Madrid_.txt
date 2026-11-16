@@ -1,0 +1,244 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 55 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]], [[Latina]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha|Atocha]]
+|fin = [[Estación de Batán|Batán]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,4 km (Ida)<br/>9,8 km (Vuelta)
+|paradas = 29 (Ida)<br/>32 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6055H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6055H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__55___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L55.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''55''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con la [[estación de Batán]].
+
+== Características ==
+La línea 55 empezó como una línea radial entre la Plaza del Emperador Carlos V y la Glorieta de los Cármenes ([[Latina (Madrid)|Latina]]) pasando por las áreas intermodales de [[Estación de Plaza Elíptica|Plaza Elíptica]] y [[Estación de Oporto|Oporto]]. Con el tiempo fue ampliada en fases al barrio de Lucero, después a la [[estación de Casa de Campo]] y finalmente, en noviembre de 2007 hasta la [[estación de Batán]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 22:00 || cada 10-16 minutos
+|-
+|De 22:00 a 23:00
+|cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 14-25 minutos
+|-
+| De 10:00 a 22:00 || cada 14-19 minutos
+|-
+| De 22:00 a 23:00 || cada 16-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 08:00 || cada 24-30 minutos
+|-
+| De 08:00 a 21:00 || cada 15-25 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-30 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Batán ===
+La línea inicia su recorrido en la calle Tortosa, cerca de la [[estación de Atocha]]. Nada más empezar, gira a la derecha para incorporarse a la calle de Rafael de Riego para girar de nuevo a la derecha por la calle Áncora, que recorre hasta el final, siguiendo tras la intersección con el [[Paseo de las Delicias (Madrid)|paseo de las Delicias]] por la calle Palos de la Frontera hasta la intersección con el [[paseo de Santa María de la Cabeza]], donde gira a la izquierda para bajar por él.
+
+Recorre el paseo de Santa María de la Cabeza hasta el final, en la Plaza Elíptica cruzando sobre el [[río Manzanares]]. Al llegar a la Plaza Elíptica, toma la salida hacia la calle de la Vía y poco después la calle del Valle de Oro, que recorre entera llegando a la glorieta del Valle de Oro, de la que sale por la calle de la Oca, que recorre hasta la intersección con la Avenida de Nuestra Señora de Valvanera, la cual recorre entera hasta la glorieta de Los Cármenes.
+
+Desde esta glorieta, la línea sale por la calle Alhambra, que recorre hasta la intersección con la calle del Concejal Francisco José Jiménez Martín, que toma girando a la izquierda. Por esta calle llega hasta el final y desemboca en la calle Sepúlveda girando a la izquierda. En la intersección con la calle de Los Yébenes gira a la derecha para incorporarse a esta misma, que recorre hasta llegar al final al intercambiador de la [[estación de Casa de Campo]].
+
+Al llegar a esta área, la línea gira a la derecha para circular por el Camino Viejo de Campamento hasta llegar junto a la [[estación de Batán]], donde tiene su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Batán'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}}|| Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-
+|{{Parada CRTM|2421}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+|{{Parada CRTM|3593}}
+|Palos de la Frontera
+|
+|
+|
+|-
+|{{Parada CRTM|1927}}
+|Santa María de la Cabeza
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}}
+|
+|
+|-
+| {{Parada CRTM|5623}}|| Santa María de la Cabeza-Puente de Praga || {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|2536}}|| Santa María de la Cabeza-Parque Bomberos || {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|2538}}|| Puente de los Capuchinos || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid E|E1}} || || 
+|-
+| {{Parada CRTM|2540}}|| Santa María de la Cabeza-Zújar || {{Línea/EMT Madrid|60}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3135}}|| Plaza Elíptica || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2966}}|| La Vía-Plaza Elíptica || {{Línea/EMT Madrid|81}} 
+|
+|
+|-
+| {{Parada CRTM|4587}}|| Opañel || {{Línea/EMT Madrid|81}} || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>||
+|-
+| {{Parada CRTM|5549}}|| Camino Viejo Leganés-Valle del Oro || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|108}}|| || 
+|-
+| {{Parada CRTM|5600}} || Oporto || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2547}} || Oca-Matilde Hernández || || || 
+|-
+| {{Parada CRTM|2549}} || Valvanera-Tórtola || || || 
+|-
+| {{Parada CRTM|2551}} || Valvanera-Algodre || || || 
+|-
+| {{Parada CRTM|2553}}|| Metro Carpetana || {{Línea/EMT Madrid|119}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2554}}|| Los Cármenes || {{Línea/EMT Madrid|119}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2262}}|| Laguna || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>||
+|-
+| {{Parada CRTM|2556}} || Concejal Francisco Jiménez-Alhambra || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|2558}} || Concejal Francisco Jiménez-Carboneras || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|4781}} || Concejal Francisco Jiménez-Berlanas || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|5186}} || Sepúlveda-Concejal Francisco Jiménez || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|5188}} || Sepúlveda-Los Yébenes || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|2635}}|| Casa de Campo || {{Línea/EMT Madrid|65}} || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2633}}|| Camino de Campamento-San Roberto || {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2631}}|| Camino de Campamento-Colonia Lourdes || {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2629}}|| Camino de Campamento-Villagarcía || {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|3936}} || BATÁN (Cº Campamento) || || {{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Atocha ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario hasta la Glorieta de Valle del Oro, donde toma la Avenida de Oporto para llegar a la Plaza Elíptica; y en la Glorieta de Santa María de la Cabeza, donde toma la calle Ferrocarril, que recorre entera girando al final a la izquierda para subir por el Paseo de las Delicias. Abandona el Paseo de las Delicias poco antes del final girando a la derecha por la calle Tortosa, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3936}} || BATÁN (Cº Campamento) || || {{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2628}}|| Camino de Campamento-Villagarcía || {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}|| || 
+|-
+| {{Parada CRTM|2630}}|| Camino de Campamento-Colonia Lourdes || {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}|| || 
+|-
+| {{Parada CRTM|2632}}|| Camino de Campamento-San Roberto || {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}|| || 
+|-
+| {{Parada CRTM|5336}}|| Casa de Campo || {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}|| {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5192}} || Sepúlveda-Los Yébenes || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|SE3}}|| || 
+|-
+| {{Parada CRTM|5187}} || Sepúlveda-Concejal Francisco Jiménez || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|5381}} || Concejal Francisco Jiménez-Berlanas || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|4782}} || Concejal Francisco Jiménez-Carboneras || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|2557}} || Concejal Francisco Jiménez-Alhambra || {{Línea/EMT Madrid|39}}|| || 
+|-
+| {{Parada CRTM|5094}}|| Laguna || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>||
+|-
+| {{Parada CRTM|5100}}|| Alhambra-Cullera || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|2555}}|| Los Cármenes || {{Línea/EMT Madrid|119}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|639}}|| Valvanera-Laguna || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4766}}|| Metro Carpetana || {{Línea/EMT Madrid|119}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2552}} || Valvanera-Algodre || || || 
+|-
+| {{Parada CRTM|2550}} || Valvanera-Tórtola || || || 
+|-
+| {{Parada CRTM|2548}} || Oca-Matilde Hernández || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|5601}} || Oporto || {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2471}}|| Avenida de Oporto-Camino Viejo Leganés || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2472}}|| Opañel || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>||
+|-
+| {{Parada CRTM|5051}}|| Intercambiador de Plaza Elíptica ||  {{Línea/EMT Madrid|81}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+
+|-
+| {{Parada CRTM|2543}} || Plaza Elíptica-Santa María de la Cabeza || || || 
+|-
+| {{Parada CRTM|2541}}|| Santa María de la Cabeza-Zújar || {{Línea/EMT Madrid|60}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2539}}|| Puente de los Capuchinos || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid E|E1}} || || 
+|-
+| {{Parada CRTM|2537}}|| Santa María de la Cabeza-Parque Bomberos || {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|2535}}|| Santa María de la Cabeza-Puente Praga || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid E|E1}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5335}}|| Santa María de la Cabeza-Cáceres || {{Línea/EMT Madrid|60}} || ||
+|-
+|{{Parada CRTM|1929}}
+|Santa María de la Cabeza
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid E|E1}}
+|
+|
+|-
+|{{Parada CRTM|1930}}
+|Ferrocarril
+|{{Línea/EMT Madrid|6}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias ''(Metro)'']]</small><ref>Los accesos se encuentran a unos 200 m en el Paseo de las Delicias</ref> <br /> {{FFCC|CM 10}} <small>[[Estación de Delicias (Cercanías Madrid)|Delicias ''(Cercanías)'']]</small><ref>El acceso a la estación de cercanías se encuentra al final de la calle Ferrocarril cruzando el Paseo de las Delicias</ref>
+|
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}}|| Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|55]]

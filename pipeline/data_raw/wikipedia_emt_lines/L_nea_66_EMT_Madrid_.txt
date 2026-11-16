@@ -1,0 +1,227 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 66 EMT Madrid 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]
+|fin = [[Fuencarral]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,1 km (Ida)<br/>9,0 km (Vuelta)
+|paradas = 33 (Ida)<br/>31 (Vuelta)
+|primera_expedición = 05:25 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6066H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6066H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__66___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L66.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''66''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Glorieta de Cuatro Caminos]] con [[Fuencarral]].
+
+== Características ==
+Esta línea comunica la Glorieta de Cuatro Caminos tanto con el barrio de [[Tres Olivos]] como el casco histórico de [[Fuencarral]], ambos pertenecientes al barrio de [[Valverde (Madrid)|Valverde]] ([[Fuencarral-El Pardo]]). Además, presta servicio al barrio de Castilla ([[Chamartín]]), especialmente en sentido Cuatro Caminos. De las líneas que prestan servicio a [[Fuencarral]], ésta es la que más se acerca al centro de [[Madrid]].
+
+Esta línea comparte buena parte de su recorrido con la [[Línea 124 (EMT Madrid)|línea 124]], concretamente en dos tramos separados, entre la Glorieta de Cuatro Caminos y la [[Plaza de Castilla]] y en su recorrido por la avenida del Llano Castellano. En el tramo que discurre entre ambos, la línea 66 circula por el barrio de Castilla ([[Chamartín]]), mientras que la línea 124 lo hace por la Ciudad Sanitaria La Paz y el barrio de la Virgen de Begoña ([[Fuencarral-El Pardo]]). A su paso por la avenida del Llano Castellano, ambas líneas vuelven a recorrer juntas esta calle, hasta la glorieta que une las calles de Nuestra Señora de Valverde con Cardenal Herrera Oria, momento en el que vuelven a ser independientes.
+
+Los domingos y festivos, esta línea se refuerza también entre la Plaza de Castilla y las Afueras a Valverde con la línea [[Línea SE704 (EMT Madrid)|SE704]], ya que su recorrido es idéntico en este tramo.
+
+Antiguamente, tenía su cabecera céntrica en la [[Plaza de Castilla (Madrid)|Plaza de Castilla]].
+
+Su origen se encuentra en la línea de tranvía número 8 Cuatro Caminos - Fuencarral,<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> que más tarde pasó a ser la línea 78 de tranvía.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 11-17 minutos
+|-
+| De 07:00 a 21:00 || cada 9-13 minutos
+|-
+|De 21:00 a 23:00
+|cada 13-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 18-24 minutos
+|-
+| De 09:00 a 21:00 || cada 13-19 minutos
+|-
+|De 21:00 a 23:00
+|cada 16-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 17-28 minutos
+|-
+| De 11:00 a 21:00 || cada 15-19 minutos
+|-
+|De 21:00 a 23:00
+|cada 18-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Fuencarral ===
+La línea inicia su recorrido en la [[Estación de Cuatro Caminos|Glorieta de Cuatro Caminos]], desde la cual sale por la [[Calle de Bravo Murillo|calle Bravo Murillo]] hacia el norte, circulando por la misma hasta el final, donde se encuentra la [[Plaza de Castilla]].
+
+En esta plaza sale por el [[Paseo de la Castellana]] hacia el norte, circulando por la calzada lateral de la misma hasta el final de la vía, donde gira a la derecha para circular por la calle Viejas hasta desembocar en la calle Mauricio Legendre, que toma girando a la izquierda.
+
+La línea llega al final de esta calle y cruza sobre la M-30 en un puente, al otro lado del cual empieza la avenida del Llano Castellano, por la que se adentra en el casco histórico de [[Fuencarral]]. Recorre esta avenida entera y sigue de frente al final por la calle Nuestra Señora de Valverde, que recorre hasta llegar a la Glorieta de la Fuente de la Carra, donde toma la calle Afueras a Valverde.
+
+Por esta calle circula hasta llegar a la intersección con la calle Aldonza Lorenzo, girando a la derecha para circular por ella hasta la Plaza de los Tres Olivos, donde toma la avenida del Campo de Calatrava hacia el oeste, al final de la cual retoma la calle Afueras a Valverde hasta la intersección con la calle San Cugat del Vallés. Gira a la derecha y recorre brevemente esta calle para girar a la izquierda por la calle Anastasia López, que recorre hasta la intersección con la calle Braille, donde gira a la derecha.
+
+La línea circula hasta el final de la calle Braille y gira a la derecha por la calle Caldas de Estrach, y al final de la misma de nuevo a la derecha para circular por la calle San Cugat del Vallés, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Fuencarral'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3219}} || CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1568}}|| Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1569}}|| Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1571}}|| Estrecho || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2647}}|| Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|4083}}|| Bravo Murillo-María Zayas || {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|4085}}|| Metro Tetuán || {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2651}}|| Plaza de la Remonta || {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>||
+|-
+| {{Parada CRTM|1533}}|| Junta Municipal Tetuán || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1531}}|| Plaza Castilla || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|149}} || rowspan="2" | {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1486}}|| Plaza Castilla (Pº Castellana, 218) || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}}
+|-
+| {{Parada CRTM|1487}}|| Castellana-José Vasconcelos || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|1488}}|| Castellana-Marqués Torrelaguna || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2653}}|| Cuatro Torres || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2654}}|| Castellana-Manuel Caldeiro || {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2655}}|| Castellana-Hospital La Paz || {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2656}}|| Viejas-Cocheras EMT || {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2662}}|| Llano Castellano-Francisco Sancha || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2664}}|| Llano Castellano-Manuel Tovar || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2666}}|| Llano Castellano-Valdegovia || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2668}}|| Llano Castellano-Herrera Oria || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2670}}|| Nuestra Señora de Valverde-Islas Jarvi || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2672}}|| Nuestra Señora de Valverde-Sumatra || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2674}}|| Nuestra Señora de Valverde-Manuel Villarta || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2676}}|| Fuente de la Carra || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2678}}|| Afueras a Valverde || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2680}} || Aldonza Lorenzo || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2682}} || Plaza Tres Olivos || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2684}} || Campo de Calatrava || {{Línea/EMT Madrid|137}} || {{FFCC|MM 10|M}} <small>[[Estación de Tres Olivos|Tres Olivos]]</small> ||
+|-
+| {{Parada CRTM|2686}} || Anastasia López-Braille || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2688}} || Braille-Molins de Rey || {{Línea/EMT Madrid|137}} || {{FFCC|MM 10|M}} <small>[[Estación de Fuencarral (Metro de Madrid)|Fuencarral]]</small> ||
+|-
+| {{Parada CRTM|2690}} || Braille-Caldas de Estrach || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|5105}} || FUENCARRAL (C/ San Cugat del Vallés) || || ||
+|}
+
+=== Sentido Cuatro Caminos ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario excepto en el tramo que atraviesa el barrio de Castilla ([[Chamartín]]), circulando por la calle Mauricio Legendre en su totalidad, siguiendo de frente por la calle Enrique Larreta y al final de la misma se incorpora a la calle Mateo Inurria hasta salir a la [[Plaza de Castilla]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5105}} || FUENCARRAL (C/ San Cugat del Vallés) || || ||
+|-
+| {{Parada CRTM|2689}} || Braille-Molins de Rey || {{Línea/EMT Madrid|137}} || {{FFCC|MM 10|M}} <small>[[Estación de Fuencarral (Metro de Madrid)|Fuencarral]]</small> ||
+|-
+| {{Parada CRTM|2687}} || Anastasia López-Braille || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2685}} || Campo de Calatrava || {{Línea/EMT Madrid|137}} || {{FFCC|MM 10|M}} <small>[[Estación de Tres Olivos|Tres Olivos]]</small> ||
+|-
+| {{Parada CRTM|2684}} || Plaza Tres Olivos || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2681}} || Aldonza Lorenzo || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|2679}}|| Afueras a Valverde || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2677}}|| Fuente de la Carra || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2675}}|| Nuestra Señora de Valverde-Manuel Villarta || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2673}}|| Nuestra Señora de Valverde-Sumatra || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2671}}|| Nuestra Señora de Valverde-Islas Jarvi || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2669}}|| Llano Castellano-Herrera Oria || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2667}}|| Llano Castellano-Valdegovia || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2663}}|| Llano Castellano-Francisco Sancha || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2657}}|| Mauricio Legendre-Cocheras EMT || {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2658}}|| Mauricio Legendre-Manuel Caldeiro || {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2659}}|| Mauricio Legendre-Estación de Chamartín || {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}} || ||
+|-
+| {{Parada CRTM|2660}}|| Mauricio Legendre-José Vasconcelos || {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|2661}}|| Mauricio Legendre-Agustín de Foxá || {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|4194}}|| Enrique Larreta || {{Línea/EMT Madrid|5}} || ||
+|-
+| {{Parada CRTM|31}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || rowspan="2" | {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1530}}|| Bravo Murillo-Plaza Castilla || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|124}}
+|-
+| {{Parada CRTM|1532}}|| Junta Municipal Tetuán || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|4147}}|| Plaza de la Remonta || {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>||
+|-
+| {{Parada CRTM|5365}}|| Metro Tetuán || {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|569}}|| Bravo Murillo-María Zayas || {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1858}}|| Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1859}}|| Estrecho || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1570}}|| Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1600}}|| Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|3219}}|| CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Tres Olivos Autobuses.svg|Mapa de la [[estación de Tres Olivos]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''66'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|66]]

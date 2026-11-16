@@ -1,0 +1,475 @@
+{{Ficha de transporte público/Bus
+|imagen=Bus línea 170 EMT Madrid.jpg
+|ciudad=[[Madrid]]
+|distritos=[[Fuencarral-El Pardo]] y [[Hortaleza]]
+|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio=[[Arroyo del Fresno]]
+|fin=[[Sanchinarro]]
+|zonas_tarifarias={{ZtM|A}}
+|longitud=
+|paradas=33 (Ida)<br>32 (Vuelta)
+|primera_expedición=06:00 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición=23:30
+|operador=[[EMT Madrid]]
+|autoridad=[[CRTM]]
+|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6170H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6170H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__170___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L170.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=25 de abril de 2022
+|depósitos=C.O. Sanchinarro
+}}
+La línea '''170''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Arroyo del Fresno]] con [[Sanchinarro]].
+
+== Características ==
+Fue puesta en servicio el 25 de abril de 2022. La línea vertebra de forma transversal los nuevos desarrollos urbanísticos de [[Arroyo del Fresno]], [[Mirasierra]], [[Montecarmelo]], [[Las Tablas (Madrid)|Las Tablas]] y [[Sanchinarro]].<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/La-nueva-linea-170-de-la-EMT-inaugurada-hoy-por-Al.aspx|título=La nueva línea 170 de la EMT inaugurada hoy por Almeida une los PAU del norte de la ciudad|autor=EMT Madrid|fecha=25 de abril de 2022|urlarchivo=https://web.archive.org/web/20220425203441/https://www.emtmadrid.es/Noticias/La-nueva-linea-170-de-la-EMT-inaugurada-hoy-por-Al.aspx|fechaarchivo=25 de abril de 2022|fechaacceso=25 de abril de 2022|deadurl=no}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 20:00
+|cada 11-15 minutos
+|-
+|De 20:00 a 23:30
+|cada 13-21 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 06:00 a 08:00
+|cada 20-38 minutos
+|-
+|De 08:00 a 23:30
+|cada 21-25 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 23:30
+|cada 21-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Sanchinarro ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Sanchinarro'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|5170}}
+|ARROYO DEL FRESNO (C/ María de Maeztu-Irene Caba Alba)
+|
+|
+|
+|-
+|{{Parada CRTM|5169}}
+|Gloria Fuertes-María Montessori
+|
+|
+|
+|-
+|{{Parada CRTM|5174}}
+|Gloria Fuertes-Federica Montseny
+|
+|
+|
+|-
+|{{Parada CRTM|5176}}
+|Senda del Infante-Gloria Fuertes
+|
+|{{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}}<small> [[Estación de Pitis|Pitis]]  </small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4405}}
+|Senda del Infante-Olga Ramos
+|{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|64}}
+|
+|
+|-
+|{{Parada CRTM|4274}}
+|Arroyo del Monte-Ventisquero Condesa
+|{{Línea/EMT Madrid|49}}
+|
+|
+|-
+|{{Parada CRTM|5165}}
+|Costa Brava-Moralzarzal
+|
+|
+|
+|-
+|{{Parada CRTM|1757}}
+|Costa Brava-Marbella
+|
+|
+|
+|-
+|{{Parada CRTM|3623}}
+|Paco de Lucía
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|{{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small>
+|
+|-
+|{{Parada CRTM|51009}}
+|Monasterio Paular-Monasterio Huelgas
+|
+|
+|
+|-
+|{{Parada CRTM|51010}}
+|Monasterio Paular-Monasterio Silos
+|
+|
+|
+|-
+|{{Parada CRTM|51035}}
+|Monasterio Silos-Santuario de Valverde
+|
+|
+|
+|-
+|{{Parada CRTM|2864}}
+|Monasterio Silos-Monasterio Huelgas
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|2968}}
+|Monasterio Silos-Monasterio Montesclaros
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|2970}}
+|Monasterio Silos-Avenida Montecarmelo
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|1021}}
+|Metro Montecarmelo
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small>
+|
+|-
+|{{Parada CRTM|1022}}
+|Monasterio Silos-Monasterio Liébana
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|1025}}
+|Monasterio Silos-Monasterio Sobrado
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|5130}}
+|Monasterio de Arlanza-Nª Sª de Valverde
+|
+|
+|
+|-
+|{{Parada CRTM|3881}}
+|Carretera de Alcobendas-Bercianos
+|{{Línea/EMT Madrid T|T61}} {{Línea/Interurbanos Madrid|154}}
+|
+|
+|-
+|{{Parada CRTM|5152}}
+|Portomarín-Isabel Colbrand
+|
+|
+|
+|-
+|{{Parada CRTM|3766}}
+|Las Tablas
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid T|T61}}
+|
+|
+|-
+|{{Parada CRTM|3615}}
+|Metro Las Tablas
+|{{Línea/EMT Madrid T|T61}}
+|{{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3611}}
+|Metro Palas de Rey
+|{{Línea/EMT Madrid T|T61}}
+|{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|
+|-
+|{{Parada CRTM|3609}}
+|Santo Domingo de la Calzada-Sauceda
+|
+|
+|
+|-
+|{{Parada CRTM|5850}}
+|Alcalá Zamora-María Tudor
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5943}}
+|Niceto Alcalá Zamora-Ana de Austria
+|
+|
+|
+|-
+|{{Parada CRTM|5129}}
+|Niceto Alcalá Zamora-Octavio Paz
+|
+|
+|
+|-
+|{{Parada CRTM|4220}}
+|Ingeniero Herrera-Príncipe Carlos
+|
+|
+|
+|-
+|{{Parada CRTM|4221}}
+|Álvarez de Villaamil
+|
+|{{FFCC|MLM 1|M}} <small>[[Estación de Álvarez de Villaamil|Álvarez de Villaamil]]</small>
+|
+|-
+|{{Parada CRTM|5397}}
+|Pi y Margall-Príncipe Carlos
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5399}}
+|Pi y Margall-Alcalá Zamora
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5401}}
+|SANCHINARRO (Gta. A. H. Rafael Ortega López)
+|
+|
+|
+|}
+
+=== Sentido Arroyo del Fresno ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Arroyo del Fresno'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|5401}}
+|SANCHINARRO (Gta. A. H. Rafael Ortega López)
+|
+|
+|
+|-
+|{{Parada CRTM|5398}}
+|Pi y Margall-Príncipe Carlos
+|
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5121}}
+|Príncipe Carlos-Alc. Álvarez Villaamil
+|
+|{{FFCC|MLM 1|M}} <small>[[Estación de Álvarez de Villaamil|Álvarez de Villaamil]]</small>
+|
+|-
+|{{Parada CRTM|5122}}
+|Ingeniero Emilio Herrera-Príncipe Carlos
+|
+|
+|
+|-
+|{{Parada CRTM|5123}}
+|Niceto Alcalá Zamora-Octavio Paz
+|
+|
+|
+|-
+|{{Parada CRTM|5927}}
+|Niceto Alcalá Zamora-Ana de Austria
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5928}}
+|Niceto Alcalá Zamora-María Tudor
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3608}}
+|Santo Domingo de la Calzada-Sauceda
+|
+|
+|
+|-
+|{{Parada CRTM|3610}}
+|Metro Palas de Rey
+|{{Línea/EMT Madrid T|T61}}
+|{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|
+|-
+|{{Parada CRTM|3614}}
+|Metro Las Tablas
+|{{Línea/EMT Madrid T|T61}}
+|{{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3767}}
+|Monte del Gozo
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid T|T61}}
+|
+|
+|-
+|{{Parada CRTM|5151}}
+|Portomarín-Isabel Colbrand
+|
+|
+|
+|-
+|{{Parada CRTM|3882}}
+|Carretera de Alcobendas-Bercianos
+|{{Línea/EMT Madrid|175}} {{Línea/EMT Madrid T|T61}} {{Línea/Interurbanos Madrid|154}}
+|
+|
+|-
+|{{Parada CRTM|5166}}
+|Monasterio de Arlanza-Nª Sª de Valverde
+|
+|
+|
+|-
+|{{Parada CRTM|1026}}
+|Monasterio Escorial-Monasterio Sobrado
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|1028}}
+|Monasterio Escorial-Monasterio Liébana
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|1029}}
+|Metro Montecarmelo
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small>
+|
+|-
+|{{Parada CRTM|3626}}
+|Monasterio Escorial-Avenida Montecarmelo
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|3628}}
+|Monasterio Escorial-Montesclaros
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|3627}}
+|Monasterio Escorial-Monasterio Huelgas
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|
+|
+|-
+|{{Parada CRTM|51299}}
+|Monasterio Escorial-Santuario de Valverde
+|
+|
+|
+|-
+|{{Parada CRTM|51298}}
+|Monasterio Paular-Monasterio Silos
+|
+|
+|
+|-
+|{{Parada CRTM|51297}}
+|Monasterio Paular-Monasterio Huelgas
+|
+|
+|
+|-
+|{{Parada CRTM|3622}}
+|Paco de Lucía
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|178}}
+|{{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}}<small> [[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small>
+|
+|-
+|{{Parada CRTM|1758}}
+|Costa Brava-Marbella
+|
+|
+|
+|-
+|{{Parada CRTM|5164}}
+|Costa Brava-Moralzarzal
+|
+|
+|
+|-
+|{{Parada CRTM|4273}}
+|Arroyo del Monte-Ventisquero Condesa
+|{{Línea/EMT Madrid|49}}
+|
+|
+|-
+|{{Parada CRTM|4732}}
+|Juanita Cruz-María de Maeztu
+|{{Línea/EMT Madrid|49}}
+|
+|
+|-
+|{{Parada CRTM|4703}}
+|Estación de Pitis
+|
+|{{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Pitis|Pitis]]</small> 
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4824}}
+|María de Maeztu-Teresa Claramunt
+|{{Línea/EMT Madrid|82}}
+|{{FFCC|MM 7|M}} <small>[[Estación de Arroyofresno|Arroyofresno]]</small>
+|
+|-
+|{{Parada CRTM|4822}}
+|María de Maeztu-María Montessori
+|{{Línea/EMT Madrid|82}}
+|
+|
+|-
+|{{Parada CRTM|5170}}
+|ARROYO DEL FRESNO (C/ María de Maeztu-Irene Caba Alba)
+|
+|
+|
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Estación de Las Tablas.svg|Mapa de la [[estación de Las Tablas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''170'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|170]]

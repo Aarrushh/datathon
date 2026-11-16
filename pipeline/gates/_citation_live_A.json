@@ -1,0 +1,202 @@
+[
+ {
+  "file": "research/depots.csv",
+  "row": 2,
+  "value": "320",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/arranca-la-nueva-estacion-de-carga-electrica-de-emt-madrid-en-carabanchel-que-puede-abastecer-de-energia-a-118-autobuses-a-la-vez/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/depots.csv",
+  "row": 3,
+  "value": "20",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-avanza-en-su-estrategia-de-electrificacion-con-la-nueva-carga-inteligente-para-autobuses/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/depots.csv",
+  "row": 4,
+  "value": "20",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-adjudica-la-ejecucion-de-las-obras-del-nuevo-centro-de-operaciones-de-la-elipa/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/depots.csv",
+  "row": 5,
+  "value": "10",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-aprueba-sus-cuentas-anuales-que-arrojan-resultado-positivo-en-2025/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/depots.csv",
+  "row": 6,
+  "value": "20 in service (114 inverted pantographs contracted March 2026)",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-instalara-114-pantografos-para-electrificar-el-centro-de-operaciones-de-sanchinarro/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/depots.csv",
+  "row": 7,
+  "value": "620 (planned; 650 in the Sept 2024 plan note, 680 in an EMT file of Sept 2025)",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-adjudica-el-proyecto-para-construir-el-nuevo-centro-de-operaciones-de-las-tablas/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/fleet_published_totals.csv",
+  "row": 2,
+  "value": "2150",
+  "url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Somos/Principales-cifras-(1)?lang=es-ES",
+  "result": "confirmed",
+  "note": "live 200: '2.150 autobuses' found"
+ },
+ {
+  "file": "research/fleet_published_totals.csv",
+  "row": 3,
+  "value": "2239",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-aprueba-sus-cuentas-anuales-que-arrojan-resultado-positivo-en-2025/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/fleet_published_totals.csv",
+  "row": 4,
+  "value": "2210",
+  "url": "https://www.madrid.es/UnidadesDescentralizadas/Calidad/CARTAS%20SERVICIOS/SistemaCartasServicio/66%20CS_Transporte%20en%20Autob%C3%BAs%20Urbano/DEFINITIVA/Folleto_AutBusUrb_2026.pdf",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/fleet_published_totals.csv",
+  "row": 6,
+  "value": "2215",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-licita-el-suministro-de-120-nuevos-autobuses-electricos-para-2026-y-2027/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/announced_plans.csv",
+  "row": 2,
+  "value": "65",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-emt-madrid-para-2027-superara-los-930-millones-de-euros/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/announced_plans.csv",
+  "row": 4,
+  "value": "50",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-incorporara-a-la-flota-de-emt-madrid-120-nuevos-autobuses-electricos-de-los-que-30-seran-articulados-por-primera-vez/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/announced_plans.csv",
+  "row": 17,
+  "value": "70",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-emt-madrid-para-2026-rozara-los-900-millones-de-euros/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/announced_plans.csv",
+  "row": 21,
+  "value": "2030",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-pone-en-marcha-la-primera-hidrogenera-de-autobuses-de-europa-un-hito-en-la-descarbonizacion-del-transporte-publico/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/announced_plans.csv",
+  "row": 28,
+  "value": "2033",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/la-emt-incorpora-a-su-flota-100-limpia-los-ultimos-autobuses-propulsados-por-gas-natural-comprimido-que-tendra-la-ciudad/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/articulated_lines.csv",
+  "row": 5,
+  "value": "27",
+  "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_27_(EMT_Madrid)",
+  "result": "confirmed",
+  "note": "live 200: 'articulados' found"
+ },
+ {
+  "file": "research/articulated_lines.csv",
+  "row": 7,
+  "value": "70",
+  "url": "https://es.wikipedia.org/wiki/L%C3%ADnea_70_(EMT_Madrid)",
+  "result": "confirmed",
+  "note": "live 200: 'citaro c2g' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 4,
+  "value": "600",
+  "url": "https://www.hsl.fi/en/hsl/electric-buses",
+  "result": "confirmed",
+  "note": "live 200: '600' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 6,
+  "value": "2035",
+  "url": "https://www.hsl.fi/en/hsl/electric-buses",
+  "result": "confirmed",
+  "note": "live 200: '2035' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 10,
+  "value": "1532",
+  "url": "https://www.bvg.de/dam/jcr:b7825abf-7399-4ead-bdd1-5d315d94808a/BVG-in-Zahlen-2025.pdf",
+  "result": "confirmed",
+  "note": "live 200: '1.532' found; '277' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 17,
+  "value": "862",
+  "url": "https://2025.stib-activityreports.brussels/img/STIB_statistic_report_en.pdf",
+  "result": "confirmed",
+  "note": "live 200: '862' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 18,
+  "value": "93",
+  "url": "https://2025.stib-activityreports.brussels/entreprise",
+  "result": "confirmed",
+  "note": "live 200: '93 electric buses' found; '2035' found"
+ },
+ {
+  "file": "research/peers.csv",
+  "row": 24,
+  "value": "4700",
+  "url": "https://ratpgroup.com/api/media/20251216---dp---prochain-arret-2026.pdf",
+  "result": "confirmed",
+  "note": "live 200: '4 700' found; '1 100' found"
+ },
+ {
+  "file": "research/ze_lines_2025.csv",
+  "row": 2,
+  "value": "M1",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-alcanza-las-40-lineas-completamente-operadas-con-autobuses-cero-emisiones/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ },
+ {
+  "file": "research/ze_lines_2025.csv",
+  "row": 3,
+  "value": "76",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-alcanza-las-40-lineas-completamente-operadas-con-autobuses-cero-emisiones/",
+  "result": "unreachable",
+  "note": "live 403: HTTP 403"
+ }
+]

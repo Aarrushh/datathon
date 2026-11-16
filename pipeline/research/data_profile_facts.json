@@ -1,0 +1,3894 @@
+{
+ "gtfs": {
+  "transitemt.zip": {
+   "bytes": 17615317,
+   "members": {
+    "agency.txt": 170,
+    "calendar.txt": 267,
+    "calendar_dates.txt": 152,
+    "frequencies.txt": 2880116,
+    "routes.txt": 27526,
+    "shapes.txt": 10474725,
+    "stops.txt": 697187,
+    "stop_times.txt": 99618580,
+    "trips.txt": 4237567
+   },
+   "has_feed_info": false,
+   "rows": {
+    "calendar": 5,
+    "calendar_dates": 8,
+    "routes": 239,
+    "trips": 86635,
+    "frequencies": 86161,
+    "shapes": 194932,
+    "stops": 4933,
+    "stop_times": 2226146
+   },
+   "columns": {
+    "calendar": [
+     "service_id",
+     "monday",
+     "tuesday",
+     "wednesday",
+     "thursday",
+     "friday",
+     "saturday",
+     "sunday",
+     "start_date",
+     "end_date"
+    ],
+    "calendar_dates": [
+     "service_id",
+     "date",
+     "exception_type"
+    ],
+    "routes": [
+     "route_id",
+     "agency_id",
+     "route_short_name",
+     "route_long_name",
+     "route_desc",
+     "route_type",
+     "route_url",
+     "route_color",
+     "route_text_color"
+    ],
+    "trips": [
+     "route_id",
+     "service_id",
+     "trip_id",
+     "trip_headsign",
+     "direction_id",
+     "block_id",
+     "shape_id"
+    ],
+    "frequencies": [
+     "trip_id",
+     "start_time",
+     "end_time",
+     "headway_secs"
+    ],
+    "shapes": [
+     "shape_id",
+     "shape_pt_lat",
+     "shape_pt_lon",
+     "shape_pt_sequence",
+     "shape_dist_traveled"
+    ],
+    "stops": [
+     "stop_id",
+     "stop_code",
+     "stop_name",
+     "stop_desc",
+     "stop_lat",
+     "stop_lon",
+     "zone_id",
+     "stop_url",
+     "location_type",
+     "parent_station"
+    ],
+    "stop_times": [
+     "trip_id",
+     "arrival_time",
+     "departure_time",
+     "stop_id",
+     "stop_sequence",
+     "stop_headsign",
+     "pickup_type",
+     "drop_off_type",
+     "shape_dist_traveled"
+    ]
+   },
+   "calendar": [
+    {
+     "service_id": "LA",
+     "monday": "1",
+     "tuesday": "1",
+     "wednesday": "1",
+     "thursday": "1",
+     "friday": "1",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261114",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "SA",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "0",
+     "saturday": "1",
+     "sunday": "0",
+     "start_date": "20261114",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "FE",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "0",
+     "saturday": "0",
+     "sunday": "1",
+     "start_date": "20261114",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "LJ",
+     "monday": "1",
+     "tuesday": "1",
+     "wednesday": "1",
+     "thursday": "1",
+     "friday": "0",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261114",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "VV",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "1",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261114",
+     "end_date": "20271231"
+    }
+   ],
+   "calendar_dates": [
+    {
+     "service_id": "842",
+     "date": "20261121",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "842",
+     "date": "20261122",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261207",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261207",
+     "exception_type": "2"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261208",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261208",
+     "exception_type": "2"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261225",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261225",
+     "exception_type": "2"
+    }
+   ],
+   "validity_start": "20261114",
+   "validity_end": "20271231",
+   "route_type_counts": {
+    "3": 239
+   },
+   "n_routes": 239,
+   "n_route_short_names": 239,
+   "trips_by_service": {
+    "FE": {
+     "trips": 20708,
+     "routes": 220
+    },
+    "LA": {
+     "trips": 36069,
+     "routes": 194
+    },
+    "LJ": {
+     "trips": 2327,
+     "routes": 40
+    },
+    "SA": {
+     "trips": 24892,
+     "routes": 220
+    },
+    "VV": {
+     "trips": 2639,
+     "routes": 38
+    }
+   },
+   "block_id_filled_share": 1.0,
+   "n_blocks": 4676,
+   "shape_id_filled_share": 1.0,
+   "special_services": {},
+   "tue_wed_services": [
+    "LA",
+    "LJ"
+   ],
+   "tue_wed_trips": 38396,
+   "tue_wed_routes": 234,
+   "tue_wed_blocks": 2106,
+   "routes_without_tue_wed_trips": [
+    [
+     "372",
+     "172SF"
+    ],
+    [
+     "702",
+     "SE702"
+    ],
+    [
+     "704",
+     "SE704"
+    ],
+    [
+     "721",
+     "SE721"
+    ],
+    [
+     "842",
+     "SE6"
+    ]
+   ],
+   "n_shapes": 474,
+   "shape_len_m_min_median_max": [
+    1555.0,
+    9019.0,
+    24705.0
+   ],
+   "shapes_with_zero_or_nan_len": 0,
+   "tue_wed_trips_without_shape_len": 0,
+   "tue_wed_service_km_shape": 338946.27499999997,
+   "tue_wed_service_km_stop_times": 338944.68,
+   "stop_times_distinct_trips": 86635,
+   "trips_without_stop_times": 0,
+   "frequencies_distinct_trips": 86161,
+   "frequencies_rows_per_trip_max": 1,
+   "trips_listed_in_frequencies_share": 0.9945287701275466,
+   "frequencies_has_exact_times_col": false,
+   "route001_dir0_departures_implied_by_headways": 78.3538654328128,
+   "route001_dir0_trips_listed": 79,
+   "route001_dir0_first_departures_sample": [
+    "06:35:00",
+    "06:55:00",
+    "07:15:00",
+    "07:30:00",
+    "07:43:00",
+    "07:56:00",
+    "08:09:00",
+    "08:22:00",
+    "08:36:00",
+    "08:49:00",
+    "09:02:00",
+    "09:14:00"
+   ],
+   "route001_dir0_distinct_first_departures": 79,
+   "tue_wed_first_departure_h": 4.5,
+   "tue_wed_last_trip_start_h": 29.833333333333332,
+   "route_id_sample": [
+    {
+     "route_id": "001",
+     "route_short_name": "1"
+    },
+    {
+     "route_id": "002",
+     "route_short_name": "2"
+    },
+    {
+     "route_id": "003",
+     "route_short_name": "3"
+    },
+    {
+     "route_id": "004",
+     "route_short_name": "4"
+    },
+    {
+     "route_id": "005",
+     "route_short_name": "5"
+    }
+   ],
+   "route_short_names_nonnumeric_sample": [
+    "172SF",
+    "A",
+    "BR1",
+    "C03",
+    "C1",
+    "C2",
+    "E",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "F",
+    "G",
+    "H",
+    "H1",
+    "M1",
+    "M3",
+    "N1",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N2",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N3",
+    "N31",
+    "N32",
+    "N4",
+    "N5",
+    "N6",
+    "N7",
+    "N8",
+    "N9",
+    "NC1",
+    "NC2",
+    "S10",
+    "SC1",
+    "SC2",
+    "SE2",
+    "SE3",
+    "SE6",
+    "SE702",
+    "SE704",
+    "SE709",
+    "SE718"
+   ],
+   "tue_wed_route_ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "074",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "081",
+    "082",
+    "083",
+    "085",
+    "086",
+    "087",
+    "088",
+    "090",
+    "091",
+    "092",
+    "093",
+    "096",
+    "099",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "155",
+    "156",
+    "158",
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "175",
+    "176",
+    "177",
+    "178",
+    "179",
+    "180",
+    "200",
+    "203",
+    "210",
+    "215",
+    "247",
+    "310",
+    "361",
+    "362",
+    "363",
+    "401",
+    "402",
+    "403",
+    "404",
+    "405",
+    "451",
+    "452",
+    "453",
+    "454",
+    "455",
+    "456",
+    "481",
+    "501",
+    "502",
+    "503",
+    "504",
+    "505",
+    "506",
+    "507",
+    "508",
+    "509",
+    "510",
+    "511",
+    "512",
+    "513",
+    "514",
+    "515",
+    "516",
+    "517",
+    "518",
+    "519",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531",
+    "532",
+    "601",
+    "603",
+    "709",
+    "718",
+    "730",
+    "766",
+    "831",
+    "832",
+    "833",
+    "866",
+    "869",
+    "870",
+    "881",
+    "898"
+   ]
+  },
+  "gtfs_emt.zip": {
+   "bytes": 21044007,
+   "members": {
+    "routes.txt": 27414,
+    "stops.txt": 697328,
+    "trips.txt": 4237567,
+    "frequencies.txt": 2894774,
+    "calendar_dates.txt": 152,
+    "calendar.txt": 267,
+    "agency.txt": 195,
+    "stop_times.txt": 99626964,
+    "shapes.txt": 10472343
+   },
+   "has_feed_info": false,
+   "rows": {
+    "calendar": 5,
+    "calendar_dates": 8,
+    "routes": 238,
+    "trips": 86635,
+    "frequencies": 86599,
+    "shapes": 194888,
+    "stops": 4934,
+    "stop_times": 2226330
+   },
+   "columns": {
+    "calendar": [
+     "service_id",
+     "monday",
+     "tuesday",
+     "wednesday",
+     "thursday",
+     "friday",
+     "saturday",
+     "sunday",
+     "start_date",
+     "end_date"
+    ],
+    "calendar_dates": [
+     "service_id",
+     "date",
+     "exception_type"
+    ],
+    "routes": [
+     "route_id",
+     "agency_id",
+     "route_short_name",
+     "route_long_name",
+     "route_desc",
+     "route_type",
+     "route_url",
+     "route_color",
+     "route_text_color"
+    ],
+    "trips": [
+     "route_id",
+     "service_id",
+     "trip_id",
+     "trip_headsign",
+     "direction_id",
+     "block_id",
+     "shape_id"
+    ],
+    "frequencies": [
+     "trip_id",
+     "start_time",
+     "end_time",
+     "headway_secs"
+    ],
+    "shapes": [
+     "shape_id",
+     "shape_pt_lat",
+     "shape_pt_lon",
+     "shape_pt_sequence",
+     "shape_dist_traveled"
+    ],
+    "stops": [
+     "stop_id",
+     "stop_code",
+     "stop_name",
+     "stop_desc",
+     "stop_lat",
+     "stop_lon",
+     "zone_id",
+     "stop_url",
+     "location_type",
+     "parent_station"
+    ],
+    "stop_times": [
+     "trip_id",
+     "arrival_time",
+     "departure_time",
+     "stop_id",
+     "stop_sequence",
+     "stop_headsign",
+     "pickup_type",
+     "drop_off_type",
+     "shape_dist_traveled"
+    ]
+   },
+   "calendar": [
+    {
+     "service_id": "LA",
+     "monday": "1",
+     "tuesday": "1",
+     "wednesday": "1",
+     "thursday": "1",
+     "friday": "1",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261112",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "SA",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "0",
+     "saturday": "1",
+     "sunday": "0",
+     "start_date": "20261112",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "FE",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "0",
+     "saturday": "0",
+     "sunday": "1",
+     "start_date": "20261112",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "LJ",
+     "monday": "1",
+     "tuesday": "1",
+     "wednesday": "1",
+     "thursday": "1",
+     "friday": "0",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261112",
+     "end_date": "20271231"
+    },
+    {
+     "service_id": "VV",
+     "monday": "0",
+     "tuesday": "0",
+     "wednesday": "0",
+     "thursday": "0",
+     "friday": "1",
+     "saturday": "0",
+     "sunday": "0",
+     "start_date": "20261112",
+     "end_date": "20271231"
+    }
+   ],
+   "calendar_dates": [
+    {
+     "service_id": "842",
+     "date": "20261121",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "842",
+     "date": "20261122",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261207",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261207",
+     "exception_type": "2"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261208",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261208",
+     "exception_type": "2"
+    },
+    {
+     "service_id": "FE",
+     "date": "20261225",
+     "exception_type": "1"
+    },
+    {
+     "service_id": "LA",
+     "date": "20261225",
+     "exception_type": "2"
+    }
+   ],
+   "validity_start": "20261112",
+   "validity_end": "20271231",
+   "route_type_counts": {
+    "3": 238
+   },
+   "n_routes": 238,
+   "n_route_short_names": 238,
+   "trips_by_service": {
+    "FE": {
+     "trips": 20708,
+     "routes": 220
+    },
+    "LA": {
+     "trips": 36069,
+     "routes": 194
+    },
+    "LJ": {
+     "trips": 2327,
+     "routes": 40
+    },
+    "SA": {
+     "trips": 24892,
+     "routes": 220
+    },
+    "VV": {
+     "trips": 2639,
+     "routes": 38
+    }
+   },
+   "block_id_filled_share": 1.0,
+   "n_blocks": 4676,
+   "shape_id_filled_share": 1.0,
+   "special_services": {},
+   "tue_wed_services": [
+    "LA",
+    "LJ"
+   ],
+   "tue_wed_trips": 38396,
+   "tue_wed_routes": 234,
+   "tue_wed_blocks": 2106,
+   "routes_without_tue_wed_trips": [
+    [
+     "372",
+     "172SF"
+    ],
+    [
+     "702",
+     "SE702"
+    ],
+    [
+     "704",
+     "SE704"
+    ],
+    [
+     "721",
+     "SE721"
+    ]
+   ],
+   "n_shapes": 474,
+   "shape_len_m_min_median_max": [
+    1555.0,
+    9019.0,
+    24705.0
+   ],
+   "shapes_with_zero_or_nan_len": 0,
+   "tue_wed_trips_without_shape_len": 0,
+   "tue_wed_service_km_shape": 338944.68,
+   "tue_wed_service_km_stop_times": 338944.68,
+   "stop_times_distinct_trips": 86635,
+   "trips_without_stop_times": 0,
+   "frequencies_distinct_trips": 86599,
+   "frequencies_rows_per_trip_max": 1,
+   "trips_listed_in_frequencies_share": 0.9995844635539909,
+   "frequencies_has_exact_times_col": false,
+   "route001_dir0_departures_implied_by_headways": 78.3538654328128,
+   "route001_dir0_trips_listed": 79,
+   "route001_dir0_first_departures_sample": [
+    "06:35:00",
+    "06:55:00",
+    "07:15:00",
+    "07:30:00",
+    "07:43:00",
+    "07:56:00",
+    "08:09:00",
+    "08:22:00",
+    "08:36:00",
+    "08:49:00",
+    "09:02:00",
+    "09:14:00"
+   ],
+   "route001_dir0_distinct_first_departures": 79,
+   "tue_wed_first_departure_h": 4.5,
+   "tue_wed_last_trip_start_h": 29.833333333333332,
+   "route_id_sample": [
+    {
+     "route_id": "001",
+     "route_short_name": "1"
+    },
+    {
+     "route_id": "002",
+     "route_short_name": "2"
+    },
+    {
+     "route_id": "003",
+     "route_short_name": "3"
+    },
+    {
+     "route_id": "004",
+     "route_short_name": "4"
+    },
+    {
+     "route_id": "005",
+     "route_short_name": "5"
+    }
+   ],
+   "route_short_names_nonnumeric_sample": [
+    "172SF",
+    "A",
+    "BR1",
+    "C03",
+    "C1",
+    "C2",
+    "E",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "F",
+    "G",
+    "H",
+    "H1",
+    "M1",
+    "M3",
+    "N1",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N2",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25",
+    "N26",
+    "N27",
+    "N28",
+    "N3",
+    "N31",
+    "N32",
+    "N4",
+    "N5",
+    "N6",
+    "N7",
+    "N8",
+    "N9",
+    "NC1",
+    "NC2",
+    "S10",
+    "SC1",
+    "SC2",
+    "SE2",
+    "SE3",
+    "SE702",
+    "SE704",
+    "SE709",
+    "SE718",
+    "SE721"
+   ],
+   "tue_wed_route_ids": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018",
+    "019",
+    "020",
+    "021",
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "036",
+    "037",
+    "038",
+    "039",
+    "040",
+    "041",
+    "042",
+    "043",
+    "044",
+    "045",
+    "046",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "053",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "074",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "081",
+    "082",
+    "083",
+    "085",
+    "086",
+    "087",
+    "088",
+    "090",
+    "091",
+    "092",
+    "093",
+    "096",
+    "099",
+    "100",
+    "101",
+    "102",
+    "103",
+    "104",
+    "105",
+    "106",
+    "107",
+    "108",
+    "109",
+    "110",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "120",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "144",
+    "145",
+    "146",
+    "147",
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "155",
+    "156",
+    "158",
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166",
+    "167",
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "175",
+    "176",
+    "177",
+    "178",
+    "179",
+    "180",
+    "200",
+    "203",
+    "210",
+    "215",
+    "247",
+    "310",
+    "361",
+    "362",
+    "363",
+    "401",
+    "402",
+    "403",
+    "404",
+    "405",
+    "451",
+    "452",
+    "453",
+    "454",
+    "455",
+    "456",
+    "481",
+    "501",
+    "502",
+    "503",
+    "504",
+    "505",
+    "506",
+    "507",
+    "508",
+    "509",
+    "510",
+    "511",
+    "512",
+    "513",
+    "514",
+    "515",
+    "516",
+    "517",
+    "518",
+    "519",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531",
+    "532",
+    "601",
+    "603",
+    "709",
+    "718",
+    "730",
+    "766",
+    "831",
+    "832",
+    "833",
+    "866",
+    "869",
+    "870",
+    "881",
+    "898"
+   ]
+  }
+ },
+ "supply": {
+  "2026busoferta.csv": {
+   "raw_columns": "Linea;FechaSer;TipoDiaMo;CodFranja;NumCCReal",
+   "rows": 939717,
+   "date_min": "2026-01-01",
+   "date_max": "2026-08-31",
+   "n_dates": 243,
+   "n_lines": 246,
+   "day_types": {
+    "LA": 167,
+    "FE": 43,
+    "SA": 33
+   },
+   "band_min": 0.0,
+   "band_max": 31.0,
+   "n_null": 0,
+   "n_min": 1.0,
+   "n_max": 30.0,
+   "dup_line_date_band": 0,
+   "fecha_format_sample": "2026-01-01",
+   "first_bytes_blank_line": true
+  },
+  "202509ccr.csv": {
+   "raw_columns": "Linea;FECHASER;TIPODIAMO;CodFranja;NumCCReal",
+   "rows": 118661,
+   "date_min": "2025-09-01",
+   "date_max": "2025-09-30",
+   "n_dates": 30,
+   "n_lines": 241,
+   "day_types": {
+    "LA": 22,
+    "SA": 4,
+    "FE": 4
+   },
+   "band_min": 0.0,
+   "band_max": 31.0,
+   "n_null": 0,
+   "n_min": 1.0,
+   "n_max": 60.0,
+   "dup_line_date_band": 0,
+   "fecha_format_sample": "2025-09-01 00:00:00",
+   "first_bytes_blank_line": false,
+   "sum_line_peaks_median_all_days": 1710.0
+  },
+  "202511ccr.csv": {
+   "raw_columns": "Linea;FECHASER;TIPODIAMO;CodFranja;NumCCReal",
+   "rows": 117046,
+   "date_min": "2025-11-01",
+   "date_max": "2025-11-30",
+   "n_dates": 30,
+   "n_lines": 239,
+   "day_types": {
+    "LA": 19,
+    "FE": 7,
+    "SA": 4
+   },
+   "band_min": 0.0,
+   "band_max": 31.0,
+   "n_null": 0,
+   "n_min": 1.0,
+   "n_max": 53.0,
+   "dup_line_date_band": 0,
+   "fecha_format_sample": "2025-11-01 00:00:00",
+   "first_bytes_blank_line": false,
+   "sum_line_peaks_median_all_days": 2018.0
+  },
+  "202512ccr.csv": {
+   "raw_columns": "Linea;FECHASER;TIPODIAMO;CodFranja;NumCCReal",
+   "rows": 119326,
+   "date_min": "2025-12-01",
+   "date_max": "2025-12-31",
+   "n_dates": 31,
+   "n_lines": 239,
+   "day_types": {
+    "LA": 21,
+    "FE": 7,
+    "SA": 3
+   },
+   "band_min": 0.0,
+   "band_max": 31.0,
+   "n_null": 0,
+   "n_min": 1.0,
+   "n_max": 53.0,
+   "dup_line_date_band": 0,
+   "fecha_format_sample": "2025-12-01 00:00:00",
+   "first_bytes_blank_line": false,
+   "sum_line_peaks_median_all_days": 1865.0
+  },
+  "2026busoferta.zip": {
+   "members": {
+    "2026BusOferta.csv": 24252561
+   },
+   "raw_columns": "Linea;FechaSer;TipoDiaMo;CodFranja;NumCCReal",
+   "rows": 1057303,
+   "date_min": "2026-01-01",
+   "date_max": "2026-09-30",
+   "n_dates": 273,
+   "n_lines": 254,
+   "day_types": {
+    "LA": 189,
+    "FE": 47,
+    "SA": 37
+   },
+   "band_min": 0.0,
+   "band_max": 31.0,
+   "n_null": 0,
+   "n_min": 1.0,
+   "n_max": 30.0,
+   "dup_line_date_band": 0,
+   "fecha_format_sample": "2026-01-01"
+  },
+  "csv_vs_zip": {
+   "csv_rows": 939717,
+   "zip_rows": 1057303,
+   "csv_rows_missing_in_zip": 0,
+   "csv_rows_value_differs": 0
+  },
+  "daily_summary_file": "pipeline/research/supply_daily_summary_2026.csv",
+  "daily_summary_rows": 273,
+  "tue_wed_LA_days_2026": 77,
+  "sep_2026_tue_wed": [
+   {
+    "date": "2026-09-01",
+    "lines": 232,
+    "sum_line_peaks": 1284,
+    "bus_hours": 18833,
+    "network_peak_buses": 1124,
+    "TipoDiaMo": "LA",
+    "dow": 1
+   },
+   {
+    "date": "2026-09-02",
+    "lines": 232,
+    "sum_line_peaks": 1603,
+    "bus_hours": 22969,
+    "network_peak_buses": 1443,
+    "TipoDiaMo": "LA",
+    "dow": 2
+   },
+   {
+    "date": "2026-09-08",
+    "lines": 232,
+    "sum_line_peaks": 1734,
+    "bus_hours": 24394,
+    "network_peak_buses": 1568,
+    "TipoDiaMo": "LA",
+    "dow": 1
+   },
+   {
+    "date": "2026-09-09",
+    "lines": 232,
+    "sum_line_peaks": 1710,
+    "bus_hours": 24058,
+    "network_peak_buses": 1540,
+    "TipoDiaMo": "LA",
+    "dow": 2
+   },
+   {
+    "date": "2026-09-15",
+    "lines": 232,
+    "sum_line_peaks": 1933,
+    "bus_hours": 27083,
+    "network_peak_buses": 1762,
+    "TipoDiaMo": "LA",
+    "dow": 1
+   },
+   {
+    "date": "2026-09-16",
+    "lines": 233,
+    "sum_line_peaks": 1917,
+    "bus_hours": 26858,
+    "network_peak_buses": 1743,
+    "TipoDiaMo": "LA",
+    "dow": 2
+   },
+   {
+    "date": "2026-09-22",
+    "lines": 232,
+    "sum_line_peaks": 2003,
+    "bus_hours": 28066,
+    "network_peak_buses": 1838,
+    "TipoDiaMo": "LA",
+    "dow": 1
+   },
+   {
+    "date": "2026-09-23",
+    "lines": 232,
+    "sum_line_peaks": 1992,
+    "bus_hours": 27844,
+    "network_peak_buses": 1829,
+    "TipoDiaMo": "LA",
+    "dow": 2
+   },
+   {
+    "date": "2026-09-29",
+    "lines": 233,
+    "sum_line_peaks": 2023,
+    "bus_hours": 28130,
+    "network_peak_buses": 1855,
+    "TipoDiaMo": "LA",
+    "dow": 1
+   },
+   {
+    "date": "2026-09-30",
+    "lines": 232,
+    "sum_line_peaks": 1998,
+    "bus_hours": 27902,
+    "network_peak_buses": 1837,
+    "TipoDiaMo": "LA",
+    "dow": 2
+   }
+  ],
+  "lines_last_day": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006",
+   "007",
+   "008",
+   "009",
+   "010",
+   "011",
+   "012",
+   "014",
+   "015",
+   "016",
+   "017",
+   "018",
+   "019",
+   "020",
+   "021",
+   "022",
+   "023",
+   "024",
+   "025",
+   "026",
+   "027",
+   "028",
+   "029",
+   "030",
+   "031",
+   "032",
+   "033",
+   "034",
+   "035",
+   "036",
+   "037",
+   "038",
+   "039",
+   "040",
+   "041",
+   "042",
+   "043",
+   "044",
+   "045",
+   "046",
+   "047",
+   "048",
+   "049",
+   "050",
+   "051",
+   "052",
+   "053",
+   "054",
+   "055",
+   "056",
+   "057",
+   "058",
+   "059",
+   "060",
+   "061",
+   "062",
+   "063",
+   "064",
+   "065",
+   "066",
+   "067",
+   "068",
+   "069",
+   "070",
+   "071",
+   "072",
+   "073",
+   "074",
+   "075",
+   "076",
+   "077",
+   "078",
+   "079",
+   "081",
+   "082",
+   "083",
+   "085",
+   "086",
+   "087",
+   "088",
+   "090",
+   "091",
+   "092",
+   "093",
+   "096",
+   "099",
+   "100",
+   "101",
+   "102",
+   "103",
+   "104",
+   "105",
+   "106",
+   "107",
+   "108",
+   "109",
+   "110",
+   "111",
+   "112",
+   "113",
+   "114",
+   "115",
+   "116",
+   "118",
+   "119",
+   "120",
+   "121",
+   "122",
+   "123",
+   "124",
+   "125",
+   "126",
+   "127",
+   "128",
+   "129",
+   "130",
+   "131",
+   "132",
+   "133",
+   "134",
+   "135",
+   "136",
+   "137",
+   "138",
+   "139",
+   "140",
+   "141",
+   "142",
+   "143",
+   "144",
+   "145",
+   "146",
+   "147",
+   "148",
+   "149",
+   "150",
+   "151",
+   "152",
+   "153",
+   "155",
+   "156",
+   "158",
+   "159",
+   "160",
+   "161",
+   "162",
+   "163",
+   "164",
+   "165",
+   "166",
+   "167",
+   "170",
+   "171",
+   "172",
+   "173",
+   "174",
+   "175",
+   "176",
+   "177",
+   "178",
+   "179",
+   "180",
+   "200",
+   "203",
+   "210",
+   "215",
+   "247",
+   "310",
+   "361",
+   "362",
+   "363",
+   "401",
+   "402",
+   "403",
+   "404",
+   "405",
+   "451",
+   "452",
+   "453",
+   "454",
+   "455",
+   "456",
+   "481",
+   "501",
+   "502",
+   "503",
+   "504",
+   "505",
+   "506",
+   "507",
+   "508",
+   "509",
+   "510",
+   "511",
+   "512",
+   "513",
+   "514",
+   "515",
+   "516",
+   "517",
+   "518",
+   "519",
+   "520",
+   "521",
+   "522",
+   "523",
+   "524",
+   "525",
+   "526",
+   "527",
+   "528",
+   "529",
+   "530",
+   "531",
+   "532",
+   "601",
+   "603",
+   "709",
+   "718",
+   "831",
+   "832",
+   "833",
+   "866",
+   "869",
+   "870",
+   "881",
+   "898"
+  ]
+ },
+ "calendar": {
+  "columns": [
+   "Fecha",
+   "TipoDiaEs",
+   "TemporadaTG",
+   "DiaSemana",
+   "Semana",
+   "Mes",
+   "Trimestre",
+   "Clima",
+   "TemperaturaMax",
+   "TemperaturaMin"
+  ],
+  "rows": 1461,
+  "date_min": "2024-01-01",
+  "date_max": "2027-12-31",
+  "dup_dates": 0,
+  "TipoDiaEs_counts": {
+   "LA": 936,
+   "FE": 232,
+   "SA": 188,
+   "<NA>": 62,
+   "SS": 28,
+   "EV": 6,
+   "HU": 5,
+   "PU": 4
+  },
+  "TemporadaTG_counts": {
+   "IV": 1189,
+   "VN": 127,
+   "BJ": 83,
+   "IM": 62
+  },
+  "DiaSemana_counts": {
+   "V": 209,
+   "J": 209,
+   "X": 209,
+   "M": 209,
+   "L": 209,
+   "D": 208,
+   "S": 208
+  },
+  "Clima_counts": {
+   "SPR": 668,
+   "   ": 571,
+   "LLU": 166,
+   "BBB": 55,
+   "Pr ": 1
+  },
+  "TipoDiaEs_by_year": {
+   "2024": {
+    "LA": 230,
+    "FE": 58,
+    "SA": 47,
+    "<NA>": 16,
+    "SS": 7,
+    "HU": 3,
+    "PU": 3,
+    "EV": 2
+   },
+   "2025": {
+    "LA": 233,
+    "FE": 58,
+    "SA": 47,
+    "<NA>": 16,
+    "SS": 7,
+    "EV": 2,
+    "HU": 1,
+    "PU": 1
+   },
+   "2026": {
+    "LA": 235,
+    "FE": 58,
+    "SA": 47,
+    "<NA>": 15,
+    "SS": 7,
+    "EV": 2,
+    "HU": 1
+   },
+   "2027": {
+    "LA": 238,
+    "FE": 58,
+    "SA": 47,
+    "<NA>": 15,
+    "SS": 7
+   }
+  },
+  "season_runs_2026": [
+   [
+    "IV",
+    "2026-01-01",
+    "2026-06-19"
+   ],
+   [
+    "IM",
+    "2026-06-20",
+    "2026-06-30"
+   ],
+   [
+    "IV",
+    "2026-07-01",
+    "2026-07-05"
+   ],
+   [
+    "IM",
+    "2026-07-06",
+    "2026-07-10"
+   ],
+   [
+    "BJ",
+    "2026-07-11",
+    "2026-07-31"
+   ],
+   [
+    "VN",
+    "2026-08-01",
+    "2026-09-01"
+   ],
+   [
+    "BJ",
+    "2026-09-02",
+    "2026-09-06"
+   ],
+   [
+    "IM",
+    "2026-09-07",
+    "2026-09-13"
+   ],
+   [
+    "IV",
+    "2026-09-14",
+    "2026-12-31"
+   ]
+  ],
+  "key_dates": [
+   {
+    "Fecha": "2026-09-29",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "40",
+    "Mes": "9",
+    "Trimestre": "3",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-09-30",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "40",
+    "Mes": "9",
+    "Trimestre": "3",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-10-12",
+    "TipoDiaEs": "FE",
+    "TemporadaTG": "IV",
+    "DiaSemana": "L",
+    "Semana": "42",
+    "Mes": "10",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-10-27",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "44",
+    "Mes": "10",
+    "Trimestre": "4",
+    "Clima": "BBB",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-10-28",
+    "TipoDiaEs": "EV",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "44",
+    "Mes": "10",
+    "Trimestre": "4",
+    "Clima": "BBB",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-02",
+    "TipoDiaEs": "FE",
+    "TemporadaTG": "IV",
+    "DiaSemana": "L",
+    "Semana": "45",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-09",
+    "TipoDiaEs": "FE",
+    "TemporadaTG": "IV",
+    "DiaSemana": "L",
+    "Semana": "46",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-17",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "47",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-18",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "47",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-24",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "48",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-11-25",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "48",
+    "Mes": "11",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-12-01",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "49",
+    "Mes": "12",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-12-02",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "49",
+    "Mes": "12",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-12-07",
+    "TipoDiaEs": "FE",
+    "TemporadaTG": "IV",
+    "DiaSemana": "L",
+    "Semana": "50",
+    "Mes": "12",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-12-08",
+    "TipoDiaEs": "FE",
+    "TemporadaTG": "IV",
+    "DiaSemana": "M",
+    "Semana": "50",
+    "Mes": "12",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   },
+   {
+    "Fecha": "2026-12-09",
+    "TipoDiaEs": "LA",
+    "TemporadaTG": "IV",
+    "DiaSemana": "X",
+    "Semana": "50",
+    "Mes": "12",
+    "Trimestre": "4",
+    "Clima": "   ",
+    "TemperaturaMax": "0.0",
+    "TemperaturaMin": "0.0",
+    "y": "2026"
+   }
+  ],
+  "clima_nonblank_2026": [
+   {
+    "Fecha": "2026-01-01",
+    "TipoDiaEs": NaN,
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-02",
+    "TipoDiaEs": NaN,
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-03",
+    "TipoDiaEs": NaN,
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-04",
+    "TipoDiaEs": NaN,
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-05",
+    "TipoDiaEs": NaN,
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-06",
+    "TipoDiaEs": NaN,
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-07",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-08",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-09",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-10",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-11",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-12",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-13",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-14",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-15",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-16",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-17",
+    "TipoDiaEs": "SA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-18",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-19",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-20",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-21",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-22",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-23",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-24",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-25",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-01-26",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-27",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-28",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-29",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-30",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-01-31",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-01",
+    "TipoDiaEs": "FE",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-02",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-03",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-04",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-05",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-06",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-07",
+    "TipoDiaEs": "SA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-08",
+    "TipoDiaEs": "FE",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-09",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-10",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-11",
+    "TipoDiaEs": "EV",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-12",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-13",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-14",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-15",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-16",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-17",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-18",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-02-19",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-20",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-21",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-22",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-23",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-24",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-25",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-26",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-27",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-02-28",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-01",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-02",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-03",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-04",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-05",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-06",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-07",
+    "TipoDiaEs": "SA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-08",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-09",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-10",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-11",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-12",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-13",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-14",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-15",
+    "TipoDiaEs": "FE",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-16",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-17",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-18",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-19",
+    "TipoDiaEs": "LA",
+    "Clima": "SPR"
+   },
+   {
+    "Fecha": "2026-03-20",
+    "TipoDiaEs": "LA",
+    "Clima": "LLU"
+   },
+   {
+    "Fecha": "2026-03-21",
+    "TipoDiaEs": "SA",
+    "Clima": "SPR"
+   }
+  ],
+  "last_date_with_temperature": "2026-09-14"
+ },
+ "lines": {
+  "columns": [
+   "line",
+   "grpLin",
+   "dateIni",
+   "dateEnd",
+   "depo",
+   "label",
+   "nameTo",
+   "nameFrom",
+   "externalTo",
+   "externalFrom"
+  ],
+  "rows": 430,
+  "n_lines": 323,
+  "n_labels": 314,
+  "dateIni_min": "2008-05-01 00:00:00",
+  "dateEnd_max": "2999-12-31 23:59:59",
+  "grpLin_counts": {
+   "110": 179,
+   "171": 75,
+   "320": 31,
+   "160": 15,
+   "120": 7,
+   "210": 6,
+   "155": 3,
+   "180": 3,
+   "410": 1,
+   "420": 1,
+   "970": 1,
+   "620": 1
+  },
+  "depo_counts_all_rows": {
+   "62835": 118,
+   "62875": 92,
+   "62825": 91,
+   "62865": 76,
+   "62845": 53
+  },
+  "rows_valid_on_2026-11-18": 4,
+  "lines_valid_on_2026-11-18": 4,
+  "depo_counts_valid_on_2026-11-18": {
+   "62865": 1,
+   "62825": 1,
+   "62835": 1,
+   "62875": 1
+  },
+  "lines_with_more_than_one_valid_row": 0,
+  "lines_valid_on_2026-09-30": 5,
+  "valid_1118_not_0930": [],
+  "valid_0930_not_1118": [
+   "006"
+  ],
+  "label_differs_from_line_sample": [
+   {
+    "line": "702",
+    "label": "SE702"
+   },
+   {
+    "line": "709",
+    "label": "SE709"
+   }
+  ],
+  "latest_rows_sample": [
+   {
+    "line": "841",
+    "grpLin": "171",
+    "dateIni": "2026-09-26 00:00:00",
+    "dateEnd": "2026-09-27 23:59:59",
+    "depo": "62825",
+    "label": "SE6",
+    "nameTo": "CUATRO CAMINOS",
+    "nameFrom": "LAGUNA",
+    "externalTo": "CUATRO CAMINOS  ",
+    "externalFrom": "LAGUNA          "
+   },
+   {
+    "line": "809",
+    "grpLin": "180",
+    "dateIni": "2026-09-29 00:00:00",
+    "dateEnd": "2026-09-29 23:59:59",
+    "depo": "62875",
+    "label": "SE809",
+    "nameTo": "PUERTA DE ARGANDA",
+    "nameFrom": "ARTILLEROS",
+    "externalTo": "PUERTA ARGANDA  ",
+    "externalFrom": "ARTILLEROS      "
+   },
+   {
+    "line": "709",
+    "grpLin": "160",
+    "dateIni": "2026-09-30 00:00:00",
+    "dateEnd": "2999-12-31 23:59:59",
+    "depo": "62875",
+    "label": "SE709",
+    "nameTo": "FERIA DE MADRID",
+    "nameFrom": "VALDEBEBAS",
+    "externalTo": "FERIA DE MADRID ",
+    "externalFrom": "VALDEBEBAS      "
+   },
+   {
+    "line": "842",
+    "grpLin": "171",
+    "dateIni": "2026-11-07 00:00:00",
+    "dateEnd": "2026-11-09 23:59:59",
+    "depo": "62825",
+    "label": "SE6",
+    "nameTo": "LEGAZPI",
+    "nameFrom": "CIUDAD UNIVERSITARIA",
+    "externalTo": "LEGAZPI         ",
+    "externalFrom": "C. UNIVERSITARIA"
+   },
+   {
+    "line": "719",
+    "grpLin": "160",
+    "dateIni": "2050-01-01 00:00:00",
+    "dateEnd": "2999-12-31 23:59:59",
+    "depo": "62865",
+    "label": "SE",
+    "nameTo": "SIERRA DE GUADALUPE",
+    "nameFrom": "CAÑADA REAL",
+    "externalTo": "SIERRA GUADALUPE",
+    "externalFrom": "CAÑADA REAL     "
+   }
+  ],
+  "depot_table_file": "pipeline/research/lines_depot_codes.csv",
+  "depot_table_rows": 323,
+  "lines_with_more_than_one_depo_code": [
+   {
+    "line": "046",
+    "label": "46",
+    "depo_all": "62835|62845",
+    "depo_latest": "62835"
+   },
+   {
+    "line": "052",
+    "label": "52",
+    "depo_all": "62825|62875",
+    "depo_latest": "62875"
+   },
+   {
+    "line": "077",
+    "label": "77",
+    "depo_all": "62845|62875",
+    "depo_latest": "62875"
+   },
+   {
+    "line": "099",
+    "label": "U",
+    "depo_all": "62835|62845",
+    "depo_latest": "62835"
+   },
+   {
+    "line": "200",
+    "label": "200",
+    "depo_all": "62825|62875",
+    "depo_latest": "62875"
+   },
+   {
+    "line": "457",
+    "label": "T62",
+    "depo_all": "62825|62875",
+    "depo_latest": "62875"
+   },
+   {
+    "line": "506",
+    "label": "N6",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "507",
+    "label": "N7",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "508",
+    "label": "N8",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "509",
+    "label": "N9",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "525",
+    "label": "N25",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "718",
+    "label": "SE718",
+    "depo_all": "62845|62865",
+    "depo_latest": "62865"
+   },
+   {
+    "line": "766",
+    "label": "SE766",
+    "depo_all": "62825|62835|62865",
+    "depo_latest": "62835"
+   },
+   {
+    "line": "806",
+    "label": "SE806",
+    "depo_all": "62825|62835",
+    "depo_latest": "62835"
+   }
+  ],
+  "gtfs_tue_wed_routes": 234,
+  "gtfs_tue_wed_routes_with_depo_code": 234,
+  "gtfs_tue_wed_routes_missing_in_linesemt": [],
+  "depo_latest_counts_gtfs_tue_wed_lines": {
+   "62875": 57,
+   "62835": 55,
+   "62865": 49,
+   "62825": 44,
+   "62845": 29
+  },
+  "latest_dateIni_year_counts_gtfs_tue_wed_lines": {
+   "2012": 1,
+   "2013": 2,
+   "2014": 11,
+   "2015": 8,
+   "2016": 6,
+   "2017": 34,
+   "2018": 99,
+   "2019": 10,
+   "2020": 4,
+   "2021": 14,
+   "2022": 12,
+   "2023": 13,
+   "2024": 8,
+   "2025": 6,
+   "2026": 6
+  },
+  "depo_examples": {
+   "62825": [
+    "1 PROSPERIDAD - PLAZA DE CRISTO REY",
+    "3 PLAZA DE SAN AMARO - PUERTA DE TOLEDO",
+    "5 ESTACION DE CHAMARTIN - PUERTA DEL SOL/SEVILLA",
+    "16 AVENIDA DE PIO XII - MONCLOA",
+    "26 DIEGO DE LEON - PLAZA DE TIRSO DE MOLINA",
+    "27 PLAZA DE CASTILLA - GLORIETA DE EMBAJADORES",
+    "40 ALFONSO XIII - TRIBUNAL",
+    "42 BARRIO DE PEÑAGRANDE - PLAZA DE CASTILLA",
+    "44 MARQUES DE VIANA - PLAZA DEL CALLAO",
+    "49 PITIS - PLAZA DE CASTILLA",
+    "51 PLAZA DEL PERU - PUERTA DEL SOL/SEVILLA",
+    "64 PITIS - GLORIETA DE CUATRO CAMINOS"
+   ],
+   "62835": [
+    "6 ORCASITAS - PLAZA DE TIRSO DE MOLINA",
+    "17 COLONIA PARQUE DE EUROPA - PLAZA MAYOR",
+    "18 VILLAVERDE CRUCE - PLAZA MAYOR",
+    "22 VILLAVERDE ALTO - PLAZA DE LEGAZPI",
+    "23 VILLAVERDE CRUCE - PLAZA MAYOR",
+    "25 CASA DE CAMPO - PLAZA DE ESPAÑA",
+    "31 ALUCHE - PLAZA MAYOR",
+    "33 CASA DE CAMPO - PRINCIPE PIO",
+    "34 LAS AGUILAS - PLAZA DE CIBELES",
+    "35 CARABANCHEL ALTO - PLAZA MAYOR",
+    "36 CAMPAMENTO - ATOCHA",
+    "39 COLONIA SAN IGNACIO DE LOYOLA - PLAZA DE ESPAÑA"
+   ],
+   "62845": [
+    "2 AVENIDA REINA VICTORIA - PLAZA DE MANUEL BECERRA",
+    "4 PUERTA DE ARGANDA - PLAZA DE CIUDAD LINEAL",
+    "11 BARRIO BLANCO - MARQUES DE VIANA",
+    "12 PASEO MARQUES DE ZAFRA - PLAZA DE CRISTO REY",
+    "15 LA ELIPA - PUERTA DEL SOL/SEVILLA",
+    "20 PAVONES - PUERTA DEL SOL/SEVILLA",
+    "21 BARRIO EL SALVADOR - PASEO DEL PINTOR ROSALES",
+    "28 BARRIO DE CANILLEJAS - PUERTA DE ALCALA",
+    "30 PAVONES - AVENIDA DE FELIPE II",
+    "32 PAVONES - PLAZA DE TIRSO DE MOLINA",
+    "38 LAS ROSAS - PLAZA DE MANUEL BECERRA",
+    "43 ESTRECHO - AVENIDA DE FELIPE II"
+   ],
+   "62865": [
+    "8 VALDEBERNARDO - PLAZA DE LEGAZPI",
+    "10 PALOMERAS - PLAZA DE CIBELES",
+    "14 AVENIDA DE PIO XII - PLAZA DE CONDE DE CASAL",
+    "19 PLAZA DE LEGAZPI - PLAZA DE CATALUÑA",
+    "24 ESTACION EL POZO - ESTACION DE ATOCHA",
+    "37 PUENTE DE VALLECAS - GLORIETA DE CUATRO CAMINOS",
+    "45 AVENIDA REINA VICTORIA - PLAZA DE LEGAZPI",
+    "54 CONGOSTO - ESTACION DE ATOCHA",
+    "56 NUMANCIA - DIEGO DE LEON",
+    "57 ALTO DEL ARENAL - ESTACION DE ATOCHA",
+    "58 BARRIO DE SANTA EUGENIA - PUENTE VALLECAS",
+    "59 COLONIA SAN CRISTOBAL DE LOS ANGELES - ESTACION DE ATOCHA"
+   ],
+   "62875": [
+    "7 MANOTERAS - PLAZA DE ALONSO MARTINEZ",
+    "9 HORTALEZA - PUERTA DEL SOL/SEVILLA",
+    "29 MANOTERAS - AVENIDA DE FELIPE II",
+    "52 SANTAMARCA - PUERTA DEL SOL/SEVILLA",
+    "53 ARTURO SORIA - PUERTA DEL SOL/SEVILLA",
+    "66 FUENCARRAL - GLORIETA DE CUATRO CAMINOS",
+    "72 HORTALEZA - DIEGO DE LEON",
+    "73 FERIA DE MADRID - DIEGO DE LEON",
+    "77 COLONIA FIN DE SEMANA - PLAZA DE CIUDAD LINEAL",
+    "83 BARRIO DE LA PAZ - MONCLOA",
+    "87 LAS CARCAVAS - PLAZA DE LA REPUBLICA DOMINICANA",
+    "88 REJAS - CANILLEJAS"
+   ]
+  },
+  "lines_detail": {
+   "member": "lines_detail.geojson",
+   "bytes": 35065191,
+   "head_200": "_id,label,line,nameSectionA,nameSectionB,idLine,itinerary,stops\n001,1,001,PLAZA DE CRISTO REY,PROSPERIDAD,5777,\"{'toA': {'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'properties': {'i",
+   "format": "CSV text (not GeoJSON); columns itinerary and stops hold Python-literal dicts (single quotes)",
+   "columns": [
+    "_id",
+    "label",
+    "line",
+    "nameSectionA",
+    "nameSectionB",
+    "idLine",
+    "itinerary",
+    "stops"
+   ],
+   "rows": 238,
+   "n_lines": 238,
+   "lines_in_gtfs_tue_wed": 234,
+   "gtfs_tue_wed_routes_missing": [],
+   "rows_parsed": 238,
+   "rows_unparsed": 0,
+   "itinerary_keys": [
+    "toA",
+    "toB"
+   ],
+   "itinerary_features": 101648,
+   "itinerary_geometry_types": {
+    "MultiLineString": 101648
+   },
+   "stop_features": 11988,
+   "itinerary_first_feature_properties": {
+    "id": "31488",
+    "name": "Calle de López de Hoyos",
+    "distance": "-18",
+    "stroke-width": "5",
+    "stroke": "#b6cac8"
+   },
+   "itinerary_fc_keys": [
+    "type",
+    "features",
+    "idSection"
+   ],
+   "stops_first_feature_properties": {
+    "stopNum": "273",
+    "stopName": "Prosperidad",
+    "distance": "0"
+   },
+   "stops_fc_keys": [
+    "type",
+    "features",
+    "idSection"
+   ]
+  }
+ },
+ "fleet": {
+  "vehicles.csv": {
+   "columns": [
+    "vehicleId",
+    "dateIni",
+    "dateEnd",
+    "trade",
+    "model",
+    "version",
+    "typeCapacity",
+    "fuelType",
+    "accesibility",
+    "capacity",
+    "colour"
+   ],
+   "rows": 12920,
+   "n_vehicleId": 5351,
+   "dup_vehicleId_rows": 10759,
+   "exact_dup_rows": 5675,
+   "dateIni_min": "1994-01-08 00:00:00",
+   "dateIni_max": "2025-06-05 00:00:00",
+   "dateEnd_values_top": {
+    "9999-12-31 00:00:00": 3626,
+    "2020-04-17 23:59:59": 585,
+    "2020-04-20 23:59:59": 460
+   },
+   "dateEnd_min": "2003-09-28 00:00:00",
+   "fuelType_counts": {
+    "GN": 6267,
+    "GB": 6057,
+    "EL": 557,
+    "DE": 20,
+    "H": 14,
+    "ET": 5
+   },
+   "typeCapacity_counts": {
+    "01": 11797,
+    "02": 674,
+    "03": 183,
+    "05": 117,
+    "04": 105,
+    "06": 44
+   },
+   "accesibility_counts": {
+    "03": 7036,
+    "04": 5427,
+    "02": 173,
+    "01": 154,
+    "4": 130
+   },
+   "colour_counts": {
+    "B": 10636,
+    "R": 2230,
+    "Y": 48,
+    "A": 5,
+    "?": 1
+   },
+   "trade_counts": {
+    "IVECO": 5256,
+    "MAN": 2415,
+    "MERCEDES": 1892,
+    "SCANIA": 1740,
+    "SOLARIS": 680,
+    "IRIZAR": 247,
+    "BREDA": 162,
+    "RENAULT": 155,
+    "BYD": 140,
+    "DENNIS": 102,
+    "CASTROSUA": 32,
+    "TECNOBUS": 20,
+    "TATA HISP": 20,
+    "DAF": 18,
+    "CARBUS": 18,
+    "CAETANO": 10,
+    "PEGASO": 6,
+    "RAMPINI": 6,
+    "VOLVO": 1
+   },
+   "capacity_min_max": [
+    22.0,
+    122.0
+   ],
+   "active_2025-12-31_rows": 2210,
+   "active_2025-12-31_vehicles": 2210,
+   "active_2025-12-31_by_fuelType": {
+    "GN": 1748,
+    "EL": 452,
+    "H": 10
+   },
+   "active_2025-12-31_by_typeCapacity": {
+    "01": 2068,
+    "02": 85,
+    "06": 24,
+    "03": 20,
+    "04": 13
+   },
+   "active_2025-12-31_fuel_x_type": {
+    "EL": {
+     "01": 408,
+     "02": 0,
+     "03": 20,
+     "04": 0,
+     "06": 24
+    },
+    "GN": {
+     "01": 1650,
+     "02": 85,
+     "03": 0,
+     "04": 13,
+     "06": 0
+    },
+    "H": {
+     "01": 10,
+     "02": 0,
+     "03": 0,
+     "04": 0,
+     "06": 0
+    }
+   },
+   "active_capacity_by_typeCapacity": {
+    "01": {
+     "min": 68.0,
+     "median": 77.0,
+     "max": 87.0,
+     "count": 2068.0
+    },
+    "02": {
+     "min": 115.0,
+     "median": 122.0,
+     "max": 122.0,
+     "count": 85.0
+    },
+    "03": {
+     "min": 50.0,
+     "median": 50.0,
+     "max": 50.0,
+     "count": 20.0
+    },
+    "04": {
+     "min": 41.0,
+     "median": 41.0,
+     "max": 41.0,
+     "count": 13.0
+    },
+    "06": {
+     "min": 31.0,
+     "median": 31.0,
+     "max": 32.0,
+     "count": 24.0
+    }
+   },
+   "active_models_top": [
+    [
+     "01",
+     "GN",
+     "MERCEDES",
+     "CIT-GNC",
+     717
+    ],
+    [
+     "01",
+     "GN",
+     "SCANIA",
+     "N280 GNC",
+     543
+    ],
+    [
+     "01",
+     "GN",
+     "SOLARIS",
+     "URBINO12-G",
+     250
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "IEBUS",
+     146
+    ],
+    [
+     "01",
+     "EL",
+     "BYD",
+     "K9UB",
+     125
+    ],
+    [
+     "01",
+     "EL",
+     "SOLARIS",
+     "URBINO12-E",
+     90
+    ],
+    [
+     "01",
+     "GN",
+     "MAN",
+     "313FGNC",
+     81
+    ],
+    [
+     "02",
+     "GN",
+     "MERCEDES",
+     "CITGNC-ART",
+     54
+    ],
+    [
+     "01",
+     "GN",
+     "MAN",
+     "LIONS CITY",
+     42
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "I2E",
+     35
+    ],
+    [
+     "02",
+     "GN",
+     "MAN",
+     "313GNC-ART",
+     31
+    ],
+    [
+     "03",
+     "EL",
+     "SOLARIS",
+     "URBINO9-EL",
+     20
+    ],
+    [
+     "06",
+     "EL",
+     "CARBUS",
+     "WOLTA",
+     18
+    ],
+    [
+     "01",
+     "GN",
+     "SCANIA",
+     "280GNC-AER",
+     17
+    ],
+    [
+     "04",
+     "GN",
+     "BREDA",
+     "VIVACITY",
+     13
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "IETRAM",
+     12
+    ],
+    [
+     "01",
+     "H",
+     "CAETANO",
+     "CITYGOLDH2",
+     10
+    ],
+    [
+     "06",
+     "EL",
+     "RAMPINI",
+     "E60",
+     6
+    ]
+   ],
+   "vehicles_by_entry_year_since_2018": {
+    "2018": 382,
+    "2019": 250,
+    "2020": 265,
+    "2021": 160,
+    "2022": 354,
+    "2023": 202,
+    "2024": 116,
+    "2025": 83
+   },
+   "latest_retirement_date": "2026-09-22 23:59:59",
+   "retirements_by_year_since_2022": {
+    "2022": 359,
+    "2023": 190,
+    "2024": 73,
+    "2025": 18,
+    "2026": 61
+   },
+   "open_ended_vehicles_today": 2149,
+   "version_values": {
+    "0": 1754,
+    "1": 966,
+    "2": 581,
+    "3": 494,
+    "5": 381,
+    "4": 376,
+    "6": 361,
+    "7": 214
+   }
+  },
+  "vehicles_portal_download.csv": {
+   "columns": [
+    "vehicleId",
+    "dateIni",
+    "dateEnd",
+    "trade",
+    "model",
+    "version",
+    "typeCapacity",
+    "fuelType",
+    "accesibility",
+    "capacity",
+    "colour"
+   ],
+   "rows": 12920,
+   "n_vehicleId": 5351,
+   "dup_vehicleId_rows": 10759,
+   "exact_dup_rows": 5675,
+   "dateIni_min": "1994-01-08 00:00:00",
+   "dateIni_max": "2025-06-05 00:00:00",
+   "dateEnd_values_top": {
+    "9999-12-31 00:00:00": 3626,
+    "2020-04-17 23:59:59": 585,
+    "2020-04-20 23:59:59": 460
+   },
+   "dateEnd_min": "2003-09-28 00:00:00",
+   "fuelType_counts": {
+    "GN": 6267,
+    "GB": 6057,
+    "EL": 557,
+    "DE": 20,
+    "H": 14,
+    "ET": 5
+   },
+   "typeCapacity_counts": {
+    "01": 11797,
+    "02": 674,
+    "03": 183,
+    "05": 117,
+    "04": 105,
+    "06": 44
+   },
+   "accesibility_counts": {
+    "03": 7036,
+    "04": 5427,
+    "02": 173,
+    "01": 154,
+    "4": 130
+   },
+   "colour_counts": {
+    "B": 10636,
+    "R": 2230,
+    "Y": 48,
+    "A": 5,
+    "?": 1
+   },
+   "trade_counts": {
+    "IVECO": 5256,
+    "MAN": 2415,
+    "MERCEDES": 1892,
+    "SCANIA": 1740,
+    "SOLARIS": 680,
+    "IRIZAR": 247,
+    "BREDA": 162,
+    "RENAULT": 155,
+    "BYD": 140,
+    "DENNIS": 102,
+    "CASTROSUA": 32,
+    "TECNOBUS": 20,
+    "TATA HISP": 20,
+    "DAF": 18,
+    "CARBUS": 18,
+    "CAETANO": 10,
+    "PEGASO": 6,
+    "RAMPINI": 6,
+    "VOLVO": 1
+   },
+   "capacity_min_max": [
+    22.0,
+    122.0
+   ],
+   "active_2025-12-31_rows": 2210,
+   "active_2025-12-31_vehicles": 2210,
+   "active_2025-12-31_by_fuelType": {
+    "GN": 1748,
+    "EL": 452,
+    "H": 10
+   },
+   "active_2025-12-31_by_typeCapacity": {
+    "01": 2068,
+    "02": 85,
+    "06": 24,
+    "03": 20,
+    "04": 13
+   },
+   "active_2025-12-31_fuel_x_type": {
+    "EL": {
+     "01": 408,
+     "02": 0,
+     "03": 20,
+     "04": 0,
+     "06": 24
+    },
+    "GN": {
+     "01": 1650,
+     "02": 85,
+     "03": 0,
+     "04": 13,
+     "06": 0
+    },
+    "H": {
+     "01": 10,
+     "02": 0,
+     "03": 0,
+     "04": 0,
+     "06": 0
+    }
+   },
+   "active_capacity_by_typeCapacity": {
+    "01": {
+     "min": 68.0,
+     "median": 77.0,
+     "max": 87.0,
+     "count": 2068.0
+    },
+    "02": {
+     "min": 115.0,
+     "median": 122.0,
+     "max": 122.0,
+     "count": 85.0
+    },
+    "03": {
+     "min": 50.0,
+     "median": 50.0,
+     "max": 50.0,
+     "count": 20.0
+    },
+    "04": {
+     "min": 41.0,
+     "median": 41.0,
+     "max": 41.0,
+     "count": 13.0
+    },
+    "06": {
+     "min": 31.0,
+     "median": 31.0,
+     "max": 32.0,
+     "count": 24.0
+    }
+   },
+   "active_models_top": [
+    [
+     "01",
+     "GN",
+     "MERCEDES",
+     "CIT-GNC",
+     717
+    ],
+    [
+     "01",
+     "GN",
+     "SCANIA",
+     "N280 GNC",
+     543
+    ],
+    [
+     "01",
+     "GN",
+     "SOLARIS",
+     "URBINO12-G",
+     250
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "IEBUS",
+     146
+    ],
+    [
+     "01",
+     "EL",
+     "BYD",
+     "K9UB",
+     125
+    ],
+    [
+     "01",
+     "EL",
+     "SOLARIS",
+     "URBINO12-E",
+     90
+    ],
+    [
+     "01",
+     "GN",
+     "MAN",
+     "313FGNC",
+     81
+    ],
+    [
+     "02",
+     "GN",
+     "MERCEDES",
+     "CITGNC-ART",
+     54
+    ],
+    [
+     "01",
+     "GN",
+     "MAN",
+     "LIONS CITY",
+     42
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "I2E",
+     35
+    ],
+    [
+     "02",
+     "GN",
+     "MAN",
+     "313GNC-ART",
+     31
+    ],
+    [
+     "03",
+     "EL",
+     "SOLARIS",
+     "URBINO9-EL",
+     20
+    ],
+    [
+     "06",
+     "EL",
+     "CARBUS",
+     "WOLTA",
+     18
+    ],
+    [
+     "01",
+     "GN",
+     "SCANIA",
+     "280GNC-AER",
+     17
+    ],
+    [
+     "04",
+     "GN",
+     "BREDA",
+     "VIVACITY",
+     13
+    ],
+    [
+     "01",
+     "EL",
+     "IRIZAR",
+     "IETRAM",
+     12
+    ],
+    [
+     "01",
+     "H",
+     "CAETANO",
+     "CITYGOLDH2",
+     10
+    ],
+    [
+     "06",
+     "EL",
+     "RAMPINI",
+     "E60",
+     6
+    ]
+   ],
+   "vehicles_by_entry_year_since_2018": {
+    "2018": 382,
+    "2019": 250,
+    "2020": 265,
+    "2021": 160,
+    "2022": 354,
+    "2023": 202,
+    "2024": 116,
+    "2025": 83
+   },
+   "latest_retirement_date": "2026-09-22 23:59:59",
+   "retirements_by_year_since_2022": {
+    "2022": 359,
+    "2023": 190,
+    "2024": 73,
+    "2025": 18,
+    "2026": 61
+   },
+   "open_ended_vehicles_today": 2149,
+   "version_values": {
+    "0": 1754,
+    "1": 966,
+    "2": 581,
+    "3": 494,
+    "5": 381,
+    "4": 376,
+    "6": 361,
+    "7": 214
+   }
+  },
+  "root_copy_vs_portal_today": {
+   "rows_only_in_root_copy": [],
+   "rows_only_in_portal_today": [],
+   "n_only_root": 0,
+   "n_only_portal": 0
+  }
+ },
+ "ridership": {
+  "2026demdialineafranjaanual.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1026041,
+   "date_min": "2026-01-01",
+   "date_max": "2026-09-30",
+   "n_dates": 273,
+   "n_lines": 254,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 363163960.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0,
+   "passengers_by_month": {
+    "2026-01": 39339125.0,
+    "2026-02": 40631502.0,
+    "2026-03": 44503492.0,
+    "2026-04": 43337584.0,
+    "2026-05": 44033833.0,
+    "2026-06": 43573343.0,
+    "2026-07": 35969528.0,
+    "2026-08": 28491176.0,
+    "2026-09": 43284377.0
+   },
+   "lines_last_day": 232
+  },
+  "2026_line_codes_sample": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006",
+   "007",
+   "008"
+  ],
+  "zip_members": {
+   "2025_dem_linea_franja.csv": 32883886,
+   "2019_dem_linea_franja.csv": 29818742,
+   "2020_dem_linea_franja.csv": 29166270,
+   "2021_dem_linea_franja.csv": 29781073,
+   "2022_dem_linea_franja.csv": 30970207,
+   "2023_dem_linea_franja.csv": 31351126,
+   "2024_dem_linea_franja.csv": 31614850
+  },
+  "2025_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1383641,
+   "date_min": "2025-01-01",
+   "date_max": "2025-12-31",
+   "n_dates": 365,
+   "n_lines": 255,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 512085714.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0,
+   "passengers_by_month": {
+    "2025-01": 40822926.0,
+    "2025-02": 41486533.0,
+    "2025-03": 43738975.0,
+    "2025-04": 40455302.0,
+    "2025-05": 43701082.0,
+    "2025-06": 47559471.0,
+    "2025-07": 40698453.0,
+    "2025-08": 29403818.0,
+    "2025-09": 45679845.0,
+    "2025-10": 51078727.0,
+    "2025-11": 45325837.0,
+    "2025-12": 42134745.0
+   },
+   "top10_lines_2025": {
+    "868": 11234220.0,
+    "034": 10332433.0,
+    "867": 9647654.0,
+    "070": 8086045.0,
+    "069": 7625854.0,
+    "068": 7593060.0,
+    "027": 7123430.0,
+    "028": 6617994.0,
+    "021": 6416219.0,
+    "138": 6096887.0
+   }
+  },
+  "2019_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1254766,
+   "date_min": "2019-01-01",
+   "date_max": "2019-12-31",
+   "n_dates": 365,
+   "n_lines": 226,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 439800549.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  },
+  "2020_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1244097,
+   "date_min": "2020-01-01",
+   "date_max": "2020-12-31",
+   "n_dates": 366,
+   "n_lines": 223,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 241560802.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  },
+  "2021_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1262690,
+   "date_min": "2021-01-01",
+   "date_max": "2021-12-31",
+   "n_dates": 364,
+   "n_lines": 229,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 296491925.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  },
+  "2022_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1308366,
+   "date_min": "2022-01-01",
+   "date_max": "2022-12-31",
+   "n_dates": 365,
+   "n_lines": 239,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 372868345.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  },
+  "2023_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1320545,
+   "date_min": "2023-01-01",
+   "date_max": "2023-12-31",
+   "n_dates": 365,
+   "n_lines": 241,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 454606028.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  },
+  "2024_dem_linea_franja.csv": {
+   "columns": [
+    "Fecha",
+    "Linea",
+    "Franja",
+    "TotalViajeros"
+   ],
+   "rows": 1329825,
+   "date_min": "2024-01-01",
+   "date_max": "2024-12-31",
+   "n_dates": 366,
+   "n_lines": 247,
+   "bands": [
+    "H00",
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "H13",
+    "H14",
+    "H15",
+    "H16",
+    "H17",
+    "H18",
+    "H19",
+    "H20",
+    "H21",
+    "H22",
+    "H23",
+    "M00",
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "total_passengers": 476079129.0,
+   "null_values": 0,
+   "negative_values": 0,
+   "dup_date_line_band": 0
+  }
+ }
+}

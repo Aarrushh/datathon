@@ -1,0 +1,340 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 215 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]] y [[Retiro (Madrid)|Retiro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = Parque de Roma
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 2,5 km (Ida)<br/>2,9 km (Vuelta)
+|paradas = 10 (Ida)<br/>12 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:15 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:40 (Ida); 07:20 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6215H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6215H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__215___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L215.kmz KMZ Rutas CRTM]
+|nº_autobuses=2 (<abbr title="de lunes a viernes">L-V</abbr>)<br/>1 (<abbr title="sábados, domingos y festivos">SDF</abbr>)|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''215''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de la [[Estación de Goya (Metro de Madrid)|Avenida de Felipe II]] con el Parque de Roma.
+
+== Características ==
+La línea 215 da servicio a la parte norte del [[Estrella (Madrid)|barrio de la Estrella]], situada en los márgenes del Parque de Roma. Une esta zona con el [[Ibiza (Madrid)|barrio de Ibiza]] y la Junta Municipal del distrito de [[Retiro (Madrid)|Retiro]].
+
+Cuando la [[línea 15 (EMT Madrid)|línea 15]] prolongó su recorrido hasta [[La Elipa]], se creó una variante (15 tachado con raya roja) que partía de la Avenida de Felipe II (a mitad del recorrido de la línea 15) y se desviaba al final de Alcalde Sainz de Baranda para atender la parte norte del barrio de Estrella. Con la reorganización de la nomenclatura debida a la instalación generalizada de teleindicadores electrónicos en lugar de tablillas, la variante de la línea 15 se convirtió en la línea 215, que sigue complementando a la 15 entre la Avenida de Felipe II y la calle Alcalde Sainz de Baranda aunque las frecuencias son diferentes.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+Es una de las líneas regulares más cortas de toda la red.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Felipe II > Parque de Roma'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''Parque de Roma > Felipe II'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|30
+|00<br>40
+|20
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20
+|00<br>40
+|20
+|00<br>40
+|20
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|15<br>45
+|20
+|00<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>20<br>40
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|15
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Sábados laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Felipe II > Parque de Roma'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''Parque de Roma > Felipe II'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|30
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|15<br>45
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|15
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Domingos y festivos'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Felipe II > Parque de Roma'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''Parque de Roma > Felipe II'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|
+|40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|20
+|00<br>40
+|15
+|}
+== Recorrido y paradas ==
+=== Sentido Parque de Roma ===
+La línea inicia su recorrido en la calle Narváez, junto a la intersección con la Avenida de Felipe II, cerca de la [[Estación de Goya (Metro de Madrid)|estación de Goya]].
+
+Recorre esta calle hasta la intersección con la calle Alcalde Sainz de Baranda, por la que circula a continuación hasta la intersección con la calle Juan Esplandiú, por la que se desvía recorriéndola hasta llegar frente al número 3, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Parque de Roma'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5298}}|| FELIPE II (C/ Narváez) || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2154}} || O Donnell-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|2156}} || Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|2158}} || Sáinz de Baranda-Narváez || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|2160}} || Sáinz de Baranda-Maiquez || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|2162}} || Metro Sáinz de Baranda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2164}} || Marqués de Lozoya || {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|4359}} || Juan Esplandiú-Sáinz de Baranda || || ||
+|-
+| {{Parada CRTM|4361}} || Juan Esplandiú 9 || || ||
+|-
+| {{Parada CRTM|4363}} || PARQUE ROMA (C/ Juan Esplandiú frente al N.º 3) || || ||
+|}
+
+=== Sentido Avenida de Felipe II ===
+La línea inicia su recorrido en la calle Juan Esplandiú, junto al número 3, dirigiéndose por esta calle hacia el norte con un recorrido idéntico a la ida pero en sentido contrario hasta llegar a la intersección de la calle Narváez y la Avenida de Felipe II, donde circula por esta Avenida, gira a la derecha por la [[calle de Alcalá]] y de nuevo a la derecha por Narváez, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4363}} || PARQUE ROMA (C/ Juan Esplandiú frente al N.º 3) || || ||
+|-
+| {{Parada CRTM|4365}} || Juan Esplandiú 4 || || ||
+|-
+| {{Parada CRTM|4362}} || Juan Esplandiú 9 || || ||
+|-
+| {{Parada CRTM|4360}} || Juan Esplandiú-Sáinz de Baranda || || ||
+|-
+| {{Parada CRTM|2165}} || Marqués de Lozoya || {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|2163}} || Metro Sáinz de Baranda || {{Línea/EMT Madrid|15}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2161}} || Sáinz de Baranda-Maiquez || {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|2159}} || Sáinz de Baranda-Narváez || {{Línea/EMT Madrid|15}} || ||
+|-
+| {{Parada CRTM|2157}} || Narváez-Ibiza || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|2155}}|| O Donnell-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || ||
+|-
+|{{Parada CRTM|5034}}
+|Felipe II ''(solo descenso de viajeros)''
+|{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|5298}}|| FELIPE II (C/ Narváez) ||
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|215]]

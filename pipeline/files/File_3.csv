@@ -1,0 +1,6 @@
+depot_name,latitude,longitude,n_lines_assigned,buses_assigned,night_energy_mwh,peak_mw_unmanaged,peak_mw_managed,connection_mw_estimate,connection_evidence,readiness_status,conversion_year
+Carabanchel,40.37192,-3.724516,53,446,97.508,44.6,15.477,17.3,Evidenced,Ready,2027
+Fuencarral,40.479401,-3.682288,53,510,113.772,51.0,18.059,7.75,Evidenced,Critical,2029
+La Elipa,40.420265,-3.649686,37,329,72.32,32.9,11.479,20.0,Estimated,Ready,2030
+Entrevías,40.374508,-3.676009,50,418,83.481,41.8,13.251,2.65,Evidenced,Critical,2030
+Sanchinarro,40.483769,-3.64627,41,297,80.062,29.7,12.708,3.235,Evidenced,Critical,2028

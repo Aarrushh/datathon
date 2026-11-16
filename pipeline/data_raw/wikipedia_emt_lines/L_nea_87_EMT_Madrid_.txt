@@ -1,0 +1,194 @@
+{{Ficha de transporte público/Bus
+|imagen = 87_EMT_Madrid.jpg
+|mapa = Mapa línea 87 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Chamartín]], [[Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = República Dominicana
+|fin = Las Cárcavas
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,4 km (Ida)<br/>7,9 km (Vuelta)
+|paradas = 21 (Ida)<br/>28 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="lunes a sábados laborables">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6087H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6087H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__87___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L87.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|nº_autobuses=8 (<abbr title="lunes a viernes laborables">L-V</abbr>)<br>5 (<abbr title="sábados laborables, domingos y festivos">SDF</abbr>)
+|flota=Solaris Urbino 9LE (Eléctrico)
+|depósitos=C.O. Sanchinarro}}
+La línea '''87''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la Plaza de la República Dominicana ([[Chamartín]]) con Las Cárcavas ([[Hortaleza]]).
+
+== Características ==
+Esta línea se estrenó en 1975 con el recorrido ''Alfonso XIII - Colonia Milán'' a través del puente de la avenida de Ramón y Cajal y las calles López de Hoyos, [[Calle de Arturo Soria|Arturo Soria]], Estrecho de Mesina, Ángel Cavero y Milán. Este recorrido se mantuvo hasta 1980, momento en que, tras haber abierto la [[línea 4 (Metro de Madrid)|línea 4]] de [[Metro de Madrid]] hasta la [[estación de Esperanza]], se modificó el recorrido dentro de la Colonia Virgen de la Esperanza dejando de atender la Colonia Milán y circulando por la carretera de Canillas, la calle Emigrantes, el barrio de San Lorenzo de [[Hortaleza]] y el barrio de San Antonio del mismo distrito. Pasó entonces a llamarse ''Alfonso XIII - Bº San Antonio''.
+
+En 1993, la línea vio modificado su recorrido en varios puntos. Por una parte, dejó de circular por el interior de la Colonia Virgen de la Esperanza y la carretera de Canillas para hacerlo por la recién abierta Gran Vía de Hortaleza, y por otra cambió su cabecera de la avenida de Alfonso XIII a la calle José Silva, junto a la [[estación de Arturo Soria]]. La línea así modificada pasó a llamarse ''Arturo Soria - Bº San Antonio''.
+
+En 1995 se modificó el recorrido por los viales del barrio de San Antonio, atendiendo también al vecino barrio de Las Cárcavas en el recorrido de vuelta, sin modificación del nombre de la línea, y ya, por último, en 2001, se modificó la línea para tener el itinerario actual, dejando de circular por [[Calle de Arturo Soria|Arturo Soria]] y López de Hoyos para hacerlo por la calle Costa Rica hasta su nueva cabecera, en la Plaza de la República Dominicana. A partir de entonces adoptó la denominación actual.
+
+Esta línea coincide en buena parte de su recorrido con la [[Línea 8 (Metro de Madrid)|línea 8]] del [[Metro de Madrid]] entre la Plaza de la República Dominicana y la Glorieta del Mar de Cristal, si bien atiende zonas apartadas de las estaciones de metro al estar muy separadas.
+
+Además de atender a las barriadas de Las Cárcavas y San Antonio (mediante un circuito neutralizado), pasa por el Pinar del Rey, el casco antiguo de [[Hortaleza]] y el barrio de San Lorenzo.
+
+Al ser tan estrechas y reducidas las calles del barrio de Las Cárcavas y San Antonio, esta línea suele llevar autobuses Solaris Urbino eléctricos, de 8 metros de longitud, que permiten su circulación por esas calles y los giros entre ambas.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 22:00 || cada 10-15 minutos
+|-
+| De 22:00 a 23:00 || cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 07:00 || A las 06:30, 07:15 (Ida)<br/>A las 06:00, 06:50 (Vuelta)
+|-
+|De 07:00 a 23:00
+|cada 18-26 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-27 minutos
+|-
+| De 10:00 a 23:00 || cada 18-26 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Las Cárcavas ===
+La línea inicia su recorrido en la Plaza de la República Dominicana, junto a la [[estación de Colombia]] de [[Metro de Madrid]], teniendo correspondencia con varias líneas de autobús. Nada más empezar, sale por la calle Costa Rica, que recorre entera hasta cruzar sobre la [[M-30]] y llegar a la intersección con la [[calle de Arturo Soria]]. En este punto sigue de frente por las calles de Emilio Rubín y Montearagón, por las que desemboca en la Gran Vía de Hortaleza.
+
+A continuación, la línea circula por la Gran Vía de Hortaleza en su totalidad, al final de la cual llega a la Glorieta de Sandro Pertini, saliendo de la misma por la calle Arequipa hasta la Glorieta del Mar de Cristal, donde sale por la calle Mar Adriático.
+
+Por la calle Mar Adriático llega a la Glorieta de Charalá, donde toma la avenida de Bucaramanga, que recorre hasta la intersección con la calle Manizales, por la que sube hasta la avenida de Celio Villalba por la cual sale del barrio de San Lorenzo para incorporarse a la calle Gregorio Sánchez Herráez, que cruza sobre la autopista [[M-40]] entrando en Las Cárcavas.
+
+Una vez dentro del viario de Las Cárcavas-San Antonio, la línea circula por el camino de Montoro, la avenida de Maruja Mallo y el Camino del Olivar, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Las Cárcavas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4951}}|| REPÚBLICA DOMINICANA || || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|300}} || Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|302}} || José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|2878}} || Emilio Rubín || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2879}} || Montearagón || || ||
+|-
+| {{Parada CRTM|2880}} || Luis Rosales || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2882}} || Gran Vía de Hortaleza-Haro || || ||
+|-
+| {{Parada CRTM|2884}} || Pinar del Rey || || {{FFCC|MM 8|M}} <small>[[Estación de Pinar del Rey|Pinar del Rey]]</small> ||
+|-
+| {{Parada CRTM|2886}} || Sandro Pertini || || ||
+|-
+| {{Parada CRTM|489}} || Arequipa || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|4599}}|| Mar de Cristal || {{Línea/EMT Madrid|120}}||{{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2888}} || Mar Adriático || || ||
+|-
+| {{Parada CRTM|2736}} || Glorieta Charala || {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2738}} || Bucaramanga-Centro Comercial || {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2742}} || Manizales || {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2744}} || San Lorenzo || {{Línea/EMT Madrid|72}} || {{FFCC|MM 4|M}} <small>[[Estación de San Lorenzo|San Lorenzo]]</small> ||
+|-
+| {{Parada CRTM|2890}} || Gregorio Sánchez Herráez || || ||
+|-
+| {{Parada CRTM|5208}} || Camino Viejo de Burgos || || ||
+|-
+| {{Parada CRTM|2894}} || Maruja Mallo-Montoro || || ||
+|-
+| {{Parada CRTM|4785}} || Maruja Mallo-Camino del Olivar || || ||
+|-
+| {{Parada CRTM|2896}} || LAS CÁRCAVAS (Cº del Olivar, 8) || || ||
+|}
+
+=== Sentido República Dominicana ===
+La línea inicia su recorrido en el Camino del Olivar, en el barrio de San Antonio ([[Hortaleza]]). Dentro de ese barrio circula por la calle Grama, el Camino de Valdecarros, la avenida de Maruja Mallo, la calle Caléndula, el Camino Viejo de Burgos, hace un circuito por dentro del barrio de Las Cárcavas (Murias de Paredes, Moreruelas, Mombuey, Hermanos Gascón y Murias de Paredes) y sale del barrio por la calle Gregorio Sánchez Herráez cruzando sobre la autopista [[M-40]].
+
+Desde este punto el recorrido es igual al de la ida (avenida de Celio Villalba, Manizales, Avenida de Bucaramanga, Mar Adriático) hasta la Glorieta del Mar de Cristal, donde sale por la calle Ayacucho hasta la Glorieta de Sandro Pertini, donde toma la Gran Vía de Hortaleza.
+
+De nuevo el recorrido de vuelta es igual al de ida pero en sentido contrario excepto el paso por el barrio de Atalaya, que lo hace por la calle Emeterio Castaños en vez de por Emilio Rubín y Montearagón.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''República Dominicana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2896}} || LAS CÁRCAVAS (Cº del Olivar, 8) || || ||
+|-
+| {{Parada CRTM|2897}} || Grama || || ||
+|-
+| {{Parada CRTM|4786}} || Maruja Mallo-Montoro || || ||
+|-
+| {{Parada CRTM|4270}}|| Caléndula || || ||
+|-
+| {{Parada CRTM|2899}} || Murias de Paredes || || ||
+|-
+| {{Parada CRTM|2900}} || Moreruela || || ||
+|-
+| {{Parada CRTM|2901}} || Mombuey || || ||
+|-
+| {{Parada CRTM|3020}}|| San Andrés de Rabanedo || || ||
+|-
+| {{Parada CRTM|3022}}|| Camino Viejo de Burgos || || ||
+|-
+| {{Parada CRTM|2891}} || Gregorio Sánchez Herráez || || ||
+|-
+| {{Parada CRTM|2745}} || San Lorenzo || || {{FFCC|MM 4|M}} <small>[[Estación de San Lorenzo|San Lorenzo]]</small> ||
+|-
+| {{Parada CRTM|2743}} || Manizales || || ||
+|-
+| {{Parada CRTM|2739}} || Bucaramanga-Centro Comercial || || ||
+|-
+| {{Parada CRTM|2737}} || Glorieta Charala || || ||
+|-
+| {{Parada CRTM|2889}} || Mar de Cristal || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|480}} || Sandro Pertini || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|2887}} || Sandro Pertini (Gran Vía de Hortaleza, 67) || || ||
+|-
+| {{Parada CRTM|2885}} || Pinar del Rey || || {{FFCC|MM 8|M}} <small>[[Estación de Pinar del Rey|Pinar del Rey]]</small> ||
+|-
+| {{Parada CRTM|2883}} || Gran Vía de Hortaleza-Haro || || ||
+|-
+| {{Parada CRTM|4600}} || López de Hoyos-Gran Vía de Hortaleza || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2881}} || Luis Rosales || || ||
+|-
+| {{Parada CRTM|3926}} || Colonia Banesto || || ||
+|-
+| {{Parada CRTM|2903}} || Emeterio Castaños || || ||
+|-
+| {{Parada CRTM|2904}} || Arturo Soria-Emeterio Castaños || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|303}} || José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|2388}} || Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|314}} || Chile || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}}|| ||
+|-
+| {{Parada CRTM|4951}}|| REPÚBLICA DOMINICANA || || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Mar de Cristal Autobuses.svg|Mapa zonal de la [[estación de Mar de Cristal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''87'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|87]]

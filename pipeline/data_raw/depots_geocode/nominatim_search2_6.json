@@ -1,0 +1,167 @@
+{
+ "query": "M-603, Fuencarral-El Pardo, Madrid",
+ "results": [
+  {
+   "place_id": 293417525,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 7996691,
+   "lat": "40.5107419",
+   "lon": "-3.6871532",
+   "category": "highway",
+   "type": "primary",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "primary",
+   "name": "M-603",
+   "display_name": "M-603, El Goloso, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28049, España",
+   "address": {
+    "road": "M-603",
+    "neighbourhood": "El Goloso",
+    "suburb": "Fuencarral",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28049",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5106027",
+    "40.5108810",
+    "-3.6877409",
+    "-3.6865656"
+   ]
+  },
+  {
+   "place_id": 293404548,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 251271721,
+   "lat": "40.5164932",
+   "lon": "-3.6711286",
+   "category": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "trunk",
+   "name": "M-603",
+   "display_name": "M-603, El Goloso, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28050, España",
+   "address": {
+    "road": "M-603",
+    "neighbourhood": "El Goloso",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28050",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5161974",
+    "40.5166037",
+    "-3.6712748",
+    "-3.6708086"
+   ]
+  },
+  {
+   "place_id": 293417874,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 242254206,
+   "lat": "40.5158145",
+   "lon": "-3.6708081",
+   "category": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "trunk",
+   "name": "M-603",
+   "display_name": "M-603, Valverde, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28050, España",
+   "address": {
+    "road": "M-603",
+    "quarter": "Valverde",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28050",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5158105",
+    "40.5158389",
+    "-3.6709628",
+    "-3.6706516"
+   ]
+  },
+  {
+   "place_id": 293429302,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 554989310,
+   "lat": "40.5126806",
+   "lon": "-3.6813954",
+   "category": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "trunk",
+   "name": "Carretera de Fuencarral a Alcobendas",
+   "display_name": "Carretera de Fuencarral a Alcobendas, Valverde, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28049, España",
+   "address": {
+    "road": "Carretera de Fuencarral a Alcobendas",
+    "quarter": "Valverde",
+    "suburb": "Fuencarral",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28049",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5123681",
+    "40.5129861",
+    "-3.6826935",
+    "-3.6800956"
+   ]
+  },
+  {
+   "place_id": 293411130,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 24249433,
+   "lat": "40.5165718",
+   "lon": "-3.6696944",
+   "category": "highway",
+   "type": "trunk",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "trunk",
+   "name": "Carretera de Fuencarral a Alcobendas",
+   "display_name": "Carretera de Fuencarral a Alcobendas, Valverde, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28050, España",
+   "address": {
+    "road": "Carretera de Fuencarral a Alcobendas",
+    "quarter": "Valverde",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28050",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5161968",
+    "40.5168370",
+    "-3.6702117",
+    "-3.6690854"
+   ]
+  }
+ ]
+}

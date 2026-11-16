@@ -1,0 +1,32 @@
+{
+ "place_id": 293663924,
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "osm_type": "way",
+ "osm_id": 251401314,
+ "lat": "40.3705869",
+ "lon": "-3.7245386",
+ "category": "highway",
+ "type": "residential",
+ "place_rank": 26,
+ "importance": 0.053419141680018274,
+ "addresstype": "residential",
+ "name": "Calle Halconero del Rey",
+ "display_name": "Calle Halconero del Rey, Buenavista, Carabanchel, Madrid, Comunidad de Madrid, 28054, España",
+ "address": {
+  "road": "Calle Halconero del Rey",
+  "quarter": "Buenavista",
+  "suburb": "Carabanchel",
+  "city": "Madrid",
+  "state": "Comunidad de Madrid",
+  "ISO3166-2-lvl4": "ES-MD",
+  "postcode": "28054",
+  "country": "España",
+  "country_code": "es"
+ },
+ "boundingbox": [
+  "40.3705367",
+  "40.3708020",
+  "-3.7371865",
+  "-3.7215817"
+ ]
+}

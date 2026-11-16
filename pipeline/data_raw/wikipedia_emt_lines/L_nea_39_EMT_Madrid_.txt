@@ -1,0 +1,335 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 785 - Línea 39.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|fin = San Ignacio
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,4 km (Ida)<br/>11,0 km (Vuelta)
+|paradas = 32 (Ida)<br>31 (Vuelta)
+|primera_expedición = 05:55 (Ida); 05:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6039H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6039H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__39___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L39.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''39''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]] con la colonia de San Ignacio de Loyola (distrito de [[Latina (Madrid)|Latina]]).
+
+== Características ==
+[[Archivo:Bus línea 39 EMT Madrid.jpg|miniaturadeimagen|Autobús de la línea 39 en Puerta del Ángel, paseo de la Extremadura.]]
+Es la única línea que sirve en su casi totalidad al [[Paseo de Extremadura]], tanto en el tramo urbano como en el de autovía dentro del [[término municipal]] de [[Madrid]].
+
+Se puede decir que esta línea es casi una línea exprés, ya que comunica el barrio de [[Las Águilas]] con el centro de la ciudad en menos tiempo que la [[Línea 34 (EMT Madrid)|línea 34]], puesto que mientras el 39 circula por la Carretera de Extremadura, el 34 lo hace por el interior de la ciudad. Si bien tienen cabeceras diferentes, ambas líneas se encuentran en San Ignacio.
+
+En agosto de 2019, la línea fue desviada debido a las obras de la calle Bailén, desplazando su cabecera en [[Estación de Ópera|Ópera]] a la aledaña [[Plaza de España (Madrid)|Plaza de España]]. Esta modificación de itinerario se hizo definitiva el 19 de noviembre de 2021, con el fin de las obras, tras una reorganización viaria en la zona.<ref>{{Cita web|url=https://www.larazon.es/local/madrid/el-5-de-agosto-comenzaran-los-desvios-de-trafico-por-las-obras-de-plaza-de-espana-LM24394861|título=El 5 de agosto comenzarán los desvíos de tráfico por las obras de Plaza de España|fechaacceso=14 de agosto de 2019|apellido=Raz&#243;n|nombre=La|fecha=28 de julio de 2019|sitioweb=www.larazon.es|idioma=es-ES}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 10:00 || cada 9-14 minutos
+|-
+| De 10:00 a 20:00 || cada 8-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 8-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 13-21 minutos
+|-
+|De 10:00 a 22:00
+|cada 10-14 minutos
+|-
+| De 22:00 a 23:00 || cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 13-22 minutos
+|-
+| De 11:00 a 22:00 || cada 10-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 11-16 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de soterramiento de la autovía A-5, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo, desde el 15 de enero de 2025 hasta fin de obras.''
+
+=== Sentido Colonia San Ignacio de Loyola ===
+Partiendo de la calle Maestro Guerrero, gira a la izquierda por la calle San Leonardo y de nuevo a la izquierda para incorporarse brevemente a la calle Princesa, para luego girar a la derecha por la [[Cuesta de San Vicente]].
+
+A continuación, la línea baja por esta calle hasta la Glorieta de San Vicente, donde toma el Paseo de la Virgen del Puerto hasta llegar a la intersección con la [[Calle de Segovia (Madrid)|calle Segovia]], donde gira a la derecha para franquear el [[río Manzanares]] por el [[Puente de Segovia]], al final del cual la línea sigue de frente por el Paseo de Extremadura, recorriendo la parte urbana y posteriormente incorporándose a la parte en que el paseo se convierte en la [[A-5]], circulando hasta la salida de Cuatro Vientos, en la que se incorpora a la avenida de la Aviación.
+
+Por esta avenida llega a la Colonia San Ignacio de Loyola, donde circula por las calles Navalmoral de la Mata, Salorino, Oliva de Plasencia y Blas Cabrera, estando su cabecera en esta última.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia San Ignacio de Loyola'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|5206}}
+|PLAZA DE ESPAÑA (C/ Maestro Guerrero, 6)
+|
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|854}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|599}} || Jardines de Sabatini || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|601}} || Cuesta de San Vicente || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|603}} || Príncipe Pío || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4070}} || Glorieta de San Vicente || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|
+|
+|-
+| {{Parada CRTM|606}} || Ermita Virgen del Puerto || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|608}} || Puente de Segovia || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|871}} || Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|873}} || Puerta del Ángel || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|-
+| {{Parada CRTM|875}} || Paseo de Extremadura-Guadarrama || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || ||
+|-
+| {{Parada CRTM|877}} || Paseo de Extremadura-Albéniz || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || ||
+|-
+| {{Parada CRTM|879}} || Alto de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|- bgcolor=Salmon
+| {{Parada CRTM|881}} || Paseo de Extremadura-El Greco|| {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/Interurbanos Madrid|511}} {{Línea/Interurbanos Madrid|512}} {{Línea/Interurbanos Madrid|513}} {{Línea/Interurbanos Madrid|514}} {{Línea/Interurbanos Madrid|516}} {{Línea/Interurbanos Madrid|518}} {{Línea/Interurbanos Madrid|521}} {{Línea/Interurbanos Madrid|522}} {{Línea/Interurbanos Madrid|523}} {{Línea/Interurbanos Madrid|524}} {{Línea/Interurbanos Madrid|525}} {{Línea/Interurbanos Madrid|528}} {{Línea/Interurbanos Madrid|534}} {{Línea/Interurbanos Madrid|538}} {{Línea/Interurbanos Madrid|539}} {{Línea/Interurbanos Madrid|541}} {{Línea/Interurbanos Madrid|545}} {{Línea/Interurbanos Madrid|546}} {{Línea/Interurbanos Madrid|547}} {{Línea/Interurbanos Madrid|548}} {{Línea/Interurbanos Madrid|551}} {{Línea/Interurbanos Madrid|581}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|882}} || Paseo de Extremadura-Villamanín|| {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|884}} || Surbatán|| {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|886}} || Colonia Lourdes|| {{Línea/EMT Madrid|36}} || ||
+|- bgcolor=Salmon
+| {{Parada CRTM|888}} ||Casa de Campo|| {{Línea/EMT Madrid|36}} || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small><ref name="casacampo">La [[estación de Casa de Campo]] tiene su acceso a 100-200 m de la parada en la intersección de la calle San Manuel con el Camino Viejo de Campamento</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|890}} || Paseo de Extremadura-Carretera Boadilla|| {{Línea/EMT Madrid|36}} || ||
+|- bgcolor=Orange
+|{{Parada CRTM|2255}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|5559}}
+|Lucero
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|158}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2259}}
+|Achicoria
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|158}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2556}}
+|Concejal Francisco Jiménez-Alhambra
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2558}}
+|Concejal Francisco Jiménez-Carboneras
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|4781}}
+|Concejal Francisco Jiménez-Berlanas
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|5186}}
+|Sepúlveda-Concejal Francisco Jiménez
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|5188}}
+|Sepúlveda-Los Yébenes
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51245}}
+|Casa de Campo
+|{{Línea/EMT Madrid|36}}
+|{{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small>
+|
+|-
+| {{Parada CRTM|892}} || Campamento || {{Línea/EMT Madrid|36}} {{Línea/Interurbanos Madrid|495}} {{Línea/Interurbanos Madrid|511}} {{Línea/Interurbanos Madrid|512}} {{Línea/Interurbanos Madrid|513}} {{Línea/Interurbanos Madrid|514}} {{Línea/Interurbanos Madrid|516}} {{Línea/Interurbanos Madrid|518}} {{Línea/Interurbanos Madrid|521}} {{Línea/Interurbanos Madrid|522}} {{Línea/Interurbanos Madrid|523}} {{Línea/Interurbanos Madrid|524}} {{Línea/Interurbanos Madrid|525}} {{Línea/Interurbanos Madrid|528}} {{Línea/Interurbanos Madrid|534}} {{Línea/Interurbanos Madrid|538}} {{Línea/Interurbanos Madrid|539}} {{Línea/Interurbanos Madrid|541}} {{Línea/Interurbanos Madrid|545}} {{Línea/Interurbanos Madrid|546}} {{Línea/Interurbanos Madrid|547}} {{Línea/Interurbanos Madrid|548}} {{Línea/Interurbanos Madrid|551}} {{Línea/Interurbanos Madrid|573}} {{Línea/Interurbanos Madrid|581}} || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small><ref name="campamento">El acceso a la [[estación de Campamento]] se encuentra en la Avenida del Padre Piquer, a unos 200 m de la parada</ref> ||
+|-
+| {{Parada CRTM|894}} || Paseo de Extremadura-Avenida de los Poblados || || ||
+|-
+| {{Parada CRTM|51079}}|| Paseo de Extremadura 382 || || ||
+|-
+| {{Parada CRTM|898}} || Paseo de Extremadura 392 || || ||
+|-
+| {{Parada CRTM|900}} || Paseo de Extremadura km. 8 || {{Línea/Interurbanos Madrid|560}} || ||
+|-
+| {{Parada CRTM|901}} || Aviación Española || || {{FFCC|MM 10|M}} <small>[[Estación de Aviación Española|Aviación Española]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|644}} || Avenida de la Aviación-Medina del Campo || {{Línea/EMT Madrid|139}} || ||
+|-
+| {{Parada CRTM|646}} || Base Aérea Cuatro Vientos || {{Línea/EMT Madrid|139}} || ||
+|-
+| {{Parada CRTM|3810}} || Avenida de la Aviación-Mirabel || {{Línea/EMT Madrid|139}} || ||
+|-
+| {{Parada CRTM|3808}} || Avenida de la Aviación-Navalmoral || || ||
+|-
+| {{Parada CRTM|905}} || Salorino-Navalmoral de la Mata || || ||
+|-
+| {{Parada CRTM|374}} || Oliva de Plasencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|138}}|| ||
+|-
+| {{Parada CRTM|375}} || SAN IGNACIO (C/ Blas Cabrera, 46) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de España ===
+La línea inicia su recorrido en la calle Blas Cabrera, dentro de la Colonia San Ignacio de Loyola, dentro de la cual recorre las calles Soledad Cazorla y Aldeanueva de la Vera hasta que desemboca en la avenida de la Aviación.
+
+De nuevo el recorrido es idéntico a la ida pero en sentido contrario hasta llegar a su cabecera excepto en Plaza de España, donde toma directamente las calles Reyes y Maestro Guerrero desde la Cuesta de San Vicente.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de España'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|375}} || SAN IGNACIO (C/ Blas Cabrera, 46) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|366}} || Blas Cabrera-Rafael Finat || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}}||  || 
+|-
+| {{Parada CRTM|906}} || Soledad Cazorla-Rafael Finat || || || 
+|-
+| {{Parada CRTM|907}} || Soledad Cazorla-Aldeanueva de la Vera || || || 
+|-
+| {{Parada CRTM|4334}} || Aldeanueva de la Vera || || || 
+|-
+| {{Parada CRTM|3809}} || Avenida de la Aviación-Navalmoral || {{Línea/EMT Madrid|139}}|| || 
+|-
+| {{Parada CRTM|5159}} || Avenida de la Aviación-Mirabel || {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}}||  || 
+|-
+| {{Parada CRTM|647}} || Base Aérea Cuatro Vientos || {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|909}} ||Avenida de la Aviación-Avenida de las Águilas || || || 
+|-
+| {{Parada CRTM|910}} || Aviación Española || {{Línea/Interurbanos Madrid|560}}
+| {{FFCC|MM 10|M}} <small>[[Estación de Aviación Española|Aviación Española]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|899}} || Paseo de Extremadura 445 || || || 
+|-
+| {{Parada CRTM|51080}}|| Paseo de Extremadura 441 || || || 
+|-
+| {{Parada CRTM|895}} || Paseo de Extremadura-Avenida Poblados || || || 
+|-
+| {{Parada CRTM|893}} || Campamento || || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small><ref name="campamento" /> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|891}} || Paseo de Extremadura-Carretera Boadilla|| {{Línea/EMT Madrid|36}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|889}} || Casa de Campo|| {{Línea/EMT Madrid|36}} || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small><ref name="casacampo" /> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|887}} || Colonia Lourdes|| {{Línea/EMT Madrid|36}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|885}} || Surbatán|| {{Línea/EMT Madrid|36}} || || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|883}} || El Olivillo|| {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|911}} || Avenida de Portugal|| {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Orange
+|{{Parada CRTM|5192}}
+|Sepúlveda-Los Yébenes
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|SE3}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|5187}}
+|Sepúlveda-Concejal Francisco Jiménez
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|5381}}
+|Concejal Francisco Jiménez-Berlanas
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|4782}}
+|Concejal Francisco Jiménez-Carboneras
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2557}}
+|Concejal Francisco Jiménez-Alhambra
+|{{Línea/EMT Madrid|55}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2260}}
+|Achicoria
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|158}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2258}}
+|Lucero
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|158}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2256}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}}
+|
+|
+|-
+| {{Parada CRTM|880}} || Alto de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small>||
+|-
+| {{Parada CRTM|878}} || Paseo de Extremadura-Albéniz || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|876}} || Paseo de Extremadura-Guadarrama || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|874}} || Puerta del Ángel || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>||
+|-
+| {{Parada CRTM|872}} || Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|609}}|| Puente de Segovia || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+| {{Parada CRTM|607}}||Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5246}}|| Cuesta de San Vicente || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}
+| ||
+|-
+| {{Parada CRTM|742}}|| Jardines de Sabatini || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|855}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5206}}
+|PLAZA DE ESPAÑA (C/ Maestro Guerrero, 6)
+|
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|39]]

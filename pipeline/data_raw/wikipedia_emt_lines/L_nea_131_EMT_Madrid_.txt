@@ -1,0 +1,239 @@
+{{Ficha de transporte público/Bus
+|ciudad = [[Madrid]]
+|distritos = [[Latina (Madrid)|Latina]], [[Carabanchel]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Campamento|Campamento]]
+|fin = [[Villaverde Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,2 km (Ida)<br/>10,7 km (Vuelta)
+|paradas = 32 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 05:50 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15 (Ida)<br/>23:45 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6131H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6131H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__131_A__ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L131.kmz KMZ Rutas CRTM]
+|imagen=Bus línea 131EMT Madrid.jpg
+|estado=En servicio
+|circula=Todos los días
+|inauguración=9 de septiembre de 1980
+|depósitos=C.O. Carabanchel}}
+La línea '''131''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Campamento]] con [[Villaverde Alto]].
+
+== Características ==
+La línea comunica a los habitantes del [[Aluche|barrio de Aluche]] y la mayor parte de la [[avenida de los Poblados]] con [[Orcasitas]] y [[Villaverde Alto]].
+
+Esta línea se creó el 9 de septiembre de 1980, y surge de la municipalización de la línea periférica P31,<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> que circulaba entre Campamento y Villaverde Alto atravesando vías del barrio de Aluche, la avenida de los Poblados, se adentraba en Carabanchel Bajo, seguía por la carretera de Carabanchel a Andalucía (hoy parte de la avenida de los Poblados) y la carretera de Madrid a Villaverde (hoy calle de Eduardo Barreiros) hasta llegar a Villaverde Alto. Junto con las líneas P29 y P30, fue una de las tres últimas líneas periféricas privadas que pasaron a la [[Empresa Municipal de Transportes de Madrid|EMT]].
+
+Esta línea tenía una variante con raya roja que se dirigía al Hospital 12 de Octubre en lugar de [[Villaverde Alto]] cuando llegaba al cruce de la avenida de los Poblados con la calle del Doctor Tolosa Latour. En los años 90, la línea 131 con raya roja desapareció para dar lugar a la línea [[Línea 121 (EMT Madrid)|121]], y la línea 131 dejó de circular por el interior del barrio de Aluche para hacerlo por la avenida del Padre Piquer y la avenida de los Poblados.
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 10-17 minutos
+|-
+| De 20:00 a 23:00 || cada 17-26 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 16-26 minutos
+|-
+| De 11:00 a 20:00 || cada 16-20 minutos
+|-
+|De 20:00 a 23:00
+|cada 20-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-30 minutos
+|-
+| De 10:00 a 20:00 || cada 20-24 minutos
+|-
+|De 20:00 a 23:00
+|cada 24-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Alto ===
+[[Archivo:Bus línea 131 EMT Madrid.jpg|miniaturadeimagen|Autobús de línea, con destino Villaverde Alto]]
+La línea inicia su recorrido en la calle Seseña, próxima a la [[estación de Campamento]] de [[Metro de Madrid]]. Desde aquí sale a la avenida del Padre Piquer girando a la izquierda, y por ella sale a la avenida de los Poblados, que toma en dirección sureste, abandonándola temporalmente para circular por la avenida de Carabanchel Bajo y la calle Antonia Rodríguez Sacristán, al final de la cual vuelve a ella, circulando hasta la intersección con la avenida de Rafaela Ybarra, donde gira a la izquierda para incorporarse a ésta.
+
+A continuación, circula por esta avenida hasta el final, siguiendo de frente por la carretera de Carabanchel a Villaverde, por la que llega a [[Villaverde Alto]], entrando al casco histórico de [[Villaverde]] por la avenida Real de Pinto. Abandona la avenida girando a la derecha por la calle del Doctor Pérez Domínguez, por la que llega a la plaza de Ágata, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5301}} || CAMPAMENTO (C/ Seseña, 78) || || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3208}} || Empalme || {{Línea/EMT Madrid|H}} || {{FFCC|MM 5|M}} <small>[[Estación de Empalme|Empalme]]</small> ||
+|-
+| {{Parada CRTM|3211}} || Avenida de los Poblados-Guareña || || || 
+|-
+| {{Parada CRTM|3209}} || Avenida de los Poblados-Aluche || {{Línea/EMT Madrid|H}} {{Línea/Interurbanos Madrid|561}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|561B}} {{Línea/Interurbanos Madrid|562}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|564}} || || 
+|-
+| {{Parada CRTM|658}}|| Intercambiador de Aluche || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|660}}|| Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || || 
+|-
+| {{Parada CRTM|662}}|| Polideportivo Las Cruces || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || || 
+|-
+| {{Parada CRTM|3187}}|| Plaza del Parterre || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|2463}}|| Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}} {{Línea/Interurbanos Madrid|485}}|| || 
+|-
+| {{Parada CRTM|2461}}|| Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2459}}|| Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2457}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|3186}}|| Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|121}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|3185}}|| Metro San Francisco || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|3183}}|| Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}}|| || 
+|-
+| {{Parada CRTM|3181}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3180}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3178}}|| Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3139}}|| Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|3141}}|| Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|1963}}|| Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}}|| || 
+|-
+|{{Parada CRTM|1957}}
+|Rafaela Ybarra-Cestona
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}}
+|
+|
+|-
+| {{Parada CRTM|1958}}|| Unidad || {{Línea/EMT Madrid|6}}|| ||
+|-
+| {{Parada CRTM|1959}}|| Rafaela Ybarra-Alzola || {{Línea/EMT Madrid|6}}|| ||
+|-
+| {{Parada CRTM|292}}|| Rafaela Ybarra-Centro Comercial || {{Línea/EMT Madrid|6}}|| ||
+|-
+| {{Parada CRTM|5465}}|| Rafaela Ybarra-Centro de mayores || || ||
+|-
+|{{Parada CRTM|4626}}
+|Rafaela Ybarra acceso Peugeot
+|
+|
+|
+|-
+|{{Parada CRTM|3215}}
+|Carretera de Villaverde-Centro escolar
+|
+|
+|
+|-
+| {{Parada CRTM|4237}}|| Carretera de Villaverde-Puebla Sanabria || || ||
+|-
+| {{Parada CRTM|3217}} || Puente Alcocer || || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1195}}|| Doctor Pérez Domínguez || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1196}} ||VILLAVERDE ALTO (Pza. Ágata, 6) 
+| {{Línea/EMT Madrid|86}} || ||
+|}
+
+=== Sentido Campamento ===
+[[Archivo:131 en Campamento.2jpg.webp|miniaturadeimagen|Autobús de línea en su cabecera de Campamento]]
+La línea inicia su recorrido en la plaza de Ágata, desde la cual sale por la calle del Doctor Martín Arévalo hasta girar a la izquierda por la avenida Real de Pinto. 
+
+A partir de aquí, el recorrido es igual a la ida pero en sentido contrario (Ctra. Carabanchel a Villaverde, Avda. Rafaela Ybarra, Avda. Poblados, Antonia Rodríguez Sacristán, Avda. Carabanchel Bajo, Avda. Poblados y Avda. Padre Piquer) hasta aproximarse a la cabecera, girando a la derecha por la calle Escalona y a la izquierda por la calle Seseña, donde está su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Campamento'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1196}} ||VILLAVERDE ALTO (Pza. Ágata, 6)
+| {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1198}} || Doctor Martín Arévalo || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|3218}} || Puente Alcocer || || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]] ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4238}} || Carretera de Villaverde-Puebla Sanabria || || || 
+|-
+| {{Parada CRTM|3216}} || Carretera de Villaverde-Centro escolar || || || 
+|-
+|{{Parada CRTM|4627}}
+|Rafaela Ybarra acceso Peugeot
+|
+|
+|
+|-
+|{{Parada CRTM|5455}}
+|Rafaela Ybarra-Centro de mayores
+|
+|
+|
+|-
+| {{Parada CRTM|3736}}|| Rafaela Ybarra-Centro Comercial || {{Línea/EMT Madrid|60}}|| ||
+|-
+| {{Parada CRTM|3214}}|| Rafaela Ybarra-Alzola || || ||
+|-
+| {{Parada CRTM|3213}}|| Unidad || || ||
+|-
+| {{Parada CRTM|2842}}|| Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}}|| ||
+|-
+| {{Parada CRTM|3176}}|| Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|3142}}|| Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|3140}}|| Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|3177}}|| Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}}|| ||
+|-
+| {{Parada CRTM|3179}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}}|| ||
+|-
+| {{Parada CRTM|5057}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}}|| ||
+|-
+| {{Parada CRTM|3182}}|| Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|3184}}|| Metro San Francisco || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2453}}|| Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|2456}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2458}}|| Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2460}}|| Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2462}}|| Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|667}}|| Plaza del Parterre || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|663}}|| Polideportivo Las Cruces || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|661}}|| Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|659}}|| Intercambiador de Aluche || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|139}}|| {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3210}}|| Avenida de los Poblados-Aluche || || ||
+|-
+| {{Parada CRTM|3212}}|| Avenida de los Poblados-Guareña || || ||
+|-
+| {{Parada CRTM|2325}}|| Empalme
+ || {{Línea/EMT Madrid|36}} {{Línea/Interurbanos Madrid|573}} || {{FFCC|MM 5|M}} <small>[[Estación de Empalme|Empalme]]</small> ||
+|-
+| {{Parada CRTM|4632}} || Campamento || || ||
+|-
+| {{Parada CRTM|5301}} || CAMPAMENTO (C/ Seseña, 78) || || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|131]]

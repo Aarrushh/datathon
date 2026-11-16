@@ -1,0 +1,249 @@
+{{no confundir|la [[Línea 002 (EMT Madrid)|línea 002]]}}
+{{Ficha de transporte público/Bus
+|imagen = 22 de marzo 2020-Calle Alcala-Madrid-02.jpg
+|mapa = Maps - ES - Madrid - Línea 2 (EMT Madrid).svg
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]] y [[Retiro (Madrid)|Retiro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[Avenida de la Reina Victoria (Madrid)|Reina Victoria]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,1 km (Ida)<br/>8,3 km (Vuelta)
+|paradas = 31 (Ida)<br>30 (Vuelta)
+|primera_expedición = 06:00 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6002H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6002H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__2_A__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L2.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''2''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con la [[avenida de la Reina Victoria]].
+
+== Características ==
+[[Archivo:Línea 2 en Gran Vía (Madrid) agosto 2021 www.autobusesbcn.es.jpg|alt=Línea 2 en Gran Vía (Madrid), agosto de 2021.|miniaturadeimagen|275x275px|Línea 2 en Gran Vía (Madrid), agosto de 2021.]]
+La línea 2 es una línea pensada para unir sus cabeceras con el centro de la ciudad más que para unirlas entre sí, pues el tiempo de trayecto entre las mismas no baja de la media hora en hora valle. Es una línea que comunica directamente el corazón de los barrios de Vallehermoso y Gaztambide con la [[Gran Vía (Madrid)|Gran Vía]] así como el entorno de las calles [[Calle del Doctor Esquerdo|Doctor Esquerdo]] y O'Donnell.
+
+Al crearse la línea, esta tenía una variante, señalizada con un 2 tachado con una línea roja. Para diferenciarse ambas líneas sus tablillas rezaban ''Reina Victoria - Manuel Becerra (por O'Donnell)'' para la línea principal y ''Reina Victoria - Doctor Esquerdo (por Ibiza)'' para la variante.
+
+Con la instalación generalizada de los teleindicadores electrónicos en la flota de autobuses, las líneas que eran variantes o ramales señalizados con raya roja o verde cambiaron su numeración, de modo que la línea 2 dejó de tener tal variante y su denominación cambió a la actual de ''Pza. Manuel Becerra - Avda. Reina Victoria''.
+
+Esta línea coincide en casi la totalidad de su recorrido con la [[Línea 202 (EMT Madrid)|línea 202]], sucesora de la antigua variante de la línea 2, compartiendo recorrido ambas desde la cabecera en la avenida de la Reina Victoria hasta la intersección de la calle O'Donnell y la avenida de Menéndez Pelayo, donde se separan.
+
+Dado que las frecuencias de paso de ambas líneas son iguales, en su recorrido hacia la cabecera de la avenida de Reina Victoria se procesan como una sola desde la [[calle de Alcalá]], de modo que los indicadores del tiempo que falta indican solo ''2 Reina Victoria'' ya sea un bus de la línea 2 o la 202. En octubre de 2012, esta línea se fusiona con la [[Línea 202 (EMT Madrid)|202]], al ser coincidentes ambas líneas en el 90% de su recorrido, motivo por el cual la 2 deja de ir directa por O'Donnell, yendo en su lugar por Sáinz de Baranda (dirección Manuel Becerra) e Ibiza (dirección Reina Victoria), mientras que la 202 desaparece.<ref>{{Cita web|url=https://ia601504.us.archive.org/24/items/nueva-linea-2/LINEA%202.pdf|título=Unificación líneas 2 y 202|autor=EMT Madrid|fecha=14-09-2012}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 ||cada 7-14 minutos
+|-
+| De 08:00 a 20:00 ||cada 7-10 minutos
+|-
+| De 20:00 a 23:00 ||cada 7-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 ||cada 10-25 minutos
+|-
+| De 11:00 a 20:00 ||cada 11-13 minutos
+|-
+| De 20:00 a 23:00 ||cada 11-17 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 ||cada 16-30 minutos
+|-
+| De 11:00 a 20:00 ||cada 13-17 minutos
+|-
+| De 20:00 a 23:00 ||cada 15-19 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Avenida de la Reina Victoria ===
+La línea inicia su recorrido en la Plaza de Manuel Becerra en las dársenas situadas al inicio de la [[calle del Doctor Esquerdo]], desde las cuales enfila por dicha calle hacia el sur, hasta el Hospital Gregorio Marañón.
+
+A continuación, gira a la derecha por la calle Ibiza, que recorre hasta que desemboca en la calle de Narváez para girar a la derecha y recorrer hasta la intersección con la calle de O'Donnell donde gira a la izquierda para recorrer dicha calle hasta tomar la [[calle de Alcalá]] atraviesa la [[Plaza de Cibeles]] para poco después incorporarse a la [[Gran Vía (Madrid)|Gran Vía]], que recorre en su totalidad hasta la [[Plaza de España (Madrid)|Plaza de España]], donde continúa su recorrido por la [[Calle de la Princesa (Madrid)|calle de la Princesa]].
+
+Desde Princesa gira a la derecha por la calle Mártires de Alcalá y circula por esta y por Blasco de Garay (su continuación tras cruzarse con la calle Alberto Aguilera) hasta girar de nuevo a la derecha por la calle Fernández de los Ríos.
+
+Posteriormente gira a la izquierda para incorporarse a la calle Vallehermoso, que recorre hasta el final siguiendo por la calle Santander (continuación tras el cruce con la avenida de Filipinas). Gira a la izquierda de nuevo para incorporarse a la calle Juan Vigón, que recorre en su totalidad, atravesando el cruce con el Paseo de San Francisco de Sales para seguir por la calle General Ampudia, que recorre en su totalidad tomando al final de la misma la avenida del Valle hasta que desemboca en la avenida de Reina Victoria.
+
+Por la avenida de Reina Victoria circula en dirección este durante unos 200 m hasta girar por la calle Guzmán el Bueno, donde tiene su cabecera frente a la Delegación de Hacienda.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Reina Victoria'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3811}} || MANUEL BECERRA || {{Línea/EMT Madrid|71}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|148}} || Doctor Esquerdo-Goya || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|150}} || Casa de la Moneda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1256}} || Hospital Gregorio Marañón || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|199}} || Ibiza-Maiquez || || ||
+|-
+| {{Parada CRTM|2157}} || Narváez-Ibiza || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} ||{{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|156}} || O'Donnell-Narváez || {{Línea/EMT Madrid|28}} || ||
+|-
+| {{Parada CRTM|158}} || O'Donnell-Retiro || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|28}}|| ||
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}}<br/>{{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5135}} || Círculo de Bellas Artes || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}
+| ||
+|-
+| {{Parada CRTM|5137}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}||{{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+|{{Parada CRTM|9}}
+|Gran Vía-Callao
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|168}}|| Santo Domingo||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid 0|001}}||{{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>||
+|-
+|{{Parada CRTM|283}}|| Gran Vía-Plaza de España ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid 0|001}}  || rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1750}} || Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{ Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}} 
+|-
+| {{Parada CRTM|172}} || Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+| {{Parada CRTM|175}} || Mártires de Alcalá || || ||
+|-
+| {{Parada CRTM|176}} || Argüelles || ||{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|177}} || Blasco de Garay-Centro Mayores || || ||
+|-
+| {{Parada CRTM|4477}} || Galileo || || ||
+|-
+| {{Parada CRTM|4478}} || Vallehermoso-Donoso Cortés || || ||
+|-
+| {{Parada CRTM|4479}} || Vallehermoso-Cea Bermúdez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|180}} || Vallehermoso-Islas Filipinas || || ||
+|-
+| {{Parada CRTM|181}} || Estadio Vallehermoso || || ||
+|-
+| {{Parada CRTM|182}} || Melquíades Álvarez || || ||
+|-
+| {{Parada CRTM|183}} || General Ampudia || || ||
+|-
+| {{Parada CRTM|184}} || Avenida del Valle || || ||
+|-
+| {{Parada CRTM|185}} || Metro Guzmán el Bueno || {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|F}} || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|186}} || REINA VICTORIA (C/ Guzmán el Bueno, 139) || || ||
+|}
+
+=== Sentido Plaza de Manuel Becerra ===
+[[Archivo:Mercedes-Benz Citaro, EMT Madrid (2nd generation).jpg|miniaturadeimagen|275x275px|Un autobús prestando servicio en la línea]]
+La línea inicia su recorrido en la calle Guzmán el Bueno junto a la Delegación de Hacienda y recorre esta calle en su totalidad hasta desembocar en la calle Alberto Aguilera, incorporándose inmediatamente a la calle Serrano Jover hasta desembocar en la [[Calle de la Princesa (Madrid)|calle de la Princesa]], que recorre en su totalidad hasta la [[Plaza de España (Madrid)|Plaza de España]]. A continuación recorre la [[Gran Vía (Madrid)|Gran Vía]] entera hasta salir a la [[calle de Alcalá]].
+
+Al tomar la [[calle de Alcalá]] atraviesa la [[Plaza de Cibeles]] y pasa junto a la [[Puerta de Alcalá]] girando unos 500 m después hacia la calle O'Donnell, que recorre hasta la calle Narváez para girar a la derecha y recorrer hasta la intersección con Sáinz de Baranda donde gira a la izquierda y recorre dicha calle hasta llegar a la intersección con la calle Doctor Esquerdo, nuevo giro a la izquierda para incorporarse a esta calle y llegar a la Plaza de Manuel Becerra, donde acaba su recorrido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Manuel Becerra'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|186}} || REINA VICTORIA (C/ Guzmán el Bueno, 139) || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|187}} || Guzmán el Bueno-San Francisco de Sales || || ||
+|-
+| {{Parada CRTM|188}} || Melquíades Álvarez || {{Línea/EMT Madrid|12}} || ||
+|-
+| {{Parada CRTM|189}} || Metro Islas Filipinas || || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|190}}
+|Guzmán el Bueno-Fernández de los Ríos
+|
+|
+|
+|-
+| {{Parada CRTM|191}}|| Guzmán el Bueno-Meléndez Valdés || || ||
+|-
+| {{Parada CRTM|192}}|| Argüelles || ||{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|193}}|| Princesa-Rey Francisco || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}|| ||
+|-
+| {{Parada CRTM|173}}|| Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+|{{Parada CRTM|741}}
+|Plaza de España
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|171}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}}
+|-
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>||
+|-
+| {{Parada CRTM|723}}|| Gran Vía-Callao || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|724}}|| Gran Vía-Montera ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+|{{Parada CRTM|5138}}
+|Gran Vía-Pedro Zerolo
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+|{{Parada CRTM|164}}|| Círculo de Bellas Artes ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}|| ||
+|-
+| {{Parada CRTM|70}}|| Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref>El acceso está en la calle Alcalá próximo a la esquina con Paseo del Prado, a 100-200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|174}}|| Alcalá-Retiro || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|28}}|| ||
+|-
+| {{Parada CRTM|3686}}|| O'Donnell-Retiro || {{Línea/EMT Madrid|28}}|| ||
+|-
+| {{Parada CRTM|157}}|| O'Donnell-Narváez || {{Línea/EMT Madrid|28}}|| ||
+|-
+| {{Parada CRTM|2156}}|| Narváez-Ibiza || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}}||{{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|2158}}|| Sainz de Baranda-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|215}}|| ||
+|-
+| {{Parada CRTM|2160}}|| Sainz de Baranda-Maiquez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|215}}|| ||
+|-
+| {{Parada CRTM|2162}}|| Metro Sainz de Baranda || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|215}}|| {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1257}}|| Hospital Gregorio Marañón || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}}|| ||
+|-
+| {{Parada CRTM|5822}}|| Doctor Esquerdo-O'Donnell || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}}|| ||
+|-
+| {{Parada CRTM|151}}|| Casa de la Moneda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}}
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|149}} || Doctor Esquerdo-Goya || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|3811}} || MANUEL BECERRA || {{Línea/EMT Madrid|71}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Guzmán el Bueno|Guzmán el Bueno]] con los recorridos de las líneas de autobuses, entre las que aparece el '''2'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|2]]

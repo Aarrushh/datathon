@@ -1,0 +1,253 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea_10_(EMT_Madrid)_-_8919.jpg
+|mapa = Mapa línea 10 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Banco de España|Cibeles]]
+|fin = [[Palomeras Bajas|Palomeras]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,9 km (Ida)<br/>9,0 km (Vuelta)
+|paradas = 32 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6010H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6010H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__10___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L10.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Entrevías|inauguración=11 de junio de 1949}}
+La línea '''10''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Cibeles]] con el barrio de [[Palomeras Bajas]], en el distrito de [[Puente de Vallecas]].
+
+== Historia ==
+La primitiva línea 10 fue puesta en servicio el 11 de junio de 1949 para unir Vallecas con Cibeles en dos tramos: ''Puente de Vallecas'' ''- Cánovas'' y ''Alfonso XII'' ''- Cibeles''. En 1955 este servicio pasó a depender de la empresa Troval, S.A. Dos años después, la línea volvería a ser gestionada por EMT, uniendo Cibeles con la Colonia del Perpetuo Socorro.
+
+Posteriormente, se crearon dos variantes de la misma, señaladas con el número 10 tachado con una raya roja y verde respectivamente. Apenas compartían recorrido con la línea original y las frecuencias eran muy diferentes.
+
+* La línea 10 con raya roja tenía el recorrido ''Pacífico - Palomeras'', y fue creada en 1961. Inicialmente, solo prestaba servicio los días laborables en las horas punta de la mañana y la tarde. Con el tiempo, pasó a operar todos los días de la semana y de forma continua.
+* La línea 10 con raya verde realizaba la ruta ''Puente de Vallecas - Colonia San Francisco'', y fue creada el 1 de diciembre de 1980.
+
+Tras la implantación de teleindicadores electrónicos que hacían difícil la tarea de mostrar el número tachado en rojo o verde, en el año 2000 cambiaron las denominaciones por 310 (10 con raya roja) y 410 (10 con raya verde), con iguales frecuencias y recorridos. La línea [[Línea 310 (EMT Madrid)|310]] sigue existiendo, pero la 410 desapareció en 2003.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/08/13/nuestra-linea-10-conexion-centro-vallecas/|título=Nuestra línea 10: conexión Centro – Vallecas|fechaacceso=2025-08-18|fecha=2025-08-13|sitioweb=El blog de EMT {{!}} Nos mueve Madrid|idioma=es}}</ref>
+
+El 9 de enero de 2012 su itinerario se amplió, en sentido Palomeras, desde su antigua cabecera (situada en la avenida de Buenos Aires con Villalobos) hasta la calle de Sabrina (donde se ubicó una nueva terminal), muy cerca de la estación de Cercanías de El Pozo. Esta prolongación, que se realizó a través de las avenidas de Buenos Aires y Parque de Palomeras Bajas, tenía como objeto mejorar su intermodalidad facilitando el acceso a dicha estación. Asimismo, esta acción mejoró la oferta de servicio de la EMT en el barrio de Palomeras Bajas (distrito Puente de Vallecas). La denominación, horario y frecuencias de la línea no experimentaron cambios. Este itinerario contó con cuatro paradas nuevas.<ref>{{Cita web|url=https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/Las-lineas-10-y-106-amplian-su-recorrido/?vgnextfmt=default&vgnextoid=d201a33fd8da4310VgnVCM2000000c205a0aRCRD&vgnextchannel=a12149fa40ec9410VgnVCM100000171f5a0aRCRD|título=Las líneas 10 y 106 amplían su recorrido - Ayuntamiento de Madrid|fechaacceso=18 de agosto de 2020|sitioweb=www.madrid.es|idioma=es}}</ref>
+
+El 20 de diciembre del 2018 la línea modificó su itinerario en la calle Arroyo del Olivar en sentido centro, para subir por la calle Puerto de Pajares en vez de la calle Dr. Fernando P. de Rivera como hacía hasta entonces.
+
+== Características ==
+[[Archivo:10_EMT_Madrid.jpg|thumb|Junto a la estación de Atocha, agosto de 2020 |275px]]
+La línea 10 es radial, conecta el centro con un distrito periférico, siendo, entre las líneas de autobús que dan servicio al distrito [[Puente de Vallecas]], aquella que más se acerca a la [[Puerta del Sol (Madrid)|Puerta del Sol]].
+
+Antes de llegar a Palomeras, la línea pasa junto a la [[estación de Atocha]], atraviesa el distrito de [[Retiro (Madrid)|Retiro]] y el [[Puente de Vallecas]]. Es la única línea que circula por la calle Cavanilles ([[Retiro (Madrid)|Retiro]]), la calle Arroyo del Olivar, la avenida de Palomeras y la calle de los Extremeños ([[Puente de Vallecas]])
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 6-11 minutos
+|-
+| De 07:00 a 20:00 || cada 6-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 8-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 13-21 minutos
+|-
+| De 10:00 a 22:00 || cada 10-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 13-21 minutos
+|-
+| De 10:00 a 21:00 || cada 11-14 minutos
+|-
+|De 21:00 a 23:00
+|cada 12-18 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Palomeras ===
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+La línea inicia su recorrido en la [[Plaza de Cibeles]], en las dársenas situadas junto al [[Paseo del Prado]], por el que sale girando a la izquierda. Lo recorre entero hasta la Plaza del Emperador Carlos V, donde gira a la izquierda para incorporarse al Paseo de la Infanta Isabel y su continuación (Paseo de la Reina Cristina).
+
+Al final de este paseo llega a la Plaza de Mariano de Cavia, donde toma la salida hacia la calle de Cavanilles, que recorre entera hasta llegar a [[Calle del Doctor Esquerdo|Doctor Esquerdo]], calle por la que circula girando a la derecha para poco después girar a la izquierda e incorporarse a la [[avenida de la Ciudad de Barcelona]].
+
+Recorre esta calle hasta pasar bajo el [[Puente de Vallecas]], entrando en el distrito homónimo por la avenida de la Albufera, que abandona enseguida al girar a la derecha bajando por la avenida del Monte Igueldo.
+
+Desde esta avenida gira a la izquierda por la calle Martínez de la Riva, y bajando un poco por esta gira por la calle Monte Perdido para incorporarse a la calle Arroyo del Olivar.
+
+A continuación, recorre la calle Arroyo del Olivar hasta su intersección con la avenida de Buenos Aires, por la que baja hasta la intersección con la avenida de Palomeras, por la que circula hasta el final, continuando por la calle de los Extremeños, que también recorre hasta el final girando a la derecha por la avenida de Rafael Alberti y su continuación, la calle Villalobos. Al final de esta calle sale a la avenida de Miguel Hernández girando a la derecha, y continúa por Puerto de Balbarán hacia la calle de Sabrina, donde finaliza su recorrido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Palomeras'''
+! Código !! Parada !! Coincidente con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5442}} || CIBELES (dársenas junto [[Paseo del Prado|Pº Prado]]) || || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|77}} || Neptuno || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|79}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1401}} || Estación de Atocha || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|2046}}|| Basílica de Atocha|| {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C2}} {{Línea/Largo Recorrido VAC|VAC-246}}|| || 
+|- bgcolor=Orange
+|{{Parada CRTM|1402}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2048}} || Reina Cristina || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|2050}} || Mariano de Cavia || || || 
+|-
+| {{Parada CRTM|2052}} || Cavanilles-Abtao || || || 
+|-
+| {{Parada CRTM|1435}} || Doctor Esquerdo-Cavanilles || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1437}}|| Pacífico || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2059}} || Monte Igueldo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|2091}} || Martínez de la Riva || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|4861}} || Arroyo del Olivar-Monte Perdido || || || 
+|-
+| {{Parada CRTM|2064}} || Arroyo del Olivar-Carlos Martín Álvarez || || || 
+|-
+| {{Parada CRTM|2066}} || Arroyo del Olivar-Muñoz Díaz || || || 
+|-
+| {{Parada CRTM|2068}} || Parque de Azorín || || || 
+|-
+| {{Parada CRTM|2070}}|| Buenos Aires-Palomeras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-((Linea/EMT Madrid|136}}
+| {{Parada CRTM|2072}}||  Pedro Laborde-Palomeras || || || 
+|-
+| {{Parada CRTM|4540}} || Parque de la Constitución || || || 
+|-
+| {{Parada CRTM|2075}} || Pablo Neruda-Avenida de Palomeras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2077}} || Extremeños || || || 
+|-
+| {{Parada CRTM|2079}} || Biblioteca Miguel Hernández || || || 
+|-
+| {{Parada CRTM|2081}} || Aragoneses || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2083}} || Leoneses || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2085}} || Villalobos  || {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2087}} || Pablo Neruda-Villalobos  || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|4517}} || Mogambo  || || || 
+|-
+| {{Parada CRTM|2106}} || Parque de Palomeras  || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|5774}} || PALOMERAS (C/ Sabrina) || || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small> ||
+|}
+
+=== Sentido Plaza de Cibeles ===
+La línea inicia su recorrido en la calle Sabrina con Puerto de Balbarán, desde donde continúa por avenida del Parque de Palomeras Bajas hacia la avenida de Buenos Aires. Sube por la misma hasta girar a la derecha por la avenida de Pablo Neruda y de nuevo a la derecha para incorporarse a la calle Villalobos, que recorre entera siguiendo de frente por la avenida de Rafael Alberti hasta que gira a la izquierda por la calle Luis Buñuel. Al final de ésta, gira de nuevo a la izquierda por la avenida de Pablo Neruda y poco después a la derecha por la avenida de Palomeras.
+
+Desde este punto, el recorrido es igual al de ida pero en sentido contrario hasta que llega al final del su paso por la calle Arroyo del Olivar, donde gira a la derecha por la calle Puerto de Pajares, saliendo a la avenida de la Albufera por la misma.
+
+Pasando bajo el [[Puente de Vallecas]], su recorrido es de nuevo igual al de ida pero en sentido contrario hasta que llega a su cabecera en la [[Plaza de Cibeles]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Cibeles'''
+! Código !! Parada !! Coincidente con  !! Conexión con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5774}}|| PALOMERAS (C/ Sabrina) || || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small>||
+|-
+| {{Parada CRTM|2109}} || Parque de Palomeras || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|2577}} || Buenos Aires-Mogambo || {{Línea/EMT Madrid|57}} || || 
+|-
+| {{Parada CRTM|2088}} || Pablo Neruda-Villalobos || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|144}} ||  ||
+|-
+| {{Parada CRTM|2086}} || Villalobos || {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2084}} || Leoneses || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2082}} || Aragoneses || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2080}}|| Biblioteca Miguel Hernández || || || 
+|-
+| {{Parada CRTM|2078}}|| Extremeños || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2076}} || Pablo Neruda-Avenida de Palomeras || || || 
+|-
+| {{Parada CRTM|2074}} || Parque de la Constitución || || || 
+|-
+| {{Parada CRTM|2073}} || Pedro Laborde-Palomeras || || || 
+|-
+| {{Parada CRTM|2071}} || Buenos Aires-Palomeras || {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|2069}} || Parque de Azorín || || || 
+|-
+| {{Parada CRTM|2067}} || Arroyo del Olivar-Muñoz Díaz || || || 
+|-
+| {{Parada CRTM|2065}} || Arroyo del Olivar-Carlos Martín Álvarez || || || 
+|-
+| {{Parada CRTM|2063}} || Arroyo del Olivar-Sierra Carbonera || || || 
+|-
+| {{Parada CRTM|5681}}|| Arroyo del Olivar-Puerto de Pajares || || || 
+|-
+| {{Parada CRTM|1002}} || Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|4864}} || Puente de Vallecas || {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|3720}}|| Pacífico || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2055}} || Doctor Esquerdo-Cavanilles || || || 
+|-
+| {{Parada CRTM|2053}} || Cavanilles-Abtao || || || 
+|-
+| {{Parada CRTM|2051}} || Mariano de Cavia || || || 
+|-
+|{{Parada CRTM|2049}}
+|Reina Cristina
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+|{{Parada CRTM|2047}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2045}} || Estación de Atocha || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|5453}} || Ministerio de Agricultura || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|82}} || Prado-Atocha || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|5511}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|78}} || Neptuno || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|5442}} || CIBELES (dársenas junto [[Paseo del Prado|Pº Prado]]) || || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]  
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|10]]

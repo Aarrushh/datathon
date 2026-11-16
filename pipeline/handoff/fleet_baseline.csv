@@ -1,0 +1,7 @@
+as_of_date,technology,size,n_buses,mean_age_years,max_age_years,age_0_4,age_5_9,age_10_14,age_15_plus,zero_emission,class,source
+2025-12-31,CNG,articulated,85,10.16,13.25,0,54,31,0,False,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"
+2025-12-31,CNG,other,13,14.25,14.82,0,0,13,0,False,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"
+2025-12-31,CNG,standard,1650,6.35,15.12,520,1049,73,8,False,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"
+2025-12-31,battery-electric,other,44,3.75,7.01,26,18,0,0,True,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"
+2025-12-31,battery-electric,standard,408,2.83,7.91,358,50,0,0,True,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"
+2025-12-31,hydrogen,standard,10,0.88,0.91,10,0,0,0,True,D,"EMT open data, fleet history (data_raw/fleet/vehicles.csv), rule dateIni <= date < dateEnd"

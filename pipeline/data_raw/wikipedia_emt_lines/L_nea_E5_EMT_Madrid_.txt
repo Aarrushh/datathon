@@ -1,0 +1,151 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #DF7626
+|imagen = Bus línea E5 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[El Cañaveral]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 13 (Ida)<br/> 15 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6405H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6405H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/tu-transporte-publico/autobuses-emt/lineas/6__405___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE5.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|nº_autobuses=13|depósitos=C.O. Fuencarral}}
+La línea '''E5''' (a efectos de numeración interna, ''405'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con el barrio de [[El Cañaveral]] ([[Vicálvaro]]).
+
+== Características ==
+Fue puesta en servicio el 17 de marzo de 2021.<ref>{{cita web|url=https://www.emtmadrid.es/Ficheros/L-E5-DossierPresentacion-17Mar21-v3.aspx|título=Dossier de la línea E5|fechaacceso=16 de marzo de 2021|fecha=16 de marzo de 2021|obra=EMT Madrid|urlarchivo=https://web.archive.org/web/20210316185716/https://www.emtmadrid.es/Ficheros/L-E5-DossierPresentacion-17Mar21-v3.aspx|fechaarchivo=16 de marzo de 2021|deadurl=}}</ref> La línea tiene carácter exprés, aunque atraviesa la zona de Vicálvaro. Es la segunda línea urbana en servir al barrio tras la creación del SE723 el 17 de octubre de 2018 (desde marzo de 2020, [[línea 159 (EMT Madrid)|línea 159]]). La línea [[línea 290 (Interurbanos Madrid)|290]] también presta servicio a El Cañaveral, conectándolo con el municipio de Coslada y el centro comercial Plenilunio, ubicado en el Polígono de las Mercedes.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#DF7626;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 7-12 minutos
+|-
+|De 07:00 a 19:00
+|cada 6-10 minutos
+|-
+| De 19:00 a 23:00 || cada 8-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 11-25 minutos
+|-
+|De 10:00 a 20:00
+|cada 10-13 minutos
+|-
+| De 20:00 a 23:00 || cada 11-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-32 minutos
+|-
+| De 10:00 a 22:00 || cada 12-16 minutos
+|-
+| De 22:00 a 23:00 || cada 15-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido El Cañaveral ===
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''El Cañaveral'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3761}} ||Manuel Becerra (C/ Francisco Silvela, 2) 
+| {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|110}} ||  rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1427}} || Manuel Becerra || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C1}} ||
+|-
+| {{Parada CRTM|150}} || Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E4}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1064}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|4546}}|| Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]] || 
+|-
+| {{Parada CRTM|4552}} || San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]] || 
+|-
+| {{Parada CRTM|5321}} || San Cipriano-Minerva || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/Interurbanos Madrid|287}}|| || 
+|-
+| {{Parada CRTM|5109}} || Puerta Arganda || {{Línea/EMT Madrid|100}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|51263}}
+|Torrejón de la Calzada-Miguel Delibes
+|{{Línea/EMT Madrid|159}}
+|
+|
+|-
+| {{Parada CRTM|4801}} || Miguel Delibes-Alto del Esparragal || {{Línea/EMT Madrid|159}} || ||
+|-
+| {{Parada CRTM|51003}}|| Miguel Delibes-Mario Moreno Cantinflas || {{Línea/EMT Madrid|159}}|| || 
+|-
+|{{Parada CRTM|50035}}
+|Ilusión-Tolerancia
+|
+|
+|
+|-
+| {{Parada CRTM|5049}}|| Blas de Lezo-Ilusión || || ||
+|}
+
+=== Sentido Manuel Becerra ===
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Manuel Becerra'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5049}}|| Blas de Lezo-Ilusión || || || 
+|-
+|{{Parada CRTM|50034}}
+|Ilusión-Tolerancia
+|
+|
+|
+|-
+| {{Parada CRTM|4722}} || Miguel Delibes-Cantinflas || {{Línea/EMT Madrid|159}} || || 
+|-
+| {{Parada CRTM|4803}} || Miguel Delibes-Alto del Esparragal || {{Línea/EMT Madrid|159}} || ||
+|-
+|{{Parada CRTM|51264}}
+|Torrejón de la Calzada-Miguel Delibes
+|{{Línea/EMT Madrid|159}}
+|
+|
+|-
+| {{Parada CRTM|5108}} || Puerta Arganda || {{Línea/EMT Madrid|100}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5322}} || San Cipriano-Minerva || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/Interurbanos Madrid|287}} || || 
+|-
+| {{Parada CRTM|1069}} || San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small> || 
+|-
+| {{Parada CRTM|1074}} || Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E3}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> || 
+|-
+| {{Parada CRTM|1065}} || Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5620}} || Metro O'Donnell || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> ||[[Archivo:MadridMetro-EMT.svg|enlace=|20px]]
+|-
+| {{Parada CRTM|5619}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|2215}}|| Felipe II || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid E|E4}} ||  {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>||
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} ||  rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3761}} ||Manuel Becerra (C/ Francisco Silvela, 2) 
+| {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|110}}
+|-
+|}
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas exprés de la EMT Madrid|E5]]

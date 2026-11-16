@@ -1,0 +1,323 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 174 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Fuencarral-El Pardo]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Valdebebas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,7 km (Ida)<br/>14,3 km (Vuelta)
+|paradas = 31 (Ida)<br/>41 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:10 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6174H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6174H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__174___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L174.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''174''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Valdebebas]].
+
+== Características ==
+[[File:EMT - 8206 - Flickr - antoniovera1.jpg|thumb|Autobús de la línea en 2014]]
+La línea 174 existe como tal desde abril de 2004. Anteriormente su denominación era la 229 (129/ roja hasta el año 2000), una variante de la línea 129 que discurría entre la Plaza de Castilla y la Colonia [[Virgen del Cortijo]]. En octubre de 2003 se amplió hasta Sanchinarro Este (Av. Niceto Alcalá Zamora con Av. Francisco Pi y Margall), y el 24 de octubre de 2016 hizo lo propio hacia Valdebebas.
+
+Esta línea comunica Valdebebas (donde comparte gran parte de su recorrido con la línea [[Línea 171 (EMT Madrid)|171]]) con Sanchinarro (cubriendo algunas zonas a las que la línea [[Línea 173 (EMT Madrid)|173]] no llega) y con la Plaza de Castilla. 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 10-15 minutos
+|-
+| De 07:00 a 20:00 || cada 7-13 minutos
+|-
+| De 20:00 a 23:00 || cada 10-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 22-35 minutos
+|-
+| De 11:00 a 23:00 || cada 20-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 27-33 minutos
+|-
+| De 10:00 a 23:00 || cada 26-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebebas ===
+La línea inicia su recorrido en la dársena 43 del intercambiador de la [[Plaza de Castilla]], desde donde continúa hacia el norte por el [[paseo de la Castellana]], al final del cual toma la [[M-30]] en dirección este para, poco después, tomar la [[autovía del Norte]] hasta tomar la salida de la avenida de Manoteras. Recorre esta avenida hasta el cruce con la calle de Oña, por la que avanza hasta el final, donde se incorpora a la avenida de Francisco Pi y Margall, continuando a su fin de frente por la avenida de las Fuerzas Armadas. En la glorieta de Antonio Perpiñá, toma la avenida de Juan Antonio Samaranch, que recorre casi entera hasta girar a la derecha por la calle de Manuel Gutiérrez Mellado. En el cruce con la calle de Félix Candela, gira a la derecha para incorporarse a ésta, girando después a la izquierda para circular por la calle de César Cort Botí, girando más tarde a la derecha por la calle de Leandro Silva, donde establece su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valdebebas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- 
+| {{Parada CRTM|5612}} || PLAZA CASTILLA (intercambiador - dársena 43) || {{Línea/EMT Madrid|173}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}} || Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|1488}} || Castellana-Marqués Torrelaguna || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2653}} || Cuatro Torres || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|3252}} || Castellana-Hospital La Paz || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}}|| {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3253}} || Castellana-Nudo Norte || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} || || 
+|-
+| {{Parada CRTM|3267}} || Avenida de Burgos-Avenida de Manoteras || || || 
+|-
+| {{Parada CRTM|3254}} || Avenida de Manoteras-Oña || || || 
+|-
+| {{Parada CRTM|3256}} || Oña-Hospital || || || 
+|-
+| {{Parada CRTM|3258}} || Oña-Infanta María || || || 
+|-
+| {{Parada CRTM|3260}} || Oña-Centro Deportivo || || || 
+|-
+| {{Parada CRTM|5395}}|| Pi y Margall-Blasco Ibáñez ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|5921}}|| Francisco Pi y Margall-Alcalde Moreno Torres || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5397}} || Pi y Margall-Príncipe Carlos || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|5399}} || Pi y Margall-Alcalá Zamora || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|4366}} ||Fuerzas Armadas-Pi y Margall || {{Línea/EMT Madrid|BR1}}|| || 
+|-
+|{{Parada CRTM|5919}}
+|Fuerzas Armadas-Parque Valdebebas
+|{{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5917}}|| Fuerzas Armadas-Maragatería || {{Línea/EMT Madrid|BR1}}|| ||
+|-
+|{{Parada CRTM|5915}}|| Fuerzas Armadas-Maestra Dolores Marco || {{Línea/EMT Madrid|BR1}}|| ||
+|-
+|{{Parada CRTM|5899}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+| {{Parada CRTM|5911}} || Valdebebas Cercanías || {{Línea/EMT Madrid|171}} || {{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3664}}
+|Samaranch-Fernando Higueras
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5892}}
+|Samaranch-Pérez Pita
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4033}}
+|Samaranch-Fernández Ordóñez
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5894}}
+|Samaranch-Josefina Aldecoa
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4266}}
+|Samaranch-Fina de Calderón
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4268}}
+|Gutiérrez Mellado-Secundino Zuazo
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|3544}}
+|Félix Candela-Gutiérrez Mellado
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5887}}
+|Félix Candela
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+|{{Parada CRTM|51023}}
+|César Cort Botí-Leandro Silva
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|{{Línea/EMT Madrid|171}}
+|
+|
+|}
+
+=== Sentido Plaza de Castilla ===
+El recorrido de vuelta es igual al de ida entre su cabecera en [[Valdebebas]] y la plaza del Alcalde Moreno Torres, exceptuando al inicio de su recorrido, donde circula por la avenida de Manuel Fraga Iribarne en lugar de por la calle de César Cort Botí.
+
+A partir de la avenida de Francisco Pi y Margall, el recorrido de vuelta es completamente diferente, circulando brevemente por la avenida del Ingeniero Emilio Herrera y girar a la derecha para recorrer entera la avenida de Manoteras. Al final de la misma, se incorpora a la vía de servicio de la [[autovía del Norte]], que recorre hasta la rotonda que da acceso a la avenida de Francisco Pi y Margall, donde realiza un cambio de sentido para incorporarse a la avenida de Burgos en dirección sur. Abandona brevemente esta avenida, debido al tramo de sentido único de ésta en dirección norte, para circular por la calle del Bambú y la avenida de Pío XII, volviendo a incorporarse a la avenida de Burgos, al final de la cual llega a la plaza del Duque de Pastrana. Circula por la calle de Dolores Sánchez Carrascosa, girando a la derecha para incorporarse a la calle de Mateo Inurria, que recorre entera hasta llegar a la plaza de Castilla, donde establece cabecera en la dársena 43.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4397}}
+|Félix Candela
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+|{{Parada CRTM|3545}}
+|Félix Candela-Gutiérrez Mellado
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+|{{Parada CRTM|4269}}
+|Gutiérrez Mellado-Samaranch
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4267}}
+|Samaranch-Fina de Calderón
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5895}}
+|Samaranch-Josefina Aldecoa
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|4034}}
+|Samaranch-Fernández Ordóñez
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5893}}
+|Samaranch-Pérez Pita
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|3665}}
+|Samaranch-Fernando Higueras
+|{{Línea/EMT Madrid|171}}
+|
+|
+|-
+|{{Parada CRTM|5912}}
+|Valdebebas Cercanías
+|{{Línea/EMT Madrid|171}}
+|{{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]] </small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5916}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5918}}
+|Fuerzas Armadas-Maestra Dolores Marco
+|{{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5920}}
+|Fuerzas Armadas-Maragatería
+|{{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+|{{Parada CRTM|5922}}
+|Fuerzas Armadas-Parque Valdebebas
+|{{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+| {{Parada CRTM|3894}} || Fuerzas Armadas-Pi y Margall || {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5400}} || Pi y Margall-Alcalá Zamora || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5255}}|| Pi y Margall-Príncipe Carlos || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5402}} || Alcalde Moreno Torres || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5403}} || Ingeniero Herrera-Moreno Torres ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|5404}} || Metro Virgen del Cortijo || {{Línea/EMT Madrid|150}} || {{FFCC|MLM 1|M}} <small>[[Estación de Virgen del Cortijo|Virgen del Cortijo]]</small> ||
+|-
+| {{Parada CRTM|5405}} || Avenida de Manoteras-Fuente de la Mora || {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|5657}} || Virgen del Cortijo || || || 
+|-
+| {{Parada CRTM|5408}} || Avenida de Manoteras || || || 
+|-
+| {{Parada CRTM|5409}} || Avenida de Manoteras-Oña || || || 
+|-
+| {{Parada CRTM|3268}} || Avenida de Burgos-Avenida de Manoteras || || || 
+|-
+| {{Parada CRTM|3261}} || Avenida de Burgos-Pi y Margall || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} || || 
+|-
+| {{Parada CRTM|3602}} || Avenida de Burgos 93 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3264}} || Avenida de Burgos 89 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3265}} || Avenida de Burgos-Avenida de Manoteras || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|5061}} || Nudo de Manoteras || {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}}|| || 
+|-
+| {{Parada CRTM|3266}} || San Luis-Avenida de Burgos || {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}}|| || 
+|-
+| {{Parada CRTM|125}} || Avenida de Burgos || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|124}} || Bambú-Yuca || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}}|| {{FFCC|MM 1|M}} <small>[[Estación de Bambú|Bambú]]</small> ||
+|-
+| {{Parada CRTM|123}} || Bambú ||{{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|171}}|| ||
+|-
+| {{Parada CRTM|3251}} || Buganvilla || {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|2151}} || Marqués de Torroja || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|2149}} || Duque de Pastrana || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|206}} || Avenida del Recuerdo || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|204}}|| Mateo Inurria || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|31}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|5612}}|| PLAZA CASTILLA (intercambiador - dársena 43) || {{Línea/EMT Madrid|173}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|174]]

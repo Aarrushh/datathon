@@ -1,0 +1,32 @@
+{
+ "place_id": 293731503,
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "osm_type": "way",
+ "osm_id": 27889257,
+ "lat": "40.3741758",
+ "lon": "-3.6772452",
+ "category": "highway",
+ "type": "unclassified",
+ "place_rank": 26,
+ "importance": 0.053419141680018274,
+ "addresstype": "unclassified",
+ "name": "Avenida de Santa Catalina",
+ "display_name": "Avenida de Santa Catalina, Entrevías, Puente de Vallecas, Madrid, Comunidad de Madrid, 28053, España",
+ "address": {
+  "road": "Avenida de Santa Catalina",
+  "quarter": "Entrevías",
+  "suburb": "Puente de Vallecas",
+  "city": "Madrid",
+  "state": "Comunidad de Madrid",
+  "ISO3166-2-lvl4": "ES-MD",
+  "postcode": "28053",
+  "country": "España",
+  "country_code": "es"
+ },
+ "boundingbox": [
+  "40.3693714",
+  "40.3782513",
+  "-3.6776732",
+  "-3.6748238"
+ ]
+}

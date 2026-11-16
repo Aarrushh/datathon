@@ -1,0 +1,180 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 76 (EMT Madrid) - 9303.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Plaza de la Beata
+|fin = [[Estación de Villaverde Alto|Villaverde Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,9 km (Ida)<br/>7,2 km (Vuelta)
+|paradas = 20 (Ida)<br/>23 (Vuelta)
+|primera_expedición = 06:25 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6076H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6076H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__76___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L76.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Carabanchel}}
+La línea '''76''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la plaza de la Beata María Ana de Jesús con [[Villaverde Alto]].
+
+== Características ==
+[[Archivo:76_EMT_Madrid.jpg|miniatura|En el final de Villaverde Alto en el Pº Plata y Castanar, agosto de 2020. En esta época ya no era una línea eléctrica|220px]]
+Esta línea, a diferencia de las líneas 22 y 79, circula por dentro del barrio de Orcasur y no por la avenida de Andalucía, y atiende a la barriada de [[Plata y Castañar]] del distrito de [[Villaverde]], situada dentro del núcleo conocido como Villaverde Alto pero fuera del casco histórico.
+
+Es la única línea que cubre toda la calle Eduardo Barreiros. 
+
+El 22 de enero de 2018 se convirtió en la primera línea de la EMT, y la primera en España, de "emisión cero", servida íntegramente por autobuses eléctricos con sistema de recarga por inducción mediante placas situadas en ambas cabeceras, tardando 8 minutos en realizar la carga. La línea funcionaba diariamente con cinco autobuses eléctricos del modelo Castrosua Tempus.<ref>{{Cita web|url=https://www.autonocion.com/la-primera-linea-100-electrica-con-carga-por-induccion-de-la-emt-circulara-en-unos-dias-por-madrid/|título=La primera línea 100% eléctrica con carga por inducción de la EMT circulará en unos días por Madrid|fechaacceso=6 de agosto de 2020|apellido=Amaya|nombre=Álvaro Prieto|idioma=es}}</ref> Actualmente, este sistema de recarga se encuentra en desuso y los vehículos utilizados, apartados o desguazados.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 23:00 || cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 20-27 minutos
+|-
+|De 06:00 a 22:00
+|cada 20-22 minutos
+|-
+|De 22:00 a 23:00
+|cada 21-27 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 
+| cada 21-30 minutos
+|-
+| De 10:00 a 22:00 || cada 20-22 minutos
+|-
+|De 22:00 a 23:00
+|cada 21-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Alto ===
+La línea inicia su recorrido en la plaza de la Beata María Ana de Jesús, desde la cual sale por el paseo de las Delicias hacia el sur, llegando hasta la plaza de Legazpi.
+
+Desde esta plaza sale por el puente de Andalucía, que franquea el [[río Manzanares]] y llega a la glorieta de Cádiz, en la cual la línea toma la salida de la avenida de Córdoba, que recorre en su totalidad hasta pasar junto al hospital 12 de Octubre, en la glorieta de Málaga, donde se incorpora a la avenida de Andalucía brevemente para girar enseguida a la derecha por la calle Eduardo Barreiros.
+
+A continuación, la línea recorre toda la calle Eduardo Barreiros hasta desembocar en la calle Alcocer girando a la derecha para incorporarse a la misma. Circula por esta calle hasta el final, donde toma la calle Villalonso, por la cual llega a la barriada de [[Plata y Castañar]] de [[Villaverde]], teniendo su cabecera en el paseo Plata y Castañar.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2793}}|| PLAZA BEATA ||
+|  || 
+|-
+| {{Parada CRTM|1170}} || Legazpi ||{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5718}} || Glorieta de Cádiz ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|5719}} || Almendrales ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5720}} || Avenida de Córdoba ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1132}} || Hospital 12 de Octubre ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5378}} || Glorieta de Málaga ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2794}} || Avenida Poblados-Eduardo Barreiros || || || 
+|-
+| {{Parada CRTM|2801}} || Eduardo Barreiros-Avenida de los Rosales ||{{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2797}} || Eduardo Barreiros-Salvador Martínez ||{{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2799}} || Eduardo Barreiros-Centro de Salud ||{{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2803}} || Eduardo Barreiros-Corte del Faraón || || || 
+|-
+| {{Parada CRTM|2795}} || Eduardo Barreiros-PSA ||  || || 
+|-
+| {{Parada CRTM|5069}}|| Eduardo Barreiros-Asombro de Damasco || || || 
+|-
+| {{Parada CRTM|5067}}|| Eduardo Barreiros-El Caserío || || || 
+|-
+| {{Parada CRTM|1193}} || Puente Alcocer ||{{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small>||
+|-
+| {{Parada CRTM|2810}} || Junta Municipal Villaverde ||  || || 
+|-
+| {{Parada CRTM|2812}} || Villalonso-Puebla de Sanabria ||  || || 
+|-
+| {{Parada CRTM|2814}} || Plata y Castañar ||  || || 
+|-
+| {{Parada CRTM|2816}} || VILLAVERDE ALTO ||  || || 
+|}
+
+=== Sentido Plaza de la Beata ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de la Beata María Ana de Jesús'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2816}} || VILLAVERDE ALTO ||  || || 
+|-
+| {{Parada CRTM|3657}} || Parque Plata y Castañar ||  || || 
+|-
+| {{Parada CRTM|2815}} || Plata y Castañar ||  || || 
+|-
+| {{Parada CRTM|2813}} || Villalonso-Puebla de Sanabria ||  || || 
+|-
+| {{Parada CRTM|2811}} || Junta Municipal Villaverde ||  || || 
+|-
+| {{Parada CRTM|1194}} || Puente Alcocer ||{{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small>||
+|-
+| {{Parada CRTM|2808}} || Parque de Ingenieros ||  || || 
+|-
+| {{Parada CRTM|5066}}|| Eduardo Barreiros-El Caserío || || || 
+|-
+|{{Parada CRTM|5068}}
+|Eduardo Barreiros-Asombro de Damasco
+|
+|
+|
+|-
+| {{Parada CRTM|2796}} || Eduardo Barreiros-PSA ||  || || 
+|-
+| {{Parada CRTM|2804}} || Eduardo Barreiros-M40 || || || 
+|-
+| {{Parada CRTM|3640}} || Eduardo Barreiros-Alerce ||{{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2798}} || Eduardo Barreiros-Salvador Martínez ||  || || 
+|-
+| {{Parada CRTM|2802}} || Eduardo Barreiros-Avenida de los Rosales ||{{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|3727}} || Eduardo Barreiros-Avenida de los Poblados ||  || || 
+|-
+| {{Parada CRTM|1134}} || Avenida de Andalucía-San Fermín ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} || || 
+|-
+| {{Parada CRTM|5379}} || Glorieta de Málaga ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|5380}} || Hospital 12 de Octubre ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5702}} || Avenida de Córdoba ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|5703}} || Almendrales ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>||
+|-
+| {{Parada CRTM|5704}} || Glorieta de Cádiz ||{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}}|| || 
+|-
+| {{Parada CRTM|3858}} || Legazpi ||{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2793}} || PLAZA BEATA || || || 
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Almendrales Autobuses.svg|Mapa zonal de la [[estación de Almendrales]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''76'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|76]]

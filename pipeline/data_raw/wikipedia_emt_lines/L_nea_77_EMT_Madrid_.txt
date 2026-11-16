@@ -1,0 +1,240 @@
+{{Ficha de transporte público/Bus
+|imagen = 2338_Línea_77_EMT.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Ciudad Lineal|Ciudad Lineal]]
+|fin = Fin de Semana
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,0 km (Ida)<br/>8,9 km (Vuelta)
+|paradas = 30
+|primera_expedición = 05:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6077H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6077H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__77___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L77.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''77''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Ciudad Lineal|plaza de Ciudad Lineal]] con la Colonia Fin de Semana ([[San Blas-Canillejas]]).
+
+== Características ==
+[[Archivo:Bus línea 77 EMT Madrid.jpg|miniaturadeimagen|Autobús de la línea en Ciudad Lineal en 2020]]
+Esta línea hereda el trazado de la línea de tranvía 77 ''Cruz de los Caídos - Ciudad Pegaso'' que circuló hasta el 1 de junio de 1972, último día de circulación de tranvías en Madrid. Ese mismo día se creó esta nueva línea de autobús con un recorrido similar. La línea de tranvía se llamó en un principió como 12<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> para posteriormente, el 15 de agosto de 1965, pasar a llamarse 77.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2008/12/los-tranvas-de-pueblo-nuevo-2-parte.html|título=Los Tranvías de Pueblo Nuevo (2ª parte)|fechaacceso=6 de agosto de 2020}}</ref>
+
+Su recorrido abarcaba entonces la avenida de Aragón (hoy parte de la [[calle de Alcalá]]) hasta cerca del nudo de Eisenhower. En marzo de 1998 se amplió el recorrido de la línea hasta la Colonia Fin de Semana, desapareciendo poco después la línea que cubría entonces dicha colonia (''104'' ''Cruz de los Caídos - Puente de San Fernando'').
+
+En 1999, tras haber rebautizado el lugar conocido como ''Cruz de los Caídos'' con el nombre de ''Plaza de Ciudad Lineal'', la nomenclatura de la cabecera cambió para reflejarlo.
+
+Hasta el 16 de febrero de 2021 era la única línea que prestaba servicio al barrio de [[Rejas (Madrid)|Rejas]]. Desde ese día también presta servicio la [[línea 167 (EMT Madrid)|línea 167]], que también pasa por Las Mercedes, la Colonia Fin de Semana y el entorno del centro comercial Plenilunio, pero no por Ciudad Pegaso. De todos modos, las líneas interurbanas que circulan por la autovía [[Autovía del Nordeste|A-2]] tienen paradas próximas a estos barrios.
+
+Hasta marzo de 2021 esta línea pertenecía al Centro de Operaciones de La Elipa, posteriormente fue trasladada al de Sanchinarro.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 6-15 minutos
+|-
+|De 08:00 a 20:00
+|cada 6-8 minutos
+|-
+| De 20:00 a 23:00 || cada 8-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 12-23 minutos
+|-
+|De 09:00 a 22:00
+|cada 8-13 minutos
+|-
+| De 22:00 a 23:00 || cada 13-15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+| cada 13-22 minutos
+|-
+|De 10:00 a 22:00
+|cada 11-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 13-18 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Colonia Fin de Semana ===
+La línea inicia su recorrido en la Plaza de Ciudad Lineal (lugar antiguamente conocido como ''Cruz de los Caídos''), en el conjunto de dársenas situadas entre la acera de los pares de la [[calle de Arturo Soria]] y la acera de los impares de la [[calle de Alcalá]]. Aquí tienen también su cabecera las líneas [[Línea 4 (EMT Madrid)|4]], [[Línea 104 (EMT Madrid)|104]], [[Línea 109 (EMT Madrid)|109]] y [[Línea 113 (EMT Madrid)|113]], existe correspondencia con la [[estación de Ciudad Lineal]] de [[Metro de Madrid]] y cerca paran las líneas [[Línea 38 (EMT Madrid)|38]], [[Línea 48 (EMT Madrid)|48]], [[Línea 70 (EMT Madrid)|70]] y [[Línea 105 (EMT Madrid)|105]]. Tienen además su cabecera en esta área las líneas interurbanas [[Línea 286 (Interurbanos Madrid)|286]], [[Línea 288 (Interurbanos Madrid)|288]] y [[Línea 289 (Interurbanos Madrid)|289]].
+
+Desde este lugar, sale por la [[calle de Alcalá]] en dirección este, calle que recorre pasando por el nudo de [[Canillejas (Madrid)|Canillejas]] hasta llegar casi al final, donde gira a la derecha para entrar en [[Ciudad Pegaso]].
+
+Dentro de [[Ciudad Pegaso]], la línea entra por la calle Uno, que enseguida abandona girando a la izquierda por la avenida Cuarta, que recorre entera. Al final de la misma, gira a la derecha por la calle Seis y enseguida a la derecha por la avenida Quinta, que recorre entera igualmente y sigue de frente al final de la misma por la calle Once. Por esta calle sale de [[Ciudad Pegaso]] girando al final de la misma a la derecha para circular por la carretera de Acceso a la Estación de O'Donnell.
+
+A los pocos metros, la línea gira a la izquierda para tomar la calle Deyanira, por la que cruza bajo la autovía [[M-14]] y entra en el Polígono Industrial de Las Mercedes. Dentro de dicho polígono circula por las siguientes calles: Campezo, Samaniego, Arcaute y Yécora, por la cual sale del polígono y entra en la Colonia Fin de Semana.
+
+Dentro de la Colonia Fin de Semana, la línea circula por la calle Fuentelviejo, que abandona girando a la derecha para tomar la calle de Septiembre hasta llegar al cruce con la avenida de Fermina Sevillano, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia Fin de Semana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1199}} || Ciudad Lineal (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5076}} || Alcalá-General Aranaz || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|5077}} || Alcalá-Santa Leonor || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|2945}} || Alcalá-Alfonso Gómez || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|2947}} || Suanzes || {{Línea/EMT Madrid|104}} || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small> ||
+|-
+| {{Parada CRTM|2949}} || Alcalá-25 de Septiembre || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|3506}} || Alcalá-Cronos || || ||
+|-
+| {{Parada CRTM|2951}} || Alcalá-Avenida Canillejas || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|SE721}} || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2955}} || Alcalá-Esfinge || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|2956}} || Canillejas || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3398}} || Alcalá-Avenida Séptima || || ||
+|-
+| {{Parada CRTM|3403}} || Alcalá-Ciudad Pegaso || || ||
+|-
+| {{Parada CRTM|4827}} || Avenida Cuarta-Calle Cinco || || ||
+|-
+| {{Parada CRTM|3508}} || Avenida Quinta || || ||
+|-
+| {{Parada CRTM|3509}} || Avenida Quinta-Calle Diez || || ||
+|-
+| {{Parada CRTM|3510}} || Calle Once-Avenida Segunda || || ||
+|-
+| {{Parada CRTM|1396}} || Deyanira-Euterpe || || ||
+|-
+| {{Parada CRTM|1412}} || Deyanira-Pirra|| || ||
+|-
+| {{Parada CRTM|4065}}|| Deyanira-Campezo || || ||
+|-
+| {{Parada CRTM|3513}} || Samaniego-Campezo ||{{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|290}}
+| ||
+|-
+| {{Parada CRTM|5574}}|| Nanclares de Oca-Arcaute || {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|3672}} || Arcaute ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3674}} || Yécora-Invierno ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3676}} || Yécora-Nanclares de Oca ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3678}} || Yécora-Fuentelviejo ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3524}} || Fuentelviejo ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|5528}}|| Fermina Sevillano-Octubre ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|5781}}|| Fermina Sevillano-Diciembre ||{{Línea/EMT Madrid|167}}
+| ||
+|}
+
+=== Sentido Plaza de Ciudad Lineal ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* Dentro de la Colonia Fin de Semana circula por las calles Diciembre, Gascueña y Fuembellida en lugar de las calles Septiembre y Fuentelviejo, puesto que todas ellas son de sentido único.
+* Dentro del Polígono de Las Mercedes circula por las calles Aramayona y Nanclares de Oca, que no recorre en sentido ida.
+* Dentro de la Ciudad Pegaso, circula por la avenida Segunda y la avenida Tercera en lugar de circular por las Avenidas Quinta y Cuarta, igualmente son todas de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3527}} || Fin de Semana (Av. Fermina Sevillano) || || ||
+|-
+| {{Parada CRTM|3526}} || Diciembre-Febrero ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3528}} || Gascueña ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3679}} || Yécora-Fuentelviejo ||{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3677}} || Yécora-Nanclares de Oca ||{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|4077}} || Yécora-Invierno ||{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3673}} || Arcaute ||{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3518}} || Nanclares de Oca-Aramayona ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3516}} || Nanclares de Oca-Arcaute ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|3514}} || Samaniego-Campezo ||{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|290}}
+| ||
+|-
+| {{Parada CRTM|4053}}|| Deyanira-Campezo || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|1426}}|| Deyanira-Pirra || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|1400}} || Deyanira-Euterpe || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3530}} || Avenida Segunda-Calle Diez || || ||
+|-
+| {{Parada CRTM|3531}} || Avenida Segunda-Calle Ocho || || ||
+|-
+| {{Parada CRTM|3405}} || Avenida Tercera-Calle Tres || || ||
+|-
+| {{Parada CRTM|3404}} || Alcalá-Ciudad Pegaso || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3406}} || Alcalá-Avenida Séptima || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3533}} || Canillejas || {{Línea/EMT Madrid|165}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3407}} || Alcalá-Esfinge || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2952}} || Alcalá-Avenida Canillejas || {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|3507}} || Alcalá-Cronos || || ||
+|-
+| {{Parada CRTM|2950}} || Alcalá-25 de Septiembre || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|2948}} || Suanzes || {{Línea/EMT Madrid|104}} || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small> ||
+|-
+| {{Parada CRTM|2946}} || Alcalá-Alfonso Gómez || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|3534}} || Alcalá-Santa Leonor || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|2944}} || Alcalá-General Aranaz || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|2977}} || Ciudad Lineal-Alcalá || {{Línea/EMT Madrid|104}} || ||
+|-
+| {{Parada CRTM|1199}} || Ciudad Lineal (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Suanzes Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Suanzes|Suanzes]] con los recorridos de las líneas de autobuses, entre los que aparece el '''77'''.
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Ciudad Lineal|Ciudad Lineal]] con los recorridos de las líneas de autobuses, entre los que aparece el '''77'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|77]]

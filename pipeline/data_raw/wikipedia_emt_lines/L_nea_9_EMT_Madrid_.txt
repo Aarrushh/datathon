@@ -1,0 +1,250 @@
+{{Ficha de transporte público/Bus
+|imagen = 9_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[Hortaleza]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,1 km (Ida)<br/>9,9 km (Vuelta)
+|paradas = 34 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6009H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6009H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__9___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L9.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''9''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[estación de Sevilla (Metro de Madrid)|Sevilla]] con [[Hortaleza]].
+
+== Características ==
+Esta línea radial conecta el distrito [[Centro (Madrid)|Centro]] con un distrito periférico como es [[Hortaleza]], siendo una de las líneas de este distrito que más se acerca a la [[Puerta del Sol (Madrid)|Puerta del Sol]], junto con la [[Línea 53 (EMT Madrid)|línea 53]]. La denominación de la línea ha pasado de ser originalmente ''Carrera de San Jerónimo - U.V.A. Hortaleza'' a ''Sevilla - Hortaleza''. Sin embargo, el recorrido apenas ha cambiado desde que la EMT crease esta línea, prolongándose para adentrarse más en el distrito de Hortaleza. Originalmente, su recorrido finalizaba en la intersección de las calles de [[Calle de López de Hoyos|López de Hoyos]] y [[Calle de Arturo Soria|Arturo Soria]], donde hoy tiene la cabecera la línea 53. Posteriormente, y tras manifestaciones de los vecinos, la EMT decidió ampliar su recorrido hasta la cabecera que mantiene hoy en día.
+
+En sus primeros años, esta línea circulaba en sentido Sevilla por el [[paseo del Prado]], desde Cibeles a Neptuno, y subía por la Carrera de San Jerónimo, donde tenía su cabecera junto a la puerta principal del [[Congreso de los Diputados]]. Se movió a la ubicación actual por motivos de seguridad y tras la reordenación del sentido de circulación de las calles del entorno. El 29 de octubre de 2005 trasladó el emplazamiento de su cabecera de la C/ Cedaceros a C/ Alcalá, 37 pasando a denominarse: "9 Sevilla - Hortaleza".<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=331|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=14 de enero de 2006|sitioweb=web.archive.org|fechaarchivo=14 de enero de 2006|urlarchivo=https://web.archive.org/web/20060114220521/http://www.emtmadrid.es/novelties/novelties.html?id=331|deadurl=}}</ref> 
+
+Esta línea cubre la mayor parte de la calle de López de Hoyos y su recorrido coincide en buena parte con el de la [[Línea 72 (EMT Madrid)|línea 72]], desde la avenida de Alfonso XIII hasta la plaza de Los Santos de la Humosa, además de coincidir también con la [[Línea 73 (EMT Madrid)|línea 73]], desde la intersección de las calles López de Hoyos y Príncipe de Vergara hasta Pinar del Rey. A diferencia de las dos anteriores, la línea 9 presta servicio al barrio de Santa María y a la Unidad Vecinal de Absorción (U.V.A.) de Hortaleza, mientras la [[Línea 72 (EMT Madrid)|línea 72]] presta servicio al casco antiguo de Hortaleza y el barrio de San Lorenzo y la [[Línea 73 (EMT Madrid)|línea 73]] al barrio de Canillas. La línea tiene circuito neutralizado dentro de Hortaleza (Mar de las Antillas > Santa Adela > Santa Susana).
+
+En diciembre de 2021, cambia el nombre de la cabecera de Sevilla por "Sol / Sevilla".
+[[Archivo:2012-09-14 18-28-27 HDR.jpg|miniaturadeimagen|derecha|Autobús MAN Burillo GNC en la línea 9.]]
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 6-12 minutos
+|-
+|De 07:00 a 20:00
+|cada 5-8 minutos
+|-
+| De 20:00 a 23:00 || cada 7-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 11-19 minutos
+|-
+|De 09:00 a 22:00
+|cada 10-13 minutos
+|-
+| De 22:00 a 23:00 
+| cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 13-25 minutos
+|-
+|De 10:00 a 20:00
+|cada 12-16 minutos
+|-
+| De 20:00 a 23:00 || cada 15-25 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Hortaleza ===
+La línea inicia su recorrido en la calle Virgen de los Peligros, girando a la derecha por la [[Gran Vía (Madrid)|Gran Vía]], que recorre sentido bajada hasta salir a la [[calle de Alcalá]].
+
+Por la calle de Alcalá baja hasta la [[Plaza de Cibeles]], la atraviesa, después pasa junto a la [[Puerta de Alcalá]] (Plaza de la Independencia) para poco después girar por la calle Velázquez, penetrando en el corazón del distrito de [[Salamanca (Madrid)|Salamanca]].
+
+Recorre esta calle hasta la intersección con la calle López de Hoyos, donde gira a la derecha para incorporarse a la misma recorriéndola a su paso por el barrio de Prosperidad hasta llegar a la intersección con la calle Padre Claret, donde gira a la izquierda para desembocar en la avenida de Ramón y Cajal, por la que cruza sobre la [[M-30]], desviándose poco después a la izquierda por la calle López de Hoyos de nuevo.
+
+A partir de aquí la línea recorre toda la calle López de Hoyos hasta el final en [[Hortaleza]], donde continúa por la calle Mar Caspio.
+
+Poco después, gira a la izquierda para subir por la calle Mar de las Antillas hasta su cruce con Santa Adela, donde acaba su recorrido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Hortaleza'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|- 
+| {{Parada CRTM|2559}}|| Sevilla (C/ Virgen de los Peligros, 14) || {{Línea/EMT Madrid 0|002}}|| {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|90}}|| Círculo de Bellas Artes ||{{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}|| ||
+|-
+| {{Parada CRTM|70}}|| Cibeles ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}}||  {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|162}}|| Puerta de Alcalá-Retiro ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref>El acceso está en la calle Alcalá próximo esquina Claudio Coello, a 100-200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|423}}|| Velázquez-Villanueva ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||  ||
+|-
+| {{Parada CRTM|424}}|| Velázquez-Goya ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||{{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|425}}|| Velázquez-Ayala ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||  ||
+|-
+| {{Parada CRTM|426}}|| Velázquez-Ortega y Gasset ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||  ||
+|-
+| {{Parada CRTM|427}}|| Velázquez-Juan Bravo ||{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}||{{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small>||
+|-
+| {{Parada CRTM|428}}|| Velázquez-Diego de León ||{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5377}}|| Velázquez-María de Molina ||{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2007}}|| Glorieta López de Hoyos ||  ||  || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2009}}|| López de Hoyos-Príncipe de Vergara ||{{Línea/EMT Madrid|73}}||  || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2011}}|| López de Hoyos-Cartagena ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2013}}|| Prosperidad ||{{Línea/EMT Madrid|73}}||{{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2015}}|| López de Hoyos-Cardenal Silíceo ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2017}}|| López de Hoyos-Pantoja ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2020}}|| Metro Alfonso XIII ||{{Línea/EMT Madrid|73}}||{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4721}} || López de Hoyos-Padre Claret ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2022}} || Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|408}} || Avenida de la Paz ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}}||{{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2024}} || López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}|| ||
+|-
+| {{Parada CRTM|2026}} || López de Hoyos-Arturo Soria ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2027}} || López de Hoyos-Navarro Amandi ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2029}} || Junta Municipal de Hortaleza ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|3927}} || Luis Rosales ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2033}} || López de Hoyos-Gran Vía de Hortaleza ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2035}} || López de Hoyos-Ángel Luis Herrán ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2037}} || Santos de la Humosa ||{{Línea/EMT Madrid|72}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1846}} || Mar Caspio ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|107}}||  ||
+|-
+| {{Parada CRTM|1848}}|| Mar de las Antillas-Mar Negro ||{{Línea/EMT Madrid|107}}||  ||
+|-
+| {{Parada CRTM|2039}}|| Mar de las Antillas-Santa Susana ||  ||  ||
+|-
+| {{Parada CRTM|3350}}|| Mar de las Antillas-Abarzuza ||  ||  ||
+|-
+| {{Parada CRTM|2043}}|| Hortaleza (C/ Mar de las Antillas-Abizanda) || ||  ||
+|}
+
+=== Sentido Sol / Sevilla ===
+La línea inicia su recorrido en la calle Santa Adela, desde la cual gira a la izquierda para incorporarse a la calle Santa Susana, por la que vuelve hacia la calle Mar de las Antillas, circulando por la misma.
+
+Desde este punto el recorrido es igual al de la ida exceptuando la intersección de López de Hoyos y Arturo Soria, donde circula por Navarro Amandi y Arturo Soria volviendo a girar para continuar por López de Hoyos y en vez de circular por Padre Claret circula por la avenida de Alfonso XIII.
+
+Al pasar la intersección de López de Hoyos y Francisco Silvela, la línea se mete por la calle Pedro de Valdivia en sentido sur, a través de la cual sale a Serrano, donde gira a la izquierda para incorporarse a la misma recorriéndola hasta llegar a la [[Puerta de Alcalá]], girando a la derecha para incorporarse a la [[calle de Alcalá]].
+
+Al tomar la [[calle de Alcalá]] atraviesa la [[Plaza de Cibeles]], pasa la intersección con la [[Gran Vía (Madrid)|Gran Vía]] y gira por la calle Virgen de los Peligros, donde acaba su recorrido unos metros antes del cruce con la [[Gran Vía (Madrid)|Gran Vía]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|2043}}|| Hortaleza (C/ Mar de las Antillas-Abizanda) || || ||
+|-
+| {{Parada CRTM|2042}}|| Santa Adela-Santa Susana||  || ||
+|-
+|{{Parada CRTM|2041}}
+|Parque Santa María
+|
+|
+|
+|-
+| {{Parada CRTM|2040}}|| Santa Susana ||  ||  ||
+|-
+| {{Parada CRTM|2560}}|| Mar de las Antillas-Santa Susana ||{{Línea/EMT Madrid|107}}||  ||
+|-
+| {{Parada CRTM|1849}}|| Mar de las Antillas-Mar Negro ||{{Línea/EMT Madrid|107}}||  ||
+|-
+| {{Parada CRTM|1847}} || Mar Caspio ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|107}}||  ||
+|-
+| {{Parada CRTM|2038}} || Santos de la Humosa ||{{Línea/EMT Madrid|72}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2036}} || López de Hoyos-Ángel Luis Herrán ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2034}} || López de Hoyos-Gran Vía de Hortaleza ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|3928}} || Luis Rosales ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2030}} || Junta Municipal de Hortaleza ||{{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|4538}} || López de Hoyos-Navarro Amandi||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos ||{{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2025}} || López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}|| ||
+|-
+| {{Parada CRTM|409}} || Avenida de la Paz ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}}||{{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|462}} || Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}}||  ||
+|-
+| {{Parada CRTM|310}} || Alfonso XIII-Pradillo ||{{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2021}}|| Metro Alfonso XIII ||{{Línea/EMT Madrid|73}}||{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2018}}|| López de Hoyos-Pantoja ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2016}}|| López de Hoyos-Cardenal Silíceo ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2014}}|| Prosperidad ||{{Línea/EMT Madrid|73}}||{{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2012}}|| López de Hoyos-Cartagena ||{{Línea/EMT Madrid|73}}||  ||
+|-
+| {{Parada CRTM|2010}}|| López de Hoyos-Príncipe de Vergara ||{{Línea/EMT Madrid|73}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2008}}|| Glorieta López de Hoyos || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2006}}|| Pedro de Valdivia ||  ||  ||
+|-
+| {{Parada CRTM|446}}|| Serrano-María de Molina ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|447}}|| Serrano-Diego de León ||{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|448}}|| Serrano-Maldonado ||{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}||  ||
+|-
+| {{Parada CRTM|4710}}|| Serrano-Juan Bravo ||{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}||  ||
+|-
+| {{Parada CRTM|449}}|| Serrano-Ortega y Gasset ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}}||  ||
+|-
+| {{Parada CRTM|451}} || Metro Serrano ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> ||
+|-
+| {{Parada CRTM|452}} || Museo Arqueológico ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} || ||
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}} || Cibeles ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|2559}}|| Sevilla (C/ Virgen de los Peligros, 14) || {{Línea/EMT Madrid 0|002}}|| {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''9'''.
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''9'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Núñez de Balboa|Núñez de Balboa]] con los recorridos de las líneas de autobuses, entre las que aparece el '''9'''.
+Archivo:Prosperidad Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Prosperidad|Prosperidad]] con los recorridos de las líneas de autobuses, entre las que aparece el '''9'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|9]]

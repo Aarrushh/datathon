@@ -1,0 +1,187 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T18:21:58Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 24791388,
+   "bounds": {
+    "minlat": 40.518559,
+    "minlon": -3.6730158,
+    "maxlat": 40.5205434,
+    "maxlon": -3.670827
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "Subestación eléctrica de Fuencarral",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "power": "substation",
+    "substation": "transmission",
+    "surface": "paved",
+    "voltage": "400000;220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 231951162,
+   "bounds": {
+    "minlat": 40.5478403,
+    "minlon": -3.6520367,
+    "maxlat": 40.548631,
+    "maxlon": -3.6509515
+   },
+   "tags": {
+    "name": "ST Alcobendas",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000;"
+   }
+  },
+  {
+   "type": "way",
+   "id": 251407376,
+   "bounds": {
+    "minlat": 40.490545,
+    "minlon": -3.6607566,
+    "maxlat": 40.4909,
+    "maxlon": -3.6604366
+   },
+   "tags": {
+    "building": "yes",
+    "frequency": "50",
+    "location": "indoor",
+    "name": "Subestación de Sanchinarro",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 334176172,
+   "bounds": {
+    "minlat": 40.4799453,
+    "minlon": -3.6578984,
+    "maxlat": 40.4804302,
+    "maxlon": -3.657244
+   },
+   "tags": {
+    "name": "SET Cuevas de Alamanzora",
+    "operator": "Unión Fenosa Distribución",
+    "operator:short": "UFD",
+    "operator:wikidata": "Q63533453",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000;45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 402415643,
+   "bounds": {
+    "minlat": 40.4817133,
+    "minlon": -3.6798309,
+    "maxlat": 40.4822343,
+    "maxlon": -3.679064
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "SET",
+    "operator": "Adif",
+    "operator:wikidata": "Q358752",
+    "power": "substation",
+    "substation": "traction"
+   }
+  },
+  {
+   "type": "way",
+   "id": 932875752,
+   "bounds": {
+    "minlat": 40.5351072,
+    "minlon": -3.6985296,
+    "maxlat": 40.5355166,
+    "maxlon": -3.6980121
+   },
+   "tags": {
+    "barrier": "fence",
+    "distance": "7.717",
+    "location": "outdoor",
+    "name": "Centro de auto transformación intermedio 1.2",
+    "power": "substation",
+    "substation": "traction",
+    "voltage": "50000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 983523978,
+   "bounds": {
+    "minlat": 40.516666,
+    "minlon": -3.6712133,
+    "maxlat": 40.5193857,
+    "maxlon": -3.6677333
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "Subestación eléctrica de Fuencarral",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola",
+    "power": "substation",
+    "substation": "transmission",
+    "surface": "paved",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1265571811,
+   "bounds": {
+    "minlat": 40.4811256,
+    "minlon": -3.6804731,
+    "maxlat": 40.4814959,
+    "maxlon": -3.6799776
+   },
+   "tags": {
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309918790,
+   "bounds": {
+    "minlat": 40.5389563,
+    "minlon": -3.7043817,
+    "maxlat": 40.5392496,
+    "maxlon": -3.7039937
+   },
+   "tags": {
+    "power": "substation",
+    "voltage": "66000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1309918794,
+   "bounds": {
+    "minlat": 40.5231794,
+    "minlon": -3.6927805,
+    "maxlat": 40.5235649,
+    "maxlon": -3.6921298
+   },
+   "tags": {
+    "power": "substation"
+   }
+  }
+ ]
+}

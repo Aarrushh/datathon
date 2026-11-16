@@ -1,0 +1,139 @@
+{
+  "type": "object",
+  "properties": {
+    "pass": {
+      "type": "boolean"
+    },
+    "did": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "story": {
+      "type": "object",
+      "properties": {
+        "line": {
+          "type": "string"
+        },
+        "depot": {
+          "type": "string"
+        },
+        "city": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "line",
+        "depot",
+        "city"
+      ],
+      "additionalProperties": false
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "assumption": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "test": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "assumption",
+          "why",
+          "test",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocking": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "done",
+              "part",
+              "todo"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "key_numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "next": {
+      "type": "string"
+    },
+    "brief_path": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "pass",
+    "did",
+    "story",
+    "assumptions",
+    "problems",
+    "blocking",
+    "stops",
+    "key_numbers",
+    "next",
+    "brief_path"
+  ],
+  "additionalProperties": false
+}

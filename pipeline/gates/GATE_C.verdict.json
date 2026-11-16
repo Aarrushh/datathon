@@ -1,0 +1,75 @@
+{
+  "gate": "C",
+  "reviewed": "2026-11-15",
+  "pass": true,
+  "did": [
+    "Re-read File_2, File_3 and File_4 from disk; 58 own checks (schema, Rule 2, Rule 3 recompute, Rule 4 labels, rank/year, File 4 identities, ledger and capex reconciliation, counterfactual) all pass (pipeline/scripts/check_C_files.py).",
+    "Confirmed NB2 executed: 89 cells, 43 code cells, sequential execution counts, no error or stderr output (check_C_notebook.py).",
+    "Re-opened 19 sources (browser for diario.madrid.es, which returns 403 to scripts); all confirmed. Depot P6 contracted power matches the EMT tender 24/141/2 annex row by row (check_C_annex.py, citation_audit_C.csv).",
+    "Merged 47 new assumptions into assumptions_register.csv as AS-097 to AS-143 (gate C)."
+  ],
+  "story": {
+    "line": "Supported. 228 of 234 lines pass the range screen; with depot runs added, 2,011 of 2,106 duties (95.5%) fit one overnight charge.",
+    "depot": "Supported. Managed charging needs 71.0 MW against 30.9 MW contracted today (50.9 MW with La Elipa's planned 20 MW). Three depots Critical: Entrevias 5.0x, Sanchinarro 3.9x, Fuencarral 2.3x its contract. Fuencarral Critical under all 7 connection hypotheses and in 100% of random draws. Unmanaged charging (200 MW) makes all five Critical.",
+    "city": "Supported with a date correction. No technical wall, but S1 needs 485/472/474 buses in 2028-2030 against EMT's best year of 382; earliest credible 100% year is 2032 (2033 at 300 buses a year). Acceleration premium 715 EUR per extra tonne (349.1 M EUR for 488.6 kt), but it flips with service life (-3.5 EUR/t at 12 years, 1,275 at 18) and is mostly timing: S0 still has 520 CNG buses (about 320 M EUR) to replace after 2035."
+  },
+  "assumptions": [
+    {"assumption": "Fuencarral and Entrevias reinforced by 2028 (AS-120)", "why": "The 2032 earliest year depends on it; reinforcing in 2029 loses 87 kt of avoided CO2 and reshapes the profile", "test": "Find utility or EMT reinforcement plans; Fuencarral is slated to close for Las Tablas", "status": "open"},
+    {"assumption": "15-year bus service life (AS-119)", "why": "Premium is about 0 EUR/t at 12 years and 1,275 at 18 years", "test": "Service-life sweep (done)", "status": "tested-fails"},
+    {"assumption": "Delivery capacity 382 electric buses a year from 2028 (AS-143)", "why": "Sets the earliest credible year; 300 a year gives 2033", "test": "Compare with peer cities' delivery rates; 382 in 2018 were mostly CNG buses", "status": "open"},
+    {"assumption": "S0 renewal floor: replace every CNG bus reaching 15 years (AS-127)", "why": "Lifts S0 2035 zero-emission share from 55.8% to 76.5%", "test": "Argue as an adjustment in the report", "status": "needs-team-decision"},
+    {"assumption": "La Elipa's planned 20 MW tagged Evidenced (AS-098)", "why": "Makes La Elipa Ready though the site has 0.04 MW today", "test": "Write 'planned' beside the label or tag Estimated", "status": "needs-team-decision"},
+    {"assumption": "134 M EUR of committed depot works excluded from capex_meur (AS-139)", "why": "The brief defines capex as buses plus charger, depot and grid investment", "test": "Add to both scenarios; premium unchanged", "status": "needs-team-decision"}
+  ],
+  "problems": [
+    "La Elipa is assigned 329 peak buses (363 with reserve) but the new depot holds 318 buses (V, award note 30 Sep 2026).",
+    "The 715 EUR/t premium is mostly timing over a truncated window: S0 still owes about 320 M EUR of replacements after 2035.",
+    "Claim that depot-led ranking beats city-wide 'on every measure' is overstated: it spends 599 M EUR by 2028 against 58 M EUR.",
+    "Grid reinforcement 3.8 M EUR for 25.6 MW (150 EUR/kW German grid-fee proxy) looks low for new feeders; 5x would add about 15 M EUR (1% of S1 capex).",
+    "Connection MW is contracted access power (a billing limit), not physical connection capacity; must be stated in the report.",
+    "Main connection method deviates from the spec (chargers x 100 kW x simultaneity); that method is shown only as an alternative and changes no label.",
+    "File 3 shows La Elipa Ready but converted last (2030) because of the time-aware depot order; needs explanation.",
+    "Sanchinarro '8 MW from 2027': 8 MW is V, the year 2027 is D (12 months of works), not V as reported.",
+    "Counterfactual holds the 2025 service-km share (19.91%) rather than the fleet share (20.9%); defensible, should be disclosed.",
+    "Annual km 123.7 M (reference weekday x 365) is 21% above EMT's published 101.9 M for 2025; brief-mandated, must be disclosed.",
+    "Notebook not run on pandas 2 (Colab). Running nb2_depots_build.py alone wipes the roadmap half.",
+    "Opportunity terminal chargers not costed; Las Tablas connection MW not_found (Las Tablas correctly kept out of File 3).",
+    "Builders did not re-open their URLs; this gate did (19 confirmed)."
+  ],
+  "blocking": [],
+  "stops": [
+    {"id": "f_depots", "status": "done", "note": "Connection MW, chargers, 2021 counts, La Elipa and Las Tablas facts confirmed against sources"},
+    {"id": "f_costs", "status": "done", "note": "Charger, works, grid proxy and CNG price confirmed; grid proxy magnitude questioned"},
+    {"id": "m8", "status": "done", "note": "Allocation reproduces File 3 counts; nearest-rule alternative shown; La Elipa above its 318 places"},
+    {"id": "m9", "status": "done", "note": "Night MWh, unmanaged and managed MW recomputed from File 2"},
+    {"id": "m10", "status": "done", "note": "Rule 4 labels recomputed; 7 connection hypotheses shown"},
+    {"id": "m16", "status": "part", "note": "What-if exists and is labelled supplementary; Las Tablas MW not_found; numbers not recomputed"},
+    {"id": "m11", "status": "done", "note": "Ranks unique 1..234, monotone with years, 46 baseline lines in 2025"},
+    {"id": "m12", "status": "done", "note": "Ledger stocks reconcile with purchases and retirements in both scenarios; unadjusted and adjusted S0 printed"},
+    {"id": "m13", "status": "done", "note": "co2_t identity and counterfactual recomputed"},
+    {"id": "m14", "status": "part", "note": "Components visible and reconcile; committed projects and terminal chargers excluded"},
+    {"id": "m15", "status": "part", "note": "Sweeps and random draws present and labelled supplementary; not recomputed by the reviewer"},
+    {"id": "file2", "status": "done", "note": "234 rows, schema and formulas verified"},
+    {"id": "file3", "status": "done", "note": "5 rows, Rule 3 and Rule 4 reproduced"},
+    {"id": "file4", "status": "done", "note": "20 rows, identities, S1 100% from 2030, capex components verified"}
+  ],
+  "key_numbers": [
+    {"name": "Managed charging need vs contracted power", "value": "71.0 MW vs 30.9 MW today (50.9 MW with La Elipa planned)"},
+    {"name": "Critical depots", "value": "3 of 5: Entrevias 5.0x, Sanchinarro 3.9x, Fuencarral 2.3x"},
+    {"name": "Unmanaged peak", "value": "200 MW; all five depots Critical"},
+    {"name": "S1 vs S0 capex 2026-2035", "value": "1,273.2 vs 924.1 M EUR"},
+    {"name": "Acceleration premium", "value": "715 EUR per extra tonne CO2 (-3.5 to 1,275 with service life 12-18 years)"},
+    {"name": "Buses needed in 2028 vs EMT record", "value": "485 vs 382 (2018)"},
+    {"name": "Earliest credible 100% year", "value": "2032 (2033 at 300 buses a year)"},
+    {"name": "S0 zero-emission share", "value": "37.5% in 2030, 76.5% in 2035"}
+  ],
+  "next": "GO. Gate D: NB3 benchmark and File 1, NB4 cross-file checks, day simulation, HTML and simulation tables; run the notebooks on pandas 2; team to decide the open items (La Elipa label, committed capex, renewal floor, depot order, fleet 2,210).",
+  "brief_path": "pipeline/gates/GATE_C.md",
+  "files": {
+    "brief": "pipeline/gates/GATE_C.md",
+    "citation_audit": "pipeline/gates/citation_audit_C.csv (21 rows)",
+    "register": "pipeline/gates/assumptions_register.csv (143 rows)",
+    "scripts": ["pipeline/scripts/check_C_files.py", "pipeline/scripts/check_C_notebook.py", "pipeline/scripts/check_C_annex.py", "pipeline/scripts/check_C_citations.py", "pipeline/scripts/check_C_register.py"],
+    "live_log": "pipeline/gates/_citation_live_C.json"
+  }
+}

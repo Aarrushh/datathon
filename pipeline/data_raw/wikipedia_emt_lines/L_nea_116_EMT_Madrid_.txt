@@ -1,0 +1,272 @@
+{{Ficha de transporte público/Bus
+|imagen = 116 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Carabanchel]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Embajadores|Embajadores]]
+|fin = [[Estación de Villaverde Bajo-Cruce|Villaverde Cruce]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,4 km (Ida)<br/>12,9 km (Vuelta)
+|paradas = 44 (Ida)<br>45 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:50 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6116H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6116H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__116___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L116.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''116''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Embajadores|Glorieta de Embajadores]] con el área intermodal de [[Estación de Villaverde Bajo-Cruce|Villaverde Cruce]].
+
+== Características ==
+[[Archivo:Bus línea 116 EMT Madrid.jpg|miniaturadeimagen|219x219px|Un bus en la avenida de los Poblados.]]
+La línea comunica esta glorieta, en los límites del distrito [[Centro (Madrid)|Centro]] de [[Madrid]] con los barrios de [[Comillas (Madrid)|Comillas]] y [[Opañel]] ([[Carabanchel]]), la Vía Lusitana, el corazón de los barrios de [[Orcasitas]] y Orcasur ([[Usera]]) y la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]].
+
+Originalmente, la línea 116 de la [[Empresa Municipal de Transportes de Madrid|EMT]] realizaba el trayecto ''Embajadores - Ciudad de los Ángeles'', que ha sufrido dos cambios relevantes. En marzo de 2006 dejó de circular por la avenida Princesa Juana de Austria ([[N-401]]) para hacerlo por la Vía Lusitana. A partir de abril de 2007, con la creación del área intermodal del [[Estación de Villaverde Bajo-Cruce|Cruce de Villaverde]] (intersección de la avenida de Andalucía y la Carretera de Villaverde a Vallecas), la cabecera de esta línea, hasta entonces situada en la calle Anoeta, al sur de la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]], fue desplazada hasta el mismo junto con la de la línea [[Línea 18 (EMT Madrid)|18]] y varias líneas interurbanas.
+
+Es la única línea que presta servicio a la Vía Lusitana y la calle Antonio Leyva (antigua carretera de Toledo). Se trata además de la línea con más paradas de toda la EMT, superando las 40 en ambos sentidos.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 21:00 || cada 10-16 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 23-35 minutos
+|-
+| De 10:00 a 23:00 || cada 23-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 28-38 minutos
+|-
+| De 09:00 a 19:00 || cada 24-32 minutos
+|-
+|De 19:00 a 23:00
+|cada 24-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Cruce ===
+La línea inicia su recorrido en la Glorieta de Embajadores. Desde aquí sale por el paseo de las Acacias, que recorre entero hasta llegar a la [[Glorieta de las Pirámides]], que abandona para cruzar sobre el río Manzanares llegando a la [[Glorieta del Marqués de Vadillo]]. Desde esta glorieta sale por la calle Antonio Leyva, que recorre entera hasta desembocar en la Plaza Elíptica, de la que sale por la Vía Lusitana, que recorre hasta la intersección con la Avda. de los Poblados, girando a la izquierda para incorporarse a ésta.
+
+A continuación la línea recorre esta avenida en dirección este hasta entrar en el barrio de [[Orcasitas]] por la Avda. de Rafaela Ybarra. Dentro de [[Orcasitas]] da servicio a la calle Unidad girando a la izquierda, y al final de esta calle sigue de frente por la Gran Avenida, por la que sale del barrio de [[Orcasitas]] y entra en Orcasur por la calle Campotéjar. Dentro de Orcasur, da servicio a la [[estación de Orcasitas]] y después a la calle Fernando Ortiz, la Plaza del Pueblo, la Avda. de Orcasur, las calles Dúrcal, Moreja y Salvador Martínez Lozano, saliendo del barrio por la calle Eduardo Barreiros en dirección sur.
+
+Circula por Eduardo Barreiros hasta la intersección con la calle La Corte del Faraón, donde gira a la izquierda para incorporarse a la misma, recorriéndola hasta la intersección con la calle La del Manojo de Rosas, que toma girando a la derecha. Circula por ésta hasta que,al final, continúa por la corta calle Virgen de Los Desamparados. Al final de esta calle, gira a la izquierda por la calle Alcocer, llegando al final de esta calle, abandonando el barrio para llegar al [[Cruce de Villaverde]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Cruce'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3126}} || EMBAJADORES || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|324}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|326}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4669}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|327}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3127}}|| Marqués de Vadillo || {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3129}} || Antonio Leyva-Jacinto Verdaguer || || || 
+|-
+| {{Parada CRTM|3131}} || Antonio Leyva-Miguel Soriano || || || 
+|-
+| {{Parada CRTM|5079}} || Antonio Leyva-Alejandro Sánchez || || || 
+|-
+| {{Parada CRTM|3135}} || Plaza Elíptica || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|60}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3929}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}
+|-
+| {{Parada CRTM|3986}} || Vía Lusitana-Braganza || || || 
+|-
+| {{Parada CRTM|3988}} || Vía Lusitana-Coímbra || || || 
+|-
+| {{Parada CRTM|3990}} || Vía Lusitana-Faro ||{{Línea/EMT Madrid E|E1}}
+| || 
+|-
+| {{Parada CRTM|3992}} || Vía Lusitana-Carrero Juan Ramón || || || 
+|-
+| {{Parada CRTM|3994}} || Consejería Empleo y Mujer || {{Línea/EMT Madrid E|E1}} {{Línea/Interurbanos Madrid|480}}|| || 
+|-
+| {{Parada CRTM|3181}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3180}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3178}}|| Tanatorio Sur || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3139}}|| Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3141}}|| Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1963}}|| Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1957}}|| Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2824}}|| Unidad || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|4624}}|| Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2828}}|| Plaza de la Asociación || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2830}}|| Campotéjar-Gran Avenida || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2832}}|| Campotéjar-Fernando Ortiz || {{Línea/EMT Madrid|78}} || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small>||
+|-
+| {{Parada CRTM|2838}}|| Avenida Orcasur-Fernando Ortiz || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|5287}}|| Orcasur-Pza. del Pueblo || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|4880}}|| Moreja || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2836}}|| Eduardo Barreiros-Salvador Martínez || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2797}} || Eduardo Barreiros-Salvador Martínez || {{Línea/EMT Madrid|76}} || || 
+|-
+| {{Parada CRTM|2799}} || Eduardo Barreiros-Centro de Salud || {{Línea/EMT Madrid|76}} || || 
+|-
+| {{Parada CRTM|3596}}|| Eduardo Barreiros-Corte del Faraón|| || ||
+|-
+| {{Parada CRTM|3144}} || Manojo de Rosas-Corte de Faraón || || || 
+|-
+| {{Parada CRTM|3597}} || Parque Katiuska || || || 
+|-
+| {{Parada CRTM|3598}} || Manojo de Rosas-Bohemios || || || 
+|-
+| {{Parada CRTM|1144}}|| La del Manojo de Rosas-Doña Francisquita || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1145}}|| La del Manojo de Rosas-Anoeta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1189}}|| Virgen de los Desamparados-Totanes || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1787}}|| Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1789}}|| Alcocer-Escoriaza || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|3880}}|| VILLAVERDE CRUCE (Intercambiador) || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Embajadores ===
+La línea inicia su recorrido en el intercambiador multimodal del [[Cruce de Villaverde]], desde el cual sale por la calle Alcocer, de la que recorre 100{{esd}}m para girar a la derecha por la calle Escoriaza, que recorre en su totalidad siguiendo por la calle La Alegría de la Huerta tras cruzarse con la calle Anoeta, adentrándose en la [[Los Ángeles (Madrid)|Ciudad de los Ángeles]].
+
+Al final de esta calle, gira a la izquierda para tomar la calle Bohemios y poco después a la derecha para incorporarse a la calle de La del Manojo de Rosas. 
+
+A partir de aquí, el recorrido es igual a la ida pero en sentido contrario con algunas excepciones:
+* Circula por la calle Santa Escolástica en vez de hacerlo por la calle de La Corte del Faraón.
+* Dentro de Orcasur, circula por la calle Graena en vez de por la calle Dúrcal.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Embajadores'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3880}}|| VILLAVERDE CRUCE (Intercambiador) || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1790}}|| Alcocer-Villaverde Cruce || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || ||
+|-
+| {{Parada CRTM|1788}}|| Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|130}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1190}}|| Virgen de los Desamparados-Totanes || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1146}}|| Anoeta-Arechavaleta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1147}}|| Alegría de la Huerta-Anoeta || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1148}}|| Alegría de la Huerta-Bohemios || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|3147}} || Manojo de Rosas-Bohemios || || || 
+|-
+| {{Parada CRTM|3148}} || Parque Katiuska || || || 
+|-
+| {{Parada CRTM|3145}} || Manojo de Rosas-Corte de Faraón || || || 
+|-
+| {{Parada CRTM|3599}} || Eduardo Barreiros-Corte del Faraón || || || 
+|-
+| {{Parada CRTM|3640}} || Eduardo Barreiros-Alerce || {{Línea/EMT Madrid|76}} || || 
+|-
+| {{Parada CRTM|3630}} || Eduardo Barreiros-Salvador Martínez || || || 
+|-
+| {{Parada CRTM|2840}}|| Moreja || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2841}}|| Avenida Orcasur-Graena || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2835}}|| Plaza del Pueblo || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2833}}|| Campotéjar-Fernando Ortiz || {{Línea/EMT Madrid|78}} || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small>||
+|-
+| {{Parada CRTM|2831}}|| Campotéjar-Nívar || {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2829}}|| Plaza de la Asociación || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|4625}}|| Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2825}}|| Unidad || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2842}}|| Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3176}}|| Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3142}}|| Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3140}}|| Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3177}}|| Tanatorio Sur || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3179}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|5057}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3995}} || Consejería Empleo y Mujer ||{{Línea/EMT Madrid E|E1}}
+| || 
+|-
+| {{Parada CRTM|3993}} || Vía Lusitana-Carrero Juan Ramón || || || 
+|-
+| {{Parada CRTM|3991}} || Vía Lusitana-Faro ||{{Línea/EMT Madrid E|E1}}
+| || 
+|-
+| {{Parada CRTM|3989}} || Vía Lusitana-Coímbra || || || 
+|-
+| {{Parada CRTM|3987}} || Vía Lusitana-Braganza || || || 
+|-
+| {{Parada CRTM|3903}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}|| rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3136}} || Plaza Elíptica ||
+|-
+| {{Parada CRTM|3134}} || Antonio Leyva-Alejandro Sánchez || || || 
+|-
+| {{Parada CRTM|3132}} || Antonio Leyva-Miguel Soriano || || || 
+|-
+| {{Parada CRTM|5080}} || Parque Comillas || || || 
+|-
+| {{Parada CRTM|5078}} || Antonio Leyva-Jacinto Verdaguer || || || 
+|-
+| {{Parada CRTM|3128}}|| Marqués de Vadillo || {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|328}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|380}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|381}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|325}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|3126}}|| EMBAJADORES || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|118}}|| {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''116'''.
+Archivo:Acacias Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Acacias|Acacias]] con los recorridos de las líneas de autobuses, entre las que aparece el '''116'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|116]]

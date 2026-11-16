@@ -1,0 +1,214 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 31 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza Mayor de Madrid|Plaza Mayor]]
+|fin = [[Estación de Aluche|Aluche]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,9 km (Ida)<br/>8,4 km (Vuelta)
+|paradas = 27 (Ida)<br/>26 (Vuelta)
+|primera_expedición = 05:55 (Ida); 05:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]] 
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6031H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6031H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__31___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L31.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Carabanchel
+|inauguración=19 de diciembre de 1957}}
+La línea '''31''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza Mayor de Madrid|Plaza Mayor]] con el intercambiador multimodal de [[Estación de Aluche|Aluche]].
+
+== Historia ==
+La línea fue puesta en servicio el 19 de diciembre de 1957, con el recorrido ''Plaza Mayor - Alto de Extremadura''. En octubre de 1959 se creó un ramal de la línea entre la plaza Mayor y Puerta del Ángel, siendo ampliado hasta el paseo de Extremadura en 1969, y suprimido en 1971.
+
+En 1965 se estableció un servicio especial en días festivos hasta Virgen del Puerto, prolongado pocas semanas después hasta la calle Mármol, con el itinerario ''Plaza Mayor - Virgen del Puerto''. Este recorrido pasó a formar parte del recorrido normal de la línea en 1967.
+
+En febrero de 1968 la línea amplió su recorrido hasta el barrio del Lucero, a través de las calles Huerta de Castañeda, Higueras y Luis Pando.
+
+La línea tuvo una variante con raya roja, con numeración 331, que realizaba el recorrido ''Plaza Mayor - Larra y Cerezo''. Funcionó desde 1972 hasta 1977.
+
+El 22 de junio de 1996 la línea fue ampliada hasta la estación de Aluche, estableciendo su denominación y recorridos actuales.<ref>{{Cita web|url=https://blog.emtmadrid.es/2026/09/02/la-31-una-linea-historica-que-sigue-entre-las-mas-utilizadas-de-emt-madrid/|título=La 31, una línea histórica que sigue entre las más utilizadas de EMT Madrid {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2026-09-29|apellido=EMTMadrid|fecha=2026-09-02|idioma=es}}</ref>
+
+== Características ==
+Esta línea conecta el intercambiador multimodal de [[Estación de Aluche|Aluche]] con el barrio y barrios vecinos del distrito de [[Latina (Madrid)|Latina]], además de unirlo con el centro de [[Madrid]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''De lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 5-10 minutos
+|-
+| De 07:00 a 20:00 || cada 5-8 minutos
+|-
+|De 20:00 a 23:00
+|cada 7-18 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 10-18 minutos
+|-
+|De 09:00 a 22:00
+|cada 8-11 minutos
+|-
+| De 22:00 a 23:00 || cada 11-18 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 14-22 minutos
+|-
+| De 09:00 a 22:00 || cada 11-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 15-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aluche ===
+[[Archivo:31 en Aluche.2jpg.webp|miniaturadeimagen|Autobús Solaris Urbino 12 de la línea 31, entrando en la cabecera de Aluche.|275x275px]]
+Partiendo de la calle Concepción Jerónima, cerca de la [[Plaza Mayor de Madrid|Plaza Mayor]], donde tiene en sus alrededores conexión con las líneas [[Línea 17 (EMT Madrid)|17]], [[Línea 18 (EMT Madrid)|18]], [[Línea 23 (EMT Madrid)|23]] y [[Línea 35 (EMT Madrid)|35]], la línea se dirige por la misma hacia la [[Plaza de la Puerta Cerrada]].
+
+En la plaza se dirige hacia el oeste por la [[Calle de Segovia (Madrid)|calle Segovia]], que recorre en su totalidad hasta cruzar el [[Puente de Segovia]], incorporándose así al [[Paseo de Extremadura]].
+
+Recorre el tramo urbano de dicho paseo hasta llegar a la bifurcación donde el Paseo se convierte en [[Carretera de Extremadura|carretera]], girando a la izquierda por la calle Huerta de Castañeda y enseguida a la derecha por la calle Higueras.
+
+Recorre la calle Higueras en su totalidad, siguiendo tras la Plaza de la Achicoria por la calle de la Alhambra hasta que gira a la derecha para incorporarse a la calle Duquesa de Parcent.
+
+Al final de Duquesa de Parcent, gira hacia la calle Los Yébenes, tomando después la calle Illescas y finalmente la calle Camarena, por la que llega al intercambiador multimodal de Aluche, donde tiene su cabecera en la esquina de las calles Ocaña y Valmojado.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Aluche'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5505}} || PLAZA MAYOR (C/ Concepción Jerónima, 30) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2247}} || Puerta Cerrada || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2249}} || Plaza de la Paja || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2251}} || Cuesta de la Vega || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2253}} || Puente de Segovia || {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|871}} || Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|873}} || Puerta del Ángel || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|-
+| {{Parada CRTM|875}} || Paseo de Extremadura-Guadarrama || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|877}} || Paseo de Extremadura-Albéniz || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|879}} || Alto de Extremadura || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|-
+| {{Parada CRTM|2255}} || Higueras || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|5559}}|| Lucero || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small> ||
+|-
+| {{Parada CRTM|2259}} || Achicoria || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|5094}} || Laguna || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small> ||
+|-
+| {{Parada CRTM|5100}} || Alhambra-Cullera || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|621}} || Los Cármenes || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|623}} || Duquesa de Parcent || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|625}} || Duquesa de Parcent-Cuart del Poblet || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|2263}} || Los Yébenes-Centro de Salud || || || 
+|-
+| {{Parada CRTM|2265}} || Los Yébenes || || || 
+|-
+| {{Parada CRTM|4859}} || Los Yébenes-Illescas || || || 
+|-
+| {{Parada CRTM|2269}} || Illescas-Camarena || || || 
+|-
+| {{Parada CRTM|2271}} || Camarena-Puerto Chico || || || 
+|-
+| {{Parada CRTM|2273}} || Camarena-Sagrada Familia || || || 
+|-
+| {{Parada CRTM|2275}} || Camarena-Ocaña || || || 
+|-
+| {{Parada CRTM|2277}} || Aluche || || ||
+|-
+|{{Parada CRTM|5064}}
+|ALUCHE (C/ Ocaña - intercambiador)
+|{{Línea/EMT Madrid|17}}
+|{{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza Mayor ===
+[[Archivo:Linea31puertadelangel.2jpg.webp|miniaturadeimagen|275x275px|Autobús eléctrico de línea]]
+El recorrido es idéntico a la ida pero en sentido contrario (Camarena, Illescas, Los Yébenes, Duquesa de Parcent, Alhambra, Higueras, [[A-5|Paseo de Extremadura]] y [[Calle de Segovia (Madrid)|Segovia]]) hasta llegar a la [[Plaza de la Puerta Cerrada]], pasada la cual toma la calle de la Colegiata, girando poco después a la izquierda por Duque de Rivas y de nuevo a la izquierda por Concepción Jerónima hasta su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Mayor'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5064}}|| ALUCHE (C/ Ocaña - intercambiador) || {{Línea/EMT Madrid|17}}
+|{{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2276}}|| Camarena-Ocaña|| {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2274}}|| Camarena-Sagrada Familia|| {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2272}}|| Camarena-Puerto Chico|| {{Línea/EMT Madrid|121}}|| ||
+|-
+| {{Parada CRTM|2270}}|| Illescas-Camarena || || ||
+|-
+| {{Parada CRTM|5145}}|| Illescas 90 || || ||
+|-
+| {{Parada CRTM|2268}}|| Los Yébenes-Illescas || || ||
+|-
+| {{Parada CRTM|2266}}|| Los Yébenes || || ||
+|-
+| {{Parada CRTM|2264}}|| Los Yébenes-Centro de Salud || || ||
+|-
+| {{Parada CRTM|626}}|| Duquesa de Parcent-Cuart del Poblet || {{Línea/EMT Madrid|25}}|| ||
+|-
+| {{Parada CRTM|624}}|| Duquesa de Parcent || {{Línea/EMT Madrid|25}}|| ||
+|-
+| {{Parada CRTM|622}}|| Los Cármenes || {{Línea/EMT Madrid|25}}|| ||
+|-
+| {{Parada CRTM|2262}}|| Laguna || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>||
+|-
+| {{Parada CRTM|2260}}|| Achicoria || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|2258}}|| Lucero || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>||
+|-
+| {{Parada CRTM|2256}}|| Higueras || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|880}}|| Alto de Extremadura || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}|| {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small>||
+|-
+| {{Parada CRTM|878}}|| Paseo de Extremadura-Albéniz || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|876}}|| Paseo de Extremadura-Guadarrama || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|874}}|| Puerta del Ángel || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>||
+|-
+| {{Parada CRTM|872}}|| Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|2254}}|| Puente de Segovia || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|2252}}|| Cuesta de la Vega || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|2250}}|| Plaza de la Paja || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|2248}}|| Puerta Cerrada || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|5505}}|| PLAZA MAYOR (C/ Concepción Jerónima, 30) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|31]]

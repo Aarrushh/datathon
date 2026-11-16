@@ -1,0 +1,296 @@
+{{Referencias|t=20260915000648}}
+{{Ficha de transporte público/Bus
+|imagen = 14_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Retiro (Madrid)|Retiro]], [[Chamberí]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Conde de Casal|Conde de Casal]]
+|fin = Pío XII
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,0 km (Ida)<br/>10,3 km (Vuelta)
+|paradas = 35 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 05:45 (Ida); 06:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:00 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6014H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6014H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__14___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L14.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=31 de diciembre de 1950|depósitos=C.O. Entrevías}}
+La línea '''14''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Conde de Casal|plaza del Conde de Casal]] con la avenida de Pío XII.
+
+== Historia ==
+Fue puesta en servicio el 31 de diciembre de 1950 con el recorrido ''Cibeles - Pío XII'', siendo suprimida entre febrero y abril de 1951 por motivos desconocidos.
+
+En 1968, la línea fue ampliada hasta la plaza del Conde de Casal.<ref>{{Cita web|url=https://blog.emtmadrid.es/2021/01/07/l14-la-linea-del-ultimo-dia-del-ano/|título=L14, la línea del último día del año {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2026-02-13|apellido=EMTMadrid|fecha=2021-01-07|idioma=es}}</ref>
+
+Anteriormente, la línea 14 tenía la denominación ''Avda. del Mediterráneo - Chamartín'', aunque las cabeceras eran las mismas.
+
+== Características ==
+[[Archivo:14_EMT_Madrid_2.jpg|thumb|Plaza Cibeles, agosto de 2020]]
+La línea comunica el [[Paseo de La Habana]] y parte de la avenida de Pío XII con el centro de [[Madrid]], en concreto con los paseos de [[Paseo de Recoletos|Recoletos]] y [[Paseo del Prado|del Prado]], dando servicio también a la [[estación de Nuevos Ministerios]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 10:00
+| cada 5-9 minutos
+|-
+|De 10:00 a 20:00
+|cada 7-10 minutos
+|-
+| De 20:00 a 23:00 || cada 8-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00
+| cada 16-25 minutos
+|-
+|De 09:00 a 20:00
+|cada 13-17 minutos
+|-
+| De 20:00 a 23:00 || cada 16-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+| cada 16-34 minutos
+|-
+|De 10:00 a 20:00
+|cada 15-18 minutos
+|-
+| De 20:00 a 23:00 || cada 17-25 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Avenida de Pío XII ===
+La línea inicia su recorrido en la Plaza del Conde de Casal, desde la cual toma la avenida del Mediterráneo en dirección al centro de Madrid hasta llegar a la Plaza de Mariano de Cavia, donde sale por el Paseo de la Reina Cristina, y su continuación, Paseo de la Infanta Isabel, hasta llegar a la Plaza del Emperador Carlos V pasando frente a la [[estación de Atocha]].
+
+En la plaza gira a la derecha y se incorpora al [[Paseo del Prado]], que recorre entero, así como el [[Paseo de Recoletos]] tras atravesar la [[Plaza de Cibeles]] y el [[Paseo de la Castellana]] tras pasar la Plaza de Colón.
+
+La línea recorre el [[Paseo de la Castellana]] hasta llegar a los [[Nuevos Ministerios]]. En este punto gira a la derecha para incorporarse al Paseo de La Habana, que recorre entero hasta la Plaza del Duque de Pastrana.
+
+En la plaza sale por la avenida de Burgos, que recorre hasta la intersección con la avenida de Pío XII, donde tiene su cabecera junto a la línea 16 en la esquina de esta avenida con la calle Marqués de Torroja.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pío XII'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|2124}}</s>|| CONDE DE CASAL (dársena)|| || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|2125}}</s>|| Av. Mediterráneo-Conde de Casal|| {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}} || || 
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|2127}}</s>|| Mediterráneo|| {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}} || || 
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|2129}}</s>|| Mariano de Cavia|| {{Línea/EMT Madrid|32}} || || 
+|- bgcolor=Orange
+|{{Parada CRTM|51201}}
+|Dr. Esquerdo-Conde de Casal
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|2055}}
+|Doctor Esquerdo-Cavanilles
+|{{Línea/EMT Madrid|10}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2053}}
+|Cavanilles-Abtao
+|{{Línea/EMT Madrid|10}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2051}}
+|Mariano de Cavia
+|{{Línea/EMT Madrid|10}}
+|
+|
+|-
+|{{Parada CRTM|2049}}
+|Reina Cristina
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+|{{Parada CRTM|2047}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2045}} || Estación de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|5453}} || Ministerio de Agricultura || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|5443}}|| Cibeles-Ayuntamiento || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref name=":0">El acceso se encuentra en la [[calle de Alcalá]]</ref>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}
+|-
+| {{Parada CRTM|65}}|| BIblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|66}}|| Colón || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small><ref>El acceso se encuentra en la calle Génova, a unos 200 m de la parada</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|62}}|| Castellana-Ministerio Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|60}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]] ||
+|-
+| {{Parada CRTM|5333}}|| Emilio Castelar || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|56}}|| Gregorio Marañón  || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|54}}|| Barrio de la Ciencia|| {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|52}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2131}} || Nuevos Ministerios-Centro Comercial ||
+|-
+| {{Parada CRTM|2132}} || Paseo de La Habana-Hermanos Pinzón || || || 
+|-
+| {{Parada CRTM|2133}} || Sagrados Corazones || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2134}} || Paseo de La Habana-Centro Universitario || || || 
+|-
+| {{Parada CRTM|2136}} || Paseo de La Habana-Cochabamba || || || 
+|-
+| {{Parada CRTM|2138}} || Paseo de La Habana-Veracruz || || || 
+|-
+| {{Parada CRTM|2140}} || Paseo de La Habana-Honduras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2142}} || Paseo de La Habana-Macarena || || || 
+|-
+| {{Parada CRTM|2144}} || Paseo de La Habana-Jerez || || || 
+|-
+| {{Parada CRTM|2146}}|| Paseo de La Habana-Menéndez Pidal || || ||
+|-
+| {{Parada CRTM|2148}}|| Duque de Pastrana|| {{Línea/EMT Madrid|129}}
+|{{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]] 
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2150}} || Marqués de Torroja || {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|11}} || Buganvilla || || || 
+|-
+| {{Parada CRTM|1728}} || PÍO XII || {{Línea/EMT Madrid|16}} || || 
+|}
+
+=== Sentido Conde de Casal ===
+La línea inicia su recorrido en la avenida de Pío XII esquina Marqués de Torroja, tomando la calle Marqués de Torroja, continuando hasta la esquina con la avenida de Burgos, a la que se incorpora, y mediante la cual llega a la Plaza del Duque de Pastrana, donde toma el Paseo de La Habana.
+
+A partir de aquí el recorrido es igual al de la ida en sentido contrario hasta llegar a la plaza de los Sagrados Corazones, donde la línea gira a la derecha por la avenida de Concha Espina hasta la Plaza de Lima, donde gira a la izquierda para tomar el [[Paseo de la Castellana]].
+
+De nuevo el recorrido es igual a la ida pero en sentido contrario hasta su cabecera en la Plaza de Conde de Casal.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Conde de Casal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1728}} || PÍO XII || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|2151}} || Marqués de Torroja || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|2149}} || Duque de Pastrana || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2147}} || Paseo de La Habana-Menéndez Pidal || |||| 
+|-
+| {{Parada CRTM|2145}} || Paseo de La Habana-Jerez || || || 
+|-
+| {{Parada CRTM|2143}} || Paseo de La Habana-Macarena || || || 
+|-
+| {{Parada CRTM|2141}} || Paseo de La Habana-Honduras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2139}} || Paseo de La Habana-Veracruz || || || 
+|-
+| {{Parada CRTM|2137}} || Paseo de La Habana-Cochabamba || || || 
+|-
+| {{Parada CRTM|2135}} || Paseo de La Habana-Centro Universitario || || || 
+|-
+| {{Parada CRTM|4179}} || Lima-Santiago Bernabéu (Av. Concha Espina) || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|41}}|| Lima-Santiago Bernabéu (Pº Castellana, 93) || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}|| {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabeu|Santiago Bernabeu]]</small>||
+|-
+| {{Parada CRTM|5340}}|| Azca || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}|| ||
+|-
+| {{Parada CRTM|48}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}|| rowspan="3" | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|49}}|| Nuevos Ministerios-Cercanías || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}||
+|-
+| {{Parada CRTM|51}}|| Nuevos Ministerios-Castellana 
+|{{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}||
+|-
+| {{Parada CRTM|53}}|| Museo Ciencias Naturales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}|| ||
+|-
+| {{Parada CRTM|4337}}|| Gregorio Marañón || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}}|| {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|57}}|| Emilio Castelar || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|59}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}}|| {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]] ||
+|-
+| {{Parada CRTM|61}}|| Castellana-Ministerio del Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}}|| ||
+|-
+| {{Parada CRTM|63}}|| Colón || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}}|| {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}}|| ||
+|-
+| {{Parada CRTM|68}}|| Recoletos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|73}}|| Cibeles || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]<ref name=":0" /></small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|76}}|| Banco de España || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}||
+|-
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1401}}|| Estación de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|C2}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|2046}}|| Basílica de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C2}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|- bgcolor=Orange
+|{{Parada CRTM|1402}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2048}}|| Reina Cristina || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|2130}}|| Mariano de Cavia || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}}|| ||
+|-
+| {{Parada CRTM|2128}}|| Mediterráneo || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}}|| ||
+|-
+| {{Parada CRTM|2126}}|| Av. Mediterráneo-Conde de Casal || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}}|| ||
+|- bgcolor=Salmon
+| {{Parada CRTM|2124}} || CONDE DE CASAL (dársena) || || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|51201}}
+|Dr. Esquerdo-Conde de Casal
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabeu|Santiago Bernabeu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''14'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|14]]

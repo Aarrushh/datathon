@@ -1,0 +1,186 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 11 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Ciudad Lineal (Madrid)|Ciudad Lineal]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Marqués de Viana
+|fin = Barrio Blanco
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,5 km (Ida)<br/>7,2 km (Vuelta)
+|paradas = 23 (Ida)<br/>26 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6011H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6011H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__11___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L11.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral|inauguración=Mayo de 1993}}
+La línea '''11''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la calle del Marqués de Viana (distrito de [[Tetuán (Madrid)|Tetuán]]) con el conocido como Barrio Blanco, en el barrio de [[San Pascual (Madrid)|San Pascual]] del distrito de [[Ciudad Lineal]].
+
+== Características ==
+La primera línea 11 que existió en la red de la [[Empresa Municipal de Transportes de Madrid|EMT]] tenía el itinerario ''Puerta del Sol - Doctor Esquerdo'', similar a parte del recorrido de la línea [[Línea 15 (EMT Madrid)|15]]. Esta línea desapareció en los años 70 siendo absorbida por la línea [[Línea 15 (EMT Madrid)|15]].
+
+El 24 de diciembre de 1973, al acabarse la concesión de la línea periférica P-1 y pasar a manos de la EMT se crea otra línea 11 ''Diego de León - Colonia Virgen de la Esperanza,'' circulando por el Parque de las Avenidas, San Pascual, el Barrio Blanco, el Parque de San Juan Bautista y finalmente la colonia citada en Canillas. Esta línea duró hasta abril de 1993 recortándose en los años 80 a la [[estación de Arturo Soria]].
+
+En mayo de 1993 se creó una tercera línea 11 con el itinerario ''Plaza de Cuzco - Barrio Blanco'', que recorría la Avenida de Alberto Alcocer, la calle Costa Rica y parte de la [[calle de Arturo Soria]]. Al final de su recorrido la línea entraba en la parte conocida como ''Barrio Blanco'' del barrio de [[San Pascual (Ciudad Lineal)|San Pascual]].
+
+Tras completarse la reforma del eje formado por las [[Calle de Sor Ángela de la Cruz|calles de Sor Ángela de la Cruz]] y Marqués de Viana, la línea 11 se prolongó por las mismas hasta la cabecera de la línea [[Línea 44 (EMT Madrid)|44]], dotando a este eje de comunicación a partir de diciembre de 2007.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 07:00
+|cada 15 minutos
+|-
+| De 07:00 a 21:00 || cada 9-14 minutos
+|-
+| De 21:00 a 23:00 || cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00<br/>De 22:00 a 23:00
+| cada 22-30 minutos
+|-
+| De 09:00 a 22:00 || cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 22-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio Blanco ===
+La línea inicia su recorrido en la calle Marqués de Viana, próxima a la intersección con el Paseo de la Dirección. Por esta calle empieza su recorrido recorriéndola totalmente hasta la intersección con Bravo Murillo, y aquí continúa recta por Sor Ángela de la Cruz bajando hasta la Plaza de Cuzco.
+
+Una vez atraviesa la plaza, sube por la Avenida de Alberto Alcocer, recorriéndola también entera hasta la Plaza de la República Dominicana, donde toma la salida de la calle Costa Rica, que recorre en su totalidad, cruzando al final sobre la [[M-30]] para incorporarse a la [[calle de Arturo Soria]].
+
+A continuación, la línea circula por la [[calle de Arturo Soria]] en dirección sur hasta la intersección con la calle Condesa de Venadito, a la cual se incorpora girando a la derecha. Circula por esta calle hasta pasar la intersección con la calle Agastia y la calle Madre Antonia París, donde se incorpora a la calle Madre Antonia París, bajando por la misma hasta la Avenida de Badajoz.
+
+Tras tomar la Avenida de Badajoz, la línea gira a la derecha por la calle Torrelaguna, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio Blanco'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4293}} || MARQUÉS DE VIANA || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3997}} || Marqués de Viana-Genciana || || ||
+|-
+| {{Parada CRTM|3999}} || Marqués de Viana-Gladiolo || || ||
+|-
+| {{Parada CRTM|4001}} || Metro Tetuán || || {{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4003}} || Sor Ángela de la Cruz-Infanta Mercedes ||
+|
+|-
+| {{Parada CRTM|4005}} || Sor Ángela de la Cruz-Orense || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4007}} || Sor Ángela de la Cruz-Cuzco || || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2116}} || Cuzco || {{Línea/EMT Madrid|40}}
+|-
+| {{Parada CRTM|293}} || Alberto Alcocer-Padre Damián || {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|295}} || Alberto Alcocer-Paseo de La Habana || {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|297}} || República Dominicana || {{Línea/EMT Madrid|40}} ||  {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|299}} || Chile || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|300}} || Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|302}} || José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|220}} || Metro Arturo Soria || {{Línea/EMT Madrid|70}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|222}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|224}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|226}} || Hospital Universitario Vithas || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|2118}} || Arturo Soria-Condesa de Venadito || || ||
+|-
+| {{Parada CRTM|2119}} || Condesa de Venadito || || ||
+|-
+| {{Parada CRTM|2120}} || Madre Antonia París || || ||
+|-
+| {{Parada CRTM|697}} || BARRIO BLANCO (C/ Torrelaguna) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Marqués de Viana ===
+La línea inicia su recorrido en la calle de Torrelaguna, próxima a la Avenida de Badajoz, calle por la que circula hasta la intersección con la calle Condesa de Venadito, girando a la derecha para incorporarse a ésta.
+
+En la intersección siguiente, gira a la izquierda por la calle Agastia, y a continuación a la derecha por la calle Hernández de Tejada, al final de la cual llega a la calle Arturo Soria, donde gira a la izquierda para incorporarse a la misma.
+
+A partir de aquí el recorrido es igual al de la ida en sentido contrario ([[Calle de Arturo Soria|Arturo Soria]], Costa Rica, Avda. Alberto Alcocer, Sor Ángela de la Cruz y Marqués de Viana) exceptuando un rodeo por el Paseo de la Dirección para colocarse en la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Marqués de Viana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|697}} || BARRIO BLANCO (C/ Torrelaguna) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2121}} || Condesa de Venadito-Torrelaguna || || ||
+|-
+| {{Parada CRTM|2122}} || Condesa de Venadito || || ||
+|-
+| {{Parada CRTM|2123}} || Hernández de Tejada || {{Línea/EMT Madrid|114}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|227}} || Hospital Universitario Vithas || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|225}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4331}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|223}} || Arturo Soria-Bueso Pineda || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|221}} || Metro Arturo Soria || {{Línea/EMT Madrid|70}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|219}} || Arturo Soria-López de Hoyos || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|217}} || Arturo Soria-Gran Vía de Hortaleza || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|303}} || José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|2388}} || Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|314}} || Chile || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}}|| {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|298}} || República Dominicana || {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|296}} || Alberto Alcocer-Paseo de La Habana || {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|294}} || Alberto Alcocer-Padre Damián || {{Línea/EMT Madrid|40}} || ||
+|-
+| {{Parada CRTM|5882}} || Cuzco || {{Línea/EMT Madrid|40}} || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4008}} || Sor Ángela de la Cruz-Cuzco ||
+|-
+| {{Parada CRTM|4006}} || Sor Ángela de la Cruz-Orense || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4004}} || Sor Ángela de la Cruz-Infanta Mercedes || || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4002}} || Metro Tetuán ||
+|{{FFCC|MM 1|M}} <small>[[Estación de Tetuán (Metro de Madrid)|Tetuán]]</small>
+|-
+| {{Parada CRTM|4000}} || Marqués de Viana-Gladiolo || || ||
+|-
+| {{Parada CRTM|3998}} || Marqués de Viana-Genciana || || ||
+|-
+| {{Parada CRTM|4009}} || Pº Dirección-Las Almortas || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|4293}} || MARQUÉS DE VIANA || || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|11]]

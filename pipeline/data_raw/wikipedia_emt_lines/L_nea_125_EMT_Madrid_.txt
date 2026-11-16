@@ -1,0 +1,172 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 125 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Hortaleza]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Mar de Cristal|Mar de Cristal]]
+|fin = [[Hospital Universitario Ramón y Cajal|Ramón y Cajal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,6 km (Ida)<br/>8,7 km (Vuelta)
+|paradas = 20 (Ida)<br/>21 (Vuelta)
+|primera_expedición = 06:30 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (Ida); 07:30 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6125H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6125H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__125___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L125.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Sanchinarro}}
+La línea '''125''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]] con el [[Hospital Universitario Ramón y Cajal|Hospital Ramón y Cajal]].
+
+== Características ==
+La primera línea 125 que existió en la red de la EMT empezó a circular el 17 de abril de 1980 entre la glorieta de Cuatro Caminos y la colonia Virgen de Begoña (Fuencarral-El Pardo), heredando el recorrido de una línea periférica municipalizada, la P-25, y que estaba explotada por la empresa TRAPSA.
+
+La línea 125 discurría por Cuatro Caminos, Bravo Murillo, plaza de Castilla, avenida del Generalísimo (actual paseo de la Castellana), Melchor Fernández Almagro y Herederos de Nava, en donde había una bifurcación al tomar por un lado la calle Ángel Múgica y por la otra San Dacio.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>
+
+Unos años más tarde, se recuperó este número en la red para asignárselo a una línea que conecta [[Hortaleza]], [[Manoteras]] y [[Pinar de Chamartín]] con su hospital de referencia, atravesando vías principales, además de conectar en Mar de Cristal con la línea [[Línea 153 (EMT Madrid)|153]], que sirve a vecinos de otros distritos y barrios que también tienen este hospital como centro de referencia.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 07:00 a 21:00 || cada 6-12 minutos
+|-
+| De 21:00 a 23:00 || cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 07:00 a 08:00
+| cada 17-26 minutos
+|-
+| De 08:00 a 22:00 || cada 16-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 18-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00
+| cada 17-27 minutos
+|-
+| De 09:00 a 22:00 || cada 16-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Ramón y Cajal ===
+Partiendo de la glorieta del Mar de Cristal, donde tiene enlace con la red de Metro de Madrid y varias líneas de autobús urbanas, la línea se dirige por la calle Ayacucho hasta la glorieta de Sandro Pertini. En esta glorieta sale por la calle Valdetorres de Jarama, que recorre entera hasta la plaza de Los Santos de la Humosa, donde toma la avenida de San Luis, que recorre durante varias manzanas hasta girar a la derecha por la [[calle de Arturo Soria]].
+
+Circula por esta calle hasta el final, donde sale a la autopista M-11 en dirección al nudo de Manoteras, nudo en el que sigue por la autopista [[M-30]] para continuar poco después por la autovía [[M-607]], por la que circula brevemente para desviarse hacia el Hospital Ramón y Cajal en la primera salida. Entra al recinto hospitalario por el tramo de la calle San Modesto que transcurre paralelo a la vía del ferrocarril, teniendo su cabecera junto a la entrada principal del hospital.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital Ramón y Cajal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|24}} || MAR DE CRISTAL || {{Línea/EMT Madrid|112}} || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] 
+|-
+| {{Parada CRTM|479}} || Ayacucho || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|480}} || Sandro Pertini || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|481}}|| Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|483}}|| Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|485}}|| Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|487}}|| Santos de la Humosa || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|4931}}|| San Luis-Santos de la Humosa || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1844}}|| San Luis-Solsona || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|1842}}|| Colonia Pinar del Rey || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|5338}}|| San Luis-Estación Hortaleza || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|1840}} || San Luis-Añastro || {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|1838}} || San Luis-Almanzora || {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|504}} || San Luis-Mesena || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|134}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || || 
+|-
+| {{Parada CRTM|136}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|138}} || Pinar de Chamartín || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|140}} || Arturo Soria-M11 || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || || 
+|-
+| {{Parada CRTM|4932}} || Hospital Ramón y Cajal-Consultas || {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL || {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small> 
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Mar de Cristal ===
+Desde la entrada principal al Hospital Ramón y Cajal, la línea rodea la ciudad sanitaria por las calles de Antoniorrobles y San Modesto saliendo de nuevo a la autovía [[M-607]] a través del puente de la avenida del Cardenal Herrera Oria.
+
+A partir de aquí el recorrido es igual a la ida pero en sentido contrario hasta la glorieta de Sandro Pertini, donde circula por la calle Arequipa en vez de Ayacucho, ya que ambas son de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL ||{{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3271}} || Antonio Robles-Hospital Ramón y Cajal || {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || || 
+|-
+| {{Parada CRTM|4934}} || Hospital Ramón y Cajal-Consultas ||{{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}}|| || 
+|-
+| {{Parada CRTM|139}} || Arturo Soria-M11 || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}} || || 
+|-
+| {{Parada CRTM|137}} || Pinar de Chamartín || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/Interurbanos Madrid|158}}  || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|135}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|4935}} || Arturo Soria-Caleruega || || || 
+|-
+| {{Parada CRTM|501}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|503}} || San Luis-Mesena || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|1837}} || San Luis-Almanzora || {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|1839}} || San Luis-Añastro || {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|5337}}|| San Luis-Estación Hortaleza || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|1841}}|| Colonia Pinar del Rey || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|1843}}|| San Luis-Solsona || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|1845}}|| San Luis-Santos de la Humosa || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|172}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2892}}|| Santos de la Humosa || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|486}}|| Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|484}}|| Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|482}}|| Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|489}}|| Arequipa || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|172}} || || 
+|-
+| {{Parada CRTM|24}} || MAR DE CRISTAL || {{Línea/EMT Madrid|112}} || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Mar de Cristal Autobuses.svg|Mapa de la [[estación de Mar de Cristal]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''125'''.
+</gallery>
+
+== Referencias ==
+<references />
+==Enlaces externos==
+* [https://www.emtmadrid.es Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|125]]

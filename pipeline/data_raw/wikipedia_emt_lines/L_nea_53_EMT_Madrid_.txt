@@ -1,0 +1,220 @@
+{{Ficha de transporte público/Bus
+|imagen = 53_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]] y [[Ciudad Lineal]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[Calle de Arturo Soria|Arturo Soria]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,6 km (Ida)<br/>8,1 km (Vuelta)
+|paradas = 28 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 06:25 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6053H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6053H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__53___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L53.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''53''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con la [[calle de Arturo Soria]], en su confluencia con la [[calle de López de Hoyos]], en el barrio de Atalaya ([[Ciudad Lineal]]).
+
+== Características ==
+La línea comunica estos dos puntos recorriendo parte de las calles [[Calle de Goya|Goya]] y [[Calle de Alcalá|Alcalá]], pasando por el Parque de las Avenidas y el barrio de [[San Pascual (Madrid)|San Pascual]]. En sus orígenes reemplazó a una línea de trolebús entre la [[Puerta del Sol]] y el Parque de las Avenidas. Cuando se construyó el Barrio Blanco, se alargó hasta el mismo, teniendo su cabecera en la calle Madre Antonia París. En 1992 se amplió su recorrido al Parque de San Juan Bautista, tras la construcción del puente de la calle Torrelaguna sobre la [[autovía del Nordeste]], adquiriendo la denominación ''Puerta del Sol - Parque San Juan Bautista''.
+
+Hasta 2006, la cabecera central estaba en las dársenas de la Puerta del Sol, pero con motivo de las obras para la construcción de la estación de cercanías, la cabecera de la línea se ha ido reubicando en el entorno.<ref>{{cita web|url=http://www.madrid.es/UnidadWeb/Contenidos/Colecciones/TemaMovilidadYTransportes/OcupacionesPuertaSol/InformacionAutobusesEMT/notaprensa.pdf|título=Modificaciones en los itinerarios de las líneas de EMT que circulan o tienen su cabecera en la Puerta del Sol|autor=Ayuntamiento de Madrid - Movilidad y Transportes|fechaacceso=11 de enero de 2014|idioma=castellano|urlarchivo=https://web.archive.org/web/20140111023604/http://www.madrid.es/UnidadWeb/Contenidos/Colecciones/TemaMovilidadYTransportes/OcupacionesPuertaSol/InformacionAutobusesEMT/notaprensa.pdf|fechaarchivo=11 de enero de 2014}}</ref> El 26 de septiembre de 2011, el itinerario de la línea se prolongó desde la confluencia de la calle Torrelaguna con la calle José Silva hasta la calle Arturo Soria, siguiendo el recorrido de la calle Torrelaguna y la calle de López de Hoyos. Esta prolongación facilitaba el acceso de los usuarios al Centro de Salud de Vicente de Muzas, ubicado en la calle del mismo nombre, además de enlazar con otros servicios de la EMT del eje de Arturo Soria. Desde entonces, la línea tiene la denominación actual.<ref>{{cita web|url=http://www.espormadrid.es/2011/09/prolongacion-itinerario-autobus-linea.html|título=Prolongación itinerario autobús línea 53 de la EMT hasta Arturo Soria con López de Hoyos|autor=es por Madrid|fechaacceso= 11 de enero de 2014|idioma= castellano}}</ref>
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Sol por "Sol-Sevilla".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 12-14 minutos
+|-
+| De 07:00 a 20:00 || cada 8-12 minutos
+|-
+| De 20:00 a 23:00 || cada 8-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 11-24 minutos
+|-
+| De 11:00 a 21:00 || cada 10-14 minutos
+|-
+| De 21:00 a 23:00 || cada 10-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 13-30 minutos
+|-
+| De 11:00 a 22:00 || cada 13-18 minutos
+|-
+| De 22:00 a 23:00 || cada 15-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Arturo Soria ===
+La línea inicia su recorrido en la calle Cedaceros, por la que se desvía girando a la derecha para salir a la [[calle de Alcalá]].
+
+Recorre esta calle a continuación hasta la [[Plaza de Cibeles]], donde toma el [[Paseo de Recoletos]] hasta la [[Plaza de Colón (Madrid)|Plaza de Colón]], donde gira a la derecha incorporándose a la calle Goya, por la que sube hasta el cruce con la [[calle de Alcalá]]. En este cruce gira a la izquierda para circular por la [[calle de Alcalá]] hasta la [[Plaza de Toros de Las Ventas]].
+
+Al llegar a las inmediaciones de la plaza, gira a la izquierda para circular por la calle Francisco Altimiras, rodeándola por ésta y la avenida de los Toreros para girar poco después a la derecha por la calle Biarritz, por la que se dirige hacia el Parque de las Avenidas.
+
+Dentro del Parque de las Avenidas circula por la avenida de Bruselas y la calle Bristol, por la cual sale cruzando sobre la [[M-30]] por un puente para entrar en el barrio de San Pascual por la avenida de Badajoz, por la que circula hasta la intersección con la calle Torrelaguna. En este punto, gira a la izquierda y circula por dicha calle hasta su confluencia con la calle López de Hoyos, por la cual continúa hasta la intersección con la [[calle Arturo Soria]], donde, tras realizar un cambio de sentido, se localiza la cabecera de la línea.<ref name="mapaweb">{{cita web|url=http://www.emtmadrid.es/mapaweb/emt.html|título=Mapa web de la aplicación NavegaPorMadrid de la EMT Madrid|autor=EMT Madrid|fechaacceso= 11 de enero de 2014|idioma= castellano}}</ref>
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Arturo Soria'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2004}} || LAS CORTES (C/ Cedaceros, 11) || ||  {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5239}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|72}} || Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|65}} || Biblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small> ||
+|-
+| {{Parada CRTM|670}} || Colón || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|672}} || Goya-Velázquez || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|674}} || Goya-Príncipe de Vergara || {{Línea/EMT Madrid|21}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|676}} || Felipe II || {{Línea/EMT Madrid|21}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5451}} || Alcalá-Goya || {{Línea/EMT Madrid|43}} 
+| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|680}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}} || || 
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|686}} || Alcalá-Bocángel || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1233}} || Ventas || {{Línea/EMT Madrid|21}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> ||
+|-
+| {{Parada CRTM|688}} || Avenida de los Toreros || {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|689}} || Biarritz || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|690}} || Bruselas || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small> ||
+|-
+| {{Parada CRTM|5817}} || Plaza de Venecia || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|694}} || Tanatorio M30 || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|696}} || Avenida de Badajoz || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|5466}} || Torrelaguna-Avenida de Badajoz || {{Línea/EMT Madrid|122}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|699}} || Torrelaguna-Condesa de Venadito || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|701}} || Torrelaguna-Ramírez de Arellano || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|703}} || San Juan Bautista|| || || 
+|-
+| {{Parada CRTM|705}} || Sorzano || || || 
+|-
+| {{Parada CRTM|707}} || Avenida de la Paz || || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2024}} || López de Hoyos-Clínica San Juan de Dios || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || || 
+|-
+| {{Parada CRTM|5768}} || ARTURO SORIA (C/ López de Hoyos, 305) || || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Sol / Sevilla ===
+El recorrido de vuelta es igual a la ida pero en sentido contrario con dos excepciones:
+* La línea circula por las calles Luis Calvo, Colomer y Julio Camba en vez de por Francisco Altimiras y Biarritz.
+* Al llegar a la cabecera, girando a la calle Sevilla, Carrera de San Jerónimo y Cedaceros desde la [[calle de Alcalá]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5768}} || ARTURO SORIA (C/ López de Hoyos, 305) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2025}} || López de Hoyos-Clínica San Juan de Dios || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || || 
+|-
+| {{Parada CRTM|708}} || Avenida de la Paz || || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|706}} || Sorzano || || || 
+|-
+| {{Parada CRTM|704}} || San Juan Bautista || || || 
+|-
+| {{Parada CRTM|702}} || Torrelaguna-Emilio Vargas || || || 
+|-
+| {{Parada CRTM|700}} || Torrelaguna-Condesa de Venadito || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|698}} || Torrelaguna-Avenida de Badajoz || {{Línea/EMT Madrid|122}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|276}}
+|Avenida de Badajoz
+|{{Línea/EMT Madrid|122}}
+|
+|
+|-
+|{{Parada CRTM|695}}|| Tanatorio M30 ||{{Línea/EMT Madrid|122}}||  || 
+|-
+| {{Parada CRTM|709}} || Bristol || {{Línea/EMT Madrid|122}} || || 
+|-
+| {{Parada CRTM|693}} || Plaza de Venecia || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|74}}|| ||
+|-
+| {{Parada CRTM|5264}}|| Bruselas || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small> ||
+|-
+| {{Parada CRTM|710}} || Luis Calvo || {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|711}} || Avenida de los Toreros || {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|712}} || Ventas || || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|683}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|681}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}} || || 
+|-
+| {{Parada CRTM|679}} || Alcalá-Goya || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}} || rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4521}} || Felipe II || {{Línea/EMT Madrid|21}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|675}} || Goya-Príncipe de Vergara || {{Línea/EMT Madrid|21}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|673}} || Goya-Velázquez || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|671}} || Colón || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5626}} || Biblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> ||
+|-
+| {{Parada CRTM|68}} || Recoletos ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small> ||
+|-
+| {{Parada CRTM|69}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3689}}
+|Sevilla ''(solo descenso)''
+|{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|002}}
+| rowspan="2" |{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2004}} || LAS CORTES (C/ Cedaceros, 11) || 
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''53'''.
+File:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''53'''.
+File:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''53'''.
+Archivo:Parque de las Avenidas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Parque de las Avenidas|Parque de las Avenidas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''53'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|53]]

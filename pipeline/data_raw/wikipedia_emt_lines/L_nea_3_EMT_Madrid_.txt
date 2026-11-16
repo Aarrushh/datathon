@@ -1,0 +1,278 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 3 EMT Madrid.jpg
+|mapa = Mapa línea 3 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamberí]] y [[Centro (Madrid)|Centro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta de Toledo (Madrid)|Puerta de Toledo]]
+|fin = San Amaro
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,6 km (Ida)<br/>9,2 km (Vuelta)
+|paradas = 31 (Ida)<br/>29 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6003H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6003H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__3___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L3.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''3''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Puerta de Toledo (Madrid)|Puerta de Toledo]] con la Plaza de San Amaro ([[Tetuán (Madrid)|Tetuán]]), atravesando el centro de la ciudad.
+
+== Características ==
+{{noref|Esta línea empezó con el recorrido ''Puerta de Toledo - Cuatro Caminos'', ampliado hasta la Plaza de San Amaro (cabecera actual) en los años 80.}}
+
+La línea 3 coincide en la mayoría de su recorrido con líneas de [[Metro de Madrid]], por lo que su índice de ocupación no es muy alto en los tramos coincidentes.
+
+=== Cambios desde 1980 ===
+Esta línea ha sufrido algunas modificaciones en su recorrido, generalmente debido a reordenaciones del tráfico en el centro de [[Madrid]]. Entre ellas cabe señalar que, en abril de 2006, con la peatonalización de las calles de Montera y Arenal, la línea cambió su recorrido en sentido Puerta de Toledo, con desvíos posteriores en octubre de 2009 en el mismo sentido por parte de los bulevares, la [[Calle de San Bernardo (Madrid)|calle de San Bernardo]] y la [[Gran Vía (Madrid)|Gran Vía]], quedando hoy día muy separados ambos sentidos de circulación entre la Plaza de Alonso Martínez y la calle Bailén.
+
+Además, con la peatonalización de la [[Red de San Luis]], la línea modificó su recorrido en sentido Plaza de San Amaro en mayo de 2009 dejando de circular por la calle Caballero de Gracia y la [[Red de San Luis]] para hacerlo por la calle del Clavel y la [[Gran Vía (Madrid)|Gran Vía]].
+
+Más tarde, en mayo de 2019 cambio el itinerario desde Álvarez de Castro/Eloy Gonzalo a Glorieta de Bilbao, para dejar de pasar por el túnel de Olavide y así poder renovar la flota de la línea. De Quevedo a Bilbao coincide en su ruta con las líneas 37 (que también modificó su recorrido) y 149. Para enlazar con la línea 21 hay que bajarse antes de la Glorieta de Bilbao y andar 50&nbsp;m.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/Autobuses-nuevos-y-recorridos-simplificados-para-l.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - Autobuses nuevos y recorridos simplificados para las líneas 3 y 37 de EMT|fechaacceso=2020-10-10|fecha=2019-05-05|sitioweb=web.archive.org|fechaarchivo=5 de mayo de 2019|urlarchivo=https://web.archive.org/web/20190505183728/https://www.emtmadrid.es/Noticias/Autobuses-nuevos-y-recorridos-simplificados-para-l.aspx|deadurl=}}</ref>
+
+El 20 de agosto de 2020, modificó su recorrido de nuevo debido a la peatonalización de la Puerta del Sol: en lugar de subir desde Puerta de Toledo por Bailén, Mayor, Sol y la Carrera de San Jerónimo, circularía por la calle Bailén, Plaza España, y Gran Vía hasta la calle Hortaleza donde recupera su trayecto anterior.
+
+El 15 de septiembre del 2020 la cabecera de la línea se desplazó a la Ronda de Segovia, siendo la anterior ocupada por la línea C03. El 22 de noviembre de 2021 su cabecera se vuelve a desplazar, esta vez, a la Gran Vía de San Francisco.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 10-15 minutos
+|-
+| De 08:00 a 21:00 || cada 7-11 minutos
+|-
+| De 21:00 a 23:00 || cada 10-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 12-25 minutos
+|-
+| De 10:00 a 20:00 || cada 11-13 minutos
+|-
+| De 20:00 a 23:00 || cada 13-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00
+| cada 13-26 minutos
+|-
+| De 09:00 a 19:00 || cada 12-15 minutos
+|-
+|De 19:00 a 23:00
+|cada 15-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Plaza de San Amaro ===
+La línea inicia su recorrido en la Plaza de la [[Puerta de Toledo (Madrid)|Puerta de Toledo]] desde la parada situada en la Gran Vía de San Francisco. Toma dicha vía, continuando por la calle Bailén.
+
+Desde ahí, toma la cuesta de San Vicente hasta Plaza de España, donde toma la [[Gran Vía (Madrid)|Gran Vía]], que recorre entera. Al final de ésta, gira a la derecha hacia la calle Alcalá, y de nuevo a la derecha para tomar la calle Virgen de los Peligros, que recorre entera y luego su continuación, la calle Clavel, hasta volver a la Gran Vía, por la que sube en el otro sentido hasta llegar a la [[Red de San Luis]].
+
+Desde la Red de San Luis la línea se incorpora a la calle Hortaleza, que recorre en su totalidad, y de esta pasa a la Plaza de Santa Bárbara y la Plaza de Alonso Martínez, tomando la [[calle de Santa Engracia (Madrid)|calle de Santa Engracia]], que también recorre en su totalidad hasta llegar a la Glorieta de Cuatro Caminos.
+
+Pasada la glorieta, se incorpora a la [[calle de Bravo Murillo]], por la que circula hasta entrar en el barrio de Estrecho, girando al llegar al mismo a la derecha para incorporarse a la calle Ávila, que recorre hasta el final siguiendo por la [[avenida del General Perón]] para girar poco después a la izquierda por la avenida del Presidente Carmona, al final de la cual se encuentra la Plaza de San Amaro, donde tiene la línea su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''San Amaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5070}}|| PUERTA DE TOLEDO (Gran Vía de San Francisco) || || rowspan="2" | {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1884}}|| Puerta de Toledo || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}
+|-
+| {{Parada CRTM|1882}}|| La Paloma || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|1880}}|| San Francisco el Grande || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|1878}}||Las Vistillas
+| {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|1876}}|| Palacio Real || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|855}} || Plaza de España || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|171}} || Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|169}} ||Santo Domingo
+| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} ||{{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+| {{Parada CRTM|723}} ||Gran Vía-Callao
+| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} ||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|
+|-
+| {{Parada CRTM|724}} ||Gran Vía-Montera
+| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} ||{{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+| {{Parada CRTM|5138}} ||Gran Vía-Pedro Zerolo
+| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}} || ||
+|- 
+| {{Parada CRTM|164}} ||Círculo de Bellas Artes
+| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+|{{Parada CRTM|4108}}
+|Gran Vía-Pedro Zerolo
+|{{Línea/EMT Madrid|46}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+| {{Parada CRTM|5376}}|| Hortaleza || || ||
+|-
+| {{Parada CRTM|278}}|| Chueca || || {{FFCC|MM 5|M}} <small>[[Estación de Chueca|Chueca]]</small>||
+|-
+| {{Parada CRTM|5639}}|| Santa Bárbara || || ||
+|-
+| {{Parada CRTM|1865}}|| Alonso Martínez || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4675}}|| Santa Engracia-Caracas || || ||
+|-
+| {{Parada CRTM|1868}}||Plaza Chamberí
+| || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1869}}||Iglesia
+| {{Línea/EMT Madrid|37}}|| {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1870}}||Santa Engracia-García de Paredes
+| {{Línea/EMT Madrid|37}}|| ||
+|-
+| {{Parada CRTM|1397}}||Santa Engracia-Bretón de los Herreros
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}}|| ||
+|-
+| {{Parada CRTM|1398}}||Metro Ríos Rosas
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1399}}||Santa Engracia-María de Guzmán
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|149}}|| ||
+|-
+| {{Parada CRTM|1420}}||Cuatro Caminos
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1568}}||Alvarado
+| {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}}|| {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1569}}||Teruel
+| {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1860}}||Estrecho
+| {{Línea/EMT Madrid|43}}|| ||
+|-
+| {{Parada CRTM|1861}}||General Perón-Aviador Zorita
+| {{Línea/EMT Madrid|43}}|| ||
+|-
+| {{Parada CRTM|1855}} || SAN AMARO (Av. Presidente Carmona, 12) || || ||
+|}
+
+=== Sentido Puerta de Toledo ===
+
+La línea inicia su recorrido en la avenida del Presidente Carmona entrando a la Plaza de San Amaro, y sale de la misma por la calle General Cabrera. Al final de la misma gira a la izquierda por la [[calle de San Germán]] y finalizada esta gira de nuevo a la izquierda para incorporarse a la [[calle de Bravo Murillo]].
+
+Recorre la [[calle de Bravo Murillo]] pasando por la Glorieta de Cuatro Caminos hasta llegar a la intersección de esta con José Abascal, por la que se dirige para desviarse a la derecha poco después por la calle del General Álvarez de Castro.
+
+La línea recorre esta calle y su prolongación hacia el sur, Trafalgar, en su totalidad y gira a la izquierda para tomar la calle Luchana hasta la Plaza de Chamberí. De nuevo aquí gira a la derecha y se incorpora a la calle de Santa Engracia.
+
+Tras llegar por esta calle a la Plaza de Alonso Martínez, sale de esta por la calle Sagasta, que recorre entera, así como su continuación natural, la calle Carranza, al final de la cual llega a la Glorieta de Ruiz Jiménez. En esta glorieta toma la salida de la [[Calle de San Bernardo (Madrid)|calle San Bernardo]] en dirección al centro, recorriendo la misma hasta la intersección con la [[Gran Vía (Madrid)|Gran Vía]], donde gira a la derecha para incorporarse a la misma, que recorre hasta el final en la [[Plaza de España (Madrid)|Plaza de España]]. Desde la plaza toma la salida toma la Cuesta de San Vicente hasta Príncipe Pio.
+
+De ahí circula por el Túnel de Bailén, calle Bailén, donde llegar hasta el principio de esta calle circulando por su continuación natural al sur, la Gran Vía de San Francisco. Al final de esta última, llega a la [[Puerta de Toledo (Madrid)|Puerta de Toledo]], donde se acaba su recorrido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puerta de Toledo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1855}} || SAN AMARO (Av. Presidente Carmona, 12) || || ||
+|-
+| {{Parada CRTM|1856}} ||General Cabrera
+| || ||
+|-
+| {{Parada CRTM|1857}} ||Infanta Mercedes
+| {{Línea/EMT Madrid|126}} || ||
+|-
+| {{Parada CRTM|1858}} ||Bravo Murillo-Lope de Haro
+| {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|1859}} ||Estrecho
+| {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small> ||
+|-
+| {{Parada CRTM|1570}} || Teruel || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1600}} ||Alvarado
+| {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1419}} ||Cuatro Caminos
+| {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|149}} || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1382}} ||Bravo Murillo-Cristóbal Bordiú
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|4496}} ||Juan Zorrilla
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|807}} || Canal || {{Línea/EMT Madrid|12}} || {{FFCC|MM 2|M}} {{FFCC|MM 7|M}} <small>[[Estación de Canal|Canal]]</small> ||
+|-
+| {{Parada CRTM|1862}} ||Glorieta Álvarez de Castro
+| || ||
+|-
+| {{Parada CRTM|1386}} ||Álvarez de Castro-Eloy Gonzalo
+| || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|538}} || Quevedo (C/ Eloy Gonzalo, 5) || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} || rowspan=2 | {{FFCC|MM 2|M}} <small>[[Estación de Quevedo (Metro de Madrid)|Quevedo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3379}} || Quevedo (C/ Fuencarral, 149) || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3377}} ||Fuencarral-Alburquerque
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3375}} ||Fuencarral-Bilbao
+| {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3493}} || Carranza || {{Línea/EMT Madrid|147}} || rowspan=2 | {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de San Bernardo (Metro de Madrid)|San Bernardo]]</small> ||
+|-
+| {{Parada CRTM|1772}} || Metro San Bernardo || {{Línea/EMT Madrid|147}} ||
+|-
+| {{Parada CRTM|1770}} ||San Bernardo-Dos de Mayo
+| {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|1768}} || Noviciado || {{Línea/EMT Madrid|147}} || {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Noviciado|Noviciado]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1766}} || Santo Domingo || {{Línea/EMT Madrid|147}} || {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>||
+|-
+| {{Parada CRTM|170}} || Gran Vía-Plaza de España || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}} || rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|854}}|| Plaza de España || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|1875}}||Palacio Real
+| {{Línea/EMT Madrid|148}}|| ||
+|-
+| {{Parada CRTM|1877}}||Las Vistillas
+|{{Línea/EMT Madrid|148}}
+| ||
+|-
+| {{Parada CRTM|1879}}||San Francisco El Grande
+| {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|1881}}||La Paloma
+| {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid M|M3}}
+| ||
+|-
+| {{Parada CRTM|5070}}|| PUERTA DE TOLEDO (Gran Vía de San Francisco) || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:San Bernardo Autobuses.svg|Mapa zonal de la [[estación de San Bernardo (Madrid)]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''3'''.
+File:Iglesia Autobuses.svg|Mapa zonal de la [[estación de Iglesia]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''3'''.
+File:Ríos Rosas Autobuses.svg|Mapa zonal de la [[estación de Ríos Rosas]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''3'''.
+File:Alonso Cano Autobuses.svg|Mapa zonal de la [[estación de Alonso Cano]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''3'''.
+Archivo:Noviciado Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Noviciado|Noviciado]] con los recorridos de las líneas de autobuses, entre las que aparece el '''3'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|3]]

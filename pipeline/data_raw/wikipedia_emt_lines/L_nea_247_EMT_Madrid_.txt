@@ -1,0 +1,210 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 247 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Usera]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza del Emperador Carlos V|Atocha]]
+|fin = San José Obrero
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,9 km (Ida)<br/>5,8 km (Vuelta)
+|paradas = 21 (Ida)<br>20 (Vuelta)
+|primera_expedición = 06:26 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6247H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6247H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__47_B__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L247.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''247''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con la Colonia San José Obrero (distrito de [[Carabanchel]]).
+
+== Características ==
+La línea conecta el intercambiador de transportes de [[Estación de Atocha|Atocha]], pasando por la Plaza de Legazpi, con parte de [[Usera]], el intercambiador de transportes de [[Estación de Plaza Elíptica|Plaza Elíptica]] y la Colonia San José Obrero del barrio de Puerta Bonita ([[Carabanchel]]).
+
+El origen de esta línea está en una variante de la línea 47 que diera servicio a la Colonia San José Obrero (Puerta Bonita), señalizada como 47 tachado por una línea roja, creada después de la eliminación de la [[Línea 117 (EMT Madrid)|línea 117]] (''Embajadores-Colonia de San José Obrero,'' antigua P-17, municipalizada) el 27 de marzo de 1980. Esta línea compartía recorrido con la principal hasta un poco más allá de la Plaza Elíptica, separándose al principio de la avenida de Abrantes. Con la reorganización de la nomenclatura debida a la instalación generalizada de teleindicadores electrónicos en lugar de tablillas, la variante de la línea 47 se convirtió en la actual línea 247, que sigue complementando a la 47 entre [[Estación de Atocha|Atocha]] y [[Estación de Plaza Elíptica|Plaza Elíptica]].
+
+En el año 2014 la línea 247 suspendió su servicio en domingos y festivos, fruto de una decisión del [[Consorcio Regional de Transportes de Madrid|Consorcio de Transportes]] que afectó a 8 líneas de [[Empresa Municipal de Transportes de Madrid|EMT Madrid]].<ref>{{Cita web|url=https://ecomovilidad.net/madrid/ocho-lineas-de-emt-madrid-dejaran-de-prestar-servicio-en-domingos-y-festivos/|título=Ocho líneas de EMT Madrid dejarán de prestar servicio en domingos y festivos|fecha=9 de julio de 2014|publicación=ecomovilidad.net}}</ref> Esta decisión fue revertida en 2018, cuando todas las líneas recuperaron el servicio habitual.<ref>{{Cita noticia|agencia=Europa Press|título=EMT reactivará el servicio en domingos y festivos de nueve líneas suprimidas en 2014|url=https://www.europapress.es/madrid/noticia-emt-reactivara-servicio-domingos-festivos-nueve-lineas-suprimidas-2014-20180302164338.html|fecha=2 de marzo de 2018|fechaacceso=8 de agosto de 2018|periódico=europapress.es|ubicación=|página=|número=}}</ref> 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 23-28 minutos
+|-
+| De 08:00 a 21:00 || cada 24-25 minutos
+|-
+|De 21:00 a 23:00
+|cada 25-35 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 23-28 minutos
+|-
+| De 09:00 a 22:00 || cada 23-25 minutos
+|-
+|De 22:00 a 23:00
+|cada 25-35 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+|De 07:00 a 17:00
+|cada 26-33 minutos
+|-
+|De 17:00 a 22:00
+|cada 23-28 minutos
+|-
+|De 22:00 a 23:00
+|cada 27-38 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Colonia San José Obrero ===
+La línea inicia su recorrido en la calle Tortosa, cerca de la [[estación de Atocha]]. Nada más empezar, gira a la derecha para incorporarse a la calle Áncora, que recorre entera siguiendo tras la intersección con el [[Paseo de las Delicias (Madrid)|paseo de las Delicias]] por la calle Palos de la Frontera hasta la intersección con la calle Batalla del Salado, donde gira a la izquierda para bajar por ella.
+
+Al final de la calle Batalla del Salado, la línea gira a la izquierda por la calle Embajadores, que recorre hasta la Plaza de la Beata María Ana de Jesús, donde gira a la derecha para circular por el paseo de las Delicias hasta la Plaza de Legazpi.
+
+Saliendo de la Plaza, franquea el [[río Manzanares]] por el Puente de Andalucía o de la Princesa hasta llegar a la Glorieta de Cádiz, donde toma la salida de la calle Marcelo Usera, por la que se adentra en el distrito de [[Usera]].
+
+Recorre esta calle entera hasta llegar a la Plaza Elíptica, saliendo de esta plaza por la avenida de Oporto, ya en el distrito de [[Carabanchel]]. Al poco de empezar la avenida, gira a la izquierda para incorporarse a la avenida de Abrantes, por la que circula hasta la intersección con la calle Pelícano, girando a la derecha para incorporarse a la misma entrando en el barrio de Puerta Bonita.
+
+Dentro de este barrio, la línea circula por las siguientes vías: Pelícano, Plaza de Tarifa, Jilguero y Álvarez Abellán. Al final de la última, gira a la izquierda por la calle Clara Campoamor, donde tiene su cabecera, dentro de la Colonia San José Obrero.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia San José Obrero'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}}|| Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-
+|{{Parada CRTM|2421}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|102}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+| {{Parada CRTM|1976}}|| Centro Dotacional Arganzuela || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} || ||
+|-
+| {{Parada CRTM|1186}}|| Ferrocarril || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} || ||
+|-
+| {{Parada CRTM|1187}}|| Batalla del Salado-Embajadores || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1188}}|| Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|1170}}|| Legazpi || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1935}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|2423}}|| Marcelo Usera-Olvido || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2424}}|| Marcelo Usera-Ferroviarios || {{Línea/EMT Madrid|47}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]]</small> ||
+|-
+| {{Parada CRTM|2426}}|| Marcelo Usera-Gabriel Usera || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2428}}|| Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2430}}|| Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|81}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3929}}|| Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}
+|
+|-
+|{{Parada CRTM|51093}}
+|Braganza-Vía Lusitana
+|{{Línea/EMT Madrid|47}}
+|
+|
+|-
+| {{Parada CRTM|2434}}|| Abrantes-Oporto || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2436}}|| Abrantes-Portalegre || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2464}} || Pelícano-Argüeso || || || 
+|-
+| {{Parada CRTM|2465}} || Camino Viejo Leganés-Pelícano || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2466}} || Plaza Tarifa || || || 
+|-
+| {{Parada CRTM|2467}} || SAN JOSÉ OBRERO (C/ Clara Campoamor) || || || 
+|}
+
+=== Sentido Atocha ===
+La línea inicia su recorrido en la calle Clara Campoamor próxima a la intersección con la calle Álvarez Abellán. Desde aquí circula por la calle Clara Campoamor hasta la intersección con la calle Avefría, donde gira a la izquierda, recorriendo esta calle hasta llegar a la Plaza de Tarifa, donde continúa de frente por la calle Jilguero recorriéndola entera hasta la intersección con el Camino viejo de Leganés donde gira a la izquierda para adentrarse en la misma.
+
+Circulando por el Camino Viejo de Leganés, la línea gira a la derecha para incorporarse a la avenida de Oporto, por la que circula a continuación hasta llegar a la intersección con la calle Braganza girando a la derecha incorporándose en la misma recorriendo la en su totalidad hasta llegar a la intersección con la Via Lusitana girando a la izquierda por la misma hasta llegar a la Plaza Elíptica.
+
+A partir de aquí, el recorrido de vuelta es igual al de ida en sentido contrario (calle Marcelo Usera, Puente de Andalucía, plaza de Legazpi y paseo de las Delicias) hasta llegar a la plaza de la Beata María Ana de Jesús. En este punto, la línea continúa por el paseo de las Delicias hasta la intersección con la calle Tortosa, donde gira a la derecha para circular por esta calle hasta la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2467}} || SAN JOSÉ OBRERO (C/ Clara Campoamor) || || || 
+|-
+| {{Parada CRTM|2468}} || Clara Campoamor || || || 
+|-
+| {{Parada CRTM|2469}} || Plaza Tarifa || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2470}} || Camino Viejo Leganés-Pelícano || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2471}} || Avenida de Oporto-Camino Viejo Leganés || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|108}}|| || 
+|-
+| {{Parada CRTM|2472}} || Opañel || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|81}} || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small> ||
+|-
+| {{Parada CRTM|4661}}|| Braganza || {{Línea/EMT Madrid|47}}|| || 
+|-
+| {{Parada CRTM|3903}}|| Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2431}}|| Plaza Elíptica-Marcelo Usera || {{Línea/EMT Madrid|47}}
+|
+|-
+| {{Parada CRTM|2429}}|| Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2427}}|| Marcelo Usera-Gabriel Usera || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|2425}}|| Marcelo Usera-Ferroviarios || {{Línea/EMT Madrid|47}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]]</small> ||
+|-
+| {{Parada CRTM|4352}}|| Marcelo Usera-Olvido || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1936}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|3858}}|| Legazpi || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}}|| Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+| {{Parada CRTM|5036}}|| Delicias-Cáceres || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} || || 
+|-
+|{{Parada CRTM|1183}}
+|Estación de Delicias
+|{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias]]</small> <small>{{FFCC|CM 10}}  [[Estación de Delicias (Cercanías Madrid)|Delicias]]</small>
+|
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}}|| Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|247]]

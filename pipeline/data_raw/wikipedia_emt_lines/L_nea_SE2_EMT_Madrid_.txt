@@ -1,0 +1,95 @@
+{{Ficha de transporte público/Bus|autoridad=[[CRTM]]|ciudad=[[Madrid]]|distritos=[[Latina (Madrid)|Latina]], [[Carabanchel]] y [[Usera]]|inicio=[[Estación de Plaza Elíptica|Plaza Elíptica]]|fin=[[Estación de Cuatro Vientos|Cuatro Vientos]]|imagen=|operador=[[EMT Madrid]]|paradas=3|primera_expedición=06:30 (Ida)<br>06:00 (Vuelta)|última_expedición=23:30 (Ida)<br>23:00 (Vuelta)|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|circula=Todos los días|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6898H1.pdf Horario Ida CRTM]<br> [https://www.crtm.es/datos_lineas/horarios/6898H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__898___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LSE898.kmz KMZ Rutas CRTM]|zonas_tarifarias={{ZtM|A}}|color_texto=white|estado=En servicio|inauguración=15 de enero de 2025|clausura=|nº_autobuses=4|ampliación=6 de octubre de 2025|depósitos=C.O. Entrevías}}
+El Servicio Especial codificado como '''''SE2''''', que a efectos de numeración interna es la línea '''898''', de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Plaza Elíptica|Plaza Elíptica]] con [[Estación de Cuatro Vientos|Cuatro Vientos]].
+
+== Características ==
+Fue puesta en servicio el 15 de enero de 2025, con motivo de las obras de soterramiento de la [[Autovía del Suroeste|autovía A-5]].
+
+Une el [[Estación de Plaza Elíptica|intercambiador de Plaza Elíptica]] (cabecera provisional de los autobuses interurbanos de la [[Sierra Oeste de Madrid]]) con la [[estación de Cuatro Vientos]], donde se sitúan, mientras duren las obras, casi todas las cabeceras de los [[Anexo:Autobuses interurbanos de Madrid|autobuses interurbanos]] del corredor 5.
+
+En sus comienzos, tenía una dotación máxima de 14 autobuses, con una frecuencia de 5 minutos en horas punta. Posteriormente dichas frecuencias se vieron reducidas hasta contar con un máximo de 4 autobuses.<ref>{{Cita web|url=https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Incidencias-de-Trafico/Principales-incidencias-en-la-ciudad/Plan-de-movilidad-con-motivo-de-las-obras-de-soterramiento-de-la-A-5/?vgnextfmt=default&vgnextoid=7728a21d96934910VgnVCM2000001f4a900aRCRD&vgnextchannel=cbe0aa2dedcb1610VgnVCM2000001f4a900aRCRD|título=Plan de movilidad con motivo de las obras de soterramiento de la A-5 - Ayuntamiento de Madrid|fechaacceso=2025-01-13|sitioweb=www.madrid.es|idioma=es}}</ref>
+
+Desde el 6 de octubre de 2025, modifica su recorrido para pasar por el [[Estación de Aluche|intercambiador de Aluche]], absorbiendo el recorrido del servicio especial [[Línea SE1 (EMT Madrid)|SE1]] que dejó de prestar servicio el día 5 de octubre.<ref>{{Cita web|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2025/10-Octubre/Linea-SE2-Plaza-Eliptica-%E2%80%93-Cuatro-Vientos-modifi.aspx|título=Línea SE2 [Plaza Elíptica – Cuatro Vientos] modifica su itinerario 06-10-2025|fechaacceso=2025-10-04|autor=EMT Madrid}}</ref>
+
+== Frecuencias ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 22:00
+|cada 14-15 minutos
+|-
+|De 22:00 a 23:00
+|cada 15-18 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables, domingos y festivos'''
+|-
+|De 06:00 a 08:00
+|cada 24-27 minutos
+|-
+|De 08:00 a 23:00
+|cada 23-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Cuatro Vientos ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Cuatro Vientos'''
+!Código
+!Parada
+!Líneas de la parada
+!Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|19224}}
+|Vía Lusitana - Intercambiador Plaza Elíptica
+|{{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>
+| rowspan="3" |[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]]
+|-
+|{{Parada CRTM|659}}
+|Intercambiador de Aluche
+|{{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>
+|-
+|{{Parada CRTM|4826}}
+|Estación de Cuatro Vientos
+|{{Línea/EMT Madrid|139}} {{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 10|M}} {{FFCC|CM 5}} <small>[[Estación de Cuatro Vientos|Cuatro Vientos]]</small>
+|}
+
+=== Sentido Plaza Elíptica ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Plaza Elíptica'''
+!Código
+!Parada
+!Líneas de la parada
+!Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|51147}}
+|Cuatro Vientos
+|{{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 10|M}} {{FFCC|CM 5}} <small>[[Estación de Cuatro Vientos|Cuatro Vientos]]</small>
+| rowspan="3" |[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]]
+|-
+|{{Parada CRTM|658}}
+|Intercambiador de Aluche
+|{{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>
+|-
+|{{Parada CRTM|19224}}
+|Vía Lusitana - Intercambiador Plaza Elíptica
+|{{Línea/EMT Madrid|SE2}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/Home Página oficial de la EMT Madrid]
+* [https://www.crtm.es/ Página oficial del Consorcio de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

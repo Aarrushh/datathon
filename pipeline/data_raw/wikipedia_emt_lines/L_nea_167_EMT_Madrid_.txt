@@ -1,0 +1,183 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 167 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[estación de Alsacia|Alsacia]]
+|fin = Fin de Semana
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,5 km (Ida)<br/> 11,1 km (Vuelta)
+|paradas = 26 (Ida)<br/> 25 (Vuelta)<br/>
+|primera_expedición = 06:20 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6167H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6167H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__167___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L167.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=16 de febrero de 2021
+|depósitos=C.O. Sanchinarro}}
+La línea '''167''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Alsacia|plaza de Alsacia]] con la Colonia Fin de Semana.
+
+== Características ==
+Fue puesta en servicio el 16 de febrero de 2021.<ref>{{cita noticia|título=Nueva línea de la EMT desde este martes para el barrio de Rejas, en San Blas-Canillejas|url=https://www.telemadrid.es/noticias/madrid/Nueva-EMT-Rejas-San-Blas-Canillejas-0-2314568542--20210215054746.html|fechaacceso=15 de febrero de 2021|obra=Telemadrid|fecha=15 de febrero de 2021}}</ref> La línea es la segunda en llegar a la Colonia, pues la [[línea 77 (EMT Madrid)|línea 77]] la conecta con la [[estación de Ciudad Lineal]], aunque a diferencia de esta, la 167 no presta servicio a la Ciudad Pegaso.<ref>{{Cita web|url=https://ia601501.us.archive.org/32/items/20210216-nueva-linea-167/20210216-Nueva-Linea-167.pdf|título=Dossier de línea|autor=EMT Madrid|fecha=16 de febrero de 2021}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 14-17 minutos
+|-
+|De 07:00 a 21:00
+|cada 10-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 18-25 minutos
+|-
+|De 09:00 a 22:00
+|cada 13-18 minutos
+|-
+| De 22:00 a 23:00 || cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00
+| cada 15-30 minutos
+|-
+|De 11:00 a 22:00
+|cada 14-18 minutos
+|-
+| De 22:00 a 23:00
+| cada 16-24 minutos
+|}
+
+== Recorrido y paradas ==
+[[Archivo:EMT Madrid 8279 - L167.jpg|miniaturadeimagen|Un autobús en la cabecera de Alsacia]]
+
+=== Sentido Fin de Semana ===
+{| class="wikitable center"
+|+ style="background:#0079bc;border - bottom:4px solid;color:white" | Sentido: '''Fin de Semana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5746}} || Alsacia (Área intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> || [[File:MadridMetro-EMT.svg|20px|link=]] [[File:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4847}} || Hermanos García Noblejas-Alsacia || || ||
+|-
+| {{Parada CRTM|4848}} || Hermanos García Noblejas-Villaescusa || || ||
+|-
+| {{Parada CRTM|2338}} || Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2340}} || Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2342}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|3408}} || Pobladura del Valle-Alconera || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2353}} || Metro San Blas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || {{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small> ||
+|-
+| {{Parada CRTM|4389}} || Pobladura del Valle-Avenida Canillejas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4522}} || Avenida de Canillejas-Pobladura Valle || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|3023}} || Avenida Canillejas-Julia García Boután || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|3021}} || Avenida Canillejas-Hinojal || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4390}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4783}} || Arcentales-Avenida Canillejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|140}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|4784}} || Junta Municipal San Blas-Canillejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|140}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|17388}} || Carretera San Blas a Coslada frente Metropolitano || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || {{FFCC|MM 7|M}} <small>[[Estación de Estadio Metropolitano|Estadio Metropolitano]]</small> ||
+|-
+| {{Parada CRTM|3513}} || Samaniego-Campezo || {{Línea/EMT Madrid|77}}|| ||
+|-
+| {{Parada CRTM|5574}} || Nanclares de Oca-Arcaute || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3672}} || Arcaute || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3674}} || Yécora-Invierno || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3676}} || Yécora-Nanclares de Oca || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3678}} || Yécora-Fuentelviejo || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3524}} || Fuentelviejo || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|5528}} || Fermina Sevillano-Octubre || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|5781}} || Fermina Sevillano-Diciembre || {{Línea/EMT Madrid|77}} || ||
+|}
+
+=== Sentido Alsacia ===
+{| class="wikitable center"
+|+ style="background:#0079bc;border - bottom:4px solid;color:white" | Sentido: '''Alsacia'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5529}} || Fin de Semana (Av. Fermina Sevillano) || {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3526}} || Diciembre-Febrero || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3528}} || Gascueña || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3679}} || Yécora-Fuentelviejo || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3677}} || Yécora-Nanclares de Oca || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|4077}} || Yécora-Invierno || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3673}} || Arcaute || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}}|| ||
+|-
+| {{Parada CRTM|3518}} || Nanclares de Oca-Aramayona || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3516}} || Nanclares de Oca-Arcaute || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3514}} || Samaniego-Campezo || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/Interurbanos Madrid|290}}|| ||
+|-
+| {{Parada CRTM|50009}} || Av. Arcentales-Estadio Metropolitano || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || {{FFCC|MM 7|M}} <small>[[Estación de Estadio Metropolitano|Estadio Metropolitano]]</small> ||
+|-
+| {{Parada CRTM|7192}} || Avenida Arcentales-Plaza Grecia || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|11760}} || Avenida Arcentales-Iliada || {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|2485}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2486}} || Avenida de Canillejas-Hinojal || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4523}} || Avenida Canillejas-Pobladura del Valle || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2483}} || Pobladura del Valle-Avenida Canillejas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|2352}} || Metro San Blas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || {{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small> ||
+|-
+| {{Parada CRTM|2354}} || Pobladura del Valle-Alconera || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2343}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2341}} || Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2339}} || Pobladura del Valle-Arcos de Jalón ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|253}} || Hermanos García Noblejas-Villaescusa || {{Línea/EMT Madrid|70}} || ||
+|-
+
+| {{Parada CRTM|4230}} || Hermanos García Noblejas-Alsacia || {{Línea/EMT Madrid|70}}|| ||
+|-
+| {{Parada CRTM|5746}} || Alsacia (Área intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> || [[File:MadridMetro-EMT.svg|20px|link=]] [[File:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|167]]

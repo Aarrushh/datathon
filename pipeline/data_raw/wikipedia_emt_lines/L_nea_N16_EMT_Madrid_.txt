@@ -1,0 +1,390 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N16 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Latina (Madrid)|Latina]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Estación de La Peseta|La Peseta]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 40 (Ida)<br>39 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6516H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6516H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_516___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN16.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N16''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con la Avenida de la Peseta (PAU de Carabanchel). Su recorrido es similar al de las líneas diurnas 17 (entre Puerta de Toledo y Carpetana) y 118 (entre Oporto y La Peseta).
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Esta línea circula hasta el PAU de Carabanchel, dando también servicio a Carabanchel Bajo.
+
+Desde el 15 de julio de 2020 deja de pasar por la calle Mayor y la Puerta del Sol, debido a la peatonalización de esta última.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > La Peseta'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''La Peseta > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > La Peseta'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''La Peseta > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>25<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511"|<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido La Peseta ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''La Peseta'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|69}} || CIBELES || {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|5137}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+| {{Parada CRTM|9}}|| Gran Vía-Callao || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|
+|-
+| {{Parada CRTM|168}}|| Santo Domingo || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+|{{Parada CRTM|170}}
+|Gran Vía-Plaza de España
+|{{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|
+|-
+|{{Parada CRTM|1875}}
+|Palacio Real
+|
+|
+|
+|-
+|{{Parada CRTM|1879}}
+|San Francisco El Grande
+|
+|
+|
+|-
+|{{Parada CRTM|1883}}
+|Puerta de Toledo
+|
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|550}}|| Imperial-Pontones || ||
+|
+|-
+| {{Parada CRTM|552}}|| Puente San Isidro-Pontones || ||
+|
+|-
+| {{Parada CRTM|554}}|| Puente San Isidro-Ermita del Santo || ||
+|
+|-
+| {{Parada CRTM|555}}|| Vía Carpetana-Caramuel || ||
+|
+|-
+| {{Parada CRTM|557}}|| Polideportivo Gallur || ||
+|
+|-
+| {{Parada CRTM|559}}|| Vía Carpetana-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|563}}|| Metro Vía Carpetana || || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small>
+|
+|-
+| {{Parada CRTM|2552}}|| Valvanera-Algodre || ||
+|
+|-
+| {{Parada CRTM|2550}}|| Valvanera-Tórtola || ||
+|
+|-
+| {{Parada CRTM|2548}}|| Oca-Matilde Hernández || {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|5601}}|| Oporto || || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|3033}}|| Avenida de Oporto-Camino Viejo Leganés || ||
+|
+|-
+| {{Parada CRTM|4609}}|| Camino Viejo Leganés-Pelícano || ||
+|
+|-
+| {{Parada CRTM|3036}}|| Camino Viejo Leganés-Falcinelo || ||
+|
+|-
+| {{Parada CRTM|3040}}|| Camino Viejo Leganés-Carcastillo || ||
+|
+|-
+| {{Parada CRTM|4595}}|| Abrantes-Camino Viejo Leganés || ||
+|
+|-
+| {{Parada CRTM|2446}}|| Besolla || || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small>
+|
+|-
+| {{Parada CRTM|2448}}|| Carcastillo || ||
+|
+|-
+| {{Parada CRTM|2450}}|| Belzuneguí || ||
+|
+|-
+| {{Parada CRTM|2452}}|| Metro San Francisco || ||{{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>
+|
+|-
+| {{Parada CRTM|2453}}|| Avenida de los Poblados-Secoya || ||
+|
+|-
+| {{Parada CRTM|2456}}|| Antonia Rodríguez Sacristán || ||
+|
+|-
+| {{Parada CRTM|3048}}|| Aguacate-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|3050}}|| Aguacate-Secoya || ||
+|
+|-
+| {{Parada CRTM|4183}}|| Cementerio Carabanchel || ||
+|
+|-
+| {{Parada CRTM|4185}}|| Thaler-Centro Comercial || ||
+|
+|-
+| {{Parada CRTM|4187}}|| Calderilla-Centro Comercial || ||
+|
+|-
+| {{Parada CRTM|4092}}|| La Peseta-Vía Lusitana || ||
+|
+|-
+| {{Parada CRTM|2964}} || La Peseta-Maravedí || ||
+|
+|-
+| {{Parada CRTM|2965}} || La Peseta-Corona || ||
+|
+|-
+| {{Parada CRTM|4219}} || LA PESETA (Av. La Peseta) || ||{{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N17}}
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|4219}}|| LA PESETA (Av. La Peseta) || ||{{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N17}}
+|-
+| {{Parada CRTM|4090}}|| La Peseta-Maravedí || ||
+|
+|-
+| {{Parada CRTM|4091}}|| La Peseta-Via Lusitana || ||
+|
+|-
+| {{Parada CRTM|4188}}|| Calderilla-Centro Comercial || ||
+|
+|-
+| {{Parada CRTM|4186}}|| Thaler-Centro Comercial || ||
+|
+|-
+| {{Parada CRTM|4184}}|| Cementerio Carabanchel || ||
+|
+|-
+| {{Parada CRTM|3051}}|| Aguacate-Secoya || ||
+|
+|-
+| {{Parada CRTM|5059}}|| Antonia Rodríguez Sacristán-Centro Salud || ||
+|
+|-
+| {{Parada CRTM|2454}}|| Plaza de los Navarros || || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>
+|
+|-
+|{{Parada CRTM|2455}}
+|Albares de la Rivera-Belzuneguí
+|
+|
+|
+|-
+| {{Parada CRTM|2451}}|| Belzuneguí || ||
+|
+|-
+| {{Parada CRTM|2449}}|| Carcastillo || ||
+|
+|-
+| {{Parada CRTM|2447}}|| Besolla || || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small>
+|
+|-
+| {{Parada CRTM|3041}}|| Camino Viejo Leganés-Carcastillo || ||
+|
+|-
+| {{Parada CRTM|3037}}|| Camino Viejo Leganés-Falcinelo || ||
+|
+|-
+| {{Parada CRTM|2470}}|| Camino Viejo Leganés-Pelícano || ||
+|
+|-
+| {{Parada CRTM|3034}}|| Avenida de Oporto-Camino Viejo Leganés || ||
+|
+|-
+| {{Parada CRTM|5600}}|| Oporto || || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|2547}}|| Oca-Matilde Hernández || {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|2549}}|| Valvanera-Tórtola || ||
+|
+|-
+| {{Parada CRTM|2551}}|| Valvanera-Algodre || ||
+|
+|-
+| {{Parada CRTM|5506}}|| Vía Carpetana-La Campana || || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small>
+|
+|-
+| {{Parada CRTM|560}}|| Vía Carpetana-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|558}}|| Polideportivo Gallur || ||
+|
+|-
+| {{Parada CRTM|556}}|| Vía Carpetana-Caramuel || ||
+|
+|-
+| {{Parada CRTM|592}}|| Vía Carpetana-Ermita del Santo || ||
+|
+|-
+| {{Parada CRTM|553}}|| Puente San Isidro-Pontones || ||
+|
+|-
+| {{Parada CRTM|551}}|| Imperial-Pontones || ||
+|
+|-
+| {{Parada CRTM|593}}|| rowspan="2" | Puerta de Toledo || {{Línea/EMT Madrid N|N26}}|| rowspan="2" |{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+|{{Parada CRTM|1884}}
+|
+|-
+|{{Parada CRTM|1880}}
+|San Francisco el Grande
+|
+|
+|
+|-
+|{{Parada CRTM|1876}}
+|Palacio Real
+|
+|
+|
+|-
+| {{Parada CRTM|171}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}||{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|
+|-
+| {{Parada CRTM|169}} || Santo Domingo || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}||{{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+| {{Parada CRTM|723}} || Gran Vía-Callao || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|
+|-
+| {{Parada CRTM|724}} || Gran Vía-Montera || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+| {{Parada CRTM|5138}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+|{{Parada CRTM|90}}
+|Círculo de Bellas Artes
+|
+|
+|
+|-
+| {{Parada CRTM|69}} || CIBELES || {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N16]]

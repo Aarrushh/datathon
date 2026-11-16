@@ -1,0 +1,315 @@
+{{Ficha de transporte público/Bus
+|imagen = Buses línea 6 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Tirso de Molina|Tirso de Molina]]
+|fin = [[Orcasitas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,5 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 30 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 05:55 (Ida); 05:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6006H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6006H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__6___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L6.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''6''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Tirso de Molina]] con el barrio de [[Orcasitas]], en el distrito de [[Usera]].
+
+== Características ==
+[[Archivo:6_EMT_Madrid.jpg|thumb|En el final de Orcasitas en la calle Guetaria junto al Mercado de Orcasitas, final tradicional de la línea, agosto de 2020]]
+[[Archivo:6_EMT_Madrid_2.jpg|thumb|En el final de Benavente, agosto de 2020]]
+Esta línea radial comunica [[Orcasitas]] con el centro de [[Madrid]] al igual que lo hace la línea [[Línea 60 (EMT Madrid)|60]]. La diferencia entre ambas está en que la línea 6 une [[Orcasitas]] con los intercambiadores de [[Estación de Legazpi|Legazpi]] y [[Estación de Atocha|Atocha]] y da servicio al corazón del barrio de Almendrales ([[Usera]]), mientras que la línea [[Línea 60 (EMT Madrid)|60]] une [[Orcasitas]] con el intercambiador de [[Estación de Plaza Elíptica|Plaza Elíptica]], atiende la zona industrial de [[Orcasitas]] y el [[Paseo de Santa María de la Cabeza]] dentro del distrito de [[Usera]]. La línea tiene circuito neutralizado (Jacinto Benavente > Tirso de Molina).
+
+La línea entró en servicio el 6 de diciembre de 1948 con un recorrido que partía de la Plaza Legazpi, seguía por Atocha y terminaba en Antón Martín.<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1953/06/16/pagina-3/34371326/pdf.html?search=nueva%20l%C3%ADnea%20autobus|título=Edición del domingo, 05 diciembre 1948, página 3 - Hemeroteca - Lavanguardia.es|fechaacceso=2021-03-19|sitioweb=hemeroteca.lavanguardia.com}}</ref>
+
+Posteriormente, en 1961 fue ampliada a [[Almendrales]] y el 14 de febrero de 1971 se prolongó por la calle Dolores Barranco, llegando al Parque de la Paloma (avenida Rafaela Ybarra). Finalmente fue prolongada a Orcasitas el 8 de junio de 1975.
+
+El 16 de julio de 2004 prolongó su recorrido en sentido Orcasitas: desde su ruta en Av. Rafaela Ybarra continuaba por C/ Gainza, C/ Guetaria a su cabecera actual. Las tres paradas del nuevo recorrido se consideraban como circuito neutralizado.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=127|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=10 de agosto de 2004|sitioweb=web.archive.org|fechaarchivo=10 de agosto de 2004|urlarchivo=https://web.archive.org/web/20040810123029/http://www.emtmadrid.es/novelties/novelties.html?id=127|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 8-15 minutos
+|-
+| De 07:00 a 21:00 || cada 6-11 minutos
+|-
+|De 21:00 a 23:00
+|cada 10-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 08:00
+|cada 13-21 minutos
+|-
+| De 08:00 a 22:00 || cada 8-14 minutos
+|-
+| De 22:00 a 23:00 || cada 14-16 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 10-26 minutos
+|-
+| De 10:00 a 22:00 || cada 10-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-18 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Orcasitas ===
+La línea inicia su recorrido en la Plaza de Tirso de Molina.
+
+En la plaza se dirige hacia el este por la calle de la Magdalena hasta incorporarse a la calle de Atocha, por la que baja hasta la [[Plaza del Emperador Carlos V]], donde gira a la derecha para incorporarse al Paseo de Santa María de la Cabeza, que recorre hasta la glorieta homónima, donde continua su recorrido por la calle Embajadores y poco después gira a la derecha por la calle de Jaime El Conquistador, que recorre entera.
+
+Al final de esta calle gira a la izquierda por el Paseo de la Chopera, en dirección a la [[Plaza de Legazpi]], donde gira a la derecha para pasar sobre el [[río Manzanares]] por el Puente de Andalucía, hasta llegar a la Glorieta de Cádiz.
+
+En esta glorieta toma la salida hacia la calle Marcelo Usera, adentrándose en el distrito de [[Usera]]. Poco después de entrar por Marcelo Usera, gira a la izquierda por la calle San Antonio de Padua, continuando al final de ésta por la calle Santuario hasta girar a la derecha por la calle del Cristo de la Victoria, que recorre hasta el final desembocando en la avenida de Rafaela Ybarra.
+
+A continuación la línea gira a la izquierda por esta avenida y la recorre en dirección sur hasta entrar en el barrio de Orcasitas, dentro del cual da servicio a la calle Gainza girando a la derecha y de nuevo gira a la derecha para incorporarse a la calle Guetaria, donde acaba su recorrido en este sentido al tener la cabecera en la calle Guetaria esquina calle Ordicia.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Orcasitas'''
+!Código
+SAE
+! Código
+EMT 
+! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+|'''237'''
+| {{Parada CRTM|1919}}|| Tirso de Molina || Pza.Tirso de Molina || Plaza de [[Tirso de Molina]] Nº1 || {{Línea/EMT Madrid|6}}|| {{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>
+|-
+|'''238'''
+| {{Parada CRTM|1921}} || Antón Martín || Atocha-Magdalena || Calle de Atocha Nº58 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 1|M}} <small>[[Estación de Antón Martín|Antón Martín]]</small>
+|-
+|'''239'''
+| {{Parada CRTM|1922}} || Desamparados || Atocha-Costanilla Desamparados || Calle de Atocha Nº82 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} ||
+|-
+|'''240'''
+| {{Parada CRTM|1924}} || Prado-Atocha || Atocha-Pza.Emperador Carlos V || Calle de Atocha Nº114 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|-
+|'''241'''
+| {{Parada CRTM|1167}} || Reina Sofía || Pza.Emperador Carlos V-R.Atocha || Plaza del [[Carlos I de España|Emperador Carlos V]] Nº6 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|-
+|'''5013'''
+| {{Parada CRTM|1926}} || Palos de la Frontera || PºSta.Mª Cabeza-Palos Frontera || Paseo de [[María de la Cabeza|Santa María de la Cabeza]] Nº44 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]
+|-
+|'''243'''
+| {{Parada CRTM|1927}} || Santa María de la Cabeza || PºSta.Mª Cabeza-Embajadores || Paseo de [[María de la Cabeza|Santa María de la Cabeza]] Nº60 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid N|463}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|-
+|'''244'''
+| {{Parada CRTM|1928}} || Santa María de la Cabeza || Embajadores-Gta.Sta.Mª Cabeza || Calle de Embajadores Nº114 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|148}} ||
+|-
+|'''245'''
+| {{Parada CRTM|1931}} || Jaime El Conquistador-Embajadores || Jaime El Conquistador - Embajadores || Calle de [[Jaime I de Aragón|Jaime el Conquistador]] Nº5 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''246'''
+| {{Parada CRTM|1933}} || Jaime El Conquistador || Jaime El Conquistador-Eugenio Selles || Calle de [[Jaime I de Aragón|Jaime el Conquistador]] Nº38 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''247'''
+| {{Parada CRTM|1122}} || Casa del Reloj || PºChopera-Pza.Gral.Maroto || Paseo de la Chopera Nº12 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''763'''
+| {{Parada CRTM|1124}} || Legazpi-Matadero || PºChopera-Pza.Legazpi || Paseo de la Chopera S/N.º || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|-
+|'''249'''
+| {{Parada CRTM|1935}} || Glorieta de Cádiz || Marcelo Usera-Gta.de Cádiz || Calle de [[Marcelo Usera]] Nº4 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|247}} ||
+|-
+|'''250'''
+| {{Parada CRTM|1938}} || San Antonio de Padua || San Antonio Padua-A.Salvador || Calle de [[Antonio de Padua|San Antonio de Padua]] Nº22 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} ||
+|-
+|'''251'''
+| {{Parada CRTM|1939}} || Santuario || Santuario || Calle de [[Antonio de Padua|San Antonio de Padua]] Nº51 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} ||
+|-
+|'''252'''
+| {{Parada CRTM|1941}} || Evangelios || Evangelios-Santuario || Calle Evangelios, Nº2 || {{Línea/EMT Madrid|6}} ||{{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>
+|-
+|'''253'''
+| {{Parada CRTM|1943}} || Dolores Barranco || Dolores Barranco-Amor Hermoso || Calle de Dolores Barranco Nº12 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''254'''
+| {{Parada CRTM|1945}} || Plaza del Hidrógeno || Dolores Barranco-Jaspe || Calle de Dolores Barranco Nº50 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''255'''
+| {{Parada CRTM|1947}} || Junta Municipal Usera || Av.Rafaela Ybarra-Dolores Barranco || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº8 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''256'''
+| {{Parada CRTM|1949}} || Rafaela Ybarra-Marina Vega || Av.Rafaela Ybarra-Marina Vega || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº40 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} ||
+|-
+|'''3940'''
+| {{Parada CRTM|1951}} || Rafaela Ybarra-Pradolongo || Av.Rafaela Ybarra-Pque.de la Paloma || Avenida del [[Cerro de los Ángeles]] Nº27 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''258'''
+| {{Parada CRTM|1953}} || Polideportivo Orcasitas || Av.Rafaela Ybarra-Pque.de la Paloma || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº52 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''566'''
+| {{Parada CRTM|1955}} || Avenida de los Poblados-Rafaela Ybarra || Av.Rafaela Ybarra-Av.Poblados || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº91 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} ||
+|-
+|'''259'''
+| {{Parada CRTM|1957}} || Rafaela Ybarra-Cestona || Av.Rafaela Ybarra-Cestona || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº72 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''260'''
+| {{Parada CRTM|1958}} || Unidad || Av.Rafaela Ybarra-Unidad || Calle [[Deva (Guipúzcoa)|Deva]] Nº43 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|131}} ||
+|-
+|'''261'''
+| {{Parada CRTM|1959}} || Rafaela Ybarra-Alzola || Av.Rafaela Ybarra-Villabona || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº90 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|131}} ||
+|-
+|'''5175'''
+| {{Parada CRTM|292}} || Rafaela Ybarra-Centro Comercial || Av.Rafaela Ybarra-Beasáin || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº121 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|131}} ||
+|-
+|'''5176'''
+| {{Parada CRTM|315}} || Gaínza || Gaínza-Av.Rafaela Ybarra || Calle de [[Gaínza (Guipúzcoa)|Gaínza]] Nº331 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''5177'''
+| {{Parada CRTM|332}} || Guetaria-Ordicia || Guetaria-Ordicia || Calle de [[Guetaria]] Nº73 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''6099'''
+| {{Parada CRTM|5359}} || Orcasitas || Guetaria-Villabona || Calle de [[Guetaria]] Nº49 || {{Línea/EMT Madrid|6}} ||
+|}
+
+=== Sentido Tirso de Molina ===
+La línea inicia su recorrido en la calle de Guetaria, que recorre hacia el norte hasta el final girando entonces a la derecha por la avenida de los Poblados.
+
+En la siguiente intersección gira a la izquierda por la avenida de Rafaela Ybarra saliendo ya del barrio de [[Orcasitas]] para adentrarse en Pradolongo ([[Usera]]). En dicha avenida, gira a la derecha por la calle Cristo de la Victoria.
+
+Desde la calle Cristo de la Victoria gira a la izquierda por la calle Santuario, continuando al final de la misma por la calle Almendrales hasta llegar a la intersección con la calle Marcelo Usera, donde gira a la derecha para incorporarse a esta calle, que recorre hasta llegar a la Glorieta de Cádiz.
+
+Desde la glorieta toma la salida hacia el Puente de Andalucía, que la lleva a la Plaza de Legazpi, donde gira a la izquierda hacia el Paseo de la Chopera. Recorre este paseo hasta girar a la derecha por la calle Jaime el Conquistador, que recorre en su totalidad hasta la calle Embajadores, donde gira a la izquierda.
+
+Llegando por la calle Embajadores a la glorieta de Santa María de la Cabeza, gira a la derecha por la calle Ferrocarril, que recorre en su totalidad hasta que se incorpora al Paseo de las Delicias girando a la izquierda.
+
+La línea recorre este paseo hacia el norte hasta llegar a la Plaza de Carlos V, donde gira a la izquierda para subir por la calle Atocha hasta llegar a la Plaza de Jacinto Benavente, donde gira por Leopoldo Alas para alcanzar la plaza de Tirso de Molina.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Tirso de Molina'''
+!Código
+SAE
+! Código
+EMT 
+! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+|'''6099'''
+| {{Parada CRTM|5359}} || Orcasitas || Guetaria-Villabona || Calle de [[Guetaria]] Nº49 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''263'''
+| {{Parada CRTM|1961}} || Guetaria-Leiza || Guetaria-Lesaca || Calle de [[Guetaria]] Nº23 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} ||
+|-
+|'''264'''
+| {{Parada CRTM|1962}} || Guetaria-Tolosa || Guetaria-Tolosa || Calle de [[Guetaria]] Nº1 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} ||
+|-
+|'''265'''
+| {{Parada CRTM|1963}} || Avenida de los Poblados-Rafaela Ybarra || Av.Poblados-Av.Rafaela Ybarra || Avenida de los Poblados Nº130 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} ||
+|-
+|'''595'''
+| {{Parada CRTM|4814}} || Avenida de los Poblados-Rafaela Ybarra || Av.Rafaela Ybarra-Av.Poblados || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº89 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''266'''
+| {{Parada CRTM|4815}} || Polideportivo Orcasitas || Av.Rafaela Ybarra-R.Beltrán Rózpide || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº83 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''6795'''
+| {{Parada CRTM|5288}} || Rafaela Ybarra-Parque de la Paloma || Av.Rafaela Ybarra-Parque de la Paloma || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] 77 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''268'''
+| {{Parada CRTM|1950}} || Rafaela Ybarra-Marina Vega || Av.Rafaela Ybarra-Marina Vega || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] S/N.º || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} ||
+|-
+|'''269'''
+| {{Parada CRTM|1948}} || Junta Municipal Usera || Av.Rafaela Ybarra-Dolores Barranco || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº18 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} ||
+|-
+|'''270'''
+| {{Parada CRTM|1946}} || Plaza del Hidrógeno || Pza.del Hidrógeno || Plaza del [[Hidrógeno]] Nº5 || {{Línea/EMT Madrid|6}} ||
+|-
+|'''271'''
+| {{Parada CRTM|1944}} || Dolores Barranco || Dolores Barranco-Olvido || Calle de Dolores Barranco S/N.º || {{Línea/EMT Madrid|6}} ||
+|-
+|'''272'''
+| {{Parada CRTM|1942}} || Evangelios || Evangelios-Santuario || Calle de Evangelios Nº1 || {{Línea/EMT Madrid|6}} ||{{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>
+|-
+|'''273'''
+| {{Parada CRTM|5358}} || Santuario || Santuario-San Antonio Padua || Calle de Almendrales Nº43 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} ||
+|-
+|'''274'''
+| {{Parada CRTM|3912}} || Glorieta de Cádiz || Marcelo Usera-Gta.de Cádiz || Calle de [[Marcelo Usera]] Nº5 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} ||
+|-
+|'''787'''
+| {{Parada CRTM|1125}} || Legazpi-Matadero || PºChopera-Pza.Legazpi || Paseo de la Chopera Nº69 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|-
+|'''276'''
+| {{Parada CRTM|1123}} || Casa del Reloj || PºChopera-Pza.Gral.Maroto || Paseo de la Chopera Nº45 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''277'''
+| {{Parada CRTM|1934}} || Jaime El Conquistador || Jaime El Conquistador-Eugenio Selles || Calle de [[Jaime I de Aragón|Jaime el Conquistador]] Nº21 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''278'''
+| {{Parada CRTM|1932}} || Jaime El Conquistador-Embajadores || Jaime El Conquistador-Embajadores || Calle de [[Jaime I de Aragón|Jaime el Conquistador]] Nº3 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid N|N14}} ||
+|-
+|'''279'''
+|{{Parada CRTM|1929}}
+|Santa María de la Cabeza
+|Gta.Santa María de la Cabeza
+|Glorieta de [[María de la Cabeza|Santa María de la Cabeza]] Nº5
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N14}}
+|
+|-
+|'''280'''
+|{{Parada CRTM|1930}}
+|Ferrocarril
+|Ferrocarril Nº13
+|Calle del Ferrocarril Nº13
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid N|N14}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias ''(Metro)'']]</small><ref>Los accesos se encuentran a unos 200 m en el Paseo de las Delicias</ref> <br />{{FFCC|CM 10}} <small>[[Estación de Delicias (Cercanías Madrid)|Delicias ''(Cercanías)'']]</small><ref>El acceso a la estación de cercanías se encuentra al final de la calle Ferrocarril cruzando el Paseo de las Delicias</ref>
+|-
+|'''281'''
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|PºDelicias-Pza.Luca de Tena
+|Paseo de las Delicias Nº47
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N807}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]
+|-
+|'''282'''
+|{{Parada CRTM|89}}
+|Delicias-Atocha
+|Pº.Delicias-Tortosa
+|Paseo de las Delicias Nº7
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}}
+{{Línea/EMT Madrid|27}}
+{{Línea/EMT Madrid|45}} {{Línea/EMT Madrid N|N14}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|-
+|'''283'''
+| {{Parada CRTM|1925}} || Prado-Atocha || Atocha-Pza.Emperador Carlos V || Calle de Atocha Nº127 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|-
+|'''284'''
+| {{Parada CRTM|1923}} || Desamparados || Atocha-Costanilla Desamparados || Calle de Atocha Nº85 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} ||
+|-
+|'''5500'''
+| {{Parada CRTM|1920}} || Antón Martín || Atocha-León || Calle de Atocha Nº53 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N26}} || 
+|-
+|'''236'''
+| {{Parada CRTM|51258}} || Atocha-Jacinto Benavente || Pza.Jacinto Benavente || || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}}||
+|-
+|'''237'''
+|{{Parada CRTM|1919}}
+|Tirso de Molina
+|Pza.Tirso de Molina
+|Plaza de [[Tirso de Molina]] Nº1
+|{{Línea/EMT Madrid|6}}
+|{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Jacinto Benavente Autobuses.svg|Mapa de la Plaza de Jacinto Benavente, con los recorridos de los autobuses de la EMT que pasan por ella.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|6]]

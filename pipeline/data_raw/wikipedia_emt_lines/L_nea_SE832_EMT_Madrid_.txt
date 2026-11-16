@@ -1,0 +1,152 @@
+{{Ficha de transporte público/Bus
+|imagen = 
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Príncipe Pío|Príncipe Pío]]
+|fin = Hospital Fundación San José
+|zonas_tarifarias = {{ZtM|A}}
+|circula = Todos los días
+|paradas = 5 (Ida)<br>6 (Vuelta)
+|primera_expedición = 07:00 (Ida)<br/>07:45 (Vuelta)
+|última_expedición = 22:45 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6832H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6832H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__832___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LSE832.kmz KMZ Rutas CRTM]
+|nº_autobuses=2
+|estado=En servicio
+|depósitos=C.O. Carabanchel|inauguración=13 de marzo de 2023}}
+El Servicio Especial (S.E.) codificado como '''''SE832''''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el intercambiador de [[Estación de Príncipe Pío|Príncipe Pío]] con el hospital de la Fundación San José.
+
+== Características ==
+Esta línea fue creada el 13 de marzo de 2023 para dotar de una conexión de transporte público al hospital mantenido por la Fundación San José.<ref>{{cita web|título=Nuevo Servicio Especial entre Príncipe Pío y Hospital Fundación San José|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2023/03-Marzo/Nuevo-Servicio-Especial-entre-Principe-Pio-y-Hospi.aspx|obra=EMT Madrid|fecha=13 de marzo de 2023|fechaacceso=13 de marzo de 2023}}</ref>
+
+Tiene tres paradas intermedias en cada sentido, junto a las estaciones de metro de [[Estación de Marqués de Vadillo|Marqués de Vadillo]], [[Estación de Plaza Elíptica|Plaza Elíptica]] y [[Estación de La Peseta|La Peseta]].
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="33" style="background-color:LightSkyBlue" |'''Todos los días'''
+|- align="center"
+| colspan="16" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Príncipe Pío > Hospital F. San José'''
+| colspan="17" style="background-color:#0079bc;color:white" |'''Hospital F. San José > Príncipe Pío'''
+|- align="center"
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+| style="border-right: solid 4px LightSkyBlue" |'''22'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+| style="border-right: solid 4px LightSkyBlue" |00<br>45
+|45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|}
+== Recorrido y paradas ==
+=== Sentido Hospital Fundación San José ===
+La línea empieza su recorrido en la glorieta de San Vicente, desde donde se dirige al sur por el paseo de la Virgen del Puerto y el Paseo Imperial. Hace una parada junto a la plaza de Marqués de Vadillo para continuar por Antonio Leyva, que recorre en su totalidad hasta llegar a Plaza Elíptica, donde hace otra parada. Desde aquí, sigue por la Vía Lusitana y por la avenida de La Peseta —donde hace otra parada— para tomar la calle Pinar de San José y establecer su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Hospital Fundación San José'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|8372}} || PRÍNCIPE PÍO || || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3127}} || Marqués de Vadillo || {{Línea/EMT Madrid|116}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|3929}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|3859}} || Metro La Peseta || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|5162}} || PINAR DE SAN JOSÉ-HOSPITALIDAD || || || 
+|}
+
+=== Sentido Príncipe Pío ===
+Desde la cabecera de Pinar de San José se dirige a la carretera al Barrio de La Fortuna, que toma hasta la avenida de La Peseta. Desde aquí sigue el mismo recorrido que a la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white"| Sentido: '''Príncipe Pío'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5162}} || PINAR DE SAN JOSÉ-HOSPITALIDAD || || || 
+|-
+|{{Parada CRTM|5957}}
+|Pinar de San José-Centro de Acogida
+|
+|
+|
+|-
+| {{Parada CRTM|3860}} || Metro La Peseta || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|155}} || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|3903}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|3128}} || Marqués de Vadillo || {{Línea/EMT Madrid|116}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|8372}} || PRÍNCIPE PÍO || || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

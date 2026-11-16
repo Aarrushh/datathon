@@ -1,0 +1,258 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N28 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Aravaca (Madrid)|Aravaca]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = <!-- ¿,? km (Ida)<br/>¿,? km (Vuelta) -->
+|paradas = 19 (Ida)<br/>14 (Vuelta)
+|primera_expedición = 00:20 (Ida)<br>00:00 (Vuelta)
+|última_expedición = 05:35 (Ida) 05:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:40 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>06:30 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6528H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6528H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_528___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN28.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N28''' de la [[Empresa Municipal de Transportes de Madrid|Empresa Municipal de Transportes (EMT)]] de [[Madrid]] es una línea nocturna que conecta [[estación de Moncloa|Moncloa]] con [[Aravaca (Madrid)|Aravaca]]. Es una versión nocturna de la [[Línea 160 (EMT Madrid)|línea 160]].
+
+== Características ==
+La línea es la única de la red madrileña de ''búhos'' que no conecta con el centro, siendo sólo periférica. Fue inaugurada el 29 de octubre de 2018.
+
+Su función es conectar directamente el [[Estación de Moncloa|intercambiador de Moncloa]] con el barrio y [[estación de Aravaca|la estación]] de Aravaca mediante la carretera de Castilla ([[M-500]]), servicio que de día es cubierto por las líneas [[Línea 160 (EMT Madrid)|160]], [[Línea 161 (EMT Madrid)|161]] y [[Línea 162 (EMT Madrid)|162]]. En Moncloa, los viajeros de esta línea pueden tomar la [[Línea N21 (EMT Madrid)|N21]], que une la plaza de Cibeles con Arroyo del Fresno;<ref name="N21" group="nota">La línea N21 para en las paradas n.º 3687 (hacia Cibeles) y 3688 (hacia Lacoma); cerca de la cabecera de la línea N28</ref> o las líneas interurbanas N602, N603, N604, N901, N902, N903, N904, N905, N906, N907 y N908 que conectan Madrid con diversos municipios del oeste de la Comunidad.
+
+El 29 de noviembre de 2023 se amplía para prestar servicio al barrio de Valdemarín, formando un circuito neutralizado en sentido Aravaca.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Moncloa > Aravaca'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Aravaca > Moncloa'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|20<br>55
+|30
+|05<br>40
+|15<br>50
+|25
+|00<br>35
+|
+| style="border-right: solid 4px  #ffd511" |
+|
+|20<br>55
+|30
+|05<br>40
+|15<br>50
+|25
+|00<br>40
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Moncloa > Aravaca'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Aravaca > Moncloa'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>40
+|<span style="color:red">'''05'''</span><br><span style="color:red">'''30'''</span>
+| style="border-right: solid 4px  #ffd511" |
+|
+|00<br>20<br>40
+|00<br>20<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aravaca ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Aravaca'''
+! Código !! Parada 
+!Común con!! Conexiones con Metro, Cercanías y Metro Ligero !! Otros
+|-
+| {{Parada CRTM|2419}} || MONCLOA (Ejército del Aire) 
+|{{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N907}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N21}} {{Línea/EMT Madrid N|N31}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|1330}} || Cardenal Cisneros 
+| {{Línea/EMT Madrid N|N31}}|| ||
+|-
+| {{Parada CRTM|2416}} || Juan Herrera 
+| || ||
+|-
+| {{Parada CRTM|4295}} || Puente de los Franceses 
+| || ||
+|-
+| {{Parada CRTM|3425}} || Club de Campo 
+| || ||
+|-
+|{{Parada CRTM|3427}}
+|Vía de las Dos Castillas
+|
+|
+|
+|-
+| {{Parada CRTM|3431}}|| Arroyo Pozuelo-Anís 
+|{{Línea/Interurbanos Madrid N|N902}}|| ||
+|-
+| {{Parada CRTM|5599}}|| Arroyo Pozuelo-Húmera 
+| || ||
+|-
+| {{Parada CRTM|4578}}|| Estación de Aravaca-Río Arlanzón 
+| || {{FFCC|MLM 2|M}} <small>[[Estación de Aravaca]]</small> {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Aravaca|Aravaca]]</small>||
+|-
+| {{Parada CRTM|4584}}|| Golondrina-Brújula 
+| || ||
+|-
+| {{Parada CRTM|4790}}|| Glorieta Cirilo Martín Martín 
+| || ||
+|-
+| {{Parada CRTM|4793}}|| Carretera de Húmera-Riaza 
+| || ||
+|-
+| {{Parada CRTM|5645}}|| Osa Mayor-Carretera de Húmera 
+| || ||
+|-
+| {{Parada CRTM|3443}}|| Pléyades-Ana Teresa 
+|{{Línea/Interurbanos Madrid N|N906}}|| ||
+|-
+|{{Parada CRTM|3467}}
+|La Salle-Blanca de Castilla
+|
+|
+|
+|-
+|{{Parada CRTM|5345}}
+|Camino de la Zarzuela-Valdemarín
+|
+|
+|
+|-
+|{{Parada CRTM|5678}}
+|Caballera Berenice-Valle Toranzo
+|
+|
+|
+|-
+| {{Parada CRTM|4190}}|| Pico Orejón-Ana Teresa 
+| || ||
+|-
+| {{Parada CRTM|3445}} || ARAVACA (Gta. María Reina) 
+| || ||
+|}
+
+=== Sentido Moncloa ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Moncloa'''
+! Código !! Parada 
+!Común con!! Conexiones con Metro, Cercanías y Metro Ligero !! Otros
+|-
+| {{Parada CRTM|3445}} || ARAVACA (Gta. María Reina) 
+| || ||
+|-
+| {{Parada CRTM|3840}} || Pléyades-Osa Mayor 
+| {{Línea/Interurbanos Madrid N|N906}} || ||
+|-
+| {{Parada CRTM|3447}} || Osa Mayor-Carretera de Húmera 
+| {{Línea/Interurbanos Madrid N|N906}} || ||
+|-
+| {{Parada CRTM|4794}} || Carretera de Húmera-Riaza 
+| || ||
+|-
+| {{Parada CRTM|4791}} || Glorieta Cirilo Martín Martín 
+| || ||
+|-
+| {{Parada CRTM|4792}} || Golondrina-Galaxia 
+| || ||
+|-
+| {{Parada CRTM|4579}} || Estación de Aravaca-Río Arlanzón 
+| || {{FFCC|MLM 2|M}} <small>[[Estación de Aravaca]]</small> {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Aravaca|Aravaca]]</small>||
+|-
+| {{Parada CRTM|5598}} || Arroyo Pozuelo-Húmera 
+| || ||
+|-
+| {{Parada CRTM|3432}} || Arroyo Pozuelo-Anís 
+|{{Línea/Interurbanos Madrid N|N902}}|| ||
+|-
+|{{Parada CRTM|3428}}
+|Vía de las Dos Castillas
+|
+|
+|
+|-
+| {{Parada CRTM|3426}}|| Club de Campo 
+| || ||
+|-
+| {{Parada CRTM|4198}}|| Puente de los Franceses 
+| || ||
+|-
+| {{Parada CRTM|3449}}|| Avenida de la Memoria 
+|{{Línea/Interurbanos Madrid N|N905}}|| ||
+|-
+| {{Parada CRTM|2419}} || MONCLOA (Ejército del Aire) 
+|{{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N907}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N21}} {{Línea/EMT Madrid N|N31}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|}
+
+== Notas ==
+<references group=nota/>
+
+== Referencias ==
+* {{cita noticia|título=Nueva línea de autobús nocturno 'búho' N28 Moncloa-Aravaca|url=https://www.espormadrid.es/2018/10/nueva-linea-de-autobus-nocturno-buho.html|fechaacceso=27 de diciembre de 2020|obra=Es por Madrid|fecha=27 de octubre de 2018}}
+
+== Véase también ==
+* [[Líneas nocturnas de la EMT Madrid]]
+* [[Aravaca (Madrid)|Aravaca]]
+* [[Empresa Municipal de Transportes de Madrid]]
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N28]]

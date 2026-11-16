@@ -1,0 +1,159 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea E (EMT Madrid) - 5574.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Conde de Casal|Conde de Casal]]
+|fin = [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,8 km (Ida)<br/>7,8 km (Vuelta)
+|paradas = 11 (Ida)<br/>9 (Vuelta)
+|primera_expedición = 07:25
+|última_expedición = 22:05
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6090H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6090H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__90___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes lectivos
+|estado=En servicio|depósitos=C.O. Entrevías}}
+La línea '''E''' (a efectos de numeración interna, ''90'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que une la [[Estación de Conde de Casal|Plaza del Conde de Casal]] con [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]], atravesando el Campus Sur de la [[Universidad Politécnica de Madrid]] a través de la [[Autovía del Este|A-3]].
+
+== Características ==
+La línea E fue creada a partir de otra línea, la 63/ roja (avenida de Felipe II - [[Universidad Politécnica de Madrid|Politécnico]]) cuyo recorrido fue recortado hasta la plaza de [[Estación de Conde de Casal|Conde de Casal]] al estar solapado por la [[Línea 63 (EMT Madrid)|línea 63]].
+
+Es la única que presta servicio a este campus universitario y la única cuyas cabeceras no están dentro de campus universitario alguno.
+
+Al igual que todas las líneas universitarias salvo la [[Línea A (EMT Madrid)|A]], ésta no circula los sábados ni domingos ni festivos, tan sólo de lunes a viernes lectivos. Además, modifica sus horarios en puentes, junio, septiembre, navidad y festividad de Santo Tomás de Aquino.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan="2" |'''Lunes a jueves lectivos'''
+|-
+| De 07:00 a 09:00 || cada 12-18 minutos
+|-
+|De 09:00 a 20:00
+|cada 11-16 minutos
+|-
+|De 20:00 a 22:00
+|cada 15-25 minutos
+|- align=center
+| colspan="2" |'''Viernes lectivos'''
+|-
+|De 07:00 a 09:00
+|cada 12-18 minutos
+|-
+|De 09:00 a 20:00
+|cada 12-16 minutos
+|-
+|De 20:00 a 22:00
+|cada 16-25 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Sierra de Guadalupe ===
+La línea E empieza su recorrido en la Plaza del Conde de Casal, teniendo enlace con varias líneas de autobús y la red de [[Metro de Madrid]] en la [[estación de Conde de Casal]]. Desde aquí sale por la avenida del Mediterráneo hacia el este, que se convierte cruzando la [[M-30]] en la [[Autovía del Este|A-3]].
+
+La línea circula por la A-3 hasta pasar el nudo con la [[M-40]], desviándose hacia el Campus Universitario de Vallecas, donde da servicio a los diferentes centros circulando por la calle Arboleda.
+
+Al final de dicha calle sale a la avenida de la Democracia, donde tiene su cabecera junto al área intermodal de [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sierra de Guadalupe'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- bgcolor=Salmon
+| {{Parada CRTM|8367}}|| CONDE DE CASAL || || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|51158}}
+|Mariano de Cavia-Av. Mediterráneo
+|
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2126}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|
+|-
+| {{Parada CRTM|3350}} || Mediterráneo-Pérez de Ayala || {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| ||
+|-
+| {{Parada CRTM|3351}} || Mediterráneo-Pío Felipe || {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| ||
+|-
+| {{Parada CRTM|3353}} || Mediterráneo-Pablo Neruda || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| || 
+|-
+| {{Parada CRTM|4278}} || Telecomunicación y Topografía || || || 
+|-
+| {{Parada CRTM|4279}} || Colegio Educación Especial Vallecas || || || 
+|-
+| {{Parada CRTM|4280}} || Instituto Palomeras-Vallecas || || || 
+|-
+| {{Parada CRTM|4702}} || Polideportivo Campus Sur || || || 
+|-
+|{{Parada CRTM|5561}}
+|Democracia-Arboleda
+|
+|
+|
+|-
+| {{Parada CRTM|51210}}|| SIERRA GUADALUPE (Av. Democracia) || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Conde de Casal ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario, aunque dentro del campus universitario solo tiene una parada.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Conde de Casal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|51210}}|| SIERRA GUADALUPE (Av. Democracia) || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|51184}}
+|Sierra de Guadalupe
+|{{Línea/EMT Madrid H|H1}}
+|
+|
+|-
+|{{Parada CRTM|5562}}
+|Democracia-Arboleda
+|
+|
+|
+|-
+| {{Parada CRTM|4281}}|| Polideportivo Campus Sur || || ||
+|-
+| {{Parada CRTM|2612}}|| Mediterráneo-Democracia (sentido sur) || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}}<br />{{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| ||
+|-
+| {{Parada CRTM|2613}}|| Mediterráneo-Democracia || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|313}} {{Línea/Interurbanos Madrid|326}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}}|| ||
+|-
+| {{Parada CRTM|4283}}|| Mediterráneo-Fuente Carrantona || {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|313}} {{Línea/Interurbanos Madrid|326}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}} || 
+|
+|-
+| {{Parada CRTM|3352}}|| Mediterráneo-Pío Felipe || {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} || 
+|
+|-
+| {{Parada CRTM|2611}}|| Mediterráneo-Arroyo Fontarrón || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| 
+|
+|- bgcolor=Salmon
+| {{Parada CRTM|8367}}|| CONDE DE CASAL || || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|2125}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|145}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51158}}
+|Mariano de Cavia-Av. Mediterráneo
+|
+|
+|
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|E]]

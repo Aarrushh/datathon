@@ -1,0 +1,245 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 2026 - Línea 123.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Legazpi|Legazpi]]
+|fin = [[Butarque]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,7 km (Ida)<br/>7,2 km (Vuelta)
+|paradas = 38 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 06:22 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6123H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6123H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__123___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L123.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''123''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Legazpi|Plaza de Legazpi]] con [[Butarque]].
+
+== Características ==
+La línea se creó en febrero de 1992 entre Legazpi y El Espinillo.<ref>{{Cita noticia|título=La nueva ciudad obliga a la EMT a inaugurar el cinco líneas|url=https://elpais.com/diario/1994/09/19/madrid/779973858_850215.html|periódico=El País|fecha=18 de septiembre de 1994|fechaacceso=6 de agosto de 2020|issn=1134-6582|idioma=es|nombre=José Manuel|apellidos=Romero}}</ref> Posteriormente, el 22 de enero de 1994, prolonga su recorrido hasta Villaverde Bajo para conectar con la estación de Renfe<ref>{{Cita noticia|título=Cambian las líneas 79 y 123 de la EMT|url=https://elpais.com/diario/1994/01/22/madrid/759241462_850215.html|periódico=El País|fecha=21 de enero de 1994|fechaacceso=6 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref> y finalmente, el 17 de septiembre de 2018 se prolongó a Butarque.<ref>{{Cita web|url=https://www.espormadrid.es/2018/09/las-lineas-de-autobus-emt-23-82-y-123.html|título=Las líneas de autobús EMT 23, 82 y 123 llegan a Villaverde-Cruce, Pitis y Butarque|fechaacceso=6 de agosto de 2020|apellido=MiguelS|nombre=Escrito por}}</ref>
+
+Comunica el área intermodal de [[Estación de Legazpi|Legazpi]] con el barrio de [[San Fermín (Madrid)|San Fermín]] (distrito de [[Usera]]), El Espinillo, [[Oroquieta (Madrid)|Oroquieta]], [[Villaverde Bajo]] y [[Butarque]] (distrito de [[Villaverde]]).
+
+Su recorrido se complementa con la [[línea 23 (EMT Madrid)|línea 23]], con la que comparte recorrido por [[San Fermín (Madrid)|San Fermín]]. También se complementa con la [[línea 85 (EMT Madrid)|línea 85]] entre el [[Cruce de Villaverde]] y [[Butarque]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 08:00
+|cada 12-20 minutps
+|-
+| De 08:00 a 20:00 || cada 12-16 minutos
+|-
+| De 20:00 a 23:00 || cada 14-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 21-25 minutos
+|-
+|De 10:00 a 22:00
+|cada 21-23 minutos
+|-
+|De 22:00 a 23:00
+|cada 21-27 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07ː00 a 10ː00 || cada 23-38 minutos
+|-
+| De 10:00 a 21:00 || cada 21-24 minutos
+|-
+|De 21ː00 a 23ː00
+|cada 24-35 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Butarque ===
+[[Archivo:Bus línea 123 EMT Madrid.jpg|miniaturadeimagen|Autobús de línea en Legazpi]]
+La línea inicia su recorrido en la Plaza de Legazpi, junto al antiguo matadero. Desde esta plaza sale por el Puente de Andalucía, que franquea el [[río Manzanares]] y llega a la Glorieta de Cádiz, en la cual la línea toma la salida de la calle Antonio López en dirección este.
+
+Llegando al final de la calle de Antonio López, la línea se desvía por la calle González Feito, que recorre entera girando al final a la derecha por el Camino de Perales, que cruza en puente sobre la avenida de la Paz.
+
+A continuación, la línea gira a la izquierda por la calle San Mario, que recorre entera continuando sobre la calle Estafeta, su continuación natural, y después la calle Antequera, prolongación natural de la calle Estafeta, todas ellas dentro del barrio de San Fermín.
+
+Al final de la calle Antequera, llega la línea a la Glorieta de San Martín de la Vega, donde toma la salida a la avenida de Orovilla, por la que circula franqueando la autopista [[M-40]], y entrando en el barrio de El Espinillo. Dentro de este barrio circula por la avenida de Orovilla, la avenida de la Felicidad y la calle Unanimidad, al final de la cual gira a la izquierda por la Carretera de Villaverde a Vallecas.
+
+A continuación, la línea circula por la Carretera de Villaverde a Vallecas hasta llegar al [[Cruce de Villaverde]], donde se desvía en dirección a [[Villaverde Bajo]] por la calle Juan José Martínez Seco. Dentro de este barrio, circula por las calles Campos Ibañez, Eduardo Maristany y Vicente Carballal. Después toma las calles Av. Rosales, Zafiro, Berrocal, Ganados del Salobral, Maricara y Los Llanos, donde establece su cabecera de Butarque.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Butarque'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1425}} || Legazpi (Pza. Legazpi, 1) || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|79}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] </small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|930}} || Antonio López-Avenida de Córdoba || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|932}} || Antonio López-Vado || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|934}} || Antonio López-Socuéllamos || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|936}} || González Feito || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|3192}} || González Feito-Antonio López || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|5124}} || Camino de Perales-San Mario || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|937}} || San Mario || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|939}} || Estafeta-Carabelos || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|941}} || Estafeta-Navascúes || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|943}} || Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|2839}} || Glorieta San Martín de la Vega || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|4113}} || Orovilla-Silvina || || ||
+|-
+| {{Parada CRTM|3193}} || Orovilla-Centro Comercial || || ||
+|-
+| {{Parada CRTM|3195}} || Orovilla-Generosidad || || ||
+|-
+| {{Parada CRTM|3197}} || Orovilla-Felicidad || {{Línea/EMT Madrid|23}}|| ||
+|-
+| {{Parada CRTM|4871}} || Felicidad-Unanimidad || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|3198}} || Unanimidad-Alianza || || ||
+|-
+| {{Parada CRTM|4833}} || Carretera de Vallecas-Coalición || {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1796}} || Carretera de Vallecas-Villafuerte || {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1794}} || Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1440}} || Martínez Seco-Villaverde Cruce || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1442}} || Martínez Seco-Benita López || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|1444}} || Martínez Seco-Diamante || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || ||
+|-
+| {{Parada CRTM|1446}} || Campos Ibáñez-Martínez Seco || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|5085}} || Campos Ibáñez-Paseo de la Estación || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || ||
+|-
+| {{Parada CRTM|4980}} || Villaverde Bajo Cercanías || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} || {{FFCC|CM 3}} {{FFCC|CM 4}} <small>[[Estación de Villaverde Bajo|Villaverde Bajo]]</small>||
+|-
+| {{Parada CRTM|4981}} || Vicente Carballal || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|5856}} || Los Rosales-Níquel || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|412}} {{Línea/Interurbanos Madrid|415}} || ||
+|-
+| {{Parada CRTM|4982}} || Centro Cultural Los Rosales || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|412}} {{Línea/Interurbanos Madrid|415}} || ||
+|-
+| {{Parada CRTM|3203}} || Berrocal-Bario || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|5072}} || Berrocal-Canchal || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|3205}} || Berrocal-Silvinita || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|5074}} || Plaza de los Metales || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|4312}} || Ganados del Salobral || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|4739}} || Ganados del Salobral-Maricara || {{Línea/EMT Madrid|85}} || ||
+|-
+| {{Parada CRTM|51223}}|| Llanos-Arroyo de la Bulera || {{Línea/EMT Madrid|85}} || ||
+|-
+|{{Parada CRTM|51221}}
+|Arroyo de la Bulera-Maricara
+|
+|
+|
+|}
+
+=== Sentido Legazpi ===
+El recorrido es igual al de ida, pero en sentido contrario.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51221}}
+|Arroyo de la Bulera-Maricara
+|
+|
+|
+|-
+| {{Parada CRTM|4314}}|| Butarque (C/ Llanos, 3) || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|4313}}|| Plaza de los Metales (C/ Villaverde a Perales de Río) || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|5073}}|| Plaza de los Metales || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|3255}}|| Berrocal-Limonita || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|4984}}|| Berrocal-Canchal || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|3257}}|| Berrocal-Bario || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|3753}}|| Centro Cultural Los Rosales || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|4983}}|| Centro Cultural Los Rosales (Av. Rosales) || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|412}} {{Línea/Interurbanos Madrid|415}}|| ||
+|-
+| {{Parada CRTM|3752}}|| Avenida de los Rosales-Matachel || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|1449}}|| Villaverde Bajo Cercanías || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| {{FFCC|CM 3}} {{FFCC|CM 4}} <small>[[Estación de Villaverde Bajo|Villaverde Bajo]]</small>||
+|-
+| {{Parada CRTM|5086}}|| Campos Ibáñez-Paseo de la Estación || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| ||
+|-
+| {{Parada CRTM|1450}}|| Andrea Jordán || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| ||
+|-
+| {{Parada CRTM|1445}}|| Martínez Seco-Diamante || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| ||
+|-
+| {{Parada CRTM|1443}}|| Martínez Seco-Benita López || {{Línea/EMT Madrid|85}}|| ||
+|-
+| {{Parada CRTM|1441}}|| Martínez Seco-Villaverde Cruce || {{Línea/EMT Madrid|85}} {{Línea/Interurbanos Madrid|411}}|| {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1793}}|| Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|1795}}|| Carretera de Vallecas-Villafuerte || {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|4834}}|| Carretera de Vallecas-Coalición || {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|3199}} || Unanimidad-Alianza || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|5371}} || Alianza-Coalición || || ||
+|-
+| {{Parada CRTM|3200}} || Orovilla-Dulzura || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|3196}} || Orovilla-Generosidad || || ||
+|-
+| {{Parada CRTM|3194}} || Orovilla-Centro Comercial || || ||
+|-
+| {{Parada CRTM|4114}} || Orovilla-Silvina || || ||
+|-
+| {{Parada CRTM|945}} || Glorieta San Martín de la Vega || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|944}} || Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|943}} || Estafeta-Navascúes || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|940}} || Estafeta-Carabelos || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|938}} || San Mario || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|78}} || ||
+|-
+| {{Parada CRTM|5125}} || Camino de Perales-San Mario || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|946}} || Camino de Perales-Aniceto Pérez || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|935}} || Antonio López-Socuéllamos || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|933}} || Antonio López-Vado || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|931}} || Antonio López-Avenida de Córdoba || {{Línea/EMT Madrid|23}} || ||
+|-
+| {{Parada CRTM|1425}} || Legazpi (Pza. Legazpi, 1) || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|79}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] </small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|123]]

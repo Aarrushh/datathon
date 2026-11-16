@@ -1,0 +1,196 @@
+{{Ficha de transporte público/Bus
+|imagen =[[File:EMT Madrid 2150.jpg|275px]]
+|ciudad = [[Madrid]]
+|distritos = [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Mar de Cristal|Mar de Cristal]]
+|fin = [[Valdebebas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,0 km (Ida)<br/>6,1 km (Vuelta)
+|paradas = 19 (Ida)<br/>16 (Vuelta)
+|primera_expedición = 06:20 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábados laborables">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6171H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6171H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__171___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L171.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''171''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]] con [[Valdebebas]].
+
+== Características ==
+La línea 171 fue la primera en dar servicio a [[Valdebebas]], atravesando el barrio de Las Cárcavas. Comenzó a funcionar el 16 de junio de 2014 con la denominación SE799,<ref>[http://blog.emtmadrid.es/2014/06/11/nueva-linea-de-autobus-de-emt-madrid-a-valdebebas/ Nueva línea de autobús de EMT Madrid a Valdebebas] blog.emtmadrid.es (11/06/2014)</ref> adquiriendo la actual el 18 de enero de 2016.<ref>[http://www.emtmadrid.es/Noticias/La-EMT-mejora-el-servicio-en-siete-lineas-de-la-re.aspx La EMT mejora el servicio en siete líneas de la red] emtmadrid.es (10/01/2016)</ref> Es una ruta rápida que circula por vías de gran capacidad y carriles bus, por ello, es la más utilizada entre los usuarios del barrio.
+
+Durante un corto período de tiempo en junio de 2022, la línea asumió el recorrido de la línea [[Línea SE709 (EMT Madrid)|SE709]] para atender al [[Hospital Enfermera Isabel Zendal|Hospital Isabel Zendal]], debido al aislamiento de [[IFEMA]] por la cumbre de la [[OTAN]] celebrado en la ciudad.
+=== Frecuencias ===
+{| class="wikitable"
+
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06ː00 a 07ː00 || cada 8-18 minutos
+|-
+|De 07ː00 a 09ː00
+|cada 8-9 minutos
+|-
+| De 09ː00 a 22ː00 || cada 9-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-16 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+|De 06:00 a 08:00
+|cada 16-25 minutos
+|-
+|De 08:00 a 22:00
+|cada 16-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 17-21 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07ː00 a 11ː00
+|cada 19-25 minutos
+|-
+|De 11:00 a 22:00
+|cada 16-20 minutos
+|-
+|De 22:00 a 23:00
+|cada 17-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebebas ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valdebebas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4898}} || MAR DE CRISTAL ||  || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4900}} || Arequipa-Emigrantes ||{{Línea/EMT Madrid|104}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4901}} || Arequipa-Aconcagua || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4896}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|5888}} || Manuel Muñoz Monasterio || || ||
+|-
+|{{Parada CRTM|51058}}
+|Francisco Umbral-Cambados
+|
+|
+|
+|-
+| {{Parada CRTM|5890}} || Isidro González Velázquez || || ||
+|-
+|{{Parada CRTM|5899}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+| {{Parada CRTM|5911}} || Valdebebas Cercanías || {{Línea/EMT Madrid|174}} || {{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3664}} || Samaranch-Fernando Higueras || {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|5892}} || Samaranch-Pérez Pita || {{Línea/EMT Madrid|174}} || ||
+|-
+|{{Parada CRTM|4033}}
+|Samaranch-Fernández Ordóñez
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+| {{Parada CRTM|5894}} || Samaranch-Josefina Aldecoa || {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|4266}} || Samaranch-Fina de Calderón || {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|4268}} || Gutiérrez Mellado-Secundino Zuazo || {{Línea/EMT Madrid|174}} || ||
+|-
+|{{Parada CRTM|3544}}
+|Félix Candela-Gutiérrez Mellado
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+| {{Parada CRTM|5887}}||Félix Candela|| {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE709}}|| ||
+|-
+| {{Parada CRTM|51023}}|| César Cort Botí-Leandro Silva || {{Línea/EMT Madrid|174}} || ||
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|{{Línea/EMT Madrid|174}}
+|
+|
+|}
+
+=== Sentido Mar de Cristal ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51022}}
+|VALDEBEBAS (C/ Leandro Silva)
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|4397}}||Félix Candela|| {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE709}}|| ||
+|-
+|{{Parada CRTM|3545}}
+|Félix Candela-Gutiérrez Mellado
+|{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+| {{Parada CRTM|4269}} || Gutiérrez Mellado-Samaranch || {{Línea/EMT Madrid|174}}|| ||
+|-
+| {{Parada CRTM|4267}} || Samaranch-Fina de Calderón || {{Línea/EMT Madrid|174}}|| ||
+|-
+| {{Parada CRTM|5895}} || Samaranch-Josefina Aldecoa || {{Línea/EMT Madrid|174}}|| ||
+|-
+|{{Parada CRTM|4034}}
+|Samaranch-Fernández Ordóñez
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+| {{Parada CRTM|5893}} || Samaranch-Pérez Pita || {{Línea/EMT Madrid|174}}|| ||
+|-
+| {{Parada CRTM|3665}} || Samaranch-Fernando Higueras || {{Línea/EMT Madrid|174}}|| ||
+|-
+| {{Parada CRTM|5912}} || Valdebebas Cercanías || {{Línea/EMT Madrid|174}} || {{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5916}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}
+|
+|
+|-
+| {{Parada CRTM|5891}} || Isidro González Velázquez || || ||
+|-
+| {{Parada CRTM|5889}} || Manuel Muñoz Monasterio || || ||
+|-
+| {{Parada CRTM|4895}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4897}} || Ayacucho-Nevado del Ruiz || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4898}} || MAR DE CRISTAL ||  || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Mar de Cristal Autobuses.svg|Mapa de la [[estación de Mar de Cristal]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''171'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|171]]

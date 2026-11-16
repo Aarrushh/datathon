@@ -1,0 +1,142 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 50 EMT Madrid.jpg
+|mapa = Mapa línea 50 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza Mayor de Madrid|Plaza Mayor]]
+|fin = Avenida del Manzanares
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 3,6 km (Ida)<br/>4,6 km (Vuelta)
+|paradas = 14 (Ida)<br/>15 (Vuelta)
+|primera_expedición = 06:48 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:13 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6050H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6050H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__50___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L50.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''50''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza Mayor de Madrid|Plaza Mayor]] (por la [[Plaza de Santa Cruz]]) con la avenida del Manzanares.
+
+== Características ==
+[[Archivo:50 EMT Madrid.jpg|thumb|Autobús en la avenida del Manzanares, agosto de 2020]]
+[[Archivo:La EMT de Madrid pone a la venta 31 autobuses de segunda mano (01).jpg|thumb|Autobús prestando servicio en la línea poco antes de ser desguazado]]
+Es una línea radial que conecta el centro con el barrio de Imperial del distrito de [[Arganzuela]], además de la parte del barrio de [[San Isidro (Madrid)|San Isidro]] situada en torno a la avenida del Manzanares, en el distrito de [[Carabanchel]]. Antiguamente tenía la denominación ''Sol-Marqués de Vadillo'', pero con las mismas cabeceras, y hasta diciembre de 2018, que debido a la peatonalización de la [[Calle de Carretas (Madrid)|Calle Carretas]], pasa a finalizar su recorrido en la Plaza de la Santa Cruz, siendo su denominación actual "Plaza Mayor-Avenida del Manzanares".
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 22:00 || cada 10-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 11-21 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-21 minutos
+|-
+|De 09:00 a 22:00
+|cada 12-18 minutos
+|-
+| De 22:00 a 23:00 || cada 14-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+| cada 15-25 minutos
+|-
+| De 10:00 a 21:00 || cada 15-18 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Avenida del Manzanares ===
+Partiendo de la Plaza de Santa Cruz, la línea toma la [[Calle Imperial (Madrid)|Calle Imperial]] hasta que gira a la izquierda por la [[Calle de Toledo|calle Toledo]]. Una vez llega a la altura del cruce con la calle Tintoreros, gira a la derecha para dirigirse a la [[Plaza de la Puerta Cerrada]].
+
+En la plaza se dirige hacia el oeste por la [[Calle de Segovia (Madrid)|calle Segovia]], por la que baja hasta la intersección con la calle Juan Duque, por la que se desvía. Recorre entonces la calle hasta que desemboca en el [[paseo de los Melancólicos]], por el que llega al [[puente de San Isidro]], franqueando el [[río Manzanares]].
+
+Al otro lado del río circula por el Paseo de la Ermita del Santo en dirección sur hasta desviarse por el Paseo de San Illán, para luego girar a la izquierda en la calle San Dámaso hasta llegar a la avenida del Manzanares la cual recorre hasta su cabecera.
+
+Ninguna de sus paradas tiene conexión con Metro ni Cercanías en este sentido.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida del Manzanares'''
+! Código !! Parada !! Común con !! Otros
+|-
+| {{Parada CRTM|5148}} || PLAZA MAYOR (C/ Atocha, 1) || || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2247}} || Puerta Cerrada ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} ||
+|-
+| {{Parada CRTM|2249}} || Plaza de la Paja ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} ||
+|-
+| {{Parada CRTM|2251}} || Cuesta de la Vega ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} ||
+|-
+| {{Parada CRTM|2319}} || Juan Duque-Segovia ||{{Línea/EMT Madrid|36}} || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2320}} || Juan Duque-Moreno Nieto ||{{Línea/EMT Madrid|36}} ||
+|-
+| {{Parada CRTM|2321}} || Juan Duque-Pizarra ||{{Línea/EMT Madrid|36}} ||
+|-
+| {{Parada CRTM|2322}} || Melancólicos ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} ||
+|-
+| {{Parada CRTM|2323}} || Puente San Isidro-Melancólicos ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} ||
+|-
+| {{Parada CRTM|2498}} || Puente San Isidro-San Illán ||  ||
+|-
+| {{Parada CRTM|3920}} || San Dámaso ||  ||
+|-
+| {{Parada CRTM|3921}} || Avenida Manzanares-San Pompeyo ||  ||
+|-
+| {{Parada CRTM|3922}} || Avenida Manzanares-San Cándido ||  ||
+|-
+| {{Parada CRTM|3923}} || AVENIDA MANZANARES ||  ||
+|}
+
+=== Sentido Plaza Mayor ===
+Partiendo de la intersección del Paseo de San Illán con la avenida del Manzanares, la línea se dirige  hacia el norte por el Paseo de San Illán.
+
+Desde este punto el recorrido es igual a la ida hasta que entra en el Paseo de los Melancólicos, que abandona enseguida para dar una vuelta en la Calle San Alejandro y tomar el [[Paseo de la Virgen del Puerto]]. Por esta vía circula hasta la intersección con la [[Calle de Segovia (Madrid)|calle Segovia]], donde gira a la derecha para incorporarse a esta.
+
+De nuevo el recorrido es igual a la ida pero en sentido contrario hasta pasar la [[Plaza de la Puerta Cerrada]], donde toma la [[Calle de la Colegiata|calle Colegiata]] la cual recorre hasta la [[Plaza de Tirso de Molina]], donde gira a la izquierda por la [[calle del Doctor Cortezo]], la cual recorre en su totalidad hasta desembocar en la calle de Atocha. Una vez llegado aquí, gira a la izquierda para llegar a la cabecera en la Plaza de la Santa Cruz.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Mayor'''
+! Código !! Parada !! Común con !! Conexión con Metro !! Otros
+|-
+| {{Parada CRTM|3923}} || AVENIDA MANZANARES ||  || || 
+|-
+| {{Parada CRTM|3924}} || San Illán-San Cándido ||  || || 
+|-
+| {{Parada CRTM|3357}} || San Illán-Hacienda ||  || || 
+|-
+| {{Parada CRTM|4652}} || Puente San Isidro-Ermita del Santo ||  || || 
+|-
+| {{Parada CRTM|2542}}|| Puente San Isidro-Melancólicos ||  || || 
+|-
+| {{Parada CRTM|5642}} || Virgen del Puerto-Mármol ||{{Línea/EMT Madrid|36}} || || 
+|-
+| {{Parada CRTM|2316}} || Virgen del Puerto-Ruy González ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} || || 
+|-
+| {{Parada CRTM|2317}} || Virgen del Puerto-Fósforo ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} || || 
+|-
+| {{Parada CRTM|2318}} || Virgen del Puerto-Segovia ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} || || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2254}} || Puente de Segovia ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2252}} || Cuesta de la Vega ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2250}} || Plaza de la Paja ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|2248}} || Puerta Cerrada ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|51146}}|| Colegiata-Tirso de Molina ||{{Línea/EMT Madrid|65}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|5148}} || PLAZA MAYOR (C/ Atocha, 1) || || 
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|50]]

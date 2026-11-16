@@ -1,0 +1,221 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 120 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Lima]]
+|fin = [[Hortaleza]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,1 km (Ida)<br/>8,3 km (Vuelta)
+|paradas = 34
+|primera_expedición = 06:25 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6120H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6120H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__120___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L120.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Sanchinarro|inauguración=13 de febrero de 1993}}
+La línea '''120''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Lima]] con [[Hortaleza]].
+
+== Características ==
+Fue puesta en servicio el 13 de febrero de 1993.<ref>{{Cita noticia|título=Más autobuses y una nueva línea para Ciudad Lineal y Hortaleza|url=https://elpais.com/diario/1993/02/13/madrid/729606262_850215.html|periódico=El País|fecha=1993-02-13|fechaacceso=2026-02-13|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref> Esta línea atraviesa vías principales del distrito de [[Chamartín]] partiendo de la Plaza de Lima y comunica las mismas con [[Canillas (barrio)|Canillas]] y [[Hortaleza]] además de tocar parcialmente el Parque del Conde de Orgaz. A diferencia de otras líneas con cabecera en [[Hortaleza]], esta no entra en el casco antiguo, atiende las vías principales del barrio Pinar del Rey.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00<br />De 20:00 a 23:00 || cada 12-24 minutos
+|-
+|De 07:00 a 10:00
+|cada 9-17 minutos
+|-
+| De 10:00 a 20:00 || cada 10-13 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00<br />De 20:00 a 23:00 || cada 15-30 minutos
+|-
+| De 11:00 a 20:00 || cada 15-19 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00<br />De 20:00 a 23:00 || cada 17-25 minutos
+|-
+| De 11:00 a 20:00 || cada 18 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Hortaleza ===
+La línea inicia su recorrido en la Plaza de Lima, junto al acceso a la [[estación de Santiago Bernabéu]] de la red de [[Metro de Madrid]], conectando con varias líneas de autobús. Desde aquí toma la Avenida de Concha Espina, que recorre entera, siguiendo al final de frente por la Avenida de Ramón y Cajal, que también recorre entera pasando sobre la [[M-30]].
+
+Al final de la Avenida de Ramón y Cajal, la línea sigue de frente por la calle de José Silva, que recorre entera también, siguiendo de frente al final de la misma por la calle Ulises, que recorre hasta pasar la intersección con la calle Asura, donde gira a la derecha para tomar la calle Moscatelar. A continuación, circula por esta calle hasta la Plaza del Liceo, donde toma la calle Silvano en dirección noreste. Circula entonces la línea por esta calle hasta la Plaza de Andrés Jáuregui, donde gira a la izquierda para circular por la calle de Las Pedroñeras.
+
+La línea circula entonces por la calle de Las Pedroñeras, hasta la intersección con la calle Mota del Cuervo, girando a la izquierda para circular por ésta hasta llegar al final de la misma, girando a la derecha para bajar por la calle de los Emigrantes hasta la Glorieta del Mar de Cristal.
+
+La línea toma en la glorieta la salida de la calle Ayacucho que recorre hasta la Glorieta de Sandro Pertini, donde sale por la calle Valdetorres de Jarama, que recorre entera hasta llegar a la Plaza de Los Santos de la Humosa, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hortaleza'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|45}}|| PLAZA LIMA || {{Línea/EMT Madrid|43}}|| {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|453}} || Sagrados Corazones || {{Línea/EMT Madrid|43}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|455}} || Hospital San Rafael || {{Línea/EMT Madrid|43}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|412}} || Parque de Berlín || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|52}} || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|457}} || Ramón y Cajal-Víctor de la Serna || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|459}} || Ramón y Cajal-Gabriel y Galán || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|410}} || Alfonso XIII-Ramón y Cajal || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|461}} || Padre Claret-Ramón y Cajal || || ||
+|-
+| {{Parada CRTM|408}} || Avenida de la Paz || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|463}} || José Silva-Agastia || || ||
+|-
+| {{Parada CRTM|383}} || Ulises-Arturo Soria || {{Línea/EMT Madrid|122}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|385}} || Ulises-Asura || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|387}} || Moscatelar-Parma || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|389}} || Moscatelar-Milán || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|391}} || Plaza del Liceo || {{Línea/EMT Madrid|122}} || {{FFCC|MM 4|M}} <small>[[Estación de Esperanza|Esperanza]]</small> ||
+|-
+| {{Parada CRTM|393}} || Silvano-Esperanza || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|395}} || Silvano-Alcorisa || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|397}} || Silvano-El Algabeño || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4080}} || Machupichu-Silvano || || ||
+|-
+| {{Parada CRTM|465}} || Silvano-José Domingo Rus || || ||
+|-
+| {{Parada CRTM|467}} || Pedroñeras-Silvano || || ||
+|-
+| {{Parada CRTM|469}} || Pedroñeras-El Provencio || {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|471}} || Mota del Cuervo || {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|473}} || Motilla del Palancar || {{Línea/EMT Madrid|73}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|475}} || Emigrantes-Carretera de Canillas || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|477}} || Emigrantes-Tribaldos || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4599}} || Mar de Cristal || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|172}} || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|479}} || Ayacucho || {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|480}} || Sandro Pertini || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|481}} || Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|483}} || Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|485}} || Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|487}} || Santos de la Humosa || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|488}} || HORTALEZA (Plaza Santos de la Humosa) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Lima ===
+El recorrido es igual al de la ida en sentido contrario hasta su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Lima'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|488}} || HORTALEZA (Plaza Santos de la Humosa) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2892}} || Santos de la Humosa || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|486}} || Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|484}} || Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|482}} || Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|489}} || Arequipa || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|172}} || ||
+|-
+| {{Parada CRTM|490}} || Arequipa-Mar de Cristal || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|478}} || Emigrantes-Tribaldos || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|476}} || Emigrantes-Carretera de Canillas || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|474}} || Motilla del Palancar || {{Línea/EMT Madrid|73}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>||
+|-
+| {{Parada CRTM|472}} || Mota del Cuervo || {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|470}} || Pedroñeras-El Provencio || {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|468}} || Canillas (Plaza Andrés Jáuregui) || || ||
+|-
+| {{Parada CRTM|466}} || Silvano-José Domingo Rus || || ||
+|-
+| {{Parada CRTM|4081}} || Machupichu-Silvano || || ||
+|-
+| {{Parada CRTM|398}} || Silvano-El Algabeño || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|396}} || Silvano-Alcorisa || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|394}} || Silvano-Esperanza || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|392}} || Plaza del Liceo || {{Línea/EMT Madrid|122}} || {{FFCC|MM 4|M}} <small>[[Estación de Esperanza|Esperanza]]</small> ||
+|-
+| {{Parada CRTM|390}} || Moscatelar-Milán || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|388}} || Moscatelar-Parma || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|386}} || Ulises-Asura || {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|384}} || Ulises-Arturo Soria || {{Línea/EMT Madrid|122}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|464}} || José Silva-Agastia || || ||
+|-
+| {{Parada CRTM|409}} || Avenida de la Paz || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|462}} || Padre Claret-Ramón y Cajal || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|411}} || Alfonso XIII-Ramón y Cajal || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|460}} || Ramón y Cajal-Gabriel y Galán || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|458}} || Ramón y Cajal-Víctor de la Serna || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|413}} || Parque de Berlín || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|52}} || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|456}} || Hospital San Rafael || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|43}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|454}}|| Sagrados Corazones|| {{Línea/EMT Madrid|43}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4179}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|150}} || rowspan="2" | {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|45}}
+|PLAZA LIMA
+|{{Línea/EMT Madrid|43}}
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabéu|Santiago Bernabéu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''120'''.
+Archivo:Mar de Cristal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Mar de Cristal|Mar de Cristal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''120'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|120]]

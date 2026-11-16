@@ -1,0 +1,198 @@
+{{Ficha de transporte público/Bus
+|imagen = Eléctrico línea 41.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza del Emperador Carlos V|Atocha]]
+|fin = Colonia del Manzanares
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,5 km (Ida)<br/>6,6 km (Vuelta)
+|paradas = 21
+|primera_expedición = 05:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6041H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6041H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__41___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L41.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel|inauguración=28 de junio de 1964}}
+La línea '''41''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Plaza del Emperador Carlos V|Atocha]] con la Colonia del Manzanares ([[Moncloa-Aravaca]]).
+
+== Historia ==
+La línea fue creada el 28 de junio de 1964, con un recorrido similar al actual, con la denominación ''Atocha-Colonia Manzanares'', después de la sustitución de la línea 60 de tranvías, que hacia el recorrido ''Atocha-Bombilla'', para servir al margen derecho del Manzanares se creó un ramal denominado ''Atocha-Bombilla''. Este ramal solo se diferenciaba en continuar por la avenida de Valladolid en vez de desviarse a la colonia. Como curiosidad, debido a las obras del paso inferior en Puerta de Toledo, la línea se inauguró con un desvió temporal por Pº Acacias y Pº Olmos.<ref>{{Cita web|url=http://hemeroteca.abc.es/nav/Navigate.exe/hemeroteca/madrid/abc/1964/06/27/091.html|título=ABC (Madrid) - 27/06/1964, p. 91 - ABC.es Hemeroteca|fechaacceso=9 de octubre de 2019|sitioweb=hemeroteca.abc.es}}</ref>
+
+El 6 de marzo de 1969 sufrió su primera modificación cuando la [[Línea 46 (EMT Madrid)|línea 46]] fue creada, suprimiendo el ramal que tenía a la Bombilla.<ref>{{Cita web|url=http://hemeroteca.abc.es/nav/Navigate.exe/hemeroteca/madrid/abc/1969/03/05/059.html|título=ABC (Madrid) - 05/03/1969, p. 59 - ABC.es Hemeroteca|fechaacceso=9 de octubre de 2019|sitioweb=hemeroteca.abc.es}}</ref>
+
+Durante un tiempo desconocido la cabecera de Atocha se denominó Carlos V.<ref>{{Cita web|url=http://hemeroteca.abc.es/nav/Navigate.exe/hemeroteca/madrid/abc/1975/11/21/067.html|título=Ejemplo de esto,en este articulo después de la muerte de Franco, donde la linea es llamada Carlos V-Col.Manzanares}}</ref>
+
+Antes del 2006, la línea circulaba por la Ronda de Segovia entre el [[paseo de los Melancólicos]] y la puerta de Toledo, siguiendo la ruta de las líneas [[Línea C1 (EMT Madrid)|C1]] y [[Línea C2 (EMT Madrid)|C2]], cuando fue desviada por el Pº Imperial.
+
+== Características ==
+La línea comunica en su recorrido barrios situados en torno al [[río Manzanares]] con dos importantes intercambiadores multimodales como son [[Estación de Atocha|Atocha]] (caminando algunos metros) y [[Estación de Príncipe Pío|Príncipe Pío]]. A pesar de ello, tiene una frecuencia de paso muy baja, de entre tres y cuatro autobuses por hora en hora punta.
+
+A partir de Príncipe Pio, coincide su recorrido con la [[Línea 75 (EMT Madrid)|línea 75]], que a diferencia de esta, comunica la colonia con el centro de [[Madrid]] ([[Plaza del Callao]]). En la Colonia Manzanares ambas líneas (41 y 75), comparten cabecera.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00|| cada 19-25 minutos
+|-
+| De 09:00 a 21:00 || cada 18-19 minutos
+|-
+| De 21:00 a 23:00 || cada 18-26 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 21-26 minutos
+|-
+|De 08:00 a 20:00
+|cada 20-24 minutos
+|-
+| De 20:00 a 23:00 || cada 24-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 21-31 minutos
+|-
+|De 10:00 a 21:00
+|cada 21-24 minutos
+|-
+| De 21:00 a 23:00 || cada 23-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Colonia del Manzanares ===
+{{busmadrid|41A}}
+La línea inicia su recorrido en el [[Paseo de Santa María de la Cabeza]], en un punto muy próximo a la [[estación de Atocha]], paseo por el que sale para empezar su recorrido girando enseguida a la derecha por la calle Marqués de la Valdavia, que recorre entera girando al final a la izquierda para incorporarse a la Ronda de Atocha.
+
+A continuación, circula por la Ronda de Atocha y su continuación, Ronda de Valencia, hasta llegar a la [[Glorieta de Embajadores]], que atraviesa saliendo por la Ronda de Toledo, que recorre entera hasta la Glorieta de la [[Puerta de Toledo (Madrid)|Puerta de Toledo]].
+
+En la glorieta, toma la salida hacia el Paseo de los Pontones, que recorre hasta la intersección con el Paseo Imperial, al que se incorpora girando a la derecha. Circula por este Paseo hasta el final, desembocando en la [[Ronda de Segovia]], y al final de esta gira a la izquierda por la [[Calle de Segovia (Madrid)|calle Segovia]], y en seguida a la derecha por el [[Paseo de la Virgen del Puerto]].
+
+Recorre a continuación este paseo hasta [[Glorieta de San Vicente]], donde toma la salida hacia el Paseo de la Florida. Recorre este paseo hasta la glorieta de San Antonio de la Florida, donde gira a la izquierda y pasa sobre el [[río Manzanares]] por un puente que da acceso a la Colonia del Manzanares.
+
+Al otro lado del puente, la línea gira a la derecha para incorporarse a la Ribera del Manzanares, vía donde tiene su cabecera al llegar al extremo norte de la colonia.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia del Manzanares'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2308}} || ATOCHA (Pº Sta. María de la Cabeza, 4) || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2309}} || Marqués de la Valdavia || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|84}} || Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|320}} || Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|2355}} || Embajadores || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2357}} || El Rastro || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|549}} || Puerta de Toledo || {{Línea/EMT Madrid|17}} || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|550}} || Imperial-Pontones || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|3812}} || Imperial-Polideportivo || || || 
+|-
+| {{Parada CRTM|3814}} || Ronda Segovia-Imperial || || || 
+|-
+| {{Parada CRTM|2365}} || Cuesta de la Vega || {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|609}} || Puente de Segovia || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|607}} || Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|2296}} || Intercambiador de Príncipe Pío || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/Interurbanos Madrid|573}} || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|858}} || Paseo de la Florida || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|860}} || San Antonio de la Florida || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|862}} || San Pol de Mar || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|863}} || Ribera Manzanares-Santa Olalla || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|5761}}|| Ribera Manzanares-Felipe Moratilla || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|865}} || Ribera Manzanares-Cordillera || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|867}} || COLONIA MANZANARES (C/ Rib.ª del Manzanares frente al N.º 149) || {{Línea/EMT Madrid|75}} || || 
+|}
+
+=== Sentido Atocha ===
+La línea parte de su cabecera en el cruce de Ribera del Manzanares con la calle Santa Fe en el extremo norte de la Colonia del Manzanares circulando por la Ribera del Manzanares hacia el sur.
+
+Al poco de circular por esta vía, gira a la derecha por la calle Santa Comba y a la izquierda después para incorporarse al Paseo del Comandante Fortea, que recorre hasta el final, en la Plaza de San Pol de Mar, donde sale por el puente sobre el [[río Manzanares]] que da acceso a la colonia desde la Glorieta de San Antonio de la Florida.
+
+En la glorieta toma el Paseo de la Florida, que recorre hasta la Glorieta de San Vicente, donde toma el Paseo de la Virgen del Puerto, por el que circula hasta llegar al Parque de Atenas, donde circula por el Paseo de la Ciudad de Plasencia, que recorre entero hasta llegar a la parte baja de la Cuesta de la Vega, girando a la derecha para incorporarse a esta y, al final de la misma, atraviesa el cruce de frente para circular por la Ronda de Segovia.
+
+A partir de aquí el recorrido es igual a la ida pero en sentido contrario excepto en dos puntos:
+* A mitad del Paseo de los Pontones gira a la derecha por la calle Santa Casilda y al final de esta sube por la calle Toledo hasta la [[Puerta de Toledo (Madrid)|Puerta de Toledo]].
+* Llegando a su cabecera, gira directamente desde la Ronda de Atocha al Paseo de Santa María de la Cabeza sin circular por la calle Marqués de la Valdavia.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|867}} || COLONIA MANZANARES (C/ Rib.ª del Manzanares frente al N.º 149) || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|866}} || Ribera Manzanares-Cordillera || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|868}} || Comandante Fortea-Felipe Moratilla || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|869}} || Comandante Fortea-Santa Olalla || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|870}} || San Pol de Mar || {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|861}} || San Antonio de la Florida || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|859}} || Paseo de la Florida || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} || || 
+|-
+| {{Parada CRTM|857}} || Intercambiador de Príncipe Pío || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/Interurbanos Madrid|573}} || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|605}}|| Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|33}} || || 
+|-
+|{{Parada CRTM|606}}
+|Ermita Virgen del Puerto
+|{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+|
+|
+|-
+| {{Parada CRTM|2367}}|| Parque de Atenas || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|2366}}|| Cuesta de la Vega || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|C2}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3815}}|| Ronda Segovia-Imperial || || ||
+|-
+| {{Parada CRTM|3813}}|| Imperial-Polideportivo || || ||
+|-
+| {{Parada CRTM|551}}|| Imperial-Pontones || {{Línea/EMT Madrid|17}}|| ||
+|-
+| {{Parada CRTM|593}}|| Puerta de Toledo || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}}|| {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2358}}|| El Rastro || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|2356}}|| Embajadores-Ronda de Toledo || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|321}}|| Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|85}}|| Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|2308}} || ATOCHA (Pº Sta. María de la Cabeza, 4) || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''41'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|41]]

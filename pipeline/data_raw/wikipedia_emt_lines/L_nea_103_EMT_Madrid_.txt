@@ -1,0 +1,237 @@
+{{Ficha de transporte público/Bus
+|imagen = 1001-L103.png
+|mapa = Mapa línea 103 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de El Pozo]]
+|fin = Ecobulevar
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,0 km (Ida)<br/>10,7 km (Vuelta)
+|paradas = 36 (Ida)<br/>37 (Vuelta)
+|primera_expedición = 05:50 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6103H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6103H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__103___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L103.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Entrevías
+|inauguración=1 de abril de 1980
+}}
+La línea '''103''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de El Pozo]] con el [[Ecobulevar de Vallecas]].
+
+== Características ==
+Esta línea, creada el 1 de abril de 1980 tras suprimir la línea 57 con raya roja (''Entrevías - Pueblo de Vallecas''), tenía el recorrido ''Entrevías - Villa de Vallecas'', pasando por el interior del barrio de [[San Diego (Madrid)|San Diego]], y saliendo a la avenida de la Albufera a la altura de la [[estación de Portazgo]] para dar servicio a la misma hasta llegar a la [[Villa de Vallecas]].
+
+El 29 de marzo de 2008 se amplió el recorrido de la línea dentro de la [[Villa de Vallecas]] desde la Plaza de Juan Malasaña hasta el nuevo desarrollo de este distrito conocido como Ecobulevar,<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=888|título=EMT - The Municipal Transport Company, S.A. - Service info & latest news|fechaacceso=7 de agosto de 2020|fecha=13 de abril de 2008|sitioweb=web.archive.org|fechaarchivo=13 de abril de 2008|urlarchivo=https://web.archive.org/web/20080413001558/http://www.emtmadrid.es/novelties/novelties.html?id=888|deadurl=}}</ref> y en octubre de 2012 es de nuevo ampliada, esta vez desde la cabecera de Entrevías (calle Barros) hasta la [[Estación de El Pozo]]. En enero de 2014 vuelve a ser ampliada, esta vez, al Centro de Salud del [[Ensanche de Vallecas]], en la Calle Cincovillas.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00<br>De 20:00 a 23:00
+| cada 12-20 minutos
+|-
+| De 07:00 a 20:00 || cada 10-13 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 19-30 minutos
+|-
+| De 09:00 a 23:00 || cada 19-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 26-40 minutos
+|-
+|De 09:00 a 23:00
+|cada 19-27 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Ecobulevar ===
+La línea inicia su recorrido en la avenida de Entrevías, por la que sale en dirección a la Ronda del Sur. Tras pasar el cruce con la Ronda del Sur, gira a la izquierda para circular por el Interior de Entrevías, recorriendo las calles Villacarrillo, Cazorla, Los Pedroches y La Mancha.
+
+Al final de la calle de La Mancha, la línea pasa junto a la [[estación de Asamblea de Madrid-Entrevías]] y continúa de frente por la calle 
+del Vizconde de Arlessón, ya dentro del barrio de San Diego, recorriendo esta calle entera. Al final de la misma, gira a la izquierda por la avenida de San Diego, que recorre hasta el cruce con la calle de Carlos Martín Álvarez, por la que se desvía girando a la derecha. Circula a continuación por esta calle hasta la intersección con la calle de Javier de Miguel, a la que se incorpora girando a la derecha, y que abandona 200 m después girando a la izquierda para circular por la calle Payaso Fofó, que recorre hasta el final hasta que desemboca en la avenida de la Albufera, a la que se incorpora girando a la derecha.
+
+Recorre esta avenida hacia la [[Villa de Vallecas]], franqueando la autopista [[M-40]], entrando a la [[Villa de Vallecas]] tras pasar bajo la vía del tren para incorporarse a la calle Sierra de Guadalupe, que recorre entera para continuar de frente por la calle Real de Arganda hasta la intersección con la calle Montes de Barbanza, que recorre entera siguiendo al final de la misma por la calle Puerto de Porzuna, que recorre hasta la intersección con la calle Cabeza Mesada, ya en el nuevo desarrollo conocido como Ecobulevar.
+
+Dentro del Ecobulevar, la línea circula por las calles Cabeza Mesada, Valderrebollo y Granja de San Ildefonso, teniendo su cabecera en su intersección con la calle Navamures.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ecobulevar'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|310}} {{Línea/EMT Madrid T|T31}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]] ||
+|-
+| {{Parada CRTM|4657}} || Avenida de Entrevías-Villacarrillo || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|51255}}|| Cazorla-Villacarrillo || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1094}} || Cazorla-Alcores || || || 
+|-
+| {{Parada CRTM|1095}} || Pedroches-Benamejí || || || 
+|-
+| {{Parada CRTM|1096}} || Plaza de las Regiones || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|1097}} || Entrevías Cercanías || {{Línea/EMT Madrid|111}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Asamblea de Madrid-Entrevías|Asamblea de Madrid-Entrevías]]</small> ||
+|-
+| {{Parada CRTM|1099}} || Vizconde Arlesson-Puerto Balbarán || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1100}} || Puerto de la Morcuera || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1101}} || Carlos Martín Álvarez-San Diego || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|1102}} || Carlos Martín Álvarez-Martínez de la Riva || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|1103}} || Carlos Martín Álvarez-Javier de Miguel || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1105}} || Javier de Miguel-Payaso Fofó || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1107}} || Payaso Fofó-Arroyo del Olivar || || || 
+|-
+| {{Parada CRTM|1109}} || Estadio de Vallecas || || || 
+|-
+| {{Parada CRTM|1007}}|| Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small>||
+|-
+| {{Parada CRTM|1009}}|| Buenos Aires || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1011}}|| Instituto Tirso de Molina || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1013}}|| Alto del Arenal || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1015}}|| Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1017}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small>||
+|-
+| {{Parada CRTM|1019}}|| Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4680}}|| Polideportivo Palomeras || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1023}}|| Avenida de la Albufera-Cocherón Villa || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || ||
+|-
+| {{Parada CRTM|4682}}|| Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1027}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5163}}|| Sierra Guadalupe-San Jaime || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4368}}|| Villa Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4696}}|| Montes de Barbanza-Sierra del Eje
+|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|3339}} || Congosto-Puerto Porzuna || {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|3340}} || Polideportivo Guillén Prim || {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|4071}} || Cabeza Mesada-Puerto Porzuna || || || 
+|-
+|{{Parada CRTM|4750}}
+|Valderrebollo-Tineo
+|
+|
+|
+|-
+| {{Parada CRTM|5777}}|| Valderrebollo-Centro Alzheimer || || ||
+|-
+| {{Parada CRTM|5878}}|| Centro de Salud Ensanche de Vallecas || || ||
+|-
+| {{Parada CRTM|5879}} || ECOBULEVAR (C/ Granja de S. Ildefonso) || || ||
+|}
+
+=== Sentido Estación El Pozo ===
+El recorrido de vuelta es igual al de ida con algunas excepciones:
+* La línea circula por las calles Puerto de la Bonaigua e Imagen en vez de circular por las calles Vizconde de Arlessón, Avenida de San Diego y Carlos Martín Álvarez.
+* La línea circula por la calle de Campiña en vez de por las calles de Cazorla y Los Pedroches.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación El Pozo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5879}} || ECOBULEVAR (C/ Granja de S. Ildefonso) || || || 
+|-
+| {{Parada CRTM|4073}} || Valderrebollo-Ecobulevar || || || 
+|-
+| {{Parada CRTM|4074}}|| Valderrebollo-Centro Alzheimer || || || 
+|-
+| {{Parada CRTM|4075}} || Cabezamesada-Tineo || || || 
+|-
+| {{Parada CRTM|4076}} || Cabeza Mesada-Puerto Porzuna || || || 
+|-
+| {{Parada CRTM|4700}} || Polideportivo Guillén Prim || {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|4701}} || Congosto-Puerto Porzuna || {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1051}} || Montes de Barbanza || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|142}} || || 
+|-
+| {{Parada CRTM|1031}}|| Villa Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small>||
+|-
+| {{Parada CRTM|4367}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4683}}|| Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|51176}}|| Avenida de la Albufera-Cocherón de la Villa || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || ||
+|-
+| {{Parada CRTM|51189}}|| Polideportivo Palomeras || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1020}}|| Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1018}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small>||
+|-
+| {{Parada CRTM|1016}}|| Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1014}}|| Alto del Arenal || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1012}}|| Instituto Tirso de Molina || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1010}}|| Buenos Aires || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1008}}|| Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small>||
+|-
+| {{Parada CRTM|1110}} || Estadio de Vallecas || || || 
+|-
+| {{Parada CRTM|1108}} || Payaso Fofó-Arroyo del Olivar || || || 
+|-
+| {{Parada CRTM|1106}} || Javier de Miguel-Payaso Fofó || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1104}} || Carlos Martín Álvarez-Javier de Miguel || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1111}} || Martínez de la Riva-Puerto Bonaigua || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1112}} || Puerto de la Bonaigua-San Diego || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1113}} || Imagen-Puerto de la Morcuera || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1114}} || Imagen-Puerto Balbarán || {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1098}} || Entrevías Cercanías || {{Línea/EMT Madrid|111}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Asamblea de Madrid-Entrevías|Asamblea de Madrid-Entrevías]]</small> ||
+|-
+| {{Parada CRTM|1115}} || Plaza de las Regiones || || || 
+|-
+| {{Parada CRTM|1116}} || Serena-Campiña || || || 
+|-
+| {{Parada CRTM|1093}} || Barros-Villuercas || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|4840}} || Ronda Sur-Barros || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2934}} || Ronda Sur-Avenida de las Glorietas || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2209}} || Ronda Sur-Depósito de Agua || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|4645}} || Avenida de Entrevías-Esteban Carros || || || 
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|310}} {{Línea/EMT Madrid T|T31}}  || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]] ||
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|103]]

@@ -1,0 +1,218 @@
+{{Ficha de transporte público/Bus
+|imagen = 45_EMT_Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Legazpi|Legazpi]]
+|fin = [[Avenida de la Reina Victoria (Madrid)|Reina Victoria]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,4 km (Ida)<br/>8,6 km (Vuelta)
+|paradas = 26 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 05:00 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:02 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6045H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6045H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__45___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L45.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías}}
+La línea '''45''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Legazpi]] con la Avenida de Reina Victoria (distrito de [[Moncloa-Aravaca]]).
+
+== Características ==
+Fue creada en 1963. La línea comunica estas dos plazas atravesando buena parte del eje [[Paseo del Prado|Prado]]-[[Paseo de Recoletos|Recoletos]]-[[Paseo de la Castellana|Castellana]] y el barrio de [[Ríos Rosas (Madrid)|Ríos Rosas]] ([[Chamberí]]).
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Presidente García Moreno por "Reina Victoria".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 7-14 minutos
+|-
+| De 08:00 a 19:00
+| cada 7-9 minutos
+|-
+|De 19:00 a 23:00
+|cada 8-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 13-22 minutos
+|-
+| De 10:00 a 21:00 || cada 11-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-35 minutos
+|-
+|De 10:00 a 21:00
+|cada 15-20 minutos
+|-
+| De 21:00 a 23:00 || cada 16-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Avenida de la Reina Victoria ===
+La línea inicia su recorrido en la [[plaza de Legazpi]], en las dársenas situadas entre las salidas de la calle Bolívar y el [[Paseo de las Delicias (Madrid)|paseo de las Delicias]]. Desde aquí sale por el paseo de las Delicias subiendo por el mismo hasta la [[plaza del Emperador Carlos V]], donde toma el [[Paseo del Prado]], que recorre entero hasta la [[Plaza de Cibeles]] así como el [[Paseo de Recoletos]] hasta la [[Plaza de Colón (Madrid)|plaza de Colón]].
+
+A continuación recorre en [[paseo de la Castellana]] hasta la plaza de San Juan de la Cruz, donde gira a la izquierda para subir por la calle Ríos Rosas hasta la intersección con la [[calle de Santa Engracia (Madrid)|calle de Santa Engracia]], por la que circula hasta alcanzar la glorieta de Cuatro Caminos.
+
+En la glorieta toma la salida de la [[avenida de la Reina Victoria]], que recorre hasta el final de la misma, en la glorieta del Presidente García Moreno, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Reina Victoria'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5128}} ||  LEGAZPI (Pza. Legazpi, 3) || {{Línea/EMT Madrid|8}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}} || Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|5036}} || Delicias-Cáceres || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1183}} || Estación de Delicias || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias ''(Metro)'']]</small> {{FFCC|CM 10}} <small>[[Estación de Delicias (Cercanías Madrid)|Delicias ''(Cercanías)'']]</small> ||
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]] 
+|
+|-
+|{{Parada CRTM|89}}
+|Delicias-Atocha
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|27}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|5443}}|| Cibeles-Ayuntamiento || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref name=":0">Acceso en la [[calle de Alcalá]], a unos 100 m</ref>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}
+|-
+| {{Parada CRTM|65}}|| BIblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|66}}|| Colón || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small><ref>El acceso se encuentra en la calle Génova, a unos 200 m de la parada</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|62}}||Castellana-Ministerio Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|60}}||Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]] ||
+|-
+| {{Parada CRTM|5333}}|| Emilio Castelar || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|794}} || Gregorio Marañón || {{Línea/EMT Madrid|12}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|795}} ||Museo Ciencias Naturales || {{Línea/EMT Madrid|12}} || ||
+|-
+| {{Parada CRTM|796}} || San Juan de la Cruz || {{Línea/EMT Madrid|12}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|797}} || Ríos Rosas-Alonso Cano || {{Línea/EMT Madrid|12}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|798}} || Metro Ríos Rosas || {{Línea/EMT Madrid|12}} || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small> ||
+|-
+| {{Parada CRTM|1399}} || Santa Engracia-María de Guzmán || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}} || || 
+|-
+| {{Parada CRTM|1420}} || Cuatro Caminos || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1418}} || Cruz Roja || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|F}} || || 
+|-
+| {{Parada CRTM|1416}} || Ibáñez Ibero || {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|F}} || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5500}} || REINA VICTORIA (Av. La Moncloa, 1) || || || 
+|}
+
+=== Sentido Plaza de Legazpi ===
+{{busmadrid|45B}}
+El recorrido de la línea hacia la Plaza de Legazpi partiendo de la Glorieta del Presidente García Moreno es igual a la ida pero en sentido contrario exceptuando dos tramos:
+* Entre la Glorieta de Cuatro Caminos y la Plaza de San Juan de la Cruz, la línea circula por las calles de [[Calle de Bravo Murillo|Bravo Murillo]], Cristóbal Bordiú y Agustín de Bethancourt en vez de por Ríos Rosas y Santa Engracia.
+* Entre la Plaza del Emperador Carlos V y la Plaza de la Beata María Ana de Jesús, la línea circula por el Paseo de Santa María de la Cabeza y las calles Batalla del Salado y Embajadores en vez de por el Paseo de las Delicias.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5050}} ||REINA VICTORIA (Av. La Moncloa, 1) || || || 
+|-
+| {{Parada CRTM|1414}} ||  Guzmán El Bueno || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1415}} || Ibáñez Ibero || {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|F}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1417}} || Cruz Roja || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|F}} || || 
+|-
+| {{Parada CRTM|4284}} || Cuatro Caminos || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|F}} || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1419}} ||Cuatro Caminos (C/ Bravo Murillo, 91) || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1421}} || Cristóbal Bordiú-Santa Engracia || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1422}} || Alenza || || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small><ref>El acceso se encuentra a unos 200 m en la calle Ríos Rosas</ref> ||
+|-
+| {{Parada CRTM|1423}} || Cristóbal Bordiú-Alonso Cano || || || 
+|-
+| {{Parada CRTM|1424}} ||San Juan de la Cruz || || || 
+|-
+| {{Parada CRTM|5447}} || Museo Ciencias Naturales || || ||
+|-
+| {{Parada CRTM|4337}}|| Gregorio Marañón || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|57}}|| Emilio Castelar || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|59}}||Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]] ||
+|-
+| {{Parada CRTM|61}}|| Castellana-Ministerio del Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|63}}|| Colón || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|68}}|| Recoletos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|73}}|| Cibeles || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref name=":0" />|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|76}}
+|Banco de España
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}
+|
+|-
+
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4839}}|| Batalla del Salado-Delicias || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|86}}|| ||
+|-
+| {{Parada CRTM|1976}}|| Centro Dotacional Arganzuela || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}|| {{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small><ref name="delicias">Acceso en el Paseo de las Delicias, a unos 200-300 m de la parada</ref>||
+|-
+| {{Parada CRTM|1186}}|| Ferrocarril || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}|| ||
+|-
+| {{Parada CRTM|1187}}|| Batalla del Salado-Embajadores || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}|| ||
+|-
+| {{Parada CRTM|1188}}||Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}|| ||
+|-
+| {{Parada CRTM|1170}}|| Legazpi || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}|| ||
+|-
+| {{Parada CRTM|5128}} || LEGAZPI (Pza. Legazpi, 3) || {{Línea/EMT Madrid|8}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ríos Rosas Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Ríos Rosas|Ríos Rosas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''45'''.
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Guzmán el Bueno|Guzmán el Bueno]] con los recorridos de las líneas de autobuses, entre las que aparece el '''45'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|45]]

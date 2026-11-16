@@ -1,0 +1,67 @@
+{
+  "pass": true,
+  "did": [
+    "Downloaded 53 raw files (timetable, bus counts, calendar, ridership, fleet, peers). All checksums match.",
+    "Set the reference day: timetable Wed 18 Nov 2026, bus counts Wed 30 Sep 2026 (latest published).",
+    "Fixed the emission factors: electricity 108.4 g CO2/kWh; gas (CNG) 2.787 kg CO2e per kg.",
+    "Gathered depot, fleet, plan, cost and peer evidence.",
+    "Re-opened 40 sources: all 40 support their values."
+  ],
+  "story": {
+    "line": "Supported, first screen only. 226 of 232 lines average under the 300 km range per bus (205 under the 240 km articulated range); 22 sit within one bus of the limit. Each bus's full day (duty level) is not yet checked.",
+    "depot": "Supported, provisional. Carabanchel needs 15.3 MW with managed charging and 45.8 MW unmanaged, against 17.3 MW contracted. Other depots have 2.65-7.75 MW against 13-16 MW needed (all buses treated as standard, so lower bounds).",
+    "city": "Not yet tested. Early sign: 100% by 2030 means replacing 1,748 CNG buses, 350 a year against 76 a year in 2021-2025 (4.6x), about 1.09 billion euros for buses alone."
+  },
+  "assumptions": [
+    {"assumption": "30 Sep 2026 bus counts stand in for 18 Nov 2026", "why": "Sets peak buses on every line (File 2)", "test": "Same-season gap in 2025 was +0.07% in sum of line peaks; recheck if October 2026 file appears", "status": "tested-holds"},
+    {"assumption": "Contracted access power is the usable night charging limit", "why": "Decides Ready / Upgrade / Critical per depot", "test": "Use P6 from 00:00 and P1-P5 for 23:00-24:00; compare with M20 hourly load", "status": "open"},
+    {"assumption": "Only line 34 is officially evidenced as articulated (27 medium, 70 weak)", "why": "Changes kWh/km, range and CNG per line", "test": "Demand fallback for the other 85-bus share; sweep in M15", "status": "open"},
+    {"assumption": "La Elipa closed until about mid-2029; its fleet runs from Fuencarral", "why": "Fifth depot row in File 3 and allocation capacity", "test": "Run allocation with four active depots plus La Elipa from 2029, and with five", "status": "needs-team-decision"},
+    {"assumption": "S0 buys 70 (2026), 65 (2027), then 76 a year", "why": "Baseline against which S1's extra cost is priced", "test": "Range 36.1-40.6% zero-emission in 2030 from s0_pace_options", "status": "open"},
+    {"assumption": "Electric buses based per depot (proxy from fully electric lines)", "why": "Today's depot load and readiness", "test": "Compare with M8 allocation of electric lines", "status": "open"},
+    {"assumption": "Paris perimeter reading A (260 routes) or B (309 routes)", "why": "Peer km and fleet comparability in File 1", "test": "Team lead picks; report the other as sensitivity", "status": "needs-team-decision"}
+  ],
+  "problems": [
+    "Two copies of the 2026 supply file: data_raw/emt_supply/2026busoferta.csv ends 31 Aug 2026; only 2026busoferta.zip covers 30 Sep 2026. Reading the .csv gives zero rows for the supply date. Gate B must read the .zip.",
+    "Depot MW values are the P6 (night tariff period) contracted power, which starts at 00:00. 23:00-24:00 falls in P1-P5, where contracts are lower (Fuencarral 3.9 MW vs 7.75; Carabanchel 13.5-16 MW vs 17.3; Sanchinarro about 1.8-2.25 MW vs 3.2; Entrevias 1.2 MW vs 2.65).",
+    "Fuencarral 'chargers_reported 20' comes from '20 autobuses electricos conectados' (buses connected), so it is D, not V. EMT plug-point totals conflict (160 on 16 Dec 2025 vs 63 on 29 Mar 2026).",
+    "The Nov 2024 2030 target says 'los 2.000 autobuses que circulan' (buses in daily service), not the whole fleet; announced_plans row 21 should say so.",
+    "announced_plans.csv row 25 and articulated_lines.csv row 13 cite https://www.emtmadrid.es/Noticias (an index page), not the article.",
+    "Helsinki ze_target_year 2035 is tagged V but the source says 'public transport', so it is a reading (A). Helsinki fleet_total 1,304 (from 46%) conflicts with 600 at 52% (1,154).",
+    "Annualising the 18 Nov weekday gives 123.7 M km/year against 101.9 M km published by EMT for 2025 (+21%). Mandated by the brief; must be disclosed.",
+    "Timetable date 18 Nov 2026 is still in the future; the no-disruption check must be repeated after that date.",
+    "Not found: Las Tablas MW and charger count, Spanish grid connection cost per MW (German 150,000 EUR/MW proxy), Helsinki total fleet, Paris exact fleet at 31 Dec 2025.",
+    "diario.madrid.es returns HTTP 403 to scripted requests; the 14 municipal press citations were re-opened in a browser instead.",
+    "Minor: research-depots assumptions file has 23 rows, the report says 22. Peer trip counts, grid_nodes values, unit_costs and ridership totals were not recomputed at this gate."
+  ],
+  "blocking": [],
+  "stops": [
+    {"id": "s_gtfs", "status": "done", "note": "transitemt.zip hash matches; standard files present; valid 14 Nov 2026-31 Dec 2027; 18 Nov: 234 routes, 38,396 trips, 338,946.3 km recomputed"},
+    {"id": "s_supply", "status": "done", "note": "2026busoferta.zip covers 1 Jan-30 Sep 2026 with no missing day; 30 Sep: 232 lines, sum of peaks 1,998 recomputed. The .csv copy ends 31 Aug"},
+    {"id": "s_cal", "status": "done", "note": "GTFS calendar LA+LJ active on 18 Nov, no calendar_dates exception; EMT calendar: 18 Nov and 30 Sep are LA with no flag"},
+    {"id": "s_rider", "status": "part", "note": "Files present and hashed; 2025 total 512,085,714 vs EMT published not recomputed by the gate"},
+    {"id": "s_fleet", "status": "done", "note": "Register recount: 2,210 = 452 EL + 10 H + 1,748 CNG; 85 articulated, all CNG; Carta de Servicios 2,210 confirmed"},
+    {"id": "s_tenders", "status": "done", "note": "120-bus tender and award confirmed (615,000 / 800,000 EUR, line 34, Carabanchel)"},
+    {"id": "s_factors", "status": "done", "note": "Electricity 0.108393 t/MWh recomputed and live; CNG 2.787 kgCO2e/kg MITECO V32 row 168 confirmed"},
+    {"id": "s_depots", "status": "done", "note": "Five coordinates inside OSM depot polygons (5-97 m from centre); Las Tablas approximate (P)"},
+    {"id": "s_chargers", "status": "done", "note": "Carabanchel 320, Fuencarral 20 (buses connected), Sanchinarro 20 + 114 planned, Entrevias 10, La Elipa 318 planned: all re-opened; contracted kW confirmed in tender annex"},
+    {"id": "s_grid", "status": "part", "note": "grid_nodes.csv 98 rows present; node values not re-opened; indicative, non-binding"},
+    {"id": "s_tablas", "status": "done", "note": "620 buses, 95,000 m2, substation in design contract confirmed; MW not published"},
+    {"id": "s_plans", "status": "done", "note": "Budgets 70 (2026) and 65 (2027), 2030 and 2033 targets re-opened"},
+    {"id": "s_costs", "status": "part", "note": "unit_costs.csv 29 rows; bus prices confirmed; other unit costs not re-opened; grid cost per MW is a German proxy"},
+    {"id": "s_peerfeeds", "status": "part", "note": "Four feeds hash-verified; trip and km counts not recomputed; Paris perimeter undecided"},
+    {"id": "s_peerfleet", "status": "part", "note": "Berlin 1,532/277, Brussels 862/93, Paris 4,700/1,100, Helsinki 600 confirmed live; Helsinki total and Paris totals are proxies"}
+  ],
+  "key_numbers": [
+    {"name": "Electricity factor Spain 2025 (national)", "value": "108.4 g CO2eq/kWh (0.108393 t/MWh)"},
+    {"name": "CNG factor (MITECO, buses, tank-to-wheel)", "value": "2.787 kg CO2e per kg CNG"},
+    {"name": "Fleet on 31 Dec 2025", "value": "2,210 = 452 electric + 10 hydrogen + 1,748 CNG"},
+    {"name": "Reference day network (18 Nov 2026)", "value": "234 lines, 338,946 km"},
+    {"name": "Sum of line peak buses (30 Sep 2026)", "value": "1,998"},
+    {"name": "Lines under 300 km per bus", "value": "226 of 232"},
+    {"name": "Carabanchel managed / unmanaged need vs contracted", "value": "15.3 / 45.8 MW vs 17.3 MW"},
+    {"name": "S1 replacement pace", "value": "350 buses/year vs 76 historic"}
+  ],
+  "next": "Gate B: build the line model in NB1 (km and peak buses per line from the .zip supply file, bus size, duty-level range check, energy, strategy and CO2 avoided per line, fleet baseline and history).",
+  "brief_path": "pipeline/gates/GATE_A.md"
+}

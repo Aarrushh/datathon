@@ -1,0 +1,304 @@
+2.1
+CODICE 2.04
+CiP 1.11
+0000003221392
+2018-367551
+18/118/2
+2018-09-24+02:00
+08:59:16.642+02:00
+181182-Pliego.pdf
+false
+DOC20180921090203181182-Pliego.pdf
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=f4dba07d-bb1e-417b-a47b-529a6a34e21d
+UkywVSnTuGpFdUoKBg3oq+Ryxkw=
+181182-Pliego-tecnico.pdf
+false
+DOC20180921083524181182-Pliego-tecnico.pdf
+https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=a9e0bd85-62b4-4e38-87ba-ca8603b46ffc
+cVOYvMy6qh6UF7Z+Qn6fnMtX7gM=
+5
+109
+https://contrataciondelestado.es/wps/poc?uri=deeplink:perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+http://www.emtmadrid.es
+51011200144880
+A28046316
+Empresa Municipal de Transportes de Madrid, S.A.
+1
+Madrid
+28007
+Madrid
+ES300
+Cerro de la Plata, 4
+ES
+España
+Empresa Municipal de Transportes de Madrid, S.A.
++34 912093839
+contratacion@emtmadrid.es
+Director Gerente
+false
+false
+2500
+2
+5
+2014/25/EU
+false
+2014/25/EU
+•Autorización de la Dirección General de Política Energética y Minas del Ministerio de Economía para ejercer la actividad de comercialización de energía eléctrica.
+•Inscripción en la Sección 2ª del Registro Administrativo de Distribuidores, Comercializadores y Consumidores Cualificados del Ministerio de Economía.
+•Acreditación de estar inscrito en el registro de Comercializadores de la CNMC.
+OSR-COMPTASK
+Ver apartado G.1 del Anexo I del Pliego de Condiciones Generales
+ZZZ
+Ver apartado G.2 del Anexo I del Pliego de Condiciones Generales.
+1
+Declaración responsable de conformidad con lo dispuesto en el artículo 140 LCSP, cuyo modelo consiste en el documento europeo único de contratación (DEUC), aprobado a través del Reglamento (UE) nº 2016/7, de 5 de enero (https://ec.europa.eu/growth/tools-databases/espd ), que deberá estar firmada y con la correspondiente identificación.
+true
+No se permite la subcontratación
+Sobre Administrativo
+1
+Ver apartado F, G.1 y G.2 del Anexo I del Pliego de Condiciones Generales
+Sobre Criterios Juicio de Valor
+2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Apertura del sobre cuya cuantificación dependa de un juicio de valor
+Ver apartado G.3 del Anexo i del Pliego de Condiciones Generales
+Sobre Criterios Automáticos
+3
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Ver apartado G.4 del Anexo I del Pliego de Condiciones Generales
+171022
+OBJ
+Criterios valorables de forma automática
+1
+95
+false
+171021
+SUBJ
+Criterios cuya valoración depende de un juicio de valor
+5
+false
+Empresa Municipal de Transportes de Madrid, S.A. - www.emtmadrid.es (Perfil de Contratante > Licitación electrónica)
+1
+Madrid
+28007
+Cerro de la Plata, 4
+ES
+España
+Empresa Municipal de Transportes de Madrid, S.A. - www.emtmadrid.es (Perfil de Contratante > Licitación electrónica)
+1
+Madrid
+28007
+Cerro de la Plata, 4
+ES
+España
+www.emtmadrid.es (Perfil de Contratante > Licitación electrónica)
+1
+Madrid
+28007
+Cerro de la Plata, 4
+ES
+España
+3
+http://www.madrid.org/
+Tribunal Administrativo de Contratación Pública de la Comunidad de Madrid
+1
+Madrid
+28014
+Carrera San Jerónimo, 13, 3ª planta
+ES
+España
++34 915805222
++34 915805227
+es
+1
+1
+1
+2
+1
+true
+10
+2018-10-29+01:00
+14:00:00+01:00
+2018-10-29+01:00
+14:00:00+01:00
+2018-367501
+false
+2018-367501
+2018-09-20+02:00
+ENVIO_CN_DOUE
+2018/S 183-414854
+false
+2018-367501
+2018-09-22+02:00
+PUB_CN_DOUE
+http://simap.europa.eu/enotices/changeLanguage.do?language=es
+Detalle_Licitacion
+false
+Detalle_Licitacion
+LINK_EXP_PLACE
+https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qakzRAPzGVuXQV0WE7lYPw%3D%3D
+Apertura del sobre cuya cuantificación dependa de un juicio de valor
+2018-11-06+01:00
+12:00:00+01:00
+2
+Empresa Municipal de Transportes de Madrid, S.A. - secretaría General - Área de Contratación.
+1
+Madrid
+28007
+Cerro de la Plata 4
+ES
+España
+1
+No se exigen
+Suministro de energía eléctrica en alta y baja tensión a varios puntos de suministro de la Empresa Municipal de Transportes de Madrid, S.A.
+1
+2
+9937440.89
+2642608.61
+2183974.06
+09310000
+Ver Anexo X del Pliego de Condiciones Generales.
+Madrid
+ES300
+ES
+España
+12
+El contrato se podrá prorrogar previo acuerdo entre las partes, por períodos sucesivos de un año, hasta un máximo de tres años.
+1
+false
+1
+Tarifa 6.1A – EC Fuencarral
+1
+668402.05
+552398.39
+09310000
+Madrid
+ES300
+ES
+España
+2
+false
+2
+Tarifa 6.1A – EC Carabanchel
+1
+491424.64
+406136.07
+09310000
+Madrid
+ES300
+ES
+España
+3
+false
+3
+Tarifa 6.1A – EC Entrevías
+1
+479039.38
+395900.31
+09310000
+Madrid
+ES300
+ES
+España
+4
+false
+4
+Tarifa 6.1A – Base/Aparcamiento Recuerdo
+1
+114625.42
+94731.75
+09310000
+Madrid
+ES300
+ES
+España
+5
+false
+5
+Tarifa 6.1A – Aparcamiento Avda. de Portugal
+1
+43192.15
+35695.99
+09310000
+Madrid
+ES300
+ES
+España
+6
+false
+6
+Tarifa 3.1A
+1
+123179.04
+101800.86
+09310000
+Madrid
+ES300
+ES
+España
+7
+false
+7
+Tarifa 3.0A
+1
+513784.85
+424615.58
+09310000
+Madrid
+ES300
+ES
+España
+8
+false
+8
+Tarifa 2.1 Dh A
+1
+15625.24
+12913.42
+09310000
+Madrid
+ES300
+ES
+España
+9
+false
+9
+Tarifa 2.0 Dh A
+1
+79780.56
+65934.35
+09310000
+Madrid
+ES300
+ES
+España
+10
+false
+10
+Tarifa 2.0 A
+1
+113555.28
+93847.34
+09310000
+Madrid
+ES300
+ES
+España

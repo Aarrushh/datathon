@@ -1,0 +1,177 @@
+{{Ficha de transporte público/Bus|color_fondo=#000000|color_texto=#ffd511|imagen=|ciudad=[[Madrid]]|distritos=[[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Hortaleza]], [[San Blas-Canillejas]] y [[Barajas]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Estación de Avenida de América|Avenida de América]]|fin=[[Aeropuerto Madrid-Barajas|Aeropuerto]]|zonas_tarifarias={{ZtM|A}}|longitud=|paradas=9 (Ida)<br/>10 (Vuelta)|primera_expedición=00:15 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:10 (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)|última_expedición=05:30 (Ida) 05:25 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:50 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6532H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6532H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_532___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN32.kmz KMZ Rutas CRTM]|anterior=[[Línea N31 (EMT Madrid)]]|circula=Todos los días|estado=En servicio|inauguración=23 de febrero de 2026|depósitos=C.O. Sanchinarro|nº_autobuses=2 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>4 (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)}}La línea '''N32''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el intercambiador de [[Estación de Avenida de América|Avenida de América]] con el [[aeropuerto de Madrid-Barajas]]. Se trata de la versión [[Líneas nocturnas de la EMT Madrid|nocturna]] de la [[Línea 200 (EMT Madrid)|línea 200]].
+
+== Características ==
+Fue puesta en servicio la noche del 23 al 24 de febrero de 2026. Es una versión nocturna de la [[Línea 200 (EMT Madrid)|línea 200]] con el matiz de que también efectúa paradas en la [[Estación de Barajas|estación de metro de Barajas]] y la Avenida de Logroño, en el [[casco histórico de Barajas]]. La línea está pensada para los trabajadores nocturnos de las instalaciones en el aeropuerto, además de crear una nueva conexión entre el centro de la ciudad y el distrito de [[Barajas]].<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-pone-en-marcha-la-nueva-linea-buho-n32-entre-avenida-de-america-y-el-aeropuerto/|título=EMT Madrid pone en marcha la nueva línea ‘búho’ N32 entre avenida de América y el aeropuerto|fechaacceso=2026-02-23|sitioweb=Diario del Ayuntamiento de Madrid|idioma=es}}</ref> Hasta ese momento, el aeropuerto carecía de servicio nocturno más allá de la [[Línea N27 (EMT Madrid)|N27]], en la cual se debe abonar 5€ para abordar dicho autobús.
+
+El servicio se presta con autobuses [[Scania]] New City en su variante estándar, sin portamaletas al contrario del resto de líneas que circulan por el aeropuerto (exceptuando la [[Línea 101 (EMT Madrid)|101]]).
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, verano y Navidad)'''
+|- align="center"
+| colspan="12" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="6" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Avenida de América > Aeropuerto'''
+| colspan="6" style="background-color:#000000;color:#ffd511" |'''Aeropuerto > Avenida de América'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+| style="border-right: solid 4px  #ffd511" |'''05'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|- align="center" style="vertical-align:top"
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20<br>55
+| style="border-right: solid 4px  #ffd511" |30
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15<br>50
+|25
+|- align="center"
+| colspan="12" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="6" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Avenida de América > Aeropuerto'''
+| colspan="6" style="background-color:#000000;color:#ffd511" |'''Aeropuerto > Avenida de América'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+| style="border-right: solid 4px  #ffd511" |'''05'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|- align="center" style="vertical-align:top"
+|15<br>32<br>50
+|08<br>25<br>43
+|00<br>18<br>35<br>53
+|10<br>28<br>45
+|02<br>20<br>38<br>52
+| style="border-right: solid 4px  #ffd511" |12<br>30<br>50
+|10<br>28<br>45
+|02<br>20<br>38<br>55
+|12<br>30<br>48
+|05<br>22<br>40<br>58
+|15<br>32<br>50
+|10<br>30<br>50
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aeropuerto ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Aeropuerto'''
+! Código !! Denominación 
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+!Otros
+|-
+| {{Parada CRTM|5857}}|| [[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Francisco Silvela]]
+| [[Avenida de América (Madrid)|Avenida de América]] Nº12|| {{Línea/EMT Madrid N|N32}}||{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|1284}}|| [[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Arturo Soria]]
+| [[Autovía del Nordeste|A-2]] km. 5,4|| {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2">'''Sólo permite la subida de viajeros'''</ref>||
+|
+|-
+| {{Parada CRTM|5617}}|| [[Estación de Canillejas|Canillejas]]
+| Calle de Josefa Valcárcel Nº152|| {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|261}}<ref name="S2" />{{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2" />||{{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N5}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|3539}}|| [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T1]] - Salidas 
+| Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA N}} {{Línea/EMT Madrid N|N32}}||
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|4853}}|| [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T2]] - Salidas 
+| Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA N}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|824}}<ref name="D2">'''Sólo permite el descenso de viajeros'''</ref>||{{FFCC|MM 8|M}} <small>[[Estación de Aeropuerto T1-T2-T3|Aeropuerto T1-T2-T3]]</small>
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|1315}}|| Avenida de [[Logroño]] - Calle de [[Ariadna]]
+| Avenida de [[Logroño]] Nº96|| {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1321}}|| Avenida de [[Logroño]] - Calle de [[Algemesí]]
+| Avenida de [[Logroño]] Nº130|| {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|7333}}|| Avenida de [[Logroño]] - Plaza de Pajarones 
+| Avenida de [[Logroño]] Nº162|| {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|263}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid N|N204}}||{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|
+|-
+| {{Parada CRTM|3649}}|| Avenida de la [[Hispanidad]] - [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T4]]
+| Avenida de la [[Hispanidad]] Nº1|| {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||{{FFCC|MM 8|M}} {{FFCC|CM 1}} <small>[[Estación de Aeropuerto T4|Aeropuerto T4]]</small>
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|}
+=== Sentido Av. América ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Avenida de América'''
+! Código !! Denominación 
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+!Otros
+|-
+| {{Parada CRTM|3649}}|| Avenida de la [[Hispanidad]] - [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T4]]
+| Avenida de la [[Hispanidad]] Nº1|| {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||{{FFCC|MM 8|M}} {{FFCC|CM 1}} <small>[[Estación de Aeropuerto T4|Aeropuerto T4]]</small>
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|17306}}|| Avenida de [[Logroño]] - [[Estación de Barajas]]
+| Avenida de [[Logroño]] Nº365|| {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|263}}<ref name="D2" />||{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|
+|-
+| {{Parada CRTM|1322}}|| Avenida de [[Logroño]] - Calle de [[Algemesí]]
+| Avenida de [[Logroño]] Nº323|| {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|1316}}|| Avenida de [[Logroño]] - Calle de [[Ariadna]]
+| Avenida de [[Logroño]] Nº303|| {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid N|N204}}||
+|
+|-
+| {{Parada CRTM|4707}}|| [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T3]]
+| Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|3542}}|| [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T2]] - Llegadas 
+| Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA N}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|824}}||{{FFCC|MM 8|M}} <small>[[Estación de Aeropuerto T1-T2-T3|Aeropuerto T1-T2-T3]]</small>
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|5195}}|| [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T1]] - Llegadas 
+| Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||
+|[[Archivo:New-Madrid-MetroAeropuerto.svg|vínculo=Aeropuerto_Adolfo_Suárez_Madrid-Barajas|20x20px]]
+|-
+| {{Parada CRTM|1293}}|| [[Avenida de América (Madrid)|Avenida de América]] - [[Estación de Canillejas|Canillejas]]
+| Avenida de [[Logroño]] Nº4|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}}||{{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N5}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Línea N202]]
+|-
+| {{Parada CRTM|1285}}|| [[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Arturo Soria]]
+|[[Autovía del Nordeste|Avenida de América]] km. 6,4|| {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|261}}<ref name="D2" />{{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="D2" />||
+|
+|-
+|{{Parada CRTM|1280}}
+|[[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Francisco Silvela]]
+|[[Avenida de América (Madrid)|Avenida de América]] Nº9A
+|{{Línea/EMT Madrid|72}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|261}} {{Línea/Interurbanos Madrid N|282}} {{Línea/Interurbanos Madrid N|N202}}
+|{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|{{FFCC|Andando|20}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|}
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N32]]

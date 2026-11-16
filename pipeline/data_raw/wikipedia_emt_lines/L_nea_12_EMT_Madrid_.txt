@@ -1,0 +1,199 @@
+{{Ficha de transporte público/Bus
+|imagen =EMT Madrid 6694.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Chamartín]] y [[Salamanca (Madrid)|Salamanca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Cristo Rey
+|fin = Marqués de Zafra
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,6 km (Ida)<br/>5,8 km (Vuelta)
+|paradas = 23 (Ida)<br/>20 (Vuelta)
+|primera_expedición = 06:50 (Ida); 06:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:08 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6012H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6012H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__12___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L12.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=4 de junio de 1953
+|depósitos=C.O. Fuencarral}}
+La línea '''12''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la plaza de Cristo Rey con el paseo del Marqués de Zafra.
+
+== Historia ==
+La línea comenzó a funcionar el 4 de junio de 1953, uniendo inicialmente Isaac Peral con Diego de León. Durante las mañanas del periodo académico realizaba además una prolongación especial hasta la Ciudad Universitaria, donde situaba su cabecera en la Glorieta del Cardenal Cisneros, junto a la avenida Complutense.
+
+En 1958 se modificó el trazado por ambos extremos y la ruta pasó a llamarse ''Glorieta de María Cristina – Francisco Silvela''. Tres años más tarde, en 1961, volvió a ampliarse hasta llegar a la Plaza de Roma.
+
+La última gran extensión que dio pie a su configuración actual tuvo lugar el 24 de febrero de 1974, cuando la línea alcanzó el paseo del Marqués de Zafra y adoptó su denominación vigente: ''Plaza de Cristo Rey – Paseo del Marqués de Zafra''.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/11/06/la-linea-12-de-emt-entre-chamartin-y-la-zona-norte/|título=La línea 12 de EMT: entre Chamartín y la zona norte {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-11-25|apellido=EMTMadrid|fecha=2025-11-06|idioma=es}}</ref>
+
+Tras el cierre del centro de operaciones de La Elipa, el 7 de marzo de 2022 la línea fue reubicada y pasó a operar desde las cocheras de Fuencarral.
+
+== Características ==
+[[Archivo:12 en el terminal de Plaza Cristo Rey (Madrid), agosto 2021.jpg|alt=12 en el terminal de Plaza Cristo Rey (Madrid), agosto 2021|miniaturadeimagen|279x279px|12 en su cabecera de la Plaza de Cristo Rey (Madrid), agosto de 2021.]]
+Esta línea de tipo periférico comunica entre grandes ejes dentro de los distritos que atraviesa, como Cea Bermúdez-José Abascal-María de Molina o parte de la [[Calle de Francisco Silvela|calle Francisco Silvela]].
+
+Realiza un circuito neutralizado por el barrio de Fuente del Berro (Plaza Manuel Becerra > Alcalá > Plaza América Española > Sancho Dávila > Marqués de Zafra)
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 11-15 minutos
+|-
+| De 08:00 a 20:00 || cada 11-13 minutos
+|-
+|De 20:00 a 22:00
+|cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 22-28 minutos
+|-
+| De 09:00 a 20:00 || cada 21-22 minutos
+|-
+|De 20:00 a 22:00
+|cada 22-33 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 22-28 minutos
+|-
+| De 09:00 a 21:00 || cada 21-22 minutos
+|-
+|De 21:00 a 23:00
+|cada 22-33 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Paseo del Marqués de Zafra ===
+La línea inicia su recorrido en la calle Cea Bermúdez, junto a la Plaza de Cristo Rey. Desde ahí baja hasta la plaza y gira a la derecha por el Paseo de San Francisco de Sales. Sube por este paseo hasta girar por la calle Guzmán el Bueno, bajando por la misma hasta la intersección con Cea Bermúdez, girando a la izquierda por esta calle.
+
+Una vez en Cea Bermúdez, circula hasta el final de esta calle, continuando por José Abascal tras la intersección con la [[calle de Bravo Murillo]] y tras pasar la Plaza Gregorio Marañón sube por la calle María de Molina hasta el final.
+
+Al final de la calle María de Molina gira a la derecha por la calle Francisco Silvela, que recorre hasta la Plaza de Manuel Becerra, donde gira a la izquierda bajando por la [[calle de Alcalá]].
+
+Desde la [[calle de Alcalá]], la línea gira a la derecha poco antes de llegar a la Plaza de Toros de las Ventas, incorporándose a la calle Alejandro González, que recorre entera hasta llegar a la Plaza de la América Española, donde sale por la calle Sancho Dávila, al final de la cual, en la esquina con el Paseo Marqués de Zafra, tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Marqués de Zafra'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4541}} || CRISTO REY (C/ Cea Bermúdez, 68) || || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small>||
+|-
+| {{Parada CRTM|803}} || Cristo Rey-San Francisco de Sales || {{Línea/EMT Madrid|44}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2390}} || San Francisco de Sales || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|188}} || Melquíades Álvarez || {{Línea/EMT Madrid|2}} || ||
+|-
+| {{Parada CRTM|805}} || Metro Islas Filipinas || || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small>||
+|-
+| {{Parada CRTM|806}} || Cea Bermúdez || || ||
+|-
+| {{Parada CRTM|807}} || Canal || {{Línea/EMT Madrid|3}} || {{FFCC|MM 2|M}} {{FFCC|MM 7|M}} <small>[[Estación de Canal|Canal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|808}} || José Abascal-Santa Engracia || || || 
+|-
+| {{Parada CRTM|4642}} || Alonso Cano || || {{FFCC|MM 7|M}} <small>[[Estación de Alonso Cano|Alonso Cano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|809}} || José Abascal-Modesto Lafuente || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|810}} || Gregorio Marañón || ||  {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51242}}|| María de Molina-Serrano || {{Línea/EMT Madrid|16}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|793}} || Velázquez-María de Molina || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|791}} || María de Molina || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|789}} || Intercambiador de Avenida de América || {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|786}} || Diego de León || {{Línea/EMT Madrid|C1}} || rowspan=2 | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|811}} || Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|210}}||
+|-
+| {{Parada CRTM|3829}} || Manuel Becerra || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|210}}||{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> ||
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|686}} || Alcalá-Bocángel || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51203}}|| América Española || || ||
+|-
+| {{Parada CRTM|813}} || Sancho Dávila || || ||
+|-
+| {{Parada CRTM|779}} || MARQUÉS DE ZAFRA (C/ Sancho Dávila, 38) || || ||
+|}
+
+=== Sentido Plaza de Cristo Rey ===
+La línea inicia su recorrido subiendo por el Paseo del Marqués de Zafra, hasta que al final del mismo gira a la derecha por la [[calle del Doctor Esquerdo]] poco antes de entrar en la Plaza de Manuel Becerra.
+
+A partir de la plaza, su recorrido es igual a la ida pero en sentido contrario hasta la Plaza de Gregorio Marañón.
+
+En dicha plaza, gira a la derecha por el [[Paseo de la Castellana]] hasta la Plaza de San Juan de la Cruz, donde se incorpora a la calle Ríos Rosas, que recorre en su totalidad hasta la Plaza de Juan Zorrilla, bajando después por la avenida de Filipinas.
+
+Al final de la avenida de Filipinas se incorpora a la calle Cea Bermúdez, donde tiene su cabecera cerca de la Plaza de Cristo Rey.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cristo Rey'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|779}} || MARQUÉS DE ZAFRA (C/ Sancho Dávila, 38) || || ||
+|-
+| {{Parada CRTM|780}} || Rufino Blanco || || ||
+|-
+| {{Parada CRTM|781}} || Marqués de Mondejar || || ||
+|-
+| {{Parada CRTM|1428}} || Manuel Becerra || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|782}} || Parque Eva Duarte || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|210}}|| 
+|-
+| {{Parada CRTM|784}} || Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|210}}|| rowspan="2" |{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5296}} || Diego de León|| {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|788}} || Intercambiador de Avenida de América || {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|C2}}|| {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|790}} || María de Molina || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|792}} || Velázquez-María de Molina || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|533}} || Serrano-María de Molina || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|794}} || Gregorio Marañón|| {{Línea/EMT Madrid|45}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|795}} || Museo Ciencias Naturales || {{Línea/EMT Madrid|45}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|796}} || San Juan de la Cruz|| {{Línea/EMT Madrid|45}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|797}} || Ríos Rosas-Alonso Cano|| {{Línea/EMT Madrid|45}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|798}} || Metro Ríos Rosas || {{Línea/EMT Madrid|45}} || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|799}} || Juan Zorrilla || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|800}} || Estadio Vallehermoso || || ||
+|-
+| {{Parada CRTM|801}} || Metro Islas Filipinas || || rowspan=2 | {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small>||
+|-
+| {{Parada CRTM|4541}} || CRISTO REY (C/ Cea Bermúdez, 68) || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ríos Rosas Autobuses.svg|Mapa de la zona de [[Estación de Ríos Rosas|Ríos Rosas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+Archivo:Alonso Cano Autobuses.svg|Mapa de la zona de [[Estación de Alonso Cano|Alonso Cano]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+Archivo:Diego de León Autobuses.svg|Mapa de la zona de [[Estación de Diego de León|Diego de León]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+Archivo:Ventas Autobuses.svg|Mapa de la zona de [[Estación de Ventas|Ventas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|12]]

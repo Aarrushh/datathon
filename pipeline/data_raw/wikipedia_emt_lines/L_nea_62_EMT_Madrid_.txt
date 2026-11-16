@@ -1,0 +1,265 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 62 (EMT Madrid) - 8420.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Chamberí]], [[Centro (Madrid)|Centro]] y [[Arganzuela]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Cristo Rey
+|fin = Los Puertos
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,4 km (Ida)<br/>10,5 km (Vuelta)
+|paradas = 38
+|primera_expedición = 05:50 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6062H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6062H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__62___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L62.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días|depósitos=C.O. Entrevías|inauguración=1997}}
+La línea '''62''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la plaza de Cristo Rey con el barrio de Los Puertos ([[Arganzuela]]).
+
+== Características ==
+[[File:EMT amplía el recorrido de las líneas 62, 73 y 161 01.jpg|thumb|Autobús Scania N270UB Castrosua Versus de la línea 62, mostrando la antigua cabecera de Príncipe Pío]]
+La primera línea 62 que existió en la red de la EMT, fue creada el 20 de agosto de 1967 y sustituía a una línea tranviaria (llamada 2)<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> que unía Moncloa con el Paraninfo de la [[Universidad Complutense de Madrid]]. Esta línea circuló hasta el 19 de diciembre de 1995, momento en que fue sustituida por la [[Línea U (EMT Madrid)|línea U]].
+
+En 1997, se resucitó la línea 62 esta vez entre el Barrio de los Puertos y la Plaza de la Beata María Ana de Jesús, siendo una línea de barrio, con pocas paradas, y que requería combinar con metro u otros autobuses para ir a lugares del distrito de [[Arganzuela]] distintos de su cabecera, la Plaza de Legazpi o parte de la calle Embajadores desde el barrio citado.
+
+A partir de febrero de 2009, la línea amplía su recorrido atravesando los barrios de Chopera, Acacias e Imperial del distrito de [[Arganzuela]], vertebrando el distrito y uniéndolo, en último término, con el intercambiador de [[Estación de Príncipe Pío|Príncipe Pío]].
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Puerto Serrano por ''Los Puertos''.<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 25 de febrero de 2019, se pone en marcha la prolongación de la línea hasta Cristo Rey desde Príncipe Pío, dejando de tener su cabecera en el interior del citado intercambiador. Su nueva cabecera se sitúa cerca del [[Hospital Clínico San Carlos]] y la [[Hospital Universitario Fundación Jiménez Díaz|Fundación Jiménez Díaz]], hospital de referencia del distrito de Arganzuela.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-19 minutos
+|-
+| De 08:00 a 20:00 || cada 10-12 minutos
+|-
+| De 20:00 a 23:00 || cada 11-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-36 minutos
+|-
+|De 09:00 a 21:00
+|cada 16-19 minutos
+|-
+| De 21:00 a 23:00 
+| cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 18-30 minutos
+|-
+|De 10:00 a 23:00
+|cada 17-21 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Los Puertos ===
+[[Archivo:62 en Principe Pio.2jpg.webp|miniaturadeimagen|Mercedes-Benz Citaro C2 en Príncipe Pío.]]
+Partiendo de la calle Isaac Peral junto a Plaza Cristo Rey, la línea continua por Arcipreste de Hita, calle Romero Robledo, Pintor Rosales a calle Ferraz, calle Bailen para girar a Cuesta de San Vicente para llegar a Glorieta de San Vicente, donde toma el [[Paseo de la Virgen del Puerto]] hasta llegar a las inmediaciones del [[Parque de Atenas]], donde gira a la izquierda para tomar el Paseo de la Ciudad de Plasencia, que recorre entero rodeando dicho parque. Al final del mismo, cruza la [[Calle de Segovia (Madrid)|calle Segovia]] y se incorpora a la Ronda de Segovia, por la que circula brevemente hasta tomar el [[paseo de los Melancólicos]], que recorre hasta la intersección con el Paseo de los Pontones.
+
+En dicha intersección, gira a la izquierda y sube por este paseo hasta la intersección con el Paseo Imperial, circulando entonces por él tras girar a la derecha. Llega por este paseo hasta la [[Glorieta de las Pirámides]]. En esta glorieta sale por el paseo de las Acacias, por el que sube hasta la intersección con el Paseo de la Esperanza, donde gira a la derecha para incorporarse al mismo.
+
+Bajando por el Paseo de la Esperanza, la línea llega a la intersección con la calle Gargantilla, por la cual se desvía girando a la derecha, y circula hasta la siguiente intersección, donde gira a la izquierda para tomar la calle Arganda, por la cual desemboca en el [[Paseo de Yeserías]], donde gira a la izquierda para tomar éste en dirección a la Plaza de Legazpi. Circula por el Paseo de Yeserías y al finalizar por el Paseo de la Chopera hasta llegar a la Plaza del General Maroto. En esta plaza gira para salir por la calle Guillermo de Osma, que desemboca en la Plaza de la Beata María Ana de Jesús.
+
+En la Plaza de la Beata María Ana de Jesús, toma el [[Paseo de las Delicias (Madrid)|paseo de las Delicias]] en dirección a la [[plaza de Legazpi]], y en esta última sale por el paseo del Molino, que recorre entero hasta desembocar en la calle Embajadores.
+
+La línea circula por la calle Embajadores hasta pasar la intersección con la [[avenida del Planetario]], girando a la izquierda para entrar en el Barrio de los Puertos por la calle Puerto Serrano. Dentro de este barrio circula por esta calle y las calles Puerto de Miravete y Puerto de la Cruz Verde, teniendo su cabecera en esta última (haciendo esquina con la calle Puerto Serrano).
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Los Puertos'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|4608}} || CRISTO REY (C/ Isaac Peral frente C/ Joaquín María López) ||{{Línea/EMT Madrid|138}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_12">El acceso se encuentra a unos 200-300 m de la parada en la calle Cea Bermúdez</ref>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4022}} || Junta Municipal Moncloa ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+|{{Parada CRTM|3687}} || Moncloa ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4026}} || Romero Robledo ||{{Línea/EMT Madrid|21}} || ||
+|-
+|{{Parada CRTM|4232}}|| Pintor Rosales ||{{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|74}} || ||
+|-
+|{{Parada CRTM|596}} || Templo de Debod ||{{Línea/EMT Madrid|74}} || ||
+|-
+|{{Parada CRTM|599}}|| Jardines de Sabatini || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+|{{Parada CRTM|601}}|| Cuesta de San Vicente || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+|{{Parada CRTM|603}}|| Príncipe Pío || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4070}}|| Glorieta de San Vicente || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|606}}|| Ermita Virgen del Puerto || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|2367}}|| Parque de Atenas ||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|2366}}|| Cuesta de la Vega ||{{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|C2}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4115}}|| Melancólicos-Imperial ||  ||  || 
+|-
+| {{Parada CRTM|2322}}|| Melancólicos ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|50}}||  || 
+|-
+|{{Parada CRTM|2323}}
+|Puente de San Isidro-Melancólicos
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|50}}
+|
+|
+|-
+| {{Parada CRTM|553}}|| Puente de San Isidro-Pontones ||{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|36}}||  || 
+|-
+| {{Parada CRTM|2313}}|| Imperial-Pontones ||{{Línea/EMT Madrid|36}}||  || 
+|-
+| {{Parada CRTM|2311}}|| Imperial-Pirámides ||{{Línea/EMT Madrid|36}}||  || 
+|-
+| {{Parada CRTM|328}}|| Pirámides ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}}||  {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|380}}|| Pirámides Cercanías ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}}|| ||
+|-
+| {{Parada CRTM|381}}|| Olmos ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}}||  || 
+|-
+| {{Parada CRTM|325}}|| Acacias ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}}||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|4118}}|| Paseo de la Esperanza-Vallejo Nájera ||  ||  || 
+|-
+| {{Parada CRTM|4120}}|| Paseo de la Esperanza-Gargantilla ||  ||  || 
+|-
+| {{Parada CRTM|4121}}|| Arganda-Puente Praga || ||  || 
+|-
+| {{Parada CRTM|1120}}|| La Chopera-Puente Praga ||{{Línea/EMT Madrid|18}}||  || 
+|-
+| {{Parada CRTM|4150}}|| Casa del Reloj ||  ||  || 
+|-
+| {{Parada CRTM|4152}}|| Guillermo de Osma ||  ||  || 
+|-
+| {{Parada CRTM|4154}}|| Beata || || || 
+|-
+| {{Parada CRTM|1170}}|| Legazpi ||{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}||{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3201}}|| Legazpi-Paseo del Molino ||{{Línea/EMT Madrid|148}} {{Línea/Interurbanos Madrid|423}}||  ||
+|-
+| {{Parada CRTM|5054}}|| Plaza de Italia ||{{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}}||  || 
+|-
+| {{Parada CRTM|2905}}|| Bronce ||{{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}}|| || 
+|-
+|{{Parada CRTM|2907}}|| Nudo Sur ||{{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}}|| || 
+|-
+|{{Parada CRTM|3204}}|| Puerto Serrano ||  ||  || 
+|-
+|{{Parada CRTM|3207}}|| Puerto de la Cruz Verde ||  ||  || 
+|-
+|{{Parada CRTM|3206}}|| LOS PUERTOS (C/ Puerto de la Cruz Verde, 19) || ||  || 
+|}
+
+=== Sentido Cristo Rey ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* Sale del Barrio de los Puertos por la calle Puerto de Béjar en lugar de Puerto Serrano.
+* Dentro del barrio de Imperial, en lugar de circular por el paseo de los Melancólicos, la Ronda de Segovia y el Paseo de la Ciudad de Plasencia, circula por la calle Cobos de Segovia y el Paseo de la Virgen del Puerto en el tramo de sentido único (antes del cruce con la [[Calle de Segovia (Madrid)|calle Segovia]]).
+*Sube por Cuesta de San Vicente para girar a la calle Bailén donde enlaza con calle Ferraz, Paseo de Moret pasando por el Intercambiador de Moncloa, Plaza de Moncloa y finalizando su recorrido en Isaac Peral junto a la Plaza Cristo Rey.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cristo Rey'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3206}} || LOS PUERTOS (C/ Puerto de la Cruz Verde, 19) || || || 
+|-
+| {{Parada CRTM|4673}} || Puerto de Béjar ||  || || 
+|-
+| {{Parada CRTM|2908}} || Nudo Sur ||{{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|2906}} || Bronce ||{{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|5512}} || Plaza de Italia ||{{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} || || 
+|-
+| {{Parada CRTM|2916}} || Legazpi (Pº Molino, 1) ||{{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} {{Línea/Interurbanos Madrid|423}} || rowspan="2" |{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]] || rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3858}} || Legazpi ||{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}}
+|-
+| {{Parada CRTM|5741}} || Beata ||  || || 
+|-
+| {{Parada CRTM|5776}} || Guillermo de Osma ||  || || 
+|-
+| {{Parada CRTM|4151}} || Casa del Reloj ||  || || 
+|-
+| {{Parada CRTM|1121}} || La Chopera-Puente Praga ||{{Línea/EMT Madrid|18}} || || 
+|-
+| {{Parada CRTM|4122}} || Arganda-Puente Praga || || || 
+|-
+| {{Parada CRTM|4119}} || Paseo de la Esperanza-Gargantilla || || || 
+|-
+| {{Parada CRTM|5820}} || Paseo de la Esperanza-Vallejo Nájera ||  || || 
+|-
+| {{Parada CRTM|324}} || Acacias ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}}  ||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|326}} || Olmos ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4669}} || Pirámides Cercanías ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || ||
+|-
+| {{Parada CRTM|327}} || Pirámides ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} ||  {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2310}} || Imperial-Pirámides ||{{Línea/EMT Madrid|36}} || || 
+|-
+| {{Parada CRTM|2312}} || Imperial-Pontones ||{{Línea/EMT Madrid|36}} || || 
+|-
+| {{Parada CRTM|4123}} || Cobos de Segovia ||  || || 
+|-
+| {{Parada CRTM|4124}} || Melancólicos ||  || || 
+|-
+| {{Parada CRTM|2316}} || Virgen del Puerto-Ruy González ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|50}} || || 
+|-
+| {{Parada CRTM|2317}} || Virgen del Puerto-Fósforo ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|50}} || || 
+|-
+| {{Parada CRTM|2318}} || Virgen del Puerto-Segovia ||{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|50}} || || 
+|-
+| {{Parada CRTM|609}} || Puente de Segovia ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1562}}|| Príncipe Pío-Campo de Moro ||{{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|138}}||{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|5246}}|| Cuesta de San Vicente ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|742}}|| Jardines de Sabatini ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|5522}}
+|Templo de Debod
+|{{Línea/EMT Madrid|74}}
+|
+|
+|-
+|{{Parada CRTM|2753}}|| Ferraz-Quintana ||{{Línea/EMT Madrid|74}}|| ||
+|-
+|{{Parada CRTM|2785}}|| Marqués de Urquijo-Teleférico ||{{Línea/EMT Madrid|74}}|| ||
+|-
+|{{Parada CRTM|2786}}|| Ferraz-Romero Robledo ||{{Línea/EMT Madrid|74}}||  ||
+|-
+|{{Parada CRTM|2746}}
+|Ferraz-Paseo de Moret
+|
+|
+|
+|-
+|{{Parada CRTM|15525}}|| Moncloa || {{Línea/EMT Madrid|164}}||{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4021}}|| Junta Municipal Moncloa ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}||  ||
+|-
+|{{Parada CRTM|743}}|| Cristo Rey (C/ Isaac Peral, 42) ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}||{{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_12" />||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Acacias Autobuses.svg|Mapa zonal de la [[estación de Acacias]] con los accesos y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la '''línea 62'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|62]]

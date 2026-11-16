@@ -1,0 +1,280 @@
+{{Ficha de transporte público/Bus|imagen=Línea BR1 (EMT Madrid) - 57.jpg|ciudad=[[Madrid]]|distritos=[[Barajas]], [[Hortaleza]] y [[Fuencarral-El Pardo]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Valdebebas]]|fin=[[Hospital Universitario Ramón y Cajal|Ramón y Cajal]]|zonas_tarifarias={{ZtM|A}}|longitud=31 km (Total)|paradas=22 (Ida)<br>21 (Vuelta)|primera_expedición=06:25 (<abbr title="de lunes a sábados">L-S</abbr>) 07:00 (<abbr title="domingos y festivos">DF</abbr>) (Ida)<br/>07:00 (<abbr title="de lunes a sábados">L-S</abbr>) 07:30 (<abbr title="domingos y festivos">DF</abbr>) (Vuelta)|última_expedición=22ː55 (Ida)<br/>23:30 (Vuelta)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6831H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6831H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__831___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LBR1.kmz KMZ Rutas CRTM]|circula=Todos los días|estado=En servicio|inauguración=30 de mayo de 2023|depósitos=C.O. Fuencarral|flota=Irizar IE tram}}
+La línea '''BR1''' (a efectos de numeración interna, ''831'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Valdebebas]] con el [[Hospital Universitario Ramón y Cajal|Hospital Ramón y Cajal]].
+
+== Características ==
+La línea BR1 es la primera línea de [[autobús de tránsito rápido]] (BusRapid) puesta en servicio por la [[Empresa Municipal de Transportes de Madrid|EMT]]. Se diferencia de otras líneas al circular por carriles reservados y tener prioridad en los semáforos de todas las intersecciones, además de estar dotada con autobuses eléctricos.<ref>{{Cita web|url=https://diario.madrid.es/blog/2023/03/01/el-primer-bus-rapido-cero-emisiones-llega-a-madrid-a-partir-de-mayo/|título=El primer bus rápido cero emisiones llega a Madrid a partir de mayo|fechaacceso=2023-05-22|sitioweb=Diario de Madrid|idioma=es}}</ref>
+
+Esta línea une los nuevos desarrollos de [[Valdebebas]] y [[Sanchinarro]] con su centro sanitario de referencia, el [[Hospital Universitario Ramón y Cajal|Hospital Ramón y Cajal]].
+
+Fue puesta en servicio el 30 de mayo de 2023,<ref>{{Cita web|url=https://www.telemadrid.es/programas/telenoticias-1/Ultimas-pruebas-del-bus-rapid-que-conectara-el-Ramon-y-Cajal-2-2562963707--20230524030633.html|título=Últimas pruebas del 'bus rapid' que conectará el Ramón y Cajal|fechaacceso=2023-05-24|apellido=Telemadrid|fecha=2023-05-24|sitioweb=Telemadrid|idioma=es}}</ref> limitando provisionalmente su recorrido en [[Valdebebas]] hasta el [[Hospital Enfermera Isabel Zendal|Hospital Isabel Zendal]], hasta la finalización de las obras de los nuevos carriles reservados.<ref>{{Cita web|url=https://twitter.com/ValdebebasXXL/status/1660705820244336641|título=https://twitter.com/ValdebebasXXL/status/1660705820244336641|fechaacceso=2023-05-22|sitioweb=Twitter|idioma=es}}</ref>
+
+El 7 de noviembre de 2023 fue ampliado por el interior de Valdebebas, como estaba planeado desde un inicio.<ref>{{Cita web|url=https://madridmobilite.com/2023/11/07/el-bus-rapid-transit-brt-de-madrid-se-prolonga-por-valdebebas/|título=El Bus Rapid Transit (BRT) de Madrid se prolonga por Valdebebas.|fechaacceso=2023-11-07|fecha=2023-11-07|sitioweb=madridmobilite|idioma=es}}</ref> 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 19:00
+|cada 9-14 minutos
+|-
+|De 19:00 a 23:00
+|cada 11-20 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 06:00 a 11:00
+|cada 19-25 minutos
+|-
+|De 11:00 a 21:00
+|cada 19-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-25 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 11:00
+|cada 19-33 minutos
+|-
+|De 11:00 a 14:00
+|cada 19 minutos
+|-
+|De 14:00 a 23:00
+|cada 19-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Ramón y Cajal ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital Ramón y Cajal'''
+! Código !! Parada !! Común con !! Conexión con Cercanías !! Otros
+|-
+|{{Parada CRTM|5975}}
+|María Mercedes de Borbón-Félix Candela
+|
+|
+|
+|-
+|{{Parada CRTM|5434}}
+|Secundino Zuazo-Fina de Calderón
+|
+|
+|
+|-
+|{{Parada CRTM|5438}}
+|Secundino Zuazo-Josefina Aldecoa
+|
+|
+|
+|-
+|{{Parada CRTM|5440}}
+|Manuel Fraga Iribarne-Jordi Solé Tura
+|{{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+|{{Parada CRTM|5494}}
+|Manuel Fraga Iribarne-Estanislao Pérez
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|5496}}
+|Manuel Fraga Iribarne-Fernando Higueras
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|5973}}
+|Glorieta de Antoñete
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|2912}}
+|Valdebebas Cercanías
+|
+|{{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]] </small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5916}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5918}}
+|Fuerzas Armadas-Maestra Dolores Marco
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5920}}
+|Fuerzas Armadas-Maragatería
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5922}}
+|Fuerzas Armadas-Parque Valdebebas
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+| {{Parada CRTM|3894}} || Fuerzas Armadas-Pi y Margall || |{{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|5400}} || Pi y Margall-Alcalá Zamora || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|5255}} || Pi y Margall-Príncipe Carlos || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5402}} || Alcalde Moreno Torres || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|5924}} || Francisco Pi y Margall-Vicente Blasco Ibáñez ||
+| || 
+|-
+| {{Parada CRTM|5926}}|| Ana de Austria-Princesa de Éboli || {{Línea/EMT Madrid|173}}|| ||
+|-
+| {{Parada CRTM|5927}}|| Niceto Alcalá Zamora-Ana de Austria || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|173}}|| || 
+|-
+| {{Parada CRTM|5928}}|| Niceto Alcalá Zamora-María Tudor || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4932}}|| Hospital Ramón y Cajal-Consultas || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}}|| || 
+|-
+| {{Parada CRTM|5929}}|| HOSPITAL RAMÓN Y CAJAL || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Valdebebas ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valdebebas'''
+! Código !! Parada !! Común con !! Conexión con Cercanías !! Otros
+|-
+| {{Parada CRTM|5929}} || HOSPITAL RAMÓN Y CAJAL || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5850}}
+|Alcalá Zamora-María Tudor
+|{{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}}
+|
+|
+|-
+|{{Parada CRTM|5426}}
+|Ana de Austria-Alcalá Zamora
+|{{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|173}}
+|
+|
+|-
+|{{Parada CRTM|5925}}
+|Ana de Austria-Príncipe Carlos
+|{{Línea/EMT Madrid|173}}
+|
+|
+|-
+|{{Parada CRTM|5923}}
+|Francisco Pi y Margall-Vicente Blasco Ibáñez
+|
+|
+|
+|-
+|{{Parada CRTM|5921}}
+|Francisco Pi y Margall-Alcalde Moreno Torres|| {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} 
+|
+|
+|-
+|{{Parada CRTM|5397}}
+|Pi y Margall-Príncipe Carlos|| {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} 
+|
+|
+|-
+|{{Parada CRTM|5399}}
+|Pi y Margall-Alcalá Zamora|| {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|174}} 
+|
+|
+|-
+|{{Parada CRTM|4366}}
+|Fuerzas Armadas-Pi y Margall
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5919}}
+|Fuerzas Armadas-Parque Valdebebas
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5917}}
+|Fuerzas Armadas-Maragatería
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5915}}
+|Fuerzas Armadas-Maestra Dolores Marco
+|{{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|5899}}
+|Fuerzas Armadas-Francisco Umbral
+|{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid|174}}
+|
+|
+|-
+|{{Parada CRTM|2911}}
+|Valdebebas Cercanías
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|{{FFCC|CM 1}} <small>[[Estación de Valdebebas|Valdebebas]] </small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4888}}
+|Hospital Isabel Zendal
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|5493}}
+|Manuel Fraga Iribarne-Fernando Higueras
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|5441}}
+|Manuel Fraga Iribarne-Estanislao Pérez
+|{{Línea/EMT Madrid|SE709}} {{Línea/Interurbanos Madrid|828}}
+|
+|
+|-
+|{{Parada CRTM|5439}}
+|Manuel Fraga Iribarne-Jordi Solé Tura
+|{{Línea/EMT Madrid|SE709}}
+|
+|
+|-
+|{{Parada CRTM|5435}}
+|Secundino Zuazo-Josefina Aldecoa
+|
+|
+|
+|-
+|{{Parada CRTM|5433}}
+|Secundino Zuazo-Fina de Calderón
+|
+|
+|
+|-
+|{{Parada CRTM|5974}}
+|Glorieta de Antonio Bonet
+|
+|
+|
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|BR1]]

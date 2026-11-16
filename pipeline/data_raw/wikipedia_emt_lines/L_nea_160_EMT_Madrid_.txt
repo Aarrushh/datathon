@@ -1,0 +1,197 @@
+{{Ficha de transporte público/Bus
+|imagen =Bus línea 160 EMT Madrid.jpg
+|mapa = Mapa línea 160 EMT Madrid.png
+|mapa2= Mapa línea 160 EMT Madrid (zoom Aravaca).png
+|pie_mapa = Recorrido entero hasta diciembre de 2022
+|pie_mapa2= Recorrido en Aravaca
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Aravaca]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,8 km (Ida)<br/>9,6 km (Vuelta)
+|paradas = 32 (Ida)<br/>23 (Vuelta)
+|primera_expedición = 05:45 (Ida); 06:15 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6160H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6160H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__160___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L160.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''160''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Moncloa|Moncloa]] con [[Aravaca]].
+
+== Características ==
+Los orígenes de esta línea tiene que ver con la línea 84 de la EMT que se creó el 1 de enero de 1975 entre Moncloa y Aravaca. A su vez, esta línea 84 provenía de la municipalización de la línea periférica ''P-22 Argüelles - El Plantío'' con un ramal ''Argüelles - Casaquemada''.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref>
+
+Esta línea comunica Aravaca con el Intercambiador de Moncloa y con la [[Ciudad Universitaria (Madrid)|Ciudad Universitaria]]. En un principio, esta línea, junto con las líneas [[Línea 161 (EMT Madrid)|161]] y [[Línea 162 (EMT Madrid)|162]] efectuaban su salida desde el exterior de Moncloa. Entre el 8 de febrero de 2010 y el 18 de septiembre de 2022, los autobuses de esta línea establecieron su cabecera dentro del Intercambiador de Moncloa.<ref>{{Cita web|url=http://www.emtmadrid.es/Home/Informacion/Cambios-en-el-Servicio/Cambio-Cabecera-Lineas-160,-161-y-162-(08-02-2010).aspx|título=EMT Madrid|fechaacceso=6 de agosto de 2020|fecha=7 de marzo de 2010|sitioweb=web.archive.org|fechaarchivo=7 de marzo de 2010|urlarchivo=https://web.archive.org/web/20100307173718/http://www.emtmadrid.es/Home/Informacion/Cambios-en-el-Servicio/Cambio-Cabecera-Lineas-160,-161-y-162-(08-02-2010).aspx|deadurl=}}</ref>
+
+Tras las protestas generadas por situar su cabecera en la calle Ferraz<ref>{{Cita web|url=https://www.telemadrid.es/programas/telenoticias-fin-de-semana/Enfrentamiento-entre-conductores-de-la-EMT-y-vecinos-de-la-calle-Ferraz-por-la-acumulacion-de-autobuses-2-2494870494--20221009030655.html|título=Enfrentamiento entre conductores de la EMT y vecinos de la calle Ferraz por la acumulación de autobuses|autor=Telemadrid|fecha=9 de octubre de 2022}}</ref> primero se trasladó su cabecera al Paseo Moret el 2 de noviembre, y desde el 19 de diciembre de 2022, cambia su cabecera de nuevo a la [[Plaza de la Moncloa]], junto a las líneas [[Línea 161 (EMT Madrid)|161]] y [[Línea 162 (EMT Madrid)|162]]. Esto se debe a que los autobuses utilizados en las líneas con destino Aravaca no están admitidos en el intercambiador subterráneo. Las líneas que originalmente ocupaban esas paradas ([[Línea G (EMT Madrid)|G]] y [[Línea 46 (EMT Madrid)|46]]) fueron trasladadas al intercambiador.<ref>{{Cita web|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2022/12-Diciembre/Intercambiador-Moncloa,-6-lineas-modifican-sus-iti.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - Intercambiador Moncloa, 6 líneas modifican sus itinerarios y paradas 19-12-2022|fechaacceso=2022-12-16|sitioweb=www.emtmadrid.es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 10:00 || cada 11-20 minutos
+|-
+| De 10:00 a 21:00 || cada 14-18 minutos
+|-
+| De 21:00 a 23:00 || cada 17-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 25-33 minutos
+|-
+| De 08:00 a 23:00 || cada 21-25 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 23-34 minutos
+|-
+| De 10:00 a 23:00 || cada 22-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aravaca ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Aravaca'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|11980}}
+|MONCLOA-MINISTERIO DEL AIRE
+|
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1330}} || Cardenal Cisneros || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}|| || 
+|-
+| {{Parada CRTM|2418}} || Cardenal Cisneros (Av. Juan de Herrera) || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|2416}} || Juan Herrera || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|161}} || ||
+|-
+| {{Parada CRTM|2414}} || Consejo Superior de Deportes || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|3424}} || Puente de los Franceses || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|A}} || || 
+|-
+| {{Parada CRTM|3425}} || Club de Campo || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|A}} || || 
+|-
+| {{Parada CRTM|3427}} || Vía de las Dos Castillas || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|3668}} || Carretera de Castilla-IESE || || || 
+|-
+| {{Parada CRTM|3429}} || Arroyo Pozuelo-Alcornoque || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3431}} || Arroyo Pozuelo-Anís || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3433}} || Arroyo Pozuelo-Hinojo || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3600}} || Arroyo Pozuelo-Carretera de Húmera || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|5599}} || Arroyo Pozuelo-Húmera || || || 
+|-
+| {{Parada CRTM|3435}} || Húmera-Vía Láctea|| || || 
+|-
+| {{Parada CRTM|4577}} || Rosas de Aravaca-Estación || || rowspan="2" | <small>{{FFCC|MLM 2|M}}</small> <small>[[Estación de Aravaca]]</small> <small>{{FFCC|CM 7}}</small> <small>{{FFCC|CM 10}}</small> <small>[[Estación de Aravaca|Aravaca]]</small>||
+|-
+| {{Parada CRTM|4578}} || Estación de Aravaca-Río Arlanzón || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|163}}||
+|-
+| {{Parada CRTM|4580}} || Golondrina-Arroyo Pozuelo || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|163}}|| || 
+|-
+| {{Parada CRTM|4582}} || Golondrina-Virgen de los Rosales || {{Línea/EMT Madrid|161}}|| || 
+|-
+| {{Parada CRTM|4584}} || Golondrina-Brújula || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|163}}|| || 
+|-
+| {{Parada CRTM|4789}} || Golondrina-Veleta || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|4790}} || Glorieta Cirilo Martín Martín || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|4793}} || Carretera de Húmera-Riaza || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|3440}} || Carretera de Húmera-Fuente del Rey || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|5645}} || Osa Mayor-Carretera de Húmera || {{Línea/EMT Madrid|161}}|| || 
+|-
+| {{Parada CRTM|5646}} || Osa Mayor-Bellatrix || || || 
+|-
+| {{Parada CRTM|6272}}|| Araquil-Paseo Ermita || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|656}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|3443}} || Pléyades-Ana Teresa || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|656}} {{Línea/Interurbanos Madrid|657}}|| || 
+|-
+| {{Parada CRTM|3444}} || Ana Teresa-Antares ||{{Línea/Interurbanos Madrid|656}} {{Línea/Interurbanos Madrid|656A}} {{Línea/Interurbanos Madrid|657}}
+| || 
+|-
+| {{Parada CRTM|4190}} || Pico Ocejón-Ana Teresa || || || 
+|-
+| {{Parada CRTM|4795}} || Pico Ocejón-Osa Mayor ||{{Línea/EMT Madrid|163}} {{Línea/Interurbanos Madrid|656}} {{Línea/Interurbanos Madrid|657}} {{Línea/Interurbanos Madrid|815}}
+| || 
+|-
+| {{Parada CRTM|3445}} || ARAVACA (Glorieta María Reina) || || || 
+|}
+
+=== Sentido Moncloa ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3445}} || ARAVACA (Glorieta María Reina) || || || 
+|-
+| {{Parada CRTM|3840}} || Pléyades-Osa Mayor ||{{Línea/Interurbanos Madrid|656}}
+| || 
+|-
+| {{Parada CRTM|3447}} || Osa Mayor-Carretera de Húmera || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|656}}|| || 
+|-
+| {{Parada CRTM|3441}} || Carretera de Húmera-Fuente del Rey || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4794}} || Carretera de Húmera-Riaza || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4791}} || Glorieta Cirilo Martín Martín || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4792}} || Golondrina-Galaxia || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4583}} || Golondrina-Virgen de los Rosales || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4581}} || Golondrina-Arroyo Pozuelo || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|163}}|| || 
+|-
+| {{Parada CRTM|4579}} || Estación de Aravaca-Río Arlanzón || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|163}}|| rowspan="2" | <small>{{FFCC|MLM 2|M}}</small> <small>[[Estación de Aravaca]]</small> <small>{{FFCC|CM 7}}</small> <small>{{FFCC|CM 10}}</small> <small>[[Estación de Aravaca|Aravaca]]</small>||
+|-
+| {{Parada CRTM|3437}} || Rosas de Aravaca-Estación || ||
+|-
+| {{Parada CRTM|3436}} || Húmera-Vía Láctea || || || 
+|-
+| {{Parada CRTM|5598}} || Arroyo Pozuelo-Húmera || {{Línea/Interurbanos Madrid|658}}|| || 
+|-
+| {{Parada CRTM|3601}} || Arroyo Pozuelo-Carretera de Húmera || {{Línea/Interurbanos Madrid|658}}|| || 
+|-
+| {{Parada CRTM|3434}} || Arroyo Pozuelo-Hinojo || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3432}} || Arroyo Pozuelo-Anís || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3430}} || Arroyo Pozuelo-Alcornoque || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3428}} || Vía de las Dos Castillas || {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|3426}} || Club de Campo || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|A}} || || 
+|-
+| {{Parada CRTM|4198}} || Puente de los Franceses || {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|A}} || || 
+|-
+| {{Parada CRTM|3448}} || Séneca-Martín Fierro || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|573}} {{Línea/EMT Madrid|A}} || || 
+|-
+| {{Parada CRTM|3449}} || Avenida de la Memoria || {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|573}} {{Línea/EMT Madrid|A}} || || 
+|-
+|{{Parada CRTM|11980}}
+|MONCLOA-MINISTERIO DEL AIRE
+|
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|160]]

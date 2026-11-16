@@ -1,0 +1,174 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 149 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Chamberí]] y [[Tetuán (Madrid)|Tetuán]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Tribunal|Tribunal]]
+|fin = [[Plaza de Castilla (Madrid)|Plaza de Castilla]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,2 km (Ida)<br/>5,8 km (Vuelta)
+|paradas = 22 (Ida); 23 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>21 (Ida); 22 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|primera_expedición = 06:52 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:08 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6149H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6149H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__149___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L149.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''149''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Tribunal]] con la [[plaza de Castilla]]. 
+
+== Características ==
+Esta línea da servicio a una pequeña parte del [[Justicia (Madrid)|barrio de Justicia]], pasa por el centro del distrito de [[Chamberí]], recorre el entorno de [[AZCA]] hasta llegar al final de la [[calle de Bravo Murillo]], junto a la Plaza de Castilla, donde establece su cabecera. En su origen, esta línea formaba parte de la red de microbuses bajo el nombre de M10 "Callao-Plaza de Castilla" hasta que el 12 de octubre de 1989 cambió su denominación a 149 pasando a ser una línea regular dentro de la red diurna. Hasta marzo de 2009, la denominación de esta línea era "Red de San Luis - Plaza de Castilla". En esa fecha, esta línea limitó su recorrido hasta Tribunal por la peatonalización de la [[Calle Fuencarral]].
+
+En el año 2014 la línea 149 suspendió su servicio en domingos y festivos, fruto de una decisión del [[Consorcio Regional de Transportes de Madrid|Consorcio de Transportes]] que afectó a 8 líneas de [[Empresa Municipal de Transportes de Madrid|EMT Madrid]].<ref>{{Cita web|url=https://ecomovilidad.net/madrid/ocho-lineas-de-emt-madrid-dejaran-de-prestar-servicio-en-domingos-y-festivos/|título=Ocho líneas de EMT Madrid dejarán de prestar servicio en domingos y festivos|fecha=9 de julio de 2014|publicación=ecomovilidad.net}}</ref> Esta decisión fue revertida en 2018, cuando todas las líneas recuperaron el servicio habitual.<ref>{{Cita noticia|agencia=Europa Press|título=EMT reactivará el servicio en domingos y festivos de nueve líneas suprimidas en 2014|url=https://www.europapress.es/madrid/noticia-emt-reactivara-servicio-domingos-festivos-nueve-lineas-suprimidas-2014-20180302164338.html|fecha=2 de marzo de 2018|fechaacceso=8 de agosto de 2018|periódico=europapress.es|ubicación=|página=|número=}}</ref> No obstante, los sábados y domingos la línea 149 es desviada a su paso por la Calle Fuencarral debido a las actividades que allí se realizan de forma periódica.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 12-19 minutos
+|-
+|De 09:00 a 16:00
+|cada 11-13 minutos
+|-
+| De 16:00 a 21:00 || cada 9-12 minutos
+|-
+|De 21:00 a 23:00
+|cada 10-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 23:00 || cada 17-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+|cada 18-29 minutos
+|-
+|De 10:00 a 23:00
+|cada 18-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4229}}|| TRIBUNAL (C/ Barceló) || || {{FFCC|MM 1|M}} {{FFCC|MM 10|M}} <small>[[Estación de Tribunal|Tribunal]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3374}} || Fuencarral-Bilbao<ref name=":0">Parada sin servicio sábados, domingos y festivos de 9 a 21 horas, aproximadamente.</ref>|| || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3376}} || Fuencarral-Alburquerque<ref name=":0" />|| || || 
+|-
+| {{Parada CRTM|3378}} || Quevedo<ref name=":0" />|| || {{FFCC|MM 2|M}} <small>[[Estación de Quevedo|Quevedo]]</small> ||
+|-
+| {{Parada CRTM|1387}} || Álvarez de Castro-Eloy Gonzalo || || ||
+|-
+| {{Parada CRTM|1395}} || Glorieta Álvarez de Castro || || ||
+|-
+| {{Parada CRTM|5514}} || Álvarez de Castro-José Abascal || || || 
+|-
+| {{Parada CRTM|1397}} || Santa Engracia-Bretón de los Herreros ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || {{FFCC|MM 7|M}} <small>[[Estación de Alonso Cano|Alonso Cano]]</small> ||
+|-
+| {{Parada CRTM|1398}} || Metro Ríos Rosas ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1399}} || Santa Engracia-María de Guzmán ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} || || 
+|-
+| {{Parada CRTM|1420}} || Cuatro Caminos ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2693}} || Fernández Villaverde-Ponzano ||{{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|3380}} || Hernani ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1904}} || Basílica ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1906}} || Edgar Neville ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|3381}} || General Perón-Orense ||{{Línea/EMT Madrid|43}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3382}} || Joan Maragall-Pedro Teixeira ||  || || 
+|-
+| {{Parada CRTM|3383}} || Joan Maragall-San Germán ||  || || 
+|-
+| {{Parada CRTM|3384}} || Joan Maragall-Sor Ángela de la Cruz ||  || || 
+|-
+| {{Parada CRTM|3385}} || Joan Maragall-Rosario Pino ||  || || 
+|-
+| {{Parada CRTM|4340}} || Joan Maragall-INE ||  || || 
+|-
+| {{Parada CRTM|1531}} || PLAZA CASTILLA (C/ Bravo Murillo, 384) ||{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Tribunal ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Tribunal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1531}} || PLAZA CASTILLA (C/ Bravo Murillo, 384) ||{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4615}}
+|Castellana-Rosario Pino
+|
+|
+|
+|-
+|{{Parada CRTM|3387}}|| Joan Maragall-Rosario Pino ||  ||  ||
+|-
+| {{Parada CRTM|3388}} || Orense-Sor Ángela de la Cruz || || || 
+|-
+| {{Parada CRTM|1911}} || Orense-San Germán ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1908}} || Palacio de Congresos ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1907}} || Orense-General Perón ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1905}} || Basílica ||{{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|1903}} || Nuevos Ministerios ||{{Línea/EMT Madrid|5}} || {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2694}} || Fernández Villaverde-Aviador Zorita ||{{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|5449}} || Fernández Villaverde-Maudes ||{{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|4494}} || rowspan="2" | Cuatro Caminos || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1419}} ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|45}} 
+| ||
+|-
+| {{Parada CRTM|1382}} || Bravo Murillo-Cristóbal Bordiú ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || || 
+|-
+| {{Parada CRTM|4496}} || Juan Zorrilla ||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1383}} || Canal ||{{Línea/EMT Madrid|37}} || {{FFCC|MM 2|M}} {{FFCC|MM 7|M}} <small>[[Estación de Canal|Canal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1384}} || Bravo Murillo-Donoso Cortés ||{{Línea/EMT Madrid|37}} || || 
+|-
+| {{Parada CRTM|3389}} || Bravo Murillo-Quevedo ||{{Línea/EMT Madrid|37}} || rowspan=2 | {{FFCC|MM 2|M}} <small>[[Estación de Quevedo|Quevedo]]</small> ||
+|-
+| {{Parada CRTM|3379}} || Quevedo<ref name=":0" />||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || 
+|-
+| {{Parada CRTM|3377}} || Fuencarral-Alburquerque<ref name=":0" />||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || || 
+|-
+| {{Parada CRTM|3375}} || Fuencarral-Bilbao<ref name=":0" />||{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|37}} || || 
+|-
+| {{Parada CRTM|3373}} || Bilbao ||{{Línea/EMT Madrid|40}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4229}}|| TRIBUNAL (C/ Barceló) || || {{FFCC|MM 1|M}} {{FFCC|MM 10|M}} <small>[[Estación de Tribunal|Tribunal]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Tribunal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Tribunal|Tribunal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''149'''.
+File:Ríos Rosas Autobuses.svg|Mapa zonal de la [[estación de Ríos Rosas]] con los accesos al Metro y Cercanías y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''149'''.
+</gallery>
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|149]]

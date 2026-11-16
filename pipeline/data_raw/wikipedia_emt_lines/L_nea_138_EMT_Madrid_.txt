@@ -1,0 +1,366 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 138 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Chamberí]], [[Centro (Madrid)|Centro]], y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Cristo Rey
+|fin = San Ignacio
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = <!-- ¿? -->
+|paradas = 43 (Ida)<br/>41 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6138H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6138H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__138___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L138.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''138''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la Plaza de Cristo Rey con la Colonia San Ignacio de Loyola, atravesando el eje Valmojado-Sepúlveda-Caramuel y el [[estación de Aluche|intercambiador de Aluche]].
+
+== Características ==
+{{imagen múltiple|foto1=EMT - 4069 - Flickr - antoniovera1.jpg|foto2=EMT mejora el servicio de doce líneas 01.jpg|texto=Autobuses prestando servicio en la línea|dirección=vertical}}
+Originalmente la línea tenía el recorrido ''Plaza de España - Aluche''. El 12 de noviembre de 2017 fue ampliada desde Plaza de España hasta el [[Hospital Clínico San Carlos]] (Cristo Rey),<ref>{{cita noticia|título=Las líneas 138, E3 y E4 de la EMT ampliarán su recorrido desde el martes|url=https://www.lavanguardia.com/local/madrid/20170907/431106796740/las-lineas-138-e3-y-e4-de-la-emt-ampliaran-su-recorrido-desde-el-martes.html|fechaacceso=22 de septiembre de 2019|obra=La Vanguardia|fecha=7 de noviembre de 2017}}</ref> y el 23 de septiembre de 2019 se prolongó por el lado sur hasta la Colonia San Ignacio de Loyola, absorbiendo la [[línea 117 (EMT Madrid)|línea 117]].<ref>{{cita web|título=EMT amplía la línea 138 hasta San Ignacio, en el barrio de Las Águilas|url=https://www.emtmadrid.es/Noticias/EMT-amplia-la-linea-138-hasta-San-Ignacio,-en-el-b.aspx|obra=EMT Madrid|fecha=6 de noviembre de 2019|fechaacceso=21 de septiembre de 2019|urlarchivo=https://web.archive.org/web/20190921203412/https://www.emtmadrid.es/Noticias/EMT-amplia-la-linea-138-hasta-San-Ignacio,-en-el-b.aspx|fechaarchivo=21 de septiembre de 2019}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06ː00 a 08ː00 || cada 7-15 minutos
+|-
+| De 08:00 a 20:00 || cada 7-10 minutos
+|-
+|De 20ː00 a 23ː00
+|cada 8-15 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 17-25 minutos
+|-
+|De 08:00 a 23:00
+|cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-24 minutos
+|-
+| De 10:00 a 21:00 || cada 15-17 minutos
+|-
+| De 21:00 a 23:00 || cada 16-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido San Ignacio ===
+La línea empieza en la calle Isaac Peral, que recorre haciendo otra parada hasta llegar a la calle Arcipreste de Hita. Desde ahí, gira a la derecha a la calle Meléndez Valdés, por la que circula brevemente para incorporarse a la calle Princesa hasta llegar a la Plaza de España. Ahí gira a la derecha, donde toma la Cuesta de San Vicente, que recorre entera hasta llegar a la estación de Príncipe Pío. Ahí gira a la izquierda por la Glorieta de San Vicente y de nuevo a la derecha para incorporarse al Paseo Virgen del Puerto, que recorre hasta el giro por el que atraviesa el Puente de Segovia. Después, gira a la izquierda para llegar a la Calle Saavedra Fajardo, que después abandona girando a la derecha para recorrer Doña Berenguela. A continuación, se incorpora a la Calle de Caramuel, que recorre hasta llegar al Paseo de los Olivos, girando a la derecha y de nuevo a la izquierda para meterse en María del Carmen, por la que llega a la Calle Sepúlveda. Recorre esta en su totalidad hasta que la calle se convierte en Valmojado, que recorre entera hasta llegar al Intercambiador de Aluche, donde tiene otra parada antes de tomar la Avenida de las Águilas y posteriormente la calle Rafael Finat. Recorre esta calle hasta su intersección con la Avenida de la Aviación, donde gira a la derecha y establece su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Colonia San Ignacio de Loyola'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|4608}}
+|CRISTO REY (C/ Isaac Peral-Joaquín María López)
+|{{Línea/EMT Madrid|62}}
+|{{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1">El acceso se encuentra a unos 200-300 m de la parada en la calle Cea Bermúdez</ref>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4022}}
+|Junta Municipal Moncloa
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|C2}}
+|
+|
+|-
+|{{Parada CRTM|3687}}
+|Moncloa
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|C2}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|737}}
+|Altamirano
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|-
+|{{Parada CRTM|735}}
+|Argüelles
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|193}}
+|Princesa-Rey Francisco
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|-
+| {{Parada CRTM|173}}|| Ventura Rodríguez ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}||{{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+|{{Parada CRTM|741}}
+|Plaza de España (C/ Princesa, 1)
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|854}}
+|Plaza de España (Nº 4)
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|599}}|| Jardines de Sabatini ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|601}}|| Cuesta de San Vicente ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|603}}|| Príncipe Pío ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4070}}|| Glorieta de San Vicente ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|606}}|| Ermita Virgen del Puerto ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|C2}}|| ||
+|-
+| {{Parada CRTM|608}}|| Puente de Segovia ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|1452}}|| Saavedra Fajardo || ||  ||
+|-
+| {{Parada CRTM|1453}}|| Mercado Tirso de Molina || ||{{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>||
+|-
+| {{Parada CRTM|1454}}|| Caramuel-Antillón ||  ||  ||
+|-
+| {{Parada CRTM|1457}}|| Caramuel-Doña Mencía ||  ||  ||
+|-
+| {{Parada CRTM|4633}}|| Caramuel-Sepúlveda (Pº Olivos) ||  ||  ||
+|-
+| {{Parada CRTM|1459}}|| Sepúlveda-María del Carmen (C/ Mª Carmen, 68) || ||  ||
+|-
+| {{Parada CRTM|1461}}|| Sepúlveda-Cocheras Metro ||  ||  ||
+|-
+| {{Parada CRTM|1463}}|| Sepúlveda-Apóstoles ||  ||  ||
+|-
+| {{Parada CRTM|1465}}|| Sepúlveda-Huerta Castañeda ||  ||  ||
+|-
+| {{Parada CRTM|1467}}|| Lucero (C/ Sepúlveda, 172) || ||{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>||
+|-
+| {{Parada CRTM|1469}}|| Sepúlveda-Cebreros ||  ||  ||
+|-
+| {{Parada CRTM|1471}}|| Sepúlveda-Castroserna ||  {{Línea/EMT Madrid|36}}|| ||
+|-
+| {{Parada CRTM|1472}}|| Sepúlveda-CIFSE ||  {{Línea/EMT Madrid|36}}|| ||
+|-
+| {{Parada CRTM|1474}}|| Sepúlveda-Concejal Francisco Jiménez ||  {{Línea/EMT Madrid|36}}|| ||
+|-
+|{{Parada CRTM|1476}}|| Valmojado-Seseña ||  ||  ||
+|-
+|{{Parada CRTM|1478}}|| Valmojado-Camarena ||  ||  ||
+|-
+|{{Parada CRTM|1480}}|| Valmojado-Illescas ||{{Línea/EMT Madrid|121}}||  ||
+|-
+|{{Parada CRTM|1482}}|| Valmojado-Parque Aluche ||{{Línea/EMT Madrid|121}}||  ||
+|-
+|{{Parada CRTM|1484}}|| Valmojado-Maqueda ||{{Línea/EMT Madrid|121}}||  ||
+|-
+|{{Parada CRTM|575}}|| Intercambiador de Aluche ||{{Línea/EMT Madrid|17}}||{{FFCC|MM 5|M}} <small>{{FFCC|CM 5}}</small> <small>[[Estación de Aluche|Aluche]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4505}}
+|Junta Municipal Latina
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|139}} {{Línea/EMT Madrid|155}}
+|
+|
+|-
+|{{Parada CRTM|578}}
+|Rafael Finat-Avenida de las Águilas
+|{{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}
+|
+|
+|-
+|{{Parada CRTM|580}}
+|Rafael Finat-Valle Inclán
+|{{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}
+|
+|
+|-
+|{{Parada CRTM|582}}
+|Rafael Finat-José de Cadalso
+|{{Línea/EMT Madrid|17}}
+|
+|
+|-
+|{{Parada CRTM|3149}}
+|Rafael Finat-Blas Cabrera
+|
+|
+|
+|-
+|{{Parada CRTM|653}}
+|Rafael Finat-Osa de la Vega
+|{{Línea/EMT Madrid|139}}
+|
+|
+|-
+|{{Parada CRTM|651}}
+|Avenida de la Aviación-Valle Inclán
+|{{Línea/EMT Madrid|139}}
+|
+|
+|-
+|{{Parada CRTM|5481}}
+|SAN IGNACIO (Av. Aviación-Navalmoral de la Mata)
+|
+|
+|
+|}
+
+=== Sentido Cristo Rey ===
+El recorrido de vuelta es igual al de ida, con algunas excepciones:
+* En la colonia San Ignacio de Loyola el recorrido es distinto, continuando por la avenida de la Aviación y tomando las calles de Mirabel y Oliva de Plasencia hasta llegar a la calle Rafael Finat.
+* A la llegada a la calle de Caramuel, no toma la calle María del Carmen, sino que recorre la Avenida de los Caprichos.
+* Cuando va a llegar al Puente de Segovia, toma el Paseo de Extremadura, en lugar de las calles Saavedra Fajardo y Doña Berenguela.
+* En la zona de Moncloa sigue por la calle Princesa y gira a la derecha en la calle Fernández de los Ríos hasta volver a la calle de Isaac Peral, en lugar de usar las calles de Meléndez Valdés, Arcipreste de Hita e Isaac Peral.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Cristo Rey'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|5481}}
+|SAN IGNACIO (Av. Aviación-Navalmoral de la Mata)
+|
+|
+|
+|-
+|{{Parada CRTM|5159}}
+|Avenida de la Aviación-Mirabel
+|{{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|139}}
+|
+|
+|-
+|{{Parada CRTM|3150}}
+|Cuacos de Yuste (C/ Mirabel frente al nº 11)
+|
+|
+|
+|-
+|{{Parada CRTM|374}}
+|Oliva de Plasencia
+|{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|39}}
+|
+|
+|-
+|{{Parada CRTM|585}}
+|Blas Cabrera-Oliva de Plasencia
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|139}}
+|
+|
+|-
+|{{Parada CRTM|366}}
+|Blas Cabrera-Rafael Finat
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|139}}
+|
+|
+|-
+|{{Parada CRTM|583}}
+|Rafael Finat-José de Cadalso
+|{{Línea/EMT Madrid|17}}
+|
+|
+|-
+|{{Parada CRTM|581}}
+|Rafael Finat-Valle Inclán
+|{{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}
+|
+|
+|-
+|{{Parada CRTM|579}}
+|Rafael Finat-Avenida de las Águilas
+|{{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}
+|
+|
+|-
+| {{Parada CRTM|5065}}|| Intercambiador de Aluche ||  || {{FFCC|MM 5|M}} <small>{{FFCC|CM 5}}</small> <small>[[Estación de Aluche|Aluche]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3734}}|| Valmojado-Maqueda ||  ||  ||
+|-
+| {{Parada CRTM|1483}}|| Valmojado-Parque Aluche ||  ||  ||
+|-
+| {{Parada CRTM|1481}}|| Valmojado-Illescas ||  ||  ||
+|-
+| {{Parada CRTM|1479}}|| Valmojado-Camarena ||  {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|1477}}|| Valmojado-Seseña ||  {{Línea/EMT Madrid|65}}|| ||
+|-
+| {{Parada CRTM|1475}}|| Sepúlveda-Concejal Francisco Jiménez ||  {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|SE3}}|| ||
+|-
+| {{Parada CRTM|1473}}|| Sepúlveda-CIFSE ||  {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|SE3}}|| ||
+|-
+| {{Parada CRTM|1470}}|| Sepúlveda-Cebreros ||  ||  ||
+|-
+| {{Parada CRTM|1468}}|| Lucero (C/ Sepúlveda, 101) || ||{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>||
+|-
+| {{Parada CRTM|1466}}|| Sepúlveda-Huerta Castañeda ||  ||  ||
+|-
+| {{Parada CRTM|1464}}|| Sepúlveda-Apóstoles ||  ||  ||
+|-
+| {{Parada CRTM|1462}}|| Sepúlveda-Cocheras Metro ||  ||  ||
+|-
+| {{Parada CRTM|1460}}|| Sepúlveda-María del Carmen (C/ Mª Carmen, 68) || ||  ||
+|-
+| {{Parada CRTM|4634}}|| Caramuel-Sepúlveda ||  ||  ||
+|-
+| {{Parada CRTM|1458}}|| Caramuel-Doña Mencía ||  ||  ||
+|-
+| {{Parada CRTM|1455}}|| Caramuel-Antillón ||  ||  ||
+|-
+|{{Parada CRTM|1456}}|| Metro Puerta del Ángel (C/ Caramuel, 5) || ||{{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>||
+|-
+|{{Parada CRTM|872}}|| Puente de Segovia-Paseo de Extremadura ||{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| ||
+|-
+|{{Parada CRTM|609}}|| Puente de Segovia (Pº Virgen del Puerto) ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1562}}|| Príncipe Pío-Campo del Moro ||{{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|C1}}||{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|5246}}|| Cuesta de San Vicente ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|742}}|| Jardines de Sabatini ||{{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|1750}}|| Plaza de España ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}||{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|172}}
+|Ventura Rodríguez
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>
+|
+|-
+|{{Parada CRTM|734}}
+|Princesa-Rey Francisco
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|-
+|{{Parada CRTM|736}}
+|Argüelles
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|738}}|| Altamirano ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid 0|001}}||  ||
+|-
+|{{Parada CRTM|4816}}
+|Moncloa
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4021}}
+|Junta Municipal Moncloa
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+|{{Parada CRTM|743}}
+|Cristo Rey (C/ Isaac Peral, 42)
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|C1}}
+|{{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1" />
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|138]]

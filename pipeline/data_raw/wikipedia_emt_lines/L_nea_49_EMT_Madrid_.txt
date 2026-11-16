@@ -1,0 +1,234 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 49 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Castilla]]
+|fin = [[Estación de Pitis|Pitis]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,9 km (Ida)<br/>9,1 km (Vuelta)
+|paradas = 36 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6049H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6049H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__49___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L49.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=20 de febrero de 1966|depósitos=C.O. Fuencarral}}
+La línea '''49''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Castilla]] con la [[estación de Pitis]].
+
+== Historia ==
+Fue puesta en servicio el 20 de febrero de 1966, y circulaba entre la Plaza de Castilla y la avenida de San Luis. Ese mismo año fue ampliada a la U.V.A. de Hortaleza. El 4 de abril de 1970 se suprime un ramal de la línea periférica P-28 que unía Metro de Valdeacederas por Capitán Blanco Argibay hasta el Barrio del Pilar que fue autorizada en tanto no estuviera abierto al servicio el enlace Valdezarza-Barrio del Pilar y la línea P-28 original no pudiera hacer el recorrido entero entre Pl. Cuatro Caminos - Valdezarza - Barrio del Pilar. Ese día, la línea 49 de la E.M.T. Plaza de Castilla-U.V.A. de Hortaleza pasó a ser Barrio del Pilar-U.V.A. de Hortaleza.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/10/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (I)|fechaacceso=5 de agosto de 2020}}</ref>
+
+En 1975 desplazó su cabecera periférica hasta el barrio de Santa María.
+
+En 1996, la línea limitó su recorrido a la Plaza de Castilla y se prolongó hasta Arroyo del Fresno, en aplicación a la reordenación de líneas de la red de EMT en el distrito de Fuencarral. Con ello, Hortaleza perdió la conexión directa existente con el Barrio del Pilar, sin reemplazo hasta la fecha actual.
+
+Con motivo de la conversión de la calle Capitán Blanco Argibay para hacer ésta de un solo sentido, la línea modificó sustancialmente el recorrido de ida en marzo de 2009 por el interior de Tetuán.
+
+El recorrido dentro de [[Arroyo del Fresno]] de esta línea, así como de la [[Línea 64 (EMT Madrid)|línea 64]], ha sido ampliado según iba creciendo el barrio, habiéndose ampliado por última vez la línea 49 en mayo de 2016 hasta la estación de Pitis, con la inauguración de nuevos bloques en la avenida de Arroyo del Monte.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/09/17/la-historia-de-nuestra-49-la-union-con-el-noroeste/|título=La historia de nuestra 49: la unión con el noroeste {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-10-03|apellido=EMTMadrid|fecha=2025-09-17|idioma=es}}</ref>
+
+== Características ==
+Esta línea comunica la estación de [[Estación de Pitis|Pitis]] y el área residencial de [[Arroyo del Fresno]] con la [[plaza de Castilla]], a través del [[Barrio del Pilar]] y del corazón del distrito de [[Tetuán (Madrid)|Tetuán]]. En su origen, continuaba hasta el Barrio de Santa María ([[Hortaleza]]), pero tras una restructuración de la línea, se dividió en dos: las actuales 49 y [[Línea 107 (EMT Madrid)|107]] ([[Plaza de Castilla]]-[[Hortaleza]]).
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 19:00
+|cada 4-8 minutos
+|-
+| De 19:00 a 23:00 || cada 6-14 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 8-21 minutos
+|-
+|De 10:00 a 20:00
+|cada 8-11 minutos
+|-
+| De 20:00 a 23:00 || cada 10-16 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 11-20 minutos
+|-
+|De 10:00 a 22:00
+|cada 11-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Pitis ===
+La línea inicia su recorrido en la dársena n.º 42 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]]. Desde aquí sale a la [[Plaza de Castilla]] y toma la [[Calle de Bravo Murillo|calle Bravo Murillo]], calle por la que inicia su recorrido. Circula por la misma hasta girar a la derecha por la calle Torrijos, que recorre muy brevemente girando de nuevo a la derecha por la calle Pinos Alta.
+
+La línea recorre la calle Pinos Alta hasta girar a la izquierda por la calle de la Veza, que recorre entera siguiendo de frente por su continuación natural, la calle del Plátano, que también recorre entera siguiendo al final de frente por la calle del Arroyo, que recorre entera saliendo al Paseo de la Dirección, por el que circula a continuación hasta la intersección con la calle Capitán Blanco Argibay, donde gira a la derecha para bajar hasta la Glorieta de Piedrafita del Cebrero.
+
+Sale de la glorieta por la avenida de Betanzos, por la que se introduce en el [[El Pilar (Madrid)|Barrio del Pilar]]. Al llegar a la intersección de esta avenida con la avenida de Monforte de Lemos, gira a la derecha, pasando frente al centro comercial La Vaguada. En la siguiente intersección gira a la izquierda para incorporarse a la calle Ginzo de Limia, que recorre hasta el final, girando a la izquierda para incorporarse a la avenida del Cardenal Herrera Oria.
+
+Por esta avenida circula hasta la intersección con la calle Ramón Gómez de la Serna, donde gira a la derecha incorporándose a ésta y entrando en el barrio de Arroyo del Fresno por dicha calle y su continuación natural, Riscos de Polanco.
+
+Dentro del nuevo barrio Arroyo del Fresno la línea circula y para en las siguientes calles: Riscos de Polanco, Peña del Águila, Senda del Infante y Valle de Enmedio, saliendo al final de esta última a la avenida del Ventisquero de la Condesa. Desde ésta, gira a la izquierda por Arroyo del Fresno, por la que circula hasta girar a la derecha por Senda del Infante sin efectuar paradas en la misma, girando al final a la derecha por Gloria Fuertes. De nuevо, gira a la derecha por María Casares, donde tiene su cabecera junto al acceso a la estación de Pitis.
+
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Pitis'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5611}}|| PLAZA CASTILLA (intercambiador - dársena 42) || {{Línea/EMT Madrid|42}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1530}} || Bravo Murillo-Plaza Castilla || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|1532}} || Junta Municipal Tetuán || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|5632}} || Pinos Alta-Bravo Murillo || || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small> ||
+|-
+| {{Parada CRTM|5633}} || Veza || || || 
+|-
+| {{Parada CRTM|5634}} || Plátano || || || 
+|-
+| {{Parada CRTM|5635}} || Arroyo || || || 
+|-
+| {{Parada CRTM|5636}} || Arroyo-Paseo de la Dirección || || || 
+|-
+| {{Parada CRTM|4264}} || Paseo de la Dirección-Jaramagos || || || 
+|-
+| {{Parada CRTM|4354}}|| Blanco Argibay-Paseo de la Dirección || || || 
+|-
+| {{Parada CRTM|1542}} || Piedrafita del Cebrero || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1503}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1505}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1364}} || Parque de La Vaguada || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || || 
+|-
+| {{Parada CRTM|1366}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1368}} || Monforte de Lemos-La Vaguada || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small> ||
+|-
+| {{Parada CRTM|1544}} || Ginzo de Limia-La Vaguada || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|5329}} || Reales Academias-IMSERSO || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|1546}} || Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid|134}} {{Línea/Interurbanos Madrid|815}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1548}} || Metro Herrera Oria || {{Línea/EMT Madrid|134}} {{Línea/Interurbanos Madrid|815}} || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4730}} || Herrera Oria-Roda de Bará || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|1357}} || Herrera Oria-Isla de Arosa || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1550}} || Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|67}} || || 
+|-
+| {{Parada CRTM|1552}} || Gómez de la Serna-Julio Calvo || || || 
+|-
+| {{Parada CRTM|1554}} || Metro Lacoma || || {{FFCC|MM 7|M}} <small>[[Estación de Lacoma|Lacoma]]</small> ||
+|-
+| {{Parada CRTM|4777}} || Peña del Águila || || || 
+|-
+| {{Parada CRTM|1556}} || Riscos de Polanco || || || 
+|-
+| {{Parada CRTM|1558}} || Senda del Infante-Cerro Minguete || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4731}} || Pradera de Corralillos || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4736}} || Ventisquero de la Condesa-Valle Enmedio || || || 
+|-
+| {{Parada CRTM|3822}} || Metro Mirasierra || || {{FFCC|MM 9|M}}<small> [[Estación de Mirasierra|Mirasierra]]</small> ||
+|-
+| {{Parada CRTM|3823}} || Ventisquero de la Condesa-Clínica CEMTRO || || || 
+|-
+| {{Parada CRTM|4273}} || Arroyo del Monte-Ventisquero Condesa  || {{Línea/EMT Madrid|170}}|| || 
+|-
+| {{Parada CRTM|4732}} || Juanita Cruz-María de Maeztu || {{Línea/EMT Madrid|170}}|| || 
+|-
+| {{Parada CRTM|4734}} || ESTACIÓN DE PITIS (C/ Gloria Fuertes) || || {{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Pitis|Pitis]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4734}} || ESTACIÓN DE PITIS (C/ Gloria Fuertes) || || {{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Pitis|Pitis]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4405}}|| Senda del Infante-Olga Ramos  ||{{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|170}}|| || 
+|-
+| {{Parada CRTM|4274}} || Arroyo del Monte-Ventisquero Condesa || {{Línea/EMT Madrid|170}}|| || 
+|-
+| {{Parada CRTM|3824}} || Ventisquero de la Condesa-Clínica CEMTRO || || || 
+|-
+| {{Parada CRTM|4740}} || Metro Mirasierra || || {{FFCC|MM 9|M}}<small> [[Estación de Mirasierra|Mirasierra]]</small> ||
+|-
+| {{Parada CRTM|4737}} || Ventisquero de la Condesa-Valle Enmedio || || || 
+|-
+| {{Parada CRTM|1560}} ||  Pradera de Corralillos || {{Línea/EMT Madrid|64}} || || 
+|-
+| {{Parada CRTM|1559}} || Senda del Infante-Cerro Minguete || {{Línea/EMT Madrid|64}} || || 
+|-
+| {{Parada CRTM|51145}}|| Riscos de Polanco || || || 
+|-
+| {{Parada CRTM|4733}} || Peña del Águila || || || 
+|-
+| {{Parada CRTM|1555}} || Metro Lacoma || || {{FFCC|MM 7|M}} <small>[[Estación de Lacoma|Lacoma]]</small> ||
+|-
+| {{Parada CRTM|1553}} || Gómez de la Serna-Julio Calvo || || || 
+|-
+| {{Parada CRTM|1551}} || Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|67}} || || 
+|-
+| {{Parada CRTM|5523}} || Herrera Oria-Isla de Arosa ||{{Línea/Interurbanos Madrid|815}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1565}} || Lacoma (Av. C. Herrera Oria, 205) || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|1549}} || Metro Herrera Oria || {{Línea/EMT Madrid|134}} {{Línea/Interurbanos Madrid|815}} || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1547}} || Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid|134}} {{Línea/Interurbanos Madrid|815}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5330}} || Reales Academias-IMSERSO || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|1545}} || Ginzo de Limia-La Vaguada || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|93}} || La Vaguada || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small> ||
+|-
+| {{Parada CRTM|1367}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1365}} || Parque de La Vaguada || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || || 
+|-
+| {{Parada CRTM|1506}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1504}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1543}} || Piedrafita del Cebrero  || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|4355}}|| Blanco Argibay-Paseo de la Dirección || || || 
+|-
+| {{Parada CRTM|1539}} || Blanco Argibay-Sorgo || || || 
+|-
+| {{Parada CRTM|1537}} || Blanco Argibay-Pinos Baja || {{Línea/EMT Madrid|177}} || || 
+|-
+| {{Parada CRTM|4217}} || Blanco Argibay-Moquetas || || || 
+|-
+| {{Parada CRTM|1535}} || Blanco Argibay-Muller || || || 
+|-
+| {{Parada CRTM|5268}}|| Blanco Argibay-Mundillo || || || 
+|-
+| {{Parada CRTM|1533}} || Junta Municipal Tetuán || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small> ||
+|-
+| {{Parada CRTM|1531}} || Plaza Castilla || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|149}} || || 
+|-
+| {{Parada CRTM|5611}}|| PLAZA CASTILLA (intercambiador - dársena 42) ||  {{Línea/EMT Madrid|42}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|49]]

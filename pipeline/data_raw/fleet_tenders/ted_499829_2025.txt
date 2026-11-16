@@ -1,0 +1,208 @@
+
+=== page 1 ===
+499829-2025 Page 1/5
+See the notice on TED website
+499829-2025 - Resultados
+España – Elaboración de proyectos y diseños, presupuestos – Redacción de proyecto de 
+ejecución visado, dirección facultativa visada y coordinación de seguridad y salud de las obras 
+de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses articulados en el C.
+O. Carabanchel de EMT Madrid.
+OJ S 144/2025 30/07/2025
+Anuncio de adjudicación de contrato o concesión. Régimen normal
+Servicios
+1. Comprador
+1.1.  Comprador
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Naturaleza jurídica del comprador: Empresa pública bajo el control de una autoridad local
+Actividad de la entidad adjudicadora: Servicios de ferrocarriles urbanos, tranvías, trolebuses o 
+autobuses
+2. Procedimiento
+2.1.  Procedimiento
+Título: Redacción de proyecto de ejecución visado, dirección facultativa visada y coordinación 
+de seguridad y salud de las obras de infraestructura eléctrica para 27 puntos de recarga 
+eléctrica de autobuses articulados en el C.O. Carabanchel de EMT Madrid.
+Descripción: El objeto de este procedimiento es la licitación de la Redacción de proyecto de 
+ejecución visado, dirección facultativa visada y coordinación de seguridad y salud de las obras 
+de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses articulados en el 
+C.O. Carabanchel de EMT Madrid.
+Identificador del procedimiento: ecbcee37-fd00-430d-81ac-ab2c09bd7325
+Anuncio anterior: 7886fe2a-7001-4f7c-9dab-9ca0bc1cb6b7-01
+Identificador interno: 25/011/3
+Tipo de procedimiento: Abierto
+2.1.1.  Finalidad
+Naturaleza del contrato: Servicios
+Clasificación principal (cpv): 71242000 Elaboración de proyectos y diseños, presupuestos
+Clasificación adicional (cpv): 71317200 Servicios de salud y seguridad, 71317210 Servicios 
+de consultoría en salud y seguridad, 71356200 Servicios de asistencia técnica, 71520000 
+Servicios de supervisión de obras, 71541000 Servicios de gestión de proyectos de 
+construcción
+2.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+2.1.4.  Información general
+Base jurídica: 
+Directiva 2014/25/UE
+=== page 2 ===
+499829-2025 Page 2/5
+5. Lote
+5.1.  Lote: LOT-0001
+Título: Lote 1
+Descripción: Redacción de proyecto de ejecución visado y Dirección Facultativa visada de las 
+obras de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses 
+articulados en el C.O. Carabanchel de EMT Madrid
+Identificador interno: 1
+5.1.1.  Finalidad
+Naturaleza del contrato: Servicios
+Clasificación principal (cpv): 71242000 Elaboración de proyectos y diseños, presupuestos
+Clasificación adicional (cpv): 71317200 Servicios de salud y seguridad, 71317210 Servicios 
+de consultoría en salud y seguridad, 71356200 Servicios de asistencia técnica, 71520000 
+Servicios de supervisión de obras, 71541000 Servicios de gestión de proyectos de 
+construcción
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+5.1.5.  Valor
+Valor estimado, IVA excluido: 220 892,37 EUR
+5.1.6.  Información general
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Precio
+Descripción: Oferta económica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 49
+Criterio: 
+Tipo: Calidad
+Descripción: Preparacion documentacion licencias.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 8
+Criterio: 
+Tipo: Calidad
+Descripción: Presentacion proyecto.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Presentación infografías, vistas,....
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+=== page 3 ===
+499829-2025 Page 3/5
+Descripción: Superacion niveles BIM en proyecto.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Aporte de visualización de propuestas.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 5
+Criterio: 
+Tipo: Calidad
+Descripción: Memoria Técnica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 20
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública de la 
+Comunidad de Madrid
+Información sobre los plazos de revisión: 15 dias
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+6. Resultados
+Valor de todos los contratos adjudicados en este aviso: 164 564,82 EUR
+6.1.  Resultados: identificador de lotes: LOT-0001
+Estado de selección del ganador: Se ha escogido al menos un ganador.
+6.1.2.  Información de los ganadores
+Ganador: 
+Denominación oficial: TEKIA INGENIEROS, S.A.
+Oferta: 
+Identificador de la oferta: REF TEN-0001/LOT-0001
+Identificador del lote o el grupo de lotes: LOT-0001
+Valor de la licitación: 164 564,82 EUR
+La oferta se ha posicionado: no
+La oferta es una variante: no
+País de origen del producto o servicio: España
+Subcontratación: No
+Información del contrato: 
+Identificador del contrato: 2025-379
+Fecha de elección del ganador: 03/06/2025
+Fecha de celebración del contrato: 07/07/2025
+6.1.4.  Información estadística
+=== page 4 ===
+499829-2025 Page 4/5
+Ofertas o solicitudes de participación recibidas: 
+Tipo de presentaciones recibidas: Ofertas de licitadores que son microempresas, pequeñas o 
+medianas empresas
+Número de ofertas o solicitudes de participación recibidas: 0
+Tipo de presentaciones recibidas: Ofertas
+Número de ofertas o solicitudes de participación recibidas: 5
+8. Organizaciones
+8.1.  ORG-0001
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Número de registro: 51011200144880
+Número de registro: A28046316
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Punto de contacto: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Teléfono: +34 912093839
+Dirección de internet: http://www.emtmadrid.es
+Perfil de comprador: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+Otros puntos de contacto: 
+Denominación oficial: Tribunal Administrativo de Contratación Pública de la Comunidad de 
+Madrid
+Localidad: Madrid
+Código postal: 28010
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Teléfono: 917206346
+Otros puntos de contacto: 
+Denominación oficial: Info Adicional
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Funciones de esta organización: 
+Comprador
+Organización que proporciona información adicional sobre el procedimiento de contratación
+Organización encargada de los procedimientos de recurso
+8.1.  ORG-0002
+Denominación oficial: TEKIA INGENIEROS, S.A.
+Tamaño del operador económico: Microempresa, pequeña empresa o mediana empresa
+Número de registro: A81951717
+Localidad: LAS ROZAS
+Código postal: 28290
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+=== page 5 ===
+499829-2025 Page 5/5
+Correo electrónico: licitaciones@tekia.es
+Teléfono: 916300505
+Funciones de esta organización: 
+Licitador
+Propietario beneficiario: 
+Nacionalidad del titular: España
+Ganador de estos lotes: LOT-0001
+Información del anuncio
+Identificador/versión del anuncio: f829ad17-54c5-42d0-9c6e-3e871f705a3a  -  01
+Tipo de formulario: Resultados
+Tipo de anuncio: Anuncio de adjudicación de contrato o concesión. Régimen normal
+Subtipo de anuncio: 30
+Fecha de envío del anuncio: 29/07/2025 08:30:03 (UTC+02:00) Hora de Europa Oriental, hora 
+de verano de Europa Central
+Lenguas en las que este anuncio está disponible oficialmente: español
+Número de publicación del anuncio: 499829-2025
+Número de la edición del DO S: 144/2025
+Fecha de publicación: 30/07/2025

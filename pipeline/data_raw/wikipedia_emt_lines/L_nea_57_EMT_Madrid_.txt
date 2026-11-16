@@ -1,0 +1,204 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 57 EMT Madrid.jpg
+|mapa = Mapa línea 57 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Estación de Alto del Arenal|Alto del Arenal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,6 km (Ida)<br/>7,5 km (Vuelta)
+|paradas = 25
+|primera_expedición = 05:55 (Ida); 05:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6057H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6057H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__57___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L57.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Entrevías
+|inauguración=30 de abril de 1966
+}}
+La línea '''57''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con la [[estación de Alto del Arenal]].
+
+== Historia ==
+La línea fue puesta en servicio el 30 de abril de 1966, tras la desaparición de la antigua línea 107 de trolebuses. Empezó circulando entre la [[Plaza de Tirso de Molina]] y el Campo de la Paloma, en el barrio de [[Palomeras Sureste]] ([[Puente de Vallecas]]).<ref>{{Cita web|url=https://zonaretiro.com/transporte/linea-57-emt-tirso-molina/|título=IU quiere que el 57 recupere su línea original hasta Tirso de Molina – Zona Retiro –|fechaacceso=2026-09-29|fecha=2012-07-10|idioma=es}}</ref>
+
+Tras llevarse a cabo una reordenación de los itinerarios de las líneas de autobús del distrito [[Puente de Vallecas]] en 1996, esta línea limitó su recorrido en el centro a la [[estación de Atocha]], a la vez que dejó de circular por las calles de Los Extremeños y Campo de la Paloma para ubicar su nueva cabecera junto a la [[estación de Alto del Arenal]].
+
+Existió una variante de la línea 57 señalada con raya roja que unía Entrevías con la Villa de Vallecas, que en 1980 dio lugar a la [[Línea 103 (EMT Madrid)|línea 103]].
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Atocha por "Atocha Renfe".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 3 de enero de 2021, vuelve a cambiar el nombre de la cabecera de Atocha Renfe por "Estación de Atocha".
+== Características ==
+[[Archivo:57 en Estación de Atocha (Madrid) agosto 2021.jpg|alt=57 en Estación de Atocha (Madrid) agosto 2021|miniaturadeimagen|278x278px|57 en la estación de Atocha, agosto de 2021.]]
+Esta línea no une las cabeceras por la ruta más directa como lo hace la [[Línea 1 (Metro de Madrid)|línea 1]] de [[Metro de Madrid|metro]], sino que se adentra en el corazón del barrio de [[Palomeras Bajas]] ([[Puente de Vallecas]]), uniendo aquellas zonas más alejadas de estaciones de metro o cercanías con éstas y con el centro de [[Madrid]].
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 9-13 minutos
+|-
+| De 09:00 a 20:00 || cada 11-14 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-19 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 18-31 minutos
+|-
+|De 10:00 a 21:00
+|cada 15-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 18-31 minutos
+|-
+|De 10:00 a 21:00
+|cada 15-20 minutos
+|-
+| De 21:00 a 23:00 || cada 20-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Alto del Arenal ===
+La línea inicia su recorrido en las dársenas situadas junto al acceso de [[Cercanías Madrid|cercanías]] de la [[estación de Atocha]], saliendo de las mismas para incorporarse a la [[avenida de la Ciudad de Barcelona]].
+
+Recorre esta avenida hasta pasar bajo el [[Puente de Vallecas]], entrando en el distrito homónimo por la avenida de la Albufera, que recorre hasta la intersección con la calle Sierra del Cadí, donde gira a la derecha para incorporarse a la misma.
+
+Circula por esta calle hasta el final siguiendo de frente por la calle Carlos Martín Álvarez, la continuación natural, por la que circula hasta la intersección con la calle Martínez de la Riva, donde gira a la izquierda para incorporarse a ésta, que la recorre hasta casi desembocar en la Plaza de la Asamblea de Madrid, a la que llega girando a la derecha por la calle García Miranda y a la izquierda por la avenida de San Diego.
+
+En esta plaza, la línea circula brevemente por la avenida de Pablo Neruda, girando enseguida a la derecha por la calle Romeo y Julieta para poco después girar a la izquierda por la avenida del Parque de Palomeras Bajas.
+
+La línea circula por esta avenida hasta el final, donde gira a la izquierda para tomar la avenida de Buenos Aires, por la que circula hasta la Glorieta de José Luis Ozores, punto en el que gira a la derecha tomando la avenida de Pablo Neruda, por la que circula hasta la intersección con la avenida de la Albufera, donde tiene su cabecera junto a la [[estación de Alto del Arenal]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Alto del Arenal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5705}}|| ESTACIÓN DE ATOCHA (Intercambiador) || {{Línea/EMT Madrid|54}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1402}}|| Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1404}}|| Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1406}}|| Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1408}}|| Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}}|| Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}}|| Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1001}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1003}}|| Nueva Numancia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small>||
+|-
+| {{Parada CRTM|2561}} || Avenida de la Albufera-Sierra del Cadí || || || 
+|-
+| {{Parada CRTM|2563}} || Arroyo del Olivar-Carlos Martín Álvarez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2565}} || Carlos Martín Álvarez-Javier de Miguel || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5667}}|| Martínez de la Riva-Puerto Bonaigua || || ||
+|-
+| {{Parada CRTM|2569}} || Martínez de la Riva-Candilejas || || || 
+|-
+| {{Parada CRTM|4597}} || Madrid Sur || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|4598}} || Palomeras Bajas-Romeo y Julieta || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2575}} || Palomeras Bajas-Mogambo || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2576}} || Palomeras Bajas-Cenicienta || {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2109}} || Parque de Palomeras || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|136}} || ||
+|-
+| {{Parada CRTM|2577}} || Buenos Aires-Mogambo || {{Línea/EMT Madrid|10}} || || 
+|-
+| {{Parada CRTM|2088}} || Pablo Neruda-Villalobos || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2582}} || Pablo Neruda-Lago Calafate || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2584}} || Pablo Neruda-Avenida de Palomeras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2586}} || Pablo Neruda-Luis Buñuel || || || 
+|-
+| {{Parada CRTM|4088}} || ALTO DEL ARENAL (C/ Santillana del Mar, 17) || || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Estación de Atocha ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas salvedades:
+* Desde la avenida de Buenos Aires se incorpora a la calle Mogambo en vez de la avenida del Parque de Palomeras Bajas, a la que se incorpora tras recorrer la calle Mogambo.
+* En vez de circular por la calle Romeo y Julieta, lo hace por la calle Candilejas, dejando de circular por un breve tramo de la avenida de Pablo Neruda al llegar a la Plaza de la Asamblea de Madrid.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4088}} || ALTO DEL ARENAL (C/ Santillana del Mar, 17) || || rowspan=2 | {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1013}} || Alto del Arenal || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || 
+|-
+| {{Parada CRTM|2587}} || Pablo Neruda-Luis Buñuel || || || 
+|-
+| {{Parada CRTM|2585}} || Pablo Neruda-Avenida de Palomeras || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2583}} || Pablo Neruda-Lago Calafate || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2581}} || Pablo Neruda-Villalobos || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2578}} || Buenos Aires-Mogambo || || || 
+|-
+| {{Parada CRTM|2579}} || Mogambo-La Violetera || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2580}} || Mogambo-Volver a Empezar || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2574}} || Palomeras Bajas-Romeo y Julieta || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2572}} || Candilejas-Pablo Neruda || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2570}} || Martínez de la Riva-Candilejas || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2568}} || Martínez de la Riva-Puerto Bonaigua || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2566}} || Carlos Martín Álvarez-Javier de Miguel || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2564}} || Arroyo del Olivar-Carlos Martín Álvarez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2562}} || Avenida de la Albufera-Sierra del Cadí || || || 
+|-
+| {{Parada CRTM|1004}}|| Nueva Numancia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small>||
+|-
+| {{Parada CRTM|1002}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>||
+|-
+| {{Parada CRTM|2057}}|| Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|141}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}}|| Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|1409}}|| Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico (Metro de Madrid)|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1407}}|| Junta Municipal Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1405}}|| Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1403}}|| Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|5705}}|| ESTACIÓN DE ATOCHA (Intercambiador) || {{Línea/EMT Madrid|54}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|57]]

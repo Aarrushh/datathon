@@ -1,0 +1,362 @@
+
+=== page 1 ===
+100950-2025 Page 1/8
+See the notice on TED website
+100950-2025 - Licitación
+España – Elaboración de proyectos y diseños, presupuestos – Redacción de proyecto de 
+ejecución visado, dirección facultativa visada y coordinación de seguridad y salud de las obras 
+de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses articulados en el C.
+O. Carabanchel de EMT Madrid.
+OJ S 32/2025 14/02/2025
+Anuncio de contrato o de concesión. Régimen normal
+Servicios
+1. Comprador
+1.1.  Comprador
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Naturaleza jurídica del comprador: Empresa pública bajo el control de una autoridad local
+Actividad de la entidad adjudicadora: Servicios de ferrocarriles urbanos, tranvías, trolebuses o 
+autobuses
+2. Procedimiento
+2.1.  Procedimiento
+Título: Redacción de proyecto de ejecución visado, dirección facultativa visada y coordinación 
+de seguridad y salud de las obras de infraestructura eléctrica para 27 puntos de recarga 
+eléctrica de autobuses articulados en el C.O. Carabanchel de EMT Madrid.
+Descripción: El objeto de este procedimiento es la licitación de la Redacción de proyecto de 
+ejecución visado, dirección facultativa visada y coordinación de seguridad y salud de las obras 
+de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses articulados en el 
+C.O. Carabanchel de EMT Madrid.
+Identificador del procedimiento: ecbcee37-fd00-430d-81ac-ab2c09bd7325
+Identificador interno: 25/011/3
+Tipo de procedimiento: Abierto
+El procedimiento está acelerado: no
+2.1.1.  Finalidad
+Naturaleza del contrato: Servicios
+Clasificación principal (cpv): 71242000 Elaboración de proyectos y diseños, presupuestos
+Clasificación adicional (cpv): 71317200 Servicios de salud y seguridad, 71317210 Servicios 
+de consultoría en salud y seguridad, 71356200 Servicios de asistencia técnica, 71520000 
+Servicios de supervisión de obras, 71541000 Servicios de gestión de proyectos de 
+construcción
+2.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+2.1.3.  Valor
+Valor estimado, IVA excluido: 245 269,91 EUR
+2.1.4.  Información general
+=== page 2 ===
+100950-2025 Page 2/8
+Base jurídica: 
+Directiva 2014/25/UE
+2.1.5.  Condiciones de la contratación pública
+Condiciones de presentación: 
+Número máximo de lotes a los que un licitador puede presentar ofertas: 2
+2.1.6.  Motivos de exclusión
+Motivos de exclusión puramente nacionales: Motivos de exclusión exclusivamente nacionales
+5. Lote
+5.1.  Lote: LOT-0001
+Título: Lote 1
+Descripción: Redacción de proyecto de ejecución visado y Dirección Facultativa visada de las 
+obras de infraestructura eléctrica para 27 puntos de recarga eléctrica de autobuses 
+articulados en el C.O. Carabanchel de EMT Madrid
+Identificador interno: 1
+5.1.1.  Finalidad
+Naturaleza del contrato: Servicios
+Clasificación principal (cpv): 71242000 Elaboración de proyectos y diseños, presupuestos
+Clasificación adicional (cpv): 71317200 Servicios de salud y seguridad, 71317210 Servicios 
+de consultoría en salud y seguridad, 71356200 Servicios de asistencia técnica, 71520000 
+Servicios de supervisión de obras, 71541000 Servicios de gestión de proyectos de 
+construcción
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+5.1.4.  Renovación
+Número máximo de renovaciones: 0
+5.1.5.  Valor
+Valor estimado, IVA excluido: 220 892,37 EUR
+5.1.6.  Información general
+Participación reservada: 
+La participación no está reservada.
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.9.  Criterios de selección
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Capacidad de obrar
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: No prohibición para contratar
+Uso de este criterio: Usado
+=== page 3 ===
+100950-2025 Page 3/8
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: No estar incurso en incompatibilidades
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Cumplimiento con las obligaciones con la Seguridad 
+Social
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Cumplimiento con las obligaciones tributarias
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Solvencia económica y financiera
+Descripción del criterio de selección: Cifra anual de negocio
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Capacidad técnica y profesional
+Descripción del criterio de selección: Trabajos realizados
+Uso de este criterio: Usado
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Precio
+Descripción: Oferta económica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 49
+Criterio: 
+Tipo: Calidad
+Descripción: Aporte de visualización de propuestas.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 5
+Criterio: 
+Tipo: Calidad
+Descripción: Memoria Técnica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 20
+Criterio: 
+Tipo: Calidad
+Descripción: Preparacion documentacion licencias.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 8
+Criterio: 
+Tipo: Calidad
+=== page 4 ===
+100950-2025 Page 4/8
+Descripción: Presentacion proyecto.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Presentación infografías, vistas,....
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Superacion niveles BIM en proyecto.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+5.1.11.  Pliegos de contratación
+Lenguas en las que los pliegos de contratación están disponibles oficialmente: español
+Dirección de los pliegos de contratación: https://contrataciondelestado.es/wps/poc?
+uri=deeplink:detalle_licitacion&idEvl=68vzevxFeHAS7pcxhTeWOg%3D%3D
+5.1.12.  Condiciones de la contratación pública
+Condiciones de presentación: 
+Presentación electrónica: Obligatoria
+Lenguas en las que pueden presentarse las ofertas o solicitudes de participación: español
+Catálogo electrónico: No autorizada
+Plazo de recepción de ofertas: 18/03/2025 23:59:00 (UTC+01:00) Hora de Europa Central, 
+hora de verano de Europa Occidental
+Duración durante la cual la oferta debe permanecer válida: 6 Meses
+Información sobre la apertura pública: 
+Fecha de apertura: 10/04/2025 10:00:00 (UTC+02:00) Hora de Europa Oriental, hora de 
+verano de Europa Central
+Lugar: Apertura Ofertas
+Condiciones del contrato: 
+La ejecución del contrato debe realizarse en el marco de programas de empleo protegido: No
+Condiciones relativas a la ejecución del contrato: Ver Apartado X del Anexo I del PCG (lote 1), 
+Ver Apartado X del Anexo I del PCG (lote 2).
+Facturación electrónica: Obligatoria
+Se utilizarán pedidos electrónicos: no
+Se utilizará el pago electrónico: sí
+Forma jurídica que deba adoptar un grupo de licitadores que resulte adjudicatario de un 
+contrato: Persona física o jurídica.
+Estructura financiera: La aplicación presupuestaria del contrato referido de inversión es 
+700400-2120000000, para el ejercicio 2025, cuyo presupuesto está aprobado por el Consejo 
+de Administración, debiendo dotarse dicha rúbrica presupuestaria para ejercicios futuros cuyo 
+presupuesto no se conoce a día de hoy
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+=== page 5 ===
+100950-2025 Page 5/8
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública de la 
+Comunidad de Madrid
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+5.1.  Lote: LOT-0002
+Título: Lote 2
+Descripción: Coordinación de Seguridad y Salud de las obras de infraestructura eléctrica para 
+27 puntos de recarga eléctrica de autobuses articulados en el C.O. Carabanchel de EMT 
+Madrid.
+Identificador interno: 2
+5.1.1.  Finalidad
+Naturaleza del contrato: Servicios
+Clasificación principal (cpv): 71242000 Elaboración de proyectos y diseños, presupuestos
+Clasificación adicional (cpv): 71317200 Servicios de salud y seguridad, 71317210 Servicios 
+de consultoría en salud y seguridad, 71356200 Servicios de asistencia técnica, 71520000 
+Servicios de supervisión de obras, 71541000 Servicios de gestión de proyectos de 
+construcción
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+5.1.4.  Renovación
+Número máximo de renovaciones: 0
+5.1.5.  Valor
+Valor estimado, IVA excluido: 24 377,54 EUR
+5.1.6.  Información general
+Participación reservada: 
+La participación no está reservada.
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.9.  Criterios de selección
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Capacidad de obrar
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: No prohibición para contratar
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: No estar incurso en incompatibilidades
+=== page 6 ===
+100950-2025 Page 6/8
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Cumplimiento con las obligaciones con la Seguridad 
+Social
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Aptitud para ejercer la actividad profesional
+Descripción del criterio de selección: Cumplimiento con las obligaciones tributarias
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Solvencia económica y financiera
+Descripción del criterio de selección: Cifra anual de negocio
+Uso de este criterio: Usado
+Criterio: 
+Tipo: Capacidad técnica y profesional
+Descripción del criterio de selección: Trabajos realizados
+Uso de este criterio: Usado
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Precio
+Descripción: Oferta económica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 49
+Criterio: 
+Tipo: Calidad
+Descripción: Colaboración adicional a labores de coordinación de seguridad y salud.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 8
+Criterio: 
+Tipo: Calidad
+Descripción: incremento de dedicación en visitas por parte del coordinador de seguridad y 
+salud.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 10
+Criterio: 
+Tipo: Calidad
+Descripción: Memoria Técnica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 25
+Criterio: 
+Tipo: Calidad
+Descripción: Supervisión estudio seguridad y salud.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 8
+=== page 7 ===
+100950-2025 Page 7/8
+5.1.11.  Pliegos de contratación
+Lenguas en las que los pliegos de contratación están disponibles oficialmente: español
+Dirección de los pliegos de contratación: https://contrataciondelestado.es/wps/poc?
+uri=deeplink:detalle_licitacion&idEvl=68vzevxFeHAS7pcxhTeWOg%3D%3D
+5.1.12.  Condiciones de la contratación pública
+Condiciones de presentación: 
+Presentación electrónica: Obligatoria
+Lenguas en las que pueden presentarse las ofertas o solicitudes de participación: español
+Catálogo electrónico: No autorizada
+Plazo de recepción de ofertas: 18/03/2025 23:59:00 (UTC+01:00) Hora de Europa Central, 
+hora de verano de Europa Occidental
+Duración durante la cual la oferta debe permanecer válida: 6 Meses
+Información sobre la apertura pública: 
+Fecha de apertura: 10/04/2025 10:00:00 (UTC+02:00) Hora de Europa Oriental, hora de 
+verano de Europa Central
+Lugar: Apertura Ofertas
+Condiciones del contrato: 
+La ejecución del contrato debe realizarse en el marco de programas de empleo protegido: No
+Condiciones relativas a la ejecución del contrato: Ver Apartado X del Anexo I del PCG (lote 1), 
+Ver Apartado X del Anexo I del PCG (lote 2).
+Facturación electrónica: Obligatoria
+Se utilizarán pedidos electrónicos: no
+Se utilizará el pago electrónico: sí
+Forma jurídica que deba adoptar un grupo de licitadores que resulte adjudicatario de un 
+contrato: Persona física o jurídica.
+Estructura financiera: La aplicación presupuestaria del contrato referido de inversión es 
+700400-2120000000, para el ejercicio 2025, cuyo presupuesto está aprobado por el Consejo 
+de Administración, debiendo dotarse dicha rúbrica presupuestaria para ejercicios futuros cuyo 
+presupuesto no se conoce a día de hoy
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública de la 
+Comunidad de Madrid
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+8. Organizaciones
+8.1.  ORG-0001
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Número de registro: 51011200144880
+Número de registro: A28046316
+=== page 8 ===
+100950-2025 Page 8/8
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Punto de contacto: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Teléfono: +34 912093839
+Dirección de internet: http://www.emtmadrid.es
+Perfil de comprador: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+Otros puntos de contacto: 
+Denominación oficial: Tribunal Administrativo de Contratación Pública de la Comunidad de 
+Madrid
+Localidad: Madrid
+Código postal: 28010
+País: España
+Teléfono: 917206346
+Otros puntos de contacto: 
+Denominación oficial: Info Adicional
+Localidad: Madrid
+Código postal: 28007
+País: España
+Funciones de esta organización: 
+Comprador
+Organización que proporciona información adicional sobre el procedimiento de contratación
+Organización encargada de los procedimientos de recurso
+Información del anuncio
+Identificador/versión del anuncio: 949d2d9c-4ce7-4758-bc67-5b2fe2bce42b  -  01
+Tipo de formulario: Licitación
+Tipo de anuncio: Anuncio de contrato o de concesión. Régimen normal
+Subtipo de anuncio: 17
+Fecha de envío del anuncio: 13/02/2025 14:01:41 (UTC+01:00) Hora de Europa Central, hora 
+de verano de Europa Occidental
+Lenguas en las que este anuncio está disponible oficialmente: español
+Número de publicación del anuncio: 100950-2025
+Número de la edición del DO S: 32/2025
+Fecha de publicación: 14/02/2025

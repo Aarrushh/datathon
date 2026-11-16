@@ -1,0 +1,236 @@
+{{Ficha de transporte público/Bus
+|imagen = Madrid Bus 56.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Diego de León|Diego de León]]
+|fin = [[Numancia (Madrid)|Numancia]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,7 km
+|paradas = 22
+|primera_expedición = 06:25 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6056H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6056H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__56___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L56.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías}}
+La línea '''56''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Diego de León]] con el barrio de [[Numancia (Madrid)|Numancia]] ([[Puente de Vallecas]]).
+
+== Características ==
+
+Se trata de una línea radial que conecta el distrito de [[Salamanca (Madrid)|Salamanca]] con [[Puente de Vallecas]], operando con frecuencias altas al cruzar zonas comerciales y residenciales densas.
+
+Esta línea coincide en buena parte de su recorrido con la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid]], si bien tiene más puntos de parada.
+
+Fue puesta en servicio en 1965 sustituyendo a la línea 106 de trolebús, con la denominación Diego de León-Peña Prieta. Posteriormente se han realizado otras ampliaciones debido a las obras de las calles que recorre o cambios puntuales de cabecera.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/EMT-Madrid-prolonga-el-recorrido-de-la-linea-56-ha.aspx|título=EMT Madrid prolonga el recorrido de la línea 56 hasta el barrio vallecano de Numancia|fechaacceso=2026-09-03|autor=EMT Madrid|fecha=9 de marzo de 2026}}</ref>
+
+Desde el 9 de marzo de 2026, se amplía su recorrido desde el área intermodal de Puente de Vallecas al interior del barrio de [[Numancia (Madrid)|Numancia]], facilitando la conexión de este barrio con su hospital de referencia, el [[Hospital General Universitario Gregorio Marañón|Hospital Gregorio Marañón]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 08:00 
+|cada 5-10 minutos
+|-
+|De 08:00 a 19:00 
+|cada 4-6 minutos
+|-
+| De 19:00 a 21:00 || cada 5-8 minutos
+|-
+|De 21:00 a 23:00
+|cada 7-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00  || cada 12-20 minutos
+|-
+|De 10:00 a 21:00
+|cada 12-14 minutos
+|-
+| De 21:00 a 23:00 || cada 13-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 13-30 minutos
+|-
+|De 10:00 a 21:00
+|cada 13-16 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-19 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Numancia ===
+La línea inicia su recorrido en la calle Conde de Peñalver, junto al [[Hospital de La Princesa|Hospital de la Princesa]] y la [[estación de Diego de León]], desde la cual gira a la izquierda por la [[Calle de Juan Bravo (Madrid)|calle Juan Bravo]] para salir a la [[Calle de Francisco Silvela|calle Francisco Silvela]] girando a la derecha.
+
+Por la calle Francisco Silvela llega a la Plaza de Manuel Becerra, de la cual sale por la [[Calle del Doctor Esquerdo|calle Doctor Esquerdo]], que recorre entera hasta el cruce con la [[avenida de la Ciudad de Barcelona]].
+
+Tras llegar al Puente de Vallecas, toma la avenida de Peña Prieta para después girar por las calles Alfonso XIII y Santa Marta. Establece su cabecera en la calle del Doctor Lozano.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Numancia'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2224}} || Diego de León (C/ Conde de Peñalver frente al N.º 96) || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1247}}|| Juan Bravo-Francisco Silvela ||{{Línea/EMT Madrid|210}}
+| ||
+|-
+| {{Parada CRTM|811}} || Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|210}}|| ||
+|-
+| {{Parada CRTM|3829}} || Manuel Becerra (C/ Francisco Silvela, 1) || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|210}}|| rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1427}} || Manuel Becerra || {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E5}}
+|-
+| {{Parada CRTM|148}} || Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|150}} || Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1256}} || Hospital Gregorio Marañón || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|4712}} || Metro Sainz de Baranda  || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4714}} || Samaria || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1431}} || Nazaret || {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1433}} || Metro Conde de Casal || {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4716}} || Conde de Casal-Doctor Esquerdo || {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1435}} || Doctor Esquerdo-Cavanilles || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1437}}|| Pacífico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|156}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4325}}|| Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}}|| ||
+|-
+|{{Parada CRTM|1980}}
+|Peña Prieta
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|5540}}
+|Alfonso XIII-Peña Prieta
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}}
+|
+|
+|-
+|{{Parada CRTM|5541}}
+|Santa Marta-Alfonso XIII
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}}
+|
+|
+|-
+|{{Parada CRTM|51260}}
+|Doctor Lozano-Santa Marta
+|
+|
+|
+|}
+
+=== Sentido Diego de León ===
+La línea inicia su recorrido en la calle del Doctor Lozano. Desde ahí, gira por la calle Sierra Toledana para seguir después por el Camino de Valderribas y la avenida de Peña Prieta.
+
+A partir de aquí el recorrido de la línea es igual al de la ida pero en sentido contrario excepto al final, que la línea entra a la calle Conde de Peñalver girando directamente desde la calle Francisco Silvela sin pasar por la calle Juan Bravo.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Diego de León'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|51260}}
+|Doctor Lozano-Santa Marta
+|
+|
+|
+|-
+|{{Parada CRTM|3331}}
+|Sierra Toledana-Baltasar Santos
+|{{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|3316}}
+|Sierra Toledana-Camino Valderribas
+|{{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|3329}}
+|Camino Valderribas
+|{{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|1981}}
+|Peña Prieta
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|1979}}
+|Puente de Vallecas-Peña Prieta 
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}}
+|
+|
+|-
+|{{Parada CRTM|2057}}
+|Puente de Vallecas
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|3720}}||Pacífico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|156}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1436}} || Doctor Esquerdo-Cavanilles || {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|4717}} || Conde de Casal-Doctor Esquerdo || {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1434}} || Metro Conde de Casal || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1432}} || Nazaret || {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|4715}} || Samaria || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|4713}} || Metro Sainz de Baranda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}}|| {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1257}} || Hospital Gregorio Marañón || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|5822}} || Doctor Esquerdo-O'Donnell|| {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|151}} || Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} 
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|149}}|| Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1428}} || Manuel Becerra || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|782}} || Parque Eva Duarte || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|210}}||
+|
+|-
+| {{Parada CRTM|784}} || Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|210}}|| rowspan="2" | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2224}}|| Diego de León (C/ Conde de Peñalver frente al N.º 96) ||
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''56'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|56]]

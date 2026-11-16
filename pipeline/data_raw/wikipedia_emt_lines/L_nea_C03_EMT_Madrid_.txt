@@ -1,0 +1,164 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #00AECF
+|imagen = Bus línea C03 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]]
+|inicio = [[Estación de Puerta de Toledo|Puerta de Toledo]]
+|fin = [[Estación de Argüelles|Argüelles]]
+|por = [[las Rondas]] y [[Los Bulevares de Madrid|los Bulevares]]
+|sistema = [[Anexo:Líneas de la EMT Madrid|EMT Madrid]]
+|zonas_tarifarias = {{ZtM|A}}
+|operador = [[Empresa Municipal de Transportes de Madrid|EMT Madrid]]
+|autoridad = [[Consorcio Regional de Transportes de Madrid|CRTM]]
+|paradas = 21 (Ida)<br/>19 (Vuelta)
+|primera_expedición = 07:00
+|última_expedición = 23:00
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6363H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6363H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__363___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LC03.kmz KMZ Rutas CRTM]
+|longitud = 6,3 km (Ida)<br/>6 km (Vuelta)|estado=En servicio|circula=Todos los días|inauguración=15 de septiembre de 2020|depósitos=C.O. Fuencarral}}
+La línea '''<abbr title="léase «ce cero tres»">C03</abbr>''' (a efectos de numeración interna, ''363'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] conecta entre sí [[Puerta de Toledo (Madrid)|Puerta de Toledo]] con [[Estación de Argüelles|Argüelles]], en un trayecto que bordea Madrid Central por el este.
+
+== Características ==
+[[Archivo:C03 en Argüelles (Madrid) agosto 2021.jpg|alt=C03 en Argüelles (Madrid) agosto 2021|miniaturadeimagen|279x279px|C03 en Argüelles, agosto de 2021.]]
+Esta línea fue puesta en servicio el 15 de septiembre de 2020.<ref>{{cita web|url=https://archive.org/download/DossierLineaC03EMTMadrid/20200915-Nueva-Linea-C03.pdf|título=Dossier Nueva Línea C03|fecha=15 de septiembre de 2020|obra=EMT Madrid|fechaarchivo=17 de septiembre de 2020}}</ref><ref>{{cita noticia|título=Almeida anuncia seis nuevos carriles bici y la inauguración de la línea perimetral de la EMT el 15 de septiembre|url=https://www.abc.es/espana/madrid/abci-almeida-anuncia-seis-nuevos-carriles-bici-y-inauguracion-linea-perimetral-15-septiembre-202007101048_noticia.html|fechaacceso=13 de septiembre de 2020|obra=ABC|fecha=10 de julio de 2020}}</ref> Forma parte de las denominadas "líneas Cero", por lo que opera solamente con autobuses eléctricos, aunque a diferencia de las otras, es necesario pagar billete para usarla. Tiene una dotación de 8 autobuses de lunes a viernes y 6 autobuses los sábados, domingos y festivos.
+
+Comparte cabeceras con la [[línea 002 (EMT Madrid)|línea 002]], que atraviesa el distrito Centro en lugar de bordearlo.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#00AECF;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 07:00 a 08:00
+| cada 14-19 minutos
+|-
+|De 08:00 a 22:00
+| cada 12-16 minutos
+|-
+|De 22:00 a 23:00
+| cada 15-18 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 07:00 a 08:00
+| cada 15-25 minutos
+|-
+|De 08:00 a 23:00
+| cada 15-20 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 08:00
+|cada 16-25 minutos
+|-
+|De 08:00 a 23:00
+|cada 15-20 minutos
+|}
+== Recorrido y paradas ==
+La línea discurre junto a otras líneas por todo su recorrido, y tiene correspondencia en todas sus paradas: entre Puerta de Toledo y Embajadores comparte recorrido con las líneas [[Línea 60 (EMT Madrid)|60]], [[Línea 148 (EMT Madrid)|148]] y [[Línea C1 (EMT Madrid)|C1]]/[[Línea C2 (EMT Madrid)|C2]]; entre Embajadores y Atocha, con las líneas [[Línea 27 (EMT Madrid)|27]], [[Línea 34 (EMT Madrid)|34]], [[Línea 36 (EMT Madrid)|36]], [[Línea 119 (EMT Madrid)|119]] y [[Línea C1 (EMT Madrid)|C1]]/[[Línea C2 (EMT Madrid)|C2]]; entre Atocha y Cibeles con las líneas [[Línea 10 (EMT Madrid)|10]], [[Línea 14 (EMT Madrid)|14]], [[Línea 27 (EMT Madrid)|27]], [[Línea 34 (EMT Madrid)|34]], [[Línea 37 (EMT Madrid)|37]], [[Línea 45 (EMT Madrid)|45]], [[Línea E1 (EMT Madrid)|E1]] y [[Línea 001 (EMT Madrid)|001]]; entre Cibeles y Colón, con las líneas [[Línea 5 (EMT Madrid)|5]], [[Línea 14 (EMT Madrid)|14]], [[Línea 27 (EMT Madrid)|27]], [[Línea 45 (EMT Madrid)|45]], [[Línea 53 (EMT Madrid)|53]] y [[Línea 150 (EMT Madrid)|150]]; y por los bulevares, con las líneas [[Línea 21 (EMT Madrid)|21]] y [[Línea 002 (EMT Madrid)|002]].
+
+=== Sentido Argüelles ===
+La línea inicia su recorrido en la Puerta de Toledo, desde lo que antes era la cabecera de la línea 3. Sale de la glorieta tomando la Ronda de Toledo, que recorre entera hasta llegar a la Glorieta de Embajadores, que cruza para tomar las Rondas de Valencia y Atocha. Llega a la Glorieta del Emperador Carlos V, que atraviesa para tomar el Paseo del Prado. Recorre por completo este paseo y el de Recoletos hasta llegar a Colón, donde gira a la izquierda para recorrer los ''bulevares'', es decir, las calles Génova, Sagasta, Carranza y Alberto Aguilera. Antes de llegar a su cabecera de Argüelles, que comparte con la línea 002, toma la calle de Serrano Jover y una parte de Princesa.
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Argüelles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4870}}|| PUERTA DE TOLEDO || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2358}} || El Rastro || {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|2356}} || Embajadores-Ronda de Toledo || {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|321}} || Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} || ||
+|-
+| {{Parada CRTM|85}} || Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|4985}} || Reina Sofía || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>||[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]] [[Archivo:Madrid-MetroRENFE.svg|vínculo=|20x20px]]
+|-
+| {{Parada CRTM|82}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>||
+|-
+| {{Parada CRTM|5511}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|78}} || Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|5443}}|| Cibeles-Ayuntamiento || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} || rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} ||
+|-
+| {{Parada CRTM|65}} || Biblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small> ||
+|-
+| {{Parada CRTM|1232}} || Metro Colón || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> ||
+|-
+| {{Parada CRTM|1230}} || Alonso Martínez || {{Línea/EMT Madrid|21}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1228}} || Sagasta || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|1226}} || Bilbao || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|147}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small>||
+|-
+| {{Parada CRTM|1224}} || Metro San Bernardo || {{Línea/EMT Madrid|21}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de San Bernardo (Metro de Madrid)|San Bernardo]]</small>||
+|-
+| {{Parada CRTM|1325}} || Alberto Aguilera-Galileo || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|1221}} || Alberto Aguilera-Blasco de Garay || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|4137}} || Princesa-Centro Comercial || {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|289}} || ARGÜELLES (C/ Alberto Aguilera) || ||{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+=== Sentido Puerta de Toledo ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario.
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Puerta de Toledo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|289}} || ARGÜELLES (C/ Alberto Aguilera) || ||{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1222}} || Alberto Aguilera-Galileo || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|1223}} || Metro San Bernardo || {{Línea/EMT Madrid|21}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de San Bernardo (Metro de Madrid)|San Bernardo]]</small> ||
+|-
+| {{Parada CRTM|2967}} || Bilbao || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|147}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> ||
+|-
+| {{Parada CRTM|1227}} || Sagasta || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|37}} || ||
+|-
+| {{Parada CRTM|1229}} || Alonso Martínez || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|37}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|5627}} || Metro Colón || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|37}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small>||
+|-
+| {{Parada CRTM|68}} || Recoletos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small> ||
+|-
+| {{Parada CRTM|73}} || Cibeles || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} || rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>||
+|-
+| {{Parada CRTM|76}} || Banco de España || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|77}} || Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|79}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>||
+|-
+| {{Parada CRTM|83}} || Reina Sofía || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>||[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]] [[Archivo:Madrid-MetroRENFE.svg|vínculo=|20x20px]]
+|-
+| {{Parada CRTM|84}} || Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|320}} || Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} || rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> ||
+|-
+| {{Parada CRTM|2355}} || Embajadores || {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2357}} || El Rastro || {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|4870}}|| PUERTA DE TOLEDO || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''C03'''.
+Archivo:San Bernardo Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de San Bernardo (Metro de Madrid)|San Bernardo]] con los recorridos de las líneas de autobuses, entre las que aparece el '''C03'''.
+</gallery>
+
+== Referencias ==
+<references/>
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|0]]

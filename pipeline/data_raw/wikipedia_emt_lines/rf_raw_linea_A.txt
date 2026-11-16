@@ -1,0 +1,210 @@
+{{Ficha de transporte público/Bus
+|imagen = A EMT Madrid.jpg
+|ciudad = [[Madrid]] y [[Pozuelo de Alarcón]]
+|distritos = ''Madrid:'' [[Moncloa-Aravaca]]
+''Pozuelo de Alarcón:'' [[Pozuelo de Alarcón#Distritos municipales|Urbanizaciones y Colonias (II)]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Campus de Somosaguas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,0 km (Ida)
+8,9 km (Vuelta)
+|paradas = 6 (Ida)
+8 (Vuelta)
+|primera_expedición = 07:30 (Ida); 07:45 (Vuelta) (L-V Lectivos)
+07:45 (Ida); 08:00 (Vuelta) (L-V No lectivos + S)
+|última_expedición = 21:55 (Ida); 22:15 (Vuelta) (L-V Lectivos)
+20:50 (Ida); 21:10 (Vuelta) (L-V No lectivos)
+14:25 (Ida); 14:40 (Vuelta) (Sábados)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6093H1.pdf Horario Ida CRTM]
+[https://www.crtm.es/datos_lineas/horarios/6093H2.pdf Horario Vuelta CRTM]
+[https://www.crtm.es/6__93___ Información línea CRTM]
+[https://www.crtm.es/datos_lineas/KML/M6_LA.kmz KMZ Rutas CRTM]
+|circula = Lunes a sábados laborables
+|estado=En servicio|inauguración=13 de noviembre de 1969|depósitos=C.O. Fuencarral}}
+La línea '''A''' (a efectos de numeración interna, ''93'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que une [[Estación de Moncloa|Moncloa]] y el Campus de Somosaguas de la [[Universidad Complutense de Madrid]].
+== Historia ==
+La línea comenzó a prestar servicio el 13 de noviembre de 1969, día en que comenzaron las clases de cuarto y quinto de Económicas y de primero de Políticas en Somosaguas. Junto a la A, que iba desde Moncloa pasando por Ciudad Universitaria, Puerta de Hierro, carretera de Coruña y Aravaca; fue creada la línea H (originalmente denominada como C) que partía desde Campamento e iba por la carretera a Prado del Rey.{{cita noticia|título=De forma escalonada comenzarán las calses en la facultad de políticas, económicas y comerciales a partir del día 13|url=http://hemeroteca.lavanguardia.com/preview/1969/11/08/pagina-11/33590373/pdf.html?search=8%20de%20noviembre%20de%201969%20p%C3%A1gina%2011|fechaacceso=15 de noviembre de 2020|obra=La Vanguardia|fecha=8 de noviembre de 1969|página=11}}
+Al año siguiente, en 1970, se restableció la línea entre Moncloa y el Campus de Somosaguas, pero esta vez corriendo a cargo de una empresa privada. Los autobuses partían cada cuatro minutos de las cabeceras de las líneas, realizando únicamente dos paradas: en la sección de Políticas y en la de Económicas. El precio era de una peseta por viajero estudiante provisto de su tarjeta identificativa.La Vanguardia, 9 septiembre 1970, página 7
+Posteriormente la línea volvió a manos de la EMT.
+== Características ==
+Al igual que la línea [[Línea H (EMT Madrid)|H]], esta es una línea que sale del término municipal de [[Madrid]] para dar servicio a este Campus, que se encuentra en [[Pozuelo de Alarcón]]. Tiene carácter de línea exprés, con muy pocas paradas en su recorrido. En su tramo interurbano circula por las carreteras [[M-500]], [[M-503]] y M-508.
+La linea opera con autobuses sencillos, especialmente Citaros. Desde septiembre de 2026 empezó a operar, intercalados con los buses sencillos, buses articulados. Convirtiéndose en la cuarta línea regular diurna en tenerlos, junto al 27, 34 y 70, y la primera universitaria.
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Todo el año'''
+|- align="center"
+| colspan="2" style="background-color:LightSkyBlue;border-right: solid 4px #0079bc" |'''Moncloa > Somosaguas'''
+| colspan="2" style="background-color:LightSkyBlue" |'''Somosaguas > Moncloa'''
+|- align="center"
+| colspan="4" | '''Lunes a jueves laborables lectivos'''
+|-
+|De 07:30 a 20:00
+| style="border-right: solid 4px LightSkyBlue"|cada 2-6 minutos
+|De 07:45 a 10:00
+|cada 5-10 minutos
+|-
+| rowspan="2" |De 20:00 a 22:00
+| rowspan="2" style="border-right: solid 4px LightSkyBlue"|cada 6-10 minutos
+|De 10:00 a 20:00
+|cada 3-6 minutos
+|-
+|De 20:00 a 22:00
+|cada 4-10 minutos
+|- align="center"
+| colspan="4" |'''Viernes laborables lectivos'''
+|-
+|De 07:30 a 20:00
+|style="border-right: solid 4px LightSkyBlue"|cada 3-7 minutos
+|De 07:45 a 10:00
+|cada 6-10 minutos
+|-
+| rowspan="2" |De 20:00 a 22:00
+| rowspan="2" style="border-right: solid 4px LightSkyBlue"|cada 5-12 minutos
+|De 10:00 a 21:00
+|cada 3-7 minutos
+|-
+|De 21:00 a 22:00
+|cada 8-14 minutos
+|- align="center"
+| colspan="4" |'''Lunes a viernes laborables no lectivos'''
+|-
+|De 07:45 a 19:00
+|style="border-right: solid 4px LightSkyBlue"|cada 25-30 minutos
+|De 08:00 a 20:00
+|cada 30-35 minutos
+|-
+|De 19:00 a 21:00
+|style="border-right: solid 4px LightSkyBlue"|cada 45 minutos
+|De 20:00 a 21:00
+|cada 45 minutos
+|- align="center"
+| colspan="4" | '''Sábados laborables lectivos'''
+|-
+|De 08:00 a 14:00
+|style="border-right: solid 4px LightSkyBlue"|cada 30-40 minutos
+|De 08:00 a 14:00
+|cada 30-45 minutos
+|- align="center"
+| colspan="4" |'''Sábados laborables no lectivos'''
+|-
+|De 08:00 a 14:00
+|style="border-right: solid 4px LightSkyBlue"|cada 30-40 minutos
+|De 08:00 a 14:00
+|cada 30-45 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Campus de Somosaguas ===
+[[Archivo:Las líneas universitarias reducen servicio durante el verano 01.jpg|miniaturadeimagen|275x275px|Autobús de línea, ya desguazado, en Somosaguas.]]
+La línea A empieza su recorrido en el Paseo de Ruperto Chapí, junto al intercambiador de [[Estación de Moncloa|Moncloa]], bajando por el mismo hasta el [[Puente de los Franceses]] (2 paradas). En ese punto cruza el puente sobre la [[M-30]] y se incorpora a la [[M-500]].
+Circulando por la M-500 tiene una parada junto al Club de Campo, después llega hasta el desvío hacia la carretera [[M-503]], circulando por esta carretera hasta la primera rotonda, donde se incorpora a la carretera de Húmera (M-508), en dirección al Campus de Somosaguas, donde tiene dos paradas, una en la avenida de Húmera y otra dentro del campus, en el aparcamiento principal.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Campus de Somosaguas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Municipio
+!Otros
+|- align="center"
+| colspan="6" |''Paradas realizadas de lunes a viernes laborables''
+|-
+| {{Parada CRTM|5147}}|| MONCLOA (Pº Ruperto Chapí) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]|| rowspan="3" | [[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|3423}}
+|Ruperto Chapí
+|
+|
+|
+|-
+|{{Parada CRTM|3424}}
+|Puente de los Franceses
+|{{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}}
+|
+|
+|- align="center"
+| colspan="6" |''Paradas realizadas los sábados laborables''
+|-
+|{{Parada CRTM|2419}}
+|MONCLOA (Ejército del Aire)
+|{{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|162}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]
+| rowspan="3" |[[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|4306}}
+|Séneca-Antonio de Nebrija
+|{{Línea/EMT Madrid|U}}
+|
+|
+|-
+|{{Parada CRTM|4295}}
+|Puente de los Franceses
+|{{Línea/EMT Madrid|46}}
+|
+|
+|- align="center"
+| colspan="6" |''Paradas del recorrido común''
+|-
+| {{Parada CRTM|3425}} || Club de Campo || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} ||
+|[[Madrid]]
+|
+|-
+| {{Parada CRTM|6446}} || Húmera-Pueblo || {{Línea/EMT Madrid|H}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|658A}}|| || rowspan=2 | [[Pozuelo de Alarcón]]
+|
+|-
+| {{Parada CRTM|4299}} || SOMOSAGUAS (Aparcamiento Campus) || {{Línea/EMT Madrid|H}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MLM 2|M}} [[Estación de Campus de Somosaguas|Campus de Somosaguas]]
+|
+|}
+=== Sentido Moncloa ===
+La línea empieza su recorrido de vuelta en el aparcamiento del Campus de Somosaguas, con una parada frente a la Facultad de Políticas y Sociología antes de salir del recinto por la avenida de Húmera, al final de la cual se incorpora a la carretera M-508. Por esta carretera llega a la intersección con la carretera M-503, por la que se desvía en dirección a [[Madrid]].
+Al final de esta carretera se incorpora a la M-500 en dirección al [[Puente de los Franceses]] (1 parada), llegando al cual continúa su recorrido por la avenida de Séneca (2 paradas), que recorre entera, incorporándose al final a la [[Autovía del Noroeste]], por la que llega a Moncloa, donde gira a la derecha a su cabecera en el paseo de Ruperto Chapí.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Municipio
+!Otros
+|-
+| {{Parada CRTM|4299}} || SOMOSAGUAS (Aparcamiento Campus) || {{Línea/EMT Madrid|H}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MLM 2|M}} [[Estación de Campus de Somosaguas|Campus de Somosaguas]]|| rowspan="3" | [[Pozuelo de Alarcón]]
+|
+|-
+| {{Parada CRTM|4300}} || Políticas y Sociología || {{Línea/EMT Madrid|H}} ||
+|
+|-
+| {{Parada CRTM|6447}} || Húmera-Pueblo || {{Línea/EMT Madrid|H}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|658A}}||
+|
+|-
+| {{Parada CRTM|3426}} || Club de Campo || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} || || rowspan="4" | [[Madrid]]
+|
+|-
+| {{Parada CRTM|4198}}|| Puente de los Franceses || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} ||
+|
+|-
+|{{Parada CRTM|3448}}
+|Séneca-Martín Fierro
+|{{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|573}}
+|
+|
+|-
+| {{Parada CRTM|3449}}|| Avenida de la Memoria || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} {{Línea/Interurbanos Madrid|573}}||
+|
+|- align="center"
+| colspan="6" |''Terminal de línea de lunes a viernes laborables''
+|-
+| {{Parada CRTM|5147}} || MONCLOA (Pº Ruperto Chapí) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]
+|[[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- align="center"
+| colspan="6" |''Terminal de línea en sábados laborables''
+|-
+|{{Parada CRTM|5147}}
+|MONCLOA (Pº Ruperto Chapí)
+|
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]
+|[[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+== Referencias ==
+{{listaref}}
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|A]]

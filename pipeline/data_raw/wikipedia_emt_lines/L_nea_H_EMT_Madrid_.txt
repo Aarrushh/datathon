@@ -1,0 +1,150 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 4285 - Línea H.jpg
+|ciudad = [[Madrid]] y [[Pozuelo de Alarcón]]
+|distritos = ''Madrid:'' [[Latina (Madrid)|Latina]]<br/>''Pozuelo de Alarcón:'' [[Pozuelo de Alarcón#Distritos municipales|Urbanizaciones y Colonias (II)]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Aluche|Aluche]]
+|fin = [[Campus de Somosaguas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,5 km (Ida)<br/>7,0 km (Vuelta)
+|paradas = 7 (Ida)<br/>8 (Vuelta)
+|primera_expedición = 07:20 (Ida); 07:45 (Vuelta) (<abbr title="días lectivos">Lect.</abbr>)<br/>07:35 (Ida); 08:00 (Vuelta) (<abbr title="días no lectivos">No lect.</abbr>)
+|última_expedición = 21:55 (Ida); 22:15 (Vuelta) (<abbr title="días lectivos">Lect.</abbr>)<br/>20:45 (Ida); 21:10 (Vuelta) (<abbr title="días no lectivos">No lect.</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6096H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6096H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__96___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LH.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|estado=En servicio|depósitos=C.O. Carabanchel|inauguración=13 de noviembre de 1969}}
+{{no confundir|Línea H1 (EMT Madrid)}}
+La línea '''H''' (a efectos de numeración interna, ''96'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que une la [[estación de Aluche]] con el Campus de Somosaguas de la [[Universidad Complutense de Madrid]].
+
+== Características ==
+Al igual que la línea [[Línea A (EMT Madrid)|A]], esta es una línea que sale del [[término municipal]] de [[Madrid]] para dar servicio a este campus, que se encuentra en [[Pozuelo de Alarcón]]. Es una línea express que, como la A, tiene pocas paradas en su recorrido. En su tramo interurbano circula por las carreteras M-502 y M-508.
+
+La línea comenzó a prestar servicio el 13 de noviembre de 1969, día en que comenzaron las clases de cuarto y quinto de Económicas y de primero de Políticas en Somosaguas. Junto a la H (originalmente denominada C), que partía desde Campamento e iba por la carretera a Prado del Rey; fue creada la A, que iba desde Moncloa pasando por Ciudad Universitaria, Puerta de Hierro, carretera de Coruña y Aravaca.<ref>{{cita noticia|título=De  forma escalonada comenzarán las calses en la facultad de políticas, económicas y comerciales a partir del día 13|url=http://hemeroteca.lavanguardia.com/preview/1969/11/08/pagina-11/33590373/pdf.html?search=8%20de%20noviembre%20de%201969%20p%C3%A1gina%2011|fechaacceso=15 de noviembre de 2020|obra=La Vanguardia|fecha=8 de noviembre de 1969|página=11}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Todo el año'''
+|- align="center"
+| colspan="2" style="background-color:LightSkyBlue;border-right: solid 4px #0079bc" |'''Aluche > Somosaguas'''
+| colspan="2" style="background-color:LightSkyBlue" |'''Somosaguas > Aluche'''
+|- align="center"
+| colspan="4" | '''Lunes a jueves laborables lectivos'''
+|-
+|De 07:00 a 20:00
+| style="border-right: solid 4px LightSkyBlue"|cada 5-10 minutos
+|De 07:00 a 20:00
+|cada 7-20 minutos
+|-
+|De 20:00 a 22:00
+| style="border-right: solid 4px LightSkyBlue" |cada 10-19 minutos
+|De 20:00 a 22:00
+|cada 10-14 minutos
+|- align="center"
+| colspan="4" |'''Viernes laborables lectivos'''
+|-
+|De 07:00 a 20:00
+|style="border-right: solid 4px LightSkyBlue"|cada 5-13 minutos
+|De 07:00 a 20:00
+|cada 8-20 minutos
+|-
+|De 20:00 a 22:00
+| style="border-right: solid 4px LightSkyBlue" |cada 14-25 minutos
+|De 20:00 a 22:00
+|cada 10-20 minutos
+|- align="center"
+| colspan="4" |'''Lunes a viernes laborables no lectivos'''
+|-
+|De 07:35 a 17:10
+|style="border-right: solid 4px LightSkyBlue"|cada 25-30 minutos
+|De 08:00 a 18:10
+|cada 25-30 minutos
+|-
+|De 17:10 a 20:45
+|style="border-right: solid 4px LightSkyBlue"|cada 35-45 minutos
+|De 18:10 a 21:10
+|cada 45 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Campus de Somosaguas ===
+[[Archivo:Cuatro líneas universitarias de EMT dejan de prestar servicio con la llegada del verano 01.jpg|miniaturadeimagen|275x275px|Autobús de línea propulsado por etanol, ya desguazado.]]
+La línea H empieza su recorrido en el intercambiador de [[Estación de Aluche|Aluche]], saliendo desde la isleta de dársenas hacia la calle Maqueda.
+
+Sube por la calle Maqueda (1 parada) hasta el final de la misma, donde gira a la izquierda por la calle Seseña para incorporarse a la avenida del Padre Piquer (2 paradas), que recorre hasta el cruce con la avenida de los Poblados, a la cual se incorpora en dirección noroeste.
+
+Una vez en la avenida, sigue circulando por su prolongación natural, la Carretera de Carabanchel a Aravaca (M-502), donde tiene 1 parada junto a la [[estación de Colonia Jardín]].
+
+A partir de aquí, al abandonar el [[término municipal]] de [[Madrid]], no tiene más paradas hasta llegar al campus de Somosaguas por las carreteras M-502 y M-508. Una vez en el Campus de Somosaguas tiene dos paradas, una en la avenida de Húmera y otra dentro del campus en el aparcamiento principal.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Campus de Somosaguas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Municipio
+!Otros
+|-
+| {{Parada CRTM|5686}}|| ALUCHE (Intercambiador) || || {{FFCC|MM 5|M}} {{FFCC|CM 5}} [[Estación de Aluche|<small>Aluche</small>]]|| rowspan="5" | [[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4301}} || Maqueda-Tembleque || {{Línea/Interurbanos Madrid|562}} {{Línea/Interurbanos Madrid|564}} ||
+|
+|-
+| {{Parada CRTM|4303}} || Campamento || {{Línea/Interurbanos Madrid|560}} {{Línea/Interurbanos Madrid|562}} {{Línea/Interurbanos Madrid|564}} || {{FFCC|MM 5|M}} [[Estación de Campamento|<small>Campamento</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3208}} || Empalme || {{Línea/EMT Madrid|131}} || {{FFCC|MM 5|M}} [[Estación de Empalme|<small>Empalme</small>]]
+|
+|-
+| {{Parada CRTM|4302}} || Colonia Jardín || || {{FFCC|MM 10|M}} {{FFCC|MLM 2|M}} {{FFCC|MLM 3|M}} [[Estación de Colonia Jardín|<small>Colonia Jardín</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|6446}} || Húmera-Pueblo || {{Línea/EMT Madrid|A}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|658A}}|| || rowspan=2 | [[Pozuelo de Alarcón]]
+|
+|-
+| {{Parada CRTM|4299}} || SOMOSAGUAS (Aparcamiento Campus) || {{Línea/EMT Madrid|A}} || {{FFCC|MLM 2|M}} [[Estación de Campus de Somosaguas|<small>Campus de Somosaguas</small>]]
+|
+|}
+
+=== Sentido Aluche ===
+La línea empieza su recorrido de vuelta junto al aparcamiento del campus de Somosaguas, con una parada frente a la Facultad de Políticas y Sociología antes de salir del recinto por la avenida de Húmera, que recorre hasta desembocar en la carretera M-508. Por esta carretera sale en dirección sur hasta la intersección con la carretera M-502, por la que continúa en dirección a Aluche.
+
+Circula por esta carretera hacia el sur parando junto a la [[estación de Colonia Jardín]], pasando bajo la [[A-5]] (1 parada), y continuando por la avenida de los Poblados (2 paradas) hasta llegar al intercambiador de Aluche.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Aluche'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Municipio
+!Otros
+|-
+| {{Parada CRTM|4299}}|| SOMOSAGUAS (Aparcamiento Campus) || {{Línea/EMT Madrid|A}} || {{FFCC|MLM 2|M}} [[Estación de Campus de Somosaguas|<small>Campus de Somosaguas</small>]]|| rowspan="3" | [[Pozuelo de Alarcón]]
+|
+|-
+| {{Parada CRTM|4300}}|| Políticas y Sociología || {{Línea/EMT Madrid|A}} || 
+|
+|-
+| {{Parada CRTM|6447}}|| Húmera-Pueblo || {{Línea/EMT Madrid|A}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|658A}}||
+|
+|-
+| {{Parada CRTM|5325}} || Colonia Jardín || {{Línea/EMT Madrid|65}}|| {{FFCC|MM 10|M}} {{FFCC|MLM 2|M}} {{FFCC|MLM 3|M}} [[Estación de Colonia Jardín|<small>Colonia Jardín</small>]]|| rowspan="5" | [[Madrid]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5731}} || Sebastián Álvaro || || 
+|
+|-
+| {{Parada CRTM|3592}} || Avenida de los Poblados-Empalme || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}} {{Línea/Interurbanos Madrid|561}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|561B}} {{Línea/Interurbanos Madrid|562}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|564}} {{Línea/Interurbanos Madrid|571}} {{Línea/Interurbanos Madrid|572}} {{Línea/Interurbanos Madrid|574}} {{Línea/Interurbanos Madrid|591}}|| {{FFCC|MM 5|M}} [[Estación de Empalme|<small>Empalme</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3209}} || Avenida de los Poblados-Aluche || {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|561}} {{Línea/Interurbanos Madrid|561A}} {{Línea/Interurbanos Madrid|561B}} {{Línea/Interurbanos Madrid|562}} {{Línea/Interurbanos Madrid|563}} {{Línea/Interurbanos Madrid|564}}||
+|
+|-
+| {{Parada CRTM|5686}}|| ALUCHE (Intercambiador) ||
+|{{FFCC|MM 5|M}} {{FFCC|CM 5}} [[Estación de Aluche|<small>Aluche</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|H]]

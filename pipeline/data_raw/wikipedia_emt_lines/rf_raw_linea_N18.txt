@@ -1,0 +1,423 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Citaro G (EMT Madrid).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Las Águilas]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 33
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (D-J, F)
+00:00 (Ida) 23:30 (Vuelta) (VS, vF)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (D-J, F)
+05:45 (Ida) 05:30 (Vuelta) (V)
+07:00 (Ida) 06:15 (Vuelta) (S, vF)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6518H1.pdf Horario Ida CRTM]
+[https://www.crtm.es/datos_lineas/horarios/6518H2.pdf Horario Vuelta CRTM]
+[https://www.crtm.es/6_N_518___ Información línea CRTM]
+[https://www.crtm.es/datos_lineas/KML/M6_LN18.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N18''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Las Águilas]]. Sigue un recorrido similar a las líneas 31 y 138 diurnas.
+== Características ==
+La línea empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo.
+Las noches de los viernes, sábados y vísperas de festivo la línea está dotada con autobuses articulados, en vez de los habituales autobuses estándar.
+Desde el 29 de noviembre de 2023, la línea se amplía para prestar servicio al barrio de [[Las Águilas]].
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px #ffd511" |'''Cibeles > Las Águilas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Las Águilas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00
+35
+|10
+45
+|20
+55
+|30
+|05
+40
+|15
+|
+| style="border-right: solid 4px #ffd511" |
+|40
+|15
+50
+|25
+|00
+35
+|10
+45
+|20
+|00
+45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px #ffd511" |'''Cibeles > Las Águilas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Las Águilas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00
+20
+35
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+25
+45
+|'''15'''
+| style="border-right: solid 4px #ffd511" |'''00'''
+|30
+55
+|20
+40
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+25
+40
+55
+|10
+30
+'''50'''
+|'''15'''
+|- align="center"
+| colspan="16" |'''Sólo sábados y vísperas de festivo'''
+|}
+== Recorrido y paradas ==
+=== Sentido Las Águilas ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Las Águilas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|69}}|| CIBELES || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N19}}|| {{FFCC|MM 2|M}} [[Estación de Banco de España|Banco de España]]
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|5137}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} [[Estación de Gran Vía|Gran Vía]] {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} [[Estación de Sol|Sol]]
+|
+|-
+| {{Parada CRTM|9}}|| Gran Vía-Callao || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} [[Estación de Callao|Callao]]
+|
+|-
+| {{Parada CRTM|168}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 2|M}} [[Estación de Santo Domingo|Santo Domingo]]
+|
+|-
+| {{Parada CRTM|170}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} ||{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|
+|-
+| {{Parada CRTM|599}}|| Jardines de Sabatini || {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|NC2}}||
+|
+|-
+|{{Parada CRTM|603}}
+|Príncipe Pío
+|{{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}
+|{{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} [[Estación de Príncipe Pío|Príncipe Pío]]
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|4070}}|| Glorieta de San Vicente || {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|NC2}}
+|
+|
+|-
+| {{Parada CRTM|608}}|| Puente de Segovia || {{Línea/EMT Madrid N|N19}}||
+|
+|-
+| {{Parada CRTM|871}}|| Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid N|N19}}||
+|
+|-
+| {{Parada CRTM|4542}}|| Metro Puerta del Ángel || || {{FFCC|MM 6|M}} [[Estación de Puerta del Ángel|Puerta del Ángel]]
+|
+|-
+| {{Parada CRTM|1454}}|| Caramuel-Antillón || ||
+|
+|-
+| {{Parada CRTM|4633}}|| Caramuel-Sepúlveda (Pº Olivos) || ||
+|
+|-
+| {{Parada CRTM|1459}}|| Sepúlveda-María del Carmen || ||
+|
+|-
+| {{Parada CRTM|1463}}|| Sepúlveda-Apóstoles || ||
+|
+|-
+| {{Parada CRTM|1467}}|| Lucero (C/ Sepúlveda, 172) || || {{FFCC|MM 6|M}} [[Estación de Lucero|Lucero]]
+|
+|-
+| {{Parada CRTM|1471}}|| Sepúlveda-Castroserna || {{Línea/EMT Madrid N|N19}}||
+|
+|-
+| {{Parada CRTM|1474}}|| Sepúlveda-Concejal Francisco Jiménez || {{Línea/EMT Madrid N|N19}}||
+|
+|-
+| {{Parada CRTM|4782}}||Concejal Francisco Jiménez-Carboneras
+| ||
+|
+|-
+| {{Parada CRTM|5094}}|| Laguna || || {{FFCC|MM 6|M}} {{FFCC|CM 5}} [[Estación de Laguna|Laguna]]
+|
+|-
+| {{Parada CRTM|621}}|| Los Cármenes || ||
+|
+|-
+| {{Parada CRTM|623}}|| Duquesa de Parcent || ||
+|
+|-
+| {{Parada CRTM|625}}|| Duquesa de Parcent-Cuart de Poblet || ||
+|
+|-
+| {{Parada CRTM|5178}}|| Camarena-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|629}}|| Camarena-Illescas || ||
+|
+|-
+| {{Parada CRTM|631}}|| Illescas-Valmojado || ||
+|
+|-
+| {{Parada CRTM|3416}}|| Tembleque-Illescas || ||
+|
+|-
+| {{Parada CRTM|3417}}|| Maqueda || ||
+|
+|-
+| {{Parada CRTM|575}}|| Intercambiador de Aluche || || {{FFCC|MM 5|M}} {{FFCC|CM 5}} [[Estación de Aluche|Aluche]]
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N26}}
+|-
+|{{Parada CRTM|4505}}
+|Junta Municipal Latina
+|
+|
+|
+|-
+|{{Parada CRTM|655}}
+|Avenida de las Águilas-José de Cadalso
+|
+|
+|
+|-
+|{{Parada CRTM|373}}
+|Las Águilas
+|
+|
+|
+|}
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|373}}
+|Las Águilas
+|
+|
+|
+|-
+|{{Parada CRTM|371}}
+|Las Águilas Cercanías
+|
+|{{FFCC|CM 5}} [[Estación de Las Águilas|Las Águilas]]
+|
+|-
+|{{Parada CRTM|654}}
+|Avenida de las Águilas-José de Cadalso
+|
+|
+|
+|-
+|{{Parada CRTM|4504}}
+|Junta Municipal Latina
+|
+|
+|
+|-
+| {{Parada CRTM|5064}}|| Aluche (Intercambiador) || {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 5|M}} {{FFCC|CM 5}} [[Estación de Aluche|Aluche]]
+|
+|-
+| {{Parada CRTM|2276}} || Camarena-Ocaña || ||
+|
+|-
+| {{Parada CRTM|2274}} || Camarena-Sagrada Familia || ||
+|
+|-
+| {{Parada CRTM|2272}} || Camarena-Puerto Chico || ||
+|
+|-
+| {{Parada CRTM|630}} || Camarena-Illescas || ||
+|
+|-
+| {{Parada CRTM|5179}} || Camarena-Centro de Salud || ||
+|
+|-
+| {{Parada CRTM|626}} || Duquesa de Parcent-Cuart de Poblet || ||
+|
+|-
+| {{Parada CRTM|624}} || Duquesa de Parcent || ||
+|
+|-
+| {{Parada CRTM|622}} || Los Cármenes || ||
+|
+|-
+| {{Parada CRTM|2262}} || Laguna || || {{FFCC|MM 6|M}} {{FFCC|CM 5}} [[Estación de Laguna|Laguna]]
+|
+|-
+| {{Parada CRTM|2258}}||Concejal Francisco Jiménez-Carboneras
+| ||
+|
+|-
+|{{Parada CRTM|1475}}
+|Sepúlveda-Concejal Francisco Jiménez
+|{{Línea/EMT Madrid N|N19}}
+|
+|
+|-
+|{{Parada CRTM|1470}}
+|Sepúlveda-Cebreros
+|
+|
+|
+|-
+|{{Parada CRTM|1468}}
+|Lucero
+|
+|{{FFCC|MM 6|M}} [[Estación de Lucero|Lucero]]
+|
+|-
+|{{Parada CRTM|1464}}
+|Sepúlveda-Apóstoles
+|
+|
+|
+|-
+|{{Parada CRTM|1460}}
+|Sepúlveda-María del Carmen
+|
+|
+|
+|-
+|{{Parada CRTM|4634}}
+|Caramuel-Sepúlveda
+|
+|
+|
+|-
+|{{Parada CRTM|1455}}
+|Caramuel-Antillón
+|
+|
+|
+|-
+|{{Parada CRTM|1456}}
+|Metro Puerta del Ángel
+|
+|{{FFCC|MM 6|M}} [[Estación de Puerta del Ángel|Puerta del Ángel]]
+|
+|-
+| {{Parada CRTM|872}}|| Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid N|N19}}||
+|
+|-
+| {{Parada CRTM|609}}|| Puente de Segovia || {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|NC1}}||
+|
+|-
+| {{Parada CRTM|604}}|| Príncipe Pío || {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}|| {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} [[Estación de Príncipe Pío|Príncipe Pío]]
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|742}}|| Jardines de Sabatini || {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|NC1}}||
+|
+|-
+|{{Parada CRTM|171}}
+|Gran Vía-Plaza de España
+|{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|
+|-
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 2|M}} [[Estación de Santo Domingo|Santo Domingo]]
+|
+|-
+| {{Parada CRTM|723}}|| Gran Vía-Callao || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} [[Estación de Callao|Callao]]
+|
+|-
+| {{Parada CRTM|724}} || Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} [[Estación de Gran Vía|Gran Vía]] {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} [[Estación de Sol|Sol]]
+|
+|-
+| {{Parada CRTM|5138}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+| {{Parada CRTM|69}} || CIBELES || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N19}} || {{FFCC|MM 2|M}} [[Estación de Banco de España|Banco de España]]
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N18]]

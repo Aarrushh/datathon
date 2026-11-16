@@ -1,0 +1,328 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N8 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Estación de Pavones|Pavones]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 34 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6508H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6508H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_508___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN8.kmz KMZ Rutas CRTM]
+|anterior=[[Línea N7 (EMT Madrid)]]|siguiente=[[Línea N9 (EMT Madrid)]]|estado=En servicio|circula=Todos los días}}
+La línea '''N8''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Estación de Pavones|Pavones]] ([[Moratalaz]]). Tiene un recorrido similar al de las líneas diurnas [[Línea 20 (EMT Madrid)|20]], [[Línea 30 (EMT Madrid)|30]], [[Línea 32 (EMT Madrid)|32]], [[Línea 140 (EMT Madrid)|140]], [[Línea 142 (EMT Madrid)|142]] y [[Línea 144 (EMT Madrid)|144]].
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo.
+
+La primitiva N8 (creada en octubre de 1974) unía la [[Plaza de Cibeles]] con Cuatro Vientos, cubriendo entonces la línea [[Línea N3 (EMT Madrid)|N3]] por las noches el distrito de [[Moratalaz]].
+
+Con la ampliación de 11 a 20 líneas en mayo de 1994, la línea N8 pasó a tener el itinerario ''Pza. Cibeles - Vallecas'', siendo entonces la línea [[Línea N7 (EMT Madrid)|N7]] ''Pza. Cibeles - Vicálvaro'' la que tenía un recorrido similar al de la actual N8.
+
+Finalmente, en la ampliación de 20 a 26 líneas nocturnas en octubre de 2002, línea N8 pasa a circular por [[Moratalaz]] como lo hacía la [[Línea N7 (EMT Madrid)|N7]] y establece su cabecera en el nuevo barrio de Valdebernardo ([[Vicálvaro]]).
+
+A partir de marzo de 2022, la línea pertenece a las cocheras de Entrevías, en el distrito de [[Puente de Vallecas]]. Anteriormente, la línea estaba en las cocheras de La Elipa, pero por su cierre por reformas es obligada a trasladarse.
+
+Dentro de [[Moratalaz]] y [[Valdebernardo]], la parte final de la línea forma un circuito neutralizado, pasando por zonas muy diferentes en cada sentido de circulación, por lo que a partir del inicio del mismo, un viajero puede seguir viaje más allá de la cabecera sin necesidad de volver a picar billete. Esto es así hasta el 29 de noviembre de 2023, donde se elimina el circuito neutralizado, pasando a hacer el mismo recorrido tanto a la ida como a la vuelta, y estableciendo cabecera en el intercambiador de Pavones. 
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Pavones'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Pavones > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Pavones'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Pavones > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+
+=== Sentido Pavones ===
+Partiendo de la [[Plaza de Cibeles]], la línea toma la [[calle de Alcalá]] en dirección este pasando junto a la [[Puerta de Alcalá]], tras la cual se desvía por la calle O'Donnell hasta la intersección con la Avenida de Menéndez Pelayo, girando a la derecha por la misma.
+
+La línea circula por esta avenida junto al [[Parque del Retiro]] hasta girar a la izquierda por la calle Alcalde Sainz de Baranda, por la que circula hasta la intersección con la calle Doctor Esquerdo, donde gira a la derecha para incorporarse a la misma. Baja entonces por Doctor Esquerdo hasta girar a la izquierda por la calle Los Astros, entrando en el barrio de la Estrella.
+
+Al final de la calle Los Astros, desemboca en Estrella Polar, por la que circula hasta llegar al puente que franquea la [[M-30]], por el que cruza entrando en el distrito de [[Moratalaz]] por el Camino de los Vinateros.
+
+Dentro de [[Moratalaz]], la línea sube por el Camino de Vinateros hasta la intersección con la calle del Arroyo de la Media Legua, donde gira a la derecha para incorporarse a ésta, girando poco después a la izquierda por la calle Entrearroyos, que recorre entera hasta la Plaza del Corregidor Sancho de Córdoba, donde toma la calle Arroyo de las Pilillas, que la lleva hasta la Plaza del Encuentro.
+
+Al llegar a la Plaza del Encuentro, sale por la calle Hacienda de Pavones, que recorre hasta la Plaza del Conde de Maceda y Taboada, donde gira a la derecha por la calle Pico de Artilleros, que recorre hasta el final de la misma en la calle Encomienda de Palacios, girando a la izquierda para incorporarse a la misma.
+
+Recorre Encomienda de Palacios hasta el cruce con Fuente Carrantona, calle por la que circula después girando a la izquierda. Aquí empieza el circuito neutralizado. Por Fuente Carrantona llega hasta la intersección con la calle Luis de Hoyos Sainz, donde gira a la izquierda para circular por esta calle hasta la intersección con la calle Pico de Artilleros, que recorre hasta el final (Plaza del Corregidor Licenciado Antonio de Mena), tomando a continuación la Avenida del Doctor García Tapia.
+
+Por esta avenida circula en dirección a [[Valdebernardo]] hasta la intersección con el Bulevar Indalecio Prieto, por el que circula girando a la derecha, en la intersección con la calle Juglares. Se dirige por este bulevar hasta la intersección con el Bulevar José Prat, girando a la derecha para incorporarse al mismo.
+
+Por este bulevar sale de Valdebernardo cruzando sobre la M-40 por un puente y entra de nuevo en [[Moratalaz]] por la calle Hacienda de Pavones, que recorre hasta el intercambiador de Pavones, donde establece su cabecera.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Pavones'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] !! Otros
+|-
+| {{Parada CRTM|3655}}|| Cibeles || Paseo del Prado-Plaza de Cibeles || [[Paseo del Prado]] Nº1 || {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|162}}|| Puerta de Alcalá-Retiro || Puerta de Alcalá || [[Plaza de la Independencia (Madrid)|Plaza de la Independencia]] S/Nº || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid N|N7}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> ||
+|-
+| {{Parada CRTM|159}}|| O'Donnell-Retiro || O'Donnell-Av.Menéndez Pelayo || [[Calle de O'Donnell]] Nº1 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|195}}|| Menéndez Pelayo-Menorca || Av.Menéndez Pelayo-Menorca || Avenida de [[Marcelino Menéndez Pelayo|Menéndez Pelayo]] Nº19 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|196}} || Menéndez Pelayo-Sáinz de Baranda || Alcalde Sáinz de Baranda || Calle del [[Pedro Sainz de Baranda (político)|Alcalde Sáinz de Baranda]] Nº16 || {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> ||
+|-
+| {{Parada CRTM|2160}}|| Sáinz de Baranda-Maiquez || Sáinz de Baranda-Máiquez || Calle del [[Pedro Sainz de Baranda (político)|Alcalde Sáinz de Baranda]] Nº40 || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4712}} || Metro Sainz de Baranda  || Dr.Esquerdo-Sáinz de Baranda || [[Calle del Doctor Esquerdo]] S/Nº || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N8}} {{Línea/EMT Madrid N|NC1}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || {{FFCC|Andando|20}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|4714}} || Samaria || Dr.Esquerdo-Samaria || [[Calle del Doctor Esquerdo]] Nº72 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|822}}||  Astros || Los Astros-Cruz del Sur || Calle de los Astros Nº2 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|824}}|| Estrella || Estrella Polar-Pez Austral || Calle de la [[Estrella polar|Estrella Polar]] S/Nº || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|826}}|| Vinateros-Centro Comercial || Cº Vinateros-M30 || Calle del Camino de los Vinateros Nº12 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Estrella|Estrella]]</small> || 
+|-
+| {{Parada CRTM|1260}}|| Vinateros-Media Legua || Cº Vinateros-Arroyo Media Legua || Calle del Camino de los Vinateros Nº38 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1262}}|| Media Legua || Arroyo de la Media Legua || Calle del Arroyo de la Media Legua Nº46 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1264}}|| Entrearroyos || Entrearroyos || Calle de Entre Arroyos Nº84 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1266}} || Corregidor Sancho de Córdoba || Pza.Corr.Sancho Córdoba || Plaza del [[Sancho de Córdoba|Corregidor Sancho de Córdoba]] Nº10 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|853}}|| Plaza del Encuentro || Hacienda Pavones-Pza.Encuentro || Calle de la Hacienda de Pavones Nº4 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|837}}|| Hacienda de Pavones-Alonso de Tobar || Hacienda Pavones-Alonso Tobar || Calle de la Hacienda de Pavones Nº8 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|838}}|| Hacienda de Pavones-Cañada || Hacienda de Pavones-Cañada || Calle de la Hacienda de Pavones Nº8 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|51014}}|| Pico de Artilleros-Corregidor Conde Maceda || Pico de los Artilleros-Pza.Conde Maceda y Taboada || Calle del Pico de los Artilleros Nº156 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1995}}|| Encomienda de Palacios-Pico Artilleros || Encomienda Palacios-Pico Artilleros || Calle de la Encomienda de Palacios Nº146 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1996}}|| Encomienda de Palacios-Tacona || Encomienda Palacios-Tacona || Calle de la Encomienda de Palacios Nº250 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|848}} || Fuente Carrantona-Encomienda de Palacios || Fte.Carrantona-Encomienda Palacios || Calle de la Fuente Carrantona Nº6 || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|3334}} || Fuente Carrantona-Hacienda de Pavones || Fte.Carrantona-Hacienda Pavones || Calle de la Fuente Carrantona S/Nº || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || 
+|-
+| {{Parada CRTM|1056}} || Fuente Carrantona-Luis de Hoyos || Fte.Carrantona-Luis Hoyos Sáinz || Calle de la Fuente Carrantona Nº16 || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|2289}} || Luis de Hoyos || Luis de Hoyos Sáinz Nº52 || Calle de [[Luis de Hoyos Sainz|Luis de Hoyos Sáinz]] Nº52 || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4641}} || Pico Artilleros || Pico de los Artilleros || Calle del Pico de los Artilleros Nº13 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+|{{Parada CRTM|1272}}
+|Pico Artilleros-García Tapia
+|Pico Artilleros-Pza.Corr.Lic.A.Mena
+|Calle del Pico de los Artilleros Nº2
+|{{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}}
+|
+|
+|-
+| {{Parada CRTM|1274}} || García Tapia-Molina de Segura || Dr.García Tapia-Molina de Segura || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº133 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+|{{Parada CRTM|5884}}
+|García Tapia-Oberón
+|Dr.García Tapia-Oberón
+|Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº210
+|{{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}}
+|
+|
+|-
+| {{Parada CRTM|1278}} || Fuente Carrantona-García Tapia || Dr.García Tapia Nº216 || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº216 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || || {{FFCC|Andando|20}} {{Línea/Interurbanos Madrid N|N203}}
+|-
+| {{Parada CRTM|4757}} || García Tapia-Laponia || Dr.García Tapia-Laponia || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº226 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1829}} || Valdebernardo || Indalecio Prieto-Juglares || Bulevar de [[Indalecio Prieto]] Nº16 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1827}} || Indalecio Prieto-Los Pinillas || Indalecio Prieto-Los Pinillas || Bulevar de [[Indalecio Prieto]] Nº26 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small> ||
+|-
+|{{Parada CRTM|3498}} || Indalecio Prieto-José Prat || José Prat-Indalecio Prieto || Bulevar de [[José Prat]] Nº15 || {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4374}}|| Centro de Salud Pavones || Hacienda Pavones-Luis Hoyos Sáinz || Calle de la Hacienda de Pavones Nº261 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4422}}|| Pavones || Área Intermodal de Pavones || Calle de la Hacienda de Pavones Nº342 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || 
+|}
+
+=== Sentido Plaza de Cibeles ===
+El recorrido es igual a la ida pero en sentido contrario excepto el paso por Alcalde Sainz de Baranda, que en este sentido es por la calle Ibiza, así como la llegada a la [[Plaza de Cibeles]], tomando desde la [[Puerta de Alcalá]] las calles Alfonso XII y Montalbán.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] !! Otros
+|-
+| {{Parada CRTM|4422}}|| Pavones || Área Intermodal de Pavones || Calle de la Hacienda de Pavones Nº342 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || 
+|-
+| {{Parada CRTM|4373}}|| Centro de Salud Pavones || Hacienda Pavones-Centro de Salud || Calle de la Hacienda de Pavones Nº271 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|3498}}|| José Prat-Indalecio Prieto || Bulevar José Prat-Indalecio Prieto || Bulevar de [[José Prat]] Nº18 || {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1826}} || Indalecio Prieto-Los Pinillas || Indalecio Prieto-Los Pinillas || Bulevar de [[Indalecio Prieto]] Nº27 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small> ||
+|-
+| {{Parada CRTM|1828}} || Indalecio Prieto-Los Juglares || Indalecio Prieto-Juglares || Bulevar de [[Indalecio Prieto]] Nº13 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4758}} || García Tapia-Laponia || Dr.García Tapia-Rabat || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº161 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1327}} || Fuente Carrantona-García Tapia || Dr.García Tapia-Fte.Carrantona || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº155 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || || {{FFCC|Andando|20}} {{Línea/Interurbanos Madrid N|N203}}
+|-
+|{{Parada CRTM|1277}}
+|García Tapia-Oberón
+|Dr.García Tapia-Fobos
+|Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº147
+|{{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}}
+|
+|
+|-
+| {{Parada CRTM|1275}} || García Tapia-Molina de Segura || Dr.García Tapia-José Bergamín || Avenida del [[Antonio García Tapia|Doctor García Tapia]] Nº133 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+|{{Parada CRTM|1273}}
+|Corregidor Antonio Mena
+|Pza.Corr.Licenciado A.Mena
+|Calle del Pico de los Artilleros Nº2
+|{{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}}
+|
+|
+|-
+| {{Parada CRTM|4640}} || Pico Artilleros || Pico de los Artilleros || Calle del Pico de los Artilleros Nº52 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|2289}} || Luis de Hoyos || Luis de Hoyos Sáinz Nº52 || Calle de [[Luis de Hoyos Sainz|Luis de Hoyos Sáinz]] Nº50 || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1057}} || Fuente Carrantona-Luis de Hoyos || Fte.Carrantona-Luis Hoyos Sáinz || Calle de la Fuente Carrantona Nº11 || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1057}} || Fuente Carrantona-Hacienda de Pavones || Fte.Carrantona-Hacienda Pavones || Calle de la Fuente Carrantona Nº7 || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> ||
+|-
+| {{Parada CRTM|3336}} || Fuente Carrantona-Encomienda de Palacios || Fuente Carrantona-Encomienda de Palacios || Calle de la Fuente Carrantona S/Nº || {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|144}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|849}} || Encomienda de Palacios-Tacona || Encomienda Palacios-Tacona || Calle de la Encomienda de Palacios Nº189 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|850}} || Encomienda de Palacios-Pico Artilleros || Encomienda Palacios-Pico Artilleros || Calle de la Encomienda de Palacios Nº189 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|51013}} || Hacienda de Pavones-Corregidor Conde Maceda || Hacienda de Pavones-Pza. Conde de Maceda y Taboada || Calle de la Hacienda de Pavones Nº109 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|839}} || Hacienda de Pavones-Cañada || Hacienda Pavones-Cañada || Calle de la Hacienda de Pavones Nº93 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|851}} || Hacienda de Pavones-Alonso de Tobar || Hacienda Pavones Nº 15 || Calle de la Hacienda de Pavones Nº19 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|852}} || Plaza del Encuentro || Pza.del Encuentro || Plaza del Encuentro Nº1 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4475}} || Corregidor Sancho de Córdoba || Entrearroyos-Corr.Sancho Córdoba || Calle de Entre Arroyos Nº33 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1265}} || Entrearroyos || Entrearroyos-Iglesia || Calle de Entre Arroyos Nº17 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1263}} || Media Legua || Arroyo Media Legua-Entrearroyos || Calle del Arroyo de la Media Legua Nº46 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|1261}} || Vinateros-Media Legua || Cº Vinateros-Arroyo Media Legua || Calle del Camino de los Vinateros Nº29 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|827}} || Vinateros-Calle 30 || Cº Vinateros-M30 || Calle del Camino de los Vinateros Nº3 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Estrella|Estrella]]</small> ||
+|-
+| {{Parada CRTM|825}} || Estrella || Estrella Polar-Pez Austral || Calle de la [[Estrella polar|Estrella Polar]] Nº13 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|823}} || Astros-Cruz del Sur || Los Astros-Cruz del Sur || Calle de los Astros Nº7 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|4712}} || Metro Sainz de Baranda  || Dr.Esquerdo-Sáinz de Baranda || [[Calle del Doctor Esquerdo]] Nº95 || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N8}} {{Línea/EMT Madrid N|NC2}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || {{FFCC|Andando|20}} {{Línea/EMT Madrid N|NC1}}
+|-
+| {{Parada CRTM|199}} || Ibiza-Máiquez || Ibiza-Máiquez || [[Calle de Ibiza]] Nº43 || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|197}} || Ibiza-Narváez || Ibiza-Narváez || [[Calle de Ibiza]] Nº19 || {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> ||
+|-
+| {{Parada CRTM|194}} || Menéndez Pelayo-Menorca || Av.Menéndez Pelayo-Menorca || Avenida de [[Marcelino Menéndez Pelayo|Menéndez Pelayo]] Nº19 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|158}} || O'Donnell-Retiro || O'Donnell-Av.Menéndez Pelayo || [[Calle de O'Donnell]] Nº9 || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid N|N6}} {{Línea/EMT Madrid N|N8}} || ||
+|-
+| {{Parada CRTM|2171}} || Puerta de Alcalá || Alfonso XII-Pta.de Alcalá || [[Calle de Alfonso XII]] Nº2 || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small> ||
+|-
+| {{Parada CRTM|3655}}|| Cibeles || Paseo del Prado-Plaza de Cibeles || [[Paseo del Prado]] Nº1 || {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N8'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N8]]

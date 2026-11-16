@@ -1,0 +1,409 @@
+{{Ficha de transporte público/Bus
+|imagen = Nuevos itinerarios y paradas para seis líneas de EMT en la avenida de Oporto (01).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Carabanchel]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Oporto|Oporto]]
+|fin = [[Hospital 12 de Octubre]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,2 km (Ida)<br/>6,4 km (Vuelta)
+|paradas = 23 (Ida)<br>22 (Vuelta)
+|primera_expedición = 06:15 (<abbr title="lunes a sábados laborables">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15 (Ida)<br/>22:51 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6081H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6081H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__81___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L81.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Carabanchel}}
+La línea '''81''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de [[estación de Oporto|Oporto]] con el [[Hospital 12 de Octubre]].
+
+== Características ==
+Esta línea lleva directamente a los habitantes de los barrios de Opañel, Zofío, Pradolongo y [[Orcasitas]] a su hospital de referencia a través de los principales ejes de circulación de los distritos de [[Carabanchel]] y [[Usera]] y entrando en el corazón del barrio de [[Orcasitas]].
+
+Hasta junio de 2009, la línea tenía su cabecera en la Glorieta del Valle del Oro y circulaba por la avenida de Oporto en ambos sentidos, sin embargo, desde esa fecha, ha separado los itinerarios pasando a circular por la calle del Valle de Oro, donde tiene ahora la cabecera.
+
+El 24 de mayo de 2017, la línea vio modificado su recorrido en el entorno de la Plaza Elíptica y la avenida de Oporto. En sentido Oporto, la línea dejó de circular por dicha avenida para hacerlo directamente por la Calle de la Vía, y en sentido Hospital 12 de Octubre, dejó de circular por la Calle Braganza y la Vía Lusitana para hacerlo directamente por la avenida de Oporto. Esto se debió a la reordenación de sentido de la avenida de Oporto en sentido Plaza Elíptica.
+
+Desde el 8 de noviembre de 2021, la línea se vio modificada en el entorno del [[Hospital 12 de Octubre]], debido a las obras de construcción del nuevo edificio. Una vez derruidas las antiguas instalaciones, se han reorganizado las paradas adyacentes y establece su cabecera frente al acceso a la [[Estación de Doce de Octubre|estación de Cercanías de Doce de Octubre]].
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="35" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Oporto > Hospital 12 de Octubre'''
+| colspan="17" style="background-color:#0079bc;color:white" |'''Hospital 12 de Octubre > Oporto'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|- align="center" style="vertical-align:top"
+|15<br />30<br />45
+|00<br />15<br />30<br />46
+|02<br />18<br />34<br />50
+|06<br />22<br />38<br />54
+|10<br />26<br />42<br />58
+|14<br />30<br />46
+|02<br />18<br />34<br />50
+|06<br />22<br />38<br />54
+|10<br />26<br />42<br />58
+|14<br />30<br />46
+|02<br />18<br />34<br />50
+|06<br />22<br />38<br />54
+|10<br />26<br />42<br />58
+|14<br />30<br />48
+|06<br />24<br />42
+|00<br />18<br />36<br>54
+|14<br />34<br />54
+| style="border-right: solid 4px LightSkyBlue" |15
+|15<br />33<br />51
+|08<br />24<br />40<br />56
+|12<br />28<br />44
+|00<br />16<br />32<br />48
+|04<br />20<br />36<br />52
+|08<br />24<br />40<br />56
+|12<br />28<br />44
+|00<br />16<br />32<br />48
+|04<br />20<br />36<br />52
+|08<br />24<br />40<br />56
+|12<br />28<br />44
+|00<br />16<br />32<br />48
+|04<br />20<br />36<br />52
+|07<br />22<br />37<br />53
+|08<br />26<br />44
+|02<br />20<br />38<br>56
+|14<br />32<br />51
+|- align="center"
+| colspan="35" style="background-color:LightSkyBlue" |'''Sábados laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Oporto > Hospital 12 de Octubre'''
+| colspan="17" style="background-color:#0079bc;color:white" |'''Hospital 12 de Octubre > Oporto'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|- align="center" style="vertical-align:top"
+|15<br />40
+|04<br />28<br />50
+|12<br />33<br />54
+|15<br />37
+|00<br>23<br>47
+|10<br />33<br />57
+|20<br />43
+|07<br />30<br />53
+|17<br />40
+|03<br />27<br />50
+|13<br />36<br />59
+|22<br />45
+|08<br />31<br>54
+|17<br />40
+|03<br />26<br />49
+|11<br />33<br />56
+|19<br />47
+| style="border-right: solid 4px LightSkyBlue" |15
+|15<br />40
+|00<br />20<br />40
+|00<br />21<br />42
+|04<br />27<br />50
+|13<br />36<br />59
+|23<br />46
+|09<br />33<br>56
+|19<br />43
+|06<br />29<br />53
+|16<br />39
+|03<br />26<br />49
+|12<br />35<br>58
+|21<br />44
+|07<br />30<br />53
+|16<br />39
+|01<br />23<br>45
+|07<br />29<br />51
+|- align="center"
+| colspan="35" style="background-color:LightSkyBlue" |'''Domingos y festivos'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Oporto > Hospital 12 de Octubre'''
+| colspan="17" style="background-color:#0079bc;color:white" |'''Hospital 12 de Octubre > Oporto'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|- align="center" style="vertical-align:top"
+|
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />31
+|03<br />35
+|08<br />40
+|13<br />45
+|18<br />50
+|21<br />52
+|23<br />54
+|19<br />44
+|08<br />31<br />54
+|17<br />40
+|03<br />28<br />49
+|11<br />33<br />56
+|19<br />47
+| style="border-right: solid 4px LightSkyBlue" |15
+|
+|00<br />30
+|00<br />30
+|00<br />30
+|01<br />35
+|05<br />38
+|10<br />43
+|15<br />48
+|20<br />51
+|22<br />53
+|23<br />47
+|11<br />35<br />58
+|21<br />44
+|07<br />30<br>53
+|16<br />39
+|01<br />23<br />45
+|07<br />29<br>51
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital 12 de Octubre ===
+La línea inicia su recorrido en la calle del Valle de Oro, próxima a la Glorieta del mismo nombre. Desde aquí entra en la Glorieta y la recorre para salir por la avenida de Oporto. Recorre la avenida de Oporto en su totalidad hasta llegar a la Plaza Elíptica. Desde la Plaza Elíptica toma la salida de la calle Marcelo Usera, por la que circula hasta girar a la derecha para tomar la avenida de Rafaela Ybarra.
+
+A continuación, la línea recorre esta avenida en dirección sur hasta entrar en el barrio de [[Orcasitas]], dentro del cual da servicio a la calle Unidad girando a la izquierda y al final de esta calle sigue de frente por la Gran Avenida, casi al final de la cual gira a la izquierda para tomar la calle Expropiación, por la que sale del barrio de [[Orcasitas]] y se incorpora a la avenida de los Poblados en dirección este.
+
+Desde la avenida de los Poblados gira a la izquierda por la calle Doctor Tolosa Latour, por la que se dirige al Hospital 12 de Octubre, teniendo su cabecera frente a la [[Estación de Doce de Octubre|estación de cercanías]] que da servicio al hospital.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital 12 de Octubre'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5550}} || Oporto (C/ Valle del Oro-Gta. Valle del Oro) || {{Línea/EMT Madrid|108}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2471}} || Avenida de Oporto-Camino Viejo Leganés || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2472}} || Opañel || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small> ||
+|-
+| {{Parada CRTM|5051}}|| Plaza Elíptica|| {{Línea/EMT Madrid|55}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|5050}}
+|Plaza Elíptica-Marcelo Usera
+|{{Línea/EMT Madrid|60}}
+|
+|
+|-
+| {{Parada CRTM|2429}} || Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1947}} || Junta Municipal Usera || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1949}} || Rafaela Ybarra-Marina Vega || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1951}} || Rafaela Ybarra-Pradolongo || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1953}} || Polideportivo Orcasitas || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1955}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|1957}} || Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2824}} || Unidad || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|4624}} || Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2828}} || Plaza de la Asociación || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2868}} || Avenida de los Poblados-Expropiación || || || 
+|-
+| {{Parada CRTM|5045}} || Avenida de los Poblados-Tolosa Latour || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2870}} || Tolosa Latour-Acceso 12 Octubre || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2871}} || Hospital 12 de Octubre (Consultas Externas) || {{Línea/EMT Madrid|121}} || || 
+|-
+|{{Parada CRTM|2872}}
+|Hospital 12 de Octubre (Metro)
+|{{Línea/EMT Madrid|121}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|51250}}
+|Hospital 12 de Octubre-Urgencias
+|{{Línea/EMT Madrid|121}}
+|
+|
+|-
+|{{Parada CRTM|51251}}
+|Hospital 12 de Octubre-Entrada Principal ''(solo descenso)''
+|{{Línea/EMT Madrid|121}}
+|
+|
+|-
+|{{Parada CRTM|51254}}
+|Hospital 12 de Octubre-Tolosa Latour
+|
+|{{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>
+|
+|}
+
+=== Sentido Oporto ===
+La línea inicia su recorrido frente a la [[Estación de Doce de Octubre|estación de cercanías]] que da servicio a la Ciudad Sanitaria del Hospital 12 de Octubre, buscando incorporarse a la avenida de Córdoba, que recorre hasta la Glorieta de Málaga, desde la cual sale por la avenida de Andalucía, gira a la derecha por la calle Eduardo Barreiros y de nuevo a la derecha para incorporarse a la avenida de los Poblados.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario (avenida de los Poblados, Expropiación, Gran Avenida, Unidad, Avenida de Rafaela Ybarra y Marcelo Usera) hasta llegar a la plaza Elíptica, donde toma la calle de la Vía, que recorre en su totalidad, siguiendo por su continuación natural, la calle del Valle de Oro, por la que circula hasta su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Oporto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51254}}
+|Hospital 12 de Octubre-Tolosa Latour
+|
+|{{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>
+|
+|-
+| {{Parada CRTM|5721}}|| Hospital 12 Octubre || {{Línea/EMT Madrid|121}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5378}} || Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|121}}|| || 
+|-
+| {{Parada CRTM|2873}} || Avenida Poblados-Eduardo Barreiros || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2874}} || Avenida de los Poblados-Avenida Orcasur || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2875}} || Avenida de los Poblados-Tolosa Latour || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|2869}} || Avenida de los Poblados-Expropiación || || || 
+|-
+| {{Parada CRTM|2829}} || Plaza de la Asociación || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|4625}} || Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2825}} || Unidad || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2842}} || Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|4814}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} || || 
+|-
+| {{Parada CRTM|4815}} || Polideportivo Orcasitas || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|5288}}|| Rafaela Ybarra-Parque de la Paloma || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1950}} || Rafaela Ybarra-Marina Vega || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|1948}} || Junta Municipal Usera || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|2428}} || Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2430}} || Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2966}}|| La Vía-Plaza Elíptica || {{Línea/EMT Madrid|55}}
+|
+|
+|-
+| {{Parada CRTM|4587}}|| Opañel || {{Línea/EMT Madrid|55}} || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small> ||
+|-
+| {{Parada CRTM|5549}} || Camino Viejo Leganés-Valle del Oro || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|108}} || ||
+|-
+| {{Parada CRTM|5550}}|| Oporto (C/ Valle del Oro-Gta. Valle del Oro) || {{Línea/EMT Madrid|108}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|81]]

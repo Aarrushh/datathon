@@ -1,0 +1,346 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Los ‘búhos’ de la EMT cambian sus horarios en Semana Santa (01).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Arganzuela]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Carabanchel Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 36
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6517H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6517H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_517___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN17.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio}}
+La línea '''N17''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con Carabanchel Alto. Su recorrido es similar al de las líneas diurnas 55 (entre Atocha y Oporto) y 35 (entre Oporto y Carabanchel Alto).
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Esta línea circula hasta Carabanchel Alto. 
+
+Desde el 30 de septiembre de 2013 deja de pasar por la Calle Toledo (en ambos sentidos), y las plazas de Jacinto Benavente o la Puerta del Sol (sentido Carabanchel Alto y Cibeles, respectivamente), haciéndolo desde ese momento, en ambos sentidos, por Ronda de Atocha, Embajadores, Santa María de la Cabeza, Plaza Elíptica y la Avenida de Oporto, en donde se incorpora a su ruta habitual.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Carabanchel Alto'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Carabanchel Alto > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Carabanchel Alto'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Carabanchel Alto > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511"|<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Carabanchel Alto ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Carabanchel Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|69}} || CIBELES || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||
+|
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||
+|
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|83}} || Reina Sofía || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC1}}||
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|84}} || Teatro Circo Price || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC1}}||
+|-
+| {{Parada CRTM|2591}} || Embajadores || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|2818}} || Embajadores-Santa María de la Cabeza || ||
+|
+|-
+| {{Parada CRTM|5623}}|| Santa María de la Cabeza-Puente de Praga || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|2536}}|| Santa María de la Cabeza-Parque Bomberos || ||
+|
+|-
+| {{Parada CRTM|2538}}|| Puente de los Capuchinos || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|2540}}|| Santa María de la Cabeza-Zújar || ||
+|
+|-
+| {{Parada CRTM|3135}}|| Plaza Elíptica || || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>
+|
+|-
+| {{Parada CRTM|2966}}|| La Vía-Plaza Elíptica ||
+|
+|
+|-
+| {{Parada CRTM|4587}}|| Opañel || || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>
+|
+|-
+| {{Parada CRTM|5549}}|| Camino Viejo Leganés-Valle del Oro || ||
+|
+|-
+| {{Parada CRTM|5550}}|| Oporto || || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|4670}}|| Puerta Bonita || ||
+|
+|-
+| {{Parada CRTM|341}}|| Plaza Vista Alegre || ||
+|
+|-
+| {{Parada CRTM|343}}|| General Ricardos-Marcelino Camacho || ||
+|
+|-
+| {{Parada CRTM|4846}}|| Marcelino Camacho-Laguna || ||
+|
+|-
+| {{Parada CRTM|4528}}|| Carabanchel-Hospital Militar ||{{Línea/EMT Madrid N|N26}}
+| {{FFCC|MM 5|M}} <small>[[Estación de Carabanchel|Carabanchel]]</small>
+|
+|-
+| {{Parada CRTM|1151}}|| Guabairo || {{Línea/EMT Madrid N|N26}} ||
+|
+|-
+| {{Parada CRTM|1152}}|| Polideportivo La Mina || ||
+|
+|-
+| {{Parada CRTM|1154}}|| Codorniz || ||
+|
+|-
+| {{Parada CRTM|1156}}|| Eugenia de Montijo-Fátima || ||
+|
+|-
+| {{Parada CRTM|379}}|| Plaza del Parterre || ||
+|
+|-
+| {{Parada CRTM|4019}}|| Metro Carabanchel Alto || || {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small>
+|
+|-
+| {{Parada CRTM|1158}}|| Avenida Carabanchel Alto-Gómez Arteche || ||
+|
+|-
+| {{Parada CRTM|1159}}|| Alfredo Aleix-Centro Integrado || ||
+|
+|-
+| {{Parada CRTM|1160}}|| Alfredo Aleix-Gómez Arteche || ||
+|
+|-
+| {{Parada CRTM|1161}}|| Piqueñas-Jacobo || ||
+|
+|-
+| {{Parada CRTM|3632}}|| Jacobeo-Pinar de San José || ||
+|
+|-
+| {{Parada CRTM|640}}|| La Peseta-Pinar de San José || ||
+|
+|-
+| {{Parada CRTM|3860}}|| Metro La Peseta || || rowspan="2" | {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small>
+|
+|-
+| {{Parada CRTM|562}}|| CARABANCHEL ALTO ||
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N16}}
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|562}} || CARABANCHEL ALTO || || rowspan="2" |{{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N16}}
+|-
+| {{Parada CRTM|3859}}|| Metro La Peseta ||
+|
+|-
+| {{Parada CRTM|687}}|| La Peseta-Pinar de San José || ||
+|
+|-
+| {{Parada CRTM|3633}}|| Jacobeo-Pinar de San José || ||
+|
+|-
+| {{Parada CRTM|3631}}|| Casatejada || ||
+|
+|-
+| {{Parada CRTM|1162}}|| Carabanchel Alto || ||
+|
+|-
+| {{Parada CRTM|1164}}|| Gómez Arteche-Alzina || ||
+|
+|-
+| {{Parada CRTM|1165}}|| Avenida Carabanchel Alto-Gómez Arteche || ||
+|
+|-
+| {{Parada CRTM|4020}}|| Metro Carabanchel Alto || || {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small>
+|
+|-
+| {{Parada CRTM|378}}|| Plaza del Parterre || ||
+|
+|-
+| {{Parada CRTM|1157}}|| Eugenia de Montijo-Fátima || ||
+|
+|-
+| {{Parada CRTM|1155}}|| Codorniz || ||
+|
+|-
+| {{Parada CRTM|1153}}|| Polideportivo La Mina || ||
+|
+|-
+| {{Parada CRTM|589}}|| Guabairo || {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|1150}}|| Marcelino Camacho-Fátima || || {{FFCC|MM 5|M}} <small>[[Estación de Carabanchel|Carabanchel]]</small>
+|
+|-
+| {{Parada CRTM|1149}}|| General Ricardos-Marcelino Camacho || ||
+|
+|-
+| {{Parada CRTM|342}}|| Plaza Vista Alegre || ||
+|
+|-
+| {{Parada CRTM|4671}}|| Puerta Bonita || ||
+|
+|-
+| {{Parada CRTM|5601}} || Oporto ||{{Línea/EMT Madrid N|N16}}
+| {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|2471}} || Avenida de Oporto-Camino Viejo Leganés || ||
+|
+|-
+| {{Parada CRTM|2472}} || Opañel || || {{FFCC|MM 6|M}} <small>[[Estación de Opañel|Opañel]]</small>
+|
+|-
+| {{Parada CRTM|5051}}|| Plaza Elíptica || ||{{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>
+|
+|-
+| {{Parada CRTM|2543}}|| Plaza Elíptica-Santa María de la Cabeza || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|2541}}|| Santa María de la Cabeza-Zújar || ||
+|
+|-
+| {{Parada CRTM|2539}}|| Puente de los Capuchinos || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|2537}}|| Santa María de la Cabeza-Parque Bomberos || ||
+|
+|-
+| {{Parada CRTM|2535}}|| Santa María de la Cabeza-Puente Praga || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|5335}}|| Santa María de la Cabeza-Cáceres || ||
+|
+|-
+| {{Parada CRTM|2819}} || Embajadores-Santa María de la Cabeza || ||
+|
+|-
+| {{Parada CRTM|2592}} || Embajadores || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|85}} || Teatro Circo Price || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC2}}||
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}}
+|-
+| {{Parada CRTM|4985}} || Reina Sofía || {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC2}}||
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|69}} || CIBELES || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N17]]

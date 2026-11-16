@@ -1,0 +1,486 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T18:19:51Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 104206612,
+   "bounds": {
+    "minlat": 40.3995297,
+    "minlon": -3.6278921,
+    "maxlat": 40.3998161,
+    "maxlon": -3.6275331
+   },
+   "tags": {
+    "building": "yes",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 144988566,
+   "bounds": {
+    "minlat": 40.4021203,
+    "minlon": -3.6417695,
+    "maxlat": 40.4024551,
+    "maxlon": -3.6413215
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "160",
+    "addr:postcode": "28030",
+    "addr:street": "Calle de la Hacienda de Pavones",
+    "building": "yes",
+    "name": "S.T. Moratalaz",
+    "operator": "Unión Fenosa Distribución",
+    "operator:short": "UFD",
+    "operator:wikidata": "Q63533453",
+    "power": "substation",
+    "voltage": "45000;15000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 146191734,
+   "bounds": {
+    "minlat": 40.4123768,
+    "minlon": -3.6556928,
+    "maxlat": 40.4127224,
+    "maxlon": -3.6552126
+   },
+   "tags": {
+    "building": "yes",
+    "operator": "Naturgy",
+    "operator:wikidata": "Q474690",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 147490743,
+   "bounds": {
+    "minlat": 40.427098,
+    "minlon": -3.614437,
+    "maxlat": 40.4271417,
+    "maxlon": -3.6143116
+   },
+   "tags": {
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 231184704,
+   "bounds": {
+    "minlat": 40.3996016,
+    "minlon": -3.6814143,
+    "maxlat": 40.4000857,
+    "maxlon": -3.6806804
+   },
+   "tags": {
+    "barrier": "fence",
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "Cerro de la Plata",
+    "power": "substation",
+    "substation": "traction",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 246515591,
+   "bounds": {
+    "minlat": 40.4053024,
+    "minlon": -3.6751344,
+    "maxlat": 40.4053787,
+    "maxlon": -3.6750286
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "34",
+    "addr:postcode": "28007",
+    "addr:street": "Calle de Abtao",
+    "building": "industrial",
+    "location": "indoor",
+    "power": "substation",
+    "ref": "28CL69",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 255627178,
+   "bounds": {
+    "minlat": 40.4173271,
+    "minlon": -3.666152,
+    "maxlat": 40.4180504,
+    "maxlon": -3.6650769
+   },
+   "tags": {
+    "construction": "industrial",
+    "designation": "Subestacion de La Estrella",
+    "frequency": "50",
+    "landuse": "construction",
+    "location": "underground",
+    "power": "substation",
+    "source": "Iberdrola",
+    "substation": "transmission",
+    "voltage": "220000;132000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 308726121,
+   "bounds": {
+    "minlat": 40.4244637,
+    "minlon": -3.6563393,
+    "maxlat": 40.4245819,
+    "maxlon": -3.6561825
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "power": "substation",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 308731272,
+   "bounds": {
+    "minlat": 40.424052,
+    "minlon": -3.6554565,
+    "maxlat": 40.4241682,
+    "maxlon": -3.6553077
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "power": "substation",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 308731275,
+   "bounds": {
+    "minlat": 40.4236935,
+    "minlon": -3.6568224,
+    "maxlat": 40.423802,
+    "maxlon": -3.6566805
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "power": "substation",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 308919762,
+   "bounds": {
+    "minlat": 40.4259473,
+    "minlon": -3.6576477,
+    "maxlat": 40.4260767,
+    "maxlon": -3.6575381
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "power": "substation",
+    "substation": "minor_distribution",
+    "transformer": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 309210952,
+   "bounds": {
+    "minlat": 40.4276083,
+    "minlon": -3.6629026,
+    "maxlat": 40.4276532,
+    "maxlon": -3.6628304
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "building": "transformer_tower",
+    "power": "substation",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 311963177,
+   "bounds": {
+    "minlat": 40.4312593,
+    "minlon": -3.6483217,
+    "maxlat": 40.4313045,
+    "maxlon": -3.6482453
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "location": "outdoor",
+    "power": "substation",
+    "substation": "minor_distribution",
+    "transformer": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 322711317,
+   "bounds": {
+    "minlat": 40.4263914,
+    "minlon": -3.6315266,
+    "maxlat": 40.4264703,
+    "maxlon": -3.6313824
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "building": "yes",
+    "building:levels": "1",
+    "location": "platform",
+    "operator": "Endesa",
+    "operator:wikidata": "Q1275336",
+    "operator:wikipedia": "es:Endesa",
+    "power": "substation",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 363929736,
+   "bounds": {
+    "minlat": 40.3965357,
+    "minlon": -3.6769984,
+    "maxlat": 40.3972314,
+    "maxlon": -3.6761716
+   },
+   "tags": {
+    "building": "industrial",
+    "name": "Subestación de Cerro de la Plata",
+    "operator": "Naturgy",
+    "power": "substation",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 404023197,
+   "bounds": {
+    "minlat": 40.4271919,
+    "minlon": -3.688433,
+    "maxlat": 40.4275499,
+    "maxlon": -3.6882093
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "indoor",
+    "name": "Subestación de Ayala",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "132000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 411023719,
+   "bounds": {
+    "minlat": 40.4084197,
+    "minlon": -3.660848,
+    "maxlat": 40.4084797,
+    "maxlon": -3.6607162
+   },
+   "tags": {
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 461752360,
+   "bounds": {
+    "minlat": 40.4152597,
+    "minlon": -3.6209438,
+    "maxlat": 40.4155544,
+    "maxlon": -3.6205853
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "5",
+    "addr:postcode": "28032",
+    "addr:street": "Calle de Versalles",
+    "building": "yes",
+    "name": "S.T. San Blas",
+    "operator": "Unión Fenosa Distribución",
+    "operator:short": "UFD",
+    "operator:wikidata": "Q63533453",
+    "power": "substation",
+    "source": "WMS Catastro"
+   }
+  },
+  {
+   "type": "way",
+   "id": 465635618,
+   "bounds": {
+    "minlat": 40.4152583,
+    "minlon": -3.6826629,
+    "maxlat": 40.4153476,
+    "maxlon": -3.6825666
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "frequency": "50",
+    "location": "indoor",
+    "name": "CT palacio velázquez",
+    "operator": "Iberdrola",
+    "power": "substation",
+    "ref": "16160039",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 479870827,
+   "bounds": {
+    "minlat": 40.4194506,
+    "minlon": -3.6840389,
+    "maxlat": 40.419511,
+    "maxlon": -3.683948
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "frequency": "50",
+    "location": "indoor",
+    "operator": "Iberdrola",
+    "power": "substation",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 550872482,
+   "bounds": {
+    "minlat": 40.3883543,
+    "minlon": -3.6437455,
+    "maxlat": 40.3886768,
+    "maxlon": -3.643288
+   },
+   "tags": {
+    "building": "industrial",
+    "location": "indoor",
+    "name": "Alto Palomeras",
+    "operator": "Unión Fenosa",
+    "power": "substation",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 762693040,
+   "bounds": {
+    "minlat": 40.4086643,
+    "minlon": -3.6052721,
+    "maxlat": 40.40877,
+    "maxlon": -3.6051776
+   },
+   "tags": {
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1056068220,
+   "bounds": {
+    "minlat": 40.3967829,
+    "minlon": -3.6599495,
+    "maxlat": 40.3968531,
+    "maxlon": -3.6598189
+   },
+   "tags": {
+    "building": "service",
+    "building:levels": "1",
+    "location": "indoor",
+    "operator": "Naturgy",
+    "operator:wikidata": "Q474690",
+    "power": "substation",
+    "ref": "28CX46",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1246176712,
+   "bounds": {
+    "minlat": 40.421527,
+    "minlon": -3.6702619,
+    "maxlat": 40.4217917,
+    "maxlon": -3.6701845
+   },
+   "tags": {
+    "landuse": "industrial",
+    "location": "indoor",
+    "power": "substation",
+    "substation": "distribution",
+    "utility": "power"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1265587702,
+   "bounds": {
+    "minlat": 40.4425122,
+    "minlon": -3.6667535,
+    "maxlat": 40.4431488,
+    "maxlon": -3.6660924
+   },
+   "tags": {
+    "building": "yes",
+    "name": "SET Prosperidad",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1342628201,
+   "bounds": {
+    "minlat": 40.4344187,
+    "minlon": -3.615024,
+    "maxlat": 40.4349499,
+    "maxlon": -3.61397
+   },
+   "tags": {
+    "name": "Subestación de Canillejas",
+    "power": "substation",
+    "voltage": "220000;45000;15000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1509964417,
+   "bounds": {
+    "minlat": 40.3941088,
+    "minlon": -3.6546389,
+    "maxlat": 40.3941862,
+    "maxlon": -3.6545857
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "indoor",
+    "operator": "Unión Fenosa",
+    "power": "substation",
+    "ref": "N0068R",
+    "substation": "distribution"
+   }
+  }
+ ]
+}

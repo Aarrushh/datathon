@@ -1,0 +1,385 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Línea N3 (EMT Madrid) - 5410.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[IFEMA|Feria de Madrid]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,9 km (Ida)<br/>10,8 km (Vuelta)
+|paradas = 34 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6503H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6503H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_503___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN3.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|anterior=[[Línea N2 (EMT Madrid)]]
+|siguiente=[[Línea N4 (EMT Madrid)]]}}
+La línea '''N3''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con los recintos feriales de [[IFEMA]]. Realiza un recorrido similar al de las líneas diurnas 53 y 73.
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo.
+
+La primera línea N3 que se creó en octubre de 1974 tenía el itinerario ''Sol - Moratalaz'', con un recorrido similar al de la actual [[Línea N8 (EMT Madrid)|N8]], llegaba entonces a [[Canillas (Hortaleza)|Canillas]] la línea [[Línea N1 (EMT Madrid)|N1]]. En mayo de 1994, con la ampliación de la red nocturna de 11 a 20 líneas, la línea N3 empezó a realizar el recorrido ''Pza. Cibeles - Canillas'' casi igual al que hace en la actualidad.
+
+Cuando se amplió la red de 20 a 26 líneas, en octubre de 2002, la línea mantuvo la denominación y la mayor parte del itinerario excepto al final, donde se creó un circuito neutralizado para cubrir mejor los desarrollos urbanísticos de Canillas situados en la calle Silvano y la avenida del Machupichu.
+
+En su camino hacia Canillas, la línea presta servicio a los barrios de Goya, Lista, Guindalera y Parque de las Avenidas ([[Salamanca (Madrid)|distrito de Salamanca]]), el barrio de [[San Pascual (Ciudad Lineal)|San Pascual]] y la parte central de la [[calle de Arturo Soria]] ([[Ciudad Lineal]]).
+
+El 29 de noviembre de 2023 fue ampliada a los recintos feriales de [[IFEMA]], restaurando el servicio nocturno en los mismos después de la supresión del [[Línea L8 (EMT Madrid)|búhometro L8]] en septiembre de 2013. Hasta entonces tenía un circuito neutralizado dentro de Canillas (Mota del Cuervo > Pedroñeras > Silvano > Machupichu), que ahora se convierte en sentido de ida y vuelta. 
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Feria de Madrid'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Feria de Madrid > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Feria de Madrid'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Feria de Madrid > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Feria de Madrid ===
+Partiendo de la [[Plaza de Cibeles]], la línea sale por la [[calle de Alcalá]] en dirección a la [[Puerta de Alcalá]], recorriendo esta calle hasta la intersección con la avenida de Felipe II, donde gira a la derecha para incorporarse a la misma pasando junto a las dársenas del intercambiador multimodal situado en esta avenida. Sale de aquí girando a la izquierda por la calle Narváez, y sigue de frente al final de la misma por la calle Conde de Peñalver.
+
+Circula por la calle Conde de Peñalver hasta la intersección con la calle Juan Bravo, donde gira a la derecha para incorporarse a la misma hasta el final de dicha calle, donde sigue de frente bajando por la calle Martínez Izquierdo en dirección al Parque de las Avenidas.
+
+Llegando al final de la calle Martínez Izquierdo, gira a la izquierda para tomar la calle Biarritz, que desemboca en la avenida de Bruselas, ya en el Parque de las Avenidas. La línea circula por esta avenida hasta llegar a la Plaza de Venecia, donde toma la avenida de Brasilia, que la lleva a cruzar la M-30 sobre un puente entrando en el barrio de San Pascual.
+
+Dentro del barrio de San Pascual, la línea circula por la avenida de Badajoz hasta la intersección con la calle Torrelaguna, donde gira a la izquierda para subir por esta hasta girar a la derecha incorporándose a la calle Condesa de Venadito. Llegando al final, gira a la izquierda por la calle Agastia y a la derecha por la calle Hernández de Tejada, que desemboca en la [[calle de Arturo Soria]], que toma la línea en sentido norte.
+
+La línea circula por esta calle hasta la intersección con la calle López de Hoyos, donde gira a la derecha para incorporarse a la misma durante 2 manzanas, girando después a la derecha de nuevo para tomar la carretera de Canillas, que se adentra en el barrio [[Canillas (Madrid)|homónimo]].
+
+Recorre entera la carretera de Canillas hasta llegar a la intersección con la avenida de Machupichu, donde sigue de frente por la calle Mota del Cuervo, que recorre entera girando al final de la misma por la calle de Las Pedroñeras, que recorre hasta el final.
+
+Una vez alcanza la Plaza de Andrés Jáuregui, continúa por la calle Silvano y su prolongación la avenida del Partenón, donde tiene cabecera en el [[IFEMA]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Feria de Madrid'''
+! Código !! Parada !! Común con!! Conexiones con Metro
+!Otros
+|-
+| {{Parada CRTM|5727}}|| CIBELES (Paseo del Prado, 1) ||{{Línea/EMT Madrid N|N2}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|751}} || Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|- 
+| {{Parada CRTM|5093}}|| Felipe II || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|2219}} || Conde de Peñalver-Ayala || ||
+|
+|-
+| {{Parada CRTM|2221}} || Lista || || {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small>
+|
+|-
+| {{Parada CRTM|1247}}|| Juan Bravo-Francisco Silvela || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+|{{Parada CRTM|2474}}
+|Martínez Izquierdo-Francisco Silvela
+|
+|
+|
+|-
+| {{Parada CRTM|2369}}|| Martínez Izquierdo || ||
+|
+|-
+| {{Parada CRTM|689}} || Biarritz || ||
+|
+|-
+| {{Parada CRTM|690}} || Bruselas || ||{{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small>
+|
+|-
+| {{Parada CRTM|692}} || Plaza de Venecia || ||
+|
+|-
+| {{Parada CRTM|694}} || Tanatorio M30 || ||
+|
+|-
+| {{Parada CRTM|696}} || Avenida de Badajoz || ||
+|
+|-
+| {{Parada CRTM|2121}} || Condesa de Venadito-Torrelaguna || ||
+|
+|-
+| {{Parada CRTM|2123}} || Hernández de Tejada || ||
+|
+|-
+| {{Parada CRTM|227}} || Hospital Universitario Vithas || ||
+|
+|-
+| {{Parada CRTM|225}} || Arturo Soria-Conservatorio || ||
+|
+|-
+| {{Parada CRTM|223}}|| Arturo Soria-Bueso Pineda || || 
+|
+|-
+|{{Parada CRTM|221}}
+|Metro Arturo Soria
+|
+|{{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>
+|
+|-
+| {{Parada CRTM|2026}} || López de Hoyos-Arturo Soria || {{Línea/EMT Madrid N|N2}} ||
+|
+|-
+| {{Parada CRTM|5545}}|| Junta Municipal de Hortaleza || ||
+|
+|-
+| {{Parada CRTM|2757}} || Carretera de Canillas-Carril del Conde || ||
+|
+|-
+| {{Parada CRTM|2759}} || Carretera de Canillas-Benita Ávila || ||
+|
+|-
+| {{Parada CRTM|2761}} || Carretera de Canillas-Gomeznarro || ||
+|
+|-
+| {{Parada CRTM|2763}} || Carretera de Canillas-Utrillas || ||
+|
+|-
+| {{Parada CRTM|2765}} || Carretera de Canillas-Torquemada || ||
+|
+|-
+| {{Parada CRTM|2767}} || Emigrantes-Carretera de Canillas || ||{{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>
+|
+|-
+| {{Parada CRTM|474}} || Motilla del Palancar || ||
+|
+|-
+| {{Parada CRTM|472}} || Mota del Cuervo || ||
+|
+|-
+| {{Parada CRTM|470}} || Pedroñeras-El Provencio || ||
+|
+|-
+| {{Parada CRTM|468}} || Canillas ||  ||
+|
+|-
+|{{Parada CRTM|2771}}
+|Silvano-Haendel
+|
+|
+|
+|-
+| {{Parada CRTM|5827}} || FERIA DE MADRID || || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small>
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+El recorrido es igual a la ida pero en sentido contrario hasta llegar a la [[Puerta de Alcalá]] con algunas salvedades:
+* En la Plaza de Andrés Jáuregui, recorre la calle Silvano, hasta la intersección con la avenida de Machupichu, donde gira a la derecha para tomar la misma. Al final de esta avenida gira a la izquierda para tomar la carretera de Canillas.
+* En vez de salir directamente a la [[calle de Arturo Soria]] desde López de Hoyos, lo hace circulando por la calle Navarro Amandi.
+* En lugar de circular por las calles Torrelaguna, Condesa de Venadito, Agastia y Hernández de Tejada, circula por las calles Condesa de Venadito y Madre Antonia París, al final de la cual desemboca en la avenida de Badajoz.
+* Al final de la avenida de Bruselas continúa de frente por la calle Azcona en vez de circular por las calles Biarritz y Martínez Izquierdo, que son de sentido único.
+
+Al llegar a la [[Puerta de Alcalá]], se desvía por la [[calle Alfonso XII]], por la que circula hasta llegar al cruce con la calle Antonio Maura, por la que baja hasta el Paseo del Prado y gira a la derecha para circular por este paseo hasta llegar a la cabecera en la [[Plaza de Cibeles]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro
+!Otros
+|-
+| {{Parada CRTM|5827}} || FERIA DE MADRID || || {{FFCC|MM 8|M}} <small>[[Estación de Feria de Madrid|Feria de Madrid]]</small>
+|
+|-
+|{{Parada CRTM|2772}}
+|Silvano-Haendel
+|
+|
+|
+|-
+| {{Parada CRTM|2770}} || Plaza Andrés Jauregui ||  ||
+|
+|-
+| {{Parada CRTM|466}} || Silvano-José Domingo Rus || ||
+|
+|-
+| {{Parada CRTM|4912}} || Machupichu-Mota del Cuervo || || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>
+|
+|-
+| {{Parada CRTM|2768}} || Emigrantes-Carretera de Canillas || ||
+|
+|-
+| {{Parada CRTM|2766}} || Carretera de Canillas-Torquemada || ||
+|
+|-
+| {{Parada CRTM|2764}} || Carretera de Canillas-Utrillas || ||
+|
+|-
+| {{Parada CRTM|2762}} || Carretera de Canillas-Gomeznarro || ||
+|
+|-
+| {{Parada CRTM|2760}} || Carretera de Canillas-Benita Ávila || ||
+|
+|-
+| {{Parada CRTM|2758}} || Carretera de Canillas-Carril del Conde || ||
+|
+|-
+| {{Parada CRTM|2756}} || Junta Municipal de Hortaleza || ||
+|
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos || {{Línea/EMT Madrid N|N2}} ||
+|
+|-
+| {{Parada CRTM|220}} || Metro Arturo Soria || ||{{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>
+|
+|-
+| {{Parada CRTM|222}} || Jefatura Provincial Tráfico || ||
+|
+|-
+| {{Parada CRTM|224}} || Arturo Soria-Conservatorio || ||
+|
+|-
+| {{Parada CRTM|226}} || Hospital Universitario Vithas || ||
+|
+|-
+| {{Parada CRTM|2118}} || Arturo Soria-Condesa de Venadito || ||
+|
+|-
+| {{Parada CRTM|2120}} || Madre Antonia París || ||
+|
+|-
+|{{Parada CRTM|276}}
+|Avenida de Badajoz
+|
+|
+|
+|-
+| {{Parada CRTM|695}}|| Tanatorio M30 || ||
+|
+|-
+| {{Parada CRTM|693}}|| Plaza de Venecia || ||
+|
+|-
+| {{Parada CRTM|5264}}|| Bruselas || ||{{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small>
+|
+|-
+| {{Parada CRTM|2373}}|| Villafranca || ||
+|
+|-
+| {{Parada CRTM|2372}}|| Azcona || ||
+|
+|-
+| {{Parada CRTM|2371}}|| Azcona-Francisco Silvela || ||
+|
+|-
+| {{Parada CRTM|3807}}|| Metro Diego de León || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|2222}}|| Lista || || {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small>
+|
+|-
+| {{Parada CRTM|2220}}|| Conde de Peñalver-Ayala || ||
+|
+|-
+| {{Parada CRTM|754}}|| Felipe II || {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}|| {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}|| {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|-
+| {{Parada CRTM|2171}}|| Puerta de Alcalá || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N8}}||{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|5727}}|| CIBELES (Paseo del Prado, 1) ||{{Línea/EMT Madrid N|N2}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería ==
+<gallery>
+Archivo:Lista Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Lista|Lista]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N3'''.
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la [[estación de Diego de León]] con las líneas de autobús que pasan, entre las que se encuentra la '''N3'''.
+Archivo:Parque de las Avenidas Autobuses.svg|Mapa zonal de la [[estación de Parque de las Avenidas]] con las líneas de autobús que pasan, entre las que se encuentra la '''N3'''.
+Archivo:Feria de Madrid Autobuses.svg|Mapa zonal de la estación de [[Estación de Feria de Madrid|Feria de Madrid]] con las líneas de autobús que pasan, entre las que se encuentra la '''N3'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N3]]

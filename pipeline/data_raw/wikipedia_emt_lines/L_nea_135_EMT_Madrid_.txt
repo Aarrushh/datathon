@@ -1,0 +1,114 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 135 EMT Madrid.jpg
+|mapa = Mapa línea 135 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Hospital Universitario Ramón y Cajal|Ramón y Cajal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 3,3 km (Ida)<br/>3,1 km (Vuelta)
+|paradas = 8 (Ida)<br/>11 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:46 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (Ida); 07:15 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6135H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6135H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__135___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L135.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=17 de abril de 1980|depósitos=C.O. Sanchinarro}}
+La línea '''135''' de la [[EMT Madrid|EMT]] de [[Madrid]] une el intercambiador de [[Plaza de Castilla]] con el [[Hospital Ramón y Cajal]], dando servicio además al [[Hospital Universitario La Paz|Hospital La Paz]].
+
+== Características ==
+La línea nació el 17 de abril de 1980, sustituyendo uno de los ramales de la línea periférica P-25, en cuyo día acabó su concesión que tenía la empresa Trapsa y pasó a manos de la EMT.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>
+
+Del 3 de agosto al 1 de septiembre de 2024, el servicio de la línea fue ampliado con motivo del cierre del vestíbulo Ciudad de la Paz en la [[estación de Begoña]] ([[Metro de Madrid|Metro]]), aumentando la dotación de autobuses y ampliando el horario de funcionamiento.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/EMT-amplia-el-servicio-de-la-linea-135-entre-la-pl.aspx|título=EMT amplía el servicio de la línea 135 entre la plaza de Castilla y el Hospital Ramón y Cajal|fechaacceso=1 de agosto de 2024|autor=EMT Madrid}}</ref>
+
+Es una de las líneas regulares más cortas de la EMT.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 9-17 minutos
+|-
+| De 09:00 a 20:00 || cada 9-12 minutos
+|-
+|De 20:00 a 23:00
+|cada 11-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 07:00 || cada 30 minutos
+|-
+| De 07:00 a 23:00 || cada 15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 15 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Ramón y Cajal ===
+La línea comienza en la dársena 52 del intercambiador de [[Plaza de Castilla]], delante de la cabecera de las líneas [[Línea 129 (EMT Madrid)|129]] y [[Línea 177 (EMT Madrid)|177]] y detrás de la de la [[Línea 70 (EMT Madrid)|70]]. Abandona el intercambiador subiendo por el Paseo de la Castellana, donde efectúa dos paradas, y gira por Avenida Monforte de Lemos, continuando por Pedro Rico, San Dacio (atravesando la M-30 por un puente) y San Modesto, donde se encuentra su cabecera de Ramón y Cajal.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital Ramón y Cajal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5604}} || PLAZA CASTILLA (intercambiador - dársena 52) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}} || Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}}|| || 
+|-
+| {{Parada CRTM|3826}} || Castellana-Ravel || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1489}} || Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}}|| || 
+|-
+| {{Parada CRTM|1602}}|| Hospital La Paz || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| rowspan="2" | {{FFCC|MM 10|M}}<small> [[Estación de Begoña|Begoña]]||
+|-
+| {{Parada CRTM|3272}} || San Modesto-San Dacio|| 
+|
+|-
+| {{Parada CRTM|3269}} || Antonio Robles-Hospital Ramón y Cajal||  || 
+|
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+El recorrido de vuelta es igual al de ida, con la única diferencia siendo que tras pasar por San Dacio, la línea gira por Arzobispo Morcillo, donde efectúa parada junto al hospital La Paz, y continúa por Paseo de la Castellana hasta llegar al intercambiador de Plaza de Castilla.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3271}} || Antonio Robles-Hospital Ramón y Cajal || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|166}} || || 
+|-
+| {{Parada CRTM|3573}} || San Modesto-San Dacio || || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small>||
+|-
+| {{Parada CRTM|3221}} || Pedro Rico-Hospital La Paz || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|137}} || || 
+|-
+| {{Parada CRTM|5363}} || Hospital La Paz-Maternidad || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1640}} || Hospital La Paz || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}||{{FFCC|MM 10|M}}<small> [[Estación de Begoña|Begoña]] ||
+|-
+| {{Parada CRTM|3932}} || Castellana-Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|3933}} || Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1526}} || Castellana-Luis Esteban || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1527}} || Castellana-Matilde Landa || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|5604}} || PLAZA CASTILLA (intercambiador - dársena 52) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|135]]

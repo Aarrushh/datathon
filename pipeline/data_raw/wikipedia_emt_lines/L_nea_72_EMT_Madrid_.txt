@@ -1,0 +1,210 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 72 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Diego de León|Diego de León]]
+|fin = [[Hortaleza]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,1 km (Ida)<br/>8,2 km (Vuelta)
+|paradas = 27 (Ida)<br>28 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6072H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6072H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__72___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L72.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=3 de febrero de 1974|depósitos=C.O. Sanchinarro}}
+La línea '''72''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Diego de León]] con [[Hortaleza]].
+
+== Características ==
+[[Archivo:72_EMT_Madrid.jpg|thumb|Final de Hortaleza en la calle Zapatoca, agosto de 2020|275px]]
+Esta línea hereda el recorrido de una antigua línea periférica (P-2) que unía [[Madrid]] con el pueblo de [[Hortaleza]] partiendo de la [[estación de Diego de León]], como lo hace la [[línea 73 (EMT Madrid)|línea 73]] para [[Canillas (Hortaleza)|Canillas]]. La línea comenzó el 3 de febrero de 1974 con el recorrido Diego de León - Hortaleza (Barrio de San Lorenzo).<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> Conecta una parte del distrito de [[Salamanca (Madrid)|Salamanca]], así como el corazón del barrio de [[Prosperidad (Madrid)|Prosperidad]], con [[Hortaleza]].
+
+En sus orígenes, la línea recorría más trozo de la [[calle de López de Hoyos]], pero en 1998 cambió su recorrido adoptando parte del recorrido de la [[línea 43 (EMT Madrid)|línea 43]] por el interior del barrio de [[Prosperidad (barrio)|Prosperidad]].
+
+Esta línea coincide en buena parte de su recorrido con la [[línea 9 (EMT Madrid)|línea 9]] (desde la avenida de Alfonso XIII hasta la plaza de Los Santos de la Humosa). A diferencia de ésta, presta servicio al casco antiguo de Hortaleza y el barrio de San Lorenzo (a través de un circuito neutralizado), mientras la línea 9 presta servicio al barrio de Santa María y la U.V.A. de [[Hortaleza]]. Ambas prestan servicio a Pinar del Rey.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 9-15 minutos
+|-
+| De 08:00 a 19:00 || cada 9-13 minutos
+|-
+|De 19:00 a 23:00
+|cada 12-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 17-30 minutos
+|-
+|De 10:00 a 21:00
+|cada 14-18 minutos
+|-
+| De 21:00 a 23:00 || cada 14-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-31 minutos
+|-
+| De 10:00 a 20:00 || cada 17 minutos
+|-
+|De 20:00 a 23:00
+|cada 17-26 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Hortaleza ===
+La línea inicia su recorrido en la calle Francisco Silvela, junto a los accesos de la [[estación de Diego de León]], teniendo la cabecera común con la [[Línea 73 (EMT Madrid)|línea 73]] y correspondencia con varias líneas. Nada más empezar, toma la misma calle Francisco Silvela en dirección norte hasta la intersección con la [[Avenida de América (Madrid)|Avenida de América]], donde gira a la derecha para incorporarse a dicha avenida. Circula por esta avenida hasta la intersección con la calle Cartagena, girando a la izquierda para incorporarse a la misma.
+
+Por la calle Cartagena circula hasta la primera intersección, donde gira a la derecha para circular por la calle Clara del Rey, de nuevo a la derecha por la calle Padre Xifré y a la izquierda para circular por la calle Ana Bustos de María Jiménez atravesando el corazón del barrio de [[Prosperidad (Madrid)|Prosperidad]]. La línea recorre entera dicha calle y al final de ella gira a la derecha para tomar la calle López de Hoyos.
+
+Al final del tramo central de la calle López de Hoyos, gira a la izquierda para incorporarse a la calle Padre Claret, al final de la cual desemboca en la avenida de Ramón y Cajal, por la que cruza sobre la [[M-30]], desviándose poco después a la izquierda por la calle López de Hoyos de nuevo, ahora en su tramo periférico.
+
+A partir de aquí la línea recorre toda la calle López de Hoyos hasta el final en [[Hortaleza]], donde continúa por la calle Mar Caspio, que recorre entera así como su continuación natural, la calle Mar de Bering. Al final de ésta llega a la Glorieta de Charalá, donde toma la avenida de Bucaramanga, que recorre entera igualmente, girando a la izquierda al final para tomar la calle Zapatoca, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hortaleza'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|785}} || DIEGO DE LEÓN (C/ Francisco Silvela, 54)||{{Línea/EMT Madrid|73}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|788}} || Intercambiador de Avenida de América (C/ Fco. S., 80) ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|C2}}||  ||
+|-
+| {{Parada CRTM|5788}}|| Intercambiador de Avenida de América (Av. América, 4)|| || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1281}} || Cartagena (Av. América, 28)|| || {{FFCC|MM 7|M}} <small>[[Estación de Cartagena (Metro de Madrid)|Cartagena]]</small>||
+|-
+| {{Parada CRTM|717}} || Cartagena ||{{Línea/EMT Madrid|1}} || ||
+|-
+| {{Parada CRTM|2732}} || Corazón de María-Padre Xifré||  || ||
+|-
+| {{Parada CRTM|2733}} || Corazón de María-Cardenal Silíceo||  || ||
+|-
+| {{Parada CRTM|2377}} || Santa Hortensia||{{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2379}} || Corazón de María-Santa Rita ||{{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|313}} || San Nazario ||{{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|43}} || {{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> ||
+|-
+| {{Parada CRTM|4721}} || López de Hoyos-Padre Claret ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2022}} || Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|408}} || Avenida de la Paz ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|2024}} || López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2026}} || López de Hoyos-Arturo Soria ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2027}} || López de Hoyos-Navarro Amandi ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2029}} || Junta Municipal de Hortaleza ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|3927}} || Luis Rosales ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2033}} || López de Hoyos-Gran Vía de Hortaleza ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2035}} || López de Hoyos-Ángel Luis Herrán||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2037}} || Santos de la Humosa||{{Línea/EMT Madrid|9}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1846}} || Mar Caspio ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|2734}} || Mar Caspio-Mar Negro ||  || ||
+|-
+| {{Parada CRTM|2735}} || Mar Caspio-Liberación ||  || ||
+|-
+| {{Parada CRTM|2736}} || Glorieta Charala ||{{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|2738}} || Bucaramanga-Centro Comercial ||{{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|2741}} || HORTALEZA (C/ Zapatoca, 2)|| || ||
+|}
+
+=== Sentido Diego de León ===
+La línea inicia su recorrido en la calle Zapatoca, al final de la cual gira a la izquierda para incorporarse a la calle Zipaquirá, al final de la cual gira a la derecha por la calle Manizales, que recorre hasta desembocar en la avenida de Celio Villalba, que toma girando a la izquierda. Al final de esta avenida gira a la izquierda de nuevo para tomar la calle Gregorio Sánchez Herráez, que recorre hasta el final, siguiendo de frente por su continuación natural, las calles Mar Amarillo, y posteriormente Mar Negro. Al final de esta última desemboca en la calle Mar Caspio.
+
+Desde este punto el recorrido es igual al de la ida (Mar Caspio, Plaza de los Santos de la Humosa y López de Hoyos) hasta la intersección de López de Hoyos y Arturo Soria, donde circula por las calles Navarro Amandi y Arturo Soria volviendo a girar para continuar por López de Hoyos hasta desembocar en la avenida de Ramón y Cajal.
+
+Por esta avenida cruza sobre la M-30 en un puente, y al entrar en la almendra central gira a la izquierda para tomar la avenida de Alfonso XIII, que recorre hasta el final de la misma girando a la derecha para circular por la calle San Nazario. Al final de esta calle, la línea gira a la izquierda para circular por la calle Clara del Rey, que recorre entera desembocando en la calle Cartagena.
+
+Posteriormente toma la avenida de América y parte de su continuación natural, la calle de María de Molina, para después girar a la derecha por la calle Príncipe de Vergara y de nuevo a la derecha por Francisco Silvela. A partir de ahí la ruta es igual a la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Diego de León'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2741}} || HORTALEZA (C/ Zapatoca, 2) || || ||
+|-
+| {{Parada CRTM|2740}} || Zipaquirá ||  || ||
+|-
+| {{Parada CRTM|2742}} || Manizales ||{{Línea/EMT Madrid|87}} || ||
+|-
+| {{Parada CRTM|2744}} || San Lorenzo ||{{Línea/EMT Madrid|87}} || {{FFCC|MM 4|M}} <small>[[Estación de San Lorenzo|San Lorenzo]]</small> ||
+|-
+| {{Parada CRTM|2747}} || Mar Amarillo ||  || ||
+|-
+| {{Parada CRTM|2748}} || Mar de las Antillas-Mar Negro ||  || ||
+|-
+| {{Parada CRTM|1847}} || Mar Caspio ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|2038}} || Santos de la Humosa ||{{Línea/EMT Madrid|9}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2036}} || López de Hoyos-Ángel Luis Herrán ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2034}} || López de Hoyos-Gran Vía de Hortaleza ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|3928}} || Luis Rosales ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2030}} || Junta Municipal de Hortaleza ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|4538}}|| López de Hoyos-Navarro Amandi ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2025}} || López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|409}} || Avenida de la Paz ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|462}} || Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|310}} || Alfonso XIII-Pradillo ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2381}}|| Metro Alfonso XIII ||{{Línea/EMT Madrid|43}}
+|{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2749}} || Clara del Rey-Ramos Carrión ||  || ||
+|-
+| {{Parada CRTM|2750}} || Clara del Rey-Santa Hortensia ||  || ||
+|-
+| {{Parada CRTM|2751}} || Clara del Rey-Cardenal Silíceo || || ||
+|-
+| {{Parada CRTM|2752}} || Clara del Rey-Padre Xifré ||  || ||
+|-
+| {{Parada CRTM|718}}|| Cartagena ||{{Línea/EMT Madrid|1}} || {{FFCC|MM 7|M}} <small>[[Estación de Cartagena (Metro de Madrid)|Cartagena]]</small> ||
+|-
+| {{Parada CRTM|1280}}|| Intercambiador de Avenida de América (Av. América, 3) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|789}} || Intercambiador de Avenida de América (C/ Fco. S., 83) ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|73}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|787}} || Hospital de la Princesa ||{{Línea/EMT Madrid|73}} || rowspan=2 | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|785}} || DIEGO DE LEÓN (C/ Francisco Silvela, 54) ||{{Línea/EMT Madrid|73}}
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''72'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|72]]

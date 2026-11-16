@@ -1,0 +1,237 @@
+{{Ficha de transporte público/Bus|imagen=|ciudad=[[Madrid]]|distritos=[[Tetuán (Madrid)|Tetuán]], [[Chamberí]], [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Latina (Madrid)|Latina]], [[Carabanchel]], [[Usera]], [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Estación de Cuatro Caminos|Cuatro Caminos]]|fin=[[Estación de Legazpi|Legazpi]] ''(Circular)''|zonas_tarifarias=''Gratuita''|longitud=|paradas=28|primera_expedición=23:00|última_expedición=02:10 (<abbr title="desde Cuatro Caminos">CC</abbr>)<br/>02:20 (<abbr title="desde Legazpi">Leg.</abbr>)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|inauguración=9 de marzo de 2025|circula=Noches de domingos a jueves|estado=En servicio|color_texto=white|reapertura=11 de enero de 2026|clausura=30 de mayo de 2025|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6869H1.pdf Horario CRTM] <br> [https://crtm.es/tu-transporte-publico/autobuses-emt/lineas/6_869___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LSC1.kmz KMZ Rutas CRTM]|depósitos=C.O. Fuencarral}}
+El Servicio Especial codificado como '''<abbr title="léase «servicio especial circular 1»">SC1</abbr>''', que a efectos de numeración interna es la línea '''869''', de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] cubre el trazado de la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid|Metro]] en sentido antihorario, cerrada por obras las noches de domingos a jueves, desde el 11 de enero de 2026. El sentido contrario lo proporciona la [[Línea SC2 (EMT Madrid)|línea SC2]].
+
+== Historia ==
+La primera vez que se usó la numeración «SC1» fue entre el 9 de marzo y el 30 de mayo de 2025, con una línea de similares características. La única diferencia eran su horario y frecuencias; la primitiva línea empezaba a funcionar una hora más tarde, con una frecuencia de paso mayor.<ref>{{Cita web|url=https://www.miracorredor.tv/madrid-habilita-dos-lineas-de-autobuses-gratuitas-por-las-obras-de-la-linea-6-de-metro/|título=Madrid habilita dos líneas de autobuses gratuitas por las obras de la línea 6 de Metro|fechaacceso=2025-03-06|apellido=MiraCorredor|nombre=Redacción|fecha=2025-03-06|sitioweb=MiraCorredor|idioma=es}}</ref>
+
+== Características ==
+Fue puesta en servicio la noche del 11 al 12 de enero de 2026, prestando servicio las noches de domingos a jueves, desde las 23:00 hasta fin del servicio. No presta servicio viernes ni sábados, días en los que la línea 6 circula con normalidad hasta el cierre de las instalaciones de Metro.
+
+La línea cubre el trazado de la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid|Metro]] en sentido antihorario, mientras se encuentre cerrada al público, con motivo de los trabajos para la automatización de la misma. Realiza parada en el entorno de todas las estaciones. Sus cabeceras de regulación se encuentran situadas en [[Estación de Cuatro Caminos|Cuatro Caminos]] y [[Estación de Legazpi|Legazpi]].
+
+Paradójicamente, las líneas [[Línea C1 (EMT Madrid)|C1]] y [[Línea NC1 (EMT Madrid)|NC1]] realizan un recorrido similar pero en el sentido de las agujas del reloj.
+
+Es gratuita para los usuarios, al tratarse de un servicio consensuado entre ambos operadores de transporte.<ref>{{Cita web|url=https://www.20minutos.es/madrid/metro-madrid-aplaza-domingo-11-enero-cierre-l6-las-23-00-que-estaba-anunciado-para-hoy_6918151_0.html|título=Metro de Madrid aplaza al domingo 11 de enero el cierre anticipado de la L6 a las 23.00 que estaba anunciado para este miércoles|fechaacceso=2026-01-08|apellido=Tragacete|nombre=Mónica|fecha=2026-01-07|sitioweb=www.20minutos.es - Últimas Noticia|idioma=es}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="8" style="background-color:LightSkyBlue" |'''Noches de domingos a jueves'''
+|- align="center"
+| colspan="4" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Cuatro Caminos > Legazpi'''
+| colspan="4" style="background-color:#0079bc;color:white" |'''Legazpi > Cuatro Caminos'''
+|- align="center"
+|'''23'''
+|'''00'''
+|'''01'''
+| style="border-right: solid 4px LightSkyBlue" |'''02'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|- align="center" style="vertical-align:top"
+| colspan="8" |cada 6-7 minutos
+|}
+Para minimizar el tiempo de espera en los primeros servicios, y a diferencia de otras líneas de autobús, cada noche a las 23:00 salen autobuses desde algunas paradas intermedias para complementar a los autobuses que salen desde las cabeceras, según el siguiente esquema:
+{| class="wikitable"
+!Línea SC1
+|Sainz de Baranda, Avenida de América, Argüelles, Alto de Extremadura, Laguna y Oporto
+|-
+!Línea SC2
+|Manuel Becerra, Méndez Álvaro, Carpetana, Príncipe Pío y Ciudad Universitaria
+|}
+
+== Recorrido y paradas ==
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |'''Línea SC1: Cuatro Caminos > Príncipe Pío > Legazpi > Manuel Becerra > Cuatro Caminos'''
+!Estación sustituida
+!Código
+!Denominación de parada
+!Ubicación
+!Conexiones con Metro y Cercanías
+|-
+|[[Estación de Cuatro Caminos|Cuatro Caminos]]
+|{{Parada CRTM|1940}}
+|Cuatro Caminos
+|Raimundo  Fernández Villaverde, 1
+|{{FFCC|MM 1|M}} {{FFCC|MM 2|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>
+|-
+|[[Estación de Guzmán el Bueno|Guzmán el Bueno]]
+|{{Parada CRTM|1416}}
+|Ibáñez Ibero
+|Av. Reina Victoria, 40
+|{{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>
+|-
+|[[Estación de Vicente Aleixandre|Vicente Aleixandre]]
+|{{Parada CRTM|3278}}
+|Ramiro de Maeztu-Juan XXIII
+|Ramiro de Maeztu con Pº de Juán XXIII
+|
+|-
+|[[Estación de Ciudad Universitaria|Ciudad Universitaria]]
+|{{Parada CRTM|1688}}
+|Metro Ciudad Universitaria
+|Av. Complutense S/N (Frente a Facultad Medicina)
+|
+|-
+|[[Estación de Moncloa|Moncloa]]
+|{{Parada CRTM|740}}
+|Moncloa
+|Pza. de la Moncloa con Pº de Moret
+|{{FFCC|MM 3|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|-
+|[[Estación de Argüelles|Argüelles]]
+|{{Parada CRTM|735}}
+|Argüelles
+|Princesa, 47 (Alberto Aguilera)
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|-
+|[[Estación de Príncipe Pío|Príncipe Pío]]
+|{{Parada CRTM|603}}
+|Príncipe Pío
+|Cuesta de San Vicente, 44 con Gta. de San Vicente
+|{{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+|-
+|[[Estación de Puerta del Ángel|Puerta del Ángel]]
+|{{Parada CRTM|873}}
+|Puerta del Ángel
+|Pº de Extremadura, 38 (Pta. del Angel)
+|
+|-
+|[[Estación de Alto de Extremadura|Alto de Extremadura]]
+|{{Parada CRTM|879}}
+|Alto de Extremadura
+|Pº de Extremadura, 158 (Alto Extremadura)
+|
+|-
+|[[Estación de Lucero|Lucero]]
+|{{Parada CRTM|5559}}
+|Lucero
+|Higueras frente al Nº 49
+|
+|-
+|[[Estación de Laguna|Laguna]]
+|{{Parada CRTM|5094}}
+|Laguna
+|Alhambra con C/ Cuart de Poblet (Metro Laguna)
+|{{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>
+|-
+|[[Estación de Carpetana|Carpetana]]
+|{{Parada CRTM|4766}}
+|Metro Carpetana
+|Nuestra Señora de Valvanera con Vía Carpetana
+|
+|-
+|[[Estación de Oporto|Oporto]]
+|{{Parada CRTM|5601}}
+|Oporto
+|Gta. Valle de Oro con C/ Gral. Ricardos
+|{{FFCC|MM 5|M}} <small>[[Estación de Oporto|Oporto]]</small>
+|-
+|[[Estación de Opañel|Opañel]]
+|{{Parada CRTM|2472}}
+|Opañel
+|Av. de Oporto, 25
+|
+|-
+|[[Estación de Plaza Elíptica|Plaza Elíptica]]
+|{{Parada CRTM|5050}}
+|Plaza Elíptica-Marcelo Usera
+|Marcelo Usera, 175 con Pza. Elíptica
+|{{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>
+|-
+|[[Estación de Usera|Usera]]
+|{{Parada CRTM|2425}}
+|Usera
+|Marcelo Usera, 71
+|
+|-
+|[[Estación de Legazpi|Legazpi]]
+|{{Parada CRTM|51095}}
+|Legazpi
+|Pº del Molino frente al Nº 7
+|{{FFCC|MM 3|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|-
+|[[Estación de Arganzuela-Planetario|Arganzuela-Planetario]]
+|{{Parada CRTM|4100}}
+|Planetario
+|Av. del Planetario con C/Puerto de Béjar
+|
+|-
+|[[Estación de Méndez Álvaro|Méndez Álvaro]]
+|{{Parada CRTM|4802}}
+|Estación de Méndez Álvaro-Estación  Sur
+|Pedro Bosch S/N con C/ Méndez Alvaro (2 m. farola 59)
+|{{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]]</small> 
+|-
+|[[Estación de Pacífico|Pacífico]]
+|{{Parada CRTM|3720}}
+|Pacífico
+|Doctor Esquerdo, 217
+|{{FFCC|MM 1|M}} <small>[[Estación de Pacífico|Pacífico]]</small>
+|-
+|[[Estación de Conde de Casal|Conde de Casal]]
+|{{Parada CRTM|5972}}
+|Metro Conde de Casal
+|Doctor Esquerdo, 173
+|
+|-
+|[[Estación de Sainz de Baranda|Sainz de Baranda]]
+|{{Parada CRTM|4713}}
+|Metro Sainz de Baranda
+|Doctor Esquerdo, 97
+|{{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>
+|-
+|[[Estación de O'Donnell|O'Donnell]]
+|{{Parada CRTM|151}}
+|O'Donnell
+|Doctor Esquerdo, 49
+|
+|-
+|[[Estación de Manuel Becerra|Manuel Becerra]]
+|{{Parada CRTM|1428}}
+|Manuel Becerra
+|Doctor Esquerdo, 1
+|{{FFCC|MM 2|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|-
+|[[Estación de Diego de León|Diego de León]]
+|{{Parada CRTM|5296}}
+|Diego de León
+|Francico Silvela, 50
+|{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} <small>[[Estación de Diego de León|Diego de León]]</small>
+|-
+|[[Estación de Avenida de América|Avenida de América]]
+|{{Parada CRTM|788}}
+|Avenida de América
+|Francisco Silvela, 80
+|{{FFCC|MM 4|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|-
+|[[Estación de República Argentina|República Argentina]]
+|{{Parada CRTM|5394}}
+|República Argentina
+|Joaquín Costa, 37
+|
+|-
+|[[Estación de Nuevos Ministerios|Nuevos Ministerios]]
+|{{Parada CRTM|2697}}
+|Nuevos Ministerios
+|Raimundo Fernández Villaverde con Pº Castellana
+|{{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2}} {{FFCC|CM 3}} {{FFCC|CM 4}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|-
+|[[Estación de Cuatro Caminos|Cuatro Caminos]]
+|{{Parada CRTM|1940}}
+|Cuatro Caminos
+|Raimundo Fernández Villaverde, 1
+|{{FFCC|MM 1|M}} {{FFCC|MM 2|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/Home Página oficial de la EMT Madrid]
+* [https://www.crtm.es/ Página oficial del Consorcio de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SC]]

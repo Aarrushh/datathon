@@ -1,0 +1,388 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 109- 4981.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Ciudad Lineal|Ciudad Lineal]]
+|fin = [[Castillo de Uclés]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,9 km (Ida)<br/>5,1 km (Vuelta)
+|paradas = 17 (Ida)<br/>18 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6109H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6109H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__109___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L109.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''109''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la [[Estación de Ciudad Lineal|Plaza de Ciudad Lineal]] con la calle Castillo de Uclés, en Simancas ([[San Blas-Canillejas]]).
+
+== Historia ==
+La línea se creó el 1 de marzo de 1980 al finalizar el día anterior la concesión de la línea periférica P-9 entre Cruz de los Caídos y San Blas.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref>
+
+En 1989, la línea amplió su recorrido desde Quintana hasta la ''Colonia de los Taxistas'' (Calle del Butrón, [[San Blas-Canillejas]]).
+
+A partir de dicho año, la línea comunicaba la citada colonia con el ''Barrio de Bilbao'' pasando por la Cruz de los Caídos (actual Plaza de Ciudad Lineal), teniendo la cabecera en el corazón de este barrio, sin embargo este recorrido se vio recortado en 1998, momento en que la línea estableció su cabecera en la Plaza de Ciudad Lineal y amplió el recorrido dentro del Barrio de Bilbao hasta el cruce de la [[Calle de los Hermanos García Noblejas]] con la avenida de Arcentales, en [[San Blas-Canillejas]]. En ese momento, buena parte del tramo que quedaba entre la Plaza de la Ciudad Lineal y la Colonia de los Taxistas fue asumido por la línea [[Línea 105 (EMT Madrid)|105]]. En julio de 2010 la línea fue ampliada desde su cabecera en la avenida de Arcentales hasta la calle Castillo de Uclés, en Simancas.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Características ==
+Esta línea tiene un itinerario corto que sirve para proporcionar comunicaciones al Barrio de Bilbao y al barrio de Simancas.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="37" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Ciudad Lineal > Castillo de Uclés'''
+| colspan="19" style="background-color:#0079bc;color:white" |'''Castillo de Uclés > Ciudad Lineal'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|15<br />45
+|15<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+| style="border-right: solid 4px LightSkyBlue" |05<br />30
+|50
+|20<br />45
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />35
+|05
+|- align="center"
+| colspan="37" style="background-color:LightSkyBlue" |'''Sábados laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Ciudad Lineal > Castillo de Uclés'''
+| colspan="19" style="background-color:#0079bc;color:white" |'''Castillo de Uclés > Ciudad Lineal'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|15
+|00<br />30
+|00<br />30
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+| style="border-right: solid 4px LightSkyBlue" |05<br />30
+|50
+|30
+|00<br />30
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />35
+|05
+|- align="center"
+| colspan="37" style="background-color:LightSkyBlue" |'''Domingos y festivos'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Ciudad Lineal > Castillo de Uclés'''
+| colspan="19" style="background-color:#0079bc;color:white" |'''Castillo de Uclés > Ciudad Lineal'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|
+|30
+|00<br />30
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+|00<br />20<br />40
+| style="border-right: solid 4px LightSkyBlue" |05<br />30
+|
+|
+|00<br />30
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />30<br />50
+|10<br />35
+|05
+|}
+
+== Recorrido y paradas ==
+=== Sentido Castillo de Uclés ===
+La línea inicia su recorrido en las dársenas de la plaza de Ciudad Lineal, teniendo su cabecera en el mismo punto que las líneas [[Línea 4 (EMT Madrid)|4]], [[Línea 77 (EMT Madrid)|77]], [[Línea 104 (EMT Madrid)|104]] y [[Línea 113 (EMT Madrid)|113]] de la [[Empresa Municipal de Transportes de Madrid|EMT]], estableciendo correspondencia con estas líneas, la red de [[Metro de Madrid]] y otras líneas urbanas e interurbanas.
+
+Al salir de las dársenas se incorpora a la [[calle de Alcalá]] en dirección oeste, que recorre hasta la intersección con la calle Gutierre de Cetina, donde gira a la izquierda para incorporarse a esta calle.
+
+Recorre a continuación esta calle hasta girar a la derecha por la calle Vital Aza, por la cual llega a la intersección con la calle Ezequiel Solana girando a la izquierda de nuevo. La línea recorre entonces esta calle hasta el final, saliendo a la calle Arriaga, por la que circula brevemente para incorporarse a la calle Fernando Gabriel girando a la izquierda.
+
+Circula brevemente por la calle Fernando Gabriel y gira a la derecha para tomar la calle Gandhi, que recorre entera girando al final de la misma a la derecha para circular por la [[calle de los Hermanos García Noblejas]], que recorre hasta el cruce con la avenida de Arcentales, donde efectúa un cambio de sentido para girar después por Castillo de Uclés para bajar hasta el número 49 de la calle, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Castillo de Uclés'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros 
+|-
+| {{Parada CRTM|1199}} || CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2337}} || Alcalá-Arcones Gil || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|2335}} || Pueblo Nuevo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small> ||
+|-
+| {{Parada CRTM|4454}} || Gutierre de Cetina-Alcalá || || ||
+|-
+| {{Parada CRTM|4455}} || Vital Aza-Ezequiel Solana || || ||
+|-
+| {{Parada CRTM|3004}} || Francisco Villaespesa-Ezequiel Solana || || ||
+|-
+| {{Parada CRTM|3002}} || Ezequiel Solana-Gonzalo de Berceo || || ||
+|-
+| {{Parada CRTM|3000}} || Ezequiel Solana-Arriaga || || ||
+|-
+| {{Parada CRTM|2997}} || Fernando Gabriel  || || {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small> ||
+|-
+| {{Parada CRTM|4456}} || Gandhi-San Telesforo || || ||
+|-
+| {{Parada CRTM|4458}} || Gandhi-Luis Ruiz || || ||
+|-
+| {{Parada CRTM|4460}} || Gandhi-José Arcones Gil || || ||
+|-
+| {{Parada CRTM|5300}} || Hermanos García Noblejas-Centro Salud || || ||
+|-
+| {{Parada CRTM|5688}} || Castillo Uclés-Hermanos García Noblejas || || ||
+|-
+| {{Parada CRTM|5689}} || Castillo Uclés-Zaratán || || {{FFCC|MM 7|M}} <small>[[Estación de Simancas|Simancas]]</small> ||
+|-
+| {{Parada CRTM|5690}} || Castillo Uclés-Castillo de Simancas || || ||
+|-
+| {{Parada CRTM|5691}} || CASTILLO DE UCLÉS (N.º 49) || || ||
+|}
+
+=== Sentido Ciudad Lineal ===
+Desde el Nº49 de la calle del Castillo de Uclés, la línea sube por dicha calle para girar más tarde por Castillo de Madrigal de las Altas Torres, continuar por Castillo de Arévalo y girar a la izquierda al llegar a Hermanos García Noblejas. Más adelante gira a a la derecha por la avenida de Francisco Largo Caballero e, inmediatamente, de nuevo a la derecha por José Arcones Gil. Tras unos metros de subida, gira a la izquierda por la calle Gandhi. Desde aquí, el recorrido es idéntico al de ida con una excepción. la línea circula por las calles Ascao y Emilio Ferrari en vez de circular por Gutierre de Cetina y Vital Aza.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5691}} || CASTILLO DE UCLÉS (N.º 49) || || ||
+|-
+| {{Parada CRTM|5692}} || Castillo Uclés-Castillo de Simancas || || ||
+|-
+| {{Parada CRTM|5693}} || Castillo Uclés-Zaratán || || {{FFCC|MM 7|M}} <small>[[Estación de Simancas|Simancas]]</small> ||
+|-
+| {{Parada CRTM|5694}} || Castillo de Madrigal de las Altas Torres || || ||
+|-
+| {{Parada CRTM|4708}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|5695}} || Hermanos García Noblejas-Arcentales || || || 
+|-
+| {{Parada CRTM|5696}} || Gandhi-José Arcones Gil  || || || 
+|-
+| {{Parada CRTM|4459}} || Gandhi-Luis Ruiz || || ||
+|-
+| {{Parada CRTM|4457}} || Gandhi-San Telesforo || || || 
+|- 
+| {{Parada CRTM|2996}} || Fernando Gabriel  || || {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small> ||
+|-
+| {{Parada CRTM|2999}} || Ezequiel Solana-Arriaga || || ||
+|-
+| {{Parada CRTM|2876}} || Ezequiel Solana-Pedro Antonio Alarcón || || ||
+|-
+| {{Parada CRTM|3003}} || Francisco Villaespesa-Ezequiel Solana || || ||
+|-
+| {{Parada CRTM|4462}} || Ascao || {{Línea/EMT Madrid|28}} || {{FFCC|MM 7|M}} <small>[[Estación de Ascao|Ascao]]</small> ||
+|-
+| {{Parada CRTM|3005}} || Emilio Ferrari-Vital Aza || || ||
+|-
+| {{Parada CRTM|2334}} || Pueblo Nuevo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small> ||
+|-
+| {{Parada CRTM|2336}} || Alcalá-Arcones Gil || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|1199}} || CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:109 EMT Madrid.jpg|Autobús operando la '''línea 109''' en la '''calle Alcalá''' a la altura de la estación de Pueblo Nuevo.
+Archivo:Barrio de Pueblo Nuevo Autobuses.svg|Mapa de la red de autobuses del barrio de Pueblo Nuevo.
+Archivo:Ciudad Lineal Autobuses.svg|Intercambiador de autobuses de '''Ciudad Lineal''', que es una de las cabeceras de la '''línea 109'''.
+Archivo:Pueblo Nuevo Autobuses.svg|Conexiones entre el metro y los autobuses en el entorno de la estación de '''Pueblo Nuevo'''.
+Archivo:Ascao Autobuses.svg|Conexiones entre el metro y los autobuses en el entorno de la estación de '''Ascao'''. 
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|109]]

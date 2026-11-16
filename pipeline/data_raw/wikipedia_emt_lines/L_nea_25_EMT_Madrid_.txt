@@ -1,0 +1,246 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 25 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Carabanchel]], [[Latina (Madrid)|Latina]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|fin = [[Estación de Casa de Campo|Casa de Campo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,4 km (Ida)<br/>10,0 km (Vuelta)
+|paradas = 31
+|primera_expedición = 06:25 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6025H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6025H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__25___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L25.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=1 de julio de 1972
+|depósitos=C.O. Carabanchel}}
+La línea '''25''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]] con la [[Estación de Casa de Campo|Casa de Campo]].
+
+== Características ==
+[[File:Busmadrid25B.png|thumb|Autobús Scania N280UB Castrosua New City GNC de la línea 25 en 2018, cuando acababa en Isabel II.]]
+[[Archivo:Bus de la línea 25 de madrid.jpg|miniaturadeimagen|Autobús Irizar Ie Bus de la línea 25 en Cuesta de San Vicente-Principe Pio.]]
+La primera línea 25 de la EMT realizaba el recorrido ''Doce de Octubre - Narváez - Rosales'' y fue suprimida el día 1 de abril de 1972.
+
+Pocos meses después, el 1 de julio de ese mismo año, se municipalizó la periférica P-20, que hacía el recorrido ''Plaza de Ramales-Caño Roto,'' y se la numeró como línea 25 de la EMT, las ampliaciones a Ópera y al Barrio del Lucero, con su continuación a [[Estación de Casa de Campo|Casa de Campo]], son posteriores.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=29 de septiembre de 2019}}</ref>
+
+Antes de 2002, la línea limitaba su recorrido al barrio del Lucero, pero con motivo de la apertura de la estación de Casa de Campo y la creación de un pequeño intercambiador multimodal junto a la misma se prolongó su recorrido con el fin de conectar a los vecinos de los barrios de Lucero y Los Cármenes ([[Latina (Madrid)|Latina]]) con una estación de [[Metro de Madrid]] además de la ya existente conexión con el intercambiador de [[Estación de Príncipe Pío|Príncipe Pío]] y el centro de Madrid.
+
+Desde el comienzo de las obras en la Plaza de Isabel II para mejorar la accesibilidad de la [[estación de Ópera]] y peatonalizar gran parte de la misma en septiembre de 2008 la cabecera de esta línea se desplazó a la calle San Quintín, junto a la [[Plaza de Oriente]]. Al finalizar las obras en marzo de 2011 la cabecera ha regresado a las proximidades de la Plaza de Isabel II, en la calle Arrieta n.º 1.<ref>[https://www.espormadrid.es/2011/03/modificacion-de-varias-lineas-de.html Regreso de la cabecera de la línea 25 a la Plaza de Isabel II]</ref>
+
+En agosto de 2019, la línea fue desviada debido a las obras de la calle Bailén, desplazando su cabecera en [[Estación de Ópera|Ópera]] a la aledaña [[Plaza de España (Madrid)|Plaza de España]]. Esta modificación de itinerario se hizo definitiva el 19 de noviembre de 2021, con el fin de las obras, tras una reorganización viaria en la zona.<ref>{{Cita web|url=https://www.larazon.es/local/madrid/el-5-de-agosto-comenzaran-los-desvios-de-trafico-por-las-obras-de-plaza-de-espana-LM24394861|título=El 5 de agosto comenzarán los desvíos de tráfico por las obras de Plaza de España|fechaacceso=14 de agosto de 2019|apellido=Raz&#243;n|nombre=La|fecha=28 de julio de 2019|sitioweb=www.larazon.es|idioma=es-ES}}</ref>
+
+Es la única línea que sirve en su totalidad al Paseo de la Ermita del Santo y el [[Parque de San Isidro]].
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 6-11 minutos
+|-
+| De 08:00 a 19:00 || cada 6-9 minutos
+|-
+|De 19:00 a 23:00
+|cada 7-15 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 10-22 minutos
+|-
+| De 10:00 a 21:00 || cada 10-14 minutos
+|-
+|De 21:00 a 23:00
+|cada 11-20 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 12-20 minutos
+|-
+| De 10:00 a 21:00 || cada 10-16 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-20 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Casa de Campo ===
+[[Archivo:Irizar linea 25.2jpg.webp|miniaturadeimagen|275x275px|Autobús eléctrico de línea]]
+Partiendo de la calle Reyes, gira a la izquierda por las calles Maestro Guerrero y San Leonardo y de nuevo a la izquierda para incorporarse brevemente a la calle Princesa, para luego girar a la derecha por la Cuesta de San Vicente.
+
+A continuación, la línea baja por esta calle hasta la Glorieta de San Vicente, donde toma el [[Paseo de la Virgen del Puerto]] hasta llegar a la intersección con la [[Calle de Segovia (Madrid)|calle Segovia]], donde gira a la derecha para franquear el [[río Manzanares]] por el [[Puente de Segovia]], al final del cual gira a la izquierda incorporándose al Paseo de la Ermita del Santo, que recorre en su totalidad hasta desembocar en la Vía Carpetana.
+
+Recorre unos 100 m de esta vía para desviarse a la derecha por la calle Gallur, que recorre entera hasta llegar a la Glorieta de los Cármenes, donde la línea se incorpora a la calle Duquesa de Parcent.
+
+Al final de Duquesa de Parcent, continúa por la calle Camarena hasta la intersección con la calle Illescas, por la que circula después de girar a la derecha. Después de circular por esta calle, gira a la derecha de nuevo por la calle Seseña, por la que circula hasta que esta llega a la intersección con la calle Valmojado, incorporándose brevemente a esta girando a la izquierda para inmediatamente girar de nuevo por la calle Los Yébenes.
+
+Pasando bajo la [[A-5]], la línea llega a su cabecera en el intercambiador multimodal de [[Estación de Casa de Campo|Casa de Campo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Casa de Campo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|5205}}
+|PLAZA DE ESPAÑA (C/ Reyes, 23)
+|
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20x20px|link=]]
+|-
+|{{Parada CRTM|854}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+| {{Parada CRTM|599}} || Jardines de Sabatini || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|601}} || Cuesta de San Vicente || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|603}} || Príncipe Pío || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}|| rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small> || [[Archivo:MadridMetro-EMT.svg|20x20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|4070}} || Glorieta de San Vicente || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}} 
+|
+|-
+| {{Parada CRTM|606}} || Ermita Virgen del Puerto || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|608}} || Puente de Segovia || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4660}} || Puente de Segovia-Paseo de Extremadura || || ||
+|-
+| {{Parada CRTM|4906}} || Ermita del Santo-Avenida del Manzanares || || ||
+|-
+| {{Parada CRTM|614}} || Ermita del Santo-Centro Comercial || || ||
+|-
+| {{Parada CRTM|616}} || Vía Carpetana-Ermita del Santo || || ||
+|-
+| {{Parada CRTM|4744}} || Puente San Isidro-San Illán || || ||
+|-
+| {{Parada CRTM|4746}} || Ermita de San Isidro || || ||
+|-
+| {{Parada CRTM|4748}} || Parque San Isidro || || ||
+|-
+| {{Parada CRTM|618}} || Polideportivo Gallur || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|619}} || Centro Servicios Sociales Gallur || || ||
+|-
+| {{Parada CRTM|620}} || Gallur || || ||
+|-
+| {{Parada CRTM|621}} || Los Cármenes || {{Línea/EMT Madrid|31}} || ||
+|-
+| {{Parada CRTM|623}} || Duquesa de Parcent || {{Línea/EMT Madrid|31}} || ||
+|-
+| {{Parada CRTM|625}} || Duquesa de Parcent-Cuart del Poblet || {{Línea/EMT Madrid|31}} || ||
+|-
+| {{Parada CRTM|5178}} || Camarena-Centro de Salud || || ||
+|-
+| {{Parada CRTM|629}} || Camarena-Illescas || || ||
+|-
+| {{Parada CRTM|631}} || Illescas-Valmojado || {{Línea/EMT Madrid|121}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|633}} || Illescas-Tembleque || {{Línea/EMT Madrid|121}} || ||
+|-
+| {{Parada CRTM|5180}} || Illescas 103 || {{Línea/EMT Madrid|121}} || ||
+|-
+| {{Parada CRTM|635}} || Illescas-Escalona || {{Línea/EMT Madrid|121}} || ||
+|-
+| {{Parada CRTM|5181}} || Seseña-Centro de Salud || || ||
+|-
+| {{Parada CRTM|5182}} || Seseña-Escalona || || ||
+|-
+| {{Parada CRTM|5185}} || Seseña-Valmojado || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5175}} || CASA DE CAMPO (Pº Puerta del Batán) || || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de España ===
+[[Archivo:Bus de la línea 25 de madrid.20jpg.jpg|miniaturadeimagen|Autobús Scania N280UB Castrosua New City GNC de la línea 25, en la Ermita de San Isidro.]]
+Partiendo del intercambiador multimodal de [[Estación de Casa de Campo|Casa de Campo]], el recorrido es idéntico a la ida pero en sentido contrario hasta llegar a la Glorieta de los Cármenes.
+
+En este punto, la línea circula por la Avenida de Nuestra Señora de Valvanera hasta la intersección con la Vía Carpetana, incorporándose a esta girando a la izquierda. Por esta vía circula hasta la intersección con el Paseo de la Ermita del Santo, por el cual circula girando a la derecha.
+
+A partir de aquí, el recorrido de vuelta es igual al de ida en sentido contrario hasta llegar a su cabecera excepto en Plaza de España, donde toma directamente la calle Reyes desde la cuesta de San Vicente.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de España'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5175}} || CASA DE CAMPO (Pº Puerta del Batán) || || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5184}} || Seseña-Valmojado || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5183}} || Seseña-Escalona || || ||
+|-
+| {{Parada CRTM|638}} || Seseña-Centro de Salud || || || 
+|-
+| {{Parada CRTM|636}} || Illescas-Escalona || || || 
+|-
+| {{Parada CRTM|3191}} || Illescas 34 || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|634}} || Illescas-Tembleque || {{Línea/EMT Madrid|121}} || || 
+|-
+| {{Parada CRTM|632}} || Illescas-Valmojado || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|630}} || Camarena-Illescas || || || 
+|-
+| {{Parada CRTM|5179}} || Camarena-Centro de Salud || || || 
+|-
+| {{Parada CRTM|626}} || Duquesa de Parcent-Cuart del Poblet || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|624}} || Duquesa de Parcent || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|622}} || Los Cármenes || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|639}} || Valvanera-Laguna || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|5506}} || Vía Carpetana-La Campana || {{Línea/EMT Madrid|17}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|560}} || Vía Carpetana-Centro de Salud || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|558}} || Polideportivo Gallur || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|4749}} || Parque San Isidro || || || 
+|-
+| {{Parada CRTM|4747}} || Ermita de San Isidro || || || 
+|-
+| {{Parada CRTM|4745}} || Puente San Isidro-San Illán || || || 
+|-
+| {{Parada CRTM|554}} || Puente San Isidro-Ermita del Santo || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|617}} || Vía Carpetana-Ermita del Santo || || || 
+|-
+| {{Parada CRTM|615}} || Ermita del Santo-Centro Comercial || || || 
+|-
+| {{Parada CRTM|4907}} || Ermita del Santo-Avenida del Manzanares || || || 
+|-
+|{{Parada CRTM|4213}}
+|Puente de Segovia-Paseo de Extremadura
+|
+|
+|
+|-
+| {{Parada CRTM|609}}|| Puente de Segovia || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+| {{Parada CRTM|607}}|| Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>||[[Archivo:MadridMetro-EMT.svg|20x20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|5246}}|| Cuesta de San Vicente || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+| {{Parada CRTM|742}}|| Jardines de Sabatini || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+|{{Parada CRTM|855}}
+|Plaza de España
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20x20px|link=]]
+|-
+|{{Parada CRTM|5205}}
+|PLAZA DE ESPAÑA (C/ Reyes, 23)
+|
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|25]]

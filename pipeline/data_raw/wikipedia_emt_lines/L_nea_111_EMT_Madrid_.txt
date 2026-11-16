@@ -1,0 +1,157 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 111 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Puente de Vallecas|Puente de Vallecas]]
+|fin = [[Entrevías]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,6 km
+|paradas = 16 (Ida)<br/>17 (Vuelta)
+|primera_expedición = 06:06 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6111H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6111H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__111___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L111.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=1 de abril de 1980|depósitos=C.O. Entrevías}}
+La línea '''111''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Puente de Vallecas]] con [[Entrevías]].
+
+== Características ==
+La línea se creó el 1 de abril de 1980, para sustituir la línea periférica P-11 Puente de Vallecas - Pozo del Tío Raimundo (Entrevías) con ramal Puente de Vallecas - Entrevías (Ronda del Sur). El día anterior acabó la concesión de esa línea periférica que pasó a manos de la EMT que creó esta línea 111.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref>
+
+Esta línea vertebra los barrios de Entrevías y San Diego y los conecta con la [[estación de Puente de Vallecas]] de Metro de Madrid y la [[estación de Asamblea de Madrid-Entrevías]] de [[Cercanías Madrid]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00
+| cada 12-21 minutos
+|-
+| De 07:00 a 20:00 || cada 10-14 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00
+| cada 18-25 minutos
+|-
+|De 09:00 a 22:00
+|cada 19 minutos
+|-
+|De 22:00 a 23:00
+|cada 19-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 09:00 a 22:00 || cada 18-20 minutos
+|-
+|De 07:00 a 09:00<br />De 22:00 a 23:00
+|cada 18-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Entrevías ===
+La línea inicia su recorrido en las dársenas del intercambiador multimodal de [[Estación de Puente de Vallecas|Puente de Vallecas]], situadas bajo la [[M-30]], donde tienen también su cabecera las líneas [[Línea 37 (EMT Madrid)|37]] y [[Línea 58 (EMT Madrid)|58]] y conecta con multitud de líneas urbanas y la [[línea 1 (Metro de Madrid)|línea 1]] de [[Metro de Madrid]]. Desde aquí toma la avenida de la Albufera, que abandona poco después girando a la derecha para incorporarse a la avenida del Monte Igueldo.
+
+Circulando por esta avenida, gira poco después a la izquierda para tomar la calle de Martínez de la Riva, que recorre hasta girar a la derecha por la calle del Puerto de la Bonaigua, que recorre entera, siguiendo de frente tras la intersección con la avenida de San Diego por la calle Imagen, que recorre también entera. Al final de la misma cruza sobre las vías del tren y toma la calle de La Mancha.
+
+Por la calle de La Mancha, la línea llega a la Plaza de las Regiones, donde gira a la derecha para circular por la calle Lagartera, que recorre hasta la intersección con la calle Ruidera, donde gira a la izquierda para circular por esta, bajando hasta la intersección con la calle Bohonal, por la que gira recorriéndola hasta desembocar en la Ronda Sur.
+
+A continuación, la línea circula por la Ronda Sur hasta girar a la izquierda por la calle Hornachos, donde tiene su cabecera. 
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Entrevías'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS (dársena) || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|58}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2059}} || Monte Igueldo || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2091}} || Martínez de la Riva || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2184}} || Martínez de la Riva-Sierra Carbonera || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|1111}} || Martínez de la Riva-Puerto Boniagua || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1112}} || Puerto de la Boniagua-San Diego || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1113}} || Imagen-Puerto de la Morcuera || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1114}} || Imagen-Puerto Balbarán || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1098}} || Entrevías Cercanías || {{Línea/EMT Madrid|103}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Asamblea de Madrid-Entrevías|Asamblea de Madrid-Entrevías]]</small> ||
+|-
+| {{Parada CRTM|5437}} || Plaza de las Regiones || || || 
+|-
+| {{Parada CRTM|3096}} || Ruidera-Lagartera || || || 
+|-
+| {{Parada CRTM|2930}} || Ruidera-Bohonal || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2931}} || Ronda Sur-Santa Rafaela || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|3099}} || Ronda Sur-Serena || || || 
+|-
+| {{Parada CRTM|3100}} || Ronda Sur-Montánchez || || || 
+|-
+| {{Parada CRTM|2937}} || ENTREVÍAS (C/ Hornachos, 1) || {{Línea/EMT Madrid|102}} || || 
+|}
+
+=== Sentido Puente de Vallecas ===
+La línea inicia su recorrido en la calle Hornachos esquina calle Montánchez, girando a la izquierda para tomar esta última que desemboca en la Ronda Sur.
+
+Desde aquí el recorrido de vuelta es igual al de ida hasta el final de la calle de La Mancha, cuando la línea pasa junto a la [[estación de Asamblea de Madrid-Entrevías]] y continúa de frente por la calle Vizconde de Arlessón, ya dentro del barrio de San Diego, recorriendo esta calle entera. Al final de la misma, gira a la izquierda por la avenida de San Diego, que recorre hasta el cruce con la calle Carlos Martín Álvarez, por la que se desvía girando a la derecha. Circula a continuación por esta calle hasta la intersección con la calle Martínez de la Riva, por la que circula hasta la intersección con la calle Sierra Carbonera, a la que se incorpora girando a la derecha, y que abandona al llegar a la intersección con la calle Arroyo del Olivar girando a la izquierda.
+
+La línea circula por la calle Arroyo del Olivar hasta llegar al final, donde gira a la derecha por la calle Puerto Alto, que recorre hasta salir al final de la misma a la avenida de la Albufera girando a la izquierda. Por la avenida de la Albufera llega al intercambiador del Puente de Vallecas, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puente de Vallecas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2937}} || ENTREVÍAS (C/ Hornachos, 1) || {{Línea/EMT Madrid|102}} || ||
+|-
+| {{Parada CRTM|2938}} || Ronda Sur-Montánchez || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2939}} || Ronda Sur-Serena || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2932}} || Ronda Sur-Santa Rafaela || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|2940}} || Ruidera-Bohonal || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|3097}} || Ruidera-Lagartera || || || 
+|-
+| {{Parada CRTM|1096}} || Plaza de las Regiones || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1097}} || Entrevías Cercanías || {{Línea/EMT Madrid|103}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Asamblea de Madrid-Entrevías|Asamblea de Madrid-Entrevías]]</small> ||
+|-
+| {{Parada CRTM|1099}} || Vizconde Arlesson-Puerto Balbarán || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1100}} || Puerto de la Morcuera || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|1101}} || Carlos Martín Álvarez-San Diego || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1102}} || Carlos Martín Álvarez-Martínez de la Riva || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|2094}} || Martínez de la Riva-Sierra Carbonera || {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2061}} || Martínez de la Riva ||{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1002}} || Junta Municipal Puente de Vallecas ||{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || ||
+|-
+| {{Parada CRTM|3576}} || Puente de Vallecas || {{Línea/EMT Madrid|58}} 
+| rowspan="2" |{{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS (dársena) || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|58}} 
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|111]]

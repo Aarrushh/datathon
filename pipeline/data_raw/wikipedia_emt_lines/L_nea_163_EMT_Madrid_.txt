@@ -1,0 +1,200 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 163 EMT Madrid.jpg
+|ciudad = [[Madrid]] y [[Majadahonda]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Aravaca]]
+|fin = [[El Plantío]]
+|zonas_tarifarias = {{ZtM|A}}
+<!--|longitud = x km (Ida)<br/> y km (Vuelta)-->
+|paradas = 15 (Ida)<br/> 14 (Vuelta)<br/>
+|primera_expedición = 07:00
+|última_expedición = 23:00
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6163H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6163H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__163___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L163.kmz KMZ Rutas CRTM]
+|nº_autobuses=2
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Fuencarral}}
+La línea '''163''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Aravaca]] con [[El Plantío]].
+
+== Características ==
+Fue puesta en servicio el 2 de marzo de 2021.<ref>{{cita noticia|título=Creación de la nueva línea 163 de EMT “Estación de Aravaca – El Plantío”|url=https://www.crtm.es/comunicacion/actualidad-del-servicio/novedades/01032021-creacion-de-la-nueva-linea-163-de-emt.aspx|fechaacceso=1 de marzo de 2021|obra=Consorcio Regional de Transportes de Madrid|fecha=1 de marzo de 2021|fechaarchivo=1 de marzo de 2021|urlarchivo=https://web.archive.org/web/20210301185817/https://www.crtm.es/comunicacion/actualidad-del-servicio/novedades/01032021-creacion-de-la-nueva-linea-163-de-emt.aspx|deadurl=yes}}</ref> Es la tercera línea urbana del [[Aravaca|barrio de Aravaca]], y la única que atiende al barrio de El Plantío. Tiene una dotación de 2 autobuses todos los días.
+
+Tanto la última parada como la cabecera de El Plantío están situadas en el municipio de [[Majadahonda]]. De hecho, para dar la vuelta desde la Avenida de la Victoria y dirigirse a la cabecera de El Plantío, la línea se adentra en el municipio majariego girando en la rotonda junto a la [[Estación de Majadahonda|estación de cercanías]] y así poder realizar el camino de vuelta a la estación de Aravaca. A pesar de existir paradas de autobuses interurbanos en dicho trayecto, no efectúa paradas ya que Majadahonda forma parte de la zona B2.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="34" style="background-color:LightSkyBlue" |'''Todos los días'''
+|- align="center"
+| colspan="17" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Estación de Aravaca > El Plantío'''
+| colspan="17" style="background-color:#0079bc;color:white" |'''El Plantío > Estación de Aravaca'''
+|- align="center"
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+| style="border-right: solid 4px LightSkyBlue" |00
+|00<br />25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25<br />55
+|25
+|00
+|}
+
+== Recorrido y paradas ==
+=== Sentido El Plantío ===
+{| class="wikitable center"
+|+ style="background:#0079bc;border - bottom:4px solid;color:white" | Sentido: '''El Plantío'''
+! Código !! Parada !! Común con !! Conexiones con Metro Ligero y Cercanías !! Otros
+|-
+| {{Parada CRTM|3575}} || ESTACIÓN DE ARAVACA (C/ Golondrina) ||{{Línea/EMT Madrid|161}}
+| rowspan="2" | <small>{{FFCC|MLM 2|M}}</small> <small>[[Estación de Aravaca]]</small> <small>{{FFCC|CM 7}}</small> <small>{{FFCC|CM 10}}</small> <small>[[Estación de Aravaca|Aravaca]]</small> ||
+|-
+| {{Parada CRTM|4578}} || Estación de Aravaca-Río Arlanzón || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} ||
+|-
+| {{Parada CRTM|4580}} || Golondrina-Arroyo Pozuelo || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} || ||
+|-
+| {{Parada CRTM|4584}} || Golondrina-Brújula || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} || ||
+|-
+| {{Parada CRTM|17688}} || Pico Ocejón-Osa Mayor || {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|18927}} || Camino Barrial-Ana Teresa  ||{{Línea/Interurbanos Madrid|656A}} {{Línea/Interurbanos Madrid|815}}
+| ||
+|-
+| {{Parada CRTM|50019}} || Lázaro Carreter-Vizcaíno Casas  ||{{Línea/Interurbanos Madrid|656A}}
+| ||
+|-
+| {{Parada CRTM|17644}} || Rafael Botí-Avenida Navacerrada   ||{{Línea/Interurbanos Madrid|563}}
+| ||
+|-
+| {{Parada CRTM|50022}} || Rafael Botí-Archanda  ||{{Línea/Interurbanos Madrid|563}}
+| {{FFCC|CM 7}} <small>{{FFCC|CM 10}}</small> <small>[[Estación de El Barrial-Centro Comercial Pozuelo|El Barrial]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|51319}}|| Avenida Victoria-Centro Comercial  || {{Línea/EMT Madrid|162}} || ||
+|-
+| {{Parada CRTM|6225}} || Avenida Victoria-Virgen de los Olmos  ||{{Línea/Interurbanos Madrid|650B}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6226}} || Avenida Victoria-Sáinz de la Calleja ||{{Línea/Interurbanos Madrid|650B}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6228}} || Avenida Victoria-Federico Agustí  ||{{Línea/Interurbanos Madrid|650B}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6229}} || Avenida Victoria-Avenida Estación  ||{{Línea/Interurbanos Madrid|650B}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|}
+
+=== Sentido Aravaca ===
+{| class="wikitable center"
+|+ style="background:#0079bc;border - bottom:4px solid;color:white" | Sentido: '''Aravaca'''
+! Código !! Parada !! Común con !! Conexiones con Metro Ligero y Cercanías !! Otros
+|-
+| {{Parada CRTM|6257}} || EL PLANTÍO (Av. Victoria, 93) ||{{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6258}} || Avenida Victoria-Federico Agustí  ||{{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6260}} || Avenida Victoria-Monte del Pilar  ||{{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6261}} || Avenida Victoria-Virgen de los Olmos  ||{{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|6262}}|| Avenida Victoria-Centro Comercial  || {{Línea/EMT Madrid|162}} {{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}|| ||
+|-
+| {{Parada CRTM|17}} || Rafael Botí-Archanda  || || {{FFCC|CM 7}} <small>{{FFCC|CM 10}}</small> <small>[[Estación de El Barrial-Centro Comercial Pozuelo|El Barrial]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|17643}} || Rafael Botí-Avenida Navacerrada   ||{{Línea/Interurbanos Madrid|563}}
+| ||
+|-
+| {{Parada CRTM|50018}} || Lázaro Carreter-Vizcaíno Casas  ||{{Línea/Interurbanos Madrid|656A}}
+| ||
+|-
+| {{Parada CRTM|18928}} || Camino Barrial-Lázaro Carreter  ||{{Línea/Interurbanos Madrid|656A}} {{Línea/Interurbanos Madrid|815}}
+| ||
+|-
+| {{Parada CRTM|4795}} || Pico Ocejón-Osa Mayor || {{Línea/EMT Madrid|160}} {{Línea/Interurbanos Madrid|656}} {{Línea/Interurbanos Madrid|657}} {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|4779}} || Acamar-Golondrina || || ||
+|-
+| {{Parada CRTM|4581}}|| Golondrina-Arroyo Pozuelo || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} || || 
+|-
+| {{Parada CRTM|4579}}|| Estación de Aravaca-Río Arlanzón || {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} || rowspan="2" | <small>{{FFCC|MLM 2|M}}</small> <small>[[Estación de Aravaca]]</small> <small>{{FFCC|CM 7}}</small> <small>{{FFCC|CM 10}}</small> <small>[[Estación de Aravaca|Aravaca]]</small>||
+|-
+| {{Parada CRTM|3575}} || ESTACIÓN DE ARAVACA (C/ Golondrina) ||{{Línea/EMT Madrid|161}}||
+|-
+|}
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|163]]

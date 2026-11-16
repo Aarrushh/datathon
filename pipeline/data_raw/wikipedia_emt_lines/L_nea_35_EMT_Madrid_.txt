@@ -1,0 +1,269 @@
+{{Ficha de transporte público/Bus
+|imagen = 35 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza Mayor de Madrid|Plaza Mayor]]
+|fin = [[Buenavista (Madrid)|Carabanchel Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,3 km (Ida)<br/>11,0 km (Vuelta)
+|paradas = 39
+|primera_expedición = 05:50 (Ida); 05:05 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6035H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6035H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__35___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L35.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''35''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza Mayor de Madrid|Plaza Mayor]] con [[Carabanchel Alto]].
+
+== Características ==
+[[Archivo:Bus línea 35 EMT Madrid.jpg|miniaturadeimagen|275x275px|Autobús bajando por la calle Toledo.]]
+La línea conecta el centro de la ciudad con [[Carabanchel Alto]] a través de importantes vías del distrito de [[Carabanchel]] como la [[calle del General Ricardos]], la avenida de Carabanchel Alto o la avenida de la Peseta.
+
+En la conexión de [[Carabanchel Alto]] con el centro de Madrid, la línea 35 se complementa con otras dos líneas, [[Línea 47 (EMT Madrid)|47]] y [[Línea 118 (EMT Madrid)|118]], que si bien no llegan tan cerca del centro como está la [[Plaza Mayor de Madrid|Plaza Mayor]], tienen sus cabeceras en las lindes del distrito [[Centro (Madrid)|Centro]]. Estas dos líneas prestan servicio a los barrios de Abrantes y Puerta Bonita, mientras que la línea 35 atiende el barrio de Vista Alegre. Las tres prestan servicio al barrio de Bellavista ([[Carabanchel Alto]]), centrándose las líneas 35 y [[Línea 47 (EMT Madrid)|47]] más en el casco histórico y la 118 en la zona industrial y confluyendo en el PAU las líneas 35 y [[Línea 118 (EMT Madrid)|118]].
+
+Fue creada en 1960, entre Plaza Mayor y Carabanchel Bajo, siendo la primera línea de autobús de la EMT en prestar servicio en el distrito de Carabanchel. Posteriormente fue ampliada en 1966 a Carabanchel Alto. Desde entonces, la cabecera periférica ha ido variando con el crecimiento de este, desde el Camino de las Cruces, junto con la [[Línea 47 (EMT Madrid)|línea 47]] hasta el PAU de Carabanchel el 3 de diciembre de 2005 (avenida de la Peseta con avenida de Carabanchel Alto)<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=361|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=13 de febrero de 2006|sitioweb=web.archive.org|fechaarchivo=13 de febrero de 2006|urlarchivo=https://web.archive.org/web/20060213044011/http://www.emtmadrid.es/novelties/novelties.html?id=361|deadurl=}}</ref> y de nuevo el 10 de diciembre de 2008<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=1084|título=EMT - The Municipal Transport Company, S.A. - Service info & latest news|fechaacceso=7 de agosto de 2020|fecha=17 de diciembre de 2008|sitioweb=web.archive.org|fechaarchivo=17 de diciembre de 2008|urlarchivo=https://web.archive.org/web/20081217105638/http://www.emtmadrid.es/novelties/novelties.html?id=1084|deadurl=}}</ref> por dentro del PAU de Carabanchel hasta alcanzar los nuevos desarrollos del mismo, actualmente se encuentra en la calle del Real, junto al C.C Islazul, al cual le da servicio junto con la [[Línea 118 (EMT Madrid)|línea 118]]. En todas estas ampliaciones se ha mantenido el mismo nombre de cabecera de línea.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-14 minutos
+|-
+|De 08:00 a 20:00
+|cada 8-10 minutos
+|-
+| De 20:00 a 23:00 || cada 8-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 12-20 minutos
+|-
+| De 09:00 a 21:00 || cada 9-13 minutos
+|-
+|De 21:00 a 23:00
+|cada 11-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 10-20 minutos
+|-
+|De 10:00 a 21:00
+|cada 10-14 minutos
+|-
+| De 21:00 a 23:00 || cada 13-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Carabanchel Alto ===
+La línea inicia su recorrido en la [[calle de la Colegiata]], cerca de la [[Plaza Mayor de Madrid|Plaza Mayor]]. Nada más empezar, gira a la izquierda por la calle Duque de Rivas, que recorre hasta la intersección con la calle Concepción Jerónima, girando a la izquierda para incorporarse a esta, y al final de la misma de nuevo a la izquierda para incorporarse a la [[calle de Toledo]].
+
+La línea recorre entera la calle de Toledo pasando por la [[Puerta de Toledo (Madrid)|Puerta de Toledo]] hasta la Glorieta de las Pirámides. En este punto franquea el [[río Manzanares]] por un puente paralelo al Puente de Toledo hasta llegar a la Glorieta del Marqués de Vadillo, donde toma la salida de la calle General Ricardos, por la que se adentra en Carabanchel Bajo.
+
+Recorre esta calle hasta la intersección con el Paseo de Marcelino Camacho, por el que se desvía girando a la derecha. Por este paseo llega hasta la Glorieta del Ejército, donde toma la calle Guabairo, la cual recorre entera hasta desembocar en la avenida de Nuestra Señora de Fátima, que recorre hasta que confluye con la calle Eugenia de Montijo, por la que circula hasta la intersección con la avenida de Carabanchel Alto, donde se desvía a la izquierda para circular por esta avenida.
+
+Dentro de [[Carabanchel Alto]], la línea circula por las calles Alfredo Aleix, Piqueñas, Jacobeo y Pinar de San José, al final de la cual desemboca en la avenida de la Peseta, que toma en dirección este.
+
+Al llegar a la intersección de esta avenida con la Vía Lusitana, toma la calle del Real, donde tiene su cabecera en la esquina con la calle Catorce Olivas.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Carabanchel Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5454}} ||PLAZA MAYOR (C/ Colegiata frente al N.º 10) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|545}}|| La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> ||
+|-
+|{{Parada CRTM|547}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+|{{Parada CRTM|2589}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+| {{Parada CRTM|594}}|| Puerta de Toledo || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|914}}|| Toledo-Pasillo Verde|| {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|916}}||Pirámides ||{{Línea/EMT Madrid|23}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|329}} || Marqués de Vadillo ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|5624}} ||General Ricardos-Iglesia ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|4239}} || General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|5560}} || General Ricardos-Camino Viejo de Leganés ||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|3032}} ||Urgel || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small> ||
+|-
+| {{Parada CRTM|337}}||Clarisas || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|4078}} || Oporto || {{Línea/EMT Madrid|34}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4670}} || Puerta Bonita || {{Línea/EMT Madrid|34}} || ||
+|-
+| {{Parada CRTM|341}} || Plaza Vista Alegre ||{{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|343}} || General Ricardos-Marcelino Camacho ||{{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|4846}} || Marcelino Camacho-Laguna || || || 
+|-
+| {{Parada CRTM|590}} || Carabanchel-Hospital Militar || {{Línea/EMT Madrid|17}} || [[Archivo:Madrid-MetroLinea5.svg|15px]] <small>[[Estación de Carabanchel|Carabanchel]]</small> || 
+|-
+| {{Parada CRTM|1151}} || Guabairo ||{{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|1152}} || Polideportivo La Mina || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|1154}} || Codorniz || || || 
+|-
+| {{Parada CRTM|1156}} || Eugenia de Montijo-Fátima || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|379}} || Plaza del Parterre ||{{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|377}} || Plaza de la Emperatriz ||{{Línea/EMT Madrid|47}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4019}} || Metro Carabanchel Alto || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small> ||
+|-
+| {{Parada CRTM|1158}} || Avenida Carabanchel Alto-Gómez Arteche ||{{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || || 
+|-
+| {{Parada CRTM|1159}} || Alfredo Aleix-Centro Integrado || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1160}} || Alfredo Aleix-Gómez Arteche || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1161}} || Piqueñas-Jacobo || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|3632}} || Jacobeo-Pinar de San José || || || 
+|-
+| {{Parada CRTM|640}} || La Peseta-Pinar de San José || {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3860}} || Metro La Peseta || {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|562}} || Carabanchel Alto || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1169}} || La Peseta-Corona ||{{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|4090}} || La Peseta-Maravedí || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|4091}} || La Peseta-Via Lusitana || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|4093}} || Real-Centro Comercial|| || || 
+|-
+| {{Parada CRTM|4084}} || CARABANCHEL ALTO (C/ Real con C/ Catorce Olivas) || {{Línea/EMT Madrid|118}} || || 
+|}
+
+=== Sentido Plaza Mayor ===
+La línea inicia su recorrido en la calle del Real esquina Catorce Olivas, inicia su recorrido dirigiéndose hacia el oeste hasta la intersección con la Vía Lusitana. En este punto continúa su recorrido por la avenida de la Peseta hasta llegar a la intersección con la calle Pinar de San José, donde gira a la derecha y circula por la misma hasta la siguiente intersección, girando a la izquierda por la calle Jacobeo.
+
+Dentro del casco histórico de [[Carabanchel Alto]], circula por las calles Casatejada, Camino de las Cruces, Marianistas y Gómez de Arteche hasta salir a la avenida de Carabanchel Alto.
+
+A partir de aquí, el recorrido de vuelta es igual al de ida en sentido contrario excepto en los siguientes puntos:
+* El paso por la calle Guabairo, a la vuelta lo hace por la avenida Nuestra Señora de Fátima.
+* Al franquear el [[río Manzanares]] lo hace por el túnel bajo la [[M-30]] en vez del puente paralelo al [[Puente de Toledo]].
+* Al llegar a la cabecera, la línea gira a la derecha desde la calle Toledo a la calle Colegiata directamente.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Mayor'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4084}} || CARABANCHEL ALTO (C/ Real con C/ Catorce Olivas) || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|4092}} || La Peseta-Vía Lusitana || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2964}} || La Peseta-Maravedí || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|2965}} || La Peseta-Corona || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|649}} || La Peseta-Avenida Carabanchel Alto || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3859}} || Metro La Peseta || {{Línea/EMT Madrid|155}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|687}} || La Peseta-Pinar de San José || {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3633}} || Jacobeo-Pinar de San José || || || 
+|-
+| {{Parada CRTM|3631}} || Casatejada || || || 
+|-
+| {{Parada CRTM|1162}} || Carabanchel Alto || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1163}} || Marianistas || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1164}} || Gómez Arteche-Alzina || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|1165}} || Avenida Carabanchel Alto-Gómez Arteche || {{Línea/EMT Madrid|47}} || || 
+|-
+| {{Parada CRTM|4020}} || Metro Carabanchel Alto || {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small> ||
+|-
+| {{Parada CRTM|376}} || Plaza de la Emperatriz || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|378}} || Plaza del Parterre || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|1157}} || Eugenia de Montijo-Fátima || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|1155}} || Codorniz || || || 
+|-
+| {{Parada CRTM|1153}} || Polideportivo La Mina || {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|589}} || Guabairo || {{Línea/EMT Madrid|17}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|1150}} || Marcelino Camacho-Fátima || || {{FFCC|MM 5|M}} <small>[[Estación de Carabanchel|Carabanchel]]</small> ||
+|-
+| {{Parada CRTM|1149}} || General Ricardos-Marcelino Camacho || || || 
+|-
+| {{Parada CRTM|342}} || Plaza Vista Alegre || {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|4671}} || Puerta Bonita || {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|340}} || Oporto || {{Línea/EMT Madrid|34}} || {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Oporto|Oporto]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|338}} || Clarisas || {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|336}} || Urgel || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small> ||
+|-
+| {{Parada CRTM|334}} || General Ricardos-Camino Viejo Leganés || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|5625}} || General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|331}} || General Ricardos-Iglesia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || || 
+|-
+| {{Parada CRTM|330}} || Marqués de Vadillo || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|917}}|| Pirámides || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>||
+|-
+| {{Parada CRTM|4481}}|| Toledo-Pasillo Verde || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|915}}|| Toledo-Santa Casilda || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|593}}|| Puerta de Toledo || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|41}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4780}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+|{{Parada CRTM|548}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+| {{Parada CRTM|546}}|| La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> ||
+|-
+| {{Parada CRTM|5454}} || PLAZA MAYOR (C/ Colegiata frente al N.º 10) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|35]]

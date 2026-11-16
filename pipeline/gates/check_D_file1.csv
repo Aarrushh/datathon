@@ -1,0 +1,24 @@
+check,result,detail
+header exact order,PASS,"['city', 'operator', 'reference_date', 'n_bus_lines', 'daily_bus_km', 'fleet_total', 'ze_fleet', 'ze_share_pct', 'fleet_data_year', 'ze_target_year', 'charging_model', 'energy_full_bev_mwh_day', 'grid_co2_g_kwh', 'source_urls']"
+5 data rows,PASS,5
+cities allowed,PASS,"['Madrid', 'Helsinki', 'Berlin', 'Brussels', 'Paris']"
+Madrid + >=3 peers,PASS,
+no literal zeros,PASS,
+only ze_target_year empty,PASS,"{'ze_target_year': ['Berlin', 'Paris']}"
+"source_urls filled, all http",PASS,
+n_bus_lines integer text,PASS,"['234', '390', '215', '53', '303']"
+fleet_total integer text,PASS,"['2210', '1304', '1532', '862', '4700']"
+ze_fleet integer text,PASS,"['462', '600', '277', '93', '1100']"
+fleet_data_year integer text,PASS,"['2025', '2025', '2025', '2025', '2025']"
+ze_target_year integer or empty,PASS,"['2030', '2035', '', '2035', '']"
+charging_model categories,PASS,"['Depot', 'Depot', 'Depot', 'Mixed', 'Depot']"
+reference_date Tue/Wed,PASS,"['2026-11-18', '2026-11-18', '2026-11-18', '2026-11-18', '2026-11-18']"
+energy = km*1.30/1000 (<=0.001),PASS,0.00044
+"ze_share = round(ze/fleet*100,1) exactly",PASS,"[(20.9, 20.9), (46.0, 46.0), (18.1, 18.1), (10.8, 10.8), (23.4, 23.4)]"
+ze_share written with one decimal,PASS,"['20.9', '46.0', '18.1', '10.8', '23.4']"
+Madrid km = sum File 2,PASS,338944.68 vs 338944.68
+Madrid lines = File 2 rows,PASS,234 vs 234
+Madrid reference_date = File 2 date,PASS,2026-11-18
+all peers same reference_date,PASS,
+Madrid fleet = baseline,PASS,2210
+Madrid ZE = baseline ZE,PASS,

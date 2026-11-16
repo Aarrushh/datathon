@@ -1,0 +1,197 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 126 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Nuevos Ministerios|Nuevos Ministerios]]
+|fin = [[Barrio del Pilar]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,7 km (Ida)<br/>7,3 km (Vuelta)
+|paradas = 26
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6126H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6126H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__126___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L126.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Fuencarral
+|inauguración=19 de octubre de 1996}}
+La línea '''126''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Nuevos Ministerios]] con el [[Barrio del Pilar]].
+
+== Características ==
+Fue puesta en servicio el 19 de octubre de 1996.<ref>{{Cita noticia|título=Cambios de la EMT en Fuencarral|url=https://elpais.com/diario/1996/10/18/madrid/845637863_850215.html|periódico=El País|fecha=1996-10-18|fechaacceso=2026-09-29|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref> Esta línea da servicio a la parte sur del [[Barrio del Pilar]], teniendo la cabecera periférica común con la línea [[Línea 147 (EMT Madrid)|147]]. A diferencia de ésta, que también pasa por Nuevos Ministerios, la línea 126 no llega al [[Centro (Madrid)|centro]] de [[Madrid]], y en su recorrido hacia el [[Barrio del Pilar]], pasa por los barrios de Estrecho y [[Valdezarza]] en vez de hacerlo por la [[Plaza de Castilla]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 11-13 minutos
+|-
+|De 07:00 a 20:00
+|cada 9-13 minutos
+|-
+| De 20:00 a 23:00 || cada 11-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 13-30 minutos
+|-
+| De 11:00 a 20:00 || cada 13-15 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 15-30 minutos
+|-
+| De 11:00 a 20:00 || cada 16-18 minutos
+|-
+|De 20:00 a 23:00
+|cada 16-21 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio del Pilar ===
+La línea inicia su recorrido en la dársena situada bajo el puente que une la calle de Raimundo Fernández Villaverde con la calle Joaquín Costa pasando sobre el [[Paseo de la Castellana]], junto a la [[estación de Nuevos Ministerios]]. Desde aquí sale por el [[Paseo de la Castellana]] en dirección norte, que recorre hasta la intersección con la [[calle del General Yagüe]], que toma girando a la izquierda.
+
+A continuación, la línea recorre entera esta calle, siguiendo de frente al final por la calle Lope de Haro, que recorre igualmente entera siguiendo al final por la calle de Francos Rodríguez. Abandona la calle de Francos Rodríguez girando a la derecha por la avenida del Santo Ángel de la Guarda, que recorre entera al igual que su continuación, la calle del Alcalde Martín de Alzaga. Al final, gira a la derecha por la calle de Antonio Machado.
+
+Recorre la calle de Antonio Machado hasta la glorieta donde se cruza con la calle de Sinesio Delgado, que toma en dirección este hasta la Glorieta de Piedrafita del Cebrero. Desde esta glorieta toma la avenida de Betanzos, que recorre hasta girar a la izquierda por la calle de La Bañeza, donde tiene su cabecera cerca de la [[estación de Peñagrande]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio del Pilar'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3570}} || NUEVOS MINISTERIOS (Bajo puente C/ Raimundo Fdez. Villaverde) || || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|50}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} 
+|-
+| {{Parada CRTM|47}}|| Azca || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|42}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabeu|Santiago Bernabeu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|44}}|| Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || 
+|-
+| {{Parada CRTM|39}}|| Castellana-Rafael Salgado || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|37}}|| Castellana-San Germán || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1913}} || Joan Maragall-San Germán || {{Línea/EMT Madrid|5}} || || 
+|-
+| {{Parada CRTM|3238}} || Orense-San Germán || || || 
+|-
+| {{Parada CRTM|1857}} || Infanta Mercedes || {{Línea/EMT Madrid|3}} || || 
+|-
+| {{Parada CRTM|1572}}|| Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1573}}|| Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1575}}|| Francos Rodríguez-Numancia || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1577}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1643}} || Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1645}} || Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1647}} || Martín Alzaga-Altea || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1649}} || Martín Alzaga-Artajona || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1651}} || Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|3241}} || Antonio Machado-Sinesio Delgado || || ||
+|-
+| {{Parada CRTM|3243}} || Sinesio Delgado-Doroteo Benache || || || 
+|-
+| {{Parada CRTM|1542}}|| Piedrafita del Cebrero || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1503}}|| Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1505}}|| Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1507}}|| La Bañeza-Ponferrada || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1785}}|| BARRIO DEL PILAR (C/ La Bañeza, 34) || {{Línea/EMT Madrid|147}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Nuevos Ministerios ===
+Desde su cabecera en la calle de La Bañeza, la línea gira a la derecha por la Vereda de Ganapanes, que abandona en el siguiente cruce girando de nuevo a la derecha por la avenida de Monforte de Lemos. Recorre entonces esta avenida hasta girar a la derecha por la avenida de Betanzos.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario exceptuando el paso por Lope de Haro, que lo hace por las calles de Francos Rodríguez y [[Calle de Bravo Murillo|Bravo Murillo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Nuevos Ministerios'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1785}}|| BARRIO DEL PILAR (C/ La Bañeza, 34) || {{Línea/EMT Madrid|147}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1786}}|| Monforte de Lemos-Ganapanes || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1506}} || Betanzos-La Bañeza || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|1504}} || Betanzos-Fernández Almagro || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1543}} || Piedrafita del Cebrero || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|3244}} || Sinesio Delgado-Doroteo Benache || || || 
+|-
+| {{Parada CRTM|3242}} || Antonio Machado-<u>Sinesio Delgado</u>|| || || 
+|-
+| {{Parada CRTM|4643}} || Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1652}} || Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1650}} || Martín Alzaga-Artajona || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1648}} || Martín Alzaga-Altea || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1646}} || Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1644}} || Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1578}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1576}}|| Francos Rodríguez-Numancia || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|1574}}|| Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|128}} || || 
+|-
+| {{Parada CRTM|5224}} || Francos Rodríguez-Estrecho || || || 
+|-
+| {{Parada CRTM|1571}} || Estrecho || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2647}} || Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} || ||
+|-
+| {{Parada CRTM|3240}}|| Infanta Mercedes || || ||
+|-
+| {{Parada CRTM|3239}}|| Orense-San Germán || || ||
+|-
+| {{Parada CRTM|1912}}|| Joan Maragall-San Germán || {{Línea/EMT Madrid|5}}|| ||
+|-
+| {{Parada CRTM|38}}|| Castellana-Rafael Salgado || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}}|| ||
+|-
+| {{Parada CRTM|5265}}|| Lima-Santiago Bernabéu || || {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5266}}|| Azca || || ||
+|-
+| {{Parada CRTM|3570}}|| NUEVOS MINISTERIOS (Bajo puente C/ Raimundo Fdez. Villaverde) || || {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabeu|Santiago Bernabeu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''126'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+{{Relación OSM|1760538|126: Nuevos Ministerios - Barrio del Pilar}}{{Relación OSM|1760539|126: Barrio del Pilar - Nuevos Ministerios}}
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|126]]

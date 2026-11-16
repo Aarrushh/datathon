@@ -1,0 +1,1436 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T17:48:21Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 1439702478,
+   "lat": 40.4227421,
+   "lon": -3.6558307,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Marqués de Corbera-Ricardo Ortiz",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "958",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702480,
+   "lat": 40.4228576,
+   "lon": -3.6560459,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Marqués de Corbera-Ricardo Ortiz",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "959",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702487,
+   "lat": 40.4268723,
+   "lon": -3.6505515,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Metro La Elipa",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "965",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702495,
+   "lat": 40.4244223,
+   "lon": -3.6539005,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Marqués de Corbera-Montejurra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "961",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702509,
+   "lat": 40.4243005,
+   "lon": -3.6536301,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Marqués de Corbera-Montejurra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "960",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702510,
+   "lat": 40.4258112,
+   "lon": -3.6515852,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Marqués de Corbera-Gerardo Cordón",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "962",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702511,
+   "lat": 40.4259071,
+   "lon": -3.6518655,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Marqués de Corbera-Gerardo Cordón",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "963",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703432,
+   "lat": 40.4178784,
+   "lon": -3.6473144,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio La Almudena-Parada 1",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3079",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703434,
+   "lat": 40.4229581,
+   "lon": -3.6467036,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio La Almudena-Parada 11",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3090",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703435,
+   "lat": 40.4181228,
+   "lon": -3.6475963,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio La Almudena-Parada 12",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3080",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703436,
+   "lat": 40.4173064,
+   "lon": -3.6448808,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio La Almudena-Parada 2",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3081",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704681,
+   "lat": 40.4207122,
+   "lon": -3.6553541,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Félix Rodríguez de la Fuente",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "1557",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704682,
+   "lat": 40.4208699,
+   "lon": -3.6553875,
+   "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Félix Rodríguez de la Fuente",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "1448",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439706376,
+   "lat": 40.4217995,
+   "lon": -3.6553019,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Teresa Saenz Heredia",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "957",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439706390,
+   "lat": 40.421983,
+   "lon": -3.6552141,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Teresa Saenz Heredia",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "956",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439706394,
+   "lat": 40.4223323,
+   "lon": -3.6517821,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Santa Genoveva",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3073",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439706398,
+   "lat": 40.4224271,
+   "lon": -3.651593,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Santa Genoveva",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3074",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711130,
+   "lat": 40.4237434,
+   "lon": -3.6574002,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ricardo Ortiz-San Secundino",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3067",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711132,
+   "lat": 40.4237649,
+   "lon": -3.6572769,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ricardo Ortiz-San Secundino",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3068",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711614,
+   "lat": 40.4264952,
+   "lon": -3.6499219,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Felicidad-Iglesia",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3069",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711616,
+   "lat": 40.4265778,
+   "lon": -3.6498105,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Felicidad-Iglesia",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3070",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711619,
+   "lat": 40.4242854,
+   "lon": -3.6507515,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Felicidad",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3071",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711620,
+   "lat": 40.4242513,
+   "lon": -3.6506329,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Felicidad",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3072",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711621,
+   "lat": 40.4184373,
+   "lon": -3.6500533,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Irene-Trece Rosas",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3077",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711623,
+   "lat": 40.4186111,
+   "lon": -3.6501977,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Elipa",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3078",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711627,
+   "lat": 40.4204092,
+   "lon": -3.6528114,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Santa Irene",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3091",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711628,
+   "lat": 40.420295,
+   "lon": -3.6528801,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Blas de Otero-Santa Irene",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "4473",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711630,
+   "lat": 40.4193986,
+   "lon": -3.6521505,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Irene",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3076",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711632,
+   "lat": 40.419502,
+   "lon": -3.6520929,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Irene",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3735",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11195852531,
+   "lat": 40.4261482,
+   "lon": -3.6511105,
+   "tags": {
+    "amenity": "bicycle_rental",
+    "bicycle_rental": "docking_station",
+    "brand": "BiciMAD",
+    "brand:wikidata": "Q17402113",
+    "brand:wikipedia": "es:BiciMAD",
+    "capacity": "24",
+    "network": "BiciMAD",
+    "network:wikidata": "Q17402113",
+    "network:wikipedia": "es:BiciMAD",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:type": "government",
+    "operator:wikidata": "Q1094755",
+    "ref": "234"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11195863510,
+   "lat": 40.4229522,
+   "lon": -3.6555789,
+   "tags": {
+    "amenity": "bicycle_rental",
+    "bicycle_rental": "docking_station",
+    "brand": "BiciMAD",
+    "brand:wikidata": "Q17402113",
+    "brand:wikipedia": "es:BiciMAD",
+    "capacity": "24",
+    "network": "BiciMAD",
+    "network:wikidata": "Q17402113",
+    "network:wikipedia": "es:BiciMAD",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:type": "government",
+    "operator:wikidata": "Q1094755",
+    "ref": "233"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28049325,
+   "bounds": {
+    "minlat": 40.4210201,
+    "minlon": -3.6511834,
+    "maxlat": 40.4218948,
+    "maxlon": -3.6503481
+   },
+   "tags": {
+    "leisure": "pitch",
+    "name": "Campo de Futbol Municipal Las Cocheras",
+    "sport": "soccer",
+    "surface": "artificial_turf"
+   }
+  },
+  {
+   "type": "way",
+   "id": 48545911,
+   "bounds": {
+    "minlat": 40.4185971,
+    "minlon": -3.6507928,
+    "maxlat": 40.4219328,
+    "maxlon": -3.6485787
+   },
+   "tags": {
+    "depot": "bus",
+    "industrial": "depot",
+    "landuse": "depot",
+    "name": "EMT - Depósito de La Elipa",
+    "url": "http://www.emtmadrid.com/about/offices.html"
+   }
+  },
+  {
+   "type": "way",
+   "id": 310202198,
+   "bounds": {
+    "minlat": 40.4186203,
+    "minlon": -3.6506336,
+    "maxlat": 40.4188684,
+    "maxlon": -3.6496914
+   },
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "fee": "no",
+    "operator": "EMT Madrid",
+    "parking": "street_side",
+    "surface": "paved"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1285924038,
+   "bounds": {
+    "minlat": 40.4218287,
+    "minlon": -3.6503316,
+    "maxlat": 40.422149,
+    "maxlon": -3.6500015
+   },
+   "tags": {
+    "leisure": "sports_centre",
+    "name": "Instalación Deportiva Municipal Básica Cocheras",
+    "sport": "basketball"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760504,
+   "bounds": {
+    "minlat": 40.4171026,
+    "minlon": -3.669506,
+    "maxlat": 40.4318193,
+    "maxlon": -3.6354146
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Cmtºalmudena",
+    "gtfs:route_id": "110",
+    "gtfs:shape_id": "110_B",
+    "name": "Bus 110: Cmtºalmudena → Manuel Becerra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "110",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Manuel Becerra",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760505,
+   "bounds": {
+    "minlat": 40.4168951,
+    "minlon": -3.6698746,
+    "maxlat": 40.4314366,
+    "maxlon": -3.6352109
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Manuel Becerra",
+    "gtfs:route_id": "110",
+    "gtfs:shape_id": "110_A",
+    "name": "Bus 110: Manuel Becerra → Cmtºalmudena",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "110",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Cmtºalmudena",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760510,
+   "bounds": {
+    "minlat": 40.3951464,
+    "minlon": -3.6773699,
+    "maxlat": 40.4380992,
+    "maxlon": -3.6386023
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Ciudad Lineal",
+    "gtfs:route_id": "113",
+    "gtfs:shape_id": "113_B",
+    "name": "Bus 113: Ciudad Lineal → Méndez Álvaro",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "113",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Méndez Álvaro",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760511,
+   "bounds": {
+    "minlat": 40.3941391,
+    "minlon": -3.6772763,
+    "maxlat": 40.4381879,
+    "maxlon": -3.6379124
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Méndez Álvaro",
+    "gtfs:route_id": "113",
+    "gtfs:shape_id": "113_A",
+    "name": "Bus 113: Méndez Álvaro → Ciudad Lineal",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "113",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Ciudad Lineal",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760602,
+   "bounds": {
+    "minlat": 40.4165562,
+    "minlon": -3.7004154,
+    "maxlat": 40.4275824,
+    "maxlon": -3.6472655
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "La Elipa",
+    "gtfs:route_id": "15",
+    "gtfs:shape_id": "015_B",
+    "name": "Bus 15: La Elipa → Sol / Sevilla",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "15",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Sol / Sevilla",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760603,
+   "bounds": {
+    "minlat": 40.4164291,
+    "minlon": -3.6985781,
+    "maxlat": 40.4275824,
+    "maxlon": -3.6470688
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Sol / Sevilla",
+    "gtfs:route_id": "15",
+    "gtfs:shape_id": "015_A",
+    "name": "Bus 15: Sol / Sevilla → La Elipa",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "15",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "La Elipa",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760636,
+   "bounds": {
+    "minlat": 40.4185376,
+    "minlon": -3.669506,
+    "maxlat": 40.4318193,
+    "maxlon": -3.6491659
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "La Elipa",
+    "name": "Bus 210: La Elipa → Manuel Becerra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "210",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Manuel Becerra",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760637,
+   "bounds": {
+    "minlat": 40.4183115,
+    "minlon": -3.6698746,
+    "maxlat": 40.4314366,
+    "maxlon": -3.6491659
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Manuel Becerra",
+    "name": "Bus 210: Manuel Becerra → La Elipa",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "210",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "La Elipa",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760656,
+   "bounds": {
+    "minlat": 40.4201992,
+    "minlon": -3.6885487,
+    "maxlat": 40.4421582,
+    "maxlon": -3.6069589
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Bº Canillejas",
+    "gtfs:route_id": "28",
+    "gtfs:shape_id": "028_B",
+    "name": "Bus 28: Bº Canillejas → Puerta de Alcalá",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "28",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Puerta de Alcalá",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760657,
+   "bounds": {
+    "minlat": 40.4193727,
+    "minlon": -3.6892215,
+    "maxlat": 40.4421582,
+    "maxlon": -3.6076593
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Puerta de Alcalá",
+    "gtfs:route_id": "28",
+    "gtfs:shape_id": "028_A",
+    "name": "Bus 28: Puerta de Alcalá → Bº Canillejas",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "28",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Bº Canillejas",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760750,
+   "bounds": {
+    "minlat": 40.3939333,
+    "minlon": -3.6691382,
+    "maxlat": 40.4275844,
+    "maxlon": -3.5962951
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Manuel Becerra",
+    "gtfs:route_id": "71",
+    "gtfs:shape_id": "071_A",
+    "name": "Bus 71: Manuel Becerra → Puerta de Arganda",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "71",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Puerta de Arganda",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760751,
+   "bounds": {
+    "minlat": 40.394134,
+    "minlon": -3.6688146,
+    "maxlat": 40.4275844,
+    "maxlon": -3.596003
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Puerta de Arganda",
+    "gtfs:route_id": "71",
+    "gtfs:shape_id": "071_B",
+    "name": "Bus 71: Puerta de Arganda → Manuel Becerra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "71",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Manuel Becerra",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760794,
+   "bounds": {
+    "minlat": 40.4138995,
+    "minlon": -3.6762914,
+    "maxlat": 40.4334318,
+    "maxlon": -3.6039585
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Felipe II",
+    "gtfs:route_id": "402",
+    "gtfs:shape_id": "402_A",
+    "name": "Bus E2: Felipe II → Las Rosas",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E2",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Las Rosas",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760795,
+   "bounds": {
+    "minlat": 40.4145153,
+    "minlon": -3.6767501,
+    "maxlat": 40.4325504,
+    "maxlon": -3.6039585
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Las Rosas",
+    "gtfs:route_id": "402",
+    "gtfs:shape_id": "402_B",
+    "name": "Bus E2: Las Rosas → Felipe II",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E2",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Felipe II",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760796,
+   "bounds": {
+    "minlat": 40.3963245,
+    "minlon": -3.6762914,
+    "maxlat": 40.4247898,
+    "maxlon": -3.5967359
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Felipe II",
+    "gtfs:route_id": "403",
+    "gtfs:shape_id": "403_A",
+    "name": "Bus E3: Felipe II → Valderrivas",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E3",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Valderrivas",
+    "type": "route",
+    "wikidata": "Q5987344",
+    "wikipedia": "es:Línea E3 (EMT Madrid)"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760797,
+   "bounds": {
+    "minlat": 40.3961345,
+    "minlon": -3.6767501,
+    "maxlat": 40.4245162,
+    "maxlon": -3.5966558
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Valderrivas",
+    "gtfs:route_id": "403",
+    "gtfs:shape_id": "403_B",
+    "name": "Bus E3: Valderrivas → Felipe II",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E3",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Felipe II",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760878,
+   "bounds": {
+    "minlat": 40.401071,
+    "minlon": -3.6933237,
+    "maxlat": 40.4308264,
+    "maxlon": -3.5487284
+   },
+   "tags": {
+    "by_night": "only",
+    "colour": "black",
+    "from": "Cibeles",
+    "gtfs:route_id": "506",
+    "gtfs:shape_id": "506_A",
+    "name": "Bus N6: Cibeles → El Cañaveral",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "N6",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "El Cañaveral",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760879,
+   "bounds": {
+    "minlat": 40.3958955,
+    "minlon": -3.6936516,
+    "maxlat": 40.4329852,
+    "maxlon": -3.548693
+   },
+   "tags": {
+    "by_night": "only",
+    "colour": "black",
+    "from": "El Cañaveral",
+    "gtfs:route_id": "506",
+    "gtfs:shape_id": "506_B",
+    "name": "Bus N6: El Cañaveral → Cibeles",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "opening_hours": "Su-Th 23:30-05:50; Fr 23:40-05:30; Sa 23:40-06:15",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "N6",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Cibeles",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1770507,
+   "bounds": {
+    "minlat": 40.4061705,
+    "minlon": -3.6946774,
+    "maxlat": 40.4966932,
+    "maxlon": -3.5689427
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Aeropuerto",
+    "gtfs:route_id": "203",
+    "gtfs:shape_id": "203_B",
+    "name": "Bus 203: Exprés Aeropuerto (Aeropuerto → Atocha)",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "203",
+    "route": "bus",
+    "to": "Atocha",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1770508,
+   "bounds": {
+    "minlat": 40.4065898,
+    "minlon": -3.6936899,
+    "maxlat": 40.4920012,
+    "maxlon": -3.5699486
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Atocha",
+    "gtfs:route_id": "203",
+    "gtfs:shape_id": "203_A",
+    "name": "Bus 203: Exprés Aeropuerto (Atocha → Aeropuerto)",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "203",
+    "route": "bus",
+    "to": "Aeropuerto",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 12728386,
+   "bounds": {
+    "minlat": 40.4012195,
+    "minlon": -3.6698746,
+    "maxlat": 40.4292355,
+    "maxlon": -3.5528816
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "fee": "yes",
+    "from": "Manuel Becerra",
+    "gtfs:route_id": "405",
+    "gtfs:shape_id": "405_A",
+    "name": "Bus E5: Plaza de Manuel Becerra → El Cañaveral",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E5",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Blas de Lezo-Ilusión",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 12728387,
+   "bounds": {
+    "minlat": 40.4017205,
+    "minlon": -3.6759899,
+    "maxlat": 40.4289231,
+    "maxlon": -3.5528805
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "fee": "yes",
+    "from": "Blas de Lezo-Ilusión",
+    "gtfs:route_id": "405",
+    "gtfs:shape_id": "405_B",
+    "name": "Bus E5: El Cañaveral → Plaza de Manuel Becerra",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E5",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Manuel Becerra",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 21911887,
+   "bounds": {
+    "minlat": 40.3956582,
+    "minlon": -3.6744449,
+    "maxlat": 40.4247098,
+    "maxlon": -3.6201283
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Felipe II",
+    "gtfs:route_id": "404",
+    "gtfs:shape_id": "404_A",
+    "name": "Bus E4: Felipe II → Valdebernardo",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E4",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Valdebernardo",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 21911888,
+   "bounds": {
+    "minlat": 40.3962463,
+    "minlon": -3.6759899,
+    "maxlat": 40.4247898,
+    "maxlon": -3.6195489
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Valdebernardo",
+    "gtfs:route_id": "404",
+    "gtfs:shape_id": "404_B",
+    "name": "Bus E4: Valdebernardo → Felipe II",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "E4",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Felipe II",
+    "type": "route"
+   }
+  }
+ ]
+}

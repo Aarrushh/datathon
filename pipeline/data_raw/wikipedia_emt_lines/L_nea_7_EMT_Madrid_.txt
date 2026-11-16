@@ -1,0 +1,228 @@
+{{Ficha de transporte público/Bus
+|imagen = [[Archivo:EMT_Madrid_9226.jpg|275px]]
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Alonso Martínez (Madrid)|Alonso Martínez]]
+|fin = [[Manoteras]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,3 km (Ida)<br/>8,8 km (Vuelta)
+|paradas = 34 (Ida)<br/>31 (Vuelta)
+|primera_expedición = 06:55 (Ida); 06:20 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6007H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6007H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__7___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L7.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''7''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Alonso Martínez (Madrid)|plaza de Alonso Martínez]] con el barrio de [[Estación de Manoteras|Manoteras]], en el distrito de [[Hortaleza]].
+
+== Características ==
+La línea comunica el barrio de [[Estación de Manoteras|Manoteras]] con esta plaza próxima al centro de [[Madrid]] atravesando calles y avenidas que se consideran grandes ejes vertebradores como la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]] o el [[Paseo de la Castellana]], comunicando el barrio periférico también con la [[estación de Nuevos Ministerios]] y parte de la [[colonia de El Viso]].
+
+Al principio de su existencia, la línea 7 unía la [[Red de San Luis]] con el barrio [[Apóstol Santiago (Madrid)|Apóstol Santiago]], parte del distrito de [[Hortaleza]] donde se encuentra [[Manoteras]]. Con el tiempo vio modificado su recorrido al desplazarse la cabecera céntrica a los alrededores de la [[Estación de Alonso Martínez|Plaza de Alonso Martínez]], al tiempo que la denominación ''Apóstol Santiago'' cambió por la de ''Manoteras''. La línea tiene circuito neutralizado dentro de Manoteras (Cuevas de Almanzora > Alicún > Vélez Rubio > Bacares).
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 08:00
+|cada 11-15 minutos
+|-
+| De 08:00 a 19:00 || cada 11-13 minutos
+|-
+| De 19:00 a 23:00 || cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 16-30 minutos
+|-
+| De 10:00 a 21:00 || cada 16-22 minutos
+|-
+| De 21:00 a 23:00 || cada 20-24 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-33 minutos
+|-
+| De 10:00 a 22:00 || cada 16-22 minutos
+|-
+|De 22:00 a 23:00
+|cada 17-25 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Manoteras ===
+La línea inicia su recorrido en la calle Almagro, junto a la Plaza de Alonso Martínez. Recorre esta calle en su totalidad y parte de su continuación natural, la calle de Miguel Ángel, girando a la derecha a la mitad de la misma para incorporarse al Paseo del General Martínez Campos.
+
+Por este paseo llega a la glorieta de Emilio Castelar, donde se incorpora al [[Paseo de la Castellana]], que recorre hasta llegar a los [[Nuevos Ministerios]]. En este punto gira a la derecha para subir por la calle Joaquín Costa hasta la Plaza de la República Argentina, donde gira a la izquierda para subir por la avenida del Doctor Arce hasta casi llegar a la plaza de Cataluña, punto en que gira de nuevo a la izquierda para tomar la calle Cinca, dentro de la colonia [[El Viso]].
+
+Al final de la calle Cinca gira a la derecha y se incorpora a la calle Serrano, que recorre hasta el final, continuando por la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]] hasta llegar a la Plaza de la República Dominicana.
+
+En esta plaza gira a la derecha para incorporarse a la calle Costa Rica, que recorre en su totalidad, cruzando al final sobre la M-30 para incorporarse a la [[calle de Arturo Soria]].
+
+A continuación, la línea circula por Arturo Soria hasta la intersección con la avenida de San Luis, por la cual se mete girando a la derecha. Circula sobre esta avenida unos 300 m hasta girar por la calle Cuevas de Almanzora, ya en el barrio de [[Manoteras]].
+
+Dentro del barrio, la línea recorre la calle Cuevas de Almanzora, gira a la izquierda por la calle Alicún, a la izquierda de nuevo por la calle Vélez Rubio y de nuevo a la izquierda por la calle Bacares, donde tiene su cabecera junto a la [[estación de Manoteras]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manoteras'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|491}} || ALONSO MARTÍNEZ (C/ Almagro, 4) || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|492}} || Almagro-Zurbano || || || 
+|-
+| {{Parada CRTM|494}} || Almagro-Rubén Darío || || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|529}} || Miguel Ángel || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|58}} || Emilio Castelar || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|56}} || Gregorio Marañón || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|54}} || Barrio de la Ciencia || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|52}} || Nuevos Ministerios-Castellana || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|421}} || Nuevos Ministerios-Joaquín Costa || {{Línea/EMT Madrid|C1}} 
+|-
+| {{Parada CRTM|420}} || República Argentina || {{Línea/EMT Madrid|C1}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small> ||
+|-
+| {{Parada CRTM|5318}} || Doctor Arce || || || 
+|-
+| {{Parada CRTM|416}} || Santa Gema || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|433}} || Plaza de Cataluña || {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|434}} || Cinca || {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|435}} || Hospital San Rafael || {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|437}} || Príncipe de Vergara-Serrano || {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|4849}} || Ecuador || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || || 
+|-
+| {{Parada CRTM|1124}} || Colombia || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|299}} || Chile || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} || || 
+|-
+| {{Parada CRTM|300}} || Costa Rica || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|302}} || José María Soler || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || || 
+|-
+| {{Parada CRTM|217}} || Arturo Soria-Gran Vía de Hortaleza || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || || 
+|-
+| {{Parada CRTM|216}} || Arturo Soria-Aleixandre || {{Línea/EMT Madrid|70}} || || 
+|-
+| {{Parada CRTM|214}} || Arturo Soria-Añastro || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|497}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|499}} || Ingenieros Navales || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|501}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|503}} || San Luis-Mesena || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|505}} || San Luis-Almanzora || || || 
+|-
+| {{Parada CRTM|507}} || Almanzora-Bacares || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|508}} || Almanzora || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|509}} || Alicún || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|510}} || Vélez Rubio || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|511}} || MANOTERAS (C/ Bacares) || {{Línea/EMT Madrid|29}} || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Alonso Martínez ===
+La línea inicia su recorrido en la calle de Bacares, que recorre hacia el norte hasta el final girando entonces a la derecha por la calle Cuevas de Almanzora, que también recorre hasta el final girando de nuevo a la derecha por la avenida de San Luis.
+
+A partir de aquí el recorrido es igual al de la ida en sentido contrario ([[Calle de Arturo Soria|Arturo Soria]], Costa Rica y [[Calle Príncipe de Vergara (Madrid)|Príncipe de Vergara]]) hasta llegar a la plaza de República de Ecuador, donde la línea sigue recta por Príncipe de Vergara hasta girar por la avenida de Concha Espina y desde ésta a la calle Serrano, por la que circula hasta la plaza de República Argentina sin entrar a callejear por [[El Viso]].
+
+De nuevo el recorrido es similar a la ida (Joaquín Costa y [[Paseo de la Castellana]]) hasta llegar a la glorieta del Doctor Marañón, donde toma directamente la calle Miguel Ángel que recorre entera y después Almagro hasta su cabecera al principio de la misma junto a la Plaza de Alonso Martínez.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Alonso Martínez'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|511}} || MANOTERAS (C/ Bacares) || {{Línea/EMT Madrid|29}} || {{FFCC|MM 4|M}} <small>[[Estación de Manoteras|Manoteras]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|512}} || Almanzora-Bacares || || ||
+|-
+| {{Parada CRTM|506}} || San Luis-Almanzora || || || 
+|-
+| {{Parada CRTM|504}} || San Luis-Mesena || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|502}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|107}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|513}} || Cuartel de la Marina || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|500}} || Ingenieros Navales || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|498}} || Arturo Soria-Julio Dánvila || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || || 
+|-
+| {{Parada CRTM|212}} || Arturo Soria-Añastro || {{Línea/EMT Madrid|70}} || || 
+|-
+| {{Parada CRTM|51053}}|| Arturo Soria-Ángel Gordillo || {{Línea/EMT Madrid|70}} || || 
+|-
+| {{Parada CRTM|303}} || José María Soler || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || || 
+|-
+| {{Parada CRTM|2388}} || Costa Rica || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|314}} || Chile || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|87}}|| ||
+|-
+| {{Parada CRTM|440}} || Colombia || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|4850}} || Ecuador || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || || 
+|-
+|{{Parada CRTM|514}}
+|Príncipe de Vergara-Serrano
+|{{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}}
+|
+|
+|-
+| {{Parada CRTM|516}}|| Concha Espina || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}}|| {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small>||
+|-
+| {{Parada CRTM|456}}|| Hospital San Rafael || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|120}}|| ||
+|-
+| {{Parada CRTM|441}}|| Segre || {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|442}}|| Guadiana || {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|419}}|| República Argentina || {{Línea/EMT Madrid|C2}}|| {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small>||
+|-
+| {{Parada CRTM|422}}|| Nuevos Ministerios-Joaquín Costa || {{Línea/EMT Madrid|C2}}|| rowspan="3" | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| rowspan="3" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|49}}|| Nuevos Ministerios-Cercanías || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}
+|-
+| {{Parada CRTM|51}}|| Nuevos Ministerios-Castellana
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}
+|-
+| {{Parada CRTM|53}}|| Museo Ciencias Naturales || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4742}}|| Gregorio Marañón || {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}}|| {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4338}}|| Miguel Ángel || {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}}|| ||
+|-
+| {{Parada CRTM|495}}|| Almagro-Rubén Darío || || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small>||
+|-
+| {{Parada CRTM|493}}|| Almagro || || ||
+|-
+|{{Parada CRTM|518}}
+|Almagro-Alonso Martínez
+|
+| rowspan="2" |{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>
+|
+|-
+| {{Parada CRTM|491}} || ALONSO MARTÍNEZ (C/ Almagro, 4) || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|7]]

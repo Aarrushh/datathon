@@ -1,0 +1,244 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 788 - Línea 33.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Latina (Madrid)|Latina]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Príncipe Pío|Príncipe Pío]]
+|fin = [[Casa de Campo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,6 km (Ida)<br/>6,7 km (Vuelta)
+|paradas = 15 (Ida)<br/>17 (Vuelta)
+|primera_expedición = 07:30
+|última_expedición = 22:00
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6033H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6033H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__33___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L33.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio|depósitos=C.O. Carabanchel}}
+La línea '''33''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el intercambiador multimodal de [[Estación de Príncipe Pío|Príncipe Pío]] con la [[Casa de Campo]].
+
+== Historia ==
+[[Archivo:Portabicis línea 33 EMT Madrid.jpg|thumb|left|Esta línea fue una de las pocas cuyos autobuses llevaban un portabicis en la parte trasera]]
+La primitiva línea 33 tenía un recorrido completamente diferente, sustituyendo a la línea 50 de tranvías que unía la [[plaza de la Cebada]] con [[Plaza de la Moncloa|Moncloa]], cuando aquella fue suprimida, con la salvedad de que la cabecera de la línea 
+estaba en la plaza de los Carros, en lugar de en la parte trasera de la plaza de la Cebada, donde estaba la del tranvía, siendo servida en aquel entonces con autobuses ''Leyland'' de dos pisos.
+
+En una guía de 1969<ref>Guía Urbana Madrid año 1969. Editorial Pamias. Depósito Legal: M. 21010-1969</ref> nos encontramos de nuevo la línea 33 entre Embajadores y el Pº Juan XXIII: un recorrido muy cercano al que realiza parcialmente la actual C Circular. Su recorrido era el siguiente:
+
+; 33 Embajadores - Juan XXIII : ''Ida: Embajadores, Ronda de Toledo, Gran Vía San Francisco, Pl. San Francisco, Bailén, Pl. España, Ferraz, Ventura Rodríguez, Princesa, Hilarión Eslava, Pl. Cristo Rey, Isaac Peral y Pº San Juan XXIII. Vuelta: Pº San Juan XXIII, Isaac Peral, Pl. Cristo Rey, Isaac Peral, Arcipestre de Hita, Meléndez Valdés, Princesa, Luisa Fernanda, Ferraz, Pl. España, Bailén, Pl. San Francisco, Puerta de Toledo, Ronda de Toledo y Glorieta Embajadores''''
+
+En 1972 la numeración 33 reapareció ya con el sentido del recorrido actual: una línea que unía la [[Plaza de Isabel II (Madrid)|plaza de Isabel II]] con el [[Parque de Atracciones de Madrid|Parque de Atracciones]], complementándose con varias líneas denominadas Z1, Z2, Z3 y Z4 que circulaban hasta el Zoológico desde diferentes puntos de la ciudad: [[Estación de Ventas|Ventas]], [[Estación de Estrecho|Estrecho]], [[Estación de Batán|Batán]] y Peña Prieta ([[Puente de Vallecas]]).
+
+En 1975, tras una reordenación del tráfico en la Casa de Campo, la línea se amplió hasta el [[Parque zoológico de Madrid|Zoológico]].
+
+Tras la reapertura de la [[estación de Príncipe Pío]] como intercambiador multimodal de metro, autobús y cercanías en 1995, la cabecera se trasladó aquí al contar con múltiples conexiones.
+
+A partir de 2002, con motivo de la apertura de la [[estación de Casa de Campo]] y la creación de un pequeño área intermodal junto a la misma, se prolongó su recorrido desde el Zoológico hasta el mismo y se suprimieron las líneas Z1, Z2, Z3 y Z4 con destino al Parque Zoológico, además del ramal 333, que circulaba solo hasta Parque de Atracciones.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="32" style="background-color:LightSkyBlue" |'''Todos los días'''
+|- align="center"
+| colspan="16" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Príncipe Pío > Casa de Campo'''
+| colspan="16" style="background-color:#0079bc;color:white" |'''Casa de Campo > Príncipe Pío'''
+|- align="center"
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+| style="border-right: solid 4px LightSkyBlue" |'''22'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|- align="center" style="vertical-align:top"
+|30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+| style="border-right: solid 4px LightSkyBlue" |00
+|30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de soterramiento de la autovía A-5, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo, hasta fin de obras.''
+
+=== Sentido Casa de Campo ===
+[[Archivo:Linea33.2jpg.webp|miniaturadeimagen|Autobús eléctrico prestando servicio en la línea.]]
+Partiendo de la dársena 8 de la terminal subterránea de autobuses de la [[estación de Príncipe Pío]], la línea sale a la Glorieta de San Vicente, donde toma el [[Paseo de la Virgen del Puerto]] hasta llegar a la intersección con la [[Calle de Segovia (Madrid)|calle Segovia]], donde gira a la derecha para franquear el [[río Manzanares]] por el [[Puente de Segovia]], al final del cual toma el Paseo de Extremadura, por el que sube hasta la confluencia con la avenida de Portugal.
+
+En este punto, la línea llega a una rotonda donde toma la salida en dirección a la Casa de Campo, circulando dentro de la misma por el Paseo del Robledal, la Carretera del Zarzón y el Paseo Puerta de Batán, al final del cual llega al área intermodal de [[Estación de Casa de Campo|Casa de Campo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Casa de Campo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3907}} || PRÍNCIPE PÍO (Intercambiador - dársena 8) || || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|605}} || Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|41}} || ||
+|-
+| {{Parada CRTM|606}} || Ermita Virgen del Puerto || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}}  {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|608}} || Puente de Segovia || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|871}} || Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| || 
+|- bgcolor=Salmon
+| {{Parada CRTM|873}} || Puerta del Ángel|| {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|- bgcolor=Salmon
+| {{Parada CRTM|875}} || Paseo de Extremadura-Guadarrama|| {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|877}} || Paseo de Extremadura-Albéniz|| {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|879}} || Alto de Extremadura|| {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|- bgcolor=Orange
+|{{Parada CRTM|51205}}
+|Puerta del Ángel
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51206}}
+|Avenida de Portugal-Fruela
+|
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51207}}
+|Avenida de Portugal-Avenida Principal
+|
+|
+|
+|-
+| {{Parada CRTM|4207}} || Robledal || || || 
+|-
+| {{Parada CRTM|2298}} || Albergue Juvenil || || || 
+|-
+| {{Parada CRTM|5743}} || Parque de Atracciones || || || 
+|-
+| {{Parada CRTM|5744}} || Venta del Batán || || || 
+|-
+| {{Parada CRTM|2301}} || Zoo || || || 
+|-
+| {{Parada CRTM|5173}} || CASA DE CAMPO || || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+=== Sentido Príncipe Pío ===
+Partiendo del área intermodal de [[Estación de Casa de Campo|Casa de Campo]], la línea se adentra en la Casa de Campo circulando por el Paseo de la Puerta del Batán, la Carretera del Zarzón y el Paseo de la Venta del Batán, al final del cual, pasando junto a la [[estación de Batán]], toma la calle Villamanín para salir a la [[A-5]] en la intersección con la calle Carlina.
+
+A continuación, la línea circula por la [[A-5]] hasta desviarse por el tramo urbano del Paseo de Extremadura. Desde aquí, el recorrido es idéntico a la ida pero en sentido contrario hasta su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Príncipe Pío'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5173}} || CASA DE CAMPO || || {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|3940}} || Zoo || || || 
+|-
+| {{Parada CRTM|2302}} || Venta del Batán || || || 
+|-
+| {{Parada CRTM|2303}} || Parque de Atracciones || || || 
+|-
+| {{Parada CRTM|2627}} || Batán || {{Línea/EMT Madrid|65}} || {{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small> ||
+|-
+| {{Parada CRTM|2305}} || Villamanín || {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|2306}}</s>|| Surbatán|| {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|883}}</s>|| El Olivillo|| {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Salmon
+| <s>{{Parada CRTM|911}}</s>|| Avenida de Portugal|| {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|- bgcolor=Orange
+|{{Parada CRTM|51128}}
+|Cebreros-Sepúlveda
+|{{Línea/EMT Madrid|65}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51131}}
+|Cebreros-Higueras
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|65}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Lucero|Lucero]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2256}}
+|Higueras
+|{{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}}
+|
+|
+|-
+| {{Parada CRTM|880}} || Alto de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || {{FFCC|MM 6|M}} <small>[[Estación de Alto de Extremadura|Alto de Extremadura]]</small> ||
+|-
+| {{Parada CRTM|878}} || Paseo de Extremadura-Albéniz || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|876}} || Paseo de Extremadura-Guadarrama || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} || || 
+|-
+| {{Parada CRTM|874}} || Puerta del Ángel || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} <small>[[Estación de Puerta del Ángel|Puerta del Ángel]]</small> ||
+|-
+| {{Parada CRTM|872}} || Puente de Segovia-Paseo de Extremadura || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|609}} || Puente de Segovia || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|607}} || Príncipe Pío-Campo del Moro || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|158}}|| || 
+|-
+| {{Parada CRTM|3907}} || PRÍNCIPE PÍO (Intercambiador - dársena 8) || || {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|33]]

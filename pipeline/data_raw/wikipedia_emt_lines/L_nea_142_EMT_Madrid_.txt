@@ -1,0 +1,229 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 142 EMT Madrid.jpg
+|pie = En el final del intercambiador de Pavones
+|ciudad = [[Madrid]]
+|distritos = [[Moratalaz]], [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Pavones|Pavones]]
+|fin = [[Ensanche de Vallecas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,0 km (Ida)<br/>10,9 km (Vuelta)
+|paradas = 35 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:10 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6142H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6142H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__142___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L142.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías|inauguración=27 de junio de 1988}}
+La línea '''142''' de la [[EMT Madrid|EMT]] de [[Madrid]] une el área intermodal de [[Pavones]] ([[Moratalaz]]) con el [[Ensanche de Vallecas]].
+
+== Características ==
+Comenzó a prestar servicio el 27 de junio de 1988 con el recorrido ''[[Pavones]] - Barrio Vilano'' (posteriormente conocido como "barrio Congosto") como parte de un plan para mejorar las conexiones entre los distintos barrios periféricos del sureste de Madrid, y entre estos y el centro de la ciudad. Junto a ella nacieron también las líneas [[Línea 141 (EMT Madrid)|141]], [[Línea 143 (EMT Madrid)|143]], [[Línea 144 (EMT Madrid)|144]] y [[Línea 145 (EMT Madrid)|145]]. El 16 de octubre de 2007 fue ampliada hasta el [[Ensanche de Vallecas]] junto con la 145. 
+
+La 142 es la encargada de unir el barrio de [[Moratalaz]] (cuya cabecera se encuentra en el área intermodal de [[Estación de Pavones|Pavones]], donde tiene correspondencia con el [[Metro de Madrid|metro]] y otras líneas de la [[EMT Madrid|EMT]]) con el [[Ensanche de Vallecas]], pasando por el barrio de [[Villa de Vallecas]]. Esta línea da conexión al Centro Comercial La Gavia (situado en el Ensanche de Vallecas), al Centro de Salud Ensanche de Vallecas y al Hospital Federica Montseny, además de a la mayoría de los colegios que se encuentran en los tres barrios por los que pasa la línea.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 11-18 minutos
+|-
+| De 07:00 a 20:00 || cada 9-15 minutos
+|-
+|De 20:00 a 23:00
+|cada 13-19 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 15-29 minutos
+|-
+| De 11:00 a 23:00 || cada 15-19 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 23-35 minutos
+|-
+| De 11:00 a 20:00 || cada 21-24 minutos
+|-
+|De 20:00 a 23:00
+|cada 23-39 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Ensanche de Vallecas ===
+La línea comienza en el área intermodal de [[Pavones]], donde tiene correspondencia con el [[Metro de Madrid|Metro]] y las líneas [[Línea 20 (EMT Madrid)|20]], [[Línea 30 (EMT Madrid)|30]], [[Línea 32 (EMT Madrid)|32]], [[Línea 71 (EMT Madrid)|71]], [[Línea 100 (EMT Madrid)|100]], [[Línea 140 (EMT Madrid)|140]], [[Línea 144 (EMT Madrid)|144]] y [[Línea E4 (EMT Madrid)|E4]]. Seguidamente, toma la avenida Fuente Carrantona, continuando por la calle Pablo Neruda hasta la [[Avenida de la Albufera]], donde gira a la izquierda para continuar su itinerario, que corresponde con las líneas [[Línea 54 (EMT Madrid)|54]], [[Línea 58 (EMT Madrid)|58]], [[Línea 103 (EMT Madrid)|103]] y [[Línea 143 (EMT Madrid)|143]]. 
+
+Después pasa por la estación de cercanías [[Estación de Vallecas|Vallecas]] y metro [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]], la plaza de Sierra Gádor, y calles Real de Arganda, Montes de Barbanza, Puerto de Porzuna y Fuentidueña. De ahí, continúa por Peña Cervera, donde gira a la derecha para incorporarse a la calle Congosto, de donde toma la avenida de Villa de Vallecas hasta llegar a la rotonda hacia Granja de San Ildefonso. De ahí pasa a la avenida de La Gavia, avenida del Cerro Milano y calle Peñaranda de Bracamonte.
+
+En la segunda rotonda, gira a la derecha en avenida de Las Suertes y continúa recto, pasando por el centro comercial La Gavia, cerca de donde pasa la línea [[Línea 145 (EMT Madrid)|145]]. En la tercera rotonda, gira hacia la calle Antonio Gades y de ahí a la avenida Ensanche de Vallecas, por donde continúa hasta terminar el recorrido en avenida Gran Vía del Sureste, en [[Valdecarros (proyecto urbanístico)|Valdecarros]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ensanche de Vallecas'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3030}} || PAVONES (Intercambiador) || ||{{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3026}} || Fuente Carrantona-Hacienda de Pavones|| {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|3336}} || Fuente Carrantona-Encomienda de Palacios|| {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|3335}} || Fuente Carrantona-Arroyo Fontarrón || {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2522}} || Pablo Neruda-Malgrat de Mar|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|144}}|| || 
+|-
+| {{Parada CRTM|3338}} || Alto del Arenal|| ||{{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small>
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1015}}|| Avenida de la Albufera-Pablo Neruda|| {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1017}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] ||
+|-
+| {{Parada CRTM|1019}}|| Avenida de la Albufera-Miguel Hernández|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4680}}|| Polideportivo Palomeras||{{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}}||  || 
+|-
+| {{Parada CRTM|1023}}|| Avenida de la Albufera-Cocherón Villa||{{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}}||  || 
+|-
+| {{Parada CRTM|4682}}|| Democracia-Arboleda|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1027}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5163}}|| Sierra Guadalupe-San Jaime|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4368}}|| Villa Vallecas|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4696}}|| Montes de Barbanza-Sierra del Eje|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|3339}}|| Congosto-Puerto Porzuna|| {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|3340}}|| Polideportivo Guillén Prim|| {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|3341}} || Fuentidueña-Centro de Salud|| || || 
+|-
+| {{Parada CRTM|3342}} || Fuentidueña-Peña Cervera|| || || 
+|-
+| {{Parada CRTM|4689}} || Peña Cervera-Congosto|| || || 
+|-
+| {{Parada CRTM|3946}} || Avenida Villa de Vallecas-Congosto|| || ||
+|-
+| {{Parada CRTM|3947}} || Centro de Salud Ensanche Vallecas|| || || 
+|-
+| {{Parada CRTM|3949}} || Granja San Ildefonso-Batres|| || || 
+|-
+| {{Parada CRTM|3847}} || Cerro Milano-La Gavia|| || || 
+|-
+| {{Parada CRTM|3951}} || Peñaranda-Puentedey|| || || 
+|-
+| {{Parada CRTM|3953}} || Ensanche de Vallecas-Peñaranda|| || || 
+|-
+| {{Parada CRTM|3955}} || Las Suertes-Peñaranda|| || || 
+|-
+| {{Parada CRTM|4315}} || Gutiérrez Maroto-Centro Comercial|| {{Línea/EMT Madrid|145}} || ||
+|-
+| {{Parada CRTM|3851}} || Ensanche de Vallecas-Gutiérrez Maroto|| || || 
+|-
+| {{Parada CRTM|3853}} || Metro Las Suertes|| || {{FFCC|MM 1|M}} <small>[[Estación de Las Suertes|Las Suertes]] ||
+|-
+| {{Parada CRTM|3855}} || Ensanche de Vallecas-Antonio Gades|| || || 
+|-
+| {{Parada CRTM|3964}} || Ensanche de Vallecas-Embalse de Pinilla|| || || 
+|-
+| {{Parada CRTM|3965}} || Metro Valdecarros|| || rowspan="2" |{{FFCC|MM 1|M}} <small>[[Estación de Valdecarros|Valdecarros]] ||
+|-
+| {{Parada CRTM|3935}} || ENSANCHE VALLECAS|| {{Línea/EMT Madrid|145}} ||
+|}
+
+=== Sentido Pavones ===
+El recorrido es igual pero en sentido contrario, con algunas variaciones:
+* En la Avenida Cerro Milano, en vez de tomar la calle Talamanca de Jarama, la línea toma avenida de La Gavia, por donde continúa hasta reincorporarse al recorrido normal.
+* Al terminar en la calle Real de Arganda, la línea gira hacia la plaza Juan de Malasaña, donde tiene una parada, y de ahí continúa por la calle Jesús del Pino hasta la estación de [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]], donde continúa el recorrido normal.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pavones'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3935}} || ENSANCHE VALLECAS|| {{Línea/EMT Madrid|145}} || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Valdecarros|Valdecarros]]  ||
+|-
+| {{Parada CRTM|3966}} || Metro Valdecarros || ||
+|-
+| {{Parada CRTM|4317}} || Ensanche de Vallecas-Antonio Gades || || || 
+|-
+| {{Parada CRTM|3854}} || Metro Las Suertes || ||{{FFCC|MM 1|M}} <small>[[Estación de Las Suertes|Las Suertes]]  ||
+|-
+| {{Parada CRTM|4318}} || Rafael de León|| || || 
+|-
+| {{Parada CRTM|4112}} || La Gavia-Centro Comercial|| {{Línea/EMT Madrid|145}} || || 
+|-
+| {{Parada CRTM|3956}} || Las Suertes-Peñaranda|| || || 
+|-
+| {{Parada CRTM|3954}} || Ensanche de Vallecas-Peñaranda|| || || 
+|-
+| {{Parada CRTM|3952}} || Peñaranda-Puentedey|| || || 
+|-
+| {{Parada CRTM|3848}} || Cerro Milano-La Gavia|| || || 
+|-
+| {{Parada CRTM|3950}} || Granja San Ildefonso-La Gavia|| || || 
+|-
+| {{Parada CRTM|4223}} || Granja San Ildefonso-Batres|| || || 
+|-
+| {{Parada CRTM|3948}} || Centro de Salud Ensanche Vallecas|| || || 
+|-
+| {{Parada CRTM|5052}} || Avenida Villa de Vallecas-Congosto|| || ||
+|-
+| {{Parada CRTM|5053}} || Congosto|| || || 
+|-
+| {{Parada CRTM|4698}} || Fuentidueña-Peña Cervera|| || || 
+|-
+| {{Parada CRTM|4699}} || Fuentidueña-Centro de Salud|| || || 
+|-
+| {{Parada CRTM|4700}}|| Polideportivo Guillén Prim||{{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|4701}}|| Congosto-Puerto Porzuna||{{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1051}}|| Montes de Barbanza-Sierra del Eje||{{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1031}}|| Villa Vallecas||{{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} ||{{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]] ||
+|-
+| {{Parada CRTM|4367}}|| Sierra Guadalupe||{{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4683}}|| Democracia-Arboleda||{{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|51176}}|| Avenida de la Albufera-Cocherón de la Villa|| {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|51189}}|| Polideportivo Palomeras|| {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1020}}|| Avenida de la Albufera-Miguel Hernández||{{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1018}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] ||
+|-
+| {{Parada CRTM|1016}}|| Avenida de la Albufera-Pablo Neruda||{{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|3337}} || Alto del Arenal|| ||{{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small>
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2523}} || Pablo Neruda-Malgrat de Mar|| {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|144}}|| || 
+|-
+| {{Parada CRTM|847}} || Fuente Carrantona-Arroyo Fontarrón|| {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|144}}|| || 
+|-
+| {{Parada CRTM|848}} || Fuente Carrantona-Encomienda de Palacios|| {{Línea/EMT Madrid|144}}|| || 
+|-
+| {{Parada CRTM|3334}} || Fuente Carrantona-Hacienda de Pavones|| {{Línea/EMT Madrid|144}}|| || 
+|-
+| {{Parada CRTM|3030}} || PAVONES (Intercambiador) || ||{{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece la línea '''142'''.
+Archivo:Las Suertes Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Las Suertes|Las Suertes]] con los recorridos de las líneas de autobuses, entre las que aparece la línea '''142'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|142]]

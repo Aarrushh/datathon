@@ -1,0 +1,263 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT pondrá en marcha una nueva línea a El Cañaveral y prolongará otras tres 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]], [[Usera]] y [[Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza Mayor de Madrid|Plaza Mayor]]
+|fin = [[Estación de Villaverde Bajo-Cruce|Villaverde Cruce]]
+|por = [[San Fermín (Madrid)|San Fermín]] y [[Los Rosales (Madrid)|Los Rosales]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,1 km (Ida)<br/>9,4 km (Vuelta)
+|paradas = 36 (Ida)<br>35 (Vuelta)
+|primera_expedición = 05:50 (Ida); 05:15 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6023H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6023H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__23_A__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L23.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=21 de junio de 1964
+|depósitos=C.O. Carabanchel}}
+[[Archivo:Bus línea 23 EMT Madrid.jpg|thumb|Un autobús de la línea saliendo del depósito]]
+La línea '''23''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza Mayor de Madrid|Plaza Mayor]] con el área intermodal de [[Estación de Villaverde Bajo-Cruce|Villaverde Cruce]] por [[San Fermín (Madrid)|San Fermín]].
+
+== Historia ==
+La primitiva línea 23 unía Tirso de Molina, Puente Vallecas y Perpetuo Socorro. Fue sustituida por la línea 57.<ref>{{Cita web|url=https://blog.emtmadrid.es/2023/01/11/linea-23-conexion-centro-sur/|título=Línea 23, conexión Centro-Sur {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2023-01-11|idioma=es}}</ref>
+
+La actual línea fue puesta en servicio el 21 de junio de 1964. En sus orígenes, la línea circulaba entre la Plaza Mayor y Las Carolinas, sustituyendo en su mayor parte el recorrido de la línea tranviaria 32 entre la Plaza Mayor y la Plaza de Legazpi pasando por la calle Antonio López.
+
+Tras sucesivas prolongaciones de itinerario, esta línea fue ampliada en noviembre de 1972 a la Colonia [[San Fermín (Madrid)|San Fermín]] (actualmente barrio), luego en 2001 hasta El Espinillo, y el 17 de septiembre de 2018, hasta el [[Estación de Villaverde Bajo-Cruce|área intermodal de Villaverde-Cruce]];<ref>{{cita web|url=http://www.emtmadrid.es/Noticias/Las-lineas-23,-82-y-123-de-EMT-prolongan-sus-recor.aspx|título=Las líneas 23, 82 y 123 de EMT prolongan sus recorridos a Villaverde, Pitis y Butarque|fechaacceso=22 de septiembre de 2018|fecha=13 de septiembre de 2018|obra=Sala de prensa de EMT Madrid|urlarchivo=https://web.archive.org/web/20180922212149/http://www.emtmadrid.es/Noticias/Las-lineas-23,-82-y-123-de-EMT-prolongan-sus-recor.aspx|fechaarchivo=22 de septiembre de 2018}}</ref> según aumentó la población en estos barrios.
+
+== Características ==
+La línea comunica el centro de [[Madrid]] con parte del distrito de [[Arganzuela]], los barrios situados en el eje de la calle Antonio López, [[San_Ferm%C3%ADn_(Madrid)|San Fermín]] ([[Usera]]), El Espinillo ([[Villaverde]]), y el [[Estación de Villaverde Bajo-Cruce|intercambiador de Villaverde-Cruce]]. Es la única línea que presta servicio en casi toda la calle Antonio López.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00|| cada 6-13 minutos
+|-
+| De 07:00 a 20:00 || cada 6-9 minutos
+|-
+| De 20:00 a 23:00 || cada 7-14 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 8-18 minutos
+|-
+| De 11:00 a 20:00 || cada 7-10 minutos
+|-
+| De 20:00 a 23:00 || cada 8-14 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 10-25 minutos
+|-
+| De 10:00 a 21:00 || cada 9-12 minutos
+|-
+| De 21:00 a 23:00 || cada 9-16 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Cruce ===
+La línea inicia su recorrido en la calle Duque de Rivas, cerca de la [[Plaza Mayor de Madrid|Plaza Mayor]]. Desde esta calle gira a la izquierda por la calle Concepción Jerónima y de nuevo a la izquierda para incorporarse a la calle Toledo, que recorre en su totalidad pasando por la [[Puerta de Toledo (Madrid)|Puerta de Toledo]].
+
+Al final de esta calle, en la Glorieta de las Pirámides, cruza sobre el [[río Manzanares]] hasta llegar a la Glorieta del Marqués de Vadillo, donde toma la salida hacia la calle Antonio López, que recorre en su totalidad.
+
+Llegando al final de la calle de Antonio López, la línea se desvía por la calle González Feito, que recorre entera girando al final a la derecha por el Camino de Perales, que cruza en puente sobre la avenida de la Paz.
+
+A continuación, la línea gira a la derecha por la calle San Mario, que recorre entera continuando sobre la calle Estafeta, su continuación natural, y después la calle Antequera, prolongación natural de la calle Estafeta, todas ellas dentro del barrio de San Fermín.
+
+Al final de la calle Antequera, llega la línea a la Glorieta de San Martín de la Vega, donde toma la salida a la avenida de los Rosales en dirección sur, por la que circula hasta franquear la autopista [[M-40]], momento en que gira a la derecha por la Carretera de Villaverde a Vallecas.
+
+Desde esta vía gira a la derecha por la calle Alianza, que recorre hasta la intersección con la avenida de Orovilla, eje central del barrio El Espinillo, para desembocar de nuevo en la carretera de Villaverde a Vallecas, que toma hasta llegar al intercambiador de Villaverde Cruce.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Cruce'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|912}}|| PLAZA MAYOR (C/ Duque de Rivas, 3) || {{Línea/EMT Madrid|18}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|545}}|| La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> ||
+|-
+|{{Parada CRTM|547}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+|{{Parada CRTM|2589}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+| {{Parada CRTM|594}}|| Puerta de Toledo || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} || ||
+|-
+| {{Parada CRTM|914}}|| Toledo-Pasillo Verde || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|916}} || Pirámides || {{Línea/EMT Madrid|35}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|918}} || Marqués de Vadillo || || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|920}} || Antonio López-Inmaculada Concepción || || || 
+|-
+| {{Parada CRTM|922}} || Puente Praga || || || 
+|-
+| {{Parada CRTM|924}} || Antonio López-Mariblanca || || || 
+|-
+| {{Parada CRTM|926}} || Antonio López-Centro Comercial || || || 
+|-
+| {{Parada CRTM|928}} || Glorieta de Cádiz || || || 
+|-
+| {{Parada CRTM|930}} || Antonio López-Avenida de Córdoba || {{Línea/EMT Madrid|123}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|932}} || Antonio López-Vado || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|934}} || Antonio López-Socuéllamos || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|936}} || González Feito || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|3192}} || González Feito-Antonio López || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|5124}} || Camino de Perales-San Mario || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|937}} || San Mario || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|939}} || Estafeta-Carabelos || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|941}} || Estafeta-Navascúes || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|943}} || Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|2839}} || Glorieta San Martín de la Vega || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|4865}} || Avenida de los Rosales-Silvina || || || 
+|-
+| {{Parada CRTM|4867}} || Avenida de los Rosales-Rutilo || || || 
+|-
+|{{Parada CRTM|5638}}
+|Los Rosales-Tanatorio
+|
+|
+|
+|-
+| {{Parada CRTM|1800}}|| Carretera de Vallecas-Avenida Rosales || {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|1798}}|| Carretera de Vallecas-Unanimidad || {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|3199}}|| Unanimidad-Alianza || {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|3188}}|| Consenso-Generosidad || || ||
+|-
+| {{Parada CRTM|3418}}|| Orovilla-Felicidad || || ||
+|-
+| {{Parada CRTM|3413}}|| Orovilla-Dulzura  || || ||
+|-
+| {{Parada CRTM|3414}}|| Villafuerte || || ||
+|-
+| {{Parada CRTM|1794}}|| Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid|130}}|| ||
+|-
+| {{Parada CRTM|3880}} || VILLAVERDE CRUCE (Intercambiador) || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo-Cruce|Villaverde Bajo-Cruce]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza Mayor ===
+La línea inicia su recorrido en el intercambiador, por el que sale hacia la Av. de Andalucía para posteriormente girar a la carretera de Villaverde a Vallecas, que toma hasta desviarse por la calle Villafuerte y así llegar a la avenida de Orovilla, en el centro del barrio El Espinillo. Desde aquí toma la avenida de la Felicidad hasta la intersección con la calle Unanimidad, donde gira a la derecha incorporándose a la última. Por esta calle llega hasta la Carretera de Villaverde a Vallecas, donde gira a la izquierda para incorporarse a la misma.
+
+A partir de aquí el recorrido es igual a la ida pero en sentido contrario hasta llegar al Camino de Perales, ya que en este sentido no pasa por la calle González Feito, sino que se incorpora directamente a la calle Antonio López.
+
+De nuevo el recorrido es igual a la ida hasta llegar a la cabecera, donde entra a la calle Duque de Rivas a través de la calle Colegiata en vez de Concepción Jerónima.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Mayor'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3880}} || VILLAVERDE CRUCE (Intercambiador) || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|116}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo-Cruce|Villaverde Bajo-Cruce]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1793}} ||Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|3415}} || Villafuerte || || ||
+|-
+| {{Parada CRTM|3200}} || Orovilla-Dulzura || {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|3197}}|| Orovilla-Felicidad || {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|4871}} || Felicidad-Unanimidad || {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|1797}} || Carretera de Vallecas-Unanimidad || {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1799}} || Carretera de Vallecas-Avenida Rosales || {{Línea/EMT Madrid|130}} || || 
+|-
+|{{Parada CRTM|5775}} || Los Rosales-Tanatorio || || ||
+|-
+| {{Parada CRTM|4868}}|| Avenida de los Rosales-Rutilo || || ||
+|-
+| {{Parada CRTM|4866}}|| Avenida de los Rosales-Silvina || || ||
+|-
+| {{Parada CRTM|945}}|| Glorieta San Martín de la Vega || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|944}}|| Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|942}}|| Estafeta-Navascúes || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|940}}|| Estafeta-Carabelos || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|938}}|| San Mario || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|5125}}|| Camino de Perales-San Mario || {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|946}}|| Camino de Perales-Aniceto Pérez || {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|935}}|| Antonio López-Socuéllamos || {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|933}}|| Antonio López-Vado || {{Línea/EMT Madrid|123}}|| ||
+|-
+| {{Parada CRTM|931}}|| Antonio López-Avenida de Córdoba || {{Línea/EMT Madrid|123}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|929}}|| Glorieta de Cádiz || || ||
+|-
+| {{Parada CRTM|927}}|| Antonio López-Centro Comercial || || ||
+|-
+| {{Parada CRTM|925}}|| Antonio López-Mariblanca || || ||
+|-
+| {{Parada CRTM|923}}|| Puente Praga || || ||
+|-
+| {{Parada CRTM|921}}|| Antonio López-Inmaculada Concepción || || ||
+|-
+| {{Parada CRTM|919}}|| Marqués de Vadillo || || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>||
+|-
+| {{Parada CRTM|917}}|| Pirámides || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}}|| {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4481}}|| Toledo-Pasillo Verde || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}}|| ||
+|-
+| {{Parada CRTM|915}}|| Toledo-Santa Casilda || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}}|| ||
+|-
+| {{Parada CRTM|593}}|| Puerta de Toledo || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|41}}|| ||
+|-
+|{{Parada CRTM|4780}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+|{{Parada CRTM|548}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+| {{Parada CRTM|546}}|| La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}|| {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small>||
+|-
+| {{Parada CRTM|912}} || PLAZA MAYOR (C/ Duque de Rivas, 3) || {{Línea/EMT Madrid|18}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|23]]

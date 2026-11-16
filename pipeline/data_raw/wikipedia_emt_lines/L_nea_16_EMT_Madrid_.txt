@@ -1,0 +1,224 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 16 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = Pío XII
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,4 km (Ida)<br/>7,3 km (Vuelta)
+|paradas = 30 (Ida)<br/>29 (Vuelta)
+|primera_expedición = 06:05 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6016H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6016H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__16___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L16.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''16''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Moncloa]] con la avenida de Pío XII ([[Chamartín]]).
+
+== Características ==
+La línea comparte recorrido con la línea [[Línea 61 (EMT Madrid)|61]] en el tramo que discurre por el corazón de barrios de [[Chamberí]].
+
+El 15 de agosto de 1959 se modificaron las comunicaciones que afectaban a la zona norte de Madrid, Chamartín. Por lo que respecta a esta línea 16, que en esa época hacía el recorrido Moncloa - Plaza de la República Argentina, parte de sus coches prolongaron su recorrido por Doctor Arce, General Mola (actual Príncipe de Vergara) y Av. Pio XII (Chamartín)<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1932/12/07/pagina-7/32738878/pdf.html?search=nueva%20l%C3%ADnea%20autobus|título=Edición del viernes, 14 agosto 1959, página 7 - Hemeroteca - Lavanguardia.es|fechaacceso=2021-03-19|sitioweb=hemeroteca.lavanguardia.com}}</ref>
+
+Anteriormente la línea 16 se denominaba ''Moncloa - Chamartín.'' Sin embargo, la confusión que daba la cabecera con la estación de tren, a la que no llega, motivó el cambio por avenida de Pío XII.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 13-14 minutos
+|-
+| De 07:00 a 20:00 || cada 9-12 minutos
+|-
+| De 20:00 a 23:00
+|cada 11-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 20-25 minutos
+|-
+| De 11:00 a 22:00
+|cada 17-22 minutos
+|-
+| De 22:00 a 23:00 || cada 22-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-35 minutos
+|-
+| De 10:00 a 22:00 || cada 18-23 minutos
+|-
+| De 22:00 a 23:00 || cada 20-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Pío XII ===
+La línea inicia su recorrido en la calle Fernando El Católico esquina Arcipreste de Hita, próxima a la [[estación de Moncloa]]. Desde aquí gira por la Arcipreste de Hita a la derecha y en la siguiente intersección de nuevo a la derecha por la calle Fernández de los Ríos.
+
+La línea recorre entera esta calle y continúa por la calle Feijóo tras cruzarse con la [[calle de Bravo Murillo]]. Al entrar por la calle Feijóo gira a la derecha en la primera intersección y se incorpora a la calle Cardenal Cisneros, por la que sale a la calle Eloy Gonzalo girando a la izquierda.
+
+Recorre la calle [[Eloy Gonzalo]] hasta llegar a la [[Glorieta del Pintor Sorolla]], donde continúa de frente bajando por el [[Paseo del General Martínez Campos]], que recorre en su totalidad llegar a la [[glorieta de Emilio Castelar]], donde se incorpora al [[Paseo de la Castellana]] en dirección norte.
+
+Poco después, la línea gira a la derecha por la calle María de Molina para girar poco después a la izquierda por la calle López de Hoyos, que recorre hasta la intersección con la calle Velázquez, donde gira a la izquierda para reincorporarse a esta calle llegando hasta el final de la misma.
+
+Al final de la calle Velázquez, la línea sigue su recorrido por la avenida del Doctor Arce hasta llegar a la Plaza de Cataluña, donde se incorpora girando a la izquierda a la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]].
+
+Continúa por esta calle hasta el final de la misma, y sigue por la avenida de Pío XII, prolongación natural de Príncipe de Vergara, llegando hasta el final de dicha avenida, donde tiene su cabecera junto a la línea [[Línea 14 (EMT Madrid)|14]] en la esquina con la calle Marqués de Torroja.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pío XII'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|543}} || MONCLOA (C/ Fernando el Católico, 86-88) || {{Línea/EMT Madrid|61}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|520}} || Fernández de los Ríos-Hilarión Eslava || {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|521}} || Guzmán el Bueno-Fernández de los Ríos || {{Línea/EMT Madrid|61}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|522}} || Galileo || {{Línea/EMT Madrid|61}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|523}} || Arapiles || {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|524}} || Eloy Gonzalo || {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|525}} || Iglesia || {{Línea/EMT Madrid|61}} || {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|527}} || Martínez Campos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|1894}} || Museo Sorolla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}} || ||
+|-
+| {{Parada CRTM|529}} || Miguel Ángel || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|58}} || Emilio Castelar || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51242}}|| María de Molina-Serrano || {{Línea/EMT Madrid|12}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|534}} || López de Hoyos-Velázquez || || ||
+|-
+| {{Parada CRTM|430}} || Velázquez-López de Hoyos || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|431}} || Velázquez-Joaquín Costa || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small> ||
+|-
+| {{Parada CRTM|432}} || Velázquez-Rodríguez Marín || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|418}} || Doctor Arce || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|416}} || Santa Gema || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|414}} || Plaza de Cataluña || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|52}} || rowspan=2 | {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> ||
+|-
+| {{Parada CRTM|517}} || Concha Espina || {{Línea/EMT Madrid|29}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|515}} || Príncipe de Vergara-Serrano || {{Línea/EMT Madrid|29}} || ||
+|-
+| {{Parada CRTM|4849}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|1124}} || Colombia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>||
+|-
+| {{Parada CRTM|4832}} || República Dominicana || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|112}} || Plaza del Perú || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|115}} || Pío XII-Centro Comercial || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|117}} || Pío XII-Comandante Franco || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|119}} || Nunciatura || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|3629}} || Pío XII-La Paloma || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|1728}} || PÍO XII || {{Línea/EMT Madrid|14}} || ||
+|}
+
+=== Sentido Moncloa ===
+La línea inicia su recorrido en la avenida de Pío XII esquina Marqués de Torroja, con un itinerario igual al de la ida pero en sentido contrario hasta llegar a la avenida del Doctor Arce, donde, en lugar de girar por la calle Velázquez, baja por la avenida hasta la Plaza de la República Argentina saliendo de la misma por la calle Serrano.
+
+Así, la línea continúa su recorrido por la calle Serrano hasta la intersección con General Oráa, donde gira a la derecha para bajar por esta calle hasta la Glorieta de Emilio Castelar.
+
+Pasando la glorieta, la línea sale por el Paseo del General Martínez Campos, que recorre entero hasta llegar a la Glorieta del Pintor Sorolla, donde sigue de frente por la calle Eloy Gonzalo hasta la Glorieta de Quevedo.
+
+Desde dicha glorieta sale por la calle Arapiles, girando enseguida a la derecha por la calle Magallanes e inmediatamente a la izquierda por la calle Fernando el Católico, que recorre entera hasta llegar a su cabecera, al final de la misma.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1728}} || PÍO XII || {{Línea/EMT Madrid|14}} || ||
+|-
+| {{Parada CRTM|118}} || Nunciatura || {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|116}} || Pío XII-Comandante Franco || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|114}} || Pío XII-Centro Comercial || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|111}} || Plaza del Perú || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|150}} || ||
+|-
+| {{Parada CRTM|4831}} || República Dominicana || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|440}} || Colombia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>||
+|-
+| {{Parada CRTM|4850}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|51}} || ||
+|-
+|{{Parada CRTM|514}}
+|Príncipe de Vergara-Serrano
+|{{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}}
+|
+|
+|-
+| {{Parada CRTM|516}}|| Concha Espina || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|29}}|| rowspan="2" | {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|415}}|| Plaza de Cataluña || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|52}}||
+|-
+| {{Parada CRTM|417}}|| Santa Gema || {{Línea/EMT Madrid|19}}|| ||
+|-
+| {{Parada CRTM|536}}|| Doctor Arce || {{Línea/EMT Madrid|19}}|| ||
+|-
+| {{Parada CRTM|443}}|| República Argentina || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small><ref>El acceso se encuentra próximo en la calle Joaquín Costa</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|444}}|| Ramiro de Maeztu || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|445}}|| Residencia de Estudiantes || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|446}}|| Serrano-María de Molina || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|447}}|| Serrano-Diego de León || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|537}}|| General Oráa-Emilio Castelar || {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|530}}|| Emilio Castelar || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|1893}}|| Museo Sorolla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|528}}|| Martínez Campos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|1895}}|| Iglesia-Alonso Cano || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|61}}|| rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|526}}|| Iglesia || {{Línea/EMT Madrid|61}}
+|-
+| {{Parada CRTM|538}}|| Quevedo || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|61}}||  {{FFCC|MM 2|M}} <small>[[Estación de Quevedo|Quevedo]]</small><ref>La estación está a unos 200 m en la [[Glorieta de Quevedo]]</ref>||
+|-
+| {{Parada CRTM|540}}|| Arapiles || {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|541}}|| Mercado Vallehermoso || {{Línea/EMT Madrid|61}}|| ||
+|-
+| {{Parada CRTM|542}}|| Guzmán el Bueno-Fernando El Católico || {{Línea/EMT Madrid|61}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|543}} || MONCLOA (C/ Fernando el Católico, 86-88) || {{Línea/EMT Madrid|61}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Iglesia Autobuses.svg|Mapa de la zona de Iglesia con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|16]]

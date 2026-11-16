@@ -1,0 +1,48 @@
+"""Gate B: merge every file in gates/assumptions/ into gates/assumptions_register.csv.
+Keeps ids already assigned; new rows get the next AS-nnn id, gate B, and a reviewer status."""
+from pathlib import Path
+import pandas as pd
+
+G = Path(__file__).resolve().parents[2] / "pipeline/gates"
+reg = pd.read_csv(G / "assumptions_register.csv", dtype=str)
+REVIEW = {  # variable -> (status, gate note) for rows introduced at Gate B (nb1-lines)
+ "supply_date_for_peak_buses": ("tested-holds", "Gate A: same-gap test on 2025 gave 0.07%. Supply file ends 30 Sep 2026; no Nov date exists."),
+ "peak_buses_no_supply_record": ("tested-holds", "Only SE730/SE766 lack supply rows; both 1 bus, 41 km and similar. Effect negligible. List in report."),
+ "ridership_date": ("tested-holds", "Reproduced: 1,804,139 passengers on 30 Sep 2026, 232 lines, zero difference."),
+ "articulated_evidence_selection": ("open", "Line 27 tagged V in lines_core but its sources are Wikipedia (P) and a 2012 article; P would be fairer."),
+ "line_70_articulated": ("open", "Live Wikipedia infobox confirms 'Citaro C2G GNC' only. No official source."),
+ "articulated_in_service_cap": ("open", "Cap 76 ignores up to 20 articulated buses on the Metro L6 replacement (research row, Sep 2025). If still running, cap is about 65."),
+ "articulated_demand_proxy_lines": ("open", "Pure proxy; bus-size sweep due at depot gate."),
+ "ze_lines_standard": ("tested-holds", "Register has 0 articulated electric buses on 31 Dec 2025, so ZE lines cannot be articulated."),
+ "opportunity_rule": ("needs-team-decision", "Rule 2 lets the team choose. Reproduced 0.1-1.9 min per arrival. Lines 200/203 run to about 24:00, inside the 23:00 window."),
+ "opportunity_charger_power": ("open", "360 kW is not a brief parameter; label supplementary justification only."),
+ "terminal_recovery_time_usable": ("open", "Feed has no layovers (median gap 13 s, reproduced). Not testable from the feed."),
+ "duty_definition": ("open", "Reviewer sweep: +10/20/30 km depot running per duty -> 94/112/133 duties over range (4.5/5.3/6.3%), 31/33/36 lines."),
+ "span_proxy_speed": ("open", "Sensitivity only; not reproduced."),
+ "plug_in_hybrids_not_ze": ("needs-team-decision", "Reproduced: ZE 2020 = 76 pure or 81 with hybrids -> pace 77.2 or 76.2; research file uses 76. NB2 must pick one."),
+ "fleet_age_definition": ("open", "Not reproduced at Gate B."),
+ "temporary_line_type": ("open", "Affects line_type only. NB1 gives 32 night / 5 university vs Carta 2026: 30 night / 6 university."),
+ "cng_factor_choice": ("tested-holds", "Live MITECO xlsx re-opened: sheet 10 row 168, 2025 = 2.787."),
+ "annualisation_x365": ("tested-holds", "Mandatory rule; ratio 1.214 to Carta 2026 km reproduced."),
+}
+nums = reg.id.str.extract(r"AS-(\d+)")[0].astype(int)
+nxt = nums.max() + 1
+new = []
+for f in sorted((G / "assumptions").glob("*.csv")):
+    d = pd.read_csv(f, dtype=str)
+    owner = f.stem
+    have = set(reg.loc[reg.owner == owner, "variable"])
+    for _, r in d.iterrows():
+        if r.variable in have:
+            continue
+        st, note = REVIEW.get(r.variable, ("open", "added at Gate B, not reviewed"))
+        new.append({"id": f"AS-{nxt:03d}", "gate": "B", "owner": owner, "source_file": f.name, "variable": r.variable,
+                    "value_or_range": r.value_or_range, "class": r["class"], "evidence_url": r.evidence_url,
+                    "why_it_matters": r.why_it_matters, "sensitivity_check": r.sensitivity_check, "model": r.model,
+                    "builder_status": r.status, "status": st, "gate_note": note})
+        nxt += 1
+out = pd.concat([reg, pd.DataFrame(new)], ignore_index=True)
+assert out.id.is_unique
+out.to_csv(G / "assumptions_register.csv", index=False)
+print("added", len(new), "| total", len(out)); print(out.status.value_counts().to_dict())
+print(out.groupby("gate").size().to_dict())

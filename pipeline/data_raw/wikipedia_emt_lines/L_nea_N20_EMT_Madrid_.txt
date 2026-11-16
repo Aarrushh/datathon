@@ -1,0 +1,410 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = La EMT conectará San Blas – Canillejas y Barajas con el Hospital Ramón y Cajal (01).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Estación de Pitis|Pitis]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 14,6 km (Ida) 12,9 km (Vuelta)
+|paradas = 39 (Ida)<br>38 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:30 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6520H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6520H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_520___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN20.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio}}La línea '''N20''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el barrio de [[Peñagrande]] y [[Estación de Pitis|Pitis]]. Tiene un recorrido similar al de las líneas diurnas [[Línea 46 (EMT Madrid)|46]] (entre la Gran Vía y la Ciudad Universitaria) y [[Línea 82 (EMT Madrid)|82]] (entre Ciudad Universitaria y Pitis)
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo.
+
+La primitiva N20 (creada en mayo de 1994) unía la [[Plaza de Cibeles]] con [[Fuencarral]], teniendo entonces la línea [[Línea N17 (EMT Madrid)|N17]] (''Pza. Cibeles - Fuentelarreina'') un recorrido similar al de la actual N20.
+
+En la ampliación de 20 a 26 líneas nocturnas en octubre de 2002, línea N20 pasa a tener el itinerario de la N17 cambiando la denominación ''Fuentelarreina'' por ''Bº Peñagrande''. En 2005, la línea vio modificado su recorrido para atender a la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]], zona carente hasta entonces de servicio nocturno de autobuses. 
+
+En 2017 se prolongó su recorrido hasta la [[estación de Pitis]].
+
+El 19 de enero de 2021, la línea modifica su itinerario en la zona de Arroyo del Fresno. De esta forma, deja de circular por la Av. Arroyo del Monte en su totalidad para desviarse antes, por las calles Irene Caba Alba y María de Maeztu.<ref>{{Cita web|url=https://ia601409.us.archive.org/29/items/20210119-modificacion-itinerario-82-n-20/20210119-Modificacion-Itinerario-82-N20.pdf|título=Modificación de itinerarios líneas 82-N20|autor=EMT Madrid|fecha=19 de enero de 2021}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Pitis'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Pitis > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Pitis'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Pitis > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|05<br>25<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Pitis ===
+Partiendo de la [[Plaza de Cibeles]], la línea toma la [[calle de Alcalá]] en dirección oeste, dejándola para desviarse a la derecha por la [[Gran Vía (Madrid)|Gran Vía]], que recorre entera hasta llegar a la [[Plaza de España (Madrid)|Plaza de España]], en la cual toma la salida de la Cuesta de San Vicente, que recorre entera hasta llegar a la Glorieta de San Vicente. En esta glorieta, la línea sale por el Paseo de La Florida, que recorre entero, siguiendo de frente al final por la avenida de Valladolid, que recorre igualmente entera hasta llegar al [[Puente de los Franceses]], donde abandona el barrio de la Bombilla y entra en la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] por la Senda del Rey.
+
+Dentro de la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]], circula por la Senda del Rey, girando al final de la misma a la derecha por la calle Obispo Trejo, que recorre hasta la siguiente intersección girando a la izquierda por la calle Martín Fierro, y gira en la siguiente intersección a la derecha por la avenida Juan de Herrera, al final de la cual llega a la Glorieta del Cardenal Cisneros. En esta glorieta sale por la avenida Complutense.
+
+La línea recorre la avenida en su totalidad parando frente a varias facultades hasta salir de la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] y tomar la avenida de Miraflores en dirección a la Colonia Puerta de Hierro.
+
+Dentro de la colonia circula por las calles Navalperal, Alfonso Fernández Clausells, Isla de Oza y San Martín de Porres, al final de la cual llega a la calle Doctor Ramón Castroviejo. Recorre esta calle franqueando la M-30 en la Glorieta de Mariano Salvador Maella y toma la calle Joaquín Lorenzo, que abandona al poco de circular por ella para circular por la calle Islas Aleutianas girando a la derecha.
+
+Recorre entera la calle de las Islas Aleutianas y sale a la avenida del Cardenal Herrera Oria, que toma en dirección oeste. Recorre esta avenida hasta la intersección con la calle Arroyofresno, que toma girando a la izquierda. Por esta entra en el barrio de [[Peñagrande]].
+
+Dentro del barrio de [[Peñagrande]] circula por las calles Gavilanes, Fresnedillas, Gabriela Mistral, Alfonso Rodríguez Castelao y Leopoldo Alas Clarín. Después toma la avenida de Arroyo del Monte, girando por Irene Caba Alba, María de Maeztu y posteriormente Senda del Infante para alcanzar la estación de Pitis.
+ 
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Pitis'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|3729}} || CIBELES ||{{Línea/EMT Madrid N|N21}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|5137}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+|{{Parada CRTM|9}}
+|Gran Vía-Callao
+|{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|
+|-
+| {{Parada CRTM|168}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+| {{Parada CRTM|170}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}|| {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|
+|-
+| {{Parada CRTM|599}}|| Jardines de Sabatini || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|NC2}}||
+|
+|-
+| {{Parada CRTM|603}}|| Príncipe Pío || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}|| rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|2296}}|| Intercambiador de Príncipe Pío || 
+|-
+| {{Parada CRTM|860}}|| San Antonio de la Florida || ||
+|
+|-
+| {{Parada CRTM|2407}}|| Avenida de Valladolid-Brigada Tráfico || ||
+|
+|-
+| {{Parada CRTM|2411}}|| Puente de los Franceses-Clínica Moncloa || {{Línea/Interurbanos Madrid N|N905}} ||
+|
+|-
+| {{Parada CRTM|4499}}|| Senda del Rey || ||
+|
+|-
+| {{Parada CRTM|4500}}|| Consejo Superior de Deportes || ||
+|
+|-
+| {{Parada CRTM|2415}}|| Juan Herrera || ||
+|
+|-
+| {{Parada CRTM|1684}}|| Cardenal Cisneros || ||
+|
+|-
+| {{Parada CRTM|1687}}|| Metro Ciudad Universitaria || || {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small>
+|
+|-
+| {{Parada CRTM|1691}}|| Avenida Complutense-Jardín Botánico || ||
+|
+|-
+| {{Parada CRTM|1693}}|| Paraninfo-Matemáticas || ||
+|
+|-
+| {{Parada CRTM|4285}}|| Paraninfo-Telecomunicaciones || ||
+|
+|-
+| {{Parada CRTM|1697}}|| Paraninfo-CIEMAT || ||
+|
+|-
+| {{Parada CRTM|1699}}|| Avenida de Miraflores-Dehesa de la Villa || ||
+|
+|-
+| {{Parada CRTM|1701}}|| Navalperal-Madrigal || ||
+|
+|-
+| {{Parada CRTM|1703}}|| Fernández Clausells-Mártires Maristas || ||
+|
+|-
+| {{Parada CRTM|1705}}|| Fernández Clausells-Isla de Oza || ||
+|
+|-
+| {{Parada CRTM|3391}}|| Isla de Oza-San Martín de Porres || ||
+|
+|-
+| {{Parada CRTM|1711}}|| San Martín de Porres-Guisando || ||
+|
+|-
+| {{Parada CRTM|3733}}|| Joaquín Lorenzo-Doctor Castroviejo || ||
+|
+|-
+|{{Parada CRTM|51244}}
+|Joaquín Lorenzo-Islas Marquesas
+|
+|
+|
+|-
+| {{Parada CRTM|5950}}|| Islas Aleutianas-Joaquín Lorenzo || ||
+|
+|-
+| {{Parada CRTM|1353}}|| Herrera Oria-Camino Fuencarral || ||
+|
+|-
+| {{Parada CRTM|1720}}|| Arroyofresno-Herrera Oria || ||
+|
+|-
+| {{Parada CRTM|1722}}|| Fresnedillas || ||
+|
+|-
+| {{Parada CRTM|1724}}|| Gabriela Mistral-Alas Clarín || ||
+|
+|-
+| {{Parada CRTM|1726}}|| Rodríguez Castelao-Gabriela Mistral || ||
+|
+|-
+| {{Parada CRTM|1632}}|| Rosalía de Castro-Gabriela Mistral || ||
+|
+|-
+|{{Parada CRTM|4819}}
+|Irene Caba Alba-María de Maeztu
+|
+|
+|
+|-
+| {{Parada CRTM|4823}} || María de Maeztu-Teresa Claramunt || ||{{FFCC|MM 7|M}} <small>[[Estación de Arroyofresno|Arroyofresno]]</small>
+|
+|-
+| {{Parada CRTM|4292}} || PITIS (C/ María Casares) || || {{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+La línea inicia su recorrido en la calle María Casares, junto a la [[estación de Pitis]]. Desde allí, gira por María de Maeztu e Irene Caba Alba y toma la avenida Arroyo del Monte; que recorre hasta el cruce con Rosalía de Castro. Allí gira a la izquierda para incorporarse a la calle Ramón Gómez de la Serna.
+
+Por esta calle sale del barrio de [[Peñagrande]] y se incorpora girando a la derecha por la avenida del Cardenal Herrera Oria, que recorre brevemente hasta desviarse por la calle de las Islas Aleutianas, que recorre entera hasta salir a la Glorieta de Isaac Rabín, donde toma la salida de la calle Juan José López Ibor.
+
+Entra entonces en la Colonia Puerta de Hierro, dentro de la cual circula por las calles Juan José López Ibor, Nueva Zelanda, Juan Andrés, Federico Carlos Sainz de Robles, Isla de Oza, José Fentanés, Avda. Mártires Maristas y Navalperal, saliendo de la colonia por la avenida de Miraflores.
+
+A partir de aquí el recorrido es igual a la ida pero en sentido contrario con una salvedad, circula por la avenida de Séneca en vez de hacerlo por la Senda del Rey y la calle Obispo Trejo.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|4292}} || PITIS (C/ María Casares) || || {{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]
+|
+|-
+| {{Parada CRTM|4824}}|| María de Maeztu-Teresa Claramunt || ||{{FFCC|MM 7|M}} <small>[[Estación de Arroyofresno|Arroyofresno]]</small>
+|
+|-
+|{{Parada CRTM|4820}}
+|Irene Caba Alba-María de Maeztu
+|
+|
+|
+|-
+| {{Parada CRTM|1630}}|| Rosalía de Castro-Gómez de la Serna || ||
+|
+|-
+| {{Parada CRTM|1628}}|| Gómez de la Serna-Alejandro Casona || ||
+|
+|-
+| {{Parada CRTM|1626}}|| Gómez de la Serna-Colonia El Pino || ||
+|
+|-
+| {{Parada CRTM|1551}}|| Herrera Oria-Gómez de la Serna || ||
+|
+|-
+| {{Parada CRTM|1598}}|| Islas Aleutianas-Herrera Oria || ||
+|
+|-
+| {{Parada CRTM|5996}}|| López Ibor-Joaquín Lorenzo || ||
+|
+|-
+| {{Parada CRTM|1592}}|| Doctor Castroviejo-López Ibor || ||
+|
+|-
+| {{Parada CRTM|1590}}|| López Ibor-Isla Cristina || ||
+|
+|-
+| {{Parada CRTM|1588}}|| Nueva Zelanda-Ruperto Andrés || ||
+|
+|-
+|{{Parada CRTM|5628}}
+|Sainz de Robles-Antonio Machado
+|
+|
+|
+|-
+| {{Parada CRTM|1706}}|| José Fentanes-Isla de Oza || ||
+|
+|-
+| {{Parada CRTM|1704}}|| José Fentanes-Mártires Maristas || ||
+|
+|-
+| {{Parada CRTM|5309}}|| Navalperal-Madrigal || ||
+|
+|-
+| {{Parada CRTM|1700}}|| Avenida de Miraflores-Dehesa de la Villa || ||
+|
+|-
+| {{Parada CRTM|1698}}|| Paraninfo-CIEMAT || ||
+|
+|-
+| {{Parada CRTM|1696}}|| Paraninfo-Derecho || ||
+|
+|-
+| {{Parada CRTM|1694}}|| Paraninfo-Filosofía || ||
+|
+|-
+| {{Parada CRTM|1692}}|| Avenida Complutense-Jardín Botánico || ||
+|
+|-
+| {{Parada CRTM|1688}}|| Metro Ciudad Universitaria || || {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small>
+|
+|-
+|{{Parada CRTM|1685}}
+|Cardenal Cisneros
+|
+|
+|
+|-
+| {{Parada CRTM|2416}}|| Juan Herrera || ||
+|
+|-
+| {{Parada CRTM|2414}}|| Consejo Superior de Deportes || ||
+|
+|-
+| {{Parada CRTM|4295}}|| Consejo Superior de Deportes || ||
+|
+|-
+| {{Parada CRTM|2412}}|| Puente de los Franceses-Clínica Moncloa || {{Línea/Interurbanos Madrid N|N905}} ||
+|
+|-
+| {{Parada CRTM|2408}}|| Avenida de Valladolid-Brigada Tráfico || ||
+|
+|-
+| {{Parada CRTM|861}}|| San Antonio de la Florida || ||
+|
+|-
+| {{Parada CRTM|857}}|| Intercambiador de Príncipe Pío ||  {{Línea/Interurbanos Madrid N|N905}}|| rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|604}}|| Príncipe Pío || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}}
+|-
+| {{Parada CRTM|742}}|| Jardines de Sabatini || {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|NC1}}||
+|
+|-
+| {{Parada CRTM|171}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+|
+|-
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}}|| {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+|{{Parada CRTM|723}}
+|Gran Vía-Callao
+|{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|
+|-
+| {{Parada CRTM|724}} || Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+| {{Parada CRTM|5138}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N21}} ||
+|
+|-
+| {{Parada CRTM|3729}} || CIBELES ||{{Línea/EMT Madrid N|N21}} 
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N20]]

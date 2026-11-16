@@ -1,0 +1,266 @@
+{{Ficha de transporte público/Bus
+|imagen = 71 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[Estación de Puerta de Arganda|Puerta de Arganda]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,8 km (Ida)<br/>12,6 km (Vuelta)
+|paradas = 42 (Ida)<br/>40 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:45 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6071H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6071H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__71___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L71.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=22 de septiembre de 1990|depósitos=C.O. Entrevías}}
+La línea '''71''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Manuel Becerra]] con la [[Estación de Vicálvaro / Puerta de Arganda|estación de Puerta de Arganda]].
+
+== Historia ==
+[[Archivo:Bus línea 71 EMT Madrid.jpg|miniaturadeimagen|220x220px|Un autobús en la plaza de Manuel Becerra]]
+La primitiva línea 71 fue puesta en servicio el 12 de marzo de 1973 y unía el Polígono A de [[Moratalaz]] con el ambulatorio del distrito, situado en la calle Hacienda de Pavones. Así fue hasta el 22 de septiembre de 1990, cuando desapareció la línea 71 como línea de barrio para reaparecer con el itinerario ''Pza. Manuel Becerra - Moratalaz'', modificando su recorrido por dentro de [[Moratalaz]] y pasando por el vecino barrio de [[La Elipa]].<ref>{{Cita web|url=https://blog.emtmadrid.es/2024/07/17/linea-71-la-incondicional-de-moratalaz/|título=Línea 71, la incondicional de Moratalaz {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2024-07-17|idioma=es}}</ref>
+
+Desde entonces ha ampliado su recorrido en dos ocasiones, en marzo de 1997 hasta el nuevo barrio de Valdebernardo ([[Vicálvaro]]) y el 26 de enero de 2004 hasta [[Estación de Vicálvaro / Puerta de Arganda|Puerta de Arganda]] atravesando el barrio de Valderrivas. De este modo se refuerza el servicio de autobuses que antes se limitaba a una sola línea: la 100.<ref>{{Cita web|url=https://www.elmundo.es/elmundo/2004/01/25/madrid/1075034043.html|título=elmundo.es - La línea 71 de la EMT lleva su itinerario hasta Puerta de Arganda|fechaacceso=3 de agosto de 2020|sitioweb=www.elmundo.es}}</ref> Ese día dejó de funcionar el Servicio Especial SE25 Pavones-Parque Biológico.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=89|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=8 de febrero de 2004|sitioweb=web.archive.org|fechaarchivo=8 de febrero de 2004|urlarchivo=https://web.archive.org/web/20040208140757/http://www.emtmadrid.es/novelties/novelties.html?id=89|deadurl=}}</ref>
+
+== Características ==
+En la actualidad sirve para diferentes fines:
+* Por una parte, en su recorrido dentro del distrito de [[Vicálvaro]], sirve para unir Valderrivas con Valdebernardo y ambos barrios con un nuevo centro de atención a enfermos de Alzheimer situado entre ambos. Además, permite el acceso de los habitantes de estos barrios a las estaciones de [[Estación de Puerta de Arganda|Puerta de Arganda]] y [[Estación de Valdebernardo|Valdebernardo]] de la red de [[Metro de Madrid]].
+* Por otra parte, une a los citados barrios de [[Vicálvaro]] con el ambulatorio de Moratalaz, al igual que lo hace la [[línea 8 (EMT Madrid)|línea 8]] para el barrio de Valdebernardo.
+* Atraviesa [[Moratalaz]] uniendo zonas mal comunicadas entre sí por las líneas radiales de autobús del distrito ([[Línea 20 (EMT Madrid)|20]], [[Línea 30 (EMT Madrid)|30]] y [[Línea 32 (EMT Madrid)|32]]) y une todas estas zonas con Valdebernardo (complementando a la [[línea 8 (EMT Madrid)|línea 8]]) y con Valderrivas (complementando a la [[línea 100 (EMT Madrid)|línea 100]]).
+* Comunica [[Moratalaz]] y [[La Elipa]], complementando a la [[línea 113 (EMT Madrid)|línea 113]], así como [[Vicálvaro]] y [[La Elipa]], complementando a la [[línea 106 (EMT Madrid)|línea 106]].
+* Finalmente, comunica todas las zonas mencionadas con el barrio de Fuente del Berro (distrito de [[Salamanca (Madrid)|Salamanca]]) y la Plaza de Manuel Becerra.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 19:00 || cada 10-15 minutos
+|-
+|De 19:00 a 23:00
+|cada 13-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 23-29 minutos
+|-
+| De 08:00 a 21:00 || cada 20-24 minutos
+|-
+|De 21:00 a 23:00
+|cada 22-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 24-27 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Puerta de Arganda ===
+La línea inicia su recorrido en Manuel Becerra en las dársenas situadas al inicio de la [[calle del Doctor Esquerdo]], desde las cuales enfila por dicha calle hacia el sur.
+
+A continuación, gira a la izquierda por la calle O'Donnell, que recorre hasta antes de convertirse en la autovía M-23 saliendo por la calle del Alcalde Sainz de Baranda en dirección al barrio de [[La Elipa]].
+
+Al final de esta calle, cruza sobre un puente la M-30 y entra en el barrio de La Elipa por la avenida del Marqués de Corbera, girando enseguida a la derecha para circular por la calle José Luis de Arrese, por la que circula hasta la siguiente intersección, en la que gira de nuevo a la derecha para tomar la calle Félix Rodríguez de la Fuente.
+
+Por esta calle rodea el Parque de [[La Elipa]] y cruza bajo la autovía M-23 (Eje O'Donnell) entrando en [[Moratalaz]]. Al llegar al final de la calle Félix Rodríguez de la Fuente, gira a la izquierda para subir por la avenida del Doctor García Tapia. Circula por esta avenida hasta la intersección con la calle del Arroyo Belincoso, por la cual gira para salir a Camino de Vinateros girando a la izquierda.
+
+La línea circula por esta vía hasta el final de la misma, girando a la derecha para tomar la calle Pico de Artilleros hasta llegar a la Plaza del Conde de Maceda y Taboada, donde toma la calle Hacienda de Pavones en dirección a Vicálvaro.
+
+Al final de esta calle cruza sobre la autopista [[M-40]] entrando en el barrio de Valdebernardo por el Bulevar José Prat. Dentro de este barrio circula por las siguientes vías: Ladera de Almendros, Copérnico, Bulevar Indalecio Prieto, Tren de Arganda y Cordel de Pavones. Al final de esta última gira a la izquierda para incorporarse de nuevo al Bulevar José Prat, que recorre hasta el final, siguiendo de frente por la avenida de las Comunidades (continuación tras el cruce con la avenida de la Democracia).
+
+Circulando por esta avenida, gira a la izquierda poco antes del final para tomar la calle Minerva, que recorre atravesando el barrio de Valderrivas hasta su intersección con la calle de San Cipriano, girando a la derecha para recorrerla hasta la [[estación de Puerta de Arganda]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puerta de Arganda'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3811}}|| MANUEL BECERRA || {{Línea/EMT Madrid|2}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|148}}|| Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|150}}|| Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|950}}|| O Donnell-Sainz de Baranda || {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|2168}}|| Torrespaña || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|957}} || Blas de Otero-Teresa Saenz Heredia || || || 
+|-
+| {{Parada CRTM|1448}} || Félix Rodríguez de la Fuente|| || || 
+|-
+| {{Parada CRTM|2714}} || Félix Rodríguez de la Fuente (N.º 23) || || || 
+|-
+| {{Parada CRTM|2716}} || García Tapia-Diego Valderrábano || || || 
+|-
+| {{Parada CRTM|2718}} || García Tapia-Media Legua || || || 
+|-
+| {{Parada CRTM|2720}} || Arroyo Belincoso-Vinateros || || {{FFCC|MM 9|M}} <small>[[Estación de Vinateros|Vinateros]]</small>||
+|-
+| {{Parada CRTM|2726}} || Vinateros-Señor de La Elipa|| || ||
+|-
+| {{Parada CRTM|2722}} || Vinateros-Marroquina|| || || 
+|-
+| {{Parada CRTM|2724}} || Avenida Moratalaz-Vinateros|| || || 
+|-
+| {{Parada CRTM|4978}} || Vinateros-Cañada|| || || 
+|-
+| {{Parada CRTM|1269}} || Artilleros || {{Línea/EMT Madrid|30}} || {{FFCC|MM 9|M}} <small>[[Estación de Artilleros|Artilleros]]</small>||
+|-
+| {{Parada CRTM|51015}}|| Hacienda de Pavones-Corregidor Conde Maceda || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|1052}} || Hacienda de Pavones 204 || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|2728}} || Fuente Carrantona-Hacienda de Pavones || || || 
+|-
+| {{Parada CRTM|4371}} || Pavones|| {{Línea/EMT Madrid E|E4}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2730}} || Centro de Especialidades de Moratalaz || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|4373}}|| Centro de Salud Pavones || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|3495}}|| José Prat-Ladera de los Almendros || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|5028}}|| Copérnico || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|5030}}|| Indalecio Prieto-Copérnico|| {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|3497}}|| Indalecio Prieto-José Prat || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|1826}}|| Indalecio Prieto-Los Pinillas|| {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|130}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small>||
+|-
+| {{Parada CRTM|1828}}|| Indalecio Prieto-Los Juglares || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|3556}}|| Indalecio Prieto-Los Juglares|| {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5482}} || Tren de Arganda|| || || 
+|-
+| {{Parada CRTM|1430}} || Cordel de Pavones-Juglares || || || 
+|-
+| {{Parada CRTM|1439}} || Cordel de Pavones-Pinillas || || || 
+|-
+| {{Parada CRTM|1447}} || Cordel de Pavones-José Prat || || || 
+|-
+| {{Parada CRTM|1823}} || José Prat-Democracia || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5483}} || Centro de Transfusiones || || || 
+|-
+| {{Parada CRTM|5484}} || Faunia || || || 
+|-
+| {{Parada CRTM|3827}} || Minerva-Avenida de las Comunidades || || || 
+|-
+| {{Parada CRTM|4468}} || Minerva-Molino Viejo|| || || 
+|-
+| {{Parada CRTM|5115}}|| Minerva-Caliza || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E3}}|| || 
+|-
+| {{Parada CRTM|5113}}|| Minerva-Omega || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5111}}|| San Cipriano-Minerva|| {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5838}} || PUERTA ARGANDA || || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Manuel Becerra ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5838}} || PUERTA ARGANDA  || || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5110}}|| San Cipriano-Minerva || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|5112}}|| Minerva-Omega || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5114}}|| Minerva-Caliza || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E3}} || || 
+|-
+| {{Parada CRTM|5487}} || Minerva-Molino Viejo || || || 
+|-
+| {{Parada CRTM|3828}} || Minerva-Avenida de las Comunidades|| || || 
+|-
+| {{Parada CRTM|5485}} || Faunia || || || 
+|-
+| {{Parada CRTM|5489}} || Centro de Transfusiones || || || 
+|-
+| {{Parada CRTM|1822}} || José Prat-Democracia|| {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5490}} || Cordel de Pavones-Pinillas || || || 
+|-
+| {{Parada CRTM|5491}} || Cordel de Pavones-Juglares || || || 
+|-
+| {{Parada CRTM|1831}}|| Tren de Arganda || {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1829}}|| Valdebernardo || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1827}}|| Indalecio Prieto-Los Pinillas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|130}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small>||
+|-
+| {{Parada CRTM|5027}}|| Indalecio Prieto-José Prat || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|5031}}|| Indalecio Prieto-Copérnico || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|5029}}|| Copérnico || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|3496}}|| José Prat-Ladera de los Almendros || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|4374}}|| Centro de Salud Pavones || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|2731}} || Centro de Especialidades de Moratalaz || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|4372}} || Pavones || {{Línea/EMT Madrid E|E4}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2729}} || Fuente Carrantona-Hacienda de Pavones || || || 
+|-
+| {{Parada CRTM|1053}}|| Hacienda de Pavones 155 || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|842}}|| Corregidor Conde Maceda || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|1268}} || Metro Artilleros || {{Línea/EMT Madrid|30}} || {{FFCC|MM 9|M}} <small>[[Estación de Artilleros|Artilleros]]</small>||
+|-
+| {{Parada CRTM|4979}} || Vinateros-Cañada || || || 
+|-
+| {{Parada CRTM|2725}} || Avenida Moratalaz-Vinateros || || || 
+|-
+| {{Parada CRTM|2723}} || Vinateros-Marroquina || || || 
+|-
+| {{Parada CRTM|2727}} || Vinateros-Señor de La Elipa || || ||
+|-
+| {{Parada CRTM|2721}} || Arroyo Belincoso-Vinateros || || {{FFCC|MM 9|M}} <small>[[Estación de Vinateros|Vinateros]]</small>||
+|-
+| {{Parada CRTM|2719}} || García Tapia-Media Legua || || || 
+|-
+| {{Parada CRTM|2717}} || García Tapia-Diego Valderrábano || || || 
+|-
+| {{Parada CRTM|2715}} || Félix Rodríguez de la Fuente (N.º 12) || || || 
+|-
+| {{Parada CRTM|1557}} || Félix Rodríguez de la Fuente || || || 
+|-
+| {{Parada CRTM|956}} || Blas de Otero-Teresa Saenz Heredia || || || 
+|-
+| {{Parada CRTM|2169}}|| Torrespaña || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|4656}}|| O Donnell-Colonia Iturbe || {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|151}}|| Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|149}}|| Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|3811}}|| MANUEL BECERRA || {{Línea/EMT Madrid|2}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece el '''71'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|71]]

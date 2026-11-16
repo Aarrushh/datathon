@@ -1,0 +1,209 @@
+{{Ficha de transporte público/Bus
+|imagen = BusLinea37EMTMadrid.JPG
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]
+|fin = [[Estación de Puente de Vallecas|Puente de Vallecas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,5 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 26 (Ida)<br/>24 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6037H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6037H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__37___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L37.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías|flota=Scania N280ub Castrosua New City GNC}}
+La línea '''37''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[glorieta de Cuatro Caminos]] con el [[Puente de Vallecas]], atravesando el centro de la ciudad.
+
+== Características ==
+[[Archivo:37_EMT_Madrid.jpg|thumb|Junto a la estación de Atocha, agosto de 2020 |275px]]
+[[Archivo:37_EMT_Madrid_2.jpg|thumb|Junto a la Plaza de Cibeles, agosto de 2020 |275px]]
+Puesta en servicio en 1962, esta línea vertebra el eje [[Calle de Bravo Murillo|Bravo Murillo]]/[[Calle de Santa Engracia (Madrid)|Santa Engracia]] - [[Los Bulevares de Madrid|Bulevares]] - [[Paseo de Recoletos|Recoletos]] - [[Paseo del Prado|Prado]] - [[Avenida de la Ciudad de Barcelona|Av. Ciudad de Barcelona]].
+
+Hasta el año 2010 la línea circulaba entre Sagasta y Recoletos a través de las calles Mejía Lequerica, Fernando VI y Bárbara de Braganza. Debido a la reordenación de tráfico efectuada en la zona,<ref>{{Cita web|url=http://www.elmundo.es/elmundo/2010/06/28/madrid/1277715567.html|título=Modificaciones en las líneas de EMT|fecha=28 de junio de 2010|publicación=Diario El Mundo}}</ref> el recorrido en sentido Puente de Vallecas se desvió de forma definitiva por la calle Génova, manteniendo el trazado original en sentido Cuatro Caminos.
+
+A finales de abril de 2019 la línea modificó su itinerario para evitar pasar por el túnel de Olavide, y así poder renovar el material móvil de la línea.<ref>{{cita web|título=Autobuses nuevos y recorridos simplificados para las líneas 3 y 37 de EMT|url=https://www.emtmadrid.es/Noticias/Autobuses-nuevos-y-recorridos-simplificados-para-l.aspx|fecha=22 de abril de 2019|fechaacceso=5 de mayo de 2019|urlarchivo=https://web.archive.org/web/20190505183728/https://www.emtmadrid.es/Noticias/Autobuses-nuevos-y-recorridos-simplificados-para-l.aspx|fechaarchivo=5 de mayo de 2019}}</ref> Con esa modificación, en sentido sur la línea baja directa por la calle Fuencarral y en sentido norte la línea toma Luchana y Santa Engracia.
+
+La línea tiene tramos coincidentes con la [[Línea 1 (Metro de Madrid)|línea 1]] de [[Metro de Madrid]], por lo que la cantidad de viajeros que transporta entre ambas cabeceras es baja, siendo más utilizada para llegar desde cada una de sus cabeceras al centro de la ciudad, en especial al corazón del barrio de Justicia.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 10-15 minutos
+|-
+| De 08:00 a 19:00 || cada 10-11 minutos
+|-
+|De 19:00 a 23:00
+|cada 11-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-31 minutos
+|-
+|De 10:00 a 20:00
+|cada 15-18 minutos
+|-
+| De 20:00 a 23:00 || cada 17-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 18-30 minutos
+|-
+| De 10:00 a 22:00 || cada 18-25 minutos
+|-
+|De 22:00 a 23:00
+|cada 23-26 minutos
+|}
+
+=== Material móvil ===
+Antes de abril de 2019 la dotación habitual de la línea eran autobuses estándar Iveco Irisbus Noge Cittour (6644-6660) con base en el Centro de Operaciones de Entrevías. Debido a la limitación de gálibo en el paso inferior de la Plaza de Olavide esta línea no admitían autobuses propulsados por GNC, una limitación que también sufría la [[Línea 3 (EMT Madrid)|línea 3]].
+
+Actualmente suele estar dotada con los modelos Scania N280UB GNC Castrosua New City.
+
+== Recorrido y paradas ==
+=== Sentido Puente de Vallecas ===
+La línea inicia su recorrido en la [[calle de Bravo Murillo]] a unos 100 m al sur de la Glorieta de Cuatro Caminos, circulando por esta calle hasta llegar a la intersección con la calle Fuencarral, por la que se dirige para desviarse a la izquierda poco después por la calle de Sagasta.
+
+La línea recorre esta calle y su prolongación natural, la calle Génova, al final de la cual gira a la derecha y se incorpora al [[Paseo de Recoletos]].
+
+Circula a continuación por este paseo hasta la [[Plaza de Cibeles]], la atraviesa saliendo por el [[Paseo del Prado]] que recorre entero y en la Plaza del Emperador Carlos V sale por el Paseo de la Infanta Isabel, que abandona tras pasar junto a la [[estación de Atocha]] para circular por la [[avenida de la Ciudad de Barcelona]].
+
+Al final de esta avenida, llega al [[Puente de Vallecas]], donde se acaba su recorrido en las dársenas situadas bajo el puente de la [[M-30]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puente de Vallecas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1381}} || CUATRO CAMINOS (C/ Bravo Murillo, 87) || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1382}} || Bravo Murillo-Cristóbal Bordiú || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}} || || 
+|-
+| {{Parada CRTM|4496}} || Juan Zorrilla || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1383}} || Canal || {{Línea/EMT Madrid|149}} || {{FFCC|MM 2|M}} {{FFCC|MM 7|M}} <small>[[Estación de Canal|Canal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1384}} || Bravo Murillo-Donoso Cortés || {{Línea/EMT Madrid|149}} || || 
+|-
+| {{Parada CRTM|3389}}|| Bravo Murillo-Quevedo || {{Línea/EMT Madrid|149}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3379}}
+|Quevedo
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Quevedo|Quevedo]]</small>
+|
+|-
+| {{Parada CRTM|3377}}|| Fuencarral-Albuquerque || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}}|| ||
+|-
+| {{Parada CRTM|3375}}|| Fuencarral-Bilbao  || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1227}}|| Sagasta || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|1229}}|| Alonso Martínez || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|C03}}||  {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martinez|Alonso Martínez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5627}}|| Metro Colón  || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|C03}}||  {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|68}}|| Recoletos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|73}}|| Cibeles || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref name="bancoespaña">El acceso se encuentra en la [[calle de Alcalá]], a unos 200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|76}}|| Banco de España || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}||
+|-
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1401}} || Estación de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1402}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1404}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1406}} || Junta Municipal de Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1408}} || Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} ||Ciudad de Barcelona-Seco|| {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS (dársena) || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Cuatro Caminos ===
+El recorrido de vuelta es similar a la ida pero en sentido contrario exceptuando el tramo de Génova que cambia por Salesas y Mejia Lequerica y el final, donde circula por toda la calle Francisco de Rojas, Luchana y [[Calle de Santa Engracia (Madrid)|Santa Engracia]] hasta llegar a la Glorieta de Cuatro Caminos, donde gira para incorporarse a [[Calle de Bravo Murillo|Bravo Murillo]], hasta su cabecera frente al número 93.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS (dársena) || {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}} || Ciudad de Barcelona-Seco|| {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|1409}} || Pacífico || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1407}} ||  Junta Municipal de Retiro || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1405}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1403}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|2044}} || Ministerio de Agricultura || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|82}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5511}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|78}} || Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|5443}}|| Cibeles-Ayuntamiento || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref name="bancoespaña"/> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|C03}}
+|-
+| {{Parada CRTM|5564}} || Bárbara de Braganza || || {{FFCC|CM 2|M}} {{FFCC|CM 7|M}} {{FFCC|CM 8|M}} {{FFCC|CM 10|M}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|1393}} || Salesas || || || 
+|-
+| {{Parada CRTM|5876}}|| Santa Bárbara || || || 
+|-
+| {{Parada CRTM|280}} || Sagasta || {{Línea/EMT Madrid|40}} || || 
+|-
+| {{Parada CRTM|3555}}|| Luchana || {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1869}}|| Iglesia || {{Línea/EMT Madrid|3}}||{{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small>
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1870}}|| Santa Engracia-García de Paredes || {{Línea/EMT Madrid|3}}|| || 
+|-
+| {{Parada CRTM|1397}}|| Santa Engracia-Bretón de los Herreros || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}}|| ||
+|-
+| {{Parada CRTM|1398}}|| Metro Ríos Rosas || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} <small>[[Estación de Ríos Rosas|Ríos Rosas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1399}} || Santa Engracia-María de Guzmán || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|149}} || || 
+|-
+| {{Parada CRTM|1420}}|| Cuatro Caminos || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|149}}|| {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1381}} || CUATRO CAMINOS (C/ Bravo Murillo, 87) || || 
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Iglesia Autobuses.svg|Mapa de la zona de Iglesia con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+File:Ríos Rosas Autobuses.svg|Mapa de la zona de Ríos Rosas con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+File:Alonso Cano Autobuses.svg|Mapa de la zona de Alonso Cano con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|37]]

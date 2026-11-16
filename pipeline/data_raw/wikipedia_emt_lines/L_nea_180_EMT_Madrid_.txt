@@ -1,0 +1,184 @@
+{{Ficha de transporte público/Bus
+|imagen = 180 Madrid.2jpg.webp
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Legazpi|Legazpi]]
+|fin = [[Estación de El Pozo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,79 km (Ida)<br/>5,69 km (Vuelta)
+|paradas = 10 (Ida)<br/>12 (Vuelta)
+|primera_expedición = 08:00 (Ida)<br>07:30 (Vuelta)
+|última_expedición = 21:30 (Ida)<br>21:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6180H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6180H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__180___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L180.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes lectivos
+|ampliación=10 de septiembre de 2024
+|nº_autobuses=2
+|estado=En servicio
+|inauguración=4 de mayo de 2012
+|depósitos=C.O. Entrevías}}
+La línea '''180''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Legazpi|Legazpi]] con la [[estación de El Pozo]].
+
+== Historia ==
+* '''4 de mayo de 2012''': Creación de la línea 180 en sustitución del "Servicio Especial Legazpi-Caja Mágica" que había funcionado hasta entonces coincidiendo con la celebración de eventos deportivos o musicales en el recinto de la [[Caja Mágica]], para facilitar el acceso al mismo recinto (situado en el [[Parque Lineal del Manzanares]]), con motivo de la celebración del [[Masters de Madrid|Mutua Open de Tenis de Madrid]]. La línea, a partir de la fecha de creación hasta el 9 de septiembre de 2024, prestaba servicio con carácter sistemático; es decir, estaba operativa siempre que en la Caja Mágica se celebraban eventos deportivos, musicales, de ocio o de otra índole que, debido al volumen de público que atraen, justificaban su puesta en funcionamiento. La nueva denominación de la línea se tomó para que su identificación y utilización fueran más sencillas para los usuarios.<ref>{{cita web|url=http://www.espormadrid.es/2012/05/nueva-linea-180-de-la-emt-legazpi-caja.html|título=Nueva línea 180 de la EMT 'Legazpi-Caja Mágica'|fechaacceso=29 de enero de 2015|fecha=1 de mayo de 2012|obra=espormadrid.es|idioma=castellano|nombre1=MiguelS}}</ref> El horario de la línea coincidía con el de las competiciones o eventos que se celebraban en el recinto de modo que el servicio comenzaba una hora antes del inicio de las actividades en la Caja Mágica y finalizaba una hora después de que éstas hubieran finalizado.<ref name="recorrido">{{cita web|url=http://www.espormadrid.es/2013/01/a-la-caja-magica-en-autobus-emt-para.html|título=Artículo con imagen de los recorridos de ida y vuelta de la línea 180 de la EMT Madrid|fechaacceso=29 de enero de 2015}}</ref> La línea no realizaba paradas intermedias a su largo de su trayecto y su tiempo estimado de recorrido era de 10 minutos.
+* '''10 de septiembre de 2024''': Ampliación de recorrido desde la Caja Mágica hasta el [[Pozo del Tío Raimundo]], estableciendo su cabecera en la [[Estación de El Pozo|estación de Cercanías de El Pozo]]. Compartiendo gran parte del recorrido y paradas con la [[Línea T32 (EMT Madrid)|línea T32]], sólo funcionaba de lunes a viernes lectivos con una dotación de dos autobuses.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/la-linea-de-autobus-180-amplia-su-recorrido-y-empieza-a-funcionar-los-dias-laborables/|título=La línea de autobús 180 amplía su recorrido y empieza a funcionar los días laborables|fechaacceso=2024-09-09|sitioweb=Diario de Madrid|idioma=es}}</ref>
+* '''31 de mayo de 2025''': Ampliación temporal de recorrido desde la plaza de Legazpi hasta la [[estación de Arganzuela-Planetario]], con el objetivo de dar servicio a la misma con un horario similar al de la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid|Metro]], inmersa en obras de automatización de la misma. En días no lectivos y lectivos a partir de las 21:30, la línea realizará únicamente el recorrido entre [[Estación de Arganzuela-Planetario|Arganzuela-Planetario]] y [[Estación de Legazpi|Legazpi]] con una frecuencia de 20 minutos.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/EMT-Madrid-fletara-dos-servicios-especiales-y-una.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - EMT Madrid fletará dos servicios especiales y una lanzadera durante las obras de la línea 6 de Metro|fechaacceso=2025-05-25|sitioweb=www.emtmadrid.es}}</ref>
+* '''21 de diciembre de 2025''': Fin de la ampliación temporal de itinerario y horarios, por reapertura de línea 6 de Metro.
+
+== Características ==
+La línea une entre sí las estaciones de [[Estación de Legazpi|Legazpi]] y [[estación de El Pozo|El Pozo]], pasando por la [[Caja Mágica]] y el CIFP Profesor Raúl Vázquez.
+
+Aunque su público principal son los estudiantes del citado centro y visitantes de eventos deportivos en la [[Caja Mágica]], también sirve como conexión entre el distrito de [[Arganzuela]] y el barrio de [[Entrevías]].
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="29" style="background-color:LightSkyBlue" |'''Lunes a viernes lectivos'''
+|- align="center"
+| colspan="14" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Legazpi > Estación de El Pozo'''
+| colspan="15" style="background-color:#0079bc;color:white" |'''Estación de El Pozo > Legazpi'''
+|- align="center"
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+| style="border-right: solid 4px LightSkyBlue" |'''21'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|- align="center" style="vertical-align:top"
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00
+|}
+
+== Recorrido y paradas ==
+=== Sentido Estación de El Pozo ===
+La línea inicia su recorrido en el Paseo del Molino, junto a la Plaza de Legazpi, donde tiene correspondencia con múltiples líneas urbanas e interurbanas y con la red de [[Metro de Madrid]]. Desde aquí circula por dicho paseo hasta desembocar en la calle Embajadores, que toma en dirección sur.
+
+A continuación, la línea recorre la calle Embajadores hasta el final de la misma, pasando junto al Parque Lineal del Manzanares, la [[Caja Mágica]], las cocheras de Santa Catalina y la estación depuradora La China, saliendo a la Carretera de Villaverde a Vallecas, que toma en dirección a Vallecas.
+
+Finalmente, alcanza la estación de El Pozo mediante la calle de Esteban Carros, estableciendo su cabecera en la calle del Padre Llanos.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de El Pozo'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+| {{Parada CRTM|3644}} || Legazpi || Paseo del Molino - Plaza de Legazpi || Paseo del Molino Nº2 || {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|-
+| {{Parada CRTM|2905}} || Bronce || Calle de Embajadores - Calle Bronce || Calle de Embajadores Nº248 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2907}} || Nudo Sur || Calle de Embajadores - Avenida del Planetario || Calle de Embajadores Nº264 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|5081}} || Viveros RAGA || Calle de Embajadores - Viveros RAGA || Calle de Embajadores Nº320 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|3740}} || Parque Lineal del Manzanares || Calle de Embajadores - Parque Lineal del Manzanares || Calle de Embajadores Nº324 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|5083}} || Caja Mágica || Calle de Embajadores - Caja Mágica || Calle de Embajadores Nº324 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2909}} || Santa Catalina || Calle de Embajadores - Santa Catalina || Calle de Embajadores Nº458 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|4173}} || Instituto Raúl Vázquez || Carretera de Villaverde a Vallecas - Instituto || Calle de Embajadores Nº251 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|4841}} || Esteban Carros-Cooperativa Eléctrica || Calle de Esteban Carros - Calle de la Cooperativa Eléctrica || Calle de [[Esteban Carrasco Zambrano|Esteban Carros]] Nº37 || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|180}} ||
+|-
+| {{Parada CRTM|51078}} || Padre Llanos-Esteban Carros || Calle del Padre Llanos - Calle de Esteban Carros || Calle del [[José María de Llanos|Padre Llanos]] Nº1 || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|180}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small>
+|}
+
+=== Sentido Legazpi ===
+La línea comienza su recorrido desde la calle del Padre Llanos. Desde ahí, toma la calle Vecinos del Pozo para seguir por Cabo Machichaco y salir hacia la carretera de Villaverde a Vallecas.
+
+A partir de aquí, el recorrido de vuelta de la línea es igual al de la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+| {{Parada CRTM|51078}} || Padre Llanos-Esteban Carros || Calle del Padre Llanos - Calle de Esteban Carros || Calle del [[José María de Llanos|Padre Llanos]] Nº1 || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|180}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small>
+|-
+| {{Parada CRTM|2204}} || Vecinos del Pozo || Calle de los Vecinos del Pozo || Calle Vecinos del Pozo Nº12 || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|180}} ||
+|-
+| {{Parada CRTM|2205}} || Cabo Machichaco || Calle del Cabo Machichaco || Calle del [[Cabo Machichaco]] Nº2 || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|180}} ||
+|-
+| {{Parada CRTM|4174}} || Instituto Raúl Vázquez || Carretera de Villaverde a Vallecas - Instituto || Calle de Embajadores Nº251 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2910}} || Santa Catalina || Calle de Embajadores - Santa Catalina || Calle de Embajadores Nº247 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|5084}} || Caja Mágica || Calle de Embajadores - Caja Mágica || Calle de Embajadores Nº324 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|3741}} || Parque Lineal del Manzanares || Calle de Embajadores - Parque Lineal del Manzanares || Calle de Embajadores Nº322 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|5082}} || Viveros RAGA || Calle de Embajadores - Viveros RAGA || Calle de Embajadores Nº320 || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2908}} || Nudo Sur || Calle de Embajadores - Avenida del Planetario || Calle de Embajadores Nº272 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2906}} || Bronce || Calle de Embajadores - Calle Bronce || Calle de Embajadores Nº201 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} ||
+|-
+| {{Parada CRTM|2916}} || rowspan="2" | Legazpi || rowspan="2" | Paseo del Molino - Plaza de Legazpi || Paseo del Molino Nº3 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/Interurbanos Madrid|423}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid T|T32}} || rowspan="2" |{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|-
+| {{Parada CRTM|3644}} || Paseo del Molino Nº2 || {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}}
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Véase también ==
+* [[Caja Mágica]]
+* [[Estación de Legazpi]]
+* [[Parque Lineal del Manzanares]]
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|180]]

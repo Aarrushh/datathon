@@ -1,0 +1,178 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 104 (EMT Madrid) - 8860.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Ciudad Lineal|Ciudad Lineal]]
+|fin = [[Estación de Mar de Cristal|Mar de Cristal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,9 km (Ida)<br/>6,3 km (Vuelta)
+|paradas = 23
+|primera_expedición = 06:00 (Ida); 06:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6104H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6104H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__104___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L104.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Sanchinarro}}
+La línea '''104''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Ciudad Lineal|Plaza de Ciudad Lineal]] con la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]].
+
+== Historia ==
+La primera línea 104 se creó el 13 de mayo de 1980, al acabar la concesión de la línea periférica P-4, pasando a estar a manos de la EMT.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref> Tenía el recorrido ''Cruz de los Caídos - Puente de San Fernando'' cubriendo la Colonia Fin de Semana y el área industrial situada junto a la [[Autovía del Nordeste|A-2]]. En 1995, modificó su recorrido por el Polígono de Las Mercedes.<ref>{{Cita web|url=https://www.servimedia.es/noticias/madrid-emt-modifica-recorrido-lineas-104-141/1410904726|título=MADRID. LA EMT MODIFICA EL RECORRIDO DE LAS LINEAS 104 Y 141 {{!}} Líder en Información Social {{!}} Servimedia|fechaacceso=2026-09-29|fecha=1995-03-17|sitioweb=www.servimedia.es|idioma=es}}</ref> Fue suprimida en marzo de 1998, siendo sustituida por la [[Línea 77 (EMT Madrid)|línea 77]].
+
+En el año 2000 volvió a renacer, con el recorrido actual.
+
+== Características ==
+La línea comunica los distritos de [[San Blas-Canillejas]] y [[Hortaleza]] entre sí además de con el [[Campo de las Naciones]], pasando por los barrios de El Salvador y [[Palomas (Madrid)|Palomas]] y usando vías de alta capacidad en la mayor parte del recorrido.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 9-14 minutos
+|-
+| De 20:00 a 23:00 || cada 14-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 10:00
+|cada 15-23 minutos
+|-
+| De 10:00 a 22:00 || cada 15-16 minutos
+|-
+| De 22:00 a 23:00 || cada 16-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 23-25 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Mar de Cristal ===
+La línea inicia su recorrido en la Plaza de Ciudad Lineal (lugar antiguamente conocido como ''Cruz de los Caídos''), en el conjunto de dársenas situadas entre la acera de los impares de la [[calle de Arturo Soria]] y la acera de los impares de la [[calle de Alcalá]]. Aquí tienen también su cabecera las líneas [[Línea 4 (EMT Madrid)|4]], [[Línea 77 (EMT Madrid)|77]], [[Línea 109 (EMT Madrid)|109]] y [[Línea 113 (EMT Madrid)|113]], existe correspondencia con la [[estación de Ciudad Lineal]] de [[Metro de Madrid]] y cerca realizan parada las líneas [[Línea 38 (EMT Madrid)|38]], [[Línea 48 (EMT Madrid)|48]], [[Línea 70 (EMT Madrid)|70]] y [[Línea 105 (EMT Madrid)|105]]. Tienen además su cabecera en esta área las líneas interurbanas diurnas 286, 288 y 289.
+
+Desde este lugar, sale por la [[calle de Alcalá]] en dirección este, calle que recorre hasta la intersección con la Avenida del Veinticinco de Septiembre, a la que se incorpora girando a la izquierda. Recorre esta avenida entera hasta llegar a la Glorieta de Ricardo Velázquez Bosco, donde sigue de frente cruzando sobre la [[Autovía del Nordeste|A-2]] para incorporarse a la Avenida de los Andes, que también recorre entera para cruzar al final de la misma sobre la autopista [[M-40]] entrando en el Campo de las Naciones por la Glorieta de Juan de Borbón.
+
+En esta glorieta, la línea sale por la calle Ribera del Loira, que recorre entera girando al final a la izquierda para tomar la calle Aconcagua, que recorre entera. Al final de la misma, sigue de frente por la calle Ayacucho, por la que llega a la Glorieta del Mar de Cristal, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1199}} || CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5076}} || Alcalá-General Aranaz ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|5077}} || Alcalá-Santa Leonor || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2945}} || Alcalá-Alfonso Gómez || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2947}} || Suanzes ||{{Línea/EMT Madrid|77}} || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small> ||
+|-
+| {{Parada CRTM|2949}} || Alcalá-25 de Septiembre ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|4884}} || Plaza Ensidesa || || ||
+|-
+| {{Parada CRTM|4381}} || Plaza de las Olivas || || ||
+|-
+| {{Parada CRTM|4817}}|| Veinticinco Septiembre-R. Velázquez Bosco || ||  || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5851}} || Glorieta del Yucatán || || ||
+|-
+| {{Parada CRTM|5594}} || Avenida de los Andes-Abelias || || ||
+|-
+| {{Parada CRTM|3588}} || Avenida de los Andes-Machupichu ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4885}} || Avenida de los Andes-Centro Comercial ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|5022}} || Consejo de Europa-Juan de Borbón ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || || rowspan="2" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|Línea 828]]
+|-
+| {{Parada CRTM|5102}} || Juan de Borbón-Ribera del Sena || || 
+|-
+| {{Parada CRTM|4887}} || Consejo de Europa || || ||
+|-
+| {{Parada CRTM|4889}} || Ribera del Loira-Sanitas || || ||
+|-
+| {{Parada CRTM|4891}} || Ribera del Loira-Partenón || || ||
+|-
+| {{Parada CRTM|4893}} || Ribera del Loira-Cámara de Comercio || || ||
+|-
+| {{Parada CRTM|5547}} || Ribera del Loira-Ribera del Sena || || ||
+|-
+| {{Parada CRTM|4895}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|171}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4897}} || Ayacucho-Nevado del Ruiz ||{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|5848}} || MAR DE CRISTAL ||  || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Ciudad Lineal ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario salvo al inicio, saliendo de la Glorieta del Mar de Cristal por la calle Arequipa en vez de la calle Ayacucho.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5848}} || MAR DE CRISTAL ||  || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4900}} || Arequipa-Emigrantes ||{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4901}} || Arequipa-Aconcagua ||{{Línea/EMT Madrid|171}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|4896}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|171}} {{Línea/EMT Madrid T|T11}} || ||
+|-
+| {{Parada CRTM|5342}} || Tomás Redondo-Ribera del Loira || || ||
+|-
+| {{Parada CRTM|4894}} || Ribera del Loira-Cámara de Comercio|| || ||
+|-
+| {{Parada CRTM|4892}} || Ribera del Loira-Partenón|| || ||
+|-
+| {{Parada CRTM|4890}} || Ribera del Loira-Sanitas || || ||
+|-
+| {{Parada CRTM|5023}} || Consejo de Europa-Juan de Borbón||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} {{Línea/Interurbanos Madrid|828}}|| ||
+|-
+| {{Parada CRTM|4886}} || Avenida de los Andes-Centro Comercial ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|4902}} || Avenida de los Andes-Machupichu ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|5595}} || Avenida de los Andes-Abelias || || ||
+|-
+| {{Parada CRTM|5852}} || Glorieta del Yucatán || || ||
+|-
+| {{Parada CRTM|4386}} || Los Molinos || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4903}} || Plaza de las Olivas || || ||
+|-
+| {{Parada CRTM|4385}} || Plaza Ensidesa|| || ||
+|-
+| {{Parada CRTM|2950}} || Alcalá-25 de Septiembre ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2948}} || Suanzes ||{{Línea/EMT Madrid|77}} || {{FFCC|MM 5|M}} <small>[[Estación de Suanzes|Suanzes]]</small> ||
+|-
+| {{Parada CRTM|2946}} || Alcalá-Alfonso Gómez||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|3534}} || Alcalá-Santa Leonor ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2944}} || Alcalá-General Aranaz ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2977}} || Ciudad Lineal-Alcalá ||{{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|1199}} || CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ciudad Lineal|Ciudad Lineal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''104'''.
+Archivo:Suanzes Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Suanzes|Suanzes]] con los recorridos de las líneas de autobuses, entre los que aparece el '''104'''.
+Archivo:Mar de Cristal Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Mar de Cristal|Mar de Cristal]] con los recorridos de las líneas de autobuses, entre los que aparece el '''104'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|104]]

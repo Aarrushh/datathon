@@ -1,0 +1,251 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 137 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Ciudad Puerta de Hierro
+|fin = [[Valverde (Madrid)|Fuencarral]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,5 km (Ida)<br/>11,9 km (Vuelta)
+|paradas = 40 (Ida)<br/>43 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6137H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6137H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__137___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L137.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''137''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la Ciudad Puerta de Hierro con Fuencarral.
+
+== Características ==
+Esta línea comunica la Ciudad Puerta de Hierro con Fuencarral atravesando el [[El Pilar (Madrid)|Barrio del Pilar]] y el [[barrio de Begoña]]. Es la única línea de la EMT que recorre la totalidad de la avenida Monforte de Lemos, excepto el tramo entre Pedro Rico y Sinesio Delgado. 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 12-20 minutos
+|-
+| De 08:00 a 20:00 || cada 12-15 minutos
+|-
+| De 20:00 a 23:00 || cada 14-24 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 21-34 minutos
+|-
+| De 11:00 a 22:00 || cada 19-24 minutos
+|-
+| De 22:00 a 23:00 || cada 19-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 22-38 minutos
+|-
+| De 10:00 a 21:00 || cada 22-24 minutos
+|-
+| De 21:00 a 23:00 || cada 22-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Fuencarral ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Fuencarral'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5698}} || PUERTA DE HIERRO (Av. Mártires Maristas) || || || 
+|-
+| {{Parada CRTM|1703}}|| Fernández Clausells-Mártires Maristas || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|1705}}|| Fernandez Clausells-Isla de Oza || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|3391}}|| Isla de Oza-San Martín de Porres || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|1709}}|| San Martín de Porres-Artesa de Segre || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|1711}}|| San Martín de Porres-Guisando || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|1523}} || Doctor Castroviejo-López Ibor || {{Línea/EMT Madrid|42}} || || 
+|-
+| {{Parada CRTM|1520}} || Joaquín Lorenzo-Doctor Castroviejo || {{Línea/EMT Madrid|42}} || || 
+|-
+| {{Parada CRTM|1659}} || Joaquín Lorenzo-Isla Malaita || || || 
+|-
+| {{Parada CRTM|1661}} || César Manrique-Chantada || || || 
+|-
+| {{Parada CRTM|1512}} || La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1510}} || Metro Peñagrande || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1786}} || Monforte de Lemos-Ganapanes || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1364}}|| Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|1366}}|| Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1368}}|| Monforte de Lemos-La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3392}}|| Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|134}} || || 
+|-
+| {{Parada CRTM|1737}}|| Monforte de Lemos-Parque Bomberos || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1735}}|| Monforte de Lemos-Puentecesures || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1733}}|| Monforte de Lemos-Parque Norte || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1602}}|| Hospital La Paz || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|3220}}|| Pedro Rico-Hospital La Paz || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|3222}}|| Metro Begoña || {{Línea/EMT Madrid|124}} || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small>  ||
+|-
+| {{Parada CRTM|3223}}|| San Modesto-Marcos Orueta || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|2662}}|| Llano Castellano-Francisco Sancha || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2664}}|| Llano Castellano-Manuel Tovar || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2666}}|| Llano Castellano-Valdegovia || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2668}}|| Llano Castellano-Herrera Oria || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2670}}|| Nuestra Señora de Valverde-Islas Jarvi || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2672}}|| Nuestra Señora de Valverde-Sumatra || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2674}}|| Nuestra Señora de Valverde-Manuel Villarta || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2676}}|| Fuente de la Carra || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2678}}|| Afueras a Valverde || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2680}}|| Aldonza Lorenzo || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2682}}|| Plaza Tres Olivos || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2684}}|| Campo de Calatrava || {{Línea/EMT Madrid|66}} || {{FFCC|MM 10|M}} <small>[[Estación de Tres Olivos|Tres Olivos]]</small> ||
+|-
+| {{Parada CRTM|2686}}|| Anastasia López-Braille || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2688}}|| Braille-Molins de Rey || {{Línea/EMT Madrid|66}} || {{FFCC|MM 10|M}} <small>[[Estación de Fuencarral (Metro de Madrid)|Fuencarral]]</small> ||
+|-
+| {{Parada CRTM|2690}}|| Braille-Caldas de Estrach || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2691}} || FUENCARRAL (C/ San Cugat del Vallés) || || || 
+|}
+
+=== Sentido Ciudad Puerta de Hierro ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Puerta de Hierro'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2691}} || FUENCARRAL (C/ San Cugat del Vallés) || || || 
+|-
+| {{Parada CRTM|2689}}|| Braille-Molins de Rey || {{Línea/EMT Madrid|66}} || {{FFCC|MM 10|M}} <small>[[Estación de Fuencarral (Metro de Madrid)|Fuencarral]]</small> ||
+|-
+| {{Parada CRTM|2687}}|| Anastasia López-Braille || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2685}}|| Campo de Calatrava || {{Línea/EMT Madrid|66}} || {{FFCC|MM 10|M}} <small>[[Estación de Tres Olivos|Tres Olivos]]</small> ||
+|-
+| {{Parada CRTM|2684}}|| Plaza Tres Olivos || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2681}}|| Aldonza Lorenzo || {{Línea/EMT Madrid|66}} || || 
+|-
+| {{Parada CRTM|2679}}|| Afueras a Valverde || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2677}}|| Fuente de la Carra || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2675}}|| Nuestra Señora de Valverde-Manuel Villarta || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2673}}|| Nuestra Señora de Valverde-Sumatra || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2671}}|| Nuestra Señora de Valverde-Islas Jarvi || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2669}}|| Llano Castellano-Herrera Oria || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|2667}}|| Llano Castellano-Valdegovia || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2663}}|| Llano Castellano-Francisco Sancha || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|SE704}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|3233}}|| San Modesto-Marcos Orueta || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|3234}}|| Ángel Múgica || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|3235}}|| Virgen de Aranzazu || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|3236}}|| Virgen de Aranzazu-San Dacio || {{Línea/EMT Madrid|124}} || || 
+|-
+| {{Parada CRTM|3237}}|| San Modesto-San Dacio || {{Línea/EMT Madrid|124}} || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> ||
+|-
+| {{Parada CRTM|3221}}|| Pedro Rico-Hospital La Paz || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} || || 
+|-
+| {{Parada CRTM|1732}}|| Monforte de Lemos-Parque Norte || {{Línea/EMT Madrid|134}}|| ||
+|-
+| {{Parada CRTM|4651}}|| Monforte de Lemos-Polideportivo || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1734}}|| Monforte de Lemos-Puentecesures || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1736}}|| Monforte de Lemos-Parque Bomberos || {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|3393}} || Monforte de Lemos-Finisterre || || || 
+|-
+| {{Parada CRTM|93}}|| La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1367}}|| Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1365}}|| Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}}|| || 
+|-
+| {{Parada CRTM|3287}} || Monforte de Lemos-Ganapanes || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1509}} || Metro Peñagrande || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Peñagrande|Peñagrande]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1511}} || La Bañeza-Cándido Mateos || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|132}} || || 
+|-
+| {{Parada CRTM|5791}} || César Manrique-Chantada || || || 
+|-
+| {{Parada CRTM|51244}}|| Joaquín Lorenzo-Islas Marquesas || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|64}}|| || 
+|-
+|{{Parada CRTM|5996}}
+|López Ibor-Joaquín Lorenzo
+|{{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|64}}
+|
+|
+|-
+| {{Parada CRTM|1592}} || Doctor Castroviejo-López Ibor || {{Línea/EMT Madrid|64}} || || 
+|-
+| {{Parada CRTM|1590}} || López Ibor-Isla Cristina || {{Línea/EMT Madrid|64}} || || 
+|-
+| {{Parada CRTM|1588}} || Nueva Zelanda-Ruperto Andrés || {{Línea/EMT Madrid|64}} || || 
+|-
+| {{Parada CRTM|5628}}|| Sainz de Robles-Antonio Machado || {{Línea/EMT Madrid|64}}|| || 
+|-
+|{{Parada CRTM|1585}}
+|Isla de Oza-Aurora
+|{{Línea/EMT Madrid|64}}
+|
+|
+|-
+| {{Parada CRTM|1706}}|| José Fentanes-Isla de Oza || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|1704}}|| José Fentanes-Mártires Maristas || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|5309}}|| Navalperal-Madrigal || {{Línea/EMT Madrid|82}} || || 
+|-
+| {{Parada CRTM|5698}} || PUERTA DE HIERRO (Av. Mártires Maristas) || || || 
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Tres Olivos Autobuses.svg|Mapa de la [[estación de Tres Olivos]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''137'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|137]]

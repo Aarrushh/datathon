@@ -1,0 +1,163 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 310 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Pacífico|Pacífico]]
+|fin = [[Estación de El Pozo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,1 km (Ida)<br/>5,4 km (Vuelta)
+|paradas = 19
+|primera_expedición = 07:05 (Ida); 06:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:23 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6310H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6310H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__310___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L310.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Entrevías}}
+La línea '''310''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Pacífico]] de [[Metro de Madrid]] con la [[estación de El Pozo]] de [[Cercanías Madrid]] atravesando los barrios de [[Palomeras Bajas]] y [[Palomeras Sureste]] ([[Puente de Vallecas]]).
+
+== Características ==
+La línea 310 era en sus inicios una variante de la [[Línea 10 (EMT Madrid)|línea 10]] señalada con un 10 tachado con una raya roja. Esta línea realizaba el recorrido ''Pacífico - Palomeras'' coincidendo con la [[línea 10 (EMT Madrid)|línea 10]] entre Pacífico y la calle Martínez de la Riva y parcialmente en la calle Villalobos (Palomeras Sureste), y acababa en el barrio de Madrid Sur (Palomeras Bajas), en la calle Viridiana.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/08/13/nuestra-linea-10-conexion-centro-vallecas/|título=Nuestra línea 10: conexión Centro – Vallecas|fechaacceso=2025-08-18|fecha=2025-08-13|sitioweb=El blog de EMT {{!}} Nos mueve Madrid|idioma=es}}</ref>
+
+Al generalizarse el uso de teleindicadores electrónicos, y ante la dificultad para señalar las líneas con raya roja, en el año 2000 se cambió la denominación a 310 con el mismo recorrido. En mayo de 2005, varió dicho recorrido para dejar de circular por las calles Puerto de Balbarán y Viridiana y situar su cabecera en la avenida de Entrevías junto a la [[estación de El Pozo]], adoptando la denominación actual.
+
+Es la línea de la EMT con la numeración más alta de todas.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 10:00 || cada 12-18 minutos
+|-
+| De 10:00 a 14:00 || cada 15-21 minutos
+|-
+|De 14:00 a 21:00
+|cada 15-16 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 07:00 a 22:00 || cada 17-20 minutos
+|-
+|De 22:00 a 23:00
+|cada 19-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 28-29 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Estación El Pozo ===
+La línea inicia su recorrido en la [[avenida de la Ciudad de Barcelona]] junto a la [[estación de Pacífico]] de [[Metro de Madrid|Metro]]. Desde aquí empieza circulando por la avenida hacia el sur hasta pasar bajo el [[Puente de Vallecas]], entrando en el distrito homónimo por la [[avenida de la Albufera]], que abandona enseguida al girar a la derecha bajando por la avenida del Monte Igueldo.
+
+Desde esta avenida gira a la izquierda por la calle Martínez de la Riva, por la que baja hasta la intersección con la calle Javier de Miguel, a la que se incorpora girando a la izquierda.
+
+A continuación, recorre la calle Javier de Miguel hasta su intersección con la avenida de Buenos Aires, por la que sube hasta la intersección con la calle Pedro Laborde, por la que circula unos m para girar a la derecha por la calle Lago Calafate, continuando por la calle de los Leoneses, que recorre brevemente girando a la derecha por la calle Villalobos. Al final de esta calle sale a la avenida de Miguel Hernández girando a la izquierda, bajando hacia la [[estación de El Pozo]] por la calle Puerto Balbarán y gira de nuevo a la izquierda para incorporarse a la avenida de Entrevías, donde acaba su recorrido junto a la estación de cercanías.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación El Pozo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1977}}|| PACÍFICO (Av. Cdad. Barcelona, 190) || || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}}|| Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|2058}}|| Puente de Vallecas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2059}}|| Monte Igueldo || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2091}}|| Martínez de la Riva || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2184}} || Martínez de la Riva-Sierra Carbonera || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|1103}}|| Carlos Martín Álvarez-Javier de Miguel || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1105}}|| Javier de Miguel-Payaso Fofó || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|4990}}|| Javier de Miguel-Costabona || || || 
+|-
+| {{Parada CRTM|2095}} || Javier de Miguel-San Anselmo || || || 
+|-
+| {{Parada CRTM|2097}} || Javier de Miguel-Puerto Velate || || || 
+|-
+| {{Parada CRTM|2099}} || Buenos Aires-Pedro Laborde || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2101}} || Lago Calafate || || || 
+|-
+| {{Parada CRTM|2103}} || Leoneses-Villalobos || || || 
+|-
+| {{Parada CRTM|2085}}|| Villalobos || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2087}}|| Pablo Neruda-Villalobos || {{Línea/EMT Madrid|10}} || || 
+|-
+| {{Parada CRTM|2106}} || Parque de Palomeras ||  {{Línea/EMT Madrid|10}} || || 
+|-
+| {{Parada CRTM|4838}} || Parque de Palomeras (Av. Buenos Aires) || || || 
+|-
+| {{Parada CRTM|4837}}|| ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid T|T31}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small> ||
+|}
+
+=== Sentido Pacífico ===
+[[Archivo:310 pozo.2jpg.webp|miniaturadeimagen|Autobús de línea en la estación de El Pozo.]]
+La línea inicia su recorrido junto a la [[estación de El Pozo]], en la avenida de Entrevías, por la cual sale dirigiéndose a la avenida de Buenos Aires, subiendo por la misma hasta girar a la derecha por la avenida de Miguel Hernández y a la izquierda para incorporarse a la calle Villalobos.
+
+Desde este punto, el recorrido es igual al de ida pero en sentido contrario hasta que llega a la calle Martínez de la Riva, donde poco después de subir por la misma se desvía a la derecha por la calle Sierra Carbonera y 200 m después, gira a la izquierda por la calle Arroyo del Olivar, girando después a la derecha por la calle Puerto Alto saliendo a la avenida de la Albufera por la misma.
+
+Pasando bajo el Puente de Vallecas, su recorrido es de nuevo igual al de ida pero en sentido contrario hasta que llega a su cabecera junto a la [[estación de Pacífico]] en la avenida Ciudad de Barcelona.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pacífico'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4837}}|| ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid T|T31}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small>||
+|-
+| {{Parada CRTM|2107}} || Villalobos-Miguel Hernández || || || 
+|-
+| {{Parada CRTM|2105}} || Pablo Neruda-Villalobos || || || 
+|-
+| {{Parada CRTM|2086}} || Villalobos-Campo de la Paloma || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|144}} || || 
+|-
+| {{Parada CRTM|2104}} || Leoneses-Villalobos || || || 
+|-
+| {{Parada CRTM|2102}} || Lago Calafate-Tánger || || || 
+|-
+| {{Parada CRTM|2100}} || Buenos Aires-Pedro Laborde || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2098}} || Javier de Miguel-Puerto Velate || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2096}} || Javier de Miguel-San Anselmo || || || 
+|-
+| {{Parada CRTM|2943}} || Javier de Miguel-Costabona || || || 
+|-
+| {{Parada CRTM|1106}} || Javier de Miguel-Payaso Fofó || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|1104}} || Carlos Martín Álvarez-Javier de Miguel || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|2094}} || Martínez de la Riva-Sierra Carbonera || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2061}} || Martínez de la Riva-Monte Perdido || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|1002}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|136}} || ||
+|-
+| {{Parada CRTM|4864}}|| Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1411}}|| Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} || ||
+|-
+| {{Parada CRTM|1978}}|| Ciudad de Barcelona-Pedro Bosch || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|136}} || rowspan="2" | {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1977}} || PACÍFICO (Av. Cdad. Barcelona, 190) ||
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|310]]

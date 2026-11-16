@@ -1,0 +1,168 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT compra 89 autobuses adicionales para 2017 y 2018 (02).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Latina (Madrid)|Latina]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Dehesa del Príncipe
+|fin = [[Carabanchel Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,7 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 23 (Ida)<br/>24 (Vuelta)
+|primera_expedición = 06:30 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (Ida); 07:30 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15 (Ida)<br/>23:45 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6139H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6139H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__139___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L139.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Carabanchel}}
+La línea '''139''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la Dehesa del Príncipe con Carabanchel Alto.
+
+== Características ==
+Esta línea une la Dehesa del Príncipe, situada en [[Cuatro Vientos (Madrid)|Cuatro Vientos]], con el barrio de Carabanchel Alto. Da servicio además al [[Estación de Aluche|intercambiador de Aluche]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 21:00 || cada 11-18 minutos
+|-
+| De 21:00 a 23:00 || cada 17-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 22-31 minutos
+|-
+| De 09:00 a 21:00 || cada 18-24 minutos
+|-
+|De 21:00 a 23:00
+|cada 22-27 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 23-30 minutos
+|-
+| De 10:00 a 22:00 || cada 21-24 minutos
+|-
+|De 22:00 a 23:00
+|cada 22-29 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Carabanchel Alto ===
+La línea comienza su recorrido en la calle de los Coraceros, donde se incorpora a la Avenida de los Arqueros, donde sigue por la Avenida de la Aviación, hasta que se incorpora a la calle Sinfonía, para girar a la izquierda por la calle Rafael Finat. 
+
+Continúa por la calle del Blas Cabrera y continúa por la Avenida de Las Águilas, y cuando llega a la estación de Aluche, circula por la Avenida de los Poblados, donde se incorpora a la Ronda de Don Bosco, y después a la derecha por el Camino de las Cruces, por la que circula hasta llegar a su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Carabanchel Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|641}} || DEHESA PRÍNCIPE (C/ Coraceros, 8) || || || 
+|-
+| {{Parada CRTM|642}} || Arqueros || || || 
+|-
+| {{Parada CRTM|643}} || Granaderos || || || 
+|-
+| {{Parada CRTM|644}} || Avenida de la Aviación-Medina del Campo || {{Línea/EMT Madrid|39}} || || 
+|-
+| {{Parada CRTM|646}} || Base Aérea Cuatro Vientos || {{Línea/EMT Madrid|39}} || || 
+|-
+| {{Parada CRTM|3810}} || Avenida de la Aviación-Mirabel || {{Línea/EMT Madrid|39}} || || 
+|-
+| {{Parada CRTM|650}} || Avenida de la Aviación-Sinfonía || || || 
+|-
+| {{Parada CRTM|5654}} || Sinfonía-Danza || || || 
+|-
+| {{Parada CRTM|652}} || Rafael Finat-Osa de la Vega || || || 
+|-
+| {{Parada CRTM|365}} || Blas Cabrera-Rafael Finat || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|584}} || Blas Cabrera-Oliva de Plasencia || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|587}} || Blas Cabrera-Avenida de las Águilas || {{Línea/EMT Madrid|17}} || || 
+|-
+| {{Parada CRTM|654}} || Avenida de las Águilas-José de Cadalso || || || 
+|-
+| {{Parada CRTM|656}} || Maestra Justa Freire-P. Aluche Cercanías || || {{FFCC|CM 5}} <small>[[Estación de Maestra Justa Freire-Polideportivo Aluche|Maestra Justa Freire-Polideportivo Aluche]]</small> ||
+|-
+| {{Parada CRTM|4504}} || Junta Municipal Latina || || || 
+|-
+| {{Parada CRTM|658}} || Intercambiador de Aluche || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|660}} || Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|662}} || Polideportivo Las Cruces || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|3187}} || Plaza del Parterre || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|353}} || Plaza del Parterre || {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|664}} || Ronda de Don Bosco || || || 
+|-
+| {{Parada CRTM|665}} || Camino de las Cruces || || || 
+|-
+| {{Parada CRTM|666}} || CARABANCHEL ALTO (Cº Cruces, 44) || || || 
+|}
+
+=== Sentido Dehesa del Príncipe ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Dehesa del Príncipe'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|666}} || CARABANCHEL ALTO (Cº Cruces, 44) || || || 
+|-
+| {{Parada CRTM|356}} || Polvoranca || {{Línea/EMT Madrid|34}} || || 
+|-
+| {{Parada CRTM|376}} || Plaza de la Emperatriz || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|47}} || ||
+|-
+| {{Parada CRTM|378}} || Plaza del Parterre || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|47}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|667}}|| Plaza del Parterre || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|663}}|| Polideportivo Las Cruces || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|661}}|| Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| ||
+|-
+| {{Parada CRTM|659}}|| Intercambiador de Aluche || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4505}} || Junta Municipal Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|155}}||  || 
+|-
+| {{Parada CRTM|657}} || Maestra Justa Freire-P. Aluche Cercanías || || {{FFCC|CM 5}} <small>[[Estación de Maestra Justa Freire-Polideportivo Aluche|Maestra Justa Freire-Polideportivo Aluche]]</small> ||
+|-
+| {{Parada CRTM|655}} || Avenida de las Águilas-José de Cadalso || || || 
+|-
+| {{Parada CRTM|586}} || Blas Cabrera-Avenida de las Águilas || || || 
+|-
+| {{Parada CRTM|585}} || Blas Cabrera-Oliva de Plasencia || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|138}} ||  || 
+|-
+| {{Parada CRTM|366}} || Blas Cabrera-Rafael Finat || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} ||  || 
+|-
+| {{Parada CRTM|653}} || Rafael Finat-Osa de la Vega || {{Línea/EMT Madrid|138}} ||  || 
+|-
+| {{Parada CRTM|651}} || Avenida de la Aviación-Valle Inclán || {{Línea/EMT Madrid|138}} ||  || 
+|-
+| {{Parada CRTM|3809}} || Avenida de la Aviación-Navalmoral || {{Línea/EMT Madrid|39}} || ||
+|-
+| {{Parada CRTM|5159}} || Avenida de la Aviación-Mirabel || {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} || ||
+|-
+| {{Parada CRTM|647}} || Base Aérea Cuatro Vientos || {{Línea/EMT Madrid|39}} || || 
+|-
+| {{Parada CRTM|645}} || Avenida de la Aviación-Medina del Campo || || || 
+|-
+| {{Parada CRTM|668}} || Húsares || || || 
+|-
+| {{Parada CRTM|4826}} || Estación de Cuatro Vientos || || {{FFCC|MM 10|M}} {{FFCC|CM 5}} <small>[[Estación de Cuatro Vientos|Cuatro Vientos]]</small> ||
+|-
+| {{Parada CRTM|669}} || Alabarderos || || || 
+|-
+| {{Parada CRTM|641}} || DEHESA PRÍNCIPE (C/ Coraceros, 8) || || || 
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|139]]

@@ -1,0 +1,123 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea SE718 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Puerta de Arganda|Puerta de Arganda]]
+|fin = [[Cañada Real (Madrid)|Cañada Real]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,1 km (Ida)<br/>5,8 km (Vuelta)
+|paradas = 4 (Ida)<br/>5 (Vuelta)
+|primera_expedición = 07:55 (Ida)<br/>07:15 (Vuelta)
+|última_expedición = 19:55 (Ida)<br/>19:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6718H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6718H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__718___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LSE718.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|mapa = {{imagen externa|imagen1=[https://i0.wp.com/gacetinmadrid.com/wp-content/uploads/2017/02/0001-1.jpg?ssl=1 Mapa de la ruta]}}
+|mapa_plantilla = Sí
+|nº_autobuses=1
+|estado=En servicio
+|inauguración=1 de febrero de 2017
+|ampliación=3 de diciembre de 2020<br>17 de septiembre de 2025|depósitos=C.O. Entrevías}}
+El Servicio Especial (S.E.) codificado como '''''SE718''''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de [[Estación de Puerta de Arganda|Puerta de Arganda]] con los sectores 2 y 3 de la [[Cañada Real (Madrid)|Cañada Real]].
+
+== Características ==
+Esta línea fue creada el 1 de febrero de 2017, enmarcada en un convenio entre el [[Ayuntamiento de Madrid]] y la [[Comunidad de Madrid]] con el fin de mejorar las condiciones de vida de la Cañada Real e integrarla en la ciudad de Madrid. 
+
+Junto a ella, estuvo prevista la creación de otro Servicio Especial (línea SE719) que conectara [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]] con el Sector 6, conocido como [[Valdemingómez]].
+
+El 3 de diciembre de 2020 empezó a hacer una parada intermedia en la calle Pirotecnia a la altura de la calle Ahumados.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Entrevías.
+
+Desde el 17 de septiembre de 2025, la línea también realiza parada en las calles Dehesa Vieja y Santeras.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Todo el año'''
+|- align=center
+| colspan=26 style="background-color:LightSkyBlue" | '''Lunes a viernes laborables'''
+|- align=center
+| colspan=13 style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" | '''Puerta de Arganda > Cañada Real''' || colspan=13 style="background-color:#0079bc;color:white" | '''Cañada Real > Puerta de Arganda'''
+|- align=center
+| '''07''' || '''08''' || '''09''' || '''10''' || '''11''' || '''12''' ||  '''13''' || '''14''' || '''15''' || '''16''' || '''17''' || '''18''' || style="border-right: solid 4px LightSkyBlue" | '''19''' || '''07''' || '''08''' || '''09''' || '''10''' || '''11''' || '''12''' ||  '''13''' || '''14''' || '''15''' || '''16''' || '''17''' || '''18''' || '''19''' 
+|- align=center style="vertical-align:top"
+<!-- IDA -->
+<!-- 07 --> | 55
+<!-- 08 --> | 55
+<!-- 09 --> | 55
+<!-- 10 --> | 55
+<!-- 11 --> | 55
+<!-- 12 --> | 55
+<!-- 13 --> | 55
+<!-- 14 --> | 55
+<!-- 15 --> | 55
+<!-- 16 --> | 55
+<!-- 17 --> | 55
+<!-- 18 --> | 55
+<!-- 19 --> | style="border-right: solid 4px LightSkyBlue" | 55
+<!-- VUELTA -->
+<!-- 07 --> | 15
+<!-- 08 --> | 15
+<!-- 09 --> | 15
+<!-- 10 --> | 15
+<!-- 11 --> | 15
+<!-- 12 --> | 15
+<!-- 13 --> | 15
+<!-- 14 --> | 15
+<!-- 15 --> | 15
+<!-- 16 --> | 15
+<!-- 17 --> | 15
+<!-- 18 --> | 15
+<!-- 19 --> | 15
+|}
+
+== Recorrido y paradas ==
+
+=== Sentido Cañada Real ===
+La línea comienza en el área intermodal de [[Estación de Puerta de Arganda|Puerta de Arganda]] donde comparte cabecera con la [[línea T23 (EMT Madrid)|línea T23]]. Tras dar la vuelta, discurre por la avenida Gran Vía del Este y gira a la calle Pirotecnia, donde tiene parada. Antes de continuar por la [[M-203]], circula por las calles Cuqueña Vieja y Dehesa Vieja —donde tiene también parada— para volver por Huerta de los Rueda a la calle Pirotecnia. Establece su cabecera de Cañada Real en la rotonda de acceso a la misma desde la carretera. El recorrido de vuelta es igual pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cañada Real'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4011}} || Puerta de Arganda || {{Línea/EMT Madrid T|T23}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4050}} ||Pirotecnia-Ahumados || || ||
+|-
+|{{Parada CRTM|51103}}
+|Dehesa Vieja-Huerta de los Rueda
+|
+|
+|
+|-
+| {{Parada CRTM|4406}} || Cañada Real || || ||
+|}
+
+=== Sentido Puerta de Arganda ===
+El recorrido de vuelta hasta la calle Pirotecnia es igual pero en sentido contrario. En dicha calle, se desvía brevemente por las calles Santeras —donde tiene también parada— y Huerta de los Rueda, para volver nuevamente a la calle Pirotecnia y de ahí hacia su cabecera en Puerta de Arganda.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puerta de Arganda'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4406}} || Cañada Real || || ||
+|-
+|{{Parada CRTM|51104}}
+|Santeras-Huerta de los Rueda
+|
+|
+|
+|-
+| {{Parada CRTM|4051}} || Pirotecnia-Pedro Escarbassiere || || ||
+|-
+| {{Parada CRTM|5839}} || Puerta Arganda ''(sólo descenso)''|| rowspan="2" | {{Línea/EMT Madrid T|T23}} || rowspan="2" | {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4011}} || Puerta de Arganda
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

@@ -1,0 +1,39 @@
+{
+ "query": "Cocheras EMT Sanchinarro, Madrid",
+ "results": [
+  {
+   "place_id": 290188784,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 172608721,
+   "lat": "40.4837686",
+   "lon": "-3.6462696",
+   "category": "building",
+   "type": "public",
+   "place_rank": 30,
+   "importance": 8.580834668493199e-05,
+   "addresstype": "building",
+   "name": "EMT - Cocheras de Sanchinarro",
+   "display_name": "EMT - Cocheras de Sanchinarro, 4, Avenida de Niceto Alcalá Zamora, Valdefuentes, Hortaleza, Madrid, Comunidad de Madrid, 28033, España",
+   "address": {
+    "building": "EMT - Cocheras de Sanchinarro",
+    "house_number": "4",
+    "road": "Avenida de Niceto Alcalá Zamora",
+    "quarter": "Valdefuentes",
+    "suburb": "Hortaleza",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28033",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4832954",
+    "40.4843282",
+    "-3.6468829",
+    "-3.6455558"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,753 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T17:47:20Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 1439702785,
+   "lat": 40.3736899,
+   "lon": -3.7353947,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Abrantes",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3183",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702786,
+   "lat": 40.3739261,
+   "lon": -3.7354781,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Abrantes",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3182",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702796,
+   "lat": 40.3733997,
+   "lon": -3.7271408,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Cocheras EMT",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3179",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702847,
+   "lat": 40.3735013,
+   "lon": -3.722288,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tanatorio Sur",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3178",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702851,
+   "lat": 40.3737326,
+   "lon": -3.7221629,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tanatorio Sur",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3177",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702854,
+   "lat": 40.3732307,
+   "lon": -3.7266043,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Cocheras EMT",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3180",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702855,
+   "lat": 40.3734773,
+   "lon": -3.7326909,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Vía Lusitana",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3181",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439702856,
+   "lat": 40.3736401,
+   "lon": -3.7326442,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de los Poblados-Vía Lusitana",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5057",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703444,
+   "lat": 40.3680562,
+   "lon": -3.7217241,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur-Entrada Principal",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5350",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703445,
+   "lat": 40.3679389,
+   "lon": -3.7309102,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur-Sección 19A",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5353",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703446,
+   "lat": 40.368191,
+   "lon": -3.731482,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur-Sección 19G",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5352",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703447,
+   "lat": 40.3677191,
+   "lon": -3.7242424,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur-Sección 4F",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5355",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703448,
+   "lat": 40.3681204,
+   "lon": -3.7249634,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur-Sección 6E",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5351",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703449,
+   "lat": 40.3677732,
+   "lon": -3.7343981,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio Sur",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5354",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439703833,
+   "lat": 40.3734111,
+   "lon": -3.7217118,
+   "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Tanatorio Sur",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5356",
+    "shelter": "no",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711974,
+   "lat": 40.3751774,
+   "lon": -3.7316845,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Consejería Empleo y Mujer",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3995",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439711977,
+   "lat": 40.3754276,
+   "lon": -3.731999,
+   "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Consejería Empleo y Mujer",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3994",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "yes"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1519753,
+   "bounds": {
+    "minlat": 40.3706427,
+    "minlon": -3.7261468,
+    "maxlat": 40.3731979,
+    "maxlon": -3.7228843
+   },
+   "tags": {
+    "amenity": "parking",
+    "name": "EMT - Depósito de Carabanchel.",
+    "type": "multipolygon"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760516,
+   "bounds": {
+    "minlat": 40.3495822,
+    "minlon": -3.7344366,
+    "maxlat": 40.4051628,
+    "maxlon": -3.6924236
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Embajadores",
+    "gtfs:route_id": "116",
+    "gtfs:shape_id": "116_A",
+    "name": "Bus 116: Embajadores → Villaverde Cruce",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "116",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Villaverde Bajo - Cruce",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760517,
+   "bounds": {
+    "minlat": 40.3496751,
+    "minlon": -3.7333708,
+    "maxlat": 40.4048638,
+    "maxlon": -3.692416
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Villaverde Bajo - Cruce",
+    "gtfs:route_id": "116",
+    "gtfs:shape_id": "116_B",
+    "name": "Bus 116: Villaverde Cruce → Embajadores",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "116",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Embajadores",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760528,
+   "bounds": {
+    "minlat": 40.3708485,
+    "minlon": -3.7685969,
+    "maxlat": 40.3975753,
+    "maxlon": -3.6961365
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Campamento",
+    "gtfs:route_id": "121",
+    "gtfs:shape_id": "121_A",
+    "name": "Bus 121: Campamento → Hospital 12 Octubre",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "121",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Hospital 12 Octubre",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760529,
+   "bounds": {
+    "minlat": 40.3709096,
+    "minlon": -3.7681652,
+    "maxlat": 40.3967868,
+    "maxlon": -3.695203
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Hospital 12 Octubre",
+    "gtfs:route_id": "121",
+    "gtfs:shape_id": "121_B",
+    "name": "Bus 121: Hospital 12 Octubre → Campamento",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "121",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Campamento",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760550,
+   "bounds": {
+    "minlat": 40.3465761,
+    "minlon": -3.7684811,
+    "maxlat": 40.3952574,
+    "maxlon": -3.7059279
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Campamento",
+    "gtfs:route_id": "131",
+    "gtfs:shape_id": "131_A",
+    "name": "Bus 131: Campamento → Villaverde Alto",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "131",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Villaverde Alto",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760551,
+   "bounds": {
+    "minlat": 40.3458781,
+    "minlon": -3.7680275,
+    "maxlat": 40.3953175,
+    "maxlon": -3.7059031
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Villaverde Alto",
+    "gtfs:route_id": "131",
+    "gtfs:shape_id": "131_B",
+    "name": "Bus 131: Villaverde Alto → Campamento",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "131",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Campamento",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760598,
+   "bounds": {
+    "minlat": 40.3619159,
+    "minlon": -3.7665682,
+    "maxlat": 40.3858497,
+    "maxlon": -3.7182136
+   },
+   "tags": {
+    "colour": "#0000ff",
+    "from": "Aluche",
+    "gtfs:route_id": "155",
+    "gtfs:shape_id": "155_B",
+    "name": "Bus 155: Aluche → Plaza Elíptica",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "155",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Intercambiador de Plaza Elíptica - Dársena 3",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760599,
+   "bounds": {
+    "minlat": 40.3621924,
+    "minlon": -3.7665682,
+    "maxlat": 40.3862383,
+    "maxlon": -3.7180126
+   },
+   "tags": {
+    "colour": "#0000ff",
+    "from": "Intercambiador de Plaza Elíptica - Dársena 3",
+    "gtfs:route_id": "155",
+    "gtfs:shape_id": "155_A",
+    "name": "Bus 155: Plaza Elíptica → Aluche",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "155",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Aluche",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760890,
+   "bounds": {
+    "minlat": 40.3674677,
+    "minlon": -3.7343981,
+    "maxlat": 40.3846277,
+    "maxlon": -3.7182136
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Cementerio Sur",
+    "gtfs:route_id": "702",
+    "gtfs:shape_id": "702_B",
+    "name": "Bus SE702: Cementerio Sur → Plaza Eliptica",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "SE702",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Intercambiador de Plaza Elíptica - Dársena 3",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760891,
+   "bounds": {
+    "minlat": 40.3677732,
+    "minlon": -3.7345268,
+    "maxlat": 40.3846932,
+    "maxlon": -3.7180126
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Intercambiador de Plaza Elíptica - Dársena 3",
+    "gtfs:route_id": "702",
+    "gtfs:shape_id": "702_A",
+    "name": "Bus SE702: Plaza Eliptica → Cementerio Sur",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "SE702",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Cementerio Sur",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 18857269,
+   "bounds": {
+    "minlat": 40.3718162,
+    "minlon": -3.793558,
+    "maxlat": 40.3845891,
+    "maxlon": -3.718603
+   },
+   "tags": {
+    "gtfs:route_id": "898",
+    "gtfs:shape_id": "898_B",
+    "name": "Bus SE2: Cuatro Vientos → Plaza Elíptica",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "SE2",
+    "route": "bus",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 18857270,
+   "bounds": {
+    "minlat": 40.3718162,
+    "minlon": -3.7929817,
+    "maxlat": 40.3855924,
+    "maxlon": -3.7170869
+   },
+   "tags": {
+    "name": "Bus SE2: Plaza Elíptica → Cuatro Vientos",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "SE2",
+    "route": "bus",
+    "type": "route"
+   }
+  }
+ ]
+}

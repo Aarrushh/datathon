@@ -1,0 +1,212 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 162 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Estación de El Barrial-Centro Comercial Pozuelo|El Barrial]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 16,9 km (Ida)<br/>11,9 km (Vuelta)
+|paradas = 30 (Ida)<br/>22 (Vuelta)
+|primera_expedición = 05:55 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:28 (Ida)<br/>23:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6162H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6162H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__162___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L162.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Fuencarral}}
+La línea '''162''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Moncloa|Moncloa]] con El Barrial.
+
+== Características ==
+Vino a sustituir a la antigua línea 284 que unía Moncloa con Casaquemada.
+
+Esta línea une de manera rápida la [[estación de El Barrial-Centro Comercial Pozuelo]] y las colonias de Casaquemada y La Florida dentro del barrio de [[El Plantío]] con el Intercambiador de Moncloa, sirviendo al barrio de [[Valdemarín]] en su recorrido. En un principio esta línea, junto con las líneas [[Línea 160 (EMT Madrid)|160]] y [[Línea 161 (EMT Madrid)|161]], efectuaban su salida desde el exterior de Moncloa. Entre el 8 de febrero de 2010 y el 18 de septiembre de 2022, los autobuses de esta línea establecieron su cabecera dentro del Intercambiador de Moncloa.<ref>{{Cita web|url=http://www.emtmadrid.es/Home/Informacion/Cambios-en-el-Servicio/Cambio-Cabecera-Lineas-160,-161-y-162-(08-02-2010).aspx|título=EMT Madrid|fechaacceso=6 de agosto de 2020|fecha=7 de marzo de 2010|sitioweb=web.archive.org|fechaarchivo=7 de marzo de 2010|urlarchivo=https://web.archive.org/web/20100307173718/http://www.emtmadrid.es/Home/Informacion/Cambios-en-el-Servicio/Cambio-Cabecera-Lineas-160,-161-y-162-(08-02-2010).aspx|deadurl=}}</ref>
+
+Tras las protestas generadas por situar su cabecera en la calle Ferraz<ref>{{Cita web|url=https://www.telemadrid.es/programas/telenoticias-fin-de-semana/Enfrentamiento-entre-conductores-de-la-EMT-y-vecinos-de-la-calle-Ferraz-por-la-acumulacion-de-autobuses-2-2494870494--20221009030655.html|título=Enfrentamiento entre conductores de la EMT y vecinos de la calle Ferraz por la acumulación de autobuses|autor=Telemadrid|fecha=9 de octubre de 2022}}</ref> primero se trasladó la cabecera al Paseo Moret, y desde el 19 de diciembre de 2022, cambia su cabecera de nuevo a la [[Plaza de la Moncloa]], junto a las líneas [[Línea 160 (EMT Madrid)|160]] y [[Línea 161 (EMT Madrid)|161]]. También se debe a que los autobuses utilizados en las líneas con destino Aravaca no están admitidos en el intercambiador subterráneo debido a que son de GNC (gas natural comprimido). Las líneas que originalmente ocupaban esas paradas ([[Línea 46 (EMT Madrid)|46]] y [[Línea G (EMT Madrid)|G]]) fueron trasladadas al intercambiador.<ref>{{Cita web|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2022/12-Diciembre/Intercambiador-Moncloa,-6-lineas-modifican-sus-iti.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - Intercambiador Moncloa, 6 líneas modifican sus itinerarios y paradas 19-12-2022|fechaacceso=2022-12-16|sitioweb=www.emtmadrid.es}}</ref>
+
+Desde el 2 de noviembre de 2022, circula en sentido Moncloa por el carril BUS-VAO de la [[Autovía del Noroeste|A-6]] de lunes a viernes laborables entre las 06:30 y las 10:00 horas.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 21:00 || cada 7-15 minutos
+|-
+| De 21:00 a 23:00 || cada 14-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 23-35 minutos
+|-
+| De 08:00 a 21:00 || cada 23-25 minutos
+|-
+|De 21:00 a 23:00
+|cada 24-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 08:00 || cada 23-35 minutos
+|-
+| De 08:00 a 21:00 || cada 23-25 minutos
+|-
+| De 21:00 a 23:00 || cada 24-30 minutos
+|}
+
+== Recorrido y paradas ==
+{{Imagen múltiple
+|foto1  = Parada 162 a Casaquemada.jpg
+|ancho1 = 90
+|foto2  = Parada 162 a El Barrial.jpg
+|ancho2 = 90
+|texto = Señalización de las paradas de la calle Guecho
+}}
+Tras salir del intercambiador de Moncloa, la línea toma la Avenida de la Memoria hasta Cardenal Cisneros, donde se incorpora a la A-6. Sigue la autovía dando servicio a la parte oeste de Ciudad Universitaria hasta llegar al Camino de la Zarzuela, donde callejea por El Barrial hasta llegar a la estación de tren.
+
+A la ida también presta servicio a la zona de Casaquemada, dando una vuelta que empieza y termina en la calle Guecho. Por esta calle pasa dos veces, la primera antes de ir hacia Casaquemada, y la segunda tras pasar por esa zona y antes de dirigirse a la estación de tren. Como los indicadores de los autobuses muestran «El Barrial» en ambas ocasiones, las paradas son diferentes y tienen señalización especial para evitar confusiones.
+
+=== Sentido El Barrial ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''El Barrial'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2419}}|| MONCLOA (Pza. Moncloa - Ejército del Aire) || {{Línea/EMT Madrid|161}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1330}} || Cardenal Cisneros || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|164}}|| || 
+|-
+| {{Parada CRTM|1332}} || Escuela Agronómica || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}|| || rowspan="4" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1334}} || Palacio de la Moncloa || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1336}} || Estadística-Geografía e Historia || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} || 
+|-
+| {{Parada CRTM|1338}} || Veterinaria || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|4308}} || Puente de San Fernando || || || 
+|-
+| {{Parada CRTM|4309}} || Padre Huidobro-Carretera de Castilla || {{Línea/Interurbanos Madrid|658}}|| ||
+|-
+| {{Parada CRTM|3468}} || Blanca de Castilla-Camino de la Zarzuela || || || 
+|-
+| {{Parada CRTM|3470}} || Cementerio de Aravaca || || || 
+|-
+| {{Parada CRTM|5345}} || Camino de la Zarzuela-Valdemarín ||{{Línea/Interurbanos Madrid|815}}
+| || 
+|-
+| {{Parada CRTM|3472}} || Camino de la Zarzuela-Cabellera Berenice || || || 
+|-
+| {{Parada CRTM|5678}} || Valle de Toranzo-Berenice || || || 
+|-
+| {{Parada CRTM|3476}} || Príncipe de Viana-Arenas Navarro || || || 
+|-
+| {{Parada CRTM|3478}} || Príncipe de Viana-Miravalles || || || 
+|-
+| {{Parada CRTM|4628}} || Príncipe de Viana-Proción || || || 
+|-
+| {{Parada CRTM|4307}}|| Zumaya-Amorebieta || || || 
+|-
+|{{Parada CRTM|5832}}
+|Deusto
+|
+|
+|
+|-
+| {{Parada CRTM|5071}}|| Motrico|| || ||
+|-
+| {{Parada CRTM|3483}}|| Lasarte-Zumarraga || || ||
+|-
+| {{Parada CRTM|13}}|| Guecho-Gobelas || || ||
+|-
+| {{Parada CRTM|3491}}|| Avenida de Casaquemada || || ||
+|-
+| {{Parada CRTM|5127}}|| Paradores-Avenida de Casaquemada || || ||
+|-
+| {{Parada CRTM|3489}}|| Paradores-Venta Vieja || || ||
+|-
+| {{Parada CRTM|4877}}|| Paradores-Guecho || || ||
+|-
+| {{Parada CRTM|3487}}|| Provincias Vascongadas || || ||
+|-
+| {{Parada CRTM|3485}}|| Guecho-Ibaiondo || || ||
+|-
+| {{Parada CRTM|14}}|| Guecho-Gobelas || || ||
+|-
+| {{Parada CRTM|6262}}|| Avenida de la Victoria-Centro Comercial ||{{Línea/EMT Madrid|163}} {{Línea/Interurbanos Madrid|650A}} {{Línea/Interurbanos Madrid|651}} {{Línea/Interurbanos Madrid|652}} {{Línea/Interurbanos Madrid|653}} {{Línea/Interurbanos Madrid|654}}
+| ||
+|-
+| {{Parada CRTM|3798}} || EL BARRIAL || || {{FFCC|CM 7}} <small>{{FFCC|CM 10}}</small> <small>[[Estación de El Barrial-Centro Comercial Pozuelo|El Barrial]]</small> ||
+|}
+
+=== Sentido Moncloa ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3798}} || EL BARRIAL || || {{FFCC|CM 7}} <small>{{FFCC|CM 10}}</small> <small>[[Estación de El Barrial-Centro Comercial Pozuelo|El Barrial]]</small>||
+|-
+| {{Parada CRTM|51319}}|| Avenida de la Victoria-Centro Comercial ||{{Línea/EMT Madrid|163}}
+| || 
+|-
+| {{Parada CRTM|19}} || Acceso A6-Avenida de la Victoria || || || 
+|-
+| {{Parada CRTM|20}} || Guecho-Gobelas|| || || 
+|-
+| {{Parada CRTM|21}} || Motrico-Lequeitio|| || || 
+|-
+| {{Parada CRTM|22}} || Amorebieta|| || || 
+|-
+| {{Parada CRTM|3492}} || Amorebieta-Deusto || || || 
+|-
+| {{Parada CRTM|4629}} || Príncipe de Viana-Proción || || || 
+|-
+| {{Parada CRTM|3479}} || Príncipe de Viana-Miravalles || || || 
+|-
+| {{Parada CRTM|3477}} || Príncipe de Viana-Arenas Navarro || || || 
+|-
+| {{Parada CRTM|5679}} || Valle de Toranzo-Berenice || || || 
+|-
+| {{Parada CRTM|3473}} || Camino de la Zarzuela-Cabellera Berenice || || || 
+|-
+| {{Parada CRTM|5346}} || Camino de la Zarzuela-Valdemarín  || || || 
+|-
+| {{Parada CRTM|3471}} || Cementerio de Aravaca || || || 
+|-
+| {{Parada CRTM|3469}} || Blanca de Castilla-Camino de la Zarzuela || || || 
+|- align=center
+| colspan="5" |''Las siguientes paradas no prestan servicio de lunes a viernes laborables, entre las 06:30 y las 10:00 horas''
+|-
+|{{Parada CRTM|6268}}
+|Padre Huidobro-Paseo de la Ermita
+|
+|
+| rowspan="5" |[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4311}}|| Padre Huidobro-Carretera de Castilla || ||
+|-
+| {{Parada CRTM|23}}|| Estadística-Geografía e Historia|| {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1335}}|| Palacio de la Moncloa|| {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1333}} || Escuela Agronómica|| {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1331}} || Avenida de la Memoria|| {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}}|| ||
+|- align=center
+| colspan="5" |''Terminal de la línea''
+|-
+|{{Parada CRTM|2419}}
+|MONCLOA (Pza. Moncloa - Ejército del Aire)
+|{{Línea/EMT Madrid|161}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|162]]

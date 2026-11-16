@@ -1,0 +1,96 @@
+{{nc|Línea H (EMT Madrid)}}
+{{Ficha de transporte público/Bus
+|color_fondo = #75C3DF
+|color_texto = 58575A
+|imagen = Bus línea H1 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]
+|fin = [[Hospital Universitario Infanta Leonor|Hospital Infanta Leonor]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 2,1 km (Ida)<br/>1,5 km (Vuelta)
+|paradas = 6 (Ida)<br/>3 (Vuelta)
+|primera_expedición = 06:45 (Ida); 06:53 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (Ida); 07:15 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:00 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6481H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6481H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__481___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LH1.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=3 de marzo de 2008
+|depósitos=C.O. Entrevías}}
+La línea '''H1''' (a efectos de numeración interna, ''481'') de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] une el intercambiador de [[Estación de Sierra de Guadalupe|Sierra de Guadalupe]] con el [[Hospital Universitario Infanta Leonor|Hospital Infanta Leonor]].
+
+== Características ==
+Fue puesta en servicio el 3 de marzo de 2008. Es la primera y única línea de la EMT de Madrid de la subred de líneas a hospitales, ya que está pensada para servir de lanzadera entre el Hospital Infanta Leonor y la estación multimodal más cercana. Por este motivo la línea es gratuita, aunque los viajeros que no tengan abono deben pedir un justificante al subir.
+
+Aunque existen otras líneas parecidas, cuyo único cometido es unir un hospital con el resto de la red (como las del Ramón y Cajal o el servicio especial [[línea SE709 (EMT Madrid)|SE709]]), esta es la única que usa el prefijo «H» en el nombre y la única de este tipo que es gratuita.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#75C3DF;color:#58575A" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 07:00 a 08:00 || cada 6-15 minutos
+|-
+| De 08:00 a 14:00 || cada 5-6 minutos
+|-
+| De 14:00 a 21:00 || cada 8-11 minutos
+|-
+|De 21:00 a 23:00
+|cada 10-18 minutos
+|- align=center
+| colspan=2 | '''Sábados, domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 17-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Infanta Leonor ===
+[[Archivo:Bus H1 emt madrid.jpg|miniaturadeimagen|Autobús de línea en las dársenas de Vallecas.]]
+La línea comienza su recorrido en las dársenas del área intermodal de la Avenida de la Democracia, al lado de la [[estación de Sierra de Guadalupe]]. Desde aquí, pasando bajo el puente de la vía del tren se dirige por dicha avenida hacia el hospital.
+{| class="wikitable center"
+|+ style="background:#75C3DF;border-bottom:4px solid;color:#58575A" | Sentido: '''Hospital Infanta Leonor'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+| {{Parada CRTM|51212}}|| Sierra Guadalupe || Av.Democracia-Sierra Guadalupe || Avenida de la Democracia Nº1 || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>
+|-
+| {{Parada CRTM|4693}} || Sierra Guadalupe || Jesús del Pino-Sierra de Guadalupe || Calle [[Jesús del Pino]] Nº32 || {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid H|H1}} {{Línea/EMT Madrid T|T31}} || 
+|-
+|{{Parada CRTM|51184}}
+|Sierra de Guadalupe
+|Av.Democracia-Sierra Guadalupe
+|Avenida de la Democracia Nº2
+|{{Línea/EMT Madrid|E}} {{Línea/EMT Madrid H|H1}}
+|
+|-
+| {{Parada CRTM|4105}} || Hospital Infanta Leonor-Urgencias || Hospital Infanta Leonor-Urgencias || Calle Provisional Hospital Vallecas Dos Nº5 || {{Línea/EMT Madrid H|H1}} ||
+|-
+| {{Parada CRTM|4061}} || Hospital Infanta Leonor-Acceso Principal || Hospital Infanta Leonor-Acceso Principal || Calle Provisional Hospital Vallecas Dos Nº5 || {{Línea/EMT Madrid H|H1}} || 
+|-
+| {{Parada CRTM|4062}} || Hospital Infanta Leonor || Hospital Infanta Leonor-Cons.Externas || Calle Provisional Hospital Vallecas Dos Nº6 || {{Línea/EMT Madrid H|H1}} ||
+|}
+
+=== Sentido Sierra de Guadalupe ===
+[[Archivo:BusmadridH1B.png|miniaturadeimagen|Autobús de línea, ya desguazado, frente al hospital.]]
+El recorrido es igual pero en sentido contrario, con 2 excepciones:
+# No pasa bajo el puente de la vía del tren
+# No pasa por la calle Jesus del Pino
+{| class="wikitable center"
+|+ style="background:#75C3DF;border-bottom:4px solid;color:#58575A" | Sentido: '''Sierra de Guadalupe'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]]
+|-
+| {{Parada CRTM|4062}} || Hospital Infanta Leonor || Hospital Infanta Leonor-Cons.Externas || Calle Provisional Hospital Vallecas Dos Nº6 || {{Línea/EMT Madrid H|H1}} ||
+|-
+| {{Parada CRTM|4105}} || Hospital Infanta Leonor-Urgencias || Hospital Infanta Leonor-Urgencias || Calle Vial Interno Hospital Infanta Leonor S/Nº || {{Línea/EMT Madrid H|H1}} || 
+|-
+| {{Parada CRTM|51212}}|| Sierra Guadalupe || Av.Democracia-Sierra Guadalupe || Avenida de la Democracia Nº1 || || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|H1]]

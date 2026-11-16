@@ -1,0 +1,902 @@
+{
+ "analysis_date": "2026-11-14",
+ "city_holidays_2026_H2": [
+  {
+   "date": "2026-10-12",
+   "Dia_semana": "lunes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Fiesta Nacional de España"
+  },
+  {
+   "date": "2026-11-02",
+   "Dia_semana": "lunes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Traslado del día de Todos los Santos"
+  },
+  {
+   "date": "2026-11-09",
+   "Dia_semana": "lunes",
+   "tipo_festivo": "Festivo local de la ciudad de Madrid",
+   "festividad": "Nuestra Señora de la Almudena"
+  },
+  {
+   "date": "2026-12-07",
+   "Dia_semana": "lunes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Traslado del día de la Constitución Española"
+  },
+  {
+   "date": "2026-12-08",
+   "Dia_semana": "martes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Día de la Inmaculada Concepción"
+  },
+  {
+   "date": "2026-12-25",
+   "Dia_semana": "viernes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Natividad del Señor"
+  },
+  {
+   "date": "2027-01-01",
+   "Dia_semana": "viernes",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Año Nuevo"
+  },
+  {
+   "date": "2027-01-06",
+   "Dia_semana": "miércoles",
+   "tipo_festivo": "Festivo nacional",
+   "festividad": "Epifanía del Señor"
+  }
+ ],
+ "emt_calendar_special_days_2026_H2": [
+  {
+   "Fecha": "2026-12-31",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "J",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-30",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "X",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-29",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "M",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-28",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "L",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-27",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "D",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-26",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "S",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-25",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "V",
+   "Clima": "   "
+  },
+  {
+   "Fecha": "2026-12-24",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "J",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-12-23",
+   "TipoDiaEs": "NA",
+   "TemporadaTG": "IV",
+   "DiaSemana": "X",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-11-11",
+   "TipoDiaEs": "HU",
+   "TemporadaTG": "IV",
+   "DiaSemana": "X",
+   "Clima": "BBB"
+  },
+  {
+   "Fecha": "2026-10-28",
+   "TipoDiaEs": "EV",
+   "TemporadaTG": "IV",
+   "DiaSemana": "X",
+   "Clima": "BBB"
+  }
+ ],
+ "emt_calendar_BBB_days_2026_09_to_12": [
+  "2026-11-27",
+  "2026-11-12",
+  "2026-11-11",
+  "2026-11-10",
+  "2026-10-31",
+  "2026-10-30",
+  "2026-10-29",
+  "2026-10-28",
+  "2026-10-27",
+  "2026-10-26",
+  "2026-10-25",
+  "2026-10-24",
+  "2026-10-11",
+  "2026-09-18",
+  "2026-09-11",
+  "2026-09-08"
+ ],
+ "feed_validity": {
+  "transitemt.zip": [
+   "20261114",
+   "20271231"
+  ],
+  "gtfs_emt.zip": [
+   "20261112",
+   "20271231"
+  ]
+ },
+ "feed_calendar_dates": [
+  {
+   "service_id": "842",
+   "date": "20261121",
+   "exception_type": "1"
+  },
+  {
+   "service_id": "842",
+   "date": "20261122",
+   "exception_type": "1"
+  },
+  {
+   "service_id": "FE",
+   "date": "20261207",
+   "exception_type": "1"
+  },
+  {
+   "service_id": "LA",
+   "date": "20261207",
+   "exception_type": "2"
+  },
+  {
+   "service_id": "FE",
+   "date": "20261208",
+   "exception_type": "1"
+  },
+  {
+   "service_id": "LA",
+   "date": "20261208",
+   "exception_type": "2"
+  },
+  {
+   "service_id": "FE",
+   "date": "20261225",
+   "exception_type": "1"
+  },
+  {
+   "service_id": "LA",
+   "date": "20261225",
+   "exception_type": "2"
+  }
+ ],
+ "feed_service_ids_in_trips": [
+  "FE",
+  "LA",
+  "LJ",
+  "SA",
+  "VV"
+ ],
+ "feed_calendar_dates_services_without_trips": [
+  "842"
+ ],
+ "supply_2026_range": [
+  "2026-01-01",
+  "2026-09-30"
+ ],
+ "ridership_2026_range": [
+  "2026-01-01",
+  "2026-09-30"
+ ],
+ "candidates_file_rows": 32,
+ "dates_in_both_feed_validity_and_supply": [],
+ "feed_regular_candidates": [
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-22",
+  "2027-01-12",
+  "2027-01-13",
+  "2027-01-19",
+  "2027-01-20",
+  "2027-01-26",
+  "2027-01-27"
+ ],
+ "feed_irregular_candidates": [
+  {
+   "date": "2026-12-08",
+   "problems": "feed services FE+LJ; EMT calendar day type FE; city calendar: festivo Día de la Inmaculada Concepción; no school: festivity; day after a public holiday"
+  },
+  {
+   "date": "2026-12-09",
+   "problems": "day after a public holiday"
+  },
+  {
+   "date": "2026-12-23",
+   "problems": "EMT calendar day type NA; EMT calendar flag BBB (meaning not documented); no school: Christmas holidays"
+  },
+  {
+   "date": "2026-12-29",
+   "problems": "EMT calendar day type NA; EMT calendar flag BBB (meaning not documented); no school: Christmas holidays"
+  },
+  {
+   "date": "2026-12-30",
+   "problems": "EMT calendar day type NA; EMT calendar flag BBB (meaning not documented); no school: Christmas holidays"
+  },
+  {
+   "date": "2027-01-05",
+   "problems": "EMT calendar day type NA; EMT calendar flag BBB (meaning not documented); no school: Christmas holidays"
+  },
+  {
+   "date": "2027-01-06",
+   "problems": "EMT calendar day type NA; EMT calendar flag BBB (meaning not documented); city calendar: festivo Epifanía del Señor; no school: Christmas holidays"
+  }
+ ],
+ "supply_regular_candidates": [
+  {
+   "date": "2026-09-15",
+   "weekday": "Tue",
+   "supply_lines": 232.0,
+   "sum_line_peaks": 1933.0,
+   "bus_hours": 27083.0,
+   "network_peak_buses": 1762.0,
+   "ridership": 1730646.0,
+   "days_before_gtfs_ref": 64.0
+  },
+  {
+   "date": "2026-09-16",
+   "weekday": "Wed",
+   "supply_lines": 233.0,
+   "sum_line_peaks": 1917.0,
+   "bus_hours": 26858.0,
+   "network_peak_buses": 1743.0,
+   "ridership": 1718016.0,
+   "days_before_gtfs_ref": 63.0
+  },
+  {
+   "date": "2026-09-22",
+   "weekday": "Tue",
+   "supply_lines": 232.0,
+   "sum_line_peaks": 2003.0,
+   "bus_hours": 28066.0,
+   "network_peak_buses": 1838.0,
+   "ridership": 1766288.0,
+   "days_before_gtfs_ref": 57.0
+  },
+  {
+   "date": "2026-09-23",
+   "weekday": "Wed",
+   "supply_lines": 232.0,
+   "sum_line_peaks": 1992.0,
+   "bus_hours": 27844.0,
+   "network_peak_buses": 1829.0,
+   "ridership": 1769948.0,
+   "days_before_gtfs_ref": 56.0
+  },
+  {
+   "date": "2026-09-29",
+   "weekday": "Tue",
+   "supply_lines": 233.0,
+   "sum_line_peaks": 2023.0,
+   "bus_hours": 28130.0,
+   "network_peak_buses": 1855.0,
+   "ridership": 1797087.0,
+   "days_before_gtfs_ref": 50.0
+  },
+  {
+   "date": "2026-09-30",
+   "weekday": "Wed",
+   "supply_lines": 232.0,
+   "sum_line_peaks": 1998.0,
+   "bus_hours": 27902.0,
+   "network_peak_buses": 1837.0,
+   "ridership": 1804139.0,
+   "days_before_gtfs_ref": 49.0
+  }
+ ],
+ "supply_irregular_candidates": [
+  {
+   "date": "2026-09-01",
+   "sum_line_peaks": 1284.0,
+   "problems": "EMT season VN (not the winter timetable); no school: outside term"
+  },
+  {
+   "date": "2026-09-02",
+   "sum_line_peaks": 1603.0,
+   "problems": "EMT season BJ (not the winter timetable); no school: outside term"
+  },
+  {
+   "date": "2026-09-08",
+   "sum_line_peaks": 1734.0,
+   "problems": "EMT season IM (not the winter timetable); EMT calendar flag BBB (meaning not documented)"
+  },
+  {
+   "date": "2026-09-09",
+   "sum_line_peaks": 1710.0,
+   "problems": "EMT season IM (not the winter timetable)"
+  }
+ ],
+ "feed_regular_trips_km": [
+  {
+   "feed_trips": 38396.0,
+   "feed_service_km": 338946.3
+  }
+ ],
+ "regular_winter_tue_wed_2026_by_month": [
+  {
+   "month": "2026-01",
+   "days": 7,
+   "sum_line_peaks_median": 2043.0,
+   "sum_line_peaks_min": 1834,
+   "sum_line_peaks_max": 2074,
+   "bus_hours_median": 28559.0,
+   "ridership_median": 1616366.0
+  },
+  {
+   "month": "2026-02",
+   "days": 7,
+   "sum_line_peaks_median": 2050.0,
+   "sum_line_peaks_min": 2030,
+   "sum_line_peaks_max": 2053,
+   "bus_hours_median": 28622.0,
+   "ridership_median": 1716848.0
+  },
+  {
+   "month": "2026-03",
+   "days": 8,
+   "sum_line_peaks_median": 2042.0,
+   "sum_line_peaks_min": 2023,
+   "sum_line_peaks_max": 2060,
+   "bus_hours_median": 28418.5,
+   "ridership_median": 1757992.5
+  },
+  {
+   "month": "2026-04",
+   "days": 8,
+   "sum_line_peaks_median": 2042.0,
+   "sum_line_peaks_min": 1999,
+   "sum_line_peaks_max": 2070,
+   "bus_hours_median": 28461.5,
+   "ridership_median": 1816904.5
+  },
+  {
+   "month": "2026-05",
+   "days": 8,
+   "sum_line_peaks_median": 2033.5,
+   "sum_line_peaks_min": 2001,
+   "sum_line_peaks_max": 2074,
+   "bus_hours_median": 28427.0,
+   "ridership_median": 1795209.5
+  },
+  {
+   "month": "2026-06",
+   "days": 6,
+   "sum_line_peaks_median": 1978.5,
+   "sum_line_peaks_min": 1955,
+   "sum_line_peaks_max": 2032,
+   "bus_hours_median": 27583.5,
+   "ridership_median": 1766978.5
+  },
+  {
+   "month": "2026-07",
+   "days": 1,
+   "sum_line_peaks_median": 1776.0,
+   "sum_line_peaks_min": 1776,
+   "sum_line_peaks_max": 1776,
+   "bus_hours_median": 25142.0,
+   "ridership_median": 1519229.0
+  },
+  {
+   "month": "2026-09",
+   "days": 6,
+   "sum_line_peaks_median": 1995.0,
+   "sum_line_peaks_min": 1917,
+   "sum_line_peaks_max": 2023,
+   "bus_hours_median": 27873.0,
+   "ridership_median": 1768118.0
+  }
+ ],
+ "proxy_day": {
+  "date": "2026-09-30",
+  "supply_lines": 232,
+  "sum_line_peaks": 1998,
+  "bus_hours": 27902,
+  "network_peak_buses": 1837,
+  "ridership": 1804139,
+  "emt_day_type": "LA",
+  "emt_season": "IV"
+ },
+ "late_sep_2026_regular_tue_wed": [
+  {
+   "date": "2026-09-15",
+   "supply_lines": 232,
+   "sum_line_peaks": 1933,
+   "bus_hours": 27083,
+   "network_peak_buses": 1762,
+   "ridership": 1730646
+  },
+  {
+   "date": "2026-09-16",
+   "supply_lines": 233,
+   "sum_line_peaks": 1917,
+   "bus_hours": 26858,
+   "network_peak_buses": 1743,
+   "ridership": 1718016
+  },
+  {
+   "date": "2026-09-22",
+   "supply_lines": 232,
+   "sum_line_peaks": 2003,
+   "bus_hours": 28066,
+   "network_peak_buses": 1838,
+   "ridership": 1766288
+  },
+  {
+   "date": "2026-09-23",
+   "supply_lines": 232,
+   "sum_line_peaks": 1992,
+   "bus_hours": 27844,
+   "network_peak_buses": 1829,
+   "ridership": 1769948
+  },
+  {
+   "date": "2026-09-29",
+   "supply_lines": 233,
+   "sum_line_peaks": 2023,
+   "bus_hours": 28130,
+   "network_peak_buses": 1855,
+   "ridership": 1797087
+  },
+  {
+   "date": "2026-09-30",
+   "supply_lines": 232,
+   "sum_line_peaks": 1998,
+   "bus_hours": 27902,
+   "network_peak_buses": 1837,
+   "ridership": 1804139
+  }
+ ],
+ "proxy_vs_feb_jun_2026_median_pct": -2.06,
+ "tue_wed_2025": {
+  "202509ccr.csv": [
+   {
+    "date": "2025-09-02",
+    "supply_lines": 233,
+    "sum_line_peaks": 1608,
+    "bus_hours": 23372,
+    "network_peak_buses": 1483,
+    "emt_day_type": "LA",
+    "emt_season": "BJ"
+   },
+   {
+    "date": "2025-09-03",
+    "supply_lines": 233,
+    "sum_line_peaks": 1634,
+    "bus_hours": 23860,
+    "network_peak_buses": 1510,
+    "emt_day_type": "LA",
+    "emt_season": "BJ"
+   },
+   {
+    "date": "2025-09-09",
+    "supply_lines": 233,
+    "sum_line_peaks": 1711,
+    "bus_hours": 24384,
+    "network_peak_buses": 1576,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-09-10",
+    "supply_lines": 233,
+    "sum_line_peaks": 1709,
+    "bus_hours": 24203,
+    "network_peak_buses": 1562,
+    "emt_day_type": "LA",
+    "emt_season": "IM"
+   },
+   {
+    "date": "2025-09-16",
+    "supply_lines": 233,
+    "sum_line_peaks": 1948,
+    "bus_hours": 27619,
+    "network_peak_buses": 1807,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-09-17",
+    "supply_lines": 233,
+    "sum_line_peaks": 2015,
+    "bus_hours": 28618,
+    "network_peak_buses": 1878,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-09-23",
+    "supply_lines": 233,
+    "sum_line_peaks": 2040,
+    "bus_hours": 28869,
+    "network_peak_buses": 1899,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-09-24",
+    "supply_lines": 234,
+    "sum_line_peaks": 2052,
+    "bus_hours": 28824,
+    "network_peak_buses": 1902,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-09-30",
+    "supply_lines": 234,
+    "sum_line_peaks": 2045,
+    "bus_hours": 28883,
+    "network_peak_buses": 1895,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   }
+  ],
+  "202511ccr.csv": [
+   {
+    "date": "2025-11-04",
+    "supply_lines": 234,
+    "sum_line_peaks": 2045,
+    "bus_hours": 28920,
+    "network_peak_buses": 1894,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-05",
+    "supply_lines": 233,
+    "sum_line_peaks": 2034,
+    "bus_hours": 28800,
+    "network_peak_buses": 1892,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-11",
+    "supply_lines": 233,
+    "sum_line_peaks": 2054,
+    "bus_hours": 29176,
+    "network_peak_buses": 1914,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-12",
+    "supply_lines": 233,
+    "sum_line_peaks": 2051,
+    "bus_hours": 29077,
+    "network_peak_buses": 1910,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-18",
+    "supply_lines": 233,
+    "sum_line_peaks": 2032,
+    "bus_hours": 28794,
+    "network_peak_buses": 1896,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-19",
+    "supply_lines": 233,
+    "sum_line_peaks": 2013,
+    "bus_hours": 28598,
+    "network_peak_buses": 1878,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-25",
+    "supply_lines": 235,
+    "sum_line_peaks": 2058,
+    "bus_hours": 29140,
+    "network_peak_buses": 1919,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-11-26",
+    "supply_lines": 236,
+    "sum_line_peaks": 2031,
+    "bus_hours": 28707,
+    "network_peak_buses": 1885,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   }
+  ],
+  "202512ccr.csv": [
+   {
+    "date": "2025-12-02",
+    "supply_lines": 236,
+    "sum_line_peaks": 2054,
+    "bus_hours": 29107,
+    "network_peak_buses": 1911,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-03",
+    "supply_lines": 235,
+    "sum_line_peaks": 2044,
+    "bus_hours": 28963,
+    "network_peak_buses": 1906,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-09",
+    "supply_lines": 235,
+    "sum_line_peaks": 2076,
+    "bus_hours": 29465,
+    "network_peak_buses": 1932,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-10",
+    "supply_lines": 235,
+    "sum_line_peaks": 2068,
+    "bus_hours": 29357,
+    "network_peak_buses": 1928,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-16",
+    "supply_lines": 235,
+    "sum_line_peaks": 2071,
+    "bus_hours": 29422,
+    "network_peak_buses": 1933,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-17",
+    "supply_lines": 235,
+    "sum_line_peaks": 2043,
+    "bus_hours": 29041,
+    "network_peak_buses": 1899,
+    "emt_day_type": "LA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-23",
+    "supply_lines": 226,
+    "sum_line_peaks": 1852,
+    "bus_hours": 26590,
+    "network_peak_buses": 1718,
+    "emt_day_type": "NA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-24",
+    "supply_lines": 223,
+    "sum_line_peaks": 1229,
+    "bus_hours": 16350,
+    "network_peak_buses": 1141,
+    "emt_day_type": "NA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-30",
+    "supply_lines": 225,
+    "sum_line_peaks": 1830,
+    "bus_hours": 26266,
+    "network_peak_buses": 1692,
+    "emt_day_type": "NA",
+    "emt_season": "IV"
+   },
+   {
+    "date": "2025-12-31",
+    "supply_lines": 223,
+    "sum_line_peaks": 1317,
+    "bus_hours": 17778,
+    "network_peak_buses": 1142,
+    "emt_day_type": "NA",
+    "emt_season": "IV"
+   }
+  ]
+ },
+ "seasonal_check_2025": {
+  "late_sep_2025_dates": [
+   "2025-09-16",
+   "2025-09-17",
+   "2025-09-23",
+   "2025-09-24",
+   "2025-09-30"
+  ],
+  "late_sep_2025_sum_line_peaks_median": 2040.0,
+  "late_sep_2025_bus_hours_median": 28824.0,
+  "mid_nov_2025_dates": [
+   "2025-11-11",
+   "2025-11-12",
+   "2025-11-18",
+   "2025-11-19",
+   "2025-11-25",
+   "2025-11-26"
+  ],
+  "mid_nov_2025_sum_line_peaks_median": 2041.5,
+  "mid_nov_2025_bus_hours_median": 28935.5,
+  "nov_over_late_sep_peaks_pct": 0.07,
+  "nov_over_late_sep_bus_hours_pct": 0.39,
+  "line_level_2025-09-24_vs_2025-11-19": {
+   "lines_both": 232,
+   "only_sep": [
+    "721",
+    "897"
+   ],
+   "only_nov": [
+    "880"
+   ],
+   "same_peak": 162,
+   "differ_by_1": 63,
+   "differ_by_2_or_more": 7,
+   "sum_sep": 2044,
+   "sum_nov": 2007
+  }
+ },
+ "line_sets": {
+  "gtfs_lines": 234,
+  "supply_lines": 232,
+  "both": 232,
+  "gtfs_only": [
+   {
+    "route_id": "730",
+    "route_short_name": "SE730",
+    "daily_km": 41.2,
+    "trips": 6
+   },
+   {
+    "route_id": "766",
+    "route_short_name": "SE766",
+    "daily_km": 52.6,
+    "trips": 6
+   }
+  ],
+  "supply_only": []
+ },
+ "network_totals": {
+  "gtfs_service_km_all_lines": 338946.3,
+  "gtfs_service_km_matched_lines": 338852.5,
+  "sum_line_peaks_matched": 1998,
+  "avg_km_per_peak_bus": 169.6
+ },
+ "avg_km_screen": {
+  "lines": 232,
+  "le_300km_per_bus": 226,
+  "gt_300": 6,
+  "le_240km_per_bus": 205,
+  "gt_240": 27,
+  "lines_gt_300": [
+   {
+    "route_short_name": "88",
+    "daily_km": 635.0,
+    "peak_buses_supply": 2.0,
+    "km_per_bus_day": 317.5
+   },
+   {
+    "route_short_name": "112",
+    "daily_km": 1599.1,
+    "peak_buses_supply": 5.0,
+    "km_per_bus_day": 319.8
+   },
+   {
+    "route_short_name": "164",
+    "daily_km": 1984.2,
+    "peak_buses_supply": 6.0,
+    "km_per_bus_day": 330.7
+   },
+   {
+    "route_short_name": "179",
+    "daily_km": 1246.5,
+    "peak_buses_supply": 4.0,
+    "km_per_bus_day": 311.6
+   },
+   {
+    "route_short_name": "200",
+    "daily_km": 2904.3,
+    "peak_buses_supply": 6.0,
+    "km_per_bus_day": 484.0
+   },
+   {
+    "route_short_name": "203",
+    "daily_km": 3192.0,
+    "peak_buses_supply": 7.0,
+    "km_per_bus_day": 456.0
+   }
+  ],
+  "median_km_per_bus": 164.7
+ },
+ "proxy_day_vs_neighbours_line_level": {
+  "lines_peak_differs_from_2026-09-29": 45,
+  "lines_peak_differs_from_late_sep_median_by_2_or_more": 1
+ },
+ "depot_code_totals_reference_pair": [
+  {
+   "depo_latest": "62825",
+   "lines": 44,
+   "peak_buses": 464.0,
+   "daily_km": 74123.0,
+   "lines_with_changed_code": 0,
+   "share_of_buses_pct": 23.2
+  },
+  {
+   "depo_latest": "62835",
+   "lines": 55,
+   "peak_buses": 435.0,
+   "daily_km": 70024.0,
+   "lines_with_changed_code": 3,
+   "share_of_buses_pct": 21.8
+  },
+  {
+   "depo_latest": "62845",
+   "lines": 29,
+   "peak_buses": 291.0,
+   "daily_km": 49589.0,
+   "lines_with_changed_code": 0,
+   "share_of_buses_pct": 14.6
+  },
+  {
+   "depo_latest": "62865",
+   "lines": 49,
+   "peak_buses": 387.0,
+   "daily_km": 61127.0,
+   "lines_with_changed_code": 6,
+   "share_of_buses_pct": 19.4
+  },
+  {
+   "depo_latest": "62875",
+   "lines": 57,
+   "peak_buses": 423.0,
+   "daily_km": 84083.0,
+   "lines_with_changed_code": 3,
+   "share_of_buses_pct": 21.2
+  }
+ ],
+ "depot_code_lines_without_code": 0
+}

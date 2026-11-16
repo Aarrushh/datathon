@@ -1,0 +1,233 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 102 (EMT Madrid) - 8661.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]] y [[Puente de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Estación de El Pozo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,9 km (Ida)<br/>8,8 km (Vuelta)
+|paradas = 25 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 06:05 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6102H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6102H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__102___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L102.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|por=[[Entrevías]]
+|depósitos=C.O. Entrevías
+|inauguración=1 de abril de 1980
+}}
+La línea '''102''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con la [[estación de El Pozo]], atravesando [[Entrevías]].
+
+== Historia ==
+La línea se creó el 1 de abril de 1980 para sustituir la línea periférica P-12 entre Atocha - Pozo del Tío Raimundo (Entrevías) que pasó a ser municipalizada.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref>
+
+La primitiva línea 102 tenía el itinerario ''Pza. Emperador Carlos V - Pozo del Tío Raimundo'', con su cabecera en la calle Murcia y sin adentrarse tanto en el barrio de Entrevías, pero debido a una reorganización de las líneas dentro del barrio desapareciendo la línea 112 del mismo, modificó su recorrido por el interior del barrio de Entrevías además de ampliarse hasta la [[estación de El Pozo]]. También con este motivo, la línea cambió su recorrido en torno a la cabecera central, que se ubicó en las dársenas de la [[estación de Atocha]], creándose entonces el circuito neutralizado que tiene la línea entre la calle Áncora y su cabecera en Atocha.
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Atocha por "Atocha Renfe".<ref>{{cita web|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 3 de enero de 2021, vuelve a cambiar el nombre de la cabecera de Atocha Renfe por "Estación de Atocha".
+
+== Características ==
+La línea 102 acerca a los vecinos del [[Pozo del Tío Raimundo]] al centro de [[Madrid]], de igual manera que lo hace la línea [[Línea 24 (EMT Madrid)|24]]. Sin embargo, mientras la línea 24 atraviesa el barrio de [[San Diego (Madrid)|San Diego]] y apenas se adentra en el corazón del barrio de [[Entrevías]], además de pasar por el intercambiador del [[Estación de Puente de Vallecas|Puente de Vallecas]], la línea 102 se adentra en el barrio de [[Entrevías]] y llega a su cabecera en Atocha a través del distrito de [[Arganzuela]] ([[calle de Méndez Álvaro]]) en vez del distrito de [[Retiro (Madrid)|Retiro]] ([[Avenida de la Ciudad de Barcelona]]).
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 4-7 minutos
+|-
+| De 09:00 a 20:00 || cada 5-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 6-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 13-25 minutos
+|-
+| De 09:00 a 21:00 || cada 10-13 minutos
+|-
+|De 21:00 a 23:00
+|cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-25 minutos
+|-
+| De 10:00 a 20:00 || cada 13-17 minutos
+|-
+|De 20:00 a 23:00
+|cada 16-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Estación de El Pozo ===
+La línea inicia su recorrido en la marquesina situadas en el Paseo de la Infanta Isabel junto a la [[estación de Atocha]], saliendo en dirección este para incorporarse a la [[avenida de la Ciudad de Barcelona]].
+
+Recorre esta avenida hasta la intersección con la calle Comercio, desviándose por esta para recorrerla entera, girando al final de la misma a la izquierda para tomar la [[calle de Méndez Álvaro]], que recorre hasta el final, pasando bajo la [[M-30]] para seguir de frente por la avenida de Entrevías.
+
+Desde esta avenida gira a la izquierda por la calle Cardeñosa, que recorre entera siguiendo al final de la misma por la calle Ruidera, por la que baja hasta la intersección con la calle Bohonal, por la que gira recorriéndola hasta desembocar en la Ronda Sur.
+
+A continuación, la línea circula por la Ronda Sur hasta girar a la izquierda por la calle Serena, que recorre hasta la intersección con la calle Barros, a la que se incorpora y que recorre hasta salir de nuevo a la Ronda Sur. Sigue por esta calle hasta llegar al barrio conocido como [[El Pozo del Tío Raimundo]], al cual entra por la calle Padre Llanos, girando enseguida a la derecha por la calle Vecinos del Pozo, que recorre entera, siguiendo por su continuación, Cabo Machichaco, hasta girar a la izquierda por la calle Andaluces del Pozo, que recorre hasta el final, girando a la izquierda por la calle Esteban Carros, al final de la cual se reincorpora a la calle Padre Llanos, por la que sale a la avenida de Entrevías, donde tiene su cabecera junto a la [[Estación de El Pozo|estación de cercanías de El Pozo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de El Pozo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5853}} || ESTACIÓN DE ATOCHA (Av. Cdad. Barcelona) || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|1402}} || Basílica de Atocha || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|5160}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|152}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3913}} || Amanecer en Méndez Álvaro || {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|1967}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|1969}} || Metro Méndez Álvaro || {{Línea/EMT Madrid|152}} || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2917}} || Estación Sur || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|152}} || || rowspan="2" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2920}} || Méndez Álvaro-Estación Sur || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|152}} || 
+|-
+| {{Parada CRTM|2922}} || Avenida de Entrevías-Méndez Álvaro || || || 
+|-
+| {{Parada CRTM|2924}} || Avenida de Entrevías-Convenio || || || 
+|-
+| {{Parada CRTM|2926}} || Avenida de Entrevías-Mejorana || || || 
+|-
+| {{Parada CRTM|2928}} || Cardeñosa-Avenida de Entrevías || || || 
+|-
+| {{Parada CRTM|2929}} || Cardeñosa-Lagartera || || || 
+|-
+| {{Parada CRTM|2930}} || Ruidera-Bohonal || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2931}} || Ronda Sur-Santa Rafaela || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2933}} || Serena-Campiña || || || 
+|-
+| {{Parada CRTM|1093}} || Barros-Villuercas || {{Línea/EMT Madrid|103}} || || 
+|-
+| {{Parada CRTM|4840}} || Ronda Sur-Barros || {{Línea/EMT Madrid|103}}|| || 
+|-
+|{{Parada CRTM|2934}}
+|Ronda Sur-Avenida de las Glorietas
+|{{Línea/EMT Madrid|103}}
+|
+|
+|-
+| {{Parada CRTM|2204}} || Vecinos del Pozo || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|180}}|| || 
+|-
+| {{Parada CRTM|2205}} || Cabo Machichaco || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|180}}|| || 
+|-
+| {{Parada CRTM|2206}} || El Pozo || {{Línea/EMT Madrid|24}} || || 
+|-
+| {{Parada CRTM|4841}} || Esteban Carros-Cooperativa Eléctrica || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|180}}|| || 
+|-
+| {{Parada CRTM|4843}} || Esteban Carros-Padre Llanos || || || 
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|310}} {{Línea/EMT Madrid T|T31}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small> ||
+|}
+
+=== Sentido Estación de Atocha ===
+La línea inicia su recorrido en la avenida de Entrevías, junto a la [[estación de El Pozo]], desde donde sale en dirección al barrio de El Pozo del Tío Raimundo, entrando al mismo por la calle del Padre Llanos. Gira enseguida a la derecha por la calle Esteban Carros, para girar de nuevo a la derecha por la avenida de las Glorietas. Después de recorrer casi entera la avenida gira a la derecha por la calle Vecinos del Pozo e inmediatamente a la izquierda por la calle de la Cooperativa Eléctrica, que recorre hasta desembocar en la Ronda Sur, por la cual sale a de nuevo a la avenida de Entrevías.
+
+Circulando por esta avenida gira enseguida a la izquierda por la calle Villacarrillo, que recorre entera siguiendo al final de la misma por la calle Villuercas, que también recorre entera, girando al final de la misma a la izquierda por la calle Barros, al final de la cual sale a la Ronda Sur de nuevo, que recorre hasta desviarse por la calle Hornachos, por la que circula totalmente girando al final a la izquierda por la calle Montánchez, volviendo a salir a la Ronda Sur.
+
+Al llegar a la intersección con la calle Bohonal, se desvía por la misma, circulando hasta la intersección con la calle Ruidera, por la que gira para recorrerla entera, siguiendo al final por la calle Sierra de Contraviesa, que recorre también entera hasta salir a la avenida de Entrevías, que toma en dirección al centro de Madrid.
+
+A partir de aquí, la línea sigue el mismo recorrido de la ida en sentido contrario hasta que llega a la intersección de la [[calle de Méndez Álvaro]] con la calle Comercio, donde sigue de frente hasta desviarse algo más allá a la izquierda por la calle Áncora.
+
+Al final de esta calle gira a la derecha para subir por el [[paseo de las Delicias (Madrid)|paseo de las Delicias]], que desemboca en la plaza del Emperador Carlos V, donde la línea toma la salida del paseo de la Infanta Isabel hasta que llega a su cabecera junto a la [[estación de Atocha]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4837}} || ESTACIÓN EL POZO (Av. Entrevías) || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|310}} {{Línea/EMT Madrid T|T31}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de El Pozo|El Pozo]]</small> ||
+|-
+| {{Parada CRTM|4844}} || Esteban Carros-Padre Llanos || || || 
+|-
+| {{Parada CRTM|4842}} || Esteban Carros-Cooperativa Eléctrica || {{Línea/EMT Madrid|24}}|| || 
+|-
+| {{Parada CRTM|2207}} || Avenida de las Glorietas|| {{Línea/EMT Madrid|24}} || || 
+|-
+| {{Parada CRTM|2208}} || Cooperativa Eléctrica || {{Línea/EMT Madrid|24}} || || 
+|-
+| {{Parada CRTM|2209}} || Ronda Sur-Depósito de Agua || {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|103}}|| || 
+|-
+| {{Parada CRTM|4657}} || Avenida de Entrevías-Villacarrillo || {{Línea/EMT Madrid|103}}|| || 
+|-
+| {{Parada CRTM|51255}}|| Cazorla-Villacarrillo || {{Línea/EMT Madrid|103}}|| || 
+|-
+| {{Parada CRTM|2936}} || Barros-Villuercas || || || 
+|-
+| {{Parada CRTM|4845}} || Ronda Sur-Barros || || || 
+|-
+| {{Parada CRTM|2937}} || Entrevías || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2938}} || Ronda Sur-Montánchez || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2939}} || Ronda Sur-Serena || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2932}} || Ronda Sur-Santa Rafaela || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2940}} || Ruidera-Bohonal || {{Línea/EMT Madrid|111}} || || 
+|-
+| {{Parada CRTM|2941}} || Sierra Contraviesa-Lagartera || || || 
+|-
+| {{Parada CRTM|2942}} || Sierra Contraviesa || || || 
+|-
+| {{Parada CRTM|2927}} || Avenida de Entrevías-Mejorana || || || 
+|-
+| {{Parada CRTM|2925}} || Avenida de Entrevías-Convenio || || || 
+|-
+| {{Parada CRTM|2923}} || Avenida de Entrevías-Méndez Álvaro || || || 
+|-
+| {{Parada CRTM|92}} || Méndez Álvaro-Estación Sur || {{Línea/EMT Madrid|148}} || || rowspan="2" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2918}} || Estación Sur || {{Línea/EMT Madrid|152}} || 
+|-
+| {{Parada CRTM|1970}} || Metro Méndez Álvaro || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|152}} 
+|{{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1968}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|1971}} || Amanecer en Méndez Álvaro || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|5144}} || Méndez Álvaro-Bustamante || {{Línea/EMT Madrid|8}} || || 
+|-
+|{{Parada CRTM|1973}}
+|Méndez Álvaro-Áncora
+|{{Línea/EMT Madrid|8}}
+|
+|
+|-
+|{{Parada CRTM|2421}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} [[Estación de Palos de la Frontera|<small>Palos de la Frontera</small>]]
+|
+|-
+|{{Parada CRTM|5360}}
+|Delicias-Atocha
+|{{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid E|E1}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5853}} || ESTACIÓN DE ATOCHA (Av. Cdad. Barcelona) || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|102]]

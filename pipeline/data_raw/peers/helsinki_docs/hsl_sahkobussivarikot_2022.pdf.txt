@@ -1,0 +1,2753 @@
+
+[[page 1]]
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bussiliikenteen sähköistyminen ja varikot HSL-alueella 
+ 
+RAPORTTI 13.9.2022 
+ 
+ 
+ 
+ 
+ 
+The Helsinki Open Charging System project is co-funded by the 
+ELENA Facility, managed by EIB and financed by the European Com-
+mission through the Horizon 2020 Programme. 
+ 
+
+[[page 2]]
+ 
+ 
+ 
+                                                                                                                                                       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HSL Helsingin seudun liikenne 
+Opastinsilta 6 A 
+PL 100, 00077 HSL00520 Helsinki 
+puhelin (09) 4766 4444 
+www.hsl.fi 
+ 
+Lisätietoja: Ville Uusi-Rauva, puhelin: 040 1791187 
+ ville.uusi-rauva@hsl.fi 
+ 
+ 
+ 
+Copyright: Kartat, graafit, ja muut kuvat 
+Kansikuva: WSP / Taneli Rasmus, 2022 
+Taitto: HSL 
+ 
+Painopaikka 
+Helsinki 2022
+[[page 3]]
+ 
+Sisällysluettelo 
+Tiivistelmä .......................................................................................................................... 5 
+Esipuhe.............................................................................................................................. 7 
+Sanasto ja lyhenteet .......................................................................................................... 8 
+1 Varikoiden nykytilanne ............................................................................................... 10 
+1.1 Espoon varikoiden nykytila ............................................................................................. 12 
+1.2 Vantaan varikoiden nykytila ............................................................................................ 13 
+1.3 Helsingin varikoiden nykytila ........................................................................................... 14 
+1.4 Muiden HSL-alueen varikoiden nykytila .......................................................................... 16 
+2 Sidosryhmähaastattelut ............................................................................................. 17 
+2.1 Käytönaikainen lataus ja latauksen yhteiskäyttöisyys .................................................... 17 
+2.2 Varikoiden sähköliittymät ................................................................................................ 18 
+2.3 Varikkolatausratkaisut ja akkuvarastot ........................................................................... 19 
+2.4 Dynaaminen latauskuormanhallinta ................................................................................ 21 
+2.5 Palo- ja pelastusturvallisuus ........................................................................................... 21 
+2.6 Sähkökatkot .................................................................................................................... 23 
+2.7 Toimijoiden väliset roolit ja yhteistyö .............................................................................. 24 
+2.8 Kilpailutusaikataulut, toimitusajat ja dieselbussien loppukäyttö...................................... 27 
+3 Kansainvälinen vertailuselvitys .................................................................................. 28 
+3.1 Ruotsi .............................................................................................................................. 28 
+3.2 Norja ................................................................................................................................ 29 
+3.3 Kanada ............................................................................................................................ 30 
+4 Sähköliittymien kustannukset, toimitusajat ja mahdollisuudet .................................... 32 
+4.1 Sähköliittymien ja latauslaitteiden kustannukset ............................................................ 32 
+4.2 Sähköliittymien toimitusajat ja mitoitus ........................................................................... 37 
+4.3 HSL-alueen varikkojen sähköliittymien mitoitus.............................................................. 38 
+4.4 Dynaaminen latauskuormanhallinta ................................................................................ 41 
+5 Palo- ja pelastusturvallisuus sähköbussivarikoilla ...................................................... 45 
+5.1 Sähköbussien tekniikka ja turvallisuus ........................................................................... 45 
+5.2 Tulipalot........................................................................................................................... 47 
+5.3 Tulipalojen sammutusvedet ja -jätevedet ....................................................................... 48 
+5.4 Sammutus- ja pelastustyön sähköriskit .......................................................................... 50 
+5.5 Varikon henkilökunnan toiminta ...................................................................................... 52 
+5.6 Pelastuslaitoksen toiminta .............................................................................................. 52 
+5.7 Palo ja pelastusturvallisuuden yhteenveto...................................................................... 53 
+6 Bussiliikenteen sähköistymisen vaikutukset markkinoihin .......................................... 54 
+6.1 Sähköbussiliikenteen alkaminen HSL-alueella ............................................................... 54 
+6.2 Kohti täysin päästötöntä joukkoliikennettä ...................................................................... 55 
+[[page 4]]
+ 
+6.3 Vaikutukset liikennöitsijöiden väliseen kilpailutilanteeseen ............................................ 56 
+6.4 Yhteenveto sähköbussiliikenteen määrän kasvusta markkinoiden toimintaan ............... 59 
+6.5 Mahdolliset jatkotoimenpiteet markkinan ylläpitämiseksi ja parantamiseksi .................. 60 
+7 Suositukset ............................................................................................................... 66 
+7.1 Suositukset HSL:lle ......................................................................................................... 66 
+7.2 Suositukset liikennöitsijöille ............................................................................................. 66 
+7.3 Suositukset muille toimijoille ........................................................................................... 67 
+ 
+ 
+ 
+  
+[[page 5]]
+ 
+Tiivistelmä 
+HSL:n bussiliikenteen käytössä on tällä hetkellä 22 varikkoa. Varikoiden kokonaismäärä on 
+pysynyt viime vuodet samana. Bussivarikot ovat pääsääntöisin yksittäisten liikennöitsijöiden 
+käytössä. Työssä toteutettiin yhteensä 15 sidosryhmähaastattelua. Haastatteluissa tunnis-
+tettiin sähköbussien varikkolataus pääsääntöiseksi ratkaisuksi. Varikkojen sähköistäminen 
+on edennyt toistaiseksi hyvin. Toimijat pitävät dynaamista kuormanhallintaa olennaisena 
+osana varikkojen sähköistystä, kun taas akkuvarastot eivät ole ainakaan vielä kannattavia.  
+ 
+Työssä selvitettiin kokemuksia sähköbussivarikoista Ruotsissa, Norjassa ja Kanadassa. 
+Missään maassa ei ole vielä yli sadan sähköbussin varikkoa. Kaikissa maissa latauksen 
+painopiste on varikoilla, vaikka joidenkin linjojen varrella on latauslaitteita. Mikään vertailu-
+kohteista ei ole Suomea edellä sähköbussivarikkojen sähköistymisen saralla, eikä kohde-
+maista löydetty merkityksellisiä oppeja HSL-alueelle.  
+ 
+Työssä selvitettiin latauslaitteiden ja eri sähköliittymien kustannukset sekä eri varikkojen 
+tarpeet erilaisille liittymille. Noin kymmenen bussin voivat liittyä sähköverkkoon pienjännite-
+keskuksen kautta, jolloin liittymän hinta on kymmeniä tuhansia euroja. Noin sadan bussin 
+varikkoon asti varikot voivat liittyä sähköverkkoon keskijännitekeskuksen kautta, jolloin liit-
+tymän hinta on yli sadan tuhannen euron suurusluokkaa. Kaikista suurimmat varikot voivat 
+tarvita useampaa keskijänniteliittymää tai liityntää suurjänniteverkkoon, minkä kustannuk-
+set ovat yli miljoonan euron suuruusluokkaa. 
+ 
+Työn osana selvitettiin sähköbussien palo- ja pelastusturvallisuutta. Selvityksessä tunnis-
+tettiin, että bussien palo- ja onnettomuusriskit ovat pääosin samoja kaikilla käyttövoimilla. 
+Akkukäyttöisten ajoneuvojen erityishaasteet liittyvät sähköturvallisuuteen ja sammutetta-
+vuuteen. Onnettomuustilanteissa ajoneuvojen käyttövoiman tunnistaminen ja jännitteettö-
+mäksi tekemisen osaaminen on turvallisen työskentelyn edellytys. Lisäksi sähköbussin palo 
+voi edellyttää palavan kaluston siirtoa.  
+ 
+Varikoiden sähköistymisen ennakoidaan parantavan isojen liikennöitsijöiden kilpailuetua, 
+sillä isoilla liikennöitsijöillä on pieniä paremmat valmiudet saada investointeihin rahoitusta. 
+Toisaalta isot liikennöitsijät tarvitsevat myös enemmän varikkoinvestointeja suurille varikoil-
+leen. Pienten liikennöitsijöiden etuna on kuitenkin tavallisesti ketteryys ja joustavuus. 
+ 
+Työssä suositellaan HSL:lle käynnistymiskorvausta, kilpailutusten aikaistamista neljällä 
+kuukaudella, toimijoiden välisen vuorovaikutuksen fasilitoimista ja kilpailutuskohteiden 
+suunnittelua monipuolisiksi kokonaisuuksiksi. Liikennöitsijöille suositellaan useita toimenpi-
+teitä varikkojen palo- ja pelastusturvallisuuden varmistamiseksi. Kaupungeille suositellaan 
+lupaprosessien sujuvoittamista, minkä lisäksi kaupunkien ja pelastuslaitosten tulisi järjestää 
+kaikelle sähköiselle kalustolle yhteinen karanteenialue.    
+[[page 6]]
+
+[[page 7]]
+7 
+ 
+Esipuhe 
+Työ käsittelee HSL bussiliikenteen käyttämiä varikoita pääkaupunkiseudulla. Työn tavoit-
+teena on selvittää yleisellä tasolla bussivarikoiden sähköistämisen periaatteet, potentiaali 
+sekä mahdolliset haasteet. Työssä keskitytään erityisesti siihen, miten bussien sähköisty-
+minen ja varikkolataustarve vaikuttavat HSL:n toimintaan. HSL:n näkökulmasta on olen-
+naista tietää, mitä mahdollisia haasteita tai muutoksia sähköbussien latauksen keskittämi-
+nen varikoille aiheuttaa joukkoliikenteen järjestämisen ja markkinoiden kehityksen näkökul-
+masta. Työssä sähköbussivarikoita tarkastellaan liikenteellisestä, sähköteknisestä sekä pa-
+loturvallisuuden näkökulmista. 
+ 
+Työtä on ohjannut ohjausryhmä, johon ovat kuuluneet seuraavat HSL:n edustajat: 
+ Ville Uusi-Rauva  
+ Ville Juselius 
+ Petri Saari 
+ Lari Teittinen 
+ Miska Peura 
+ Hannu Villman 
+ Markus Nevalainen 
+ 
+Työssä toteutettiin kattavat sidosryhmähaastattelut kaupungeille (Espoo, Helsinki, Vantaa), 
+liikennöitsijöille, latausoperaattoreille/latauslaitetoimittajille, sähköverkkoyhtiöille ja kalusto-
+toimittajille. Työssä toteutettiin yhteensä 15 sidosryhmähaastattelua keväällä 2022. Lisäksi 
+työssä selvitettiin vertailtavaksi sähköbussivarikkokohteita Ruotsista, Norjasta ja Kana-
+dasta. 
+ 
+WSP Finland Oy on ollut työssä konsulttina. Konsultilla työstä ovat vastanneet Annakaisa 
+Lehtinen, Henri Miettinen, Simo Airaksinen, Risto Jounila, Pauli Pesonen ja Taneli Rasmus. 
+Työ alkoi maaliskuussa 2022 ja päättyi elokuussa 2022. 
+  
+[[page 8]]
+8 
+ 
+Sanasto ja lyhenteet 
+Ampeeri, A Sähkövirtaa ilmaiseva yksikkö 
+ 
+Katujakokaappi Pienjänniteverkossa sähkölaitoksen keskus, johon yleensä 
+pienjänniteliittymän liittymiskaapeli kytketään. 
+ 
+Keskijännitekojeisto Keskijänniteverkon sähkökeskus 
+ 
+Kilovoltti, kV 1000 volttia 
+ 
+Kilovolttiampeeri, kVA 1000 volttiampeeria 
+ 
+Latauslaite tai  
+latausasema 
+Sähköbussien akkujen lataukseen käytettävä laite, johon 
+sähköbussi liitetään esim. kaapelilla latauksen ajaksi 
+ 
+Liittymäpiste Sähköjakeluverkossa kohta, jossa on yleensä sähkölaitok-
+sen ja kiinteistön omistajan välinen omistusraja ja mihin liit-
+tymiskaapeli liitetään. 
+ 
+Pääkeskus Pienjännitesähköverkossa yleensä ensimmäinen sähkökes-
+kus, johon liittymäpisteestä vedetty liittymiskaapeli kiinteis-
+tössä kytketään 
+ 
+Päävarikko Bussivarikko, joka on liikennöitsijän suurimpia ja jossa on 
+kaikki varikkopalvelut  
+ 
+Megavolttiampeeri, MVA 1000 000 volttiampeeria 
+ 
+Muuntaja Laite, jolla sähkön jännitettä muutetaan esim. 20 kV:sta 400 
+V:iin. 
+ 
+Satelliittivarikko Bussivarikko, joka tukeutuu liikennöitsijän toisiin suurempiin 
+varikkoihin ja jossa on päävarikkoa vähemmän varikkopal-
+veluita 
+ 
+[[page 9]]
+9 
+ 
+Sähköasema Sähkönjakeluyhtiön laitteiston sijaintipaikka, jonka kautta 
+suurjännite- tai keskijänniteverkon sähkö jaetaan. 
+ 
+var, vari Loistehoa ilmaiseva yksikkö. Näennäistehon tunnus on Q. 
+Loisteho ei ole työtä tekevää tehoa (toisin kuin pätöteho), 
+vaan se värähtelee edestakaisin kuorman ja siirtoverkon vä-
+lillä. Loistehon siirtäminen kuormittaa sen aiheuttaman vir-
+ran takia siirtojohtoja. 
+ 
+Voltti, V Sähkön jännitteen yksikkö, joka ilmaisee kahden pisteen 
+sähköistä potentiaalieroa 
+ 
+Volttiampeeri, VA Näennäistehoa ilmaiseva yksikkö. Näennäisteho sisältää 
+pätötehon lisäksi myös loistehoa. Näennäistehon tunnus on 
+S ja se lasketaan kaavalla:  
+näennäisteho² = pätöteho² + loisteho² eli S² = P² + Q² 
+ 
+Watti, W Sähkötehoa ilmaiseva yksikkö, jonka arvo saadaan kerto-
+malla jännite virralla, W = V x A. Watti ilmaisee puhdasta re-
+sistiivistä kuormaa sisältävän pätötehon. Pätötehon tunnus 
+on P.  
+ 
+ 
+  
+[[page 10]]
+10 
+ 
+1 Varikoiden nykytilanne 
+Työn aikana koottiin tiedot HSL-alueen bussivarikoiden nykytilanteesta. Varikkotietojen ko-
+koamisessa hyödynnettiin aiempia varikkoselvityksiä sekä tiedusteltiin varikkotietoja liiken-
+nöitsijöiltä (Nobina, Pohjolan liikenne, Helsingin Bussiliikenne, Savonlinja, Tammelundin lii-
+kenne, Korsisaari, Åbergin Linja, Taksikuljetus). Espoon osalta käytettiin vuonna 2020 val-
+mistuneen Espoon bussivarikkoselvityksen aineistoa ja muiden HSL-alueen bussivarikko-
+jen osalta käytettiin vuonna 2015 valmistuneen varikkoselvityksen aineistoa. Aiempien va-
+rikkoselvitysten tiedot päivitettiin mahdollisuuksien mukaan nykytilanteeseen. 
+ 
+HSL:n bussiliikenteen käytössä on tällä hetkellä 22 varikkoa. Varikoiden sijainnit ja luku-
+määrät muuttuvat hieman jatkuvasti kaupunkien maankäytön kehityksen ja bussiliikenteen 
+kilpailutusten myötä. Joitakin varikkoja on suljettu ja suljetaan lähitulevaisuudessa, kun va-
+rikoiden maa-alueita otetaan muuhun käyttöön. Toisaalta on myös avattu uusia varikoita, 
+kun kaupungit ovat osoittaneet korvaavia varikkoalueita tai liikennöitsijät ovat itse löytäneet 
+korvaavia kiinteistöjä. Varikoiden kokonaismäärä on pysynyt viime vuodet samana.  
+ 
+HSL-alueen varikoista 15 kappaletta on HSL-alueen kolmen suuren liikennöitsijän (Nobina, 
+Pohjolan liikenne, Helsingin Bussiliikenne) bussivarikkoja. Suurten liikennöitsijöiden varikot 
+jakautuvat HSL-alueella karkeasti kunkin liikennöitsijän suureen päävarikkoon ja siihen tu-
+keutuviin satelliittivarikoihin. Päävarikoilla on pääsääntöisesti kaikki varikkopalvelut, ja vari-
+koiden bussimäärä on yli 200 bussia. Satelliittivarikoilla varikkopalveluita on vaihtelevasti ja 
+niiden koko vaihtelee muutamasta bussista noin sataan bussiin. Loput 7 kappaletta HSL-
+alueen bussivarikoista ovat pienten liikennöitsijöiden (Savonlinja, Tammelundin liikenne, 
+Korsisaari, Åbergin Linja, Taksikuljetus, V-S Bussipalvelut) varikoita. Pienten liikennöitsijöi-
+den bussivarikoilla varikkopalveluita on vaihtelevasti.  
+ 
+Bussivarikot ovat pääsääntöisin yksittäisten liikennöitsijöiden käytössä. Suuret liikennöitsi-
+jät ovat pääosin vuokranneet maa-alueen ja mahdollisesti myös kiinteistöt joko suoraan 
+kaupungeilta tai kaupunkien omistamilta yhtiöiltä. Pienet liikennöitsijät pääsääntöisesti 
+omistavat oman varikkoalueensa ja varikkokiinteistönsä. Osa Pohjolan liikenteen varikoista 
+on konsernin (VR) omistamilla alueilla.  
+ 
+Seuraavissa alaluvuissa on tarkemmin esitetty HSL-alueen varikkotietoja. Tiedot perustuvat 
+joiltakin osin liikennöitsijöiltä keväällä 2022 saatuihin tietoihin, mutta monilta osin varikko-
+tiedot ovat jo muualla julkaistuja (esim. Espoon bussivarikkoselvitys 2020 ja HLJ 2015 Jouk-
+koliikenteen varikkoselvitys). Jotkin liikennöitsijät eivät ole halunneet antaa tietoja varikois-
+taan julkaistavaksi liikesalaisuuksiin vedoten. Liikennöitsijöiltä on saatu vain rajoitetusti tie-
+toja liittyen bussivarikoiden sähköistämiseen ja sähköbussien määrään. Arviot bussien ja 
+sähköbussien määrästä kullakin varikolla perustuvat HSL:n tietoihin.   
+ 
+Yhteenveto seuraavissa alaluvuissa esitetyistä varikkotiedoista on esitetty seuraavissa ku-
+vissa.  
+[[page 11]]
+11 
+ 
+ 
+Kuva 1. HSL-liikenteen bussien jakautuminen liikennöitsijöiden bussivarikoille Hel-
+singin, Espoon ja Vantaan alueilla elokuussa 2022.  
+ 
+ 
+Kuva 2. HSL-liikenteen bussien jakautuminen liikennöitsijöiden bussivarikoille ke-
+hyskuntien alueilla elokuussa 2022. 
+
+[[page 12]]
+12 
+ 
+1.1 Espoon varikoiden nykytila 
+Espoossa on nykyään HSL-liikenteen käytössä 5 bussivarikkoa. Bussivarikot ovat Nobinan, 
+Pohjolan liikenteen, Åbergin Linjan, Taksikuljetuksen ja V-S Bussipalveluiden käytössä. 
+Bussivarikoilla on yhteensä noin 365 bussia ja 12 pikkubussia (Suomenoja, Hyljekuja 7). 
+Nobinalla Klovin bussivarikolla (Klovinpellontie 5) on 55 sähköbussia. Muilla Espoon bussi-
+varikoilla ei ole nykyään sähköbusseja. Kaikki Suomenojan varikot poistuvat noin vuoteen 
+2030 mennessä. Lisäksi Finnoonniityn bussivarikon vuokrasopimus päättyy maaliskuussa 
+2026. Jos vuokrasopimus jatkuu, Pohjolan Liikenne on varautunut siihen, että varikolla on 
+tulevaisuudessa sähköbusseja.  
+ 
+Taulukko 1. Espoon varikoiden tiedot. 
+Varikko KLOVI FINNOON-
+NIITTY 
+KOSKELO SUOMENOJA SUOMENOJA 
+Osoite Klovinpellontie 5 Finnoonniitty 4 Minttupelto Hyljekuja 6 Hyljekuja 7 
+Liikennöitsijät Nobina Pohjolan Liikenne Åbergin linja Pohjolan Liikenne V-S Bussipalvelut 
+Maanomistus Espoon kaupunki Espoon kaupunki  Tyllilä Tehi-invest Oy 
+Kiinteistön 
+omistus 
+Espoon kaupunki Oy Pohjolan Kau-
+punkiliikenne Ab 
+ Tyllilä Tehi-invest Oy 
+Varikon pysy-
+vyys 
+Ei poistumisuh-
+kaa. Vuokrasopi-
+mus voimassa 
+toistaiseksi. Irtisa-
+nomisaika 12 kk 
+molemmin puolin. 
+Vuokrasopimus 
+päättyy 
+14.3.2026. Irtisa-
+nomisaika 12 kk 
+kaupunki ja 6 kk 
+vuokralainen. 
+ Poistuu noin 
+vuoteen 2030 
+mennessä. Vuok-
+rasopimus voi-
+massa toistaiseksi. 
+Irtisanomisaika 12 
+kk. 
+Poistuu noin 
+vuoteen 2030 
+mennessä. Yksi-
+tyiseltä vuokrattu 
+tontti. 
+HSL-liikenteen 
+bussien määrä 
+200 bussia, joista 
+55 sähköbussia 
+50 bussia, joista  
+0 sähköbussia 
+10 HSL-
+bussia, 
+joista 4 säh-
+köbussia 
+50 bussia, joista 
+0 sähköbussia 
+12 pikkubussia, 
+joista  
+0 sähköbussia 
+Varikkotyyppi avokenttä avokenttä  avokenttä katos 
+Tankkaus x x  x - 
+Vuorokausi-
+huolto, pesu 
+x x  x x 
+Korjaamo x -  x - 
+[[page 13]]
+13 
+ 
+ 
+ 
+Kuva 3. Sähköbusseja latauksessa Nobinan Klovin bussivarikolla (Klovinpellontie 5). 
+Lähde: https://www.nobina.fi/uutiset/2021/nobinan-sahkobussit-aloittivat-liikennoin-
+nin-hsl-alueella/ 
+1.2 Vantaan varikoiden nykytila 
+Vantaalla on nykyään HSL-liikenteen käytössä 4 bussivarikkoa. Bussivarikot ovat Nobinan, 
+Helsingin Bussiliikenteen ja Savonlinjan käytössä. Bussivarikoilla on yhteensä noin 310 
+bussia. Nobinalla Rajatorpan bussivarikolla (Köysikuja 1) on 43 sähköbussia. Helsingin 
+Bussiliikenteellä Ojangon bussivarikolla (Pitkäsuonkuja 2) on nykyään 35 sähköbussia ja 
+sähköbusseja on tulossa lisää tulevaisuudessa. Muilla Vantaan bussivarikoilla ei ole nyky-
+ään sähköbusseja. Savonlinja on varautunut siihen, että Kolohongan varikolla on tulevai-
+suudessa sähköbusseja. Vantaan bussivarikot eivät ole tämänhetkisen tiedon mukaan 
+poistumassa. 
+ 
+
+[[page 14]]
+14 
+ 
+ 
+Kuva 4. Helsingin Bussiliikenteen busseja Ojangon bussivarikolla (Pitkäsuonkuja 2). 
+Lähde: https://www.sttinfo.fi/tiedote/kempower-toimittaa-pikalatausteknologiaa-koi-
+viston-auton-sahkobussivarikoille-vantaalle-ja-helsinkiin 
+ 
+Taulukko 2. Vantaan varikoiden tiedot. 
+Varikko RAJATORPPA HAKKILA OJANKO KOLOHONKA 
+Osoite Köysikuja 1 Vanha Porvoontie 
+246 
+ Pitkäsuonkuja 2 Kivipyykintie 8 
+Liikennöitsijät Nobina Nobina Helsingin Bussilii-
+kenne Oy 
+Savonlinja 
+Maanomistus Sponda Oyj Pohjolan Matka Oy Vantaan kaupunki Savonlinja 
+Kiinteistön omistus Kiinteistöosakeyhtiö 
+Vantaan Köysikuja 1 
+Pohjolan Matka Oy Vantaan kaupunki Savonlinja 
+Varikon pysyvyys Ei poistumisuhkaa. 
+Yksityiseltä vuokratut 
+tilat. Asema- ja yleis-
+kaavassa varattu työ-
+paikka-alueeksi. 
+Ei poistumisuhkaa. 
+Yksityiseltä vuokratut 
+tilat. Asema- ja yleis-
+kaavassa varattu työ-
+paikka-alueeksi. 
+Ei poistumisuhkaa. 
+Liikennöitsijän vuok-
+rasopimus sidottu lii-
+kennöintisopimuk-
+seen. 
+Ei poistumisuhkaa. 
+Oma tontti. 
+HSL-liikenteen bus-
+sien määrä 
+90 bussia, joista 
+43 sähköbussia 
+20 bussia, joista 
+0 sähköbussia 
+150 bussia, joista 
+35 sähköbussia 
+50 bussia, joista 
+0 sähköbussia 
+Varikkotyyppi avokenttä avokenttä avokenttä avokenttä 
+Tankkaus x - x x 
+Vuorokausihuolto, 
+pesu 
+x x x x 
+Korjaamo x x x x 
+1.3 Helsingin varikoiden nykytila 
+Helsingissä on nykyään HSL-liikenteen käytössä 7 bussivarikkoa. Bussivarikot ovat Nobi-
+nan, Helsingin Bussiliikenteen, Pohjolan liikenteen, Taksikuljetuksen ja Tammelundin liiken-
+teen käytössä. Bussivarikoilla on yhteensä noin 600 bussia. Helsingin Bussiliikenteellä Roi-
+hupellon bussivarikolla (Metrovarikonkuja) on 25 sähköbussia, Ruskeasuon varikolla (Nau-
+vontie 3) seitsemän sähköbussia ja sähköbusseja on tulossa lisää tulevaisuudessa. Pohjo-
+lan liikenteellä Pasilan bussivarikolla (Veturitie 25) on 56 sähköbussia. Tammelundin liiken-
+teellä Tattarisuon bussivarikolla (Kytkintie 40) on 10 sähköbussia. Nobinan Roihupellon va-
+rikolla (Tuppatie 7) on 53 sähköbussia. Muilla Helsingin bussivarikoilla ei ole nykyään 
+
+[[page 15]]
+15 
+ 
+sähköbusseja. Helsingin bussivarikot eivät ole tämänhetkisen tiedon mukaan poistumassa. 
+Pasilan bussivarikolla on kuitenkin poistumisuhka lähivuosikymmeninä, koska alue on yleis-
+kaavassa määritetty kantakaupungiksi (tosin oikeuslaitos kumosi merkinnän). 
+ 
+Taulukko 3. Helsingin varikoiden tiedot. 
+Varikko ROIHU-
+PELTO 
+ROIHU-
+PELTO 
+KIVIKKO RUSKEA-
+SUO 
+PASILA TATTARI-
+HARJU 
+TATTA-
+RISUO 
+Osoite Tulppatie 7  Metro-
+varikon-
+kuja 
+Kivikonlaita 
+39  Nauvontie 3 Veturitie 25 Valu- raudantie 21 Kytkintie 40 
+Liikennöit-
+sijät 
+Nobina Helsin-
+gin Bus-
+silii-
+kenne 
+Oy 
+Nobina Helsingin 
+Bussilii-
+kenne Oy 
+Pohjolan lii-
+kenne 
+Taksikulje-
+tus 
+Tammelun-
+din liikenne 
+Maanomis-
+tus 
+Helsingin 
+kaupunki 
+Helsin-
+gin kau-
+punki 
+Helsingin 
+kaupunki 
+Helsingin 
+kaupunki 
+VR Eläkesää-
+tiö 
+Helsingin 
+kaupunki 
+Helsingin 
+kaupunki 
+Kiinteistön 
+omistus 
+Kiinteistö Oy 
+Tulppatie 7 
+(Nordea, ra-
+kennuk-
+sessa toimii 
+myös Itä-
+Helsingin 
+Lasi Oy)  
+HKL Lehtimäki Ruskeasuon 
+varikkokiin-
+teistöyhtiö 
+VR Group  Yksityinen, 
+Kiinteistö 
+Oy Kytkin-
+tie 40 
+Varikon py-
+syvyys 
+Ei poistu-
+misuhkaa. 
+Asema- ja 
+yleiskaa-
+vassa alue 
+varattu toimi-
+tila-alueeksi. 
+Vuokratilat. 
+Ei pois-
+tumis-
+uhkaa. 
+Vuokrati-
+lat. 
+Ei poistu-
+misuhkaa. 
+Asema- ja 
+yleiskaa-
+vassa alue 
+varattu toi-
+mitila-alu-
+eeksi. Vuok-
+ratontti. 
+Ei poistu-
+misuhkaa. 
+Varikko val-
+mistuu 
+1/2023. Yh-
+teiskäytössä 
+raitiovaunu-
+jen kanssa. 
+Poistumis-
+uhka lähivuo-
+sikymmeninä. 
+Yleiskaavassa 
+määritetty kan-
+takaupungiksi, 
+tosin oikeuslai-
+tos kumosi 
+merkinnän.  
+ Ei poistu-
+misuhkaa. 
+Asema- ja 
+yleiskaa-
+vassa alue 
+varattu toi-
+mitila-alu-
+eeksi. 
+HSL-liiken-
+teen bus-
+sien määrä 
+100 bussia, 
+joista 
+53 sähkö-
+bussia 
+50 bus-
+sia, 
+joista 
+25 säh-
+köbussia 
+10 bussia, 
+joista 
+0 sähköbus-
+sia 
+220 bussia, 
+joista 
+7 sähköbus-
+sia 
+210 bussia, 
+joista 
+56 sähköbus-
+sia. 
+20 bussia, 
+joista 0 säh-
+köbussia 
+40 bussia, 
+joista 
+10 sähkö-
+bussia 
+Varikko-
+tyyppi 
+avokenttä avo-
+kenttä 
+avokenttä avokenttä avokenttä halli/ 
+avokenttä 
+avokenttä 
+Tankkaus x x - x x  - 
+Vuorokau-
+sihuolto, 
+pesu 
+x x x x x  x 
+Korjaamo x - - x x  x 
+ 
+  
+[[page 16]]
+16 
+ 
+1.4 Muiden HSL-alueen varikoiden nykytila 
+HSL-liikennettä operoidaan myös Keravalta, Kirkkonummelta, Porvoosta, Sipoosta ja Nur-
+mijärveltä. Edellä mainituilla alueilla on nykyään HSL-liikenteen käytössä 6 bussivarikkoa. 
+Bussivarikot ovat Pohjolan liikenteen ja Korsisaaren käytössä. Bussivarikoilla on yhteensä 
+noin 100 bussia. Pohjolan liikenteellä Keravan, Laukkosken, Kirkkonummen ja Söderkullan 
+bussivarikoilla on yhteensä 45 sähköbussia. Lapinkylän ja Nurmijärven bussivarikoilla ei ole 
+nykyään sähköbusseja. Liikennöitsijöiltä ei saatu kovinkaan kattavasti tietoja bussivarikko-
+jen omistussuhteista, eikä varikoiden pysyvyydestä. 
+ 
+Taulukko 4. Pääkaupunkiseudun kuntien ulkopuolisten varikoiden tiedot. 
+Varikko KERAVA KIRKKO-
+NUMMI 
+LAPINKYLÄ LAUK-
+KOSKI 
+SÖDER-
+KULLA 
+NURMI-
+JÄRVI 
+Osoite Peltomäen-
+katu 20 
+Ojangontie 26 Evitskogintie 
+73 
+Rinnenmäen-
+tie 11 
+Uusi Por-
+voontie 1306 
+Alhonnii-
+tuntie 1 
+Liikennöitsi-
+jät 
+Pohjolan lii-
+kenne 
+Pohjolan lii-
+kenne 
+Pohjolan lii-
+kenne 
+Pohjolan lii-
+kenne 
+Pohjolan lii-
+kenne 
+Korsisaari 
+Maanomistus Keravan kau-
+punki 
+  
+    
+Kiinteistön 
+omistus 
+VR Group 
+  
+Pohjolan lii-
+kenne 
+ 
+ 
+Varikon py-
+syvyys 
+Ei poistumis-
+riskiä. Yleis-
+kaavassa teol-
+lisuusalue.  
+Määräaikainen 
+vuokrasopi-
+mus. Rakentu-
+massa sähkö-
+autovarikoksi 
+2022. Yleiskaa-
+vassa varattu 
+yhdyskuntatek-
+nisen huollon 
+alueeksi. 
+Varikko pois-
+tumassa. 
+Määräaikainen 
+vuokrasopi-
+mus. Siirtynee 
+Veikkolaan 
+vuoden 2022 
+aikana. 
+Yleiskaavassa 
+osoitettu kylä-
+alueeksi. 
+Määräaikai-
+nen vuokraso-
+pimus. Yleis-
+kaavassa 
+osoitettu taa-
+jamatoiminto-
+jen alueeksi. 
+Ei poistu-
+misuhkaa. 
+HSL-liiken-
+teen bussien 
+määrä 
+40 bussia, 
+joista 
+7 sähköbussia 
+25 bussia, 
+joista 
+16 sähköbus-
+sia 
+5 bussia, 
+joista 
+0 sähköbussia 
+20 bussia, 
+joista 
+17 sähköbus-
+sia 
+5 bussia, 
+joista 
+5 sähköbussia 
+Muutamia 
+HSL-liiken-
+teen bus-
+seja, muita 
+busseja 
+useita kym-
+meniä 
+Varikko-
+tyyppi 
+avokenttä avokenttä avokenttä avokenttä avokenttä avo-
+kenttä/katos 
+Tankkaus x - - - - - 
+Vuorokausi-
+huolto, pesu 
+x x - x x x 
+Korjaamo - x - x - x 
+ 
+[[page 17]]
+17 
+ 
+2 Sidosryhmähaastattelut 
+Työssä toteutettiin sidosryhmähaastattelut kaupungeille (Espoo, Helsinki, Vantaa), liiken-
+nöitsijöille, latausoperaattoreille/latauslaitetoimittajille, sähköverkkoyhtiöille ja kalustotoimit-
+tajille. Työssä toteutettiin yhteensä 15 sidosryhmähaastattelua keväällä 2022. Seuraavissa 
+alaluvuissa on esitetty yhteenveto sidosryhmähaastatteluista. 
+2.1 Käytönaikainen lataus ja latauksen yhteiskäyttöisyys 
+Varikkolataus on pääsääntöinen ratkaisu. Varikkojen latauslaitteita olisi 
+hyvä tarjota muillekin päiväsaikaan, jos liikennöitsijät ovat siihen val-
+miita. Käytönaikaista latausta tarvitaan raskassuoritteisilla ja tauotta lii-
+kennöivillä linjoilla, mutta ei HSL:n tarjoamana tai yhteiskäyttöisenä.  
+Käytönaikaisella pikalatauksella nähdään edelleen olevan tarvetta, vaikkakin sähköbussien 
+varikkolataus on pääsääntöinen ratkaisu. Käytönaikainen pikalataus nähdään tarpeellisena 
+erityisesti raskassuoritteisilla bussilinjoilla, joilla on laajat liikennöintiajat ilman taukoja. Käy-
+tönaikaisen pikalatauksen tarve korostuu tällaisilla linjoilla erityisesti kohteissa, joissa ei ole 
+riittävästi ruuhkabusseja mahdollistamassa sähköbussien päivälatausta varikolla. 
+ 
+Käytönaikaisen pikalatauksen tarvetta raskassuoritteisilla bussilinjoilla voidaan vähentää 
+mahdollistamalla kohteeseen riittävästi ruuhka-autoja ja päivätaukoja. Tällöin liikennöitsi-
+jöillä olisi mahdollisuus suunnitella kohteen liikennöinti niin, että sähköbusseja voidaan tar-
+peen mukaan kierrättää päivällä varikkolatauksessa. Osa haastatelluista liikennöitsijöistä 
+näki kannattavana hankkia lisäkalustoa kohteeseen varikkolatauksen mahdollistamiseksi, 
+jos kohteessa ei ole riittävästi ruuhka-autoja ja kaluston kierrättäminen päivällä varikkola-
+tauksessa ei ole mahdollista. HSL:n tarjoama käytönaikainen pikalataus nähdään kalliina ja 
+kannattamattomana. 
+ 
+Eräänlainen kompromissi voisi olla HSL:n järjestämä yhdistetty tauko- ja latauspaikka joko 
+linjan päätepysäkillä tai muualla bussilinjan lähettyvillä. Liikennöitsijöiden toiveena ei ole 
+suorittaa käytönaikaista pikalatausta linjojen päätepysäkeillä, vaan ennemminkin toiveena 
+on suorittaa tarvittaessa sähköbussin lataus päivällä vähintään 30 minuutin pituisena kaa-
+pelilatauksena kuljettajan taukoon yhdistettynä. 
+ 
+Sidosryhmähaastatteluissa keskusteltiin toimijoiden kanssa mahdollisuudesta bussivarikoi-
+den latauslaitteiden yhteiskäyttöisyydelle. Yksin bussiliikenteen käytössä latausinfran käyt-
+töaste jää varikolla verrattain pieneksi. Bussivarikkojen latauslaitteita olisi hyvä tarjota mui-
+denkin toimijoiden käyttöön. Päiväsaikaan varikoilla on paljon latausinfraa vapaana mah-
+dolliseen yhteiskäyttöön. Liikennöitsijöillä voi kuitenkin olla korkea kynnys tarjota varikkola-
+tauslaitteita yhteiskäytölle muiden toimijoiden kanssa. Latauspalveluiden tarjoaminen ei ole 
+[[page 18]]
+18 
+ 
+liikennöitsijöiden ydinliiketoimintaa. Yhteiskäyttöisyys myös edellyttäisi standardisoitua kaa-
+pelilatausratkaisua, joka olisi haastateltavien näkemyksen mukaan käytännössä CCS-stan-
+dardi. 
+ 
+Kuten aikaisemmassa työssä Sähköbussien käytön aikaisen latauksen järjestäminen HSL-
+alueella (2021) todettiin, latausinfran yhteiskäyttöä muiden toimijoiden kanssa ei nähdä 
+mahdollisena päätepysäkeillä tai bussiterminaaleissa. Bussilinjojen varrella olevien sähkö-
+bussien latauslaitteiden käyttöaste on korkea ainakin päiväsaikaan, ja liikennöitsijät tarvit-
+sevat latauslaitteet ensisijaisesti omaan käyttöönsä. Edellisen tavoin ei myöskään nähdä 
+mahdollisena, että sähköbussiliikenne voisi tukeutua julkisten latauslaitteiden yhteiskäyt-
+töön. Jos lataus kestäisi vain minuutteja, kuten nyt dieselajoneuvojen tankkaus, sähköbus-
+sien lataus kaupallisilla tai julkisilla yhteiskäyttöisillä latausasemilla nähtäisiin mahdollisena. 
+Nykyisillä latausajoilla yhteiskäyttö ei kuitenkaan ole mahdollista johtuen siitä, että liiken-
+nöitsijällä ei olisi varmuutta vapaasta latauspaikasta ja että lataustapahtuma on ajallisesti 
+liian pitkä julkisten latauslaitteiden käyttöön. 
+2.2 Varikoiden sähköliittymät 
+Yli 100 bussin varikot tarvitsevat useampaa keskijänniteliittymää tai 
+suurjänniteliittymän. Kaikille varikoille saa riittävän suuren sähköliitty-
+män, mutta joskus toimitusaika voi olla pitkä ja toteutuskustannukset 
+suuria. Useimmissa tapauksissa liittymien hinta ei ole ongelma. 
+Varikkojen sähköistyksen helppous riippuu varikon sijainnista ja paikallisista olosuhteista 
+(mm. olemassa oleva sähköverkko ja sähköverkon vapaa kapasiteetti). Haastatteluiden 
+mukaan sähköntarve ei laske kaupunkialueella erityisemmin öisin. Sähkön hinta laskee 
+yöllä, kun yleisesti sähkön kysyntä Suomessa laskee, mutta HSL-alueella sähkön kysyntä 
+ei erityisemmin laske. Tämä aiheuttaa haasteita sähköverkon kapasiteetin riittävyydelle va-
+rikkolataukseen.  
+ 
+Suurella varikolla keskijänniteliittymän kapasiteetti ei välttämättä riitä koko varikolle. Haas-
+tatteluiden perusteella noin 50–100 sähköbussin tienoilla on kriittinen piste, jossa keskijän-
+niteliittymän teholla ei pysty lataamaan varikon kaikkia sähköbusseja. Kriittinen piste riippuu 
+tarkemmin kaluston, liikenteen ja varikon ominaisuuksista sekä varikon sijainnista ja paikal-
+lisista olosuhteista. Haastateltavien toimijoiden mukaan toistaiseksi nykyisen sähköbussi-
+määrän sähköistys varikoilla on ollut kohtuu helppoa. Tulevaisuudessa tämä vaikeutuu bus-
+simäärän kasvaessa ja mahdollisesti sähköbussien akkukapasiteetin edelleen kasvaessa. 
+ 
+Sidosryhmähaastatteluissa keskusteltiin toimijoiden kanssa varikkojen sähköistyksen kus-
+tannuksista. Haastatteluiden perusteella sähköliittymien kustannus ei ole merkittävä tekijä 
+ainakaan isoille liikennöitsijöille. Liittymäkustannus on suuruusluokkaa satoja tuhansia 
+[[page 19]]
+19 
+ 
+euroja. Tämä tosin edellyttää sitä, että varikolta päästään liittymään olemassa olevaan run-
+koverkkoon. Keskijänniteliittymän hinnoitteluun lisätään rakentamiskustannukset, joka nos-
+taa kustannuksia, jos liittymä sijaitsee kauempana runkoverkosta. Liittymäkustannukset 
+kasvavat nopeasti miljoonaluokkaan, jos tarvitaan suurjänniteliittymä tai jos keskijänniteliit-
+tymä vaatii uuden sähköverkon rakentamista. Tällöin sähköliittymän toteutuksessa voi 
+myös kestää useita vuosia. Sähköliittymän toteutusaikatauluun vaikuttaa merkittävästi bus-
+sivarikon sijainti ja tarvittavan sähköliittymän koko. 
+ 
+Sähköverkkoyhtiöt ovat velvoitettuja jakamaan sähköä ja näin myös tapahtuu. Ei pitäisi olla 
+tilanteita, joissa liikennöitsijä ei saa haluttua sähköliittymää varikolle. Sähköliittymän saa 
+aina, vaikka se toisinaan vaatisi asiakkaan määrätietoisuutta. Sähköliittymien kustannukset 
+ja toimitusajat ovat toisaalta tekijöitä, jotka voivat vaihdella suurestikin tilattavasta sähköliit-
+tymästä ja sen sijainnista riippuen. Liittymäkustannukset tai sähköliittymän toimitusaika-
+taulu voi jossakin tapauksissa muodostua esteeksi. Kaikki liittymät eivät ole mahdollisia no-
+pealla aikataululla ja esim. suurjänniteliittymien tapauksessa kustannukset kasvavat miljoo-
+niin ja toimitusaikataulu venyy vuosiin. 
+ 
+Liikennöitsijöiden välillä voi olla suuriakin eroja siinä, miten he ovat varautuneet bussivari-
+koiden sähköistykseen. Eroa on erityisesti siinä, kuinka hyvissä ajoin (ennakointi) tai kuinka 
+aktiivista keskustelua he käyvät sähköverkkoyhtiöiden kanssa. Osa liikennöitsijöistä kertoi 
+varautuneensa tulevaisuuteen useamman vuoden ennakkoon, kun taas toiset toimijat välit-
+tivät viestiä, jonka mukaan liikennöitsijät voisivat aloittaa varautumisen varikoiden sähköis-
+tämiseen nykyistä aikaisemmin. 
+ 
+Sähköverkkoyhtiöt toivovat, että sähköliittymiä tilataan oikea-aikaisesti, oikein mitoitetusti ja 
+mahdollisimman aikaisessa vaiheessa. Sähköverkkoa on hankala kehittää vuoden aikajän-
+teellä. Varikon sähköistys jotakin kilpailukohdetta varten voi kaatua siihen, että sähköverk-
+koyhtiön kanssa on aloitettu liian myöhään keskustelu ja varikon sähköistämisen suunnit-
+telu. Yhtiöt kaipaavat pitkäjänteistä suunnittelua ja perusteltua sähköliittymän mitoitusta, 
+jotta yhtiöiden omat investoinnit sähköverkkoon eivät pitkällä aikavälillä osoittaudu turhiksi. 
+Sähköverkon investoinnit ovat yksittäisiä liikennöintisopimuksia huomattavasti pidempiai-
+kaisia. 
+2.3 Varikkolatausratkaisut ja akkuvarastot 
+Ensisijainen latausratkaisu on CCS-kaapelilataus. Akkuvarastojen käyttö 
+ei ole kannattavaa ainakaan vielä. 
+Sidosryhmähaastatteluiden perusteella kaapelilataus nähdään ensisijaisena lataustapana 
+varikolla. Kaapelilataus on toimijoiden mukaan halvempaa ja toimintavarmempaa kuin pan-
+tografilataus. Kaapelilatauksen nähdään standardisoituvan eurooppalaiseen CCS-
+[[page 20]]
+20 
+ 
+lataukseen. Pienempitehoisen kaapelilatauksen käyttäminen varikkolatausratkaisuna on 
+hyvä myös sähköverkon mitoituksen ja tehopiikkien tasaamisen kannalta. 
+ 
+Latauksen uskotaan kehittyvän kaapelilatauksen tehostumisen suuntaan. Kaapelilataus 
+(CCS) on nykyään maksimissaan noin 150 kW, mutta mahdollisesti tulevaisuudessa jopa 
+250 kW. CCS-standardin rinnalla kiinalaiset kalustovalmistajat käyttävät myös aasialaista 
+GBT-latausta. Erityisesti kiinalaiset kalustovalmistajat hakevat lisää tehoa kahden kaapelin 
+latauksella. Eurooppalaiset näkevät tämän turvallisuusriskinä tai standardien vastaisena. 
+ 
+ 
+Kuva 5. Kahdella kaapelilla voi ladata samanaikaisesti. (Taneli Rasmus, 2022) 
+ 
+Kaapelilatauksessa on huomioitava kaapelien hallinta varikolla (mm. kompastumisriski ja 
+väärinkytkentäriski). Esimerkiksi latauspistokkeen sijainnilla bussikalustossa on merkitystä 
+kaapelien hallintaan varikolla. Varikkosuunnittelua helpottaisi, jos latauspistokkeet bussika-
+lustossa voisivat olla molemmilla kaluston puolilla vain yhden puolen sijaan. Vielä parempi 
+olisi, jos latauspistoke olisi bussikaluston keulassa. 
+ 
+Haastatteluiden perusteella useat toimijat ovat kiinnostuneista akkuvarastoista ja niitä näh-
+dään tulevan käyttöön tulevaisuudessa latauksen tehopiikkien laskemiseksi. Akkuvarastoi-
+hin voisi ladata sähköä päivällä, kun busseja ei ole niin paljon ladattavana ja akkuvaras-
+toista voitaisiin purkaa sähköä yöllä, kun busseja ladataan paljon. Akkuvarastojen käyttö ei 
+ole kuitenkaan vielä kannattavaa. Tulevaisuudessa tilanne oletettavasti muuttuu, kun käy-
+tettyjen akkujen markkina kasvaa ja siten akkuvarastojen kustannukset laskevat. Toisaalta 
+mitä suurempi varikko, sitä enemmän akkuja tarvittaisiin tasaamaan tehopiikkejä. Ei ole 
+vielä tietoa tai kokemusta siitä ovatko akkuvarastot oikeasti toimiva tai taloudellisesti kan-
+nattava apukeino varikkolatauksen järjestämiseen. 
+ 
+
+[[page 21]]
+21 
+ 
+Haastatteluissa todettiin, että akkuvarastoja ei voi käyttää sähkönjakelun toimintavarmuu-
+den varmistamiseen. Sähköbussivarikko edellyttää jatkuvasti niin valtavia määriä sähkö-
+energiaa, ettei akkuvarastoista ole käytännössä laisinkaan apua sähkönjakelun keskeyty-
+misen varalle 
+2.4 Dynaaminen latauskuormanhallinta 
+Dynaaminen kuormanhallinta nähdään olennaisena osana varikkojen 
+sähköistystä. Älyratkaisuilla voidaan hillitä kustannuksia ja optimoida la-
+tausta.  
+Useimmat haastatellut toimijat näkevät dynaamisen latauskuorman hallinnan olennaisena 
+osana varikkojen sähköistystä. Älykkäillä ohjelmistoilla voidaan hillitä tehopiikkejä, pienen-
+tää tarvittavan sähköliittymän kokoa ja sen kustannuksia, varmistaa lataustehon suuntau-
+tuminen niille busseille, jotka sitä eniten tarvitsevat, sekä minimoida sähkön hinta. 
+ 
+Toisaalta haastatteluissa kävi ilmi, että latauksen hallinnasta ei saa hyötyjä irti, jos reuna-
+ehdot ovat liian tiukat. Jos esimerkiksi bussien latauksen aikaikkuna on minimoitu, bussien 
+akkujen koko maksimoitu ja varikon sähköliittymä minimoitu, dynaamiselle latauskuorman 
+hallinnalle ei ole toimintaedellytyksiä. Dynaaminen latauskuorman hallinta on siis mahdol-
+lista vain, jos latauksen reunaehdoissa on riittävästi pelivaraa latauksen optimoinnille la-
+taustehojen ja/tai sähkön hinnan minimoimiseksi. Olennaista on ladata päivällä mahdolli-
+simman suurella teholla varikolla olevia busseja, koska yöllä busseja on paljon latauksessa 
+ja silloin lataustehot ovat lähtökohtaisesti pieniä. 
+ 
+Dynaaminen latauskuorman hallinta vaatii paljon dataa, jotta tulokset ovat toivottuja. Osa 
+liikennöitsijöistä näki parempana vaihtoehtona rajoittaa varikolla yksinkertaisesti kerralla 
+koko latauskentän lataustehoja sekä latausaikoja, ilman sen kummempaa latausjärjestel-
+män älykkyyttä. Pienillä varikoilla lataukseen ei välttämättä tarvita dynaamista kuormahal-
+lintaa (alle 10 bussin varikot), kun esim. latauksien ajoittamisella voidaan hallita huippute-
+hoja. 
+2.5 Palo- ja pelastusturvallisuus 
+Sähköbussit syttyvät harvoin tuleen, mutta kun ne syttyvät, niiden sam-
+muttaminen on erittäin hankalaa. Hitaasti sammuvat sähköiset ajoneu-
+vot edellyttävät julkisia karanteenipaikkoja.  
+[[page 22]]
+22 
+ 
+Linja-autoliikenteen palo- ja onnettomuusriskit ovat pääosin samoja kaikilla käyttövoimilla, 
+eikä palotehoissa ei ole merkittäviä eroja. Palotilanteessa akkukäyttöisten ajoneuvojen eri-
+tyishaasteet liittyvät sähköturvallisuuteen ja sammutettavuuteen.  
+ 
+Varikoilla ajoneuvot sijaitsevat pääosin ulkotiloissa. Tällöin niiden palotilanteet on huomat-
+tavasti helpompi hallita kuin rakennuksissa tai maan alla. Mikäli pysäkkejä, latausta tai va-
+rikkoja katetaan tai sijoitetaan rajattuihin tiloihin, pitäisi paloturvallisuus ja pelastustoiminta 
+suunnitella yhteistyössä pelastuslaitoksen kanssa. 
+ 
+Akuston jäähdytysajat ovat pitkiä ja vedenkäyttö suurta. Tällöin myös syntyvän sammutus-
+jäteveden määrä kasvaa. Tämä edellyttää suunnittelua ja tehtyjen sammutusvesi- ja sam-
+mutusjätevesijärjestelyiden riittävyyden arviointia. Kaikilla käyttövoimilla palossa syntyvä 
+savu on vaarallista ja sammutusvesi sisältää haitta-aineita. Akkukäyttöisen ajoneuvon sam-
+mutusvedet ovat tavanomaista myrkyllisempiä niissä tapauksissa, joissa jäähdytysvesi joh-
+detaan akuston sisään. Bussivarikoilla on tyypillisesti valmius hulevesien hallintaan. Varikot 
+sijaitsevat tyypillisesti alueilla, joissa sammutusvettä on saatavilla. Uusia järjestelyitä ei juu-
+rikaan tarvita, mutta nykyiset on huomioitava suunnittelussa 
+ 
+ 
+Kuva 6. Ojangon varikon hulevesiallas. (Taneli Rasmus, 2022) 
+  
+Jännitteiset ajoneuvon osat ja latauslaitteet voivat onnettomuustilanteissa aiheuttaa säh-
+köiskun vaaran, jos riskiä ei tunnisteta ja huomioida toiminnassa. Haastatteluissa esiin tul-
+leet läheltä piti -tilanteet osoittavat, että riski on todellinen. Ajoneuvojen käyttövoiman tun-
+nistaminen ja jännitteettömäksi tekemisen osaaminen on turvallisen työskentelyn edellytys. 
+Virrattomaksi tekeminen ja siten pelastustoiminnan aloitus nopeutuu, kun käytössä on hyvin 
+merkityt ja suunnitellut järjestelyt. 
+
+[[page 23]]
+23 
+ 
+ 
+Varikoilla syttyvä palo ja useat muut onnettomuudet voivat edellyttää kaluston siirtoja. Myös 
+pitkittyvä jäähdytys voi olla tarkoituksenmukaista tehdä paikassa, jossa vahingot ja häiriöt 
+saadaan minimoitua. Tämä lisää tarvetta kaluston siirrettävyydelle, jota voidaan parantaa 
+hinauspisteiden ja jarrujen vapautusvalmiuden järjestämisellä.  
+ 
+ 
+ 
+Sähköajoneuvoja varten olisi hyvä olla karanteenipaikkoja HSL-alueella. Liikennöitsijät ei-
+vät kuitenkaan näe mahdolliseksi tai tarkoituksenmukaiseksi varata tilaa varikoilta karan-
+teenipaikoille. Karanteenialueelle ei ole yksittäisellä varikolla paljon käyttöä ja seudulla olisi 
+tarkoituksenmukaista olla muutamia keskitettyjä karanteenipaikkoja yhteiskäyttöön kaikille 
+sähköisille ajoneuvoille.  
+ 
+Toimijat korostivat haastatteluissa kalusto- ja latauslaitetoimittajien roolia paloturvallisen ka-
+luston ja latauslaitteiden valmistamisessa. Lisäksi varikoilla tulisi olla valvontaa, jonka pe-
+rusteella mahdolliseen vaaratilanteeseen voidaan puuttua riittävän ajoissa. Vaaratilannetta 
+voi ennakoida seuraamalla lataustapahtumaa, jonka edistyminen seuraa yleensä tuttua 
+kaavaa. Poikkeamat tutusta kaavasta on mahdollista tunnistaa. Lisäksi vaaratilanteita var-
+ten on suunniteltava prosessit, jotta valvonta on hyödyllistä. 
+2.6 Sähkökatkot 
+Kuva 7. Pääkytkin, jolla ajoneuvon tai laitteen voi tehdä jännitteettömäksi. 
+(Taneli Rasmus, 2022) 
+[[page 24]]
+24 
+ 
+Kaapeleiden katkeamiseen ja laitteiden hajoamiseen on varauduttava 
+varakaapeleilla ja -laitteilla. Paikallisten sähkökatkojen haittoja voi eh-
+käistä tukeutumalla muihin varikoihin. Pidempiaikainen seudullinen säh-
+kökatko johtaa väistämättä liikenteen merkittävään supistamiseen. 
+Sähköverkkoyhtiöt korostivat, että HSL-alueen sähköverkko on Euroopan parhaimmistoa 
+toimintavarmuudeltaan. Keskijänniteverkot ovat rengasverkkoja. Yhden keskijännitekaape-
+lin katkeaminen ei keskeytä sähkönjakelua. Kriittinen yhteys onkin rengasverkon ja varikon 
+välillä, mutta keskijänniteverkon ja varikon välille voidaan myös rakentaa varayhteys. Haas-
+tatteluiden mukaan sähköverkon katkeamista todennäköisemmin sähkökatko johtuu esim. 
+varikkomuuntajan vikatilasta. 
+ 
+Liikennöitsijöillä olisi hyvä olla suunnitelmat ja prosessit valmiina varikkolatauslaitteiden tai 
+muuntamoiden rikkoutumista varten. Lisäksi varikoilla olisi hyvä olla enemmän latauskapa-
+siteettia kuin lataustarvetta. Varaosia on varastoitava tai niiden pikainen saatavuus on muu-
+ten varmistettava. Lisäksi liikennöitsijöillä olisi hyvä olla suunnitelmia bussien lataamiselle 
+silloin, kun yhden varikon latausinfra on poissa pelistä. Isot liikennöitsijät voivat hyödyntää 
+mahdollisesti muita sähköbussivarikoita. Muissa tapauksissa (jos liikennöitsijällä on vain 
+yksi sähköbussivarikko) tilanne on hankalampi. Pienet liikennöitsijät joutuvat mahdollisesti 
+tukeutumaan kaupalliseen tai julkiseen latausinfraan. 
+ 
+Kriisitilanteissa HSL voinee edellyttää liikennöitsijöiden välistä yhteistyötä. Toisaalta yhteis-
+työ ei ratkaise täysin ongelmaa, koska kullakin liikennöitsijällä/varikolla sähköbussien la-
+taustarve on pääosin yöllä. Pidempiaikaisiin ja laajoihin sähkökatkoihin varautuminen on 
+siis hyvin hankalaa ja pidempiaikainen ja laaja sähkökatko tulee väistämättä johtamaan 
+bussiliikenteen supistuksiin HSL-alueella. Kriisitilanteita varten HSL:n olisi hyvä varautua 
+suunnitelmilla liikenteen supistamisesta (kriittisen bussilinjaston laajuus eli mitä linjoja prio-
+risoidaan) ja liikennöitsijöiden välisestä yhteistyöstä. 
+2.7 Toimijoiden väliset roolit ja yhteistyö 
+Sähköistyminen aiheuttaa haasteita pienille liikennöitsijöille. Uusille tilaa-
+javarikoille ei ole tarvetta. HSL voisi tukea liikennöitsijöitä, kun he hake-
+vat kaupungeilta uusia varikkokiinteistöjä tai rakennuslupia. Kalustoval-
+mistajat ja sähköverkkoyhtiöt kaipaavat lisää keskusteluja. 
+Bussivarikoista muodostuvat kilpailutekijät korostuvat varikkojen sähköistyessä. Hyvällä si-
+jainnilla, riittävällä sähköverkolla ja mahdollisesti jopa latauslaitteilla varustetuista varikoista 
+tulee sähköbussiliikenteen lisääntyessä entistäkin arvokkaampia. 
+ 
+[[page 25]]
+25 
+ 
+Haastatteluiden perusteella osa liikennöitsijöistä voi tarvita mahdollisesti uutta varikkosijain-
+tia sähköbussiliikenteen mahdollistamiseksi. Liikennöitsijät tarvitsevat myös apua uuden 
+varikkosijainnin etsimisessä. HSL:n ja kaupunkien/kuntien olisi hyvä ottaa roolia sopivien 
+sijaintien etsimisessä, osoittamisessa ja mahdollistamisessa. Lisäksi uuteen varikkosijain-
+tiin tarvitaan pitkäkestoinen vuokrasopimus vuosikymmenien sähköinvestoinneille. Ylipää-
+tään varikoiden jatkuvuudesta on entistä tärkeämpää pitää huolta. 
+ 
+Haastatteluissa tuli myös esille, että mahdollisten varikkosijainnin löytymiseen liittyvien 
+haasteiden lisäksi liikennöitsijöillä voi olla haasteita bussivarikon sähköistämisen rahoituk-
+sessa. Pääsääntöisesti suuret liikennöitsijät voivat investoida vuosikymmenien aikajän-
+teellä (paljon kohteita ja kymmeniä/satoja sähköbusseja). Pienillä liikennöitsijöillä voi olla 
+vaikeaa saada rahoitusta investoinnille, jonka takaisinmaksuaika ulottuu nykyisiä liikennöin-
+tisopimuskausia pidemmälle. Pieni liikennöitsijä saattaa joutua kuolettamaan mahdolliset 
+sähköverkon investoinnit ja varikkolatausinfran yhden liikennöintisopimuksen aikana, kun 
+iso liikennöitsijä voi kuolettaa pidemmällä ajalla. 
+ 
+Sähköbussien mukanaan tuomien rahoitushaasteiden ratkaisemiseksi HSL-alueella tulisi 
+olla tarjolla myös pienempiä bussiliikenteen kilpailutuskohteita pienien liikennöitsijöiden toi-
+mintaedellytysten varmistamiseksi. HSL-alueella bussiliikenteen kohdekoot ovat pääosin 
+niin isoja, että pienten liikennöitsijöiden on vaikea saada rahoitusta kohteisiin. 
+ 
+Yleisesti ottaen bussiliikenteen sähköistyminen siis eriarvoistaa kilpailua antaen isoille lii-
+kennöitsijöille etuja ja asettaen pienet liikennöitsijät mahdollisesti entistä tukalampaan tilan-
+teeseen HSL-alueella. 
+ 
+Tilaajavarikoille tai muuten vahvasti julkisesti toteutetuille varikoille ei nähdä tarvetta. Isot 
+liikennöitsijät näkevät varikkoasian kilpailuvalttina ja haluavat järjestää itse varikkolataus-
+infran. He eivät halua, että tilaaja edellyttää käyttämään tiettyä liikennöintisopimukseen si-
+dottua varikkosijaintia, eivätkä kannata tilaajavarikkoja. Isojen liikennöitsijöiden mielestä ny-
+kyinen vastuujako on hyvä, koska heillä on hyvin resursseja toteuttaa vastuullaan olevat 
+asiat ja maksimoida oma kilpailukyky. He kokevat, että vastuiden siirto liikennöitsijöiltä pois 
+supistaisi liikennöitsijöiden kilpailutekijöiden määrää. 
+ 
+Sidosryhmähaastatteluiden perusteella HSL voisi mahdollisesti ottaa kuitenkin jonkinlaista 
+roolia liikennöitsijöiden ja sähköverkkoyhtiöiden välisessä keskustelussa tai yhteistyössä. 
+Fasilitoimalla erityisesti pienten liikennöitsijöiden ja sähköverkkoyhtiöiden välisiä keskuste-
+luja HSL voisi omalta osaltaan tukea tarkoituksenmukaisen ratkaisun käyttöönottoa. 
+ 
+HSL voisi myös mahdollisesti auttaa liikennöitsijöitä etsimään uusia varikkosijainteja. Kau-
+pungit eivät mielellään varaa maankäyttöä varikkotoimintaan, eikä aktiivista varikkoalueiden 
+kaavoitusta tehdä. Kaupungit tukevat mielellään joukkoliikenteen toimintaedellytyksiä, 
+mutta bussiliikenteen varikkoja koskien aloitteita ja linjauksia kaivataan HSL:ltä. HSL voisi 
+koordinoida varikkotontteja vuokrattaviksi ja varmistaisi varikkotonttien riittävän 
+[[page 26]]
+26 
+ 
+sähköverkon. Tämä voisi madaltaa kynnystä pienille ja uusille liikennöitsijöille. HSL kävisi 
+keskusteluja kaupunkien ja sähköverkkoyhtiöiden kanssa ennen bussiliikenteen kilpailu-
+tusta, jolloin kilpailutuksessa olisi valmiina mahdollisia varikkosijainteja niitä tarvitseville lii-
+kennöitsijöille. 
+ 
+Lisäksi HSL voisi mahdollisesti arvovallallaan jouduttaa sähköbussien varikkolataukseen 
+liittyviä kaupunkien lupaprosesseja. Kaupunkien lupaprosessit ovat ruuhkautuneita ja tähän 
+on hankala löytää korjausta. Kaupunkien lupaprosessien ruuhkautuminen aiheuttaa mah-
+dollisia haasteita varikkolatausinfran toteutuksen aikataululle, koska yksittäiset muuntajat-
+kin ovat rakennusluvan alaisia rakenteita, jolloin ruuhkautunut lupapalvelu hankaloittaa va-
+rikkojen sähköistämistä. Useat toimijat toivovat tähän parannusta. Toimijat myös toivovat, 
+että kaupunki ei esim. muuntajan rakennusluvan hakemisen yhteydessä edellytä muita toi-
+menpiteitä varikkoalueen kehittämiseen. 
+ 
+ 
+Kuva 8. Sähköbussivarikkojen muuntajat ovat isoja rakennelmia, jotka edellyttävät 
+rakennuslupaa. (Taneli Rasmus, 2022) 
+ 
+Erityisesti kalustovalmistajat ja sähköverkkoyhtiöt kaipaavat lisää keskustelua. Kalustoval-
+mistajat eivät saa riittävästi tietoa HSL:n toiveista ja suunnitelmista liikennöitsijöiden kautta. 
+ 
+Erityisesti toivottiin avointa keskustelua sähköbussiliikenteen ja latauksen haasteista sekä 
+hyviksi koetuista ratkaisumalleista. Tällöin kokemusperäistä tietoa haasteista saadaan ja-
+ettua suuremmalle kuulijakunnalle ja jokaisen ei tarvitse kamppailla yksin samojen haastei-
+den parissa. Sähköverkkoyhtiöt toivoivat keskustelua sähköbussiliikenteen ja varikkolatauk-
+sen vaikutuksista sähköverkon kehittämiseen. 
+ 
+Osa liikennöitsijöistä toivoi kontaktihenkilöitä sähköverkkoyhtiöiden suuntaan. Paikallisilla 
+sähköverkkoyhtiöillä pitäisi olla kontaktihenkilöt sähköbussiliikenteen lataukseen liittyen. 
+Nämä yhteystiedot pitäisi olla myös HSL:n bussiliikenteen kilpailutusasiakirjoissa. 
+ 
+
+[[page 27]]
+27 
+ 
+Useat toimijat korostivat haastatteluissa, että pelastusviranomaisilta toivotaan johdonmu-
+kaisuutta. Tälle hetkellä pelastusviranomaisten kannat ovat hyvin vaihtelevia. 
+2.8 Kilpailutusaikataulut, toimitusajat ja dieselbussien loppukäyttö 
+Kilpailutusten toteuttaminen nykyisellä aikataululla edellyttää liikennöitsi-
+jöiltä ennakoivaa valmistelutyötä. Viimeaikainen maailmanpolitiikka on 
+kuitenkin pidentänyt kaluston ja laitteiston toimitusaikoja.  
+HSL-alueen bussiliikenteen kilpailutuksen aikataulu nähdään enimmäkseen sopivana. Jos 
+liikennöitsijät aloittavat keskustelut hyvissä ajoin sähköverkkoyhtiöiden, kalustotoimittajien 
+ja latauslaitetoimittajien kanssa, niin liikenteen käynnistäminen nykyisessä aikataulussa (14 
+kk) on mahdollista. Tämä vaatii kuitenkin liikennöitsijöiltä valmistelutyötä jo ennen bussilii-
+kenteen kilpailutusten ratkeamista. 
+ 
+Toisaalta osa toimijoista näki, että nykyisen 14 kk kilpailutusajan pidentäminen esimerkiksi 
+18 kuukauteen helpottaisi varikkolatausjärjestelmien toteuttamista ja sähköbussiliikenteen 
+käynnistämistä. Huolta herätti erityisesti se, että pandemian ja Ukrainan sodan vaikutuk-
+sesta kaikkien teknisten laitteiden toimitusajat ovat pidentyneet ja muuttuneet epävar-
+moiksi. Muuntamoa voi olla hankalaa saada alle puolen vuoden. Bussikalustoa on hankala 
+saada vuoden toimitusajalla, erityisesti länsimaisilta valmistajilta. Lisäksi komponenttien ja 
+raaka-aineiden hinnat ovat nousseet. 
+ 
+Osa liikennöitsijöistä toi haastatteluissa esille, että dieselbussit, joilla on vielä käyttöikää 
+jäljellä, pitäisi pystyä jotenkin hyödyntämään myös jatkossa HSL-alueen bussiliikenteessä. 
+Esimerkiksi toimintavarmuutta olisi helppo pitää yllä jättämällä hyväkuntoisia dieseleitä va-
+rikon nurkkaan, mutta HSL:n uudet sanktiosäännöt eivät kannusta tähän. Niitä pitäisi joi-
+denkin haastateltavien mielestä saada käyttää muutenkin satunnaisina vara-autoina, jotta 
+ne pysyvät toimintakuntoisina. 
+ 
+  
+[[page 28]]
+28 
+ 
+3 Kansainvälinen vertailuselvitys 
+Sähköbussivarikkojen kansainvälinen vertailuselvitys tehtiin kohdemaista, joissa ilmastolli-
+set olosuhteet ovat suhteellisen lähellä Suomen olosuhteita. Kohdemaiksi valikoituivat 
+Ruotsi, Norja ja Kanada. Kohdemaista pyrittiin löytämään selvitettäväksi vähintään 100 säh-
+köbussin varikoita. Kukin kohdemaa selvitti varikkotarjonnan ja valitsi vähintään kaksi va-
+rikkoa, jotka selvitettiin tarkemmin haastatteluiden kautta. 
+ 
+Haastatteluissa tiedusteltiin varikkolatausratkaisuista (mm. latauslaitteet ja niiden määrä, 
+lataustehot), varikkolatauksen omistuksesta ja operoinnista, mahdollisista latauksen hallin-
+tajärjestelmistä, varikkosähköliittymän koosta ja yhteistyöstä sähköverkkoyhtiöiden kanssa, 
+keskeisimmistä varikkolatauksen haasteista sekä talven vaikutuksesta sähköbussiliikentee-
+seen ja varikkolataukseen. Ruotsin ja Norjan kohteiden osalta kysymyksiin olivat vastaa-
+massa operaattoreiden edustajat ja Kanadassa joukkoliikenneviranomaiset. Seuraavissa 
+alaluvuissa on esitetty yhteenveto kansainvälisestä vertailuselvityksestä kohdemaittain. 
+3.1 Ruotsi 
+Ruotsin osalta selvitettiin varikot Göteborgissa ja Malmössä. Tällä hetkellä Ruotsissa ei ole 
+varikkoa, jossa olisi yli 100 sähköbussia, mutta siihen suuntaan siirrytään lähitulevaisuu-
+dessa. Ruotsissa useat joukkoliikenneviranomaiset ovat alkaneet ottaa käyttöön sähköbus-
+seja enenevässä määrin. Suuret joukkoliikenneviranomaiset ovat asettaneet tavoitteeksi, 
+että suurin osa busseista on sähköllä toimivia vuosina 2030–2035. 
+ 
+Göteborgin varikolla on noin 50 sähköbussia ja Malmössä noin 95 sähköbussia. Molemmat 
+varikot ovat yhteensä noin 100 bussin avokenttiä, joissa on tankkaus, vuorokausihuolto ja 
+korjaamopalvelut. Ruotsissa sähköbussit eivät tukeudu pelkkään varikkolataukseen, vaan 
+sähköbussiliikennettä varten linjojen varrella on myös muutamia pantografilatauslaitteita. 
+Varikolla lataus hoidetaan molemmissa kohteissa maksimissaan 150 kW kaapelilatauk-
+sena. Göteborgissa on 50 sähköbussia varten varikolla 26 kaapelilatauslaitetta (ei latauk-
+senhallintajärjestelmää) ja Malmössä 95 sähköbussia varten noin 100 kaapelilatauslaitetta 
+(käytössä latauksen hallintajärjestelmä). Göteborgin kustakin latauslaitteesta on kaksi la-
+tausjohtoa, jolloin yksi laite voi ladata yhtä bussia 120 kW tai kahta bussia 60 kW. Varikko-
+latausta varten Göteborgissa on 1500 kW varikkosähköliittymä ja Malmössä 3000 kW va-
+rikkosähköliittymä. 
+ 
+Ruotsissa latauslaitteiden omistus ja operointi vaihtelee kaupungeittain. Göteborgissa ope-
+raattori asentaa, omistaa ja operoi latauslaitteistot varikolla. Malmössä joukkoliikenneviran-
+omainen omistaa ja operoi latauslaitteistot varikolla. Göteborgin varikolla ei ole latauksen 
+hallintajärjestelmää ja kaapelilatauslaitteita on huomattavasti vähemmän kuin ladattavia 
+sähköbusseja. Tämä aiheuttaa varikolla ongelmia työ- ja latausaikojen suunnittelussa. Mal-
+mössä latausjärjestelmät optimoivat latausta dynaamisesti bussien varikolla oloaikojen mu-
+kaisesti. Bussin tullessa varikolle kuljettaja saa viestin mihin sähköbussi pitää pysäköidä. 
+[[page 29]]
+29 
+ 
+Tämän jälkeen latausjärjestelmä käsittelee latauksen automaattisesti. Latauksenhallintajär-
+jestelmä on operaattorin mukaan toiminut hyvin Malmössä. 
+ 
+Kummassakaan kohteessa ei ole ollut haasteita riittävän sähköliittymän saamiseksi vari-
+kolle. Toisaalta Ruotsin kohteissa varikoiden sähköliittymäkoot ovat suhteellisen pieniä 
+(1500 kW, 3000 kW). Göteborgissa kuljettajien koulutus ja vaihteleviin säätiloihin varautu-
+minen on vaatinut totuttelua (mm. suurempi energiamäärän tarve talvella). Sähköbussilii-
+kenteen tehokkuudessa on edelleen kehitettävää. Esimerkiksi latausjärjestelmien käyttämi-
+nen/käyttöönotto on vaatinut ennakoitua enemmän koulutusta. Myös Malmössä erityisesti 
+uusien IT-järjestelmien kanssa on haasteita silloin, kun niitä käyttävät tällaisiin järjestelmiin 
+tottumattomat henkilöt. Haasteita ovat tuoneet myös erilaisten ajoneuvojen ja tuotemerk-
+kien moninaisuus. 
+3.2 Norja 
+Norjan osalta selvitettiin varikot Oslossa ja Hamarissa. Tällä hetkellä Norjassa ei ole varik-
+koa, jossa olisi yli 100 sähköbussia, mutta Oslon Rosenholmin varikko laajenee vuonna 
+2022 yli 100 sähköbussin varikoksi. Rosenholmin varikko on tämän hetken suurin sähkö-
+bussivarikko Norjassa. 
+ 
+Rosenholmin varikolla on noin 60 sähköbussia ja Hamarin varikolla noin 20 sähköbussia. 
+Rosenholmin varikko on yhteensä noin 100 bussin avokenttä, jossa on tankkaus, vuorokau-
+sihuolto ja korjaamopalvelut. Hamar on yhteensä noin 20 bussin katettu varikko, jossa on 
+tankkaus ja vuorokausihuolto. Rosenholmin varikolla lataus hoidetaan maksimissaan 450 
+kW pantografilatauksena ja Hamarissa maksimissaan 100 kW kaapelilatauksena. Rosen-
+holmissa on 60 sähköbussia varten varikolla noin 15 pantografilatauslaitetta (käytössä la-
+tauksen hallintajärjestelmä) ja Hamarissa 20 sähköbussia varten noin 10 kaapelilatauslai-
+tetta (ei latauksen hallintajärjestelmää). Varikkolatausta varten Rosenholmissa on 6050 kW 
+varikkosähköliittymä ja Hamarissa 1200 kW varikkosähköliittymä. 
+ 
+ 
+Kuva 9. Eräällä toisellakin Oslon bussivarikolla Alnabrussa busseja ladataan panto-
+grafeilla. (Henri Miettinen, 2019) 
+ 
+
+[[page 30]]
+30 
+ 
+Rosenholmissa varikkolatauslaitteiden omistaja on operaattori ja Hamarissa joukkoliiken-
+neviranomainen. Hamarissa operaattori kuitenkin operoi ja ylläpitää varikkolatauslaitteet. 
+Hamarin varikolla kustannustehokkuutta haetaan hitaalla kaapelilataamisella. Hamarissa 
+kaapelilataus on tunnistettu paremmaksi varikolla kuin pantografilataus ja Hamarin varikolla 
+siirtyminen sähköbussien varikkolatausjärjestelmään on toiminut sujuvasti. Rosenholmissa 
+taas on valittu pantografilataus varikkolatausratkaisuksi. Tämä tekee varikkotoiminnoista 
+huomattavasti monimutkaisempia kuin tavallisella varikolla. Rosenholmin varikolla suunnit-
+telun on oltava korkealla tasolla, jotta kaikki toimii. Hyvän varikkosuunnittelun lisäksi toimiva 
+sähköbussivarikko vaatii paljon koko toimitusketjulta aina toimittajista ja alihankkijoista päi-
+vittäiseen vuorokausihuoltoon ja lataukseen. 
+ 
+Norjan haastatteluissa korostuivat joukkoliikenneviranomaisten tiukat vaatimukset sähkö-
+bussikalustolle. Tämä rajoittaa tarjonnan määrää ja tällöin operaattori voi joutua valitse-
+maan kalustotoimittajan, jota ei haluaisi. Hamarissa joukkoliikenneviranomaisten tiukat ka-
+lustovaatimukset ovat hankaloittaneet operaattoreiden toimintaa ja Hamarissa on todettu 
+hankituissa sähköbusseissa olevan enemmän vikoja kuin aiemmissa dieselbusseissa. Viat 
+eivät kuitenkaan liity käyttövoimaan, sillä niiden taustalla on enemmän kaluston heikko 
+laatu. Esimerkkejä heikosta laadusta ovat ennenaikainen korroosio, kosteusvauriot, rapis-
+tuvat sähköeristeet, epätasainen renkaiden kuluminen ja kömpelö integrointi lisävarustei-
+siin. Hamarissa talvella sähköbussien toimintasäde on lyhyempi kuin kesällä, mutta siihen 
+varaudutaan muokkaamalla autokiertoja ja latausmääriä. Sähköbussien lämmitys talvella 
+edellyttää myös varajärjestelmiä (esim. dieselkäyttöinen lämmitys talvella). 
+3.3 Kanada 
+Kanadan osalta selvitettiin varikot Ontariossa (3 kpl) ja Québecissa (1 kpl). Tällä hetkellä 
+Kanadassa ei ole varikkoa, jossa olisi yli 100 sähköbussia, mutta tavoitteet joukkoliikenteen 
+sähköistämisestä ohjaavat vähitellen tähän suuntaan. Ontariossa tavoitteena on 40 % vä-
+hennys hiilidioksidipäästöissä laskettuna vuoteen 2030 mennessä ja 80 prosentin vähennys 
+vuoteen 2050 mennessä. Québecin yleisempi tavoite on sähköistää koko bussikalusto vuo-
+teen 2040 mennessä. Lisäksi kaikkien vuoden 2025 jälkeen hankittujen bussien on oltava 
+sähköisiä, jotta ne voidaan rahoittaa. 
+ 
+Ontariossa ja Québecissa sähköbussivarikot ovat vasta rakenteilla. Selvitettävistä vari-
+koista osa on avokenttiä ja osasta löytyy myös sisätiloja busseille. Ontarion kolmella vari-
+kolla on yhteensä noin 500 bussia ja Québecissa yhteensä noin 350 bussia. Varikkotoimin-
+tojen osalta kaikista löytyy tankkaus, vuorokausihuolto ja korjaamopalvelut. Ontariossa säh-
+köbussit eivät tukeudu pelkkään varikkolataukseen, vaan sähköbussiliikennettä varten lin-
+jan varrella on myös pantografilatauslaitteita. Kanadan varikoilla lataus hoidetaan hyödyn-
+täen sekä pantografilatausta (maksimissaan 450 kW), että kaapelilatausta (maksimissaan 
+150 kW). Ontarion kolmella varikolla on varauduttu satoihin kaapelilatauslaitteisiin ja noin 
+10 pantografilatauslaitteeseen. Québecin varikolla toteutetaan lähtökohtaisesti yhtä sähkö-
+bussia kohden aina yksi maksimissaan 150 kW latausmahdollisuus. Latauksen 
+[[page 31]]
+31 
+ 
+hallintajärjestelmä on testattavana. Varikkolatausta varten Ontariossa on varikosta riippuen 
+5 000 kW-20 000 kW varikkosähköliittymät ja Québecissa 20 000 kW varikkosähköliittymä. 
+ 
+Ontariossa ja Québecissä varikkolatauslaitteiden asennus, omistus ja operointi ovat ope-
+raattorin vastuulla. Kanadassa on todettu, että kustannustehokkain tapa ladata sähköbus-
+seja varikoilla on yöllä ja/tai keskipäivällä. Ontariossa ja Québecissä käytetään hallintajär-
+jestelmiä, joiden kautta hoidetaan koko varikon energianhallinta. Bussien pysäköinninoh-
+jaus latausta varten ei ole kuitenkaan vielä käytössä. Tulevaisuudessa ollaan siirtymässä 
+järjestelmään, joka sisältää sähköbussien akkujen varauksen jatkuvan seurannan latauk-
+sen aikatauluttamiseksi sekä siivouksen ja tankkauksen aikataulutuksen. 
+ 
+Sähköverkon osalta Ontarion kolmesta varikosta yksi selviää pienillä muutostöillä (5 MW 
+ennakoitu huippukuormitus). Ontarion toisessa varikossa ennakoitu 10 MW huippukuormi-
+tus edellyttää sähköverkon laajentamista kohtuullisin kustannuksin. Ontarion kolmannessa 
+varikossa ennakoitu 20 MW huippukuormitus edellyttää merkittävän suurta sähköverkon 
+laajennusta. Ontariossa tunnistetut sähköbussien varikkolatauksen haasteet liittyvätkin te-
+hokapasiteetin puutteeseen ja tilan riittävyyteen varikkolatausinfrastruktuurille. Québecissä 
+yhteistyö sähköverkkoyhtiön kanssa on sujunut ja suurempia haasteita ei ole tullut vastaan. 
+ 
+Kanadassa sähköbusseja lämmitetään talvella dieselillä (noin 10 l/100 km) toimintasäteen 
+ylläpitämiseksi. Talviolosuhteissa molemmat kaupungit Ontario ja Québec käyttävät diesel-
+lämmitysjärjestelmää. Dieselin kulutuksen katsotaan olevan suuri ja aiheuttavan enemmän 
+päästöjä kuin dieselmoottorilla, sillä lisälämmityslaitteen päästöille ei ole suodattimia kuten 
+isoilla dieselmoottoreilla. Kanadassa sähköbussien energiankulutus ilman diesellämmitystä 
+olisi lähes kolminkertainen Washington DDOT:n selvityksen mukaan. 
+ 
+[[page 32]]
+32 
+ 
+4 Sähköliittymien kustannukset, toimitusajat ja mahdollisuudet 
+Varikkosähköliittymä voi olla tarpeesta riippuen pienjänniteliittymä (400 V), keskijänniteliit-
+tymä (10 kV tai 20 kV) tai suurjänniteliittymä (110 kV). Pienjänniteliittymästä saatava suurin 
+teho on noin 650–700 kVA. Keskijänniteliittymästä saatava suurin teho on Helsingin ja Van-
+taan alueella 10 000 kVA ja Espoon alueella 15 000 kVA. Suurjänniteliittymästä saatava 
+suurin teho on yli 10 000 kVA.  
+ 
+Kuva 10. Sähköjakeluverkon periaatteellinen rakenne eri jännitealueilla. 
+4.1 Sähköliittymien ja latauslaitteiden kustannukset 
+Tässä alaluvussa selvitetään sähköliittymien ja varikoiden latauslaiteiden kustannuksia. 
+Esitetyt hinnat ovat arvonlisäverottomia hintoja. Eri liittymäkokojen kustannukset eivät ole 
+toisiinsa verrannollisia, sillä liittymien edellyttämät laitteet tarvitsevat jokaiselta sähköverkon 
+tasolta laitteistoa. Varikolla, jossa on suurijänniteliittymä, tarvitaan latauslaitteiden ja liitty-
+män väliin keskijänniteliittymän ja pienjänniteliittymän laitteiston kaltaista laitteistoa käsitte-
+lemään ja jakamaan sähkövirtaa. Eri kustannustasot ovat siis toisilleen päällekkäisiä tai li-
+mittäisiä.  
+4.1.1 Latauslaitteet 
+Alle 22 kW:n latauslaitteista löytyy hintatietoja helposti, mutta näiden latauslaitteiden käyt-
+täminen sähköbussin latauksessa ei ole toimiva ratkaisu, koska lataustehotarve on suuri. 
+Yli 22 kW:n latauslaitteiston hintatietoja ei ole yleisesti saatavilla. Laitetoimittajilta voi erik-
+seen pyytää arviohintoja. Saatujen hintatietojen mukaan 60 kW:n latauslaitteen budjetti-
+hinta on noin 20 000–30 000 € ja 120 kW:n latauslaitteen budjettihinta on noin 30 000–40 
+000 €. Suurempiin latausjärjestelmiin tarvittavan dynaamisen kuormanhallintajärjestelmän 
+
+[[page 33]]
+33 
+ 
+keskimääräinen hintavaikutus on noin 10 000 € (sisältää ohjelmat, järjestelmälaitteet ja 
+käyttöönoton), mutta hinta riippuu myös järjestelmän koosta. Kuormanhallintajärjestelmän 
+tuoma lisäkustannus kokonaishintaan on kuitenkin usein säätöä tuova, kun esim. sähkö-
+verkon rakennetta ja laitteistoa voidaan keventää johtuen pienemmistä huippuvirroista. 
+ 
+Kuva 11. Varikon latauslaitteiston sijainti suhteessa sähköverkkoon. 
+4.1.2 Pienjänniteliittymä 
+Pienjänniteliittymän liittymähintaan sisältyvä liittymäpiste on yleensä kiinteistön tontin ra-
+jalla. Liittymäkaapeleina käytetään yleensä alumiinikaapeleita, joiden hinnat ovat n. 40 €/m. 
+Kaapeleita tulee liittymäkoosta riippuen useampia rinnakkain. Suurimmalla pienjänniteliitty-
+mällä (1000 A) liittymäkaapeleita on viisi rinnakkain, jolloin kustannus on noin 200 €/m. Li-
+säksi kaapelin asennuskustannukset ja suojaputket huomioiden hinnaksi tulee noin 400 €/m 
+viiden liittymiskaapelin tapauksessa. Liittymäpisteestä eteenpäin kustannuksia lisää lataus-
+laitteita syöttävä keskus, latauslaitteiden kaapelit ja latauslaitteet. Pienjänniteliittymässä liit-
+tymän pääkeskus voi toimia myös latauslaitteita syöttävänä keskuksena, jolloin pääkeskuk-
+sen kokonaishinnasta vain osa liittyy suoraan latausjärjestelmään. Jos pienjänniteliittymä 
+käytettäisiin pelkästään latauslaitteita palvelevana keskuksena, n. 15 latauslaitelähtöä si-
+sältävän keskuksen hinta olisi arviolta noin 30 000–40 000 €. 
+ 
+ 
+
+[[page 34]]
+34 
+ 
+ 
+Kuva 12 Pienjänniteliittymän kustannusten muodostumisalue. Liittymän koko on 
+enintään n. 665 kVA, jolloin liittymän hinta on noin 46 000 € (alv 0%) ja liittymäkaape-
+lointi noin 500 €/m.  
+4.1.3 Keskijänniteliittymä 
+Keskijänniteliittymässä liittymähintaan sisältyvä liittymäpiste on sähköverkkoyhtiön sähkö-
+asemalla, johdonvarsiliitynnässä kytkemöllä tai kiinteistön keskijännitekojeistossa (riippuen 
+verkkoyhtiöstä). Liittymän omistaja kustantaa liittämiskohdan takana olevan laitteiston ja 
+vastaa mahdollisista liittymäkaapelin kustannuksista. Liittymäpisteestä eteenpäin kustan-
+nuksia lisää mm. keskijännitekojeisto, muuntajat (20 kV/400V), muuntajien ja latauskeskuk-
+sien väliset kaapelit, latauslaitteita syöttävä keskus, latauslaitteiden kaapelit ja latauslait-
+teet.  
+ 
+Keskijänniteliittymä toteutetaan tyypillisesti ns. rengasliittymänä, jossa on kaksi keskijänni-
+tekaapelia, joista toinen on ns. tuleva kaapeli ja toinen lähtevä kaapeli. Rengasliittymä mah-
+dollistaa sähkön syötön liittymään kahdesta suunnasta, jolloin keskijänniteverkossa tapah-
+tuvat vika- ja huoltokatkokset saadaan minimoitua. Liittymäkaapelina käytettävän kaapelin 
+hinta on noin 100 €/m, jolloin asennuskustannukset ja suojaputket huomioiden hinnaksi tu-
+lee noin 500 €/m/kaapeli. Jos liittymä toteutetaan suoraan sähkölaitoksen sähköasemalta, 
+voidaan liittymä toteuttaa myös yhdellä liittymäkaapelilla. Tällöin ei ole varasyöttömahdolli-
+suutta. 
+ 
+Keskijännitekojeiston hintaan vaikuttaa liittymässä olevien muuntajien määrä. Esimerkiksi 
+5 000 kVA:n liittymässä käytetään tyypillisesti enintään 1600 kVA:n muuntajia, jolloin kes-
+kijännitekojeisto sisältää lähdöt kolmelle muuntajalle. Yhden 1600 kVA:n muuntajalla va-
+rustetun keskijännitekojeiston ja siihen liitetyn latauslaitteita syöttävän sähkökeskuksen (25 
+lähtöä latauslaitteille) budjettihinta on noin 250 000 €. 
+ 
+
+[[page 35]]
+35 
+ 
+ 
+Kuva 13 Keskijänniteliittymän kustannusten muodostumisalue. Liittymän koko on 
+enintään 5 000–15 000 kVA. Liittymän hinta 5 000 kVA liittymällä on noin 80 000–
+100 000 € ja liittymäkaapeloinnin hinta noin 500 €/m. Kiinteistön keskijännitekojeis-
+toon ja muuntajan (1600 kVA) hinta on noin 180 000 €. 
+4.1.4 Suurjänniteliittymä 
+Suurjänniteliittymässä liittymähintaan sisältyvä liittymäpiste on yleensä sähköverkkoyhtiön 
+sähköasemalla, jolloin varikon sijoittaminen sähköaseman läheisyyteen on kustannuste-
+hokkain ratkaisu. Liittymän omistaja (yleensä kiinteistön omistaja) kustantaa liittämiskohdan 
+takana olevan laitteiston ja vastaa mahdollisista liittymäkaapelin asennuskustannuksista. 
+Liittymäpisteestä eteenpäin kustannuksia lisää mm. liittyjän suurjännitekojeisto, muuntaja 
+(110 kVA/20 kVA), keskijännitekojeistot, muuntajat (20 kV/400V), muuntajan ja pääkeskuk-
+sen väliset kaapelit, pääkeskus/latauslaitteita syöttävä keskus, latauslaitteiden kaapelit ja 
+latauslaitteet. 
+ 
+Suurjänniteliittymän kustannuksia lisää edellä mainittujen pien- ja keskijänniteliittymän ko-
+jeistojen ja kaapelien kustannusten lisäksi suurjännitekennot ja 110/20 kV-muuntaja. 20 
+MVA 110/20 kV-muuntajan hinta on n. 300 000 €. Liittymä toteutetaan yleensä kahdella 
+liittymiskaapelilla, jolloin liittymiskaapelien hinnaksi tulee asennustöineen n. 1000 €/m. 
+Suurjänniteasemalle tulevat liittymiskennot kuuluvat myös liittyjän hankintaan, joiden arvo 
+on n. 1 000 000 €. Liittyjän kiinteistöön tulevat suurjännitekojeistot ovat arvoltaan myös n. 
+500 000 €, joten kokonaiskustannukset suurjänniteliittymälle on n. 1,5 M€ + suurjännitekaa-
+pelin kustannukset (n. 1000 €/m) + tehovarausmaksu (n. 10 000 €/MVA).  
+ 
+
+[[page 36]]
+36 
+ 
+ 
+Kuva 14 Suurjänniteliittymän kustannusten muodostumisalue. Liittymän koko yli 
+10 000 kVA. Liittymän tehovarausmaksu on esimerkiksi 15 000 kVA liittymällä noin 
+150 000–350 000 € ja liittymäkaapelointi noin 1 000 €/m. Suurjännitekennot sähkö-
+verkkoyhtiön suurjänniteasemalla noin 1 000 000 € ja suurjännitekojeisto kiinteis-
+tössä noin 500 000 €. Muuntaja 110/20 kV noin 300 000 €. 
+4.1.5 Sähköliittymien kustannusten yhteenveto 
+Kuvassa 15 on esitetty eri sähköliittymätyyppien liittymäpisteet sähköverkossa. Taulukoissa 
+5, 6 ja 7 on esitetty yhteenvetotaulukot pien-, keski- ja suurjänniteliittymistä HSL-alueella. 
+  
+Kuva 15. Eri liittymätyyppien periaatteelliset liittymäpisteet.  
+ 
+
+[[page 37]]
+37 
+ 
+Taulukko 5. Pienjänniteliittymän sulakekoko, teho ja liittymähinta. 
+Sähköverkkoyhtiö Suurin 
+sulakeko 
+Suurin teho Liittymähinta (suurin liittymä) 
+Helen sähköverkko 1000 A 694 kVA 45 000 €, alv 0 % 
+Caruna  960 A 665 kVA 46 450 €, alv 0 % 
+Vantaan Energia 1000 A 694 kVA 46 000 €, alv 0 % 
+ 
+Taulukko 6. Keskijänniteliittymän suurin teho ja liittymähinta. 
+Sähköverkkoyhtiö: Jännite: Suurin teho: Liittymähinta (esim. 5 MVA): 
+Helen sähköverkko 10 kVA 
+20 kVA 
+5 000 kVA 
+10 000 kVA 
+97 500 €, alv 0 % 
+97 500 €, alv 0 % 
+Caruna  20 kV 15 000 kVA Sähköasema: 44 000 €, alv 0 % 
+Kytkemö: 80 000 €, alv 0 % 
+Vantaan Energia 20 kV 10 000 kVA 90 000 €, alv 0 % 
+ 
+Taulukko 7. Suurjänniteliittymän teho ja liittymän tehovarausmaksunhinta. 
+Sähköverkkoyhtiö: Teho: Liittymähinta (esim. 15 MVA): 
+Helen sähköverkko Yli 10 000 kVA 147 000 €, alv 0 % 
+Caruna Oy 
+Caruna Espoo Oy 
+Yli 15 000 kVA 
+Yli 15 000 kVA 
+361 500 €, alv 0 % 
+204 000 €, alv 0 % 
+Vantaan Energia Yli 10 000 kVA 150 000 €, alv 0 % 
+4.2 Sähköliittymien toimitusajat ja mitoitus 
+ 
+Liittymien toimitusaikoihin vaikuttaa liittymän koko ja sijainti. Pienjänniteliittymän saa 
+yleensä alle puolessa vuodessa. Keskijänniteliittymän toimitusaika vaihtelee kuudesta kuu-
+kaudesta kahteen vuoteen. Suurjänniteliittymän toimitusaika voi kestää tapauksesta riip-
+puen 1–5 vuotta. 
+ 
+Varikon sijainnin valintaan vaikuttaa myös liittymän tehotarve, sillä sähkölaitoksen sähkö-
+verkkoa ei suunnitella lähtökohtaisesti vain yhtä käyttäjää varten. Sähköverkko pyritään ra-
+kentamaan alueen kaikki käyttäjät huomioiden. Jos varikon huipputehotarve pystytään kes-
+kittämään yöajalle, saadaan tasapainotettua sähköverkon kuormitusta, jolloin sähköliitty-
+män saaminen olemassa olevan sähköverkon varrelle on helpompaa.  
+ 
+Jos varikon tehotarve on sähköverkon välityskyvyn maksiteho (esim. keskijänniteverkossa 
+10 000 kVA), liittymä täytyy yleensä toteuttaa suoraan sähköverkkoyhtiön sähköasemalta 
+omana liittymänään. Tällöin liittymän rakentamiskustannukset ovat huomattavasti suurem-
+mat, kun etäisyys sähköasemalta nostaa kustannuksia pidemmän liittymäkaapelin rakenta-
+misen takia.  
+ 
+[[page 38]]
+38 
+ 
+Liittymää tilattaessa on tärkeää selvittää todelliset tehotarpeet ja huipputehon käyttöajat, 
+jotta liittymän toteutus sähköverkkoyhtiön näkökulmasta olisi helpoiten toteutettavissa kus-
+tannustehokkaasti. 
+4.3 HSL-alueen varikkojen sähköliittymien mitoitus 
+ 
+Sähköbussien akkukapasiteetti vaihtelee tarpeen ja tarjonnan mukaan. Tähän tarpeeseen 
+ja tarjontaan vaikuttaa liikennöitävän muun muassa linjan tyyppi, kaluston koko, lataustapa 
+ja liikennöintiajat. Esimerkiksi pitkillä runkobussilinjoilla, joita liikennöidään teli- tai nivelbus-
+seilla ja tiheällä vuorovälillä läpi päivän, on joko tarve käytön aikaiselle lataukselle tai hyvin 
+isoille akuille. Nämä isot akut vuorostaan vaatisivat paljon latausta varikolla öisin. Toisaalta 
+lyhyellä liityntälinjalla, jota liikennöidään kaksiakselisella kalustolla ruuhkapainotteisesti, riit-
+tää pienemmät akut. Näitä pieniä akkuja voi ladata ruuhka-aikojen välissä, jolloin bussit 
+tarvitsevat vain vähän latausta varikolla öisin.  
+ 
+Sähköbussien lataustarpeen suuruus on siis osittain HSL:n suunniteltavissa osana linjasto- 
+ja aikataulusuunnittelua. Mitä vähemmän HSL:n suunnittelemilla autokierroilla on taukoja 
+päivän mittaan, ja mitä suurempia bussien päiväsuoritteet ovat, sitä suurempia akkuja bus-
+sit tarvitsevat. Vastaavasti mitä suurempia bussien akut ovat, sitä enemmän sähköbussiva-
+rikolta edellytetään lataustehoa. Poikkeustapauksissa suoritteet voivat olla niin suuria ja lii-
+kennöintiajat niin jatkuvia, että suurien akkujen sijaan on tarkoituksenmukaisempaa siirtyä 
+käytönaikaiseen lataukseen. Sekä suurilla että pienillä akkukoilla on omat vahvuutensa ja 
+heikkoutensa, joiden hyödyntäminen tai välttäminen edellyttää tietoisia suunnitteluratkai-
+suja.  
+ 
+Varikkojen lataustarpeen suunnittelua hankaloittaa, että lähtökohdat bussiliikenteen suun-
+nittelulle voivat muuttua merkittävästi sähköbussivarikkojen latausratkaisujen elinkaaren ai-
+kana. Esimerkiksi paljon lataustehoa edellyttävä runkobussilinja voi korvautua pikarai-
+tiotiellä. Toisaalta vähän lataustehoa edellyttäviä ruuhkapainotteisia linjoja voidaan yhdistää 
+läpi päivän liikennöiviksi runkolinjoiksi, jolloin lataustehon tarve kasvaa. Näitä yhden tai kah-
+den vuosikymmenen päähän ulottuvia linjastoratkaisuja on hyvin hankala ennakoida. Esi-
+merkiksi pikaraitioteiden toteuttaminen riippuu kaupunkien päätöksistä, joihin HSL ei voi 
+kovin merkittävästi vaikuttaa.  
+ 
+Kunkin varikon sähköliittymän mitoituksessa on siis tarpeen huomioida se, että vuosikym-
+menen päästä varikon latauslaitteita voidaan tarvita toisenlaiselle bussiliikenteen kokonai-
+suudelle. Jokaisen varikon kohdalla on syytä soveltaa tapauskohtaista harkintaa, kannat-
+taako sähköliittymää yli- tai alimitoittaa ennakoituun pitkän aikavälin tarpeeseen. Tämän 
+tapauskohtaisen harkinnan lähtökohtina on kunkin varikon mahdollisuudet ja kustannukset 
+eri kokoisille sähköliittymille. Jos esimerkiksi varikolle saa tarvetta suuremman sähköliitty-
+män hyvin pienillä lisäkustannuksilla, ylimitoitus voi olla perusteltua.  
+[[page 39]]
+39 
+ 
+Varikon sähköliittymän mitoitus edellyttää tapauskohtaista harkintaa 
+siitä, millaista liikennettä varikolta liikennöidään, miten liikenne voi muut-
+tua tulevaisuudessa ja miten varikolle saa eri kokoisia sähköliittymiä. Ei 
+ole olemassa yleispätevää nyrkkisääntöä sopivasta liittymäkoosta.  
+Työssä tehtiin karkea tarkastelu HSL-alueen bussivarikoiden tarvitsemien sähköliittymien 
+mitoituksesta. Tarkastelussa lähtökohtana käytettiin sähköbussia, jonka akkukapasiteetti 
+on 450 kWh ja keskikulutus 1,3 kWh/km. Tarkastelussa oletettiin, että sähköbussien akku-
+kapasiteetista käytetään päivän aikana 70 % ennen varikkolatausta, jolloin päivittäinen la-
+taustarve varikolla bussia kohden on 315 kWh. Näillä oletuksilla sähköbussilla voidaan lii-
+kennöidä noin 250 km ja noin 10 h päivässä (keskinopeus 25 km/h) ilman päivän aikana 
+suoritettavaa lisälatausta. Tarkastelu perustuu ainoastaan sähköbussien varikkolatauksen 
+energiankulutukseen, eikä tarkastelussa ole huomioitu varikon muuta energiankulutusta. 
+ 
+Edellä esitettyjen lähtökohtien lisäksi varikkojen sähköliittymän mitoitukseen vaikuttaa säh-
+köbussien ja latauslaitteiden määrä sekä käytettävä latausteho. Tarkastelussa on oletettu, 
+että jokaista sähköbussia kohden varikolla on yksi kaapelilatauslaite ja keskimääräinen va-
+rikkolataukseen käytettävä latausteho on 50 kW / bussi. Näillä oletuksilla pienjänniteliittymä 
+(650 kVA) mahdollistaa yön aikana (6–7 h) 13 sähköbussin lataamisen varikolla, keskijän-
+niteliittymä (5 000 kVA) mahdollistaa 100 sähköbussin lataamisen ja suurjänniteliittymä 
+(20 000 kVA) mahdollistaa 400 sähköbussin lataamisen. Käytännössä keskijännite- ja suur-
+jänniteliittymän sähköverkosta saatavissa olevia tehoja ei voida yksittäisellä varikolla hyö-
+dyntää kuitenkaan maksimaalisesti, koska alueella on todennäköisesti myös muita toimin-
+toja (esim. asuminen, kaupat), jotka vievät osan saatavilla olevasta sähköverkon tehokapa-
+siteetista. 
+ 
+Näin ollen voidaan karkeasti sanoa, että pienjänniteliittymä mahdollistaa korkeintaan 10 
+sähköbussin varikkolatauksen, keskijänniteliittymä korkeintaan 100 sähköbussin varikkola-
+tauksen ja suurjänniteliittymä korkeintaan 400 sähköbussin varikkolatauksen. Tämä siis 
+siinä tapauksessa, että kaikki varikon sähköbussit ovat yhtä aikaa latauksessa ja latausaika 
+yöllä on 6–7 h. Jos busseja on mahdollista ladata varikolla eri aikoina ja käytettävissä oleva 
+latausaika yöllä on pidempi, niin tällöin myös varikolla ladattavien sähköbussien määrä voi 
+olla suurempi. 
+ 
+HSL-alueella bussiliikenteen käytössä olevista 21 varikosta vain neljä (4) on yli 100 bussin 
+varikoita. Näitä ovat Klovin varikko Espoossa (235 bussia), Ojangon varikko Vantaalla (150 
+bussia), Ruskeasuon varikko Helsingissä (220 bussia) ja Pasilan varikko Helsingissä (210 
+bussia). Keskijänniteverkon ollessa hyvin kattava HSL-alueella voidaan karkeasti todeta, 
+että mahdollisia varikon sähköistämisen haasteita varikkolatauksen lisääntyessä syntyy ai-
+noastaan edellä mainituilla neljällä Espoon, Vantaan ja Helsingin varikoilla. Jos edellä mai-
+nittujen bussivarikoiden koko bussikalusto sähköistettäisiin, ei keskijänniteliittymä takaisi 
+riittävää tehotarvetta varikolla, vaan varikoille tulisi saada suurjänniteliittymä sähköbussien 
+[[page 40]]
+40 
+ 
+lataamiseen ja varikon muuhun energiankulutukseen. Vaihtoehtona suurjänniteliittymälle 
+on tehdä liittymä useampana keskijänniteliittymänä, mutta tällöin liittymät joudutaan yleensä 
+vetämään suoraa sähkölaitoksen sähkönasemalta. 
+ 
+Suurimpien varikoiden mahdollisuudet suurjänniteliittymään kartoitettiin karkealla tasolla.  
+Tarkastelu perustuu Fingridin karttapalveluun ja sähkölaitoksilta saatuihin tietoihin. Toteu-
+tusmahdollisuudet, kustannukset ja toteutusaikataulut täytyy tarkastaa tapauskohtaisesti 
+paikalliselta sähköverkkoyhtiöltä. Tarkastelun tulokset on esitetty taulukossa 8. 
+ 
+Taulukko 8. HSL-alueen neljän suurimman varikon mahdollisuudet suurjänniteliitty-
+mään. 
+Varikko Varikon ka-
+pasiteetti 
+(bussia) 
+Lähin suurjänni-
+teasema 
+Suurjänniteliittymän saatavuus 
+Klovi 
+Klovinpel-
+lontie 5 
+235 Turuntien (Valta-
+tie 1) toisella puo-
+lella n. 1,3 km:n 
+päässä, Sinimäen 
+sähköasemalla 
+(Nuijalantie 9) 
+Verkkoyhtiöltä (Caruna) saatujen tie-
+tojen mukaan asemalta on saatavissa 
+15 kVA:n keskijänniteliittymä. Suurjän-
+niteliittymän saatavuudesta ei saatu 
+varmistusta Carunalta. 
+Ojanko 
+Pitkäsuon-
+kuja 2 
+150 Kehä III:n toisella 
+puolella n. 600 
+metrin päässä 
+Suurjänniteliittymä on verkkoyhtiön 
+(Vantaan Energia) mukaan saatavissa 
+Vaaralan sähköasemalta. 
+Ruskea-
+suo, Nau-
+vontie 3 
+220 Ilmalantorilla n. 
+1,2 km:n päässä 
+Suurjänniteliittymä on verkkoyhtiön 
+(Helen) mukaan saatavissa.  
+Pasila 
+Veturitie 25 
+210 Ilmalantorilla n. 
+1,2 km:n päässä 
+Suurjänniteliittymä on verkkoyhtiön 
+(Helen) mukaan saatavissa. Veturi-
+tielle on mahdollista saada suurjänni-
+teliittymä tarvittaessa myös Pasilan 
+sähköasemalta. 
+ 
+Toisaalta voidaan myös todeta, ettei pienjänniteliittymä ole kuin muutamilla yksittäisillä 
+HSL-alueen bussivarikoilla riittävä ratkaisu sähköbussien varikkolataukseen. Näitä ovat ny-
+kyisellä bussimäärällä Hyljekuja 7:n varikko Espoossa Suomenojalla (12 pikkubussia), Ki-
+vikon varikko Helsingissä (10 bussia) sekä Lapinkylän ja Söderkullan varikot (molemmissa 
+5 bussia). Näin ollen keskijänniteverkon laajuus ja vapaana oleva tehokapasiteetti ovat 
+olennaisen tärkeitä asioita HSL-alueen bussivarikoita sähköistettäessä. 
+ 
+Yleisesti voidaan todeta, että riippumatta liittymän koosta, sijainnista ja jännitetasosta, jo-
+kainen liityntä täytyy suunnitella huolella. Suurempien varikoiden latauslaitteistojen tarvit-
+semat liittymätehot ovat niin isoja, ettei voi helposti sanoa mihin liittäminen onnistuu. Pelkän 
+[[page 41]]
+41 
+ 
+alueellisen sijainnin perusteella ei voi tarkemmin ottaa kantaa siihen, kuinka monen sähkö-
+bussin lataaminen varikolla on mahdollista. 
+ 
+Lähtökohta varikkoalueen sähköistämisen suunnittelulle on määrittää ensiksi liikennöinnin 
+kannalta parhaimman paikat, jonka perusteella alueen sähköverkkoyhtiöltä voidaan tiedus-
+tella mahdollisuuksia eri liittymätyyppien toteuttamiseen. Sähköverkkoyhtiöt eivät lähtökoh-
+taisesti jaa olemassa olevan sähköverkkonsa karttoja, joten ulkopuolisen tekemää varikko-
+alueselvitystä sähköverkon kannalta ei käytännössä voi tehdä pienjännite- ja keskijännite-
+liittymien osalta. Sähkölaitokset kuitenkin antavat tietoja liittymämahdollisuuksista, kunhan 
+mahdollisen sähköbussivarikon sijainti on selvillä. Suurjänniteverkon (110 kV) sähköasemat 
+löytyvät Fingridin ylläpitämästä nettipalvelusta, jonka perusteella voidaan karkeasti arvioida 
+suurjänniteliittymän sijainnin parhaimmat toteutusvaihtoehdot. Mitä kauempana varikko 
+suurjänniteverkon sähköasemasta sijaitsee, niin sitä suuremmiksi bussivarikon sähköistä-
+misen kustannukset kasvavat etäisyyden mukaan. 
+ 
+ 
+Kuva 16. Fingridin karttapalvelusta on saatavilla suurjännitesähköasemien ja -verk-
+kojen sijainnit. Lähde: https://fingrid.navici.com/platform/? 
+4.4 Dynaaminen latauskuormanhallinta 
+Dynaaminen latauskuormanhallinta tarkoittaa järjestelmää, joka säätelee kokonaisen bus-
+sivarikon latauslaitteiden tehoa älykkäästi. Dynaamisen hallinnan tavoitteina voi olla latauk-
+sen kohdistaminen tietyille busseille, lataustehojen hillitseminen tai lataustehojen sääntely 
+sähkön hinnan mukaan. Dynaamisen hallinnan tuloksena bussivarikon tarvitsema sähköliit-
+tymä voi olla pienempi kuin ilman dynaamista hallintaa. Lisäksi bussien latauksen suunnit-
+telu helpottuu. 
+ 
+Dynaaminen järjestelmä voi kohdistaa latausta busseille esimerkiksi sen mukaan, miten 
+bussit ovat lähdössä seuraavan kerran liikenteeseen. Aamuyöstä lähtevillä busseilla on vä-
+hemmän aikaa lataukseen kuin vasta aamuruuhkaan lähtevät bussit, jolloin suurin saatavilla 
+
+[[page 42]]
+42 
+ 
+oleva latausteho on hyvä kohdistaa ensimmäisenä lähteviin busseihin. Myöhemmin lähte-
+vien bussien lataustehoa voi laskea, sillä bussin akun lataamisesta täyteen jo tunteja ennen 
+bussin lähtöä ei ole mitään käytännön hyötyä. Myöhemmin lähtevien bussien lataustehojen 
+laskemisella voidaan laskea varikon yhteenlaskettua huipputehoa.  
+ 
+Huipputeho on teho, jolla varikko kuluttaa sähköä suurimmillaan. Jos kaikki latauslaitteet 
+lataavat maksimiteholla, varikon huipputeho on latauslaitteiden määrän ja latauslaitteiden 
+tehon tulo. Varikon sähköliittymää ei kuitenkaan kannata mitoittaa tämän mukaan, jos dy-
+naamisella ohjausjärjestelmällä pienempikin huipputeho riittää. Parhaimmassa tapauk-
+sessa varikko voi dynaamisen kuormanhallinnan turvin välttää kalliin lisäinvestoinnin säh-
+köliittymään ja alentaa sähköverkolle maksettavia tehokustannuksia.  
+ 
+Dynaaminen latauskuormanhallinta edellyttää joitakin tekijöitä, jotta ohjausjärjestelmällä voi 
+saavuttaa hyviä tuloksia. Ensinäkin varikolta liikennöitävien bussien autokierroissa on ol-
+tava riittävän paljon riittävän pitkiä yö- ja päivätaukoja, jotta joidenkin bussien latausaikaa 
+voi kasvattaa ja lataustehoa laskea. Jos kaikki bussit saapuvat samaan aikaan varikolle ja 
+lähtevät sieltä samaan aikaan, dynaamisella hallintajärjestelmällä ei ole toimintaedellytyk-
+siä. Toisekseen bussien liikkeistä ja poikkeustilanteista on oltava riittävästi dataa, jotta hal-
+lintajärjestelmän toiminta ei ole häiriöherkkää. Hallintajärjestelmä voi aiheuttaa enemmän 
+haittaa kuin hyötyä, jos se optimoi latausta liian tarkasti tai ei toimi poikkeustilanteissa. 
+ 
+Eri liittymätyyppien latausmahdollisuuksia on vertailtu aiemmin kohdassa 4.2. mainituissa 
+maksimiliittymätehoissa. Lähtökohdat tarkastelulle ovat seuraavat: 
+ 
+- Sähköbussin akkujen energiakapasiteetti n. 400–500 kWh. Laskelmissa käytetty 
+450 kWh 
+- Sähköbussin keskikulutus 1,0–1,5 kWh/km. Laskelmassa käytetty 1,3 kWh/km 
+- Akkujen kapasiteetista käytetään maksimissaan yleensä enintään n. 70 % ennen 
+latausta, jolloin tarvittava energiamäärä on 70 % x 450 kWh = 315 kWh, jolla ajaa n. 
+242 km.  
+- Jos keskinopeus on n. 25 km/h, niin yhdellä latauksella ajaa n. 9,6 tuntia. 
+ 
+Seuraavissa taulukoissa on arvioitu eri liittymätyypeillä teoreettisesti mahdollistuvia bussi-
+määriä erilaisilla oletuksilla latauksen järjestelyistä. Teoreettinen arvio perustuu maksimite-
+hon käyttämiseen jatkuvasti, mikä ei kuitenkaan käytännössä ole usein mahdollista. Taulu-
+kossa 9 busseja oletetaan ladattavan samanaikaisesti, esimerkiksi yöllä. Taulukossa 10 
+busseja ladataan eri aikoina (esim. vain 50 % busseista on maksimissaan samaan aikaan 
+varikolla), jolloin suurin mahdollinen bussimäärä vähintään kaksinkertaistuu samanaikai-
+seen lataukseen verrattuna. Taulukossa 11 busseja ladataan hyvällä dynaamisella kuor-
+manhallinnalla, jolloin bussien eriaikaisilla lataamisella saadaan hallittua arviolta jopa 50 % 
+edellisen taulukon bussimääristä.  
+ 
+[[page 43]]
+43 
+ 
+Taulukko 9. Eri liittymätyyppien latausmahdollisuudet, kun kaikki bussit ovat samaan 
+aikaan latauksessa. 
+Liittymän 
+tyyppi: 
+Liittymä-
+teho: 
+Latausteho 50 
+kW / 
+bussimäärä 
+Latausteho 100 
+kW /  
+bussimäärä 
+Latausteho 200 
+kW /  
+bussimäärä 
+Pienjännite 
+400 V 
+665 kVA 13 bussia, 
+latausaika 6,3 h 
+6 bussia,  
+latausaika 3,15 h 
+3 bussia,  
+latausaika 1,58 h 
+Keskijän-
+nite 20 kV 
+3 000 kVA 60 bussia,  
+latausaika 6,3 h 
+30 bussia, 
+latausaika 3,15 h 
+15 bussia, 
+latausaika 1,58 h 
+Keskijän-
+nite 20 kV 
+5 000 kVA 
+(yleensä 
+suositeltava 
+maksimi) 
+100 bussia,  
+latausaika 6,3 h 
+50 bussia, 
+latausaika 3,15 h 
+25 bussia, 
+latausaika 1,58 h 
+Suurjän-
+nite 110 kV 
+Yli 10 000 
+kVA, laskel-
+massa 20 
+MVA 
+400 bussia,  
+latausaika 6,3 h 
+200 bussia, 
+latausaika 3,15 h 
+100 bussia, 
+latausaika 1,58 h 
+ 
+Taulukko 10. Eri liittymätyyppien latausmahdollisuudet, kun busseja ladataan eri ai-
+koina ja varikolla ladataan ympäri vuorokauden täydellä teholla. 
+Liittymän tyyppi: Liittymäteho: Bussimäärä 24 h aikana, 
+kun latausenergia 315 
+kWh/bussi 
+Pienjännite 400 V 665 kVA 49 bussia 
+Keskijännite 20 kV 3 000 kVA  225 bussia  
+Keskijännite 20 kV 5 000 kVA (yleensä suositeltava 
+maksimi) 
+380 bussia  
+Suurjännite 110 kV Yli 10 000 kVA, laskelmassa 20 
+MVA 
+1520 bussia 
+ 
+  
+[[page 44]]
+44 
+ 
+ 
+Taulukko 11. Eri liittymätyyppien latausmahdollisuudet, kun busseja ladataan hyvällä 
+dynaamisella kuormanhallinnalla. 
+Liittymän tyyppi: Liittymäteho: Bussimäärä 24 h aikana, 
+kun latausenergia 315 kWh/bussi 
+Pienjännite 400 V 665 kVA 24 bussia 
+Keskijännite 20 kV 3 000 kVA  112 bussia 
+Keskijännite 20 kV 5 000 kVA (yleensä suosi-
+teltava maksimi) 
+160 bussia  
+Suurjännite 110 kV Yli 10 000 kVA, laskel-
+massa 20 MVA 
+760 bussia 
+ 
+Tarkastelun perusteella esim. pienjänniteliittymässä (teoreettinen maksimi latausteho 665 
+kVA) ilman dynaamista kuormahallintaa voitaisiin hyvällä liikennesuunnittelulla latauksia 
+porrastaen ladata arviolta n. 15 bussia. Kun otetaan käyttöön kuormanhallinta, saadaan 
+samalla liittymällä ladattua n. 24 bussia. Jos 24 bussin lataus haluttaisiin hoitaa ilman dy-
+naamista kuormanhallintaa, tarkoittaisi se käytännössä joko kahta pienjänniteliittymää tai 
+keskijänniteliittymän hankintaa.  
+ 
+Yksinkertaistetusti laskettuna pienjänniteliittymillä toteutettuna pelkän liittymän hinta olisi 
+siis kaksinkertainen ilman kuormanhallintaa. Dynaamisen kuormahallinnan tarpeellisuus 
+korostuu suuremmilla bussimäärillä. Pienien bussimäärien latauksessa kuormanhallinnan 
+merkitys on vähäisempi. Dynaamisen hallintajärjestelmän hyödyllisyys riippuu varikkokoh-
+taisista tekijöistä, tarjolla olevien järjestelmien omaisuuksista ja varikoiden laitteistojen yh-
+teensopivuudesta.  
+  
+[[page 45]]
+45 
+ 
+5 Palo- ja pelastusturvallisuus sähköbussivarikoilla 
+Tässä luvussa on selvitetty linja-autoliikenteen sähköistymisen vaikutuksia paloturvallisuu-
+teen. Selvityksessä tutustuttiin kirjallisuuteen koskien sähköajoneuvojen turvallisuutta. Sel-
+vitys perustuu kirjallisuuden lisäksi haastatteluihin ja tutustumiskäynneillä tehtyihin havain-
+toihin. Varikkojen sammutusvesijärjestelyitä selvitettiin vesihuollosta. Saatuja tietoja olivat 
+lähimpien palopostien sijainnit, tyypit ja tuotot. 
+ 
+Haastateltavina olivat varikoiden tekninen henkilöstö tutustumiskäyntien yhteydessä sekä 
+pelastuslaitosten edustajat Keski- ja Länsi-Uudeltamaalta ja Helsingistä. Haastattelut toteu-
+tettiin etäyhteyksillä. Tutustumiskäynnit tehtiin niille varikoille, joilla laajempi sähköautojen 
+käyttö on alkanut tai alkamassa. Varikot kuuluivat kolmelle suurimmalle HSL-alueen liiken-
+nöitsijälle. Varikot edustivat kaupunkialueella sijaitsevia suuria bussivarikoita.  
+5.1 Sähköbussien tekniikka ja turvallisuus 
+Kaikissa linja-autoissa on varastoituna niiden tarvitsema käyttövoima. Eri käyttövoimien 
+kohdalla energian varastointitapa tuo mukanaan omat haasteensa. Kaasun ilmaseokset 
+ovat herkästi syttyviä ja säiliön vaurioitumisesta seuraa räjähdysvaara. Palavat nesteet si-
+sältävät runsaasti energiaa ja palavat suurella teholla.  
+ 
+Sähköbussin akusto eroaa edellä mainituista siten, että se voi itse toimia myös palon sytty-
+mislähteenä. Polttomoottoreissa ja niiden pakokaasujärjestelmissä puolestaan on käytön 
+aikana ja hetken sen jälkeen kuumia pintoja. Kaikkien autojen kohdalla mm. jarrut, laakerit 
+ja sähkölaitteet voivat sytyttää palon. Eri käyttövoimien ajoneuvojen syttymisherkkyyden 
+erot ovat vähäisiä ja sähkökäyttöisten ajoneuvojen palot vaikuttavat muita harvinaisemmille. 
+Tähän tosin voi vaikuttaa tekniikan ja sitä kautta ajoneuvojen tuoreus. 
+ 
+ 
+Kuva 17. Sähköbussin lataus bussin katolle sijoitetulla pantografilla. (Taneli Rasmus, 
+2022) 
+ 
+
+[[page 46]]
+46 
+ 
+Palotehot eri käyttövoimien autojen välillä eivät eroa merkittävästi. Linja-auton palaessa sen 
+sisusteiden ja rakenteiden paloteho on niin suuri, että viereiset ajoneuvot syttyvät palon 
+seurauksena, jos sammutustoimiin tai hätäsiirtoihin ei ryhdytä. Akustot eivät ole erityisen 
+syttymisherkkiä ja tuli leviääkin todennäköisemmin muiden materiaalien välityksellä autosta 
+toiseen. 
+ 
+Bussien akustot eroavat henkilöautojen akustoista kokonsa, tyyppinsä ja sijaintinsa suh-
+teen. Akut koostuvat kennoista, joita kytketään moduuleiksi ja näitä puolestaan akkupake-
+teiksi. Henkilöautojen akkupaketti on tyypillisesti lattiassa. Sähköbussissa on useita akku-
+paketteja, jotka voivat sijaita myös sivuilla tai katolla. Sähköbusseissa akkupaketit ovat si-
+jaintinsa vuoksi alttiimpia törmäyksille. 
+ 
+Linja- ja henkilöautoissa käytetään litium-nikkeli-koboltti-oksidiakkuja (NMC). Sen sijaan li-
+tium-rauta-fosfaattiakkuja (LFP) käytetään lähinnä vain linja-autoissa ja litium-nikkeli-ko-
+boltti-alumiini-oksidiakkuja (NCA) henkilöautoissa. Akkutekniikka kehittyy nopeasti eikä eri-
+laisten akkujen palokäyttäytymisessä ole oleellisia eroja. Haastatteluissa tuli ilmi LFP-akku-
+jen mahdollisesti muita tyyppejä suurempi roiskuvuus. 
+ 
+Sähkö saadaan ajoneuvoihin johtimen avulla, induktiolla tai akkuja vaihtaen. HSL alueen 
+varikoilla käytössä on lataus johdolla. Lataus toteutetaan yhden tai kahden kaapelin avulla. 
+Katolle sijoitetulla automaattisella kytkentälaitteella (ACD) tapahtuva käytönaikainen lataa-
+minen tapahtuu päätepysäkeillä tai terminaaleissa. 
+ 
+ 
+Kuva 18. Varikkolataus kaapeleilla. (Taneli Rasmus, 2022) 
+  
+
+[[page 47]]
+47 
+ 
+5.2 Tulipalot  
+Sähköautojen syttymisen todennäköisyys ei ole muita ajoneuvoja korkeampi. Lataus ei 
+myöskään näytä nostavan paloriskiä, kun se toteutetaan ammattiliikenteen tapaan laaduk-
+kailla latureilla, vaikka pikalataus kuormittaa akkua.1 2 
+ 
+Kennojen lämpenemisen syynä voi olla sisäinen tai ulkoinen oikosulku, ylikuormitus tai -
+jännite, mekaaninen vaurio tai ulkoinen lämpö.3 Lämpökarkaaminen alkaa, kun lämpötila 
+on 80–120 astetta.4 Lämpökarkaamisessa kenno turpoaa ja siitä voi purkautua kaasuja. 
+Lämpökarkaaminen on suhteellisen nopeasti kehittyvä tapahtuma ja akusto todennäköi-
+sesti ehtii syttymään ennen palokunnan paikalle tuloa.  
+ 
+Sähköisen liikenteen kaluston paloriski kasvaa, jos se vaurioituu esimerkiksi liikenneonnet-
+tomuudessa. Muutoinkin vikaantunut kalusto voi sisältää kohonneen paloriskin. Kohonneen 
+riskin ajoneuvo voidaan sijoittaa ns. karanteeniin alueelle, jossa turvaetäisyyksin on estetty 
+palon leviäminen. Karanteenialueilla on valmistauduttu myös jäähdytykseen ja sammutus-
+jäteveden talteenottoon. 
+ 
+Ajoneuvokaluston alkusammutus on pääosin samanlaista käyttövoimasta riippumatta. Poik-
+keuksen tekee kuitenkin akuston lämpökarkaamisesta alkava palo, jonka tehokas alkusam-
+muttaminen on haastavaa. Alkusammutus ei todennäköisesti pysty sammuttamaan sytty-
+nyttä akkupaloa, mutta leviämiseen sillä on vaikutusta. Alkusammutuksella pystytäänkin te-
+hokkaasti estämään muualta alkaneiden palojen leviäminen akustoihin. 
+ 
+Sähkökäyttöisten linja-autojen paloteho ei oleellisesti poikkea polttomoottorikäyttöisten pa-
+lotehosta. Palokaasujen koostumuksessa ei myöskään ole laajoja eroja. Savun fluorivety-
+pitoisuus on kuitenkin korkeampi.5 Sähkökäyttöisten bussien suurin palotekninen ero ver-
+rattaessa muuhun kalustoon on muutoinkin niiden sammutettavuuden haastavuus.  
+ 
+Akustoon edennyt palo on vaikea sammuttaa ja uudelleen syttymisen riski on suuri. Riskin 
+välttämiseksi vaaditaan pitkiä jäähdytysaikoja. Tämä vaikuttaa toiminta-aikaan ja aiheutu-
+van häiriön kestoon. Epävakaa palanut ajoneuvo voi vaatia siirtoon ja seurantaan erikois-
+järjestelyitä. Pitkän jäähdytysajan vuoksi akuston jäähdytysveden tarve on suuri. Vedentar-
+peen on arvioitu olevan noin 10-kertainen verrattuna tavanomaiseen autopaloon. Mikäli va-
+rikko sijaitsee oikein mitoitetun palopostiverkoston alueella, on tarvittavaan palovesivirtaa-
+maan valmistauduttu, eikä yksittäisen auton palo aiheuta erikoisjärjestelyiden tarvetta.  
+ 
+ 
+ 
+1 Bisschop ym., ”Fire Safety of LithiumIon Batteries in Road Vehicles”. 
+2 Brand ym. "Charging of electric cars in parking garages”. 
+3 Sun ym., ”A Review of Battery Fires in Electric Vehicles”. 
+4 ”Hentunen and Jenu - Akkuteknologiat ja sähköajoneuvojen lataus paloturvallisuuden kannalta”. 
+5 Truchot, Fouillen, ja Collet, ”An Experimental Evaluation of the Toxic Gas Emission in Case of Vehicle Fires”. 
+[[page 48]]
+48 
+ 
+5.3 Tulipalojen sammutusvedet ja -jätevedet 
+Varikkokäyntien ja karttatarkasteluiden yhteydessä havaittiin, että kaupunkialueen varikot 
+sijaitsevat alueilla, joilla sammutusvedelle ei yleensä tarvita erityisjärjestelyitä. Riittävän tuo-
+ton omaava paloposti sijaitsee tyypillisesti varikon välittömässä läheisyydessä. Sammutus-
+veden riittävyys on kuitenkin syytä varmistaa varikkolatauksen suunnittelun yhteydessä. 
+ 
+Suuri jäähdytyksen tarve lisää myös sammutusjäteveden määrää. Sammutusjätevedet si-
+sältävät kaikilla käyttövoimilla haitallisia aineita. Akuston suojakotelo estää tai rajoittaa nor-
+maalisti sammutusveden pääsyä suoraan kennoihin. Poikkeuksellisen korkeita pitoisuuksia 
+voi esiintyä silloin, jos akuston sisälle syötetään vettä tai akusto upotetaan veteen.6  
+ 
+Akustojen paloissa sammutusveteen liukenee lähinnä akkumetalleja. Pitoisuudet kasvavat 
+merkittävästi, akustoa jäähdytetään pitkiä aikoja esimerkiksi altaassa. Tällöin vedestä tulee 
+myös vahvasti emäksistä. Altaassa jäähdytys on lähinnä henkilöautoihin käytetty tapa, eikä 
+se sovellu busseihin näiden koon ja akkujen sijainnin vuoksi. 
+ 
+ 
+Kuva 19. Hulevesiviemäröinti altaan kautta purkuojaan. (Taneli Rasmus, 2022) 
+ 
+Sammutusjätevettä hallitaan kahdella tavalla. Mikäli mahdollista, voidaan sammutusjäte-
+vesi ottaa talteen ja käsitellä. Varikoilla pitäisi pyrkiä sammutusveden talteenoton mahdol-
+listamiseen. Toinen vaihtoehto on laimentaa sammutusjätevettä runsaalla vedenkäytöllä si-
+ten, ettei pitoisuus nouse korkeaksi. Mikäli sammutetaan/jäähdytetään alueilla, joissa ke-
+rääminen ei ole mahdollista, on taktiikkana laimennus. 
+ 
+ 
+ 
+6 Mellert ja Welte, ”Risikominimierung von Elektrofahrzeugbränden in Unterir- Dischen Verkehrsinfrastrukturen”. 
+
+[[page 49]]
+49 
+ 
+Suuremmille varikoille on haettu ympäristölupa tai niiden polttoaineen jakelusta on tehty 
+ilmoitus. Tyypillisesti tässä yhteydessä hulevesien käsittely on suunniteltu niin, että sade-
+vesiviemäröinnin voi sulkea tai sadevedet johdetaan ojien tai putkien kautta altaaseen en-
+nen purkua.  
+ 
+Molemmissa suljettavissa hulevesien hallintajärjestelmissä voidaan öljyisen veden lisäksi 
+hallita muutoin haitallisia sammutusvesiä, eikä erityisiä lisäjärjestelyitä yleensä tarvita.  Va-
+rikkolatausta suunniteltaessa on hyvä varmistaa sammutusjätevesien hallinta.  
+ 
+ 
+Kuva 20. Hulevedet johdetaan kokoojaojien kautta purkuojaan. (Taneli Rasmus, 2022) 
+ 
+Sammutus- ja jäähdytysveden määrä voi olla huomattavan suuri. Lisäksi järjestelmää voi 
+samanaikaisesti rasittaa hulevesi. Järjestelmien kapasiteetti riittää rajallisen ajan. Voi olla 
+tarpeellista kuljettaa tehtävän aikana kerätty sammutusjätevesi imuautoilla käsiteltäväksi.  
+ 
+Jotta rakennetut hule- ja sammutusjätevesien hallintajärjestelyt tulisivat käyttöön paloissa 
+ja esimerkiksi vuotovahingoissa, on pelastushenkilöstön tunnettava ne ja niiden edellyttä-
+mät toimenpiteet. Tämä vaatii järjestelyiden kuvaamista kohdekorteissa ja sulkukaivojen, 
+viivytysaltaiden yms. rakenteiden merkitsemistä maastoon. 
+  
+
+[[page 50]]
+50 
+ 
+5.4 Sammutus- ja pelastustyön sähköriskit 
+Sähköautoihin ja erityisesti niiden onnettomuuksiin liittyy sähköiskun vaara. 7 Haastatte-
+luissa tuli esille useita tapauksia, joissa työtehtävissä oli altistuttu sähköiskun vaaralle. Säh-
+köturvallisuus on parhaiten hallittavissa varikko-olosuhteissa, joissa korjaamot luokitellaan 
+korkeajännitetyöalueiksi ja henkilökunta on saanut sähköturvallisuuskoulutuksen. Vaarati-
+lanne-esimerkit liittyivät vaurioihin ja olivat tapahtuneet korjaamon ulkopuolella. 
+ 
+Jotta sähköiskun vaaraan voidaan varautua, pitää kalusto tunnistaa sähköiseksi. Kaluston 
+käyttövoiman merkitseminen selkeästi nopeuttaa pelastustoiminnan alussa tehtävää ris-
+kiarviota. Tällöin voidaan varautua esimerkiksi sähkön ja akkukemikaalien aiheuttamiin ris-
+keihin työturvallisuuden ja pelastamisen näkökulmista. 
+ 
+Kolaritilanteessa ajoneuvon akut tai johdotus voivat vaurioitua. Tällöin onnettomuuden uhrit 
+tai pelastajat voivat altistua sähköiskun vaaralle tai akkukemikaaleille. Ajoneuvojen käyttö-
+voiman tunnistaminen on tärkeää riskin havaitsemiseksi. Sähköajoneuvo pyritään teke-
+mään jännitteettömäksi tai, jos tämän on ajoneuvon asennon tai vaurioiden vuoksi mahdo-
+tonta, huomioidaan sähköinen riski toiminnassa. Kuljettajan kalustotuntemus ja -osaaminen 
+auttavat pelastuslaitosta erilaisten ajoneuvotyyppien kanssa. Kun kuljettaja tuntee kalus-
+tonsa, osaa hän toimia oikein palokunnan saapumiseen saakka ja tukea osaamisellaan pe-
+lastajia näiden työssä. Esimerkiksi kaluston virrattomaksi tekeminen ja akustojen sijainnin 
+tunteminen olisivat hyviä perustaitoja.   
+ 
+Esille tulleet vaaratilanteet liittyivät liikenneonnettomuudessa vaurioituneeseen kalustoon ja 
+latauskaapeleiden vaurioihin. Esimerkiksi talvikunnossapidossa kaapeli voi vaurioitua ja ai-
+heuttaa vaaratilanteen. Latauksen suunnittelussa on syytä huomioida vuodenaikojen vaih-
+telu ja kiinteistöhuollon toiminta.  
+ 
+Sähköinen lataus tuo varikkoalueille runsaasti korkeajännitteisiä rakenteita, joiden vaurioi-
+tuminen voi aiheuttaa riskin. Latauslaitteet sijaitsevat kohdilla, joihin on mahdollista ajautua. 
+Törmäämisen ja sen seurausten riski on syytä huomioida alue- ja pelastussuunnittelussa. 
+Mikäli onnettomuus tapahtuu latauskentällä, on se turvallisuuden vuoksi saatava jännitteet-
+tömäksi. Tämä koskee erilaisia laitteistojen vaurioita, liikenneonnettomuuksia ja tulipaloja. 
+Laitteet on tehtävä jännitteettömiksi ennen kuin turvallinen pelastustyö voidaan aloittaa. La-
+tauskaapelin irrotus ajoneuvon siirtoa varten edellyttää virran katkaisua, jos sitä ei tehdä 
+väkisin vetämällä.  
+ 
+Kaikissa latauslaitteissa on hätäkatkaisin, josta laite saadaan virrattomaksi. Lisäksi lataus-
+laitteistot sisältävät tyypillisesti mahdollisuuden kytkeä laajempi ryhmä tai koko kenttä vir-
+rattomaksi. Nämä ovat kuitenkin tyyppikohtaisia ja kytkimen käyttö voi edellyttää lukittuun 
+ 
+ 
+ 
+7 Hyvönen. ”Sähköautot liikenneonnettomuuspaikalla”. 
+[[page 51]]
+51 
+ 
+korkeajännitetyötilaan menemistä. Palokunta voi käyttää laitteistokohtaista hätäkytkintä yk-
+sittäisten latauslaitteiden virrattomaksi tekemiseen. Jos onnettomuuden tyyppi tai laitteiston 
+vaurio estää kytkimen käytön, pitäisi vastaava toimenpide kyetä tekemään etänä. Suositel-
+tavaa olisi varustaa latausjärjestely keskitetyllä hätäkytkimellä, jolla koko kenttä saadaan 
+virrattomaksi. 
+ 
+ 
+Kuva 21. Latauskaapelit olivat usein jätetty kokoamatta. (Taneli Rasmus, 2022) 
+ 
+ 
+Kuva 22. Sähköbussin huoltoerottimet. (Taneli Rasmus, 2022) 
+
+[[page 52]]
+52 
+ 
+5.5 Varikon henkilökunnan toiminta 
+Jos varikkoalueella tapahtuu onnettomuus tai alkaa tulipalo, siihen reagoi ensimmäisenä 
+yrityksen oma henkilöstö. Henkilöstöllä tulisi olla alkusammutus- ja ensiapukoulutus perus-
+taitoina. Kun operoidaan sähköistetyllä varikolla, tulisi koulutuksessa huomioida sähkötur-
+vallisuus ja etukäteen suunnitellut turvalliset toimintatavat. 
+ 
+Oma henkilöstö pystyy alkusammuttamaan tehokkaasti muualta kuin akustosta alkaneen 
+palon tai ainakin rajaamaan sen leviämistä. Pelastuslaitoksen tehtävä helpottuu oleellisesti, 
+jos palon leviäminen akustoihin pystytään estämään. Henkilöstö pystyy tekemään kentän 
+jännitteettömäksi, opastamaan ja näin nopeuttamaan pelastuslaitoksen tehokkaan sammu-
+tustoiminnan alkua. 
+ 
+Varikolla kalusto on pysäköity tiiviisti ja palo leviää helposti ajoneuvosta toiseen. Leviämi-
+senvaara koskee kaikkia käyttövoimia. Alkusammutuksen lisäksi varikolla tulisi olla valmius 
+siirtää palava ajoneuvo pois rivistä tai sen lähellä oleva kalusto turvaan. Kun palavaa ajo-
+neuvoa ympäröivä kalusto siirretään kauemmas, saadaan työskentelytilaa ja pienennetään 
+palon leviämisen riskiä.  
+5.6 Pelastuslaitoksen toiminta 
+Pelastuslaitos pystyy rajoittamaan palon vaikutuksia tehokkaasti. Pelastusajoneuvoissa 
+paikalle tuotava vesi riittää jäähdytykseen tilanteen alkuvaiheessa ja yksiköillä on valmius 
+ottaa lisävettä paloposteista. Syttyneen akuston sammutus on kuitenkin haastavaa ja jääh-
+dytystä voidaan joutua jatkamaan pitkiä aikoja. 
+ 
+Jäähdytysveden tarve on suuri. Jos vesi altistuu akkukemikaaleille, on hallittava syntyvä 
+sammutusjätevesi. Varikko-olosuhteissa sammutusjätevesi voidaan yleensä kerätä. Muu-
+toin se pitää laimentaa pitoisuudeltaan vaarattomaksi. Sammutusjätevesijärjestelyistä olisi 
+syytä olla selkeä ohjeistus, jotta niitä osataan tositilanteessa käyttää oikein. 
+ 
+Jotta työskentely olisi turvallista, tulee latauslaitteet ja ajoneuvo saada jännitteettömiksi. 
+Pelastuslaitos voi vetää kaapelin irti väkisin, mutta nopeampi ja turvallisempi tapa olisi hä-
+täkatkaisimien järjestäminen. Niiden sijainti ja vaikutusalue tulisi merkitä selkeästi kohde-
+korttiin ja maastoon. 
+ 
+Sähköisten riskien lisäksi sähköisen kaluston paloissa voi tulla tarve korkealla työskente-
+lyyn. Katolla sijaitsevien akustojen jäähdytys voi edellyttää putoamissuojausta. Muutoin 
+sammuttamisen riskit eivät juurikaan eroa muista käyttövoimista. Savukaasut ovat myrkyl-
+lisiä kaikissa ajoneuvopaloissa ja niiltä pitää kaikissa tapauksissa suojautua.  
+ 
+Pelastuslaitokselle voi syntyä tarve siirtää ajoneuvoja suojaetäisyyksien ja työskentelyalu-
+een järjestämiseksi. Myös sammutusjäteveden hallinta voi edellyttää palavan ajoneuvon 
+[[page 53]]
+53 
+ 
+siirtoa. Pelastuslaitoksen omat valmiudet siirron tekemiseen ovat rajalliset. Ajoneuvojen siir-
+rettävyys/hinattavuus tulisi huomioida varikkoa, toimintaa ja kalustoa suunniteltaessa.  
+     
+Pelastuslaitoksella ei ole karanteenipaikkaa, johon vaurioitunut ja syttymisriskin sisältävä 
+sähköinen kalusto voitaisiin siirtää, eikä hinauskalustoa. Yhteiskäyttöiselle karanteenipai-
+kalle on pääkaupunkiseudulla selkeä tarve, kuten myös siirtoihin soveltuvalle kalustolle.  
+5.7 Palo ja pelastusturvallisuuden yhteenveto 
+ 
+Linja-autoliikenteen palo- ja onnettomuusriskit ovat pääosin samoja kaikilla käyttövoimilla, 
+eikä palotehoissa ei ole merkittäviä eroja. 8 9 Palotilanteessa akkukäyttöisten ajoneuvojen 
+erityishaasteet liittyvät sähköturvallisuuteen ja sammutettavuuteen. Akusto syttyy helposti 
+uudelleen ja tilanteen hallinta voi vaatia pitkää jäähdytystä. 
+ 
+Varikoilla ajoneuvot sijaitsevat pääosin ulkotiloissa. Tällöin niiden palotilanteet on huomat-
+tavasti helpompi hallita kuin rakennuksissa tai maan alla. Mikäli pysäkkejä, latausta tai va-
+rikkoja katetaan tai sijoitetaan rajattuihin tiloihin, pitäisi paloturvallisuus ja pelastustoiminta 
+suunnitella yhteistyössä. 
+ 
+Akuston jäähdytysajat ovat pitkiä ja vedenkäyttö suurta. Tällöin myös syntyvän sammutus-
+jäteveden määrä kasvaa. Tämä edellyttää suunnittelua ja tehtyjen sammutusvesi- ja sam-
+mutusjätevesijärjestelyiden riittävyyden arviointia. Kaikilla käyttövoimilla palossa syntyvä 
+savu on vaarallista ja sammutusvesi haitta-aineita sisältävää. Akkukäyttöisen ajoneuvon 
+sammutusvedet ovat tavanomaista myrkyllisempiä niissä tapauksissa, joissa jäähdytysvesi 
+johdetaan akuston sisään. Bussivarikoilla on tyypillisesti valmius hulevesien hallintaan. Va-
+rikot sijaitsevat tyypillisesti alueilla, joissa sammutusvettä on saatavilla. Uusia järjestelyitä 
+ei juurikaan tarvita, mutta nykyiset on huomioitava suunnittelussa 
+ 
+Jännitteiset ajoneuvon osat ja latauslaitteet voivat onnettomuustilanteissa aiheuttaa säh-
+köiskun vaaran, jos riskiä ei tunnisteta ja huomioida toiminnassa. Läheltä piti -tilanteita on 
+ollut. Ajoneuvojen käyttövoiman tunnistaminen ja jännitteettömäksi tekemisen osaaminen 
+on turvallisen työskentelyn edellytys. Virrattomaksi tekeminen ja siten pelastustoiminnan 
+aloitus nopeutuu, kun käytössä on hyvin merkityt ja suunnitellut järjestelyt. 
+ 
+Varikoilla syttyvä palo ja useat muut onnettomuudet voivat edellyttää kaluston siirtoja. Myös 
+pitkittyvä jäähdytys voi olla tarkoituksenmukaista tehdä paikassa, jossa vahingot ja häiriöt 
+saadaan minimoitua. Tämä lisää tarvetta kaluston siirrettävyydelle.    
+ 
+ 
+ 
+8 Lecocq ym., ”Comparison of the Fire Consequences of an Electric Vehicle and an Internal Combustion Engine Vehicle”. 
+9 Andersson ja Sundström, ”Proceedings from 2nd International Conference on Fires in Vehicles – FIVE 2012 September 
+27-28, 2012 Chicago, USA”. 
+[[page 54]]
+54 
+ 
+6 Bussiliikenteen sähköistymisen vaikutukset markkinoihin 
+6.1 Sähköbussiliikenteen alkaminen HSL-alueella 
+Kilpailutettua sähköbussiliikennettä on liikennöity HSL-alueella vuodesta 2019 alkaen. Säh-
+köbussiliikennettä ensimmäisen kerran kilpailutettaessa HSL vaati pantografilla pääte-
+pysäkeillä ladattavia busseja. Samasta kilpailusta alkaen HSL on antanut myös lisäpisteitä 
+päästöttömän kaluston käytöstä liikennöitsijöille. Lisäpisteiden myötä liikenteeseen on 
+saatu erityisesti kaapelilatauksella ladattavia sähköbusseja.  
+Kilpailutettua sähköbussiliikennettä on ollut HSL-alueella vuodesta 2019 
+alkaen. Kilpailujen myötä liikenteeseen on tullut ensisijaisesti varikkola-
+dattavia busseja.  
+Kilpailutusten myötä kaapelilatauksella olevia sähköbusseja ladataan lähinnä liikennöitsijöi-
+den varikoilla. Ensimmäisessä sähköbussiliikennettä tuoneessa tarjouskilpailussa olevia 
+sähköbusseja ladataan myös Leppävaaran terminaalissa, jossa Espoon kaupunki on mah-
+dollistanut sähköbussien käytönaikaisen latauksen myös kaapelilatauksena. Ei ole kuiten-
+kaan kilpailullisesti neutraalia, että kaupunki toteuttaa varikkolatausinvestoinnin ainoastaan 
+yhden kohteen liikennöitsijälle. Nykyisin Leppävaarassa on myös Nobinan sähköbussilii-
+kennettä, mutta kaupunki ei tarjoa latauspalvelua Nobinalle.  
+ 
+ 
+Kuva 23. Busseja kaapelilatauksessa Leppävaaran bussiterminaalissa. (Simo Airak-
+sinen, 2021) 
+ 
+Osassa kilpailuja HSL on edellyttänyt päästöttömällä kalustolla liikennöintiä. HSL on vaati-
+nut joko tiettyä määrää sähköbusseja, tiettyä sähköbusseilla liikennöitävää osuutta, kuten 
+95 prosenttia, tai HSL on vaatinut liikennöintiä täysin sähköbusseilla. Lisäksi muissa tar-
+jouskilpailuissa HSL on antanut lisäpisteitä päästöttömillä sähköbusseilla liikennöinnistä. 
+Tavallisesti kun HSL on vaatinut sähköbusseilla liikennöintiä, HSL on tarjonnut myös, että 
+liikennöitsijä voi halutessaan käyttää HSL:n tarjoamaa sähkölatauspalvelua. HSL on kilpai-
+luttanut sähköbussien latauspalvelun ja siitä vastaa Espoossa Plug-it ja Helsingissä sekä 
+
+[[page 55]]
+55 
+ 
+Vantaalla Destia. Käytännössä liikennöitsijät ovat hyödyntäneet palvelua vain tiheästi liiken-
+nöivillä sähkönivelbussilinjoilla. Lisäksi HSL on kaupunkien kanssa mahdollistanut pääte-
+pysäkkilatauksen Kannelmäessä ja Munkkivuoressa. Silloin kun liikennöitsijä vastaa pääte-
+pysäkkilatauksesta, on tunnistettu vääräksi menettelytavaksi, että liikennöitsijä tilaa sähkö-
+liittymän. Tällöin yhdelle liikennöitsijälle muodostuu monopoliasema sähköliittymään, vaikka 
+samalle päätepysäkille aikanaan liikennöisi sähköbusseilla myös toinen liikennöitsijä. 
+6.2 Kohti täysin päästötöntä joukkoliikennettä 
+Sähköbussiliikennettä on tällä hetkellä lähes kaikilla HSL:n sopimusliikennöitsijöillä. HSL:n 
+liikennettä operoidaan tällä hetkellä 24 eri varikolta. Näistä kahdelta varikolta (Reissu Ruoti 
+ja V-S Bussipalvelut) operoidaan vain pienkalustoliikennettä. 
+ 
+Sähköbusseja on tällä hetkellä HSL-liikenteessä 333. Sähköbusseja liikennöidään 13 eri 
+varikolta. Sähköbusseja on eniten Pohjolan Liikenteen Pasilan varikolla (56 sähköbussia) 
+sekä Nobinan Klovin (55 sähköbussia) ja Roihupellon (53 sähköbussia) varikoilla. Seuraa-
+vaksi eniten on Nobinan Rajatorpan (43 sähköbussia) ja Helsingin Bussiliikenteen Ojangon 
+(35 sähköbussia) varikoilla. Nobinan Rajatorpan ja Klovin sähköbusseista 44 on sähkönivel-
+busseja. Edellä mainituilla varikoilla on sähköliittymän kooksi riittänyt keskijänniteliittymä. 
+ 
+Pienemmillä sähköbussivarikoilla riittää sähköbussien kooksi pienjänniteliittymä. Lisäksi vii-
+meistään vuodesta 2023 alkaen Tammelundin Liikenteen Tattarisuon varikolla on todennä-
+köisesti tarve kasvattaa sähköliittymän kokoa keskijänniteliittymään. Pohjolan Liikenteen 
+Kirkkonummen ja Laukkosken varikoilla on todennäköisesti myös keskijänniteliittymä, 
+vaikka kaluston latausta riittävästi ajallisesti jakamalla saattaa teoriassa onnistua myös 
+pienjänniteliittymä. Tämä edellyttäisi sähköbussien latausta myös merkittävässä määrin 
+päiväaikaan ruuhka-aikojen välissä. 
+ 
+Pitkällä aikavälillä vähitellen kaikki bussit ovat päästöttömiä, näillä näkymin tällä vuosikym-
+menellä ainakin vielä sähköbusseja. Mahdollisesti tulevaisuudessa vety voi olla mahdolli-
+nen käyttövoimavaihtoehto, mutta sen yleistyminen kaupunkiliikenteessä on epätodennä-
+köistä ainakin vielä 2020-luvulla. 
+Pitkällä aikavälillä vähitellen kaikki bussit ovat päästöttömiä.  
+Sähköbusseja on toistaiseksi eri varikoilla enimmillään noin 60.  
+Kun sähköbussien määrä kasvaa yli kymmenen (10), on tarve siirtyä 
+keskijänniteliittymään. Kun sähköbusseja on yli 100, tarvitaan joko use-
+ampia keskijänniteliittymiä tai suurjänniteliittymä. 
+Yli 100 sähköbussin varikolla on tarve kasvattaa sähköliittymän kapasiteettia joko siirtymällä 
+suurjänniteliittymään tai useampaan keskijänniteliittymään. HSL-alueella on yli 100 bussin 
+varikkoja neljä (4): Nobinan Klovin varikko, Pohjolan Liikenteen Ilmalan varikko, Helsingin 
+[[page 56]]
+56 
+ 
+Bussiliikenteen Ruskeasuon varikko ja Ojangon tilaajavarikko. Lisäksi Nobinalla on Roihu-
+pellossa noin 100 bussin varikko, mutta varikko on jakautunut kahteen eri kiinteistöön. 
+ 
+Aivan pienimmillä varikoilla riittää jatkossakin pienjänniteliittymä sähköbussien lataa-
+miseksi. Keskijänniteliittymään on tarve siirtyä, mikäli varikoilla on sähköbusseja vähintään 
+10–14 ja enimmillään 100 sähköbussia. Tarve siirtyä keskijänniteliittymään on kuudella va-
+rikolla. 
+ 
+Sähköbussiliikennettä on toistaiseksi liikennöitsijöillä melko maltillisesti. Nykyisen sähkö-
+bussiliikenteen laajuudella kaikilla isoilla liikennöitsijöillä sähköliittymään kokoon riittää kes-
+kijänniteliittymä. Pienemmillä liikennöitsijöillä on todennäköisesti toistaiseksi riittänyt pien-
+jänniteliittymä, mutta Tammelundin Liikenteellä on tarve siirtyä keskijänniteliittymään sen 
+voittamien kilpailutusten myötä, mikäli se liikennöi kaikkia voittamiaan sähköbussilinjoja ny-
+kyiseltä varikolta. 
+ 
+Investointien osuus kasvaa sähköbussiliikenteen määrän kasvaessa. Lisäksi siirtyminen 
+keskijänniteliittymään voi olla osalle liikennöitsijöistä haastavaa. Toisin kuin pienjänniteliit-
+tymässä, keskijänniteliittymän hinta on noin 90 000–125 000 euroa, minkä lisäksi keskijän-
+niteliittymässä liittymän omistaja kustantaa liittymiskohdan takana olevan laitteiston ja vas-
+taa liittymiskaapelin kustannuksista. Liittymäpisteestä eteenpäin kustannuksia lisää mm. 
+keskijännitekojeisto, muuntajat (20 kV/400V), muuntajien ja latauskeskuksien väliset kaa-
+pelit, latauslaitteita syöttävä keskus, latauslaitteiden kaapelit ja latauslaitteet. Kaapeloin-
+nista aiheutuvat kustannukset ovat noin 300 eur/m. Liikennöitsijälle aiheutuvaan kokonais-
+kustannukseen vaikuttaa merkittävästi liittymispisteen sijainti suhteessa varikkoon. Siten 
+kustannukset voivat vaihdella merkittävästi eri varikoille. 
+ 
+Suurjänniteliittymän kustannukset ovat 150 000–360 000 euroa. Keskijänniteliittymän ta-
+paan liittymän omistajan vastuulla on sähkölatausinfran toteuttaminen ja kustannukset liit-
+tymispisteestä eteenpäin. Keskijänniteliittymästä poiketen tarvitaan lisäksi muuntaja (110 
+kVA/20 kVA). Kokonaiskustannuksiin vaikuttaa merkittävästi liittymispisteen sijainti suh-
+teessa varikkoon. Siten kustannukset voivat vaihdella merkittävästi. Tilanteesta ja sijain-
+nista riippuen voi olla edullisempaa laajentaa sähköliittymien kapasiteettia joko ottamalla 
+toinen keskijänniteliittymä tai siirtymällä suurjänniteliittymään. Kapasiteettia vaiheittain to-
+teuttaen voi todennäköisempi vaihtoehto olla toisen keskijänniteliittymän ottaminen sen jäl-
+keen, kun ensimmäisen kapasiteetti ei riitä. 
+6.3 Vaikutukset liikennöitsijöiden väliseen kilpailutilanteeseen 
+Sähköbussiliikenteen määrän kasvaessa investointien osuus kasvaa merkittävästi. Sähkö-
+bussikalusto on selvästi dieselbusseja kalliimpaa. Sähköbussien investointikustannukset 
+kasvavat kuitenkin melko lineaarisesti sähköbussien määrän kanssa. Suuremmista hankin-
+taeristä voi saada jonkin verran synergiaetua hinnassa ja lisäksi etua esimerkiksi toimitus-
+ajoissa. Varikon sisällä latausinfrastruktuurin kustannukset kasvavat myös melko lineaari-
+sesti sähköbussien määrän kanssa. Kuitenkin esimerkiksi muuntajien tarve tai suurempaan 
+[[page 57]]
+57 
+ 
+sähköliittymän kokoon siirtyminen tuo lisäkustannuksia, jotka eivät ole lineaarisia sähkö-
+bussien määrän kanssa. 
+ 
+Todennäköisesti suurilla liikennöitsijöillä on hyvä kilpailuasema sähköbussiliikenteen mää-
+rän kasvaessa. Suuret liikennöitsijät saavat paremmin rahoitusta ja seudulla nykyisin toimi-
+vien liikennöitsijöiden omistus on varsin vakaalla pohjalla. 
+Sähköbussiliikenteessä investointien osuus kokonaisliikennöintikustan-
+nuksista on suurempi kuin dieselbusseilla. Nykyisellä korvausmallilla ra-
+hoituksen tarve kasvaa, mikä voi vaikuttaa liikennöitsijöiden kilpailuun. 
+Pienillä liikennöitsijöillä haasteena voi olla rahoituksen riittävyys ja muut, esimerkiksi suun-
+nitteluun ja lupakäytäntöihin liittyvät resurssit. Rahoituksesta aiheutuvat kustannukset voi-
+vat olla suuria, koska investointitarve sopimuskauden alkaessa on suuri. Pienten liikennöit-
+sijöiden etuna on kuitenkin tavallisesti ketteryys ja joustavuus. Pienet liikennöitsijät tekevät 
+todennäköisemmin enemmän yhteistyötä keskenään ja myös muiden toimialojen yritysten 
+kanssa. Pienet liikennöitsijät saattavat etsiä yhteistyöratkaisuja muiden latauspalvelua tar-
+joavien yritysten kanssa. Lisäksi ne ovat aiemmin vuokranneet herkemmin varikkotilaa 
+muille yrityksille. Pienet liikennöitsijät saattavat todennäköisemmin tehdä yhteistyötä säh-
+köbussiliikennettä koskevissa kilpailuissa sekä kalusto- ja latausinfrastruktuurin hankin-
+noissa. 
+ 
+Pienemmät liikennöitsijät voivat olla kilpailullisesti erilaisessa asemassa, koska siirtyminen 
+keskijänniteliittymään voi tuoda eri liikennöitsijöille erilaisia kustannuksia sen mukaan, 
+kuinka kaukana sähköliittymän liittymispiste on suhteessa varikkoon. Vastaava tilanne syn-
+tyy suurilla liikennöitsijöillä suurjänniteliittymien osalta. Sekä keskijännite- että suurjännite-
+liittymissä varikon sijainnista suhteessa sähköliittymään voi syntyä merkittävää kilpailuetua. 
+Riittävän suuren sähköliittymän saamisesta voi syntyä myös uusi aiempaa suurempi kynnys 
+seudun ulkopuolisille liikennöitsijöille tulla HSL-alueen linja-autoliikenteen markkinoille. 
+Tämä voi vähentää kilpailun määrää HSL-alueella, mikäli seudulla toimivat yritykset tunnis-
+tavat, että kynnys tulla markkinoille on aiempaa suurempi.  Lisäksi seudulla toimivilla yrityk-
+sillä voi olla aiempaa suurempi kynnys perustaa uusia keskikokoisia varikkoja seudun si-
+sällä. Kuitenkin esimerkiksi Pohjolan Liikenteestä voidaan havaita, että kehyskunnissa on 
+mahdollista olla useampia pieniä varikkoja. Useimmilla Pohjolan Liikenteen kehyskuntien 
+varikoillakin on tosin pitkä historia varikkokäytössä ja Pohjolan Liikenne on saanut varikot 
+yrityskauppojen myötä. On mahdollista, että osa liikennöitsijöistä perustaa aiempaa enem-
+män pienempiä satelliittivarikoita, mikäli pienjänniteliittymä riittää sähköbussien lataukseen. 
+ 
+Sähköbussivarikoiden sähköistymisellä ei ole vaikutuksia uusien varikkojen perustamiseen 
+liittyvään sääntelyyn. Yli 50 bussin varikot edellyttävät käyttövoimasta riippumatta ympäris-
+tönsuojelulain mukaista ilmoitusmenettelyä. Jos yli 50 bussin varikot sijaitsevat 
+[[page 58]]
+58 
+ 
+pohjavesialueella, ympäristöpalvelulaki edellyttää ympäristöluvan hakemista. Ilmoitusme-
+nettely on jonkin verran kevyempi kuin ympäristölupamenettely, vaikka ilmoitus käsitellään-
+kin samoin kuin ympäristölupahakemus. Ilmoitus on tehtävä vähintään 120 vuorokautta en-
+nen toiminnan aloittamista. Mikäli ilmoituksessa on esitetty riittävän tarkat tiedot toimin-
+nasta, voi toiminnanharjoittaja aloittaa toiminnan, vaikkei viranomainen olisi ehtinyt antaa 
+päätöstä. Sähköbussivarikot synnyttävät kuitenkin vähemmän ympäristöhaittoja kuin die-
+selbussivarikot, jolloin kaupungit saattavat olla sallivampia uusien bussivarikkojen sijoitta-
+misessa lähelle muuta maankäyttöä.  
+Suurten liikennöitsijöiden etu on todennäköisesti parempi rahoitusasema 
+ja kyky investoida. Pienten liikennöitsijöiden etuna voi olla joustavuus ja 
+suurempi halukkuus yhteistyöhön eri toimijoiden kanssa. 
+Sähköliittymien toimitusajat voivat vaihdella, mikä voi tuoda haastetta liikennöitsijöille. Eri-
+tyisesti tämä voi muodostua ongelmaksi keskijännite- ja suurjänniteliittymien osalta. Toimi-
+tusajat voivat olla paikoin pidempiä kuin mitä on aikaa liikenteen ratkaisemisesta liikenteen 
+käynnistymiseen. 
+ 
+Riskejä investoida varikkojen latausinfrastruktuurin kuitenkin vähentää se, että seudulla voi 
+ennakoida olevan tulevaisuudessakin sähköbussiliikennettä. Varsinkin isompien varikkoin-
+vestointien elinkaari on noin 20–30 vuotta. Vaikka sopimusajat ovat lyhyempiä, hyvällä  va-
+rikolla, jolla on sähköbussien latausinfrastruktuuri, on arvoa myös sopimuskauden jälkeen. 
+Toisaalta riskiä investoida varikkoihin voi lisätä muut muutokset toimintaympäristössä, ku-
+ten se, että tilaaja siirtyisikin nopealla aikataululla enemmän kohti tilaajavarikkoja. 
+ 
+Viime vuosina isojen liikennöitsijöiden omistus on vaihtunut. Vuoden 2021 lopussa CapMan 
+Infra on hankkinut Koiviston Auton (Metsäpietilä), johon myös Helsingin Bussiliikenne kuu-
+luu. Brittiläinen infrastruktuurirahasto Basalt on puolestaan ostanut Nobinan vuoden 2022 
+alussa ja Nobina on siten poistunut Tukholman pörssistä. Tällä hetkellä HSL-alueella liiken-
+nöivä kolmas suuri liikennöitsijä, Pohjolan Liikenne, on puolestaan valtion omistaman VR-
+konsernin omistuksessa. 
+ 
+Muutoksia yritysrakenteissa voi tapahtua sen vuoksi, että investointi- ja pääomatarve kas-
+vavat sähköbussiliikenteeseen siirryttäessä. Esimerkiksi vuonna 2022 CapMan Infra on os-
+tanut Tampereella toimivan Pirkanmaan Tilausliikenteen osaksi Koiviston Auto -konsernia. 
+Lease Deal Group puolestaan omistaa merkittävän vähemmistöosuuden Vekka Groupista. 
+Mikäli linja-autoalalle tulisi uusia pääomasijoittajia yrityksiin, jotka eivät toimi HSL-alueella, 
+voisi se mahdollisesti lisätä myös kilpailua. Mahdolliset pääomasijoittajat voivat haluta kas-
+vattaa liiketoimintaansa, mikä voi lisätä kilpailua. 
+ 
+[[page 59]]
+59 
+ 
+6.4 Yhteenveto sähköbussiliikenteen määrän kasvusta markkinoiden toimintaan 
+Seuraavassa taulukossa on koottu sähköbussiliikenteen määrän kasvun vaikutuksia mark-
+kinoiden toimintaan. 
+Taulukko 12. Sähköbussiliikenteen määrän kasvun vaikutukset markkinoiden toimintaan. 
+Tekijä Kalustoinvestoinnit Lataus- 
+infrastruktuuri 
+Sähköliittymät 
+Isot  
+liikennöitsijät 
++ 
+Isoilla liikennöitsi-
+jöillä pieniä parem-
+mat valmiudet saada 
+investointeihin rahoi-
+tusta. 
++ 
+Isoilla liikennöitsi-
+jöillä pieniä parem-
+mat valmiudet saada 
+investointeihin rahoi-
+tusta. 
++/- 
+Isoilla varikoilla tarve 
+sähköliittymän kapa-
+siteetin merkittävään 
+kasvattamiseen. Va-
+rikon sijainnin suhde 
+liittymispisteeseen 
+vaikuttaa kustannuk-
+siin. 
+Pienet  
+liikennöitsijät 
+- 
+Pienillä liikennöitsi-
+jöillä voi olla haas-
+teita, koska sähkö-
+bussiliikenteessä in-
+vestointien osuus on 
+merkittävämpi 
+- 
+Pienillä liikennöitsi-
+jöillä voi olla haas-
+teita, koska sähkö-
+bussiliikenteessä in-
+vestointien osuus on 
+merkittävämpi. 
+- 
+Sähköliittymän kus-
+tannuksiin voi olla 
+vaikea rahoittaa. Va-
+rikon sijainnin suhde 
+liittymispisteeseen 
+vaikuttaa kustannuk-
+siin. 
+HSL:n vaikutus-
+mahdollisuudet 
+Mahdollisesti käyn-
+nistymiskorvauksen 
+käyttöönotolla voi-
+daan kompensoida 
+investointien suu-
+rempaa osuutta 
+Mahdollisesti käyn-
+nistymiskorvauksen 
+käyttöönotolla voi-
+daan kompensoida 
+investointien suu-
+rempaa osuutta 
+ 
+Sidosryhmien 
+yhteistyön tarve 
+ Sähköliittymien ka-
+pasiteetin kasvatta-
+minen sekä lupavi-
+ranomaisten pitkä 
+käsittelyajat tuovat 
+haasteita. Yhteistyön 
+kehittämisellä voi-
+daan mahdollisesti 
+parantaa tilannetta. 
+Voivatko tilaaja ja 
+kaupunki tasoittaa 
+varikon ja sähköver-
+kon sijainnista aiheu-
+tuvaan vaikutukseen 
+kilpailutilanteessa? 
+ 
+ 
+ 
+[[page 60]]
+60 
+ 
+6.5 Mahdolliset jatkotoimenpiteet markkinan ylläpitämiseksi ja parantamiseksi 
+6.5.1 Käynnistymiskorvaus 
+Sähköbussiliikenteeseen siirryttäessä investointien osuus liikennöintisopimuksesta kasvaa 
+ja käytönaikaiset kustannukset alenevat. Sähköbussien hankintahinta on noin kaksinkertai-
+nen dieselbusseihin nähden. Lisäksi sähköliittymästä, keskijännite- tai suurjänniteliitty-
+mästä, sekä muusta latausinfrastruktuurista aiheutuvat kustannukset kohdistuvat sopimus-
+kauden alkuun. Sopimuskauden aikaiset kustannukset puolestaan alenevat, koska energia- 
+ja huoltokustannukset ovat sähköbusseilla dieselbusseja edullisempia. 
+ 
+Käynnistymiskorvauksen lisääminen yhdeksi yksikkökustannukseksi olisi eräs mahdolli-
+suus huomioida investointien suurempi osuus sopimuskauden aikana. HSL:llä on ollut lähi-
+junaliikenteen kilpailutuksessa käynnistymiskorvaus. Vaikka junaliikenteessä tilaaja vastaa 
+kalustosta ja varikosta, varsinkin seudun ulkopuolelta tulevalle liikennöitsijöille aiheutuu 
+kustannuksia sopimuskauden alkaessa mm. rekrytointiin ja toiminnan aloittamiseen liittyen. 
+Toisin kuin junaliikenteessä, bussiliikenteessä liikennöitsijät vastaavat kalustoon ja lataus-
+infrastruktuuriin sekä pääsääntöisesti myös varikkoon liittyvistä investoinneista. 
+Käynnistymiskorvauksen lisääminen yksikkökustannukseksi vastaisi 
+sähköbussien suurempaan investointitarpeeseen. 
+Käynnistymiskorvauksen etuna on, että liikennöitsijöiden rahoituksen hankintatarve alenee. 
+Lisäksi varsinkin pienempien liikennöitsijöiden rahoituksen tarve alenee, mikä voi helpottaa 
+rahoituksen saatavuutta. Tätä kautta liikennöintikustannukset voivat alentua jonkin verran 
+ja tarjouskilpailuihin osallistujien määrä voi kasvaa.  
+ 
+Jos käynnistymiskorvaus maksettaisiin esimerkiksi sen jälkeen, kun sähköbusseilla on lii-
+kennöity suunnitellusti tarjottu taso esimerkiksi 2–3 kuukautta, investointien rahoitustarve 
+alenee merkittävästi. HSL:n kustannukset kuitenkin kasvavat sopimuskauden alkaessa. On 
+kuitenkin mahdollista, että HSL:n kokonaiskustannukset alenevat varsinkin optioita käytet-
+täessä. Optiokaudesta aiheutuisivat jatkossa jonkin verran pienemmät kustannukset, kun 
+investointiin liittyvät kustannukset sisältyvät pääosin varsinaiselle sopimuskaudelle. 
+ 
+Jos käynnistymiskorvaus otettaisiin käyttöön, liikennettä kilpailutettaessa pitäisi hinnan ver-
+tailuperusteena olla vuosittaisen liikennöintikustannuksen sijasta koko sopimuskauden lii-
+kennöintikustannus. Lisäksi käynnistymiskorvaukselle on luontevaa asettaa enim-
+mäisosuus koko sopimuskauden hinnasta, esimerkiksi 10–20 % koko sopimuskauden ar-
+vosta. 
+[[page 61]]
+61 
+ 
+6.5.2 Liikennöintisopimuskausien pidentäminen 
+Sopimuskauden pidentäminen on yksi mahdollisuus, jolla voidaan vastata suurempiin in-
+vestointitarpeisiin. EU:n palvelusopimusasetuksen (1370/2007) mukaan linja-autoliikenteen 
+sopimukset voivat olla enintään 10 vuotta. Palvelusopimusasetus mahdollistaa kuitenkin 
+sopimuskauden pidentämisen enintään 50 prosentilla eli 15 vuoteen, jos liikennöitsijä tekee 
+infrastruktuuriin, liikkuvaan kalustoon tai ajoneuvoihin liittyviä poikkeuksellisen suuria inves-
+tointeja. On kuitenkin hyvä kysymys, missä määrin sähköbusseihin liittyviä investointeja pi-
+detään tulevaisuudessa poikkeuksellisina. 
+6.5.3 Varikoiden omistus ja vaihtuvuus 
+Varikoiden omistus, pysyvyys ja riittävä varikkotonttien saatavuus ovat tärkeitä sähköbus-
+siliikenteen kasvaessa. Jos varikot voivat sijaita samalla paikalla pitkään, mahdollisuudet 
+investoida sähköbussiliikenteen infrastruktuuriin ovat paremmat. Espoossa haasteena ovat 
+varikkojen pysyvyys, kun Suomenojan varikot ovat poistumassa varikkokäytöstä Finnoon 
+metroaseman ympäristön maankäytön kehittyessä. Keskeinen kysymys on, millä tavoin 
+Finnoonniittyyn varattu alue jaetaan eri liikennöitsijöiden kesken sekä millä tavoin huomioi-
+daan mahdollisia uusia toimijoita. 
+ 
+Kilpailutilanteen kannalta on mielenkiintoista, että alueella toimivien suurten liikennöitsijöi-
+den suuret varikot sijaitsevat joko kaupungin, kaupungin omistaman yhtiön tai valtion tontilla 
+tai varikko on tilaajavarikko. Pienet liikennöitsijät omistavat useammin itse varikon tontin ja 
+kiinteistön. Samoin suurten liikennöitsijöiden pienemmät varikot ovat usein yksityisomistei-
+sia tai liikennöitsijöiden omistamia. 
+Varikoiden pysyvyys vaikuttaa merkittävästi investointihalukkuuteen. 
+Muutokset toimintaympäristössä voivat vähentää investointihalukkuutta. 
+Riittävällä varikkotonttien saatavuudella, joissa on lisäksi valmius säh-
+kön saatavuuteen, tilaaja ja kaupungit voivat vaikuttaa kilpailuun. 
+Kilpailun edistämiseksi voi olla eduksi, jos liikennettä kilpailutettaessa HSL voi tarjota yh-
+dessä kaupunkien kanssa tontin, jolle liikennöitsijä voi halutessaan toteuttaa varikon. Tontti 
+olisi luontevaa olla paikassa, jossa on hyvä sähköliittymän saatavuus. Toisaalta jos mikään 
+liikennöitsijä ei ota tonttia käyttöönsä, kaupunkien maankäyttövaraus tehdään turhaan. On 
+kuitenkin mahdollista, että tontti voi olla sähköverkon kannalta sijainniltaan jonkin verran 
+heikompi, mikäli se sijaitsee keskeisten liikenneväylien varrella. 
+ 
+Liikennöitsijät voivat olla halukkaita kehittämään varikkoja myös yksityisiltä ostamille tai 
+vuokraamille tonteille tai kiinteistöihin. Tällöin varsinkin seudun ulkopuolisen liikennöitsijän 
+kannalta olisi tärkeää, että kaupunkien lupaviranomaiset käsittelevät lupa-asiat riittävän no-
+peasti. 
+[[page 62]]
+62 
+ 
+6.5.4 Sähköbussien latausinfrastruktuuriin liittyvien tukien kehittäminen 
+Energiavirasto on kilpailuttanut liikenteen infratukea, jossa yhtenä osa-alueena on ollut pai-
+kallisen joukkoliikenteen latausinfrastruktuurin liittyvät tuet. Tukikilpailu perustuu työ- ja elin-
+keinoministeriön asetukseen. Aiempi tukikilpailu on ollut vuosina 2018–2021. Aiemman tu-
+kikilpailun heikkoutena on ollut, että kilpailussa on pärjännyt sitä paremmin, mitä enemmän 
+latauspisteitä on toteuttanut. Tämä on osaltaan saattanut suosia jonkin verran isompia lii-
+kennöitsijöitä. Toisaalta tuki ei ole ollut suotuisa esimerkiksi keskijännite- ja suurjänniteliit-
+tymien hankintaan, koska investointikustannus latauspistettä kohden on suurempi.  
+ 
+Energiavirastolla on alkanut uusi tukikilpailu, mutta paikallisen joukkoliikenteen latauspis-
+teitä koskevaa osa-aluetta ei ole vielä käynnistetty, koska tukiohjelma on EU:n komission 
+notifioitavana. Työ- ja elinkeinoministeriön (TEM) antamassa uudessa asetuksessa vuosille 
+2022–2025 on esitetty, että sähköbussia koskevassa tukikilpailussa ainoa vertailuperuste 
+olisi tuen määrä. Tämä voi merkittävästi lisätä tuen saajien määrää, koska todennäköisesti 
+pienet ja keskisuuret yritykset pärjäävät kilpailussa jatkossa suuria liikennöitsijöitä parem-
+min. Pienillä liikennöitsijöillä liikennettä on vähemmän ja siten tuen tarve on pienempi. Pie-
+nempi tuen määrä puolestaan lisää mahdollisuuksia saada tukea.  
+ 
+Työssä tehtyjen haastatteluiden perusteella on tunnistettu, että sähköbussiliikenteen suuret 
+investoinnit kalustoon ja latausinfrastruktuuriin on erityisesti pienemmille liikennöitsijöille 
+suurempi ongelma. Rahoituksen saatavuus, hinta ja ehdot voivat muodostaa herkemmin 
+esteen pienille liikennöitsijöille. Suurilla liikennöitsijöillä on todennäköisesti nykyisin parem-
+mat mahdollisuudet rahoituksen saatavuudelle. Energiaviraston tukikilpailu voi siten jat-
+kossa helpottaa pienten ja keskisuurten liikennöitsijöiden tilannetta latausinfrastruktuurin 
+osalta. Haasteena on, että latausinfrastruktuurin investoinnit ovat selvästi kalustoinvestoin-
+teja pienemmät. 
+ 
+Sähköbussiliikenteeseen siirtymisen kannalta kilpailua eniten edistävä tuki olisi sellainen, 
+joka tasoittaa liikennöitsijöille keski- ja suurjänniteliittymien sijainnista aiheutuvia kustannuk-
+sia. Mahdollisesti liikenteen tilaaja tai kaupunki voisi tarjota keskijännite- tai suurjänniteliit-
+tymän eri liikennöitsijöiden varikoille esimerkiksi 50 metrin päästä varikosta, jos tontti on 
+asemakaavan puolesta varikkoon kelpaava. Kaupunki voisi osallistua sähköverkon vahvis-
+tamisen kustannuksiin esimerkiksi muun kunnallistekniikan rakentamisen yhteydessä. Jos 
+investointi on kaikille liikennöitsijöille sama, tasoittaa se kilpailuasetelmaa. 
+6.5.5 Liikenteen kilpailuttamisen aikaistaminen 
+Liikennöintiä koskevat kilpailut ratkaistaan nykyisin 14 kk ennen liikennöinnin alkamista. 
+Aika voi olla liian lyhyt sähköbussien kalustohankintaan ja varikkojen kehittämiseen liittyen. 
+Haastatteluissa on tullut ilmi, että ajallisesti merkittäviä pullonkauloja voi syntyä myös liitty-
+mien toteuttamisessa, vahvistamisessa ja liittymäkoon kasvattamisessa sähköverkkoyh-
+tiöiltä sekä varikkojen kehittämiseen tarvittavien lupien saamisessa kaupungeilta. Lisäksi 
+[[page 63]]
+63 
+ 
+on tarve varata aikaa varikkojen ja latausinfrastruktuurin kehittämisen suunnitteluun, toteu-
+tukseen ja lupien käsittelyyn.  
+ 
+Sähköbussiliikenteeseen siirtymisen ajallisia pullonkauloja on tarpeen seurata. Voi olla pe-
+rusteltua, että liikenteen kilpailutuksia aikaistetaan, kunnes kaluston saatavuus on parantu-
+nut ja suuri osa seudun varikoista on sähköistetty. Seudulle tulevien mahdollisten uusien 
+liikennöitsijöiden kannalta liikenteen aikaisempi kilpailuttaminen voi olla tärkeää tulevaisuu-
+dessakin. HSL:n kannalta ei ole eduksi, jos liikenteen myöhäinen kilpailuttaminen heikentää 
+uusien liikennöitsijöiden mahdollisuuksia tulla markkinoille. 
+ 
+Siirtymävaiheessa voidaan sallia sopimuskauden alkaessa myös muun kaluston käyttö, mi-
+käli liikennöitsijä voi osoittaa, että viivästykset eivät ole siitä riippuvia. Poikkeamat sanktioi-
+den välttämisessä on tarve määritellä tarkkaan ja perustelut voivat liittyä esimerkiksi kalus-
+ton toimitusaikataulun venymiseen tai kaupunkien lupaprosessiin. Pitkällä tähtäyksellä poik-
+keavan kaluston käytön sallimisella siirtymäkaudella on pienempi merkitys, kun käytettykin 
+kalusto on jo pääosin sähköbusseja. Mikäli kaluston toimitusajat ovat tulevaisuudessakin 
+pitkiä, siirtymävaiheessa voidaan sallia esimerkiksi keski-iältään vanhemman kaluston 
+käyttö. Lyhyellä aikavälillä tähän saattaa liittyä liiketoimintariskiä, kun dieselkaluston kus-
+tannusrakenne on erilainen kuin sähköbussien. Todennäköisesti sähköbussien kustannus-
+rakenteen vuoksi liikennöitsijällä on ilman sanktioitakin mahdollisimman suuri intressi säh-
+köbussien saamiseen liikenteeseen mahdollisimman nopeasti. 
+Sähköbussien toimitusajat sekä latausinfrastruktuurin toteuttamiseen liit-
+tyvät pullonkaulat puoltavat liikenteen aiempaa kilpailuttamista.  
+Liikenteen aiemmin kilpailuttamisen haasteena on, että tilaajan on tehtävä liikenteen suun-
+nittelua aiemmin. Ennen liikenteen alkua voi todennäköisemmin tapahtua muutoksia maan-
+käytössä ja palveluissa, kuten kouluverkoston muutokset, mikä voi aiheuttaa todennäköi-
+semmin muutoksia ennen sopimuskauden alkua. Varsinkin pienissä kohteissa muutosten 
+suhteellinen osuus voi olla suurempi. 
+6.5.6 Kilpailutettavien kohteiden monipuolisuus 
+Liikennettä kilpailutettaessa kilpailutilannetta edistää varsinkin pienempien haastateltujen 
+liikennöitsijöiden perusteella se, että on riittävästi tarjolla myös pieniä ja keskisuuria kohteita 
+(enintään 10 bussia). Tämä on eduksi myös HSL:n kannalta, koska tällöin saadaan useam-
+pia tarjouksia kohteisiin. Toisaalta pienet liikennöitsijät voivat osallistua myös jonkin verran 
+suurempiin (enintään 20 bussin) kilpailutuksiin, mikäli tekevät yhteistyötä. 
+ 
+HSL voi arvioida mahdollisuuksia muodostaa nykyistä enemmän pieniä ja keskisuuria koh-
+teita varsinkin, jos se ei aiheuta merkittävää tehokkuuden heikentymistä liikenteen tuotan-
+nossa. Kohdekoon määrittelyssä pitää aina käyttää tapauskohtaista harkintaa. Pieniä 
+[[page 64]]
+64 
+ 
+kohteita on mielekästä muodostaa silloin, kun kohteen liikenteestä ei ole saatavissa tehok-
+kaampaa osana isompaa kokonaisuutta. Tämä toteutuu käytännössä silloin, kun yksittäi-
+sellä linjalla ei ole esimerkiksi yhteisiä päätepysäkkejä muiden linjojen kanssa.  
+Monipuolisen kilpailutilanteen säilyminen edellyttää, että on riittävästi 
+erikokoisia kohteita kilpailutettavana. Liikennettä kilpailutettaessa on 
+huomioitava myös alueen ulkopuolisten liikennöitsijöiden mahdollinen 
+valmius tulla markkinoille. 
+Sähköbussiliikenteen kannalta on myös olennaista, että kaikissa kohteissa olisi riittävästi 
+myös ruuhkaliikennettä (vähintään 20 % automääristä) sähköbussien päivän aikaisen la-
+tauksen mahdollistamiseksi. Tällöin sähköbussien lataus ei muodosta lisäautotarvetta. Jos 
+kohteessa ei ole riittävästi ruuhkaliikennettä ja kaluston kierrättäminen päivällä varikkola-
+tauksessa ei ole mahdollista, liikennöitsijöiden pitää mahdollisesti hankkia lisäkalustoa kil-
+pailutuskohteeseen latauksen mahdollistamiseksi. 
+ 
+Liikennöitsijöiden toiveena ei ole suorittaa pantografilla pikalatausta linjojen pääte-
+pysäkeillä, vaan ennemminkin toiveena on suorittaa tarvittaessa sähköbussin lataus päi-
+vällä vähintään 30 minuutin pituisena kaapelilatauksena kuljettajan taukoon yhdistettynä.  
+Jos sähköbusseja ei vaadita, vaan ainoastaan annetaan lisäpisteitä eikä kalusto ole tavan-
+omaisesta poikkeavaa, todennäköisesti lisäkalustoa ei kuitenkaan hankita, vaan käytetään 
+aiempaa dieselkalustoa täydentävänä kalustona tai kalustoa kierrätetään. 
+ 
+Bussiliikenteen sähköistyessä koko päivän samalla vuorovälillä liikennöivät bussilinjat on 
+haastava sähköistää, koska ruuhkaliikenteen puute ei mahdollista sähköbussien kierrättä-
+mistä päivällä varikolla latauksessa. Tällöin ennen ”ilmaiset päivätunnit” eivät välttämättä 
+olekaan jatkossa enää ”ilmaisia”, vaan kustannusten nousu ilmenee lisäkalustohankintoina. 
+6.5.7 Tarjouskilpailuissa vaaditun sähköbussiliikenteen osuuden väliaikainen pienentämi-
+nen 
+Tarjouskilpailuissa voi olla perusteltua, että sähköbusseilla vaadittavaa osuutta liikennesuo-
+ritteista jonkin verran madalletaan siirtymävaiheessa. Osa liikennöitsijöistä on pitänyt liian 
+kovana vaatimuksena, että raskassuoritteisilla koko päivän liikennöivillä linjoilla HSL vaatii 
+sähköllä liikennöintiä 95 % liikenteestä. Voi olla perusteltua, että vaatimus lasketaan 70–80 
+% ja loppuosasta annetaan maltillisesti lisäpisteitä, mikäli liikennöitsijä sitoutuu liikennöi-
+mään sähköbusseilla enemmän. EU:n puhtaiden ja energiatehokkaiden ajoneuvojen direk-
+tiivi kannustaa myös kaluston elinkaaren pidentämiseen siten, että vanhalla kalustolla voi-
+daan liikennöidä esimerkiksi uusiutuvaa biodieseliä käyttäen. Jos sähköbusseilla liikennöin-
+nin vaatimusta alennetaan, ruuhka-autot voivat olla dieselbusseja ja dieselbusseilla voidaan 
+liikennöidä myös yksittäisiä lähtöjä sähköbussien latauksen mahdollistamiseksi päiväai-
+kaan. 
+[[page 65]]
+65 
+ 
+6.5.8 Vuorovaikutuksen lisääminen 
+Vuorovaikutusten lisäämistä on toivonut osa haastateltavista. Vuorovaikutusta voidaan li-
+sätä esimerkiksi projektien julkaisutilaisuuksilla tai säännöllisillä tapaamisilla. Sähköbussi-
+liikenteen kokemuksia voivat kaivat liikennöitsijät, mutta toisaalta myös liikenteeseen liitty-
+vät sidosryhmät, kuten kalustovalmistajat, kunnat, sähköverkkoyhtiöt, pelastusviranomaiset 
+ja kuntien rakennusvalvontaviranomaiset. Vuorovaikutuksella voidaan edistää eri toimijoi-
+den yhteistyötä ja mahdollisesti nopeuttaa esimerkiksi lupatoimintoja liikenteen kilpailutta-
+misen ratkaisemisen ja liikenteen aloittamisen välillä. 
+Hyvällä vuorovaikutuksella parannetaan eri osapuolten välistä yhteis-
+työtä ja edistetään sähköbussiliikenteeseen siirtymistä. 
+Liikennettä kilpailutettaessa voi olla perusteltua järjestää nykyistä enemmän markkinavuo-
+ropuheluja. Tällöin liikennöitsijät voivat myös ennen kilpailutusta kommentoida kohteita ja 
+tarjouspyyntöasiakirjoja. Yhteisen tilaisuuden lisäksi voidaan tarjota mahdollisuus kahden-
+keskisiin keskustelutilaisuuksiin.  
+[[page 66]]
+66 
+ 
+7 Suositukset 
+7.1 Suositukset HSL:lle 
+HSL:n tulisi ottaa käyttöön bussiliikenteen liikennöintisopimuksissa käynnistymiskorvaus. 
+Käynnistymiskorvauksen voisi maksaa 2–3 kuukautta liikennöinnin alettua ja sen arvo voisi 
+olla 0–20 % koko sopimuskauden arvosta. Kilpailutusten vertailuperuste muuttuisi vuosit-
+taisesta liikennöintikustannuksesta koko sopimuskauden liikennöintikustannukseen.  
+ 
+HSL:n tulisi tukea liikennöitsijöitä niiden ja kaupunkien välisissä keskusteluissa, kun liiken-
+nöitsijät etsivät uusia varikkosijainteja. Tämä edellyttää osapuolten välistä avointa keskus-
+telua kunkin liikennöitsijän varikkotarpeista.  
+ 
+HSL:n tulisi aikaistaa neljällä kuukaudella bussiliikenteen kilpailutuksia toistaiseksi, koska 
+kaikki toimitusajat ovat pidentyneet ja lähivuosina tehtävät investoinnit varikoiden sähköliit-
+tymiin vievät aikaa. Toimitusvaikeuksien hellitettyä ja suurimpien varikkoinvestointien val-
+mistuttua kilpailutusaikataulun voi palauttaa nykymuotoon mahdollisesti jo muutaman vuo-
+den kuluessa. Tulee kuitenkin varmistaa, että lisäaika käytetään hyödyksi.  
+ 
+HSL:n tulisi muodostaa kilpailutuskohteet siten, että eri kokoisia kilpailutuskohteita on mo-
+nipuolisesti ja kaikissa kohteissa on riittävästi ruuhka-autoja. Pienet ja keskisuuret kilpailu-
+tuskohteet tukevat pienten liikennöitsijöiden kilpailumahdollisuuksia. Riittävä ruuhkapaino-
+tus kaikissa kohteissa mahdollistaa myös raskassuoritteisten bussilinjojen ajamisen ilman 
+käytönaikaista latausta, jos kalustoa voidaan kierrättää ladattavana varikolla.  
+ 
+HSL:n tulisi fasilitoida lisää vuorovaikutusta eri sidosryhmien välillä markkinavuoropuhe-
+luita, julkistustilaisuuksilla tai säännöllisillä tapaamisilla. Vuorovaikutusta tulisi olla myös 
+suoraan HSL:n ja liikennöitsijöiden kumppaneiden välillä – kuten sähköverkkoyhtiöt, kalus-
+totoimittajat ja latauslaitetoimittajat.  
+ 
+HSL:n tulisi varautua pidempiin sähkökatkoihin ja kriisitilanteisiin suunnittelemalla valmiiksi 
+liikenteen supistamisen periaatteet ja ohjeet liikennöitsijöiden väliselle yhteistyölle.  
+7.2 Suositukset liikennöitsijöille 
+Liikennöitsijöiden tulisi aloittaa keskustelut sähköverkkoyhtiöiden kanssa mahdollisimman 
+aikaisessa vaiheessa, jotta varikoiden edellyttämät sähköliittymät voidaan toteuttaa ajoissa. 
+Lisäksi liikennöitsijöiden tulisi keskustella latauslaitetoimittajien ja kalustotoimittajien kanssa 
+mahdollisimman aikaisin, jotta viime aikoina pidentyneet laitteiston ja kaluston toimitusajat 
+eivät estä liikennöinnin käynnistämistä ajallaan.  
+ 
+Liikennöitsijöillä tulisi olla suunnitelmat ja prosessit valmiina varikkolatauslaitteiden tai 
+muuntamoiden rikkoutumista varten. Lisäksi varikoilla olisi hyvä olla enemmän latauskapa-
+siteettia kuin lataustarvetta. 
+[[page 67]]
+67 
+ 
+ 
+Liikennöitsijöiden tulisi järjestää kuljettajille tyyppikoulutus sähköiseen kalustoon. Kalusto-
+tuntemuksesta on hyötyä omatoimisissa onnettomuuden ensitoimenpiteissä ja ammattilais-
+ten pelastustyön tukemisessa. 
+ 
+Liikennöitsijöiden tulisi merkitä ajoneuvokaluston käyttövoima kattavasti ja selkeästi. Mer-
+kintä voidaan tehdä ISO-17840 mukaisesti. Tällöin käyttövoimaan ja ajoneuvotyyppiin liit-
+tyvä pelastustoiminnan riskiarvio nopeutuisi. 
+ 
+Liikennöitsijöiden linja-autot tulisi varustaa pelastuskortilla, jossa olisi ohjeet pelastuslaitok-
+selle ajoneuvoon liittyen.  
+ 
+Liikennöitsijöiden autojen siirrettävyys hinaus- ja jarrunvapautusvalmiuden avulla tulisi var-
+mistaa ja ohjeistaa. Tällöin ajoneuvojen hätäsiirto olisi helpompi tehdä varikkojen henkilös-
+tön tai pelastuslaitoksen toimesta esimerkiksi ajoneuvon palaessa. 
+ 
+Liikennöitsijöiden varikoilla tulisi olla toimintamallit ja -ohjeet ajoneuvojen hätäsiirtoon ja 
+muihin onnettomuuksien alkutoimenpiteisiin. Ohjeissa tulisi huomioida eri vuoden- ja vuo-
+rokaudenajat ja kalustoon liittyvät riskit. 
+7.3 Suositukset muille toimijoille 
+Sähköisen liikenteen parissa työskentelevien ensiapu- ja alkusammutuskoulutuksissa tulisi 
+huomioida sähköturvallisuus ja kaluston erityispiirteet. 
+ 
+Pääkaupunkiseudun kaupunkien ja pelastuslaitosten tulisi järjestää kaikelle sähköiselle ka-
+lustolle tarkoitettu yhteinen karanteenialue.  
+ 
+Pelastuslaitosten tulisi luoda valmius epävakaiden ajoneuvojen siirtoon. Pelastuslaitoksilla 
+ei tällä hetkellä ole kattavaa valmiutta raskaan kaluston siirtoon. Pidentyvät tehtävät lisäävät 
+tarvetta siirtää kohdetta jäähdytyksen aikana. 
+ 
+Kaupunkien tulisi varmistaa lupaprosessien sujuvuus, jotta bussivarikoiden sähköistymisen 
+edellyttämät lupaprosessit eivät viivästytä bussivarikkojen sähköistystä.  
+ 
+ 

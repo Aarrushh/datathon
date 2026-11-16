@@ -1,0 +1,76 @@
+check,status,value_a,value_b,note
+File_2.csv columns match the brief (names and order),PASS,11,11,column counts; names compared one by one
+File_3.csv columns match the brief (names and order),PASS,12,12,column counts; names compared one by one
+File_4.csv columns match the brief (names and order),PASS,12,12,column counts; names compared one by one
+File_1.csv columns match the brief (names and order),PASS,14,14,column counts; names compared one by one
+Carabanchel: n_lines_assigned = count of File 2 lines,PASS,53,53,
+Carabanchel: buses_assigned = sum of File 2 peak_buses,PASS,446,446,
+Carabanchel: night_energy_mwh = sum(peak_buses x energy_kwh_bus_day)/1000,PASS,97.508,97.508,tolerance 0.01 MWh
+Carabanchel: conversion_year = max electrification_year of its lines,PASS,2027,2027,
+Fuencarral: n_lines_assigned = count of File 2 lines,PASS,53,53,
+Fuencarral: buses_assigned = sum of File 2 peak_buses,PASS,510,510,
+Fuencarral: night_energy_mwh = sum(peak_buses x energy_kwh_bus_day)/1000,PASS,113.772,113.772,tolerance 0.01 MWh
+Fuencarral: conversion_year = max electrification_year of its lines,PASS,2029,2029,
+La Elipa: n_lines_assigned = count of File 2 lines,PASS,37,37,
+La Elipa: buses_assigned = sum of File 2 peak_buses,PASS,329,329,
+La Elipa: night_energy_mwh = sum(peak_buses x energy_kwh_bus_day)/1000,PASS,72.32,72.32,tolerance 0.01 MWh
+La Elipa: conversion_year = max electrification_year of its lines,PASS,2030,2030,
+Entrevías: n_lines_assigned = count of File 2 lines,PASS,50,50,
+Entrevías: buses_assigned = sum of File 2 peak_buses,PASS,418,418,
+Entrevías: night_energy_mwh = sum(peak_buses x energy_kwh_bus_day)/1000,PASS,83.481,83.481,tolerance 0.01 MWh
+Entrevías: conversion_year = max electrification_year of its lines,PASS,2030,2030,
+Sanchinarro: n_lines_assigned = count of File 2 lines,PASS,41,41,
+Sanchinarro: buses_assigned = sum of File 2 peak_buses,PASS,297,297,
+Sanchinarro: night_energy_mwh = sum(peak_buses x energy_kwh_bus_day)/1000,PASS,80.062,80.062,tolerance 0.01 MWh
+Sanchinarro: conversion_year = max electrification_year of its lines,PASS,2028,2028,
+every File 2 depot_name appears in File 3,PASS,5,5,distinct File 2 depots vs File 3 depots used; missing: none
+priority_rank is unique and runs 1..N,PASS,234,234,
+priority_rank consistent with electrification_year (better rank never later),PASS,0,0,number of rank steps where the year goes down
+File 2 electrification_year within 2025-2030,PASS,2025-2030,2025-2030,
+File 3 conversion_year within 2025-2030,PASS,2027-2030,2025-2030,
+Madrid daily_bus_km = sum(File 2 daily_km),PASS,338944.68,338944.68,tolerance 0.5 km
+Madrid n_bus_lines = count(File 2 rows),PASS,234,234,
+Madrid fleet_total = 31 Dec 2025 baseline,PASS,2210,2210,
+Madrid ze_fleet = 31 Dec 2025 baseline,PASS,462,462,
+Madrid reference_date = File 2 reference date,PASS,2026-11-18,2026-11-18,
+"File 1 ze_share_pct = ze_fleet / fleet_total x 100 (1 dp), all rows",PASS,0,0,rows that differ by more than rounding
+"File 1 energy_full_bev_mwh_day = daily_bus_km x 1.30 / 1000, all rows with km",PASS,0.0004,0,"largest gap, MWh"
+Madrid grid_co2_g_kwh = fixed 2025 factor,PASS,108.4,108.39,"g CO2 per kWh, tolerance 0.5"
+File 1 source_urls filled on every row,PASS,5,5,
+File 1 has Madrid plus at least 3 capitals,PASS,5,4,
+File 2 km_per_bus_day = daily_km / peak_buses,PASS,0.0005,0,"largest gap, km"
+File 2 energy_kwh_bus_day = km_per_bus_day x fixed kWh/km,PASS,0.001,0,"largest gap, kWh"
+Rule 2: Depot if and only if km_per_bus_day <= range,PASS,0,0,lines breaking the rule
+File 2 non-Depot lines are Opportunity or Not_feasible,PASS,6,6,
+File 2 line_id unique,PASS,234,234,
+File 3 peak_mw_unmanaged = buses_assigned x 100 / 1000,PASS,0.0,0,"largest gap, MW"
+File 3 peak_mw_managed = night_energy_mwh / (7 x 0.90),PASS,0.0005,0,"largest gap, MW"
+Rule 4: readiness_status from managed peak vs connection,PASS,0,0,depots with a different label
+File 3 connection_evidence is Evidenced or Estimated,PASS,5,5,
+File 3 has the five brief depots,PASS,5,5,
+"File 4 rows are 2026-2035 x scenario {0,1}, each once",PASS,20,20,
+n_bev + n_h2 + n_cng = fleet_total (all rows),PASS,0,0,"largest gap, buses"
+"ze_share_pct = (n_bev + n_h2) / fleet_total x 100, 1 dp",PASS,0.0,0,"largest gap, points"
+S1 ze_share_pct = 100 in 2030-2035,PASS,100.0,100.0,lowest value
+co2_t = cng_t x CNG factor + electricity_mwh x 2025 grid factor,PASS,0.002,0,"largest gap, t"
+co2_t + co2_avoided_t = 2025-share counterfactual (constant),PASS,130410.6,130410.6,largest row vs 2025 emissions (energy_by_year.csv)
+cng_t = 0 whenever n_cng = 0,PASS,0.0,0.0,
+capex_meur >= 0 (all rows),PASS,0.0,0.0,lowest value
+"fleet_total 2026 = 31 Dec 2025 baseline in both scenarios (fleet held constant, NB2 assumption)",PASS,"[2210, 2210]",2210,
+S1 2030 electricity_mwh = (File 3 night MWh - hydrogen line) x 365 / 0.90,PASS,180235.383,180235.426,hydrogen line 145 = 2.727 MWh a day; tolerance 5 MWh a year (File 3 rounding)
+duty depot from File 2 = depot_alloc.csv,PASS,100.0%,100.0%,share of duties
+duties short with depot runs = NB2 duties_deadhead over_range_with_depot_runs,PASS,95,95,
+duties short on service km = NB2 over_range_service_only,PASS,74,74,
+depot_hourly_load has 2 scenarios x 10 years x 5 depots x 2 modes x all steps,PASS,8000,8000,
+sim_summary has 2 x 10 x 5 rows,PASS,100,100,
+every duty trip has its shape in route_shapes.geojson,PASS,100.00%,100.00%,share of trips
+duty_timeline.json under 15 MB,PASS,1.13,15,
+duty_timeline.json has every duty,PASS,2106,2106,
+Carabanchel: simulated service battery MWh = File 3 night_energy_mwh,PASS,97.508,97.508,all lines electric; tolerance 0.01 MWh
+Entrevías: simulated service battery MWh = File 3 night_energy_mwh,PASS,83.481,83.481,all lines electric; tolerance 0.01 MWh
+Fuencarral: simulated service battery MWh = File 3 night_energy_mwh,PASS,113.772,113.772,all lines electric; tolerance 0.01 MWh
+La Elipa: simulated service battery MWh = File 3 night_energy_mwh,PASS,72.32,72.32,all lines electric; tolerance 0.01 MWh
+Sanchinarro: simulated service battery MWh = File 3 night_energy_mwh,PASS,80.062,80.062,all lines electric; tolerance 0.01 MWh
+window energy = service + depot runs - shortfall - outside window (all depots),PASS,0.001,0,"largest gap, MWh"
+S1 2030 Entrevías gap = minus the hydrogen line,PASS,-2.726,-2.727,
+S1 2030 other depots: simulated service MWh = File 3,PASS,0.0,0,"largest gap, MWh"

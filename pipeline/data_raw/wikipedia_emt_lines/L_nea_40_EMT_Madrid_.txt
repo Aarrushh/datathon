@@ -1,0 +1,215 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 40 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Chamberí]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Tribunal|Tribunal]]
+|fin = [[Estación de Alfonso XIII|Alfonso XIII]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,5 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 29 (Ida)<br/>32 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6040H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6040H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__40___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L40.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''40''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Tribunal]] con la [[estación de Alfonso XIII]].
+
+== Características ==
+Esta línea da servicio a una pequeña parte del barrio de [[Justicia (Madrid)|Justicia]], pasa por el centro del distrito de [[Chamberí]], recorre parte del [[Paseo de la Castellana]] y el eje formado por las calles [[Avenida de Alberto Alcocer|Alberto Alcocer]] y Costa Rica y circula por la mayor parte de la avenida de Alfonso XIII.
+
+Desde el 25 de marzo de 2009, con motivo de las obras de peatonalización de la [[calle Fuencarral]] y la [[Red de San Luis]], la línea cambió su recorrido en el centro y su cabecera a la [[calle Barquillo]] esquina [[calle de Alcalá]]. Dos meses después, ante las quejas vecinales, la línea ha visto modificado su recorrido colocando la cabecera en la calle Barceló, junto a la [[estación de Tribunal]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 08:00
+|cada 10-18 minutos
+|-
+| De 08:00 a 21:00 || cada 10-13 minutos
+|-
+| De 21:00 a 23:00 || cada 12-21 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-30 minutos
+|-
+| De 09:00 a 21:00 || cada 15-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 17-21 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-34 minutos
+|-
+| De 10:00 a 20:00 || cada 15-17 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-25 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Alfonso XIII ===
+La línea inicia su recorrido en la calle Barceló, junto a la [[estación de Tribunal]], enlazando con la [[Línea 149 (EMT Madrid)|línea 149]]. Por dicha calle circula en dirección este girando al final a la izquierda por la calle Mejía Lequerica, que recorre hasta el final, continuando de frente por la calle Francisco de Rojas, al final de la cual gira a la derecha hacia la calle Luchana, que recorre hasta el final en la Plaza de [[Chamberí]].
+
+Sale de la Plaza de Chamberí por el Paseo de Eduardo Dato hasta la Plaza de Rubén Darío, donde toma la calle Miguel Ángel hasta la intersección con el Paseo del General Martínez Campos, por el que baja hasta la Glorieta de Emilio Castelar, donde se incorpora al [[Paseo de la Castellana]] en dirección norte.
+
+La línea circula por el Paseo de la Castellana hasta llegar a la Plaza de Cuzco, donde gira a la derecha para incorporarse a la avenida de Alberto de Alcocer, que recorre entera así como su prolongación natural tras pasar la Plaza de la República Dominicana, la calle Costa Rica.
+
+Al llegar por la calle Costa Rica a la Plaza de José María Soler, la línea gira a la derecha por la avenida de Alfonso XIII, que recorre hasta que se junta con la [[calle de López de Hoyos]]. En este punto la línea sigue recto unos pocos metros por la calle Corazón de María y gira a la derecha por la calle San Nazario, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Alfonso XIII'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5542}}|| TRIBUNAL (C/ Barceló) || || {{FFCC|MM 1|M}} {{FFCC|MM 10|M}} <small>[[Estación de Tribunal|Tribunal]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|280}} || Sagasta || {{Línea/EMT Madrid|37}} || || 
+|-
+| {{Parada CRTM|3555}}|| Luchana || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|284}}|| Plaza Chamberí || {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|286}}|| Eduardo Dato || {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|288}}|| Rubén Darío || {{Línea/EMT Madrid|147}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small>||
+|-
+| {{Parada CRTM|529}}|| Miguel Ángel || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|58}}|| Emilio Castelar || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|56}}|| Gregorio Marañón || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|54}}|| Barrio de la Ciencia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|52}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|50}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} 
+|-
+| {{Parada CRTM|47}}|| Azca || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|42}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|44}}|| Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} ||
+|-
+| {{Parada CRTM|39}}|| Castellana-Rafael Salgado || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|37}}|| Castellana-San Germán || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|2116}}|| Cuzco || {{Línea/EMT Madrid|11}} || {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small> ||
+|-
+| {{Parada CRTM|293}}|| Alberto Alcocer-Padre Damián || {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|295}}|| Alberto Alcocer-Paseo de La Habana || {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|297}}|| República Dominicana || {{Línea/EMT Madrid|11}} ||  {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>||
+|-
+| {{Parada CRTM|299}}|| Chile || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|300}}|| Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|87}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|302}}|| José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|87}} || || 
+|-
+| {{Parada CRTM|304}} || Aster || || || 
+|-
+| {{Parada CRTM|306}} || Alfonso XIII-Alhelíes || || || 
+|-
+| {{Parada CRTM|308}} || Alfonso XIII-Ramón y Cajal || || || 
+|-
+| {{Parada CRTM|310}} || Alfonso XIII-Pradillo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || || 
+|-
+| {{Parada CRTM|312}} || ALFONSO XIII (C/ San Nazario, 1) || || {{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Tribunal ===
+La línea inicia su recorrido en la calle San Nazario, continuando por Clara del Rey y girando a la izquierda por la calle Luis de Salazar hasta salir a la calle Corazón de María girando a la izquierda. Circula hasta el final de Corazón de María y sigue de frente por avenida de Alfonso XIII.
+
+A partir de este punto el recorrido es igual a la ida pero en sentido contrario (Av. Alfonso XIII, Costa Rica, Av. Alberto de Alcocer, [[Paseo de la Castellana]]) hasta la Plaza del Doctor Marañón, donde gira a la derecha para circular por la calle Miguel Ángel hasta la Plaza de Rubén Darío.
+
+De nuevo el recorrido es igual al de ida en sentido contrario (Pº Eduardo Dato, Luchana y Francisco de Rojas) hasta llegar a intersección con la calle Sagasta, donde gira a la derecha para circular por la misma hasta la Glorieta de Bilbao, donde gira a la izquierda para circular por la calle Fuencarral, que recorre hasta la intersección con la calle Barceló, donde gira a la izquierda, teniendo su cabecera junto a las bocas de metro de la [[estación de Tribunal]] junto con la [[Línea 149 (EMT Madrid)|línea 149]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Tribunal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|312}} || ALFONSO XIII (C/ San Nazario, 1) || || {{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|313}} || San Nazario || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|72}} || || 
+|-
+| {{Parada CRTM|311}} || Alfonso XIII-Pradillo || {{Línea/EMT Madrid|43}} || || 
+|-
+| {{Parada CRTM|309}} || Alfonso XIII-Ramón y Cajal || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|307}} || Alfonso XIII-Alhelíes || || || 
+|-
+| {{Parada CRTM|305}} || Aster || || || 
+|-
+| {{Parada CRTM|303}}|| José María Soler || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|87}} || || 
+|-
+| {{Parada CRTM|2388}}|| Costa Rica || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|87}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|314}}|| Chile || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|87}}|| {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|298}}|| República Dominicana || {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|296}}|| Alberto Alcocer-Paseo de La Habana || {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|294}}|| Alberto Alcocer-Padre Damián || {{Línea/EMT Madrid|11}} || || 
+|-
+| {{Parada CRTM|5882}}|| Cuzco (Av. Alberto Alcocer) || {{Línea/EMT Madrid|11}} || rowspan="2" | {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small>||
+|-
+| {{Parada CRTM|34}}|| Cuzco (Pº Castellana) || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} ||
+|-
+| {{Parada CRTM|36}}|| Castellana-San Germán || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|38}}|| Castellana-Rafael Salgado || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|41}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>||
+|-
+| {{Parada CRTM|5340}}|| Azca || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || 
+|-
+| {{Parada CRTM|48}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || rowspan=3 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|49}}|| Nuevos Ministerios-Cercanías || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} ||
+|-
+| {{Parada CRTM|51}}|| Nuevos Ministerios-Castellana 
+|{{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}}||
+|-
+| {{Parada CRTM|53}}|| Museo Ciencias Naturales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|150}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4742}}|| Gregorio Marañón || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|147}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4338}}|| Miguel Ángel || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|316}}|| Rubén Darío || {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|287}}|| Eduardo Dato || {{Línea/EMT Madrid|147}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small>||
+|-
+| {{Parada CRTM|317}}|| Plaza Chamberí || {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|285}}|| Luchana-Plaza Chamberí || {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|282}} || Francisco de Rojas || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|281}} || Sagasta || || || 
+|-
+| {{Parada CRTM|3373}} || Bilbao || {{Línea/EMT Madrid|149}} || {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small>||
+|-
+| {{Parada CRTM|5542}}|| TRIBUNAL (C/ Barceló) || || {{FFCC|MM 1|M}} {{FFCC|MM 10|M}} <small>[[Estación de Tribunal|Tribunal]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Tribunal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Tribunal|Tribunal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''40'''.
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabeu|Santiago Bernabeu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''40'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|40]]

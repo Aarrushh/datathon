@@ -1,0 +1,244 @@
+{{Ficha de transporte público/Bus
+|imagen = Linea130_ago2020.jpg
+|pie_imagen = Final de Vicálvaro
+|ciudad = [[Madrid]]
+|distritos = [[Villaverde]], [[Villa de Vallecas]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Villaverde Alto]]
+|fin = [[Vicálvaro]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 15,4 km (Ida)<br/>17,9 km (Vuelta)
+|paradas = 38 (Ida)<br/>37 (Vuelta)
+|primera_expedición = 05:15 (Ida) 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6130H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6130H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__130___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L130.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=9 de septiembre de 1980|depósitos=C.O. Carabanchel}}
+La línea '''130''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Villaverde Alto]] con [[Vicálvaro]].
+
+== Características ==
+[[Archivo:130_EMT_Madrid.jpg|thumb|Pl. Ágata de Villaverde Alto, agosto de 2020|220px]]
+La línea 130 de autobuses de la [[Empresa Municipal de Transportes de Madrid|EMT]] fue creada el 9 de septiembre de 1980, cuando sustituyó a la línea periférica P-30 operada por la empresa privada Díaz Álvarez.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> Junto con las líneas P29 y P31, fue una de las tres últimas líneas periféricas privadas que pasaron a la [[Empresa Municipal de Transportes de Madrid|EMT]].
+
+La línea se convirtió en una continua fuente de conflictos durante muchos años, ya que en su trayecto por la carretera de Villaverde a Vallecas (C-602) la línea efectuaba paradas en la entrada de diversos barrios marginales, como [[La Celsa]], Torregrosa, Ribera de San Fermin, [[La Rosilla (Madrid)|La Rosilla]] o [[Las Barranquillas]].
+
+Los serios problemas de inseguridad que esto provocaba llevaron a una paralización de la línea por parte de los conductores en el año 1991 y a que esta circulara con escolta de la policía municipal de Madrid, incluso a que desde el año 2000 la línea circulara solo con vehículos [[Iveco]] Cityclass Castrosua CS-40 City II dotados de mampara protectora para el conductor. 
+
+Con la desaparición de esos núcleos marginales y gracias al trabajo del grupo de rutas de policía municipal, la línea ha ido volviendo paulatinamente a la normalidad, dejando de lado los problemas que durante años la afectaron.
+
+La línea 130 tiene desde los inicios las mismas cabeceras, pero a lo largo de su historia ha sufrido pequeñas modificaciones en su recorrido intermedio, entre otras la efectuada en el año 1992 cuando dejó de circular por la C-602 en el tramo comprendido entre el Camino del Pozo del Tío Raimundo y el camino de Hormigueras para atender el polígono industrial de Vallecas a través de esta última vía y destacando también la modificación sufrida en 1997 para atender el nuevo barrio de Valdebernardo. Posteriormente, en 2007, modificó su itinerario para atender el interior del recinto de [[Mercamadrid]].
+
+En la actualidad presta servicio a [[Villaverde Alto]], recorre la casi totalidad de la carretera de Villaverde a Vallecas, entra en los recintos de Mercamadrid y el Centro de Transportes de Madrid, atiende al polígono industrial de Vallecas, el casco histórico de [[Vallecas]], Valdebernardo y el casco histórico de [[Vicálvaro]], teniendo la cabecera junto al campus de la [[Universidad Rey Juan Carlos]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 19:00 || cada 12-17 minutos
+|-
+|De 19:00 a 23:00
+|cada 16-24 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 23ː00 || cada 21-25 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 13:00 || cada 16-25 minutos
+|-
+| De 13ː00 a 23ː00 || cada 20-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Vicálvaro ===
+La línea inicia su recorrido en la calle del Doctor Martín Arévalo, junto a la plaza de Ágata, en [[Villaverde Alto]]. Desde esta calle sale a la avenida Real de Pinto girando a la izquierda, y al final de esta avenida toma la calle Alcocer, que recorre entera hasta llegar al [[Cruce de Villaverde]].
+
+A continuación, toma la carretera de Villaverde a Vallecas, que recorre hasta desembocar en la avenida de los Rosales, que recorre brevemente para salir a la autopista [[M-40]]. Circula por esta autopista hasta tomar la salida de Mercamadrid, entrando al recinto para dar servicio a las zona comercial y las naves de Frutas. Sale del recinto de Mercamadrid y cruza el recinto del Centro de Transportes de Madrid saliendo al final a la carretera de Villaverde a Vallecas, que toma girando a la derecha.
+
+Circula por esta carretera hasta la intersección con el Camino de El Pozo, que toma girando a la izquierda, vía que abandona al poco girando a la derecha para incorporarse al Camino de Hormigueras, que recorre entero. Al final de esta calle, desemboca en la calle San Jaime, que recorre hasta el final, pasando bajo las vías del tren para tomar la avenida de la Democracia.
+
+La línea recorre la avenida de la Democracia saliendo de la [[Villa de Vallecas]] para entrar en el barrio de Valdebernardo por el bulevar José Prat, que abandona al poco girando a la derecha para tomar el bulevar Indalecio Prieto, que recorre entero saliendo de Valdebernardo y girando al final a la derecha por el Camino Viejo de Vicálvaro.
+
+Por esta vía llega a la plaza de Alosno, donde sale por la calle Casalarreina, que recorre hasta girar a la derecha por la avenida de Daroca. Recorre esta avenida hasta el final girando a la izquierda por el paseo de los Artilleros, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Vicálvaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5339}} || VILLAVERDE ALTO (C/ Doctor Martín Arévalo, 6) || {{Línea/EMT Madrid|22}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1198}}|| Doctor Martín Arévalo || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1194}}|| Puente Alcocer || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||
+|-
+| {{Parada CRTM|1192}}|| Alcocer-Paseo Talleres || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1787}}|| Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1789}}|| Alcocer-Escoriaza || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1793}}|| Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|1795}}|| Carretera de Vallecas-Villafuerte || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|4834}} || Carretera de Vallecas-Coalición || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|1797}}|| Carretera de Vallecas-Unanimidad || {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|1799}}|| Carretera de Vallecas-Avenida Rosales || {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|3844}} || Mercamadrid-Pescados || || || 
+|-
+| {{Parada CRTM|4807}} || Mercamadrid-Naves Auxiliares || {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|4630}} || Centro Transportes Madrid || {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|1801}} || Carretera de Vallecas-C.T.M. || || || 
+|-
+| {{Parada CRTM|1803}} || Camino del Pozo-Carretera de Villaverde || || || 
+|-
+| {{Parada CRTM|5039}}|| Hormigueras-Camino del Pozo || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1805}}|| Hormigueras-Torre Don Miguel || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1807}}|| Hormigueras-Miravete || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1809}}|| Hormigueras-González Dávila || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|5326}}|| Hormigueras-Correos || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|5758}}|| San Jaime-Sierra Vieja || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1813}}|| San Jaime-Puerto Pozazal || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1815}}|| San Jaime-Sierra Gádor || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|4693}}|| Sierra Guadalupe || {{Línea/EMT Madrid T|T31}} {{Línea/EMT Madrid H|H1}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5752}} || Democracia-Arboleda || || || 
+|-
+| {{Parada CRTM|1820}} || Mediterráneo-Democracia || || || 
+|-
+| {{Parada CRTM|1822}} || José Prat-Democracia || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1824}} || Indalecio Prieto-José Prat || {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|1826}} || Indalecio Prieto-Los Pinillas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small> ||
+|-
+| {{Parada CRTM|1828}} || Indalecio Prieto-Los Juglares || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|3556}} || Indalecio Prieto-Los Juglares || {{Línea/EMT Madrid|71}} || || 
+|-
+|{{Parada CRTM|4353}}
+|Indalecio Prieto-Camino Viejo Vicálvaro
+|
+|
+|
+|-
+| {{Parada CRTM|4576}}|| Casalarreina-Gallo || {{Línea/EMT Madrid|100}}|| ||
+|-
+| {{Parada CRTM|1064}}|| Avenida de Daroca-Casalarreina || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}}|| ||
+|-
+| {{Parada CRTM|1066}}|| Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}}|| ||
+|-
+| {{Parada CRTM|1067}}|| Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|106}}|| ||
+|-
+| {{Parada CRTM|4566}} || VICÁLVARO (Pº Artilleros, 35) || || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Villaverde Alto ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas salvedades:
+* Circula por la calle Calahorra, el Camino Viejo de Vicálvaro, la avenida de la Democracia y la calle Tren de Arganda en vez de hacerlo por el Camino Viejo de Vicálvaro, la calle de Casalarreina y la avenida de Daroca.
+* Llegando a la cabecera en Villaverde Alto, circula por la calle Doctor Pérez Domínguez en vez de Doctor Martín Arévalo, pues ambas son de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4566}} || VICÁLVARO (Pº Artilleros, 35) || || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1076}} || Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|106}} || || 
+|-
+| {{Parada CRTM|1077}} || Avenida de Daroca-Calahorra || || || 
+|-
+| {{Parada CRTM|1835}} || Calahorra-Gallo || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|1062}} || Plaza Alosno || {{Línea/EMT Madrid|100}} || || 
+|-
+| {{Parada CRTM|1831}} || Tren de Arganda || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1829}} || Valdebernardo || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1827}} || Indalecio Prieto-Los Pinillas || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small> ||
+|-
+| {{Parada CRTM|1825}} || Indalecio Prieto-José Prat || || || 
+|-
+| {{Parada CRTM|1823}} || José Prat-Democracia || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1821}} || Mediterráneo-Democracia || || || 
+|-
+| {{Parada CRTM|1819}} || Democracia-Arboleda || || || 
+|-
+| {{Parada CRTM|1027}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|58}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>||
+|-
+| {{Parada CRTM|4694}}|| Sierra Guadalupe-San Jaime || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|4704}}|| San Jaime-Sierra Gádor|| {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1814}}|| San Jaime-Puerto Pozazal || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|5759}}|| San Jaime-Sierra Vieja || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|5327}}|| Hormigueras-Correos || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1810}}|| Hormigueras-González Dávila || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1808}}|| Hormigueras-Miravete || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|1806}}|| Hormigueras-Torre Don Miguel || {{Línea/EMT Madrid T|T31}} || || 
+|-
+| {{Parada CRTM|5037}} || Hormigueras-Camino del Pozo || || || 
+|-
+| {{Parada CRTM|1804}} || Camino del Pozo-Carretera de Villaverde || || || 
+|-
+| {{Parada CRTM|4805}} || Centro Transportes Madrid || {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|4806}} || Mercamadrid-Naves Auxiliares || {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|4808}} || Mercamadrid-Zona Comercial || {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|1800}}|| Carretera de Vallecas-Avenida Rosales || {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|1798}}|| Carretera de Vallecas-Unanimidad || {{Línea/EMT Madrid|23}} || || 
+|-
+| {{Parada CRTM|1793}} || Carretera de Vallecas-Coalición || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|1795}} || Carretera de Vallecas-Villafuerte || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|4834}} || Carretera de Vallecas-Sáhara || {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|1790}}|| Alcocer-Villaverde Cruce || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo Cruce|Villaverde Bajo Cruce]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1788}}|| Alcocer-Virgen Desamparados || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1191}}|| Alcocer-Paseo Talleres || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || || 
+|-
+| {{Parada CRTM|1193}}|| Puente Alcocer || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|432}} {{Línea/Interurbanos Madrid|448}} || {{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small> ||
+|-
+| {{Parada CRTM|1195}}|| Doctor Pérez Domínguez || {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|5339}} || VILLAVERDE ALTO (C/ Doctor Martín Arévalo, 6) || {{Línea/EMT Madrid|22}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|130]]

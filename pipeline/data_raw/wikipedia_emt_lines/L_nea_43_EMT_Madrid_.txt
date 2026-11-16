@@ -1,0 +1,228 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 43 EMT Madrid.jpg
+|mapa = Mapa línea 43 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]] y [[Tetuán (Madrid)|Tetuán]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Estación de Estrecho|Estrecho]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,8 km (Ida)<br/>7,6 km (Vuelta)
+|paradas = 29 (Ida)<br>28 (Vuelta)
+|primera_expedición = 05:55 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6043H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6043H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__43___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L43.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''43''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la avenida de Felipe II con el barrio de Estrecho ([[Tetuán (Madrid)|Tetuán]]).
+
+== Historia ==
+Esta línea fue puesta en servicio en mayo de 1970, con la denominación ''Bravo Murillo - Juan Bravo''.
+
+Un mes después, se trasladó su cabecera desde Juan Bravo por Francisco Silvela y el interior del barrio de Prosperidad, hasta la Plaza de Roma. En 1991 adoptó la denominación ''Bravo Murillo - Plaza de Manuel Becerra''.
+
+En 1993 se amplió su recorrido hasta la avenida de Felipe II por la [[calle de Alcalá]] y pasó a dar servicio al Parque de las Avenidas, absorbiendo su recorrido por dentro de Prosperidad la [[Línea 72 (EMT Madrid)|línea 72]].<ref>{{Cita web|url=https://blog.emtmadrid.es/2023/07/06/linea-43-desde-la-guindalera-hasta-bravo-murillo/|título=Línea 43: desde la Guindalera hasta Bravo Murillo {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2023-07-06|idioma=es}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Características ==
+La línea comunica este céntrico punto del distrito de [[Salamanca (Madrid)|Salamanca]] con el barrio de [[La Guindalera]], el Parque de las Avenidas, la [[Ciudad Jardín (Madrid)|Ciudad Jardín]] de [[Chamartín]] y además recorre el eje formado por las avenidas de Ramón y Cajal, Concha Espina y General Perón.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 12-15 minutos
+|-
+|De 07:00 a 20:00
+|cada 9-13 minutos
+|-
+|De 20:00 a 23:00
+|cada 11-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 10:00
+|cada 19-35 minutos
+|-
+| De 10:00 a 21:00 || cada 15-19 minutos
+|-
+|De 21:00 a 23:00
+|cada 17-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-36 minutos
+|-
+| De 10:00 a 23:00 || cada 21-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Estrecho ===
+La línea inicia su recorrido en la [[calle de Alcalá]], junto al área intermodal de [[Estación de Goya (Metro de Madrid)|Felipe II]]. Continúa por ella para después cambiar el sentido girando por las calles Príncipe de Vergara y Jorge Juan, de vuelta a Alcalá. Circula por esta calle hasta llegar a la Plaza de Manuel Becerra, donde toma la salida de la calle Francisco Silvela, por la que circula hasta la primera intersección, girando a la derecha por la calle Cartagena.
+
+A continuación circula por esta calle hasta la intersección con la calle Martínez Izquierdo, girando a la derecha para bajar por la misma en dirección al Parque de las Avenidas hasta girar a la izquierda por la calle Biarritz, que desemboca en la avenida de Bruselas. Circula entonces la línea por esta avenida hasta la Plaza de Venecia, donde gira a la izquierda saliendo del Parque de las Avenidas por la avenida de la Guindalera y sus continuaciones naturales, la avenida de Camilo José Cela y la calle Corazón de María.
+
+Al final de la calle Corazón de María, la línea se incorpora a la avenida de Alfonso XIII hasta la intersección con la avenida de Ramón y Cajal, donde gira a la izquierda para circular por esta avenida.
+
+La línea recorre entera esta avenida, la avenida de Concha Espina y, tras pasar la Plaza de Lima, la avenida del General Perón, al final de la cual sube por la calle Juan de Olías hasta la [[calle de Bravo Murillo]], donde gira a la izquierda y poco después de nuevo a la izquierda por la calle Ávila, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Estrecho'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5002}}|| FELIPE II (C/ Alcalá) || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|753}}
+|Felipe II
+|{{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|152}}
+|
+|
+|-
+| {{Parada CRTM|5451}} || Alcalá-Goya || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|680}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|782}} || Parque Eva Duarte || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|210}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|726}} || Cartagena-Francisco Silvela || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|74}} || ||
+|-
+| {{Parada CRTM|2369}} || Martínez Izquierdo || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2370}} || Villafranca || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|689}} || Biarritz || {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} || ||
+|-
+| {{Parada CRTM|690}} || Bruselas || {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|692}} || Plaza de Venecia ||{{Línea/EMT Madrid|74}}
+| ||
+|-
+| {{Parada CRTM|2374}} || Avenida de la Guindalera || {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|3684}} || Avenida Guindalera-Camilo José Cela|| {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|2377}} || Santa Hortensia || {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2379}} || Corazón de María-Santa Rita || {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|313}} || San Nazario || {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|72}} ||{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>
+|
+|-
+| {{Parada CRTM|311}} || Alfonso XIII-Pradillo || {{Línea/EMT Madrid|40}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|411}} || Alfonso XIII-Ramón y Cajal || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|460}} || Ramón y Cajal-Gabriel y Galán || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|458}} || Ramón y Cajal-Víctor de la Serna || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|413}} || Parque de Berlín || {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|120}} || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|456}} || Hospital San Rafael || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|120}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|454}} || Sagrados Corazones || {{Línea/EMT Madrid|120}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4179}} ||  Lima-Santiago Bernabéu || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|150}} || {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabeu|Santiago Bernabeu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2383}} || Palacio de Congresos || || ||
+|-
+| {{Parada CRTM|2385}} || General Perón-Infanta Mercedes || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2386}} || Juan de Olías || || ||
+|-
+| {{Parada CRTM|1860}} || ESTRECHO (C/ Ávila frente al N.º{{esd}}7) || {{Línea/EMT Madrid|3}} || [[Archivo:Madrid-MetroLinea1.svg|15px]] <small>[[Estación de Estrecho|Estrecho]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Felipe II ===
+La línea inicia su recorrido en la calle Ávila esquina [[Calle de Bravo Murillo|Bravo Murillo]], en el barrio de Estrecho, desde donde toma esta calle en sentido sur (el único autorizado de circulación) hasta desembocar en la avenida del General Perón.
+
+A partir de aquí el recorrido es igual al de ida pero en sentido contrario hasta llegar al final de la avenida de Bruselas en el Parque de las Avenidas, donde sube por la calle Azcona hasta salir a la calle Francisco Silvela, donde gira a la izquierda para circular hasta la Plaza de Manuel Becerra.
+
+De nuevo el recorrido es igual al de la ida en sentido contrario hasta su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1860}} || ESTRECHO (C/ Ávila frente al N.º{{esd}}7) || {{Línea/EMT Madrid|3}} || [[Archivo:Madrid-MetroLinea1.svg|15px]] <small>[[Estación de Estrecho|Estrecho]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1861}} || General Perón-Aviador Zorita || {{Línea/EMT Madrid|3}} || ||
+|-
+| {{Parada CRTM|3381}} || General Perón-Orense || {{Línea/EMT Madrid|149}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2384}} || Palacio de Congresos || || ||
+|-
+| {{Parada CRTM|45}}|| Plaza Lima || {{Línea/EMT Madrid|120}}|| {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabeu|Santiago Bernabeu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|453}} || Sagrados Corazones || {{Línea/EMT Madrid|120}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|455}} || Hospital San Rafael || {{Línea/EMT Madrid|120}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|412}} || Parque de Berlín || {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|120}} || {{FFCC|MM 9|M}} <small>[[Estación de Concha Espina|Concha Espina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|457}} || Ramón y Cajal-Víctor de la Serna || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|459}} || Ramón y Cajal-Gabriel y Galán || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|410}} || Alfonso XIII-Ramón y Cajal || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|310}} || Alfonso XIII-Pradillo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|2381}} || Metro Alfonso XIII ||{{Línea/EMT Madrid|72}}
+|{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>
+|
+|-
+| {{Parada CRTM|2380}} || Corazón de María-Santa Rita || || ||
+|-
+| {{Parada CRTM|2378}} || Santa Hortensia || || ||
+|-
+| {{Parada CRTM|2376}} || Camilo José Cela || || ||
+|-
+| {{Parada CRTM|3685}} || Avenida Guindalera-Camilo José Cela ||{{Línea/EMT Madrid|74}}
+| ||
+|-
+| {{Parada CRTM|693}} || Plaza de Venecia || {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}}|| ||
+|-
+| {{Parada CRTM|5264}}|| Bruselas || {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2373}} || Villafranca || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2372}} || Azcona || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2371}} || Azcona-Francisco Silvela || {{Línea/EMT Madrid|48}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|811}} || Francisco Silvela-Juan Bravo || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|210}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|3829}} || Manuel Becerra || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|210}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|683}} || Alcalá-Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|681}} || Alcalá-Hermosilla || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|679}} || Alcalá-Goya || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|5002}}|| FELIPE II (C/ Alcalá) || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''43'''.
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabeu|Santiago Bernabeu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''43'''.
+Archivo:Parque de las Avenidas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Parque de las Avenidas|Parque de las Avenidas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''43'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|43]]

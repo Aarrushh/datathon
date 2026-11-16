@@ -1,0 +1,160 @@
+[
+ {
+  "checked_utc": "2026-11-14T19:28:24Z",
+  "packages": {
+   "gtfs-de-emtmadrid": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-13T04:01:32.559222",
+    "metadata_modified_live": "2026-11-13T04:01:32.559222",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "oferta-de-autobuses-diaria": {
+    "http": 200,
+    "metadata_modified_saved": "2026-10-15T06:01:42.892335",
+    "metadata_modified_live": "2026-10-15T06:01:42.892335",
+    "n_resources_saved": 18,
+    "n_resources_live": 18,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "calendario-de-operacion-de-lineas-de-autobuses-de-emtmadrid": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:29.540233",
+    "metadata_modified_live": "2026-11-14T04:00:29.540233",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "lineas-emt": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:25.859145",
+    "metadata_modified_live": "2026-11-14T04:00:25.859145",
+    "n_resources_saved": 2,
+    "n_resources_live": 2,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "demanda-diaria-viajeros-autobus": {
+    "http": 200,
+    "metadata_modified_saved": "2026-10-15T08:47:55.114090",
+    "metadata_modified_live": "2026-10-15T08:47:55.114090",
+    "n_resources_saved": 2,
+    "n_resources_live": 2,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "historico-de-flota-de-autobuses": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:32.145146",
+    "metadata_modified_live": "2026-11-14T04:00:32.145146",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   }
+  },
+  "files": {
+   "transitemt.zip": {
+    "http": 200,
+    "content_length_live": "17615317",
+    "last_modified_live": "Sat, 14 Nov 2026 07:17:48 GMT",
+    "etag": "\"0766640874dd1:0\"",
+    "bytes_on_disk": 17615317
+   },
+   "ree_2025_emisiones_nacional_year.json": {
+    "http": 200,
+    "same_sha256_as_disk": true,
+    "factor_live": [
+     0.10839290929042573
+    ],
+    "total_tco2eq_live": [
+     29526808.343999997
+    ],
+    "url": "https://apidatos.ree.es/es/datos/generacion/no-renovables-detalle-emisiones-CO2?start_date=2025-01-01T00:00&end_date=2025-12-31T23:59&time_trunc=year"
+   }
+  }
+ },
+ {
+  "checked_utc": "2026-11-14T23:56:34Z",
+  "packages": {
+   "gtfs-de-emtmadrid": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-13T04:01:32.559222",
+    "metadata_modified_live": "2026-11-13T04:01:32.559222",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "oferta-de-autobuses-diaria": {
+    "http": 200,
+    "metadata_modified_saved": "2026-10-15T06:01:42.892335",
+    "metadata_modified_live": "2026-10-15T06:01:42.892335",
+    "n_resources_saved": 18,
+    "n_resources_live": 18,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "calendario-de-operacion-de-lineas-de-autobuses-de-emtmadrid": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:29.540233",
+    "metadata_modified_live": "2026-11-14T04:00:29.540233",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "lineas-emt": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:25.859145",
+    "metadata_modified_live": "2026-11-14T04:00:25.859145",
+    "n_resources_saved": 2,
+    "n_resources_live": 2,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "demanda-diaria-viajeros-autobus": {
+    "http": 200,
+    "metadata_modified_saved": "2026-10-15T08:47:55.114090",
+    "metadata_modified_live": "2026-10-15T08:47:55.114090",
+    "n_resources_saved": 2,
+    "n_resources_live": 2,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   },
+   "historico-de-flota-de-autobuses": {
+    "http": 200,
+    "metadata_modified_saved": "2026-11-14T04:00:32.145146",
+    "metadata_modified_live": "2026-11-14T04:00:32.145146",
+    "n_resources_saved": 1,
+    "n_resources_live": 1,
+    "resources_new_or_changed": [],
+    "resources_gone_or_changed": []
+   }
+  },
+  "files": {
+   "transitemt.zip": {
+    "http": 200,
+    "content_length_live": "17615317",
+    "last_modified_live": "Sat, 14 Nov 2026 07:17:48 GMT",
+    "etag": "\"0766640874dd1:0\"",
+    "bytes_on_disk": 17615317
+   },
+   "ree_2025_emisiones_nacional_year.json": {
+    "http": 200,
+    "same_sha256_as_disk": true,
+    "factor_live": [
+     0.10839290929042573
+    ],
+    "total_tco2eq_live": [
+     29526808.343999997
+    ],
+    "url": "https://apidatos.ree.es/es/datos/generacion/no-renovables-detalle-emisiones-CO2?start_date=2025-01-01T00:00&end_date=2025-12-31T23:59&time_trunc=year"
+   }
+  }
+ }
+]

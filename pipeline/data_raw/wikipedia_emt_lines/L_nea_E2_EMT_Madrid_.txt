@@ -1,0 +1,146 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #DF7626
+|imagen = Bus línea E2 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Estación de Las Musas|Las Rosas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,5 km (Ida)<br/>8,4 km (Vuelta)
+|paradas = 13 (Ida)<br/>12 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6402H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6402H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__402___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE2.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral|inauguración=2 de diciembre de 2009}}
+La línea '''E2''' (a efectos de numeración interna, ''402'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de la [[Estación de Goya (Metro de Madrid)|Avenida de Felipe II]] con la estación de [[Estación de Las Musas|Las Musas]], en el barrio de [[Rosas (Madrid)|Rosas]] ([[San Blas-Canillejas]]).
+
+== Características ==
+La línea E2 es, junto con la línea [[Línea E3 (EMT Madrid)|E3]], una de las dos líneas exprés de la [[Empresa Municipal de Transportes de Madrid|EMT]] puestas en marcha el 2 de diciembre de 2009 tras la inauguración del [[carril bus]] de la calle de O'Donnell entre el Puente de La Elipa y el cruce con la calle del Doctor Esquerdo. Anteriores a las citadas, sólo existía como exprés la línea [[Línea E1 (EMT Madrid)|E1]].<ref>{{Cita web|url=http://emtmadrid.es/novelties/novelties.html?id=1500|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=11 de diciembre de 2009|sitioweb=web.archive.org|fechaarchivo=11 de diciembre de 2009|urlarchivo=https://web.archive.org/web/20091211070637/http://emtmadrid.es/novelties/novelties.html?id=1500|deadurl=}}</ref>
+
+Esta nueva línea se enmarcaba en el programa de creación de líneas lanzadera exprés de la EMT, previsto dentro del plan de actuaciones para el cuatrienio 2008-2011. Las líneas exprés conectaban de manera rápida áreas intermodales periféricas de transporte con puntos estratégicos de la ciudad y se caracterizaban por tener pocas paradas. Además de ser una línea exprés, utilizaba una plataforma exclusiva de circulación, lo que permitía un considerable ahorro de tiempo en los trayectos, especialmente en aquellos realizados hacia la avenida de Felipe II.
+
+Esta línea une rápidamente la zona sur del distrito de San Blas - Canillejas con la almendra central, teniendo la cabecera periférica junto a la [[estación de Las Musas]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#DF7626;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 10-15 minutos
+|-
+| De 07:00 a 21:00 || cada 9-13 minutos
+|-
+| De 21:00 a 23:00 || cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 13-16 minutos
+|-
+| De 11:00 a 21:00 || cada 11-15 minutos
+|-
+| De 21:00 a 23:00 || cada 11-19 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00<br/>De 22:00 a 23:00
+| cada 16-27 minutos
+|-
+| De 09:00 a 22:00 || cada 16-18 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Las Rosas ===
+La línea inicia su recorrido en la [[Calle de Alcalá]], entre las intersecciones con la avenida de Felipe II y la calle de Goya. Desde aquí se dirige hacia la calle de Narváez, por la que circula hasta la calle de O'Donnell, donde gira a la izquierda para efectuar su primera parada. Sigue por la misma calle y efectúa su segunda parada en el cruce con la calle del Doctor Esquerdo, dando acceso al Hospital Gregorio Marañón y a la estación de metro de [[Estación de O'Donnell|O'Donnell]]
+
+Continúa por la Prolongación de O'Donnell hasta el kilómetro 3, donde toma a la izquierda la calle de Fuente Carrantona hasta la Plaza de Alsacia, donde tiene su tercera parada.
+
+Sigue por la calle de Aquitania efectuando 3 paradas más para seguir posteriormente por la calle de Suecia donde tiene 4 paradas hasta llegar al cruce con la calle de María Sevilla Diago, donde gira a la izquierda para, poco después, volver a girar a la izquierda por la avenida de Niza, donde efectúa su última parada justo al lado del acceso a la [[estación de Las Musas]].
+
+Actualmente, no entra en el área intermodal de la Plaza de Alsacia, sino que tiene parada en el margen derecho de la plaza y sale directamente por la calle Aquitania. Antes efectuaba parada dentro del intercambiador pero se modificó la ruta para no entrar en la plaza con el consiguiente retraso. 
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Las Rosas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|755}} || FELIPE II (C/ Alcalá, 96) || {{Línea/EMT Madrid E|E3}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5618}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E3}} || ||
+|-
+| {{Parada CRTM|153}} || Metro O'Donnell || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4763}} || Fuente Carrantona-Avenida Daroca || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4635}} || Alsacia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|enlace=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4636}} || Aquitania-Capri || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4637}} || Aquitania-República Eslovaca || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4210}} || Aquitania-Toscana || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small> ||
+|-
+| {{Parada CRTM|4407}} || Suecia-Rumanía || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4411}} || Metro Las Rosas || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small> ||
+|-
+| {{Parada CRTM|4415}} || Suecia-Mánchester || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4417}} || Suecia-Catania || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|3409}} || LAS ROSAS-METRO LAS MUSAS || {{Línea/EMT Madrid|38}} || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|}
+
+=== Sentido Felipe II ===
+La línea inicia su recorrido en la avenida de Niza, junto a la estación de [[Estación de Las Musas|Las Musas]]. Continúa por la misma avenida, girando a la izquierda por la Calle de Julia García Boután para, inmediatamente, girar a la derecha por la calle de Suecia. Desde aquí el recorrido es igual al de ida excepto en los siguientes puntos:
+
+* Circula unos metros por las avenidas de Canillejas a Vicálvaro y de Guadalajara en lugar de por la calle de Aquitania.
+
+* No entra en el área intermodal de la Plaza de Alsacia, sino que toma directamente la calle de Fuente Carrantona.
+
+* Al circular por la calle de Narváez, gira a la izquierda por la avenida de Felipe II y sigue hasta girar a la derecha por la calle de Alcalá, donde tiene su última parada.
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Avenida de Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3409}} || LAS ROSAS-METRO LAS MUSAS || {{Línea/EMT Madrid|38}} || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4416}} || Suecia-Mánchester || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4412}} || Metro Las Rosas || {{Línea/EMT Madrid|140}} || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small> ||
+|-
+| {{Parada CRTM|4408}} || Suecia-Rumanía || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4509}} || Avenida de Guadalajara-Albericia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small> ||
+|-
+| {{Parada CRTM|4507}} || Aveenida de Guadalajara-República Eslovaca || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|4655}} || Alsacia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|140}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4762}} || Fuente Carrantona-Avenida de Daroca || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|5620}} || Metro O'Donnell || {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5619}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| ||
+|- 
+|{{Parada CRTM|5034}}
+|Felipe II ''(solo descenso de viajeros)''
+|{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid E|E3}}
+|
+|
+|-
+| {{Parada CRTM|755}}|| FELIPE II (C/ Alcalá, 96) || {{Línea/EMT Madrid E|E3}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas exprés de la EMT Madrid|E2]]

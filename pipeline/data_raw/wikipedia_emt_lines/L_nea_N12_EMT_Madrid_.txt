@@ -1,0 +1,359 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N12 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Arganzuela]] y [[Villaverde (Madrid)|Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Butarque]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 38 (Ida)<br/>37 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6512H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6512H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_512___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN12.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|anterior=[[Línea N11 (EMT Madrid)]]|siguiente=[[Línea N13 (EMT Madrid)]]}}
+La línea '''N12''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Butarque]].
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Esta línea circula hasta el barrio de Butarque.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Butarque'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Butarque > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Butarque'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Butarque > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Butarque  ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Butarque'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|5442}}|| Cibeles ||{{Línea/EMT Madrid N|N15}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|83}}|| Reina Sofía || {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC1}}||
+| rowspan="3" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|84}}|| Teatro Circo Price || {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC1}}||
+|-
+| {{Parada CRTM|320}}|| Embajadores-Ronda de Valencia || {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC1}}||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>
+|-
+| {{Parada CRTM|322}}|| Embajadores-Acacias || {{Línea/EMT Madrid N|N15}} ||
+|
+|-
+| {{Parada CRTM|326}}|| Olmos || {{Línea/EMT Madrid N|N15}} ||
+|
+|-
+| {{Parada CRTM|327}}|| Pirámides || {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>
+|
+|-
+| {{Parada CRTM|4518}} || Yeserías || ||
+|
+|-
+| {{Parada CRTM|1118}} || Parque de la Arganzuela || ||
+|
+|-
+| {{Parada CRTM|4484}} || Puente Praga || ||
+|
+|-
+| {{Parada CRTM|1120}} || La Chopera-Puente Praga || ||
+|
+|-
+| {{Parada CRTM|1122}} || Casa del Reloj || {{Línea/EMT Madrid N|N14}} ||
+|
+|-
+| {{Parada CRTM|1124}} || Legazpi-Matadero || {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}}
+|-
+| {{Parada CRTM|930}} || Antonio López-Avenida de Córdoba || ||
+|
+|-
+| {{Parada CRTM|932}} || Antonio López-Vado || ||
+|
+|-
+| {{Parada CRTM|934}} || Antonio López-Socuéllamos || ||
+|
+|-
+| {{Parada CRTM|936}} || González Feito || ||
+|
+|-
+| {{Parada CRTM|5124}} || Camino de Perales-San Mario || ||
+|
+|-
+| {{Parada CRTM|937}} || San Mario || ||
+|
+|-
+| {{Parada CRTM|939}} || Estafeta-Carabelos || ||
+|
+|-
+| {{Parada CRTM|943}} || Estafeta-Avenida San Fermín || ||
+|
+|-
+| {{Parada CRTM|2839}} || Glorieta San Martín de la Vega || ||
+|
+|-
+| {{Parada CRTM|4865}} || Avenida de los Rosales-Silvina || ||
+|
+|-
+| {{Parada CRTM|4867}} || Avenida de los Rosales-Rutilo || ||
+|
+|-
+| {{Parada CRTM|5638}} || Los Rosales-Tanatorio || ||
+|
+|-
+| {{Parada CRTM|5244}} || Carretera de Vallecas-Avenida Rosales || ||
+|
+|-
+| {{Parada CRTM|5253}} || Avenida de los Rosales-Uranio || ||
+|
+|-
+| {{Parada CRTM|4982}}|| Centro Cultural Los Rosales || ||
+|
+|-
+| {{Parada CRTM|3203}}|| Berrocal-Bario || ||
+|
+|-
+| {{Parada CRTM|5072}}|| Berrocal-Canchal || ||
+|
+|-
+| {{Parada CRTM|3205}}|| Berrocal-Silvinita || ||
+|
+|-
+| {{Parada CRTM|5074}}|| Plaza de los Metales || ||
+|
+|-
+| {{Parada CRTM|4312}}|| Ganados del Salobral || ||
+|
+|-
+| {{Parada CRTM|51223}}|| Llanos-Arroyo de la Bulera || ||
+|
+|-
+|{{Parada CRTM|51222}}
+|Arroyo de la Bulera-Viñas del Río
+|
+|
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|51222}}
+|Arroyo de la Bulera-Viñas del Río
+|
+|
+|
+|-
+| {{Parada CRTM|4314}}|| Butarque (C/ Llanos, 3) || ||
+|
+|-
+|{{Parada CRTM|4313}}
+|Plaza de los Metales (C/ Villaverde a Perales de Río)
+|
+|
+|
+|-
+| {{Parada CRTM|5073}}|| Plaza de los Metales || ||
+|
+|-
+| {{Parada CRTM|3255}}|| Berrocal-Limonita || ||
+|
+|-
+| {{Parada CRTM|4984}}|| Berrocal-Canchal || ||
+|
+|-
+| {{Parada CRTM|3257}}|| Berrocal-Bario || ||
+|
+|-
+| {{Parada CRTM|4983}}|| Centro Cultural Los Rosales || ||
+|
+|-
+| {{Parada CRTM|3752}}|| Avenida de los Rosales-Matachel || ||
+|
+|-
+| {{Parada CRTM|5245}}|| Carretera de Vallecas-Avenida Rosales || ||
+|
+|-
+| {{Parada CRTM|5775}}|| Los Rosales-Tanatorio || ||
+|
+|-
+| {{Parada CRTM|4868}}|| Avenida de los Rosales-Rutilo || ||
+|
+|-
+| {{Parada CRTM|4866}}|| Avenida de los Rosales-Silvina || ||
+|
+|-
+| {{Parada CRTM|945}}|| Glorieta San Martín de la Vega || ||
+|
+|-
+| {{Parada CRTM|944}}|| Estafeta-Avenida San Fermín || ||
+|
+|-
+| {{Parada CRTM|940}}|| Estafeta-Carabelos || ||
+|
+|-
+| {{Parada CRTM|938}}|| San Mario || ||
+|
+|-
+| {{Parada CRTM|5125}}|| Camino de Perales-San Mario || ||
+|
+|-
+| {{Parada CRTM|935}}|| Antonio López-Socuéllamos || ||
+|
+|-
+| {{Parada CRTM|933}}|| Antonio López-Vado || ||
+|
+|-
+| {{Parada CRTM|931}}|| Antonio López-Avenida de Córdoba || ||
+|
+|-
+| {{Parada CRTM|1125}}|| Legazpi-Matadero || {{Línea/EMT Madrid N|N14}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}}
+|-
+| {{Parada CRTM|1123}}|| Casa del Reloj || {{Línea/EMT Madrid N|N14}}||
+|
+|-
+| {{Parada CRTM|1121}}|| La Chopera-Puente Praga || ||
+|
+|-
+| {{Parada CRTM|4485}}|| Puente Praga || ||
+|
+|-
+| {{Parada CRTM|1119}}|| Parque de la Arganzuela || ||
+|
+|-
+| {{Parada CRTM|4519}}|| Yeserías || ||
+|
+|-
+| {{Parada CRTM|328}}|| Pirámides || {{Línea/EMT Madrid N|N15}}|| {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>
+|
+|-
+| {{Parada CRTM|381}}|| Olmos || {{Línea/EMT Madrid N|N15}}||
+|
+|-
+| {{Parada CRTM|323}}|| Embajadores-Acacias || {{Línea/EMT Madrid N|N15}}||
+|
+|-
+| {{Parada CRTM|321}}|| Embajadores-Ronda de Valencia || {{Línea/EMT Madrid N|N15}}||{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|85}}|| Teatro Circo Price || {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC2}}||
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}}
+|-
+| {{Parada CRTM|4985}}|| Reina Sofía || {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC2}}||
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|5442}}|| Cibeles ||{{Línea/EMT Madrid N|N15}} 
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N12]]

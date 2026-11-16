@@ -1,0 +1,135 @@
+ES |
+Bienvenidos
+Ongi Etorri
+Benvinguts
+Benvidos
+Welcome
+Bienvenue
+Buscadores
+Perfil Contratante
+Empresas
+Organismos públicos
+Verificar CSV
+Estadísticas
+Datos Abiertos
+Contacto
+Menú
+Cerrar
+Inicio
+Buscadores
+Perfil Contratante
+Empresas
+Organismos públicos
+Verificar CSV
+Estadísticas
+Datos Abiertos
+Contacto
+Búsqueda
+Detalle
+SeguimientoExpedientePortlet
+Si desea recibir avisos sobre las novedades que se produzcan sobre esta licitación regístrese en la página principal de la Plataforma de Contratación del Estado.
+Iniciar sesión
+Registrarse
+Confirmación de Eliminación
+Va a eliminar de su espacio personal "Mis Licitaciones" una/varias licitación/es para la/s que tiene oferta/s presentada/s o en preparación. Si continúa, perderá el acceso a las mismas a través del detalle de la licitación. Añadiendo de nuevo la licitación a "Mis Licitaciones" volverá a tener el acceso
+¿Desea continuar?
+Detalle de licitacion
+Órgano de contratación
+Empresa Municipal de Transportes de Madrid, S.A.
+51011200144880
+OTRAS ENTIDADES DEL SECTOR PÚBLICO>SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES>Comunidad de Madrid>Madrid>Empresa Municipal de Transportes de Madrid, S.A.
+Expediente18/118/2
+Objeto del contratoSuministro de energía eléctrica en alta y baja tensión a varios puntos de suministro de la Empresa Municipal de Transportes de Madrid, S.A.
+Enlace a la licitaciónhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qakzRAPzGVuXQV0WE7lYPw%3D%3D
+Estado de la Licitación
+Evaluación
+Financiación UE
+Presupuesto base de licitación sin impuestos
+2.183.974,06 Euros
+Valor estimado del contrato
+9.937.440,89 Euros
+Tipo de ContratoSuministros
+Código CPV09310000-Electricidad.
+Lugar de ejecuciónEspaña - Madrid
+Sistema de contratación
+Procedimiento de contrataciónAbierto
+Tipo de tramitaciónOrdinaria
+Otra información
+Método de presentación de la ofertaElectrónica
+Fecha fin de presentación de oferta29/10/2018 14:00
+Anuncios y Documentos
+Publicación en plataforma
+Documento
+Ver documentos
+Publicación BOE
+DOUE
+EnvíoPublicación
+24/09/2018 08:58:39
+Anuncio de Licitación
+27/09/2018
+20/09/201822/09/2018
+24/09/2018 08:59:15
+Pliego
+VacíoVacío
+Enlace a la licitación
+Si desea copiar la URL pulse boton derecho sobre este enlace y seleccione la opción 'Copiar acceso directo'https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qakzRAPzGVuXQV0WE7lYPw%3D%3D
+http://le.gestionsesionycalificacionportletapp.BusquedaSesiones/#OutputPropertyIdLicitacionFromSession
+Z11_3GD4HOS041S4306LL0BTOG2GG1
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://le.gestionsesionycalificacionportletapp.BusquedaSesiones/}OutputPropertyIdLicitacionFromSession
+http://licitacionesportletapp.LicitacionesRecientes/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GG2
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://licitacionesportletapp.LicitacionesRecientes/}OutputProperty
+http://portletsplace.Busqueda.de.licitaciones/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GG3
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Busqueda.de.licitaciones/}OutputProperty
+http://administracionportletapp.Lista.de.Perfiles/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G82
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.Lista.de.Perfiles/}OutputProperty
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdLICyIdOA
+Z11_3GD4HOS041S4306LL0BTOG2G80
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdLICyIdOA
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdOAToDetai
+Z11_3GD4HOS041S4306LL0BTOG2G81
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdOAToDetai
+http://administracionportletapp.ConsultaPeticionesB2BPortlet/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G83
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.ConsultaPeticionesB2BPortlet/}OutputProperty
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdOCyIdLIC
+Z11_3GD4HOS041S4306LL0BTOG2GO1
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdOCyIdLIC
+http://le.administracionoausuariosportletapp.GestionOA/#OutputIdLicVolver
+Z11_3GD4HOS041S4306LL0BTOG2GO2
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://le.administracionoausuariosportletapp.GestionOA/}OutputIdLicVolver
+http://misofertasportletapp.MisOfertasPortletApp/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GO0
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://misofertasportletapp.MisOfertasPortletApp/}OutputProperty
+http://licitacionesportletapp.MisLicitacionesPortlet/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GO3
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://licitacionesportletapp.MisLicitacionesPortlet/}OutputProperty
+http://administracionportletapp.AdminAOCReasigProcPortletApp/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G40
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.AdminAOCReasigProcPortletApp/}OutputProperty
+http://administracionportletapp.CerrarLicitaciones/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G42
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.CerrarLicitaciones/}OutputProperty
+Aviso Legal
+Aviso Legal
+Protección de Datos
+Información General Protección de datos
+Registro de Actividades de Tratamiento
+Agencia Española de Protección de Datos
+Normativa de Protección de Datos
+Información sobre tratamientos de datos del Ministerio
+Guía Navegación
+Información General Guía de navegación
+Mapa Web
+Accesibilidad
+Accesibilidad
+Contacto
+Contacto
+Ir Arriba
+Complementary
+Content Deferred Modules
+${title}${badge}
+${loading}
+Deferred Modules

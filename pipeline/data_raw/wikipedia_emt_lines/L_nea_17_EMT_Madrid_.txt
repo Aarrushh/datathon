@@ -1,0 +1,254 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 17 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza Mayor de Madrid|Plaza Mayor]]
+|fin = Colonia Parque Europa
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,0 km (Ida)<br/>10,8 km (Vuelta)
+|paradas = 36 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 05:55 (Ida); 05:15 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:50 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6017H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6017H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__17___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L17.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''17''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza Mayor de Madrid|Plaza Mayor]] con la colonia Parque de Europa (barrio de [[Las Águilas]], distrito de [[Latina (Madrid)|Latina]]).
+
+== Características ==
+[[Archivo:17_EMT_Madrid.jpg|thumb|Delante del Hospital Gómez Ulla, agosto de 2020|275px]]
+La línea comunica el centro de [[Madrid]] con esta colonia a través de la Vía Carpetana, pasa junto al Hospital Central de la Defensa y por el intercambiador de [[Estación de Aluche|Aluche]]. Une por tanto esta colonia con el intercambiador multimodal más cercano, uno de los grandes hospitales del distrito y el centro de la ciudad. También presta servicio, dentro del barrio de [[Las Águilas]], a la Colonia San Ignacio de Loyola.
+
+Hasta enero de 2007, la línea compartía su cabecera con la [[Línea 34 (EMT Madrid)|línea 34]] en la avenida de Las Águilas, pero tras la apertura de la nueva [[estación de Aviación Española]] se prolongó hasta la cabecera actual para dotar de una nueva conexión a los vecinos de la Colonia Parque de Europa.
+
+Hasta el 12 de enero de 2014, en el sentido de ida, subía por el Camino de los Ingenieros, en donde se incorporaba a la calle Nuestra Señora de la Luz.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-14 minutos
+|-
+| De 08:00 a 19:00 || cada 8-11 minutos
+|-
+| De 19:00 a 23:00
+|cada 9-19 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 10-22 minutos
+|-
+| De 09:00 a 20:00
+|cada 10-14 minutos
+|-
+| De 20:00 a 23:00 || cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 14-24 minutos
+|-
+| De 09:00 a 21:00
+|cada 11-16 minutos
+|-
+| De 21:00 a 23:00 || cada 15-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Colonia Parque Europa ===
+La línea inicia su recorrido junto al N.º 24 de la calle Concepción Jerónima, cerca de la [[Plaza Mayor de Madrid|Plaza Mayor]], teniendo su cabecera próxima a la de las líneas 18, 23, 31 y 35. Desde aquí circula por la calle Concepción Jerónima hasta el final girando a la izquierda para incorporarse a la [[calle de Toledo]], por la que baja hasta la [[Puerta de Toledo (Madrid)|Puerta de Toledo]].
+
+En la Plaza de la [[Puerta de Toledo (Madrid)|Puerta de Toledo]] toma la salida del Paseo de los Pontones, por el que baja hasta el [[río Manzanares]], cruzando sobre el mismo por el Puente de San Isidro para incorporarse unos metros al Paseo de la Ermita del Santo hasta girar a la izquierda por la Vía Carpetana.
+
+A través de esta calle, que separa los distritos de [[Carabanchel]] y [[Latina (Madrid)|Latina]], llega a la Glorieta del Ejército, donde se encuentra el Hospital Central de la Defensa (Gómez Ulla), al que da servicio. En esta glorieta sigue su camino por las calles Guabairo y Nuestra Señora de Fátima. En esta calle, gira a la derecha por la calle Nuestra Señora de la Luz.
+
+Al final de esta calle gira a la izquierda y se incorpora a la calle Ocaña, que recorre hasta el final, donde se encuentra el [[Estación de Aluche|intercambiador multimodal de Aluche]]. En este punto enlaza con otras líneas urbanas e interurbanas de autobús, [[Metro de Madrid]] y [[Cercanías Madrid]].
+
+Sale del intercambiador por la avenida de Las Águilas, girando poco después a la izquierda para incorporarse a la calle Rafael Finat, por la que se adentra en la Colonia San Ignacio de Loyola.
+
+Dentro de esta colonia, recorre la avenida de Rafael Finat hasta la intersección con la calle de Blas Cabrera, donde gira a la derecha para incorporarse a ésta, que recorre hasta que desemboca de nuevo en la avenida de Las Águilas.
+
+En este punto la línea llega a la Colonia Parque de Europa, en la que circula por las calles Fuente del Tiro y Fuente de Lima, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Parque Europa'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|544}} || PLAZA MAYOR (C/ Concepción Jerónima, 24) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|545}} || La Latina || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> ||
+|-
+|{{Parada CRTM|547}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+|{{Parada CRTM|2589}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid 0|002}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+| {{Parada CRTM|549}} || Puerta de Toledo || {{Línea/EMT Madrid|41}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|550}} || Imperial-Pontones || {{Línea/EMT Madrid|41}} || || 
+|-
+| {{Parada CRTM|552}} || Puente San Isidro-Pontones || {{Línea/EMT Madrid|36}} || || 
+|-
+| {{Parada CRTM|554}} || Puente San Isidro-Ermita del Santo || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|555}} || Vía Carpetana-Caramuel || || || 
+|-
+| {{Parada CRTM|557}} || Polideportivo Gallur || || || 
+|-
+| {{Parada CRTM|559}} || Vía Carpetana-Centro de Salud || || || 
+|-
+| {{Parada CRTM|561}} || Vía Carpetana-La Campana || || || 
+|-
+| {{Parada CRTM|563}} || Metro Vía Carpetana || || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|564}} || Vía Carpetana-Laguna || || || 
+|-
+| {{Parada CRTM|566}} || Vía Carpetana-Tucán || || || 
+|-
+| {{Parada CRTM|4528}}|| Carabanchel-Hospital Militar || || {{FFCC|MM 5|M}} <small>[[Estación de Carabanchel|Carabanchel]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1151}} || Guabairo || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|5880}} || Fátima-Nuestra Señora de la Luz || || || 
+|-
+| {{Parada CRTM|5881}} || Metro Eugenia de Montijo || || {{FFCC|MM 5|M}} <small>[[Estación de Eugenia de Montijo|Eugenia de Montijo]]</small> ||
+|-
+| {{Parada CRTM|4881}} || Nuestra Señora de la Luz || || || 
+|-
+| {{Parada CRTM|570}} || Ocaña || || || 
+|-
+| {{Parada CRTM|4543}} || Ocaña-Diamante || || || 
+|-
+| {{Parada CRTM|572}} || Ocaña-Camarena || || || 
+|-
+| {{Parada CRTM|574}} || Ocaña-Intercambiador de Aluche || || || 
+|-
+| {{Parada CRTM|575}} || Intercambiador de Aluche || {{Línea/EMT Madrid|138}}||{{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4505}} || Junta Municipal Latina || {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}} {{Línea/EMT Madrid|155}}||  || 
+|-
+| {{Parada CRTM|578}} || Rafael Finat-Avenida de las Águilas || {{Línea/EMT Madrid|138}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}||  || 
+|-
+| {{Parada CRTM|580}} || Rafael Finat-Valle Inclán || {{Línea/EMT Madrid|138}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}||  || 
+|-
+| {{Parada CRTM|582}} || Rafael Finat-José de Cadalso || {{Línea/EMT Madrid|138}}||  || 
+|-
+| {{Parada CRTM|365}} || Blas Cabrera-Rafael Finat || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|584}} || Blas Cabrera-Oliva de Plasencia || {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|587}} || Blas Cabrera-Avenida de las Águilas || {{Línea/EMT Madrid|139}} || ||
+|-
+| {{Parada CRTM|3833}} || Las Águilas || || || 
+|-
+| {{Parada CRTM|3835}} || Fuente del Tiro-Fuente de Lima || || || 
+|-
+| {{Parada CRTM|3837}} || Fuente del Tiro-Paseo de Extremadura || || || 
+|-
+| {{Parada CRTM|3838}} || PARQUE EUROPA (C/ Fuente de Lima, 22) || || {{FFCC|MM 10|M}} <small>[[Estación de Aviación Española|Aviación Española]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza Mayor ===
+La línea inicia su recorrido en la calle Fuente de Lima, junto a la [[estación de Aviación Española]], saliendo desde esta calle a la calle Fuente del Tiro y al final de ésta a la avenida de Las Águilas.
+
+En esta avenida da un rodeo para parar junto al acceso de la [[estación de Las Águilas]], hasta que al retomarla en sentido Aluche gira a la derecha por la calle de Blas Cabrera. A partir de aquí sigue el mismo recorrido que a la ida hasta llegar a la calle de Nuestra Señora de la Luz. En este punto, la línea recorre esta calle hasta la intersección con la avenida Nuestra Señora de Fátima, donde gira a la izquierda subiendo por la avenida hasta el Paseo de Marcelino Camacho, por el que llega a la Glorieta del Ejército.
+
+De nuevo el recorrido es similar a la ida hasta la mitad del Paseo de los Pontones, donde la línea gira a la derecha por la calle Santa Casilda hasta incorporarse a la calle Toledo en dirección al centro de [[Madrid]].
+
+Cruza la Plaza de la [[Puerta de Toledo (Madrid)|Puerta de Toledo]] y sube por esta calle hasta la intersección con la calle de la Colegiata, girando a la derecha para incorporarse a la misma, enseguida a la izquierda por la calle Duque de Rivas y de nuevo a la izquierda por Concepción Jerónima, teniendo su cabecera en esta calle junto al nº24.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Mayor'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3838}} || PARQUE EUROPA (C/ Fuente de Lima, 22) || || {{FFCC|MM 10|M}} <small>[[Estación de Aviación Española|Aviación Española]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3836}} || Fuente del Tiro-Fuente de Lima || || || 
+|-
+| {{Parada CRTM|3834}} || Las Águilas || || || 
+|-
+| {{Parada CRTM|372}}|| Las Águilas-Cercanías (Av. Águilas, 110) || {{Línea/EMT Madrid|34}} ||rowspan=2 | {{FFCC|CM 5}} <small>[[Estación de Las Águilas|Las Águilas]]</small> ||
+|-
+| {{Parada CRTM|371}}|| Las Águilas-Cercanías || {{Línea/EMT Madrid|34}} ||
+|-
+| {{Parada CRTM|3124}} || Blas Cabrera-Avenida de las Águilas || || || 
+|-
+| {{Parada CRTM|585}} || Blas Cabrera-Oliva de Plasencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}}||  || 
+|-
+| {{Parada CRTM|366}} || Blas Cabrera-Rafael Finat || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}}||  || 
+|-
+| {{Parada CRTM|583}} || Rafael Finat-José de Cadalso || {{Línea/EMT Madrid|138}}||  || 
+|-
+| {{Parada CRTM|581}} || Rafael Finat-Valle Inclán || {{Línea/EMT Madrid|138}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}||  || 
+|-
+| {{Parada CRTM|579}} || Rafael Finat-Avenida de las Águilas || {{Línea/EMT Madrid|138}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}||  || 
+|-
+| {{Parada CRTM|5064}} || Aluche || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|H}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|573}} || Ocaña-Camarena || || || 
+|-
+| {{Parada CRTM|4544}} || Ocaña-Diamante || || || 
+|-
+| {{Parada CRTM|571}} || Ocaña || || || 
+|-
+| {{Parada CRTM|4705}} || Nuestra Señora de la Luz || || || 
+|-
+| {{Parada CRTM|4706}} || Metro Eugenia de Montijo || || {{FFCC|MM 5|M}} <small>[[Estación de Eugenia de Montijo|Eugenia de Montijo]]</small> ||
+|-
+| {{Parada CRTM|588}} || Fátima-Nuestra Señora de la Luz || || || 
+|-
+| {{Parada CRTM|589}} || Guabairo || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|486}} || || 
+|-
+| {{Parada CRTM|590}} || Carabanchel-Hospital Militar || {{Línea/EMT Madrid|35}} || {{FFCC|MM 5|M}} <small>[[Estación de Carabanchel|Carabanchel]]</small> ||
+|-
+| {{Parada CRTM|4711}} || Vía Carpetana-Tucán || || || 
+|-
+| {{Parada CRTM|565}} || Vía Carpetana-Laguna || || || 
+|-
+| {{Parada CRTM|5506}} || Vía Carpetana-La Campana || {{Línea/EMT Madrid|25}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|560}} || Vía Carpetana-Centro de Salud || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|558}} || Polideportivo Gallur || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|556}} || Vía Carpetana-Caramuel || || || 
+|-
+| {{Parada CRTM|592}} || Vía Carpetana-Ermita del Santo || || || 
+|-
+| {{Parada CRTM|553}} || Puente San Isidro-Pontones || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} || ||
+|-
+| {{Parada CRTM|551}} || Imperial-Pontones || {{Línea/EMT Madrid|41}} || || 
+|-
+| {{Parada CRTM|593}} || Puerta de Toledo || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|41}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4780}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+|{{Parada CRTM|548}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}}
+|
+|
+|-
+| {{Parada CRTM|546}} || La Latina || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> ||
+|-
+| {{Parada CRTM|544}} || PLAZA MAYOR (C/ Concepción Jerónima, 24) || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|17]]

@@ -1,0 +1,254 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 121 (EMT Madrid) - 4330.jpg
+|mapa = Mapa línea 121 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Latina (Madrid)|Latina]], [[Carabanchel]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Campamento|Campamento]]
+|fin = [[Hospital 12 de Octubre]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,5 km (Ida)<br/>9,8 km (Vuelta)
+|paradas = 35 (Ida)<br/>34 (Vuelta)
+|primera_expedición = 06:05 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:00 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6121H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6121H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__121___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L121.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Carabanchel}}
+La línea '''121''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Campamento]] con el [[Hospital 12 de Octubre]].
+== Características ==
+La línea comunica a los habitantes del barrio de Aluche y la mayor parte de la avenida de los Poblados con el Hospital 12 de Octubre.
+
+Originalmente, la línea 121 era una variante de la línea [[Línea 131 (EMT Madrid)|131]] que se dirigía al hospital en lugar de Villaverde Alto cuando llegaba al cruce de la avenida de los Poblados con la calle del Doctor Tolosa Latour.
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 15:00
+| cada 13-16 minutos
+|-
+| De 15:00 a 20:00 || cada 14-17 minutos
+|-
+|De 20:00 a 23:00
+|cada 17-20 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 07:00 || cada 25-33 minutos
+|-
+| De 07:00 a 22:00 || cada 24-28 minutos
+|-
+|De 22:00 a 23:00
+|cada 25-30 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 30-40 minutos
+|-
+| De 09:00 a 22:00 || cada 25-28 minutos
+|-
+|De 22:00 a 23:00
+|cada 26-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital 12 de Octubre ===
+[[Archivo:Bus línea 121 EMT Madrid.jpg|miniaturadeimagen|Autobús Scania N270UB Castrosua Versus de la línea 121 entrando al intercambiador de Aluche en 2019.]]
+''NOTA: Debido a las obras de soterramiento de la autovía A-5, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo, desde el 10 de febrero de 2025 hasta fin de obras.''
+
+La línea inicia su recorrido en la calle Seseña, próxima a la [[estación de Campamento]] de [[Metro de Madrid]]. Desde aquí sale a la avenida del Padre Piquer girando a la derecha y por ella sale al [[Autovía del Suroeste|Paseo de Extremadura]], que recorre hasta la siguiente salida, donde se incorpora a la calle Illescas. Circula por la calle Illescas hasta la intersección con la calle Valmojado, donde gira a la derecha para circular por ésta hasta el final, llegando al área intermodal de la [[estación de Aluche]].
+
+Llegada a este punto, la línea toma la avenida de los Poblados en dirección sureste, abandonándola temporalmente para circular por la avenida de Carabanchel Bajo y la calle Antonia Rodríguez Sacristán, al final de la cual vuelve a ella, circulando hasta la intersección con la calle Doctor Tolosa Latour, por la que se dirige al Hospital 12 de Octubre, teniendo su cabecera frente a la [[Estación de Doce de Octubre|estación de cercanías]] que da servicio al hospital.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital 12 de Octubre'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3190}} || CAMPAMENTO (C/ Seseña, 80) || || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|2326}} || Campamento||
+|
+|
+|- bgcolor=Salmon
+| {{Parada CRTM|5789}} || Illescas-Centro de Salud|| || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|636}} || Illescas-Escalona|| {{Línea/EMT Madrid|25}} || || 
+|- bgcolor=Orange
+|{{Parada CRTM|5629}}
+|Escalona-Illescas
+|
+|
+|
+|-
+| {{Parada CRTM|3191}} || Illescas 34 || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|634}} || Illescas-Tembleque || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|1480}} || Illescas-Valmojado || {{Línea/EMT Madrid|138}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1482}} || Valmojado-Parque Aluche || {{Línea/EMT Madrid|138}} || || 
+|-
+| {{Parada CRTM|1484}} || Valmojado-Maqueda || {{Línea/EMT Madrid|138}} || || 
+|-
+| {{Parada CRTM|658}} || Intercambiador de Aluche || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|660}} || Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}} || || 
+|-
+| {{Parada CRTM|662}} || Polideportivo Las Cruces || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|3187}} || Plaza del Parterre || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} || || 
+|-
+| {{Parada CRTM|2463}} || Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|485}}|| || 
+|-
+| {{Parada CRTM|2461}} || Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2459}} || Antonia Rodríguez Dacristán-Centro Salud || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2457}} || Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3186}} || Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|3185}} || Metro San Francisco || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|3183}} || Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}} || || 
+|-
+| {{Parada CRTM|3181}} || Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3180}} || Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3178}} || Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3139}} || Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3141}} || Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|1963}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3175}} || Avenida de los Poblados-Pradolongo || || || 
+|-
+| {{Parada CRTM|3173}} || Avenida de los Poblados-Expropiación || || || 
+|-
+| {{Parada CRTM|5045}} || Avenida de los Poblados-Tolosa Latour || {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2870}} || Tolosa Latour-Acceso 12 Octubre || {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2871}}|| Hospital 12 de Octubre (Consultas Externas) || {{Línea/EMT Madrid|81}}|| || 
+|-
+| {{Parada CRTM|2872}}
+|Hospital 12 de Octubre (Metro)|| {{Línea/EMT Madrid|81}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>|| [[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]]
+|-
+| {{Parada CRTM|51250}}|| Hospital 12 de Octubre-Urgencias ||{{Línea/EMT Madrid|81}}
+|
+|
+|-
+|{{Parada CRTM|51251}}
+|Hospital 12 de Octubre-Entrada Principal ''(solo descenso)''
+|{{Línea/EMT Madrid|81}}
+|
+|
+|-
+|{{Parada CRTM|51252}}
+|Hospital 12 de Octubre-Tolosa Latour
+|
+|{{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>
+|
+|}
+
+=== Sentido Campamento ===
+[[Archivo:121 en Campamento.3jpg.webp|miniaturadeimagen|Autobús Scania N280UB Castrosua New City GNC de la línea 121 en la cabecera de Campamento por la noche.]]
+La línea inicia su recorrido frente a la [[Estación de Doce de Octubre|estación de cercanías]] que da servicio a la Ciudad Sanitaria del Hospital 12 de Octubre, buscando incorporarse a la avenida de Córdoba, que recorre hasta la Glorieta de Málaga, desde la cual sale por la avenida de Andalucía, gira a la derecha por la calle Eduardo Barreiros y de nuevo a la derecha para incorporarse a la avenida de los Poblados. 
+
+A partir de aquí, el recorrido es igual a la ida pero en sentido contrario (avenida de los Poblados, Antonia Rodríguez Sacristán, Avenida de Carabanchel Bajo y avenida de los Poblados) hasta llegar al área intermodal de la [[estación de Aluche]], donde toma la calle Camarena.
+
+Recorre la calle Camarena hasta la intersección con la calle Illescas, donde gira a la izquierda para circular por ella hasta la intersección con la calle Seseña, que toma girando de nuevo a la izquierda y por ella llega a la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Campamento'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+|{{Parada CRTM|51252}}
+|Hospital 12 de Octubre-Tolosa Latour
+|
+|{{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>
+|
+|-
+|{{Parada CRTM|5721}}
+|Hospital 12 Octubre
+|{{Línea/EMT Madrid|81}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>
+|[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]] [[Archivo:MadridMetro-BusInterurbano.svg|vínculo=|20x20px]]
+|-
+| {{Parada CRTM|5378}} || Glorieta de Málaga || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}}|| ||
+|-
+| {{Parada CRTM|2873}} || Avenida Poblados-Eduardo Barreiros || {{Línea/EMT Madrid|81}} || ||
+|-
+| {{Parada CRTM|2874}} || Avenida de los Poblados-Avenida Orcasur || {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|2875}} || Avenida de los Poblados-Tolosa Latour || {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|3172}} || Avenida de los Poblados-Expropiación || || || 
+|-
+| {{Parada CRTM|3174}} || Avenida de los Poblados-Pradolongo || || || 
+|-
+| {{Parada CRTM|3176}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3142}} || Avenida de los Poblados-Guetaria || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3140}} || Avenida de los Poblados-Carretera Toledo || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3177}} || Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3179}} || Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|5057}} || Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || || 
+|-
+| {{Parada CRTM|3182}} || Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}} || || 
+|-
+| {{Parada CRTM|3184}} || Metro San Francisco || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2453}} || Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|2456}} || Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2458}} || Antonia Rodríguez Dacristán-Centro Salud || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2460}} || Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2462}} || Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|667}} || Plaza del Parterre || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|663}} || Polideportivo Las Cruces || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|661}} || Avenida de los Poblados-Comisaría || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|485}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|659}} || Intercambiador de Aluche || {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|139}} || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2276}} || Camarena-Ocaña || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|2274}} || Camarena-Sagrada Familia || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|2272}} || Camarena-Puerto Chico || {{Línea/EMT Madrid|31}} || || 
+|-
+| {{Parada CRTM|631}} || Illescas-Valmojado || {{Línea/EMT Madrid|25}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|633}} || Illescas-Tembleque || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|5180}} || Illescas 103 || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|635}} || Illescas-Escalona || {{Línea/EMT Madrid|25}} || || 
+|-
+| {{Parada CRTM|5790}} || Seseña-Centro de Salud || || || 
+|-
+| {{Parada CRTM|3190}} || CAMPAMENTO (C/ Seseña, 80) || || {{FFCC|MM 5|M}} <small>[[Estación de Campamento|Campamento]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|121]]

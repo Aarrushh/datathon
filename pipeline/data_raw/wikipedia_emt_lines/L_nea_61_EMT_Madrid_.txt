@@ -1,0 +1,206 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 61 EMT Madrid.jpg
+|mapa = Mapa línea 61 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Chamberí]], [[Salamanca (Madrid)|Salamanca]] y [[Retiro (Madrid)|Retiro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = Narváez
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,6 km (Ida)<br/>5,9 km (Vuelta)
+|paradas = 24 (Ida)<br/>25 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]] 
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6061H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6061H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__61___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L61.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=20 de agosto de 1967|depósitos=C.O. Fuencarral}}
+La línea '''61''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Moncloa]] con la calle Narváez, atravesando el corazón de barrios de los distritos de [[Chamberí]] y [[Salamanca (Madrid)|Salamanca]].
+
+== Historia ==
+La línea arrancó el 20 de agosto de 1967, sustituyendo por autobuses la línea de tranvía número 61 Narvaéz - Moncloa.<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> Esta sustitución fue debida a fin de ordenar la circulación y realizar la pavimentación de las calles y plazas del itinerario del tranvía. El recorrido del autobús era idéntico que el del tranvía suprimido.
+
+La situación de sus cabeceras ha variado por diversos motivos. En el caso de su cabecera en el distrito [[Retiro (Madrid)|Retiro]], inicialmente se encontraba en la calle Lope de Rueda, pasando a estar años después en la calle Menéndez Pelayo, 41. En 1981 se estableció la cabecera en la calle Narváez, en la confluencia con la calle Doce de Octubre.<ref>{{Cita web|url=https://blog.emtmadrid.es/2024/05/09/linea-61-el-enlace-moncloa-goya/|título=Línea 61, el enlace Moncloa – Goya {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2024-05-09|idioma=es}}</ref>
+
+En el caso de su cabecera de Moncloa, en 2005, y por la reordenación de tráfico de la calle Princesa entre Argüelles y Moncloa, modificó su emplazamiento primero a la calle Arcipreste de Hita y después a la calle Isaac Peral. En 2006 quedaría finalmente establecida su cabecera en la calle de Fernando el Católico.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Características ==
+La línea comparte recorrido con la [[Línea 16 (EMT Madrid)|línea 16]] en el tramo que discurre por el distrito de [[Chamberí]] y es la única línea de autobús que presta servicio a la calle [[Diego de León]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 7-14 minutos
+|-
+| De 08:00 a 19:00 || cada 6-8 minutos
+|-
+|De 19:00 a 23:00
+|cada 6-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00
+| cada 13-20 minutos
+|-
+| De 10:00 a 22:00 || cada 12-17 minutos
+|-
+|De 22:00 a 23:00
+|cada 14-21 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 16-30 minutos
+|-
+| De 09:00 a 21:00 || cada 15-17 minutos
+|-
+|De 21:00 a 23:00
+|cada 17-24 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Narváez ===
+La línea inicia su recorrido en la calle Fernando El Católico esquina Arcipreste de Hita, próxima a la [[estación de Moncloa]]. Desde aquí gira por la Arcipreste de Hita a la derecha y en la siguiente intersección de nuevo a la derecha por la calle Fernández de los Ríos.
+
+La línea recorre entera esta calle y continúa por la calle Feijóo tras cruzarse con la [[calle de Bravo Murillo]]. Al entrar por la calle Feijóo gira a la derecha en la primera intersección y se incorpora a la calle Cardenal Cisneros, por la que sale a la [[calle Eloy Gonzalo]] girando a la izquierda.
+
+Recorre la calle Eloy Gonzalo hasta llegar a la Glorieta del Pintor Sorolla, donde continúa de frente bajando por el Paseo del General Martínez Campos, que recorre en su totalidad llegar a la Glorieta de Emilio Castelar, en la cual toma la calle del General Oráa, que abandona al poco de circular por la misma girando a la derecha por la calle de los Hermanos Bécquer. Al final de esta calle, sigue de frente por la calle Diego de León.
+
+La línea recorre a continuación la calle Diego de León entera, girando al final de la misma a la derecha por la calle del Conde de Peñalver, por donde continúa su recorrido cubriendo la totalidad de esta calle.
+
+Tras la intersección con la calle Goya, sigue de frente por la calle Narváez, por la que circula hasta la intersección con la calle Ibiza, por la que sale a la avenida de Menéndez Pelayo para inmediatamente girar a la izquierda por la calle Doce de Octubre, donde tiene su cabecera próxima a la esquina con la calle Narváez.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Narváez'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|543}}|| MONCLOA (C/ Fernando el Católico, 86-88) || {{Línea/EMT Madrid|16}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|520}}|| Fernández de los Ríos-Hilarión Eslava || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|521}}|| Guzmán el Bueno-Fernández de los Ríos || {{Línea/EMT Madrid|16}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|522}}|| Galileo || {{Línea/EMT Madrid|16}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|523}}|| Arapiles || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|524}}|| Eloy Gonzalo || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|525}}|| Iglesia || {{Línea/EMT Madrid|16}} || {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|527}}|| Martínez Campos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|1894}}|| Museo Sorolla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|529}}|| Miguel Ángel || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || ||
+|-
+| {{Parada CRTM|2602}} || General Oráa-Emilio Castelar || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2601}} || Serrano-Diego de León || || ||
+|-
+| {{Parada CRTM|2599}} || Diego de León-Velázquez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3738}} || Diego de León-Núñez de Balboa || || ||
+|-
+| {{Parada CRTM|2597}} || Príncipe de Vergara-Diego de León || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3739}} || Hospital de la Princesa || || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5452}} || Conde de Peñalver-Maldonado || || ||
+|-
+| {{Parada CRTM|2222}}|| Lista || {{Línea/EMT Madrid|26}} || {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2220}}|| Conde de Peñalver-Ayala || {{Línea/EMT Madrid|26}} || ||
+|-
+| {{Parada CRTM|2218}}|| Conde de Peñalver-Alcalá || {{Línea/EMT Madrid|26}} || ||
+|-
+| {{Parada CRTM|2216}}|| Felipe II || {{Línea/EMT Madrid|26}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2154}}|| O'Donnell-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2156}}|| Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3937}} || NARVÁEZ (C/ Doce de Octubre, 6) || || ||
+|}
+
+=== Sentido Moncloa ===
+La línea inicia su recorrido en la calle Doce de Octubre esquina Narváez, girando inmediatamente a la izquierda para incorporarse a la calle Narváez.
+
+A partir de aquí, el recorrido es igual al de la ida pero en sentido contrario (Narváez, Conde de Peñalver, Diego de León, Hermanos Becquer, General Oráa, Glorieta de Emilio Castelar y Paseo del General Martínez Campos) hasta llegar a la calle Eloy Gonzalo, que recorre entera hasta alcanzar la Glorieta de Quevedo. Desde dicha glorieta sale por la calle Arapiles, girando enseguida a la derecha por la calle Magallanes e inmediatamente a la izquierda por la calle Fernando el Católico, por la que circula hasta llegar a su cabecera, al final de la misma.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3937}} || NARVÁEZ (C/ Doce de Octubre, 6) || || ||
+|-
+| {{Parada CRTM|2214}}|| Narváez-Doce de Octubre || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|2157}}|| Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|2155}}|| O'Donnell-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || ||
+|- 
+| {{Parada CRTM|2215}}|| Felipe II || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2217}}|| Conde de Peñalver-Alcalá || {{Línea/EMT Madrid|26}} || ||
+|-
+| {{Parada CRTM|2219}}|| Conde de Peñalver-Ayala || {{Línea/EMT Madrid|26}} || ||
+|-
+| {{Parada CRTM|2221}}|| Lista || {{Línea/EMT Madrid|26}} || {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4358}} || Conde de Peñalver-Juan Bravo || || rowspan=2 | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>||
+|-
+| {{Parada CRTM|1429}} || Hospital de la Princesa || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2595}} || Príncipe de Vergara-Diego de León || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3641}} || Diego de León-Núñez de Balboa || || ||
+|-
+| {{Parada CRTM|2598}} || Diego de León-Velázquez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2600}} || Serrano-Diego de León || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|537}}|| General Oráa-Emilio Castelar || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|530}}|| Emilio Castelar || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|1893}}|| Museo Sorolla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|528}}|| Martínez Campos || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|1895}}|| Iglesia-Alonso Cano || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|16}} || rowspan=2 | {{FFCC|MM 1|M}} <small>[[Estación de Iglesia|Iglesia]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|526}}|| Iglesia || {{Línea/EMT Madrid|16}}
+|-
+| {{Parada CRTM|538}}|| Quevedo || {{Línea/EMT Madrid|16}} || {{FFCC|MM 2|M}} <small>[[Estación de Quevedo|Quevedo]]</small><ref>La estación está a unos 200 m en la [[Glorieta de Quevedo]]</ref>||
+|-
+| {{Parada CRTM|540}}|| Arapiles || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|541}}|| Mercado Vallehermoso || {{Línea/EMT Madrid|16}} || ||
+|-
+| {{Parada CRTM|542}}|| Guzmán el Bueno-Fernando El Católico || {{Línea/EMT Madrid|16}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|543}}|| MONCLOA (C/ Fernando el Católico, 86-88) || {{Línea/EMT Madrid|16}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Iglesia Autobuses.svg|Mapa de la zona de Iglesia con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+File:Diego de León Autobuses.svg|Mapa de la zona de Diego de León con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+File:Lista Autobuses.svg|Mapa de la zona de Lista con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|61]]

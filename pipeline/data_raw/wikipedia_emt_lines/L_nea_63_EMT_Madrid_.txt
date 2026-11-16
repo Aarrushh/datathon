@@ -1,0 +1,218 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 6526.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]], [[Moratalaz]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Santa Eugenia (Madrid)|Santa Eugenia]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,7 km (Ida)<br/>11,5 km (Vuelta)
+|paradas = 27
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6063H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6063H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__63___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L63.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio|depósitos=C.O. Entrevías|inauguración=1971}}
+La línea '''63''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la avenida de Felipe II con el barrio de [[Santa Eugenia (Madrid)|Santa Eugenia]].
+
+== Historia ==
+Esta línea fue puesta en servicio en primavera de 1971, con la denominación ''Plaza de Mariano de Cavia - Ciudad Residencial Santa Eugenia''.
+
+En 1974, fue ampliada desde su extremo oeste, hasta la avenida de Felipe II.
+
+Durante el año 1976, existió el ramal ''263 Felipe II - Complejo Politécnico'', que fue sustituido por la línea universitaria J.
+
+En 1988, la línea unificó su recorrido con el de la [[Línea 145 (EMT Madrid)|línea 145]] y en 1995, se mejoró el servicio en [[Santa Eugenia (Madrid)|Santa Eugenia]] trasladando su cabecera junto a la [[Estación de Santa Eugenia|estación de tren]].<ref>{{Cita web|url=https://blog.emtmadrid.es/2024/02/01/linea-63-la-conexion-madrid-santa-eugenia/|título=Línea 63: la conexión Madrid – Santa Eugenia {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2024-02-01|idioma=es}}</ref>
+
+== Características ==
+Esta línea es la que más se acerca al centro de [[Madrid]] entre las tres que prestan servicio al barrio de Santa Eugenia, circulando por la [[Autovía del Este]] y sus aledaños.
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 22:00 || cada 9-13 minutos
+|-
+|De 22:00 a 23:00
+|cada 13-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 22-25 minutos
+|-
+|De 09:00 a 21:00
+|cada 16-18 minutos
+|-
+| De 21:00 a 23:00 || cada 17-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 21-35 minutos
+|-
+|De 09:00 a 23:00
+|cada 16-21 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Santa Eugenia ===
+La línea inicia su recorrido en la avenida de Felipe II, cerca de la [[Estación de Goya (Metro de Madrid)|estación de Goya]], saliendo de la misma para incorporarse a la calle Alcalá, para girar a la Calle Narvaéz, que recorre hasta la intersección con la calle Ibiza, girando a la derecha y saliendo por ella a la avenida de Menéndez Pelayo.
+
+A continuación circula por la esta avenida junto al [[Parque del Retiro]] hasta llegar a la Plaza de Mariano de Cavia, donde sale por la avenida del Mediterráneo.
+
+Recorre esta avenida pasando por la Plaza de Conde de Casal y franquea la [[M-30]], pasada la cual se desvía para entrar a la calle El Bosco, una de las situadas en los márgenes de la [[Autovía del Este]], que recorre entera hasta salir de nuevo a la autovía.
+
+Sigue su camino por la autovía y franquea la autopista [[M-40]], y tras pasar sobre la vía del tren, se desvía para entrar en el barrio de Santa Eugenia por la avenida de Santa Eugenia.
+
+Dentro del barrio de Santa Eugenia, la línea recorre la avenida de Santa Eugenia, la calle Fuentespina y de nuevo la avenida de Santa Eugenia, teniendo su cabecera en la intersección de la calle Puentelarra y la avenida del Mediterráneo.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Santa Eugenia'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- 
+| {{Parada CRTM|2153}}|| FELIPE II (C/ Narváez)  || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2154}} || Narváez-O'Donnell || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2156}} || Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|814}} || Menéndez Pelayo-Sainz de Baranda || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|816}} || Hospital Niño Jesús || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|2213}} || Plaza Niño Jesús || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|2130}} ||  Mariano de Cavia || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|2128}} ||  Mediterráneo || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|32}} || || 
+|-
+|{{Parada CRTM|2126}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2605}} || El Bosco-Maruja García Romero || {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|2606}} || El Bosco-Pérez de Ayala || {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|2607}} || Pérez de Ayala-El Bosco || {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|2608}} || El Bosco-Pío Felipe || || || 
+|-
+|{{Parada CRTM|4341}}
+|El Bosco-Humanes
+|
+|
+|
+|-
+| {{Parada CRTM|3353}}|| Mediterráneo-Pablo Neruda || {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| || 
+|-
+| {{Parada CRTM|5150}}|| Mediterráneo-Politécnico || {{Línea/EMT Madrid|145}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}
+| || 
+|-
+| {{Parada CRTM|2612}}|| Mediterráneo-Democracia || {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}
+| || 
+|-
+| {{Parada CRTM|1041}}|| Mediterráneo-Virgen de las Viñas || {{Línea/EMT Madrid|58}} || || 
+|-
+| {{Parada CRTM|4787}}|| Fuentespina-Centro de Salud || {{Línea/EMT Madrid|58}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1042}}|| Fuentespina || {{Línea/EMT Madrid|58}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1043}}|| Avenida Santa Eugenia-Fuentespina || {{Línea/EMT Madrid|58}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1044}}|| Avenida Santa Eugenia-Virgen las Viñas || {{Línea/EMT Madrid|58}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1045}}|| Avenida Santa Eugenia-Puentelarra || {{Línea/EMT Madrid|58}} || || 
+|-
+| {{Parada CRTM|1038}}|| Avenida Santa Eugenia-Camino de Vasares || {{Línea/EMT Madrid|58}} || || 
+|-
+| {{Parada CRTM|2619}}|| Avenida Santa Eugenia 13 || {{Línea/EMT Madrid|58}} || ||
+|-
+| {{Parada CRTM|1039}}|| SANTA EUGENIA (Av. Mediterráneo) ||  {{Línea/EMT Madrid|58}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Santa Eugenia|Santa Eugenia]]</small>||
+|}
+
+=== Sentido Avenida de Felipe II ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas salvedades:
+* Dentro del barrio de Santa Eugenia, circula por la calle Castrillo de Aza en lugar de circular por el tramo de la avenida de Santa Eugenia paralelo a la vía del tren.
+* Circula por la calle Arroyo Fontarrón ([[Moratalaz]]) en vez de la calle El Bosco ([[Puente de Vallecas]]), paralela a la calzada en sentido [[Madrid]] de la [[Autovía del Este]].
+* En lugar de pasar de la avenida de Menéndez Pelayo a la calle Narváez por la calle Ibiza, lo hace por la calle Doce de Octubre.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1039}}|| SANTA EUGENIA (Av. Mediterráneo) || {{Línea/EMT Madrid|58}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Santa Eugenia|Santa Eugenia]]</small>||
+|-
+| {{Parada CRTM|2620}} || Castrillo de Aza || || || 
+|-
+| {{Parada CRTM|2621}} || Avenida Santa Eugenia-Castrillo de Aza || || || 
+|-
+| {{Parada CRTM|2618}}|| Avenida Santa Eugenia-Puentelarra || {{Línea/EMT Madrid|145}} || || 
+|-
+| {{Parada CRTM|2617}}|| Avenida Santa Eugenia-Virgen las Viñas || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2616}}|| Avenida Santa Eugenia-Fuentespina || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2615}}|| Fuentespina || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4788}}|| Fuentespina-Centro de Salud || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2614}}|| Mediterráneo-Virgen de las Viñas || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|2622}}
+|Mediterráneo-Puentelarra
+|{{Línea/EMT Madrid|145}}
+|
+|
+|-
+| {{Parada CRTM|2623}}|| Mediterráneo-Castrillo de Aza || {{Línea/EMT Madrid|145}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2613}}|| Mediterráneo-Democracia || {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}}
+| ||[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2610}} || Fuente Carrantona-Arroyo Fontarrón || || || 
+|-
+| {{Parada CRTM|2604}} || Arroyo Fontarrón-Tacona || || || 
+|-
+| {{Parada CRTM|4594}} || Arroyo Fontarrón-Pío Felipe || || || 
+|-
+| {{Parada CRTM|4601}} || Arroyo Fontarrón-Encomienda de Palacios || {{Línea/EMT Madrid|143}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2611}}|| Mediterráneo-Arroyo Fontarrón || {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}} ||
+|[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|2125}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|145}} {{Línea/EMT Madrid|E}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2127}} ||  Mediterráneo || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|2210}} ||  Mariano de Cavia || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|2212}} || Plaza Niño Jesús || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|817}} || Hospital Niño Jesús || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|2214}} || Narváez-Doce de Octubre || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|2157}} || Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2155}}|| O'Donnell-Narváez || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|2153}}||  FELIPE II (C/ Narváez) || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|63]]

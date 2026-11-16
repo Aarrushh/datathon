@@ -1,0 +1,207 @@
+ES |
+Bienvenidos
+Ongi Etorri
+Benvinguts
+Benvidos
+Welcome
+Bienvenue
+Buscadores
+Perfil Contratante
+Empresas
+Organismos públicos
+Verificar CSV
+Estadísticas
+Datos Abiertos
+Contacto
+Menú
+Cerrar
+Inicio
+Buscadores
+Perfil Contratante
+Empresas
+Organismos públicos
+Verificar CSV
+Estadísticas
+Datos Abiertos
+Contacto
+Búsqueda
+Detalle
+SeguimientoExpedientePortlet
+Si desea recibir avisos sobre las novedades que se produzcan sobre esta licitación regístrese en la página principal de la Plataforma de Contratación del Estado.
+Iniciar sesión
+Registrarse
+Confirmación de Eliminación
+Va a eliminar de su espacio personal "Mis Licitaciones" una/varias licitación/es para la/s que tiene oferta/s presentada/s o en preparación. Si continúa, perderá el acceso a las mismas a través del detalle de la licitación. Añadiendo de nuevo la licitación a "Mis Licitaciones" volverá a tener el acceso
+¿Desea continuar?
+Detalle de licitacion
+Órgano de contratación
+Empresa Municipal de Transportes de Madrid, S.A.
+51011200144880
+OTRAS ENTIDADES DEL SECTOR PÚBLICO>SOCIEDADES, FUNDACIONES Y CONSORCIOS ENTIDADES LOCALES>Comunidad de Madrid>Madrid>Empresa Municipal de Transportes de Madrid, S.A.
+Expediente24/141/2
+Objeto del contratoSuministro de energía eléctrica renovable en alta y baja tensión
+Enlace a la licitaciónhttps://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GwK8w6ZtYg7IGlsa0Wad%2Bw%3D%3D
+Estado de la Licitación
+Resuelta
+Financiación UENo hay financiación con fondos de la UE
+Presupuesto base de licitación sin impuestos
+11.965.095,93 Euros
+Valor estimado del contrato
+27.443.978,83 Euros
+Tipo de ContratoSuministros
+Código CPV09310000-Electricidad.
+Lugar de ejecuciónEspaña - Madrid
+Sistema de contrataciónNo aplica
+Procedimiento de contrataciónAbierto
+Tipo de tramitaciónOrdinaria
+Otra información
+Método de presentación de la ofertaElectrónica
+ResultadoAdjudicado
+AdjudicatarioIBERDROLA CLIENTES SAU
+Nº de Licitadores Presentados2
+Importe de Adjudicación
+1.133383933E7 Euros
+Anuncios y Documentos
+Publicación en plataforma
+Documento
+Ver documentos
+DOUE
+EnvíoPublicación
+02/02/2025 13:56:10
+Anuncio de Licitación
+31/01/202503/02/2025
+03/02/2025 07:26:03
+Pliego
+VacíoVacío
+19/05/2025 12:31:05
+Rectificación de Adjudicación
+VacíoVacío
+14/04/2025 14:16:45
+Adjudicación
+VacíoVacío
+21/05/2025 09:37:48
+Formalización
+20/05/202521/05/2025
+30/03/2026 07:50:36
+Modificación de Contrato
+30/03/202631/03/2026
+Otros Documentos
+Publicación en plataforma
+Documento
+Ver documentos
+03/02/2025 07:25:11
+Memoria de Necesidad (001003JN_STD_CA.pdf)
+03/02/2025 07:26:19
+Resolución de Aprobación del Expediente y Gasto (001001RAPGE_STD_CA.pdf)
+04/02/2025 12:28:54
+ANEXO II - OFERTA ELECTRICIDAD EMT 2025-2026 (ANEXO II OFERTA_ELECTRICIDAD EMT 2025 2026.xlsx)
+04/02/2025 12:29:15
+ANEXO XI - PUNTOS DE SUMINISTRO POTENCIAS CONTRATADAS (ANEXO XII PUNTOS DE SUMINISTRO POTENCIAS CONTRATADAS.xlsx)
+04/02/2025 12:29:48
+INFORME CURVAS CARGA CUARTOHORARIA (INFORME_CURVAS CARGA CUARTOHORARIA.xlsx)
+04/02/2025 15:45:27
+Documento europeo único de contratación (DEUC) (241412 DEUC.xml)
+05/02/2025 15:29:17
+Informe del Promotor Sobre Consultas (001001IPROM_CA.pdf)
+10/02/2025 06:28:16
+Informe del Promotor Sobre Consultas (002002IPROM_CA.pdf)
+12/02/2025 15:07:01
+Informe del Promotor Sobre Consultas (003001IPROM_CA.pdf)
+25/02/2025 09:30:46
+Informe del Promotor Sobre Consultas (004001IPROM_CA.pdf)
+25/02/2025 13:49:45
+Informe del Promotor Sobre Consultas (005001IPROM_CA.pdf)
+27/02/2025 10:51:54
+Informe del Promotor Sobre Consultas (006001IPROM_CA.pdf)
+27/02/2025 13:44:34
+Informe del Promotor Sobre Consultas (007001IPROM_CA.pdf)
+05/03/2025 14:26:02
+Acta de Mesa Administrativa (001001AMADM_CA.pdf)
+05/03/2025 14:30:13
+Informe del Letrado. Doc Administrativa (001001ILETDA_CA.pdf)
+17/03/2025 08:17:57
+Acta de Mesa Criterios Objetivos (001001AMCO_CA.pdf)
+21/03/2025 08:17:58
+Informe Propuesta de Adjudicación (001001IPADJ_CA.pdf)
+21/03/2025 14:21:30
+Acta de Mesa de Contratación con Propuesta de adjudicación (001001AMCP_STD_CA.pdf)
+07/04/2025 12:28:15
+Acta de Mesa de Calificación de la Documentación (001001AMCAL_CA.pdf)
+27/02/2026 10:49:54
+Notificación al Contratista [A95758389 - IBERDROLA CLIENTES SAU] (001001SAI_STD_CA.pdf)
+01/04/2026 14:03:04
+Resolución Aprobación Incidencia (001001RAI_STD_CA.pdf)
+Anuncios Anulados
+Publicación en plataforma
+Documento
+Ver documentos
+DOUE
+EnvíoPublicación
+19/05/2025 12:30:17
+Anulación Formalización
+19/05/202520/05/2025
+18/05/2025 09:45:18
+Formalización
+16/05/202519/05/2025
+Enlace a la licitación
+Si desea copiar la URL pulse boton derecho sobre este enlace y seleccione la opción 'Copiar acceso directo'https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GwK8w6ZtYg7IGlsa0Wad%2Bw%3D%3D
+http://le.gestionsesionycalificacionportletapp.BusquedaSesiones/#OutputPropertyIdLicitacionFromSession
+Z11_3GD4HOS041S4306LL0BTOG2GG1
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://le.gestionsesionycalificacionportletapp.BusquedaSesiones/}OutputPropertyIdLicitacionFromSession
+http://licitacionesportletapp.LicitacionesRecientes/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GG2
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://licitacionesportletapp.LicitacionesRecientes/}OutputProperty
+http://portletsplace.Busqueda.de.licitaciones/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GG3
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Busqueda.de.licitaciones/}OutputProperty
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdLICyIdOA
+Z11_3GD4HOS041S4306LL0BTOG2G80
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdLICyIdOA
+http://administracionportletapp.Lista.de.Perfiles/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G82
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.Lista.de.Perfiles/}OutputProperty
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdOAToDetai
+Z11_3GD4HOS041S4306LL0BTOG2G81
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdOAToDetai
+http://administracionportletapp.ConsultaPeticionesB2BPortlet/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G83
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.ConsultaPeticionesB2BPortlet/}OutputProperty
+http://misofertasportletapp.MisOfertasPortletApp/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GO0
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://misofertasportletapp.MisOfertasPortletApp/}OutputProperty
+http://le.administracionoausuariosportletapp.GestionOA/#OutputIdLicVolver
+Z11_3GD4HOS041S4306LL0BTOG2GO2
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://le.administracionoausuariosportletapp.GestionOA/}OutputIdLicVolver
+http://portletsplace.Detalle.de.licitacion/#OutputPropertyIdOCyIdLIC
+Z11_3GD4HOS041S4306LL0BTOG2GO1
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://portletsplace.Detalle.de.licitacion/}OutputPropertyIdOCyIdLIC
+http://licitacionesportletapp.MisLicitacionesPortlet/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2GO3
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://licitacionesportletapp.MisLicitacionesPortlet/}OutputProperty
+http://administracionportletapp.AdminAOCReasigProcPortletApp/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G40
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.AdminAOCReasigProcPortletApp/}OutputProperty
+http://administracionportletapp.CerrarLicitaciones/#OutputProperty
+Z11_3GD4HOS041S4306LL0BTOG2G42
+ns_Z7_AVEQAI930OBRD02JPMTPG21006_process.{http://administracionportletapp.CerrarLicitaciones/}OutputProperty
+Aviso Legal
+Aviso Legal
+Protección de Datos
+Información General Protección de datos
+Registro de Actividades de Tratamiento
+Agencia Española de Protección de Datos
+Normativa de Protección de Datos
+Información sobre tratamientos de datos del Ministerio
+Guía Navegación
+Información General Guía de navegación
+Mapa Web
+Accesibilidad
+Accesibilidad
+Contacto
+Contacto
+Ir Arriba
+Complementary
+Content Deferred Modules
+${title}${badge}
+${loading}
+Deferred Modules

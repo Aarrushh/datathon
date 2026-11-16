@@ -1,0 +1,202 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 51 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = Plaza del Perú
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,8 km (Ida)<br/>5,9 km (Vuelta)
+|paradas = 25 (Ida)<br/>20 (Vuelta)
+|primera_expedición = 06:27 (Ida); 06:05 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6051H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6051H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__51___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L51.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=12 de diciembre de 1964|depósitos=C.O. Fuencarral}}
+La línea '''51''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con la Plaza del Perú ([[Chamartín]]).
+
+== Historia ==
+Fue puesta en servicio el 12 de diciembre de 1964, en sustitución de la línea 101 de trolebuses, con un recorrido muy similar al actual.
+
+Con la implantación del sentido único en Serrano y Velázquez en el año 1968, la línea se vio obligada a modificar su recorrido por las calles de Alcalá, Velázquez y José Ortega y Gasset hasta la plaza del Perú.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/02/12/linea-51-la-clasica-a-peru/|título=Línea 51: la clásica a Perú {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-03-02|apellido=EMTMadrid|fecha=2025-02-12|idioma=es}}</ref>
+
+Desde 2006, la cabecera central de la línea ha sufrido modificaciones, estando actualmente en la calle Alcalá. De todas las líneas que tenían su cabecera en las antiguas dársenas de la [[Puerta del Sol]], esta era la menos alejada de la misma hasta el 20 de agosto de 2020, debido a la peatonalización de la Carrera de San Jerónimo.<ref>{{Cita web|url=https://www.emtmadrid.es/Ficheros/Dossieres/PEATONALIZACION-SOL.aspx|título=Dossier Peatonalización Sol}}</ref>
+
+== Características ==
+[[File:51_EMT_Madrid.jpg|thumb|Calle Alcalá, agosto de 2020 |275px]]
+La línea comunica estos dos puntos atravesando el corazón del distrito de [[Salamanca (Madrid)|Salamanca]] (calles de [[Calle de Velázquez|Velázquez]]/[[Calle de Serrano|Serrano]]). Su recorrido se superpone en casi todo el trayecto con otras líneas como la [[Línea 1 (EMT Madrid)|1]], [[Línea 7 (EMT Madrid)|7]], [[Línea 9 (EMT Madrid)|9]] o [[Línea 19 (EMT Madrid)|19]], excepto en un tramo de la calle Serrano en que es la única línea que la recorre en uno de los dos sentidos.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 12-18 minutos
+|-
+|De 08:00 a 22:00
+|cada 10-13 minutos
+|-
+| De 22:00 a 23:00 || cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-25 minutos
+|-
+|De 09:00 a 22:00
+|cada 13-19 minutos
+|-
+| De 22:00 a 23:00 || cada 17-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 18-28 minutos
+|-
+| De 09:00 a 23:00 || cada 15-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Plaza del Perú ===
+La línea inicia su recorrido en la [[Calle de Alcalá|calle Alcalá]]. Desde aquí sube por su continuación natural, la calle Sevilla, para después girar por la Carrera de San Jerónimo y calle Cedaceros para volver por Alcalá.
+
+Recorre esta calle a continuación atravesando la [[Plaza de Cibeles]] y la [[Puerta de Alcalá]] hasta que gira a la izquierda incorporándose a la calle Velázquez.
+
+A continuación, la línea recorre la calle Velázquez en su totalidad hasta desembocar en la Avenida del Doctor Arce, que recorre hasta casi llegar a la plaza de Cataluña, punto en que gira de nuevo a la izquierda para tomar la calle Cinca, dentro de la [[Colonia de El Viso|colonia El Viso]].
+
+Al final de la calle Cinca gira a la derecha y se incorpora a la calle Serrano, que recorre hasta el final, continuando por la [[Calle Príncipe de Vergara (Madrid)|calle Príncipe de Vergara]] hasta llegar a la Plaza del Perú, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza del Perú'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3698}}|| SEVILLA (C/ Alcalá, 35) || ||{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1049}}
+|Carrera de San Jerónimo-Cedaceros
+|{{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M1}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|5239}}
+|Círculo de Bellas Artes
+|{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|70}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|162}} || Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref>El acceso está en la calle Alcalá próximo esquina Claudio Coello, a 100-200 m de la parada</ref> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|423}} || Velázquez-Villanueva || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|424}} || Velázquez-Goya || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|425}} || Velázquez-Ayala || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|426}} || Velázquez-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|427}} || Velázquez-Juan Bravo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small>||
+|-
+| {{Parada CRTM|428}} || Velázquez-Diego de León || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5377}} || Velázquez-María de Molina || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|430}} || Velázquez-López de Hoyos || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|431}} || Velázquez-Joaquín Costa || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small> ||
+|-
+| {{Parada CRTM|432}} || Velázquez-Rodríguez Marín || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|418}} || Doctor Arce || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|416}} || Santa Gema || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|433}} || Plaza de Cataluña || {{Línea/EMT Madrid|7}} || || 
+|-
+| {{Parada CRTM|434}} || Cinca || {{Línea/EMT Madrid|7}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|435}} || Hospital San Rafael || {{Línea/EMT Madrid|7}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|437}} || Príncipe de Vergara-Serrano || {{Línea/EMT Madrid|7}} || || 
+|-
+| {{Parada CRTM|4849}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || || 
+|-
+|{{Parada CRTM|439}}
+|Colombia
+|{{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}}
+|{{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small>
+|
+|-
+| {{Parada CRTM|4832}}|| República Dominicana || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}}|| ||
+|-
+| {{Parada CRTM|113}} || PLAZA PERÚ || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Sol / Sevilla ===
+La línea inicia su recorrido en la Plaza del Perú, en el distrito de [[Chamartín]], desde la cual toma la calle Príncipe de Vergara. El recorrido es igual a la ida pero en sentido contrario hasta la intersección de la [[Calle de Serrano (Madrid)|calle Serrano]] con la calle del Cinca, momento en que, en vez de girar, sigue adelante por la calle Serrano hasta llegar a la [[Puerta de Alcalá]].
+
+Al llegar a este punto, la línea toma la [[calle de Alcalá]] en dirección al centro de la ciudad, recorriéndola hasta llegar a su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|113}} || PLAZA PERÚ || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|440}} || Colombia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || {{FFCC|MM 8|M}} {{FFCC|MM 9|M}} <small>[[Estación de Colombia|Colombia]]</small> ||
+|-
+| {{Parada CRTM|4850}} || Ecuador || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || || 
+|-
+| {{Parada CRTM|438}} || Príncipe de Vergara-Serrano || || || 
+|-
+| {{Parada CRTM|436}} || Hospital San Rafael || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|441}} || Segre || {{Línea/EMT Madrid|7}} || || 
+|-
+| {{Parada CRTM|442}} || Guadiana || {{Línea/EMT Madrid|7}} || || 
+|-
+| {{Parada CRTM|443}} || República Argentina || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|444}} || Ramiro de Maetzu || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|445}} || Residencia de Estudiantes || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|446}} || Serrano-María de Molina || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|447}} || Serrano-Diego de León || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|448}} || Serrano-Maldonado || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} || || 
+|-
+| {{Parada CRTM|4710}} || Serrano-Juan Bravo || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}}|| || 
+|-
+| {{Parada CRTM|449}} || Serrano-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || || 
+|-
+| {{Parada CRTM|451}} || Metro Serrano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> ||
+|-
+| {{Parada CRTM|452}} || Museo Arqueológico || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|74}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}}<br/>{{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3698}}|| SEVILLA (C/ Alcalá, 35) || ||{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''51'''.
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''51'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Núñez de Balboa|Núñez de Balboa]] con los recorridos de las líneas de autobuses, entre las que aparece el '''51'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|51]]

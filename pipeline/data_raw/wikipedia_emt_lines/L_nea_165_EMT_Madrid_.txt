@@ -1,0 +1,132 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 165 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[San Blas-Canillejas]], [[Barajas]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Alsacia|Alsacia]]
+|fin = [[Hospital Universitario Ramón y Cajal|Ramón y Cajal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 16,2 km (Ida)<br/>16,5 km (Vuelta)
+|paradas = 12 (Ida)<br/>13 (Vuelta)
+|primera_expedición = 06:30 (<abbr title="de lunes a viernes">L-V</abbr>) 07:25 (<abbr title="sábados, domingos y festivos">SDF</abbr>) (Ida)<br/>07:10 (<abbr title="de lunes a viernes">L-V</abbr>) 08:00 (<abbr title="sábados, domingos y festivos">SDF</abbr>) (Vuelta)
+|última_expedición = 21ː20 (Ida)<br/>22ː00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6165H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6165H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__165___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L165.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Fuencarral}}
+La línea '''165''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Alsacia|Plaza de Alsacia]] con el [[Hospital Universitario Ramón y Cajal]].
+
+== Características ==
+El 12 de septiembre de 2017 se puso en marcha esta nueva línea de autobús con la denominación ''SE720'', circulando solo en días laborables.<ref>{{Cita web|url=https://www.madridiario.es/448204/autobus-alsacia-san-blas-canillejas-hospital-ramon-cajal|título=Alsacia y el Ramón y Cajal, unidos por autobús|fechaacceso=29 de julio de 2020|apellido=Madridiario|sitioweb=Madridiario|idioma=es}}</ref> La línea comenzó  siendo un ''Servicio Especial'' para probar si era un trayecto rentable y finalmente se constató la gran aceptación de la línea, pasando a ser establecida como fija el 1 de abril de 2019 y renombrada como 165.<ref>{{Cita web|url=https://elmiradordemadrid.es/autobus-hospital-ramon-y-cajal-san-blas-barajas-165-166/|título=Los buses de San Blas y Barajas al Ramón y Cajal ya son permanentes|fechaacceso=29 de julio de 2020|apellido=Chillarón|nombre=María de la Paz García|fecha=8 de abril de 2019|sitioweb=El Mirador de Madrid. Periódico digital|idioma=es}}</ref> Esta línea actúa como línea exprés entre el intercambiador de la Plaza de Alsacia y el Hospital Ramón y Cajal.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+Desde el 22 de abril de 2023, la línea circula de lunes a domingo.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/las-lineas-de-la-emt-165-y-166-al-ramon-y-cajal-y-el-s-e-canillejas-rejas-funcionaran-fines-de-semana-y-festivos/|título=Las líneas de la EMT 165 y 166 al Ramón y Cajal y el SE Canillejas-Rejas funcionarán fines de semana y festivos|fechaacceso=2023-04-17|sitioweb=Diario de Madrid|idioma=es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 16:00
+|cada 9-15 minutos
+|-
+|De 16:00 a 23:00
+|cada 14-20 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables, domingos y festivos'''
+|-
+|De 07:00 a 19:00
+|cada 25 minutos
+|-
+|De 19:00 a 22:00
+|cada 25-40 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Ramón y Cajal ===
+La línea inicia su recorrido en el área intermodal de la [[Estación de Alsacia|Plaza de Alsacia]], desde donde sale a la [[calle de los Hermanos García Noblejas]], girando a la derecha por la calle de Pobladura del Valle, gira a la izquierda por amposta donde tiene 1 parada amposta y luego a la derecha, que recorre pasando junto a la estación de [[Estación de San Blas|San Blas]] hasta el cruce con la Avenida de Hellín, a la que se incorpora girando a la izquierda. Al final de esta última gira a la derecha por la calle de Albaida, que recorre hasta el final, girando a la izquierda por la Avenida de Canillejas a Vicálvaro. Al llegar a la [[calle de Alcalá]], gira a la derecha para circular por la misma hasta que la abandona girando a la izquierda por la Avenida de Jaca, que recorre hasta girar a la derecha donde un poco hacia delante, pasar junto al intercambiador de Canillejas. En este punto, toma la rotonda sobre la [[Autovía del Nordeste|A-2]] saliendo hacia el nordeste por la Avenida de Logroño, que recorre brevemente para, en la siguiente rotonda, incorporarse a la autopista [[M-40]]. La línea circula por esta autopista y por las autovías [[M-11]] y [[M-607]] hasta el [[Hospital Ramón y Cajal]], donde efectúa parada en el edificio de Consultas Externas antes de establecer cabecera frente a la entrada principal del centro hospitalario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital Ramón y Cajal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4398}} || ALSACIA (Área Intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2338}} || Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| || 
+|-
+| {{Parada CRTM|2342}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| || 
+|-
+| {{Parada CRTM|2353}} || Metro San Blas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| {{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>||
+|-
+| {{Parada CRTM|2349}} || Hellín-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|153}} || || 
+|-
+| {{Parada CRTM|2484}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|153}} || || 
+|-
+| {{Parada CRTM|5998}}|| Avenida de Canillejas-Néctar || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}}|| || 
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} || || 
+|-
+| {{Parada CRTM|5617}} || Canillejas || {{Línea/EMT Madrid|200}} {{Línea/Largo Recorrido VAC|VAC-243}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|261}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}}
+| {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|Líneas 77, 101, 105, 114, 115, 140 y 151]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|Líneas 211, 212, 213, 256, 827 y 828]]
+|-
+| {{Parada CRTM|2108}} || Avenida de Logroño-Canillejas || {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|151}} || || 
+|-
+| {{Parada CRTM|4932}} || Hospital Ramón y Cajal-Consultas || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|166}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Alsacia ===
+El recorrido de vuelta es igual al de ida excepto en los siguientes puntos:
+
+* La línea circula por las calles de Antoniorrobles, San Modesto y la Avenida del Cardenal Herrera Oria hasta incorporarse a la [[M-607]] en lugar de acceder directamente al hospital desde la mencionada autovía.
+
+* En la rotonda de Canillejas, la línea se incorpora directamente a la calle de Alcalá, en lugar de circular por la Avenida de Jaca como antes.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Alsacia'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|166}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3271}} ||Antonio Robles-Hospital Ramón y Cajal
+| {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|166}} || || 
+|-
+| {{Parada CRTM|4934}} || Hospital Ramón y Cajal-Consultas || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|166}}|| || 
+|-
+| {{Parada CRTM|7396}} || Avenida de Logroño-Canillejas ||{{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}} {{Línea/Interurbanos Madrid|828}} || || 
+|-
+| {{Parada CRTM|3533}} || Canillejas || {{Línea/EMT Madrid|77}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} || || 
+|-
+| {{Parada CRTM|4426}} || Avenida de Canillejas-Néctar || {{Línea/EMT Madrid|140}} || || 
+|-
+|{{Parada CRTM|4393}}
+|Avenida de Canillejas-Albaida
+|{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|153}}
+|
+|
+|-
+| {{Parada CRTM|2348}} || Hellín-Albaida || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|153}} || || 
+|-
+| {{Parada CRTM|2352}} || Metro San Blas || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}||{{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>||
+|-
+| {{Parada CRTM|2343}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| || 
+|-
+| {{Parada CRTM|2339}} || Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| || 
+|-
+| {{Parada CRTM|4398}} || ALSACIA (Área Intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|165]]

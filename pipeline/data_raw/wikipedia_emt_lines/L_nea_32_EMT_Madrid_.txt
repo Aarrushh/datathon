@@ -1,0 +1,275 @@
+{{Ficha de transporte público/Bus
+|imagen = 32_EMT_Madrid.jpg
+|mapa = Mapa línea 32 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]] y [[Moratalaz]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Tirso de Molina|Tirso de Molina]]
+|fin = [[Pavones]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,4 km (Ida)<br/>8,9 km (Vuelta)
+|paradas = 32 (Ida)<br>33 (Vuelta)
+|primera_expedición = 06:14 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]] 
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6032H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6032H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__32___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L32.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''32''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Tirso de Molina]] con el área intermodal de [[Estación de Pavones|Pavones]], en el distrito de [[Moratalaz]].
+
+== Características ==
+Esta línea fue la tercera radial para el distrito de [[Moratalaz]], complementando los recorridos de las líneas [[Línea 20 (EMT Madrid)|20]] y [[Línea 30 (EMT Madrid)|30]] al atender la parte final de la avenida de Moratalaz y el entorno de las calles Luis de Hoyos Sainz y Valdebernardo. La antigua línea de microbús M9 (Tirso de Molina-Moratalaz) coincidía en gran parte de la línea con la línea 32, motivo por el que fue suprimida e integrada en la misma.
+
+La línea fue creada en 1965. Antes, había una línea 32 que hacía el recorrido ''Plaza de España-Cuatro Vientos'' que fue suprimida en 1963.
+
+Antes de la finalización del área intermodal de [[Estación de Pavones|Pavones]] en julio de 2005, la línea acababa su recorrido en la calle Valdebernardo esquina Hacienda de Pavones, punto desde el cual se amplió su recorrido para juntar su cabecera con la de otras líneas que daban servicio al distrito de [[Moratalaz]]. En ese momento, la línea cambió la denominación de ''Moratalaz'' por ''Pavones''. La línea tiene circuito neutralizado (Jacinto Benavente > Tirso de Molina).
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 7-13 minutos
+|-
+| De 08:00 a 19:00 || cada 7-8 minutos
+|-
+|De 19:00 a 23:00
+|cada 7-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 11-23 minutos
+|-
+| De 09:00 a 21:00 || cada 9-13 minutos
+|-
+|De 21:00 a 23:00
+|cada 10-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 13-25 minutos
+|-
+| De 09:00 a 22:00 || cada 9-15 minutos
+|-
+|De 22:00 a 23:00
+|cada 14-18 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Pavones ===
+La línea inicia su recorrido en la Plaza de Tirso de Molina.
+
+En la plaza se dirige hacia el este por la calle de la Magdalena hasta incorporarse a la calle de Atocha, por la que baja hasta la Plaza del Emperador Carlos V, en la cual sale por el Paseo de la Infanta Isabel.
+
+Recorre este Paseo y su continuación (Paseo de la Reina Cristina) enteros hasta la Plaza de Mariano de Cavia, donde sigue su recorrido por la avenida del Mediterráneo hasta la Plaza del Conde de Casal.
+
+En esta plaza gira a la izquierda por la [[calle del Doctor Esquerdo]], por la que circula hasta la intersección con la calle de Los Astros, en el barrio de la Estrella.
+
+A continuación, gira a la derecha para tomar la calle de Los Astros, que se junta con la calle Estrella Polar, por la que sigue su recorrido hasta llegar al puente que franquea la [[M-30]] este para entrar en [[Moratalaz]].
+
+Dentro de [[Moratalaz]], la línea sube por el Camino de Vinateros hasta la intersección con la calle del Arroyo de la Media Legua, donde gira a la derecha para incorporarse a esta, girando poco después a la izquierda por la calle Entrearroyos, que recorre entera hasta la Plaza del Corregidor Sancho de Córdoba, donde toma la calle Arroyo de las Pilillas, que la lleva hasta la Plaza del Encuentro.
+
+Al llegar a la Plaza del Encuentro, sale por la avenida de Moratalaz, que recorre hasta la Plaza del Corregidor Licenciado A. Mena, donde gira a la derecha por la calle Pico de Artilleros, que recorre hasta llegar la intersección con la calle Luis de Hoyos Sainz, por la cual se mete girando a la izquierda.
+
+La línea recorre esta calle hasta la intersección con la calle Valdebernardo, por donde circula a continuación girando a la derecha y recorre esta calle hasta la intersección con la calle Hacienda de Pavones, por la que circula girando a la derecha, y poco después gira de nuevo a la izquierda para entrar en la isla de dársenas del área intermodal de [[Estación de Pavones|Pavones]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pavones'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|51232}}|| Conde de Romanones-Tirso de Molina || || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>||
+|-
+|{{Parada CRTM|51229}}
+|Tirso de Molina
+|{{Línea/EMT Madrid|26}} {{Línea/EMT Madrid M|M1}}
+|
+|-
+| {{Parada CRTM|1921}}|| Antón Martín || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || {{FFCC|MM 1|M}} <small>[[Estación de Antón Martín|Antón Martín]]</small> ||
+|-
+| {{Parada CRTM|1922}}||  Desamparados || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || || 
+|-
+| {{Parada CRTM|1924}}|| Prado-Atocha || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1401}} || Estación de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|2046}} || Basílica de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C2}} {{Línea/Largo Recorrido VAC|VAC-246}}|| || 
+|- bgcolor=Orange
+|{{Parada CRTM|1402}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2048}} ||  Reina Cristina || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C2}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|2130}} ||  Mariano de Cavia || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|2128}} ||  Mediterráneo || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|2126}} ||  Av. Mediterráneo-Conde de Casal || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} || || 
+|- bgcolor=Orange
+|{{Parada CRTM|2050}}
+|Mariano de Cavia
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|145}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2052}}
+|Cavanilles-Abtao
+|{{Línea/EMT Madrid|10}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2052}}
+|Conde de Casal-Doctor Esquerdo
+|{{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|156}}
+|
+|
+|-
+| {{Parada CRTM|1434}} || Metro Conde de Casal|| {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|822}}||  Astros || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|824}}|| Estrella || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|826}}||  Vinateros-Centro Comercial || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || {{FFCC|MM 9|M}} <small>[[Estación de Estrella|Estrella]]</small> ||
+|-
+| {{Parada CRTM|4977}}||  Corregidor Diego Valderrábano || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1260}}||  Vinateros-Media Legua || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1262}}||  Media Legua || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1264}}|| Entrearroyos || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1266}}|| Corregidor Sancho de Córdoba || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|2280}} || Plaza del Encuentro || || || 
+|-
+| {{Parada CRTM|2282}} || Avenida Moratalaz-Vinateros || || || 
+|-
+| {{Parada CRTM|2286}} || Colegio Senara || || || 
+|-
+| {{Parada CRTM|1273}}|| Corregidor Antonio Mena || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|4640}}|| Pico Artilleros  || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|3560}} || Pico Artilleros-Luis de Hoyos || || || 
+|-
+| {{Parada CRTM|2288}} || Luis de Hoyos || || ||
+|-
+| {{Parada CRTM|2290}} || Luis de Hoyos-Fuente Carrantona || || || 
+|-
+| {{Parada CRTM|2292}} || Valdebernardo-Luis de Hoyos || || || 
+|-
+| {{Parada CRTM|2294}} || Valdebernardo-Pavones || || || 
+|-
+| {{Parada CRTM|2731}} || Centro de Especialidades de Moratalaz || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|3042}} ||  PAVONES (Intercambiador) || || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Tirso de Molina ===
+El recorrido de la línea es igual al de la ida pero en sentido contrario excepto en dos puntos:
+* En lugar de circular por Los Astros y [[Calle del Doctor Esquerdo|Doctor Esquerdo]], la línea circula por las calles Estrella Polar y Cruz del Sur.
+* Llegando a la cabecera, entra a la Plaza de Jacinto Benavente directamente por la calle Atocha.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Tirso de Molina'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3042}} || PAVONES (Intercambiador) || || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2730}} || Centro de Especialidades de Moratalaz || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|3197}} || Valdebernardo-Pavones  || || || 
+|-
+| {{Parada CRTM|2293}} || Valdebernardo-Luis de Hoyos || || || 
+|-
+| {{Parada CRTM|2291}} || Luis de Hoyos-Fuente Carrantona || || || 
+|-
+| {{Parada CRTM|2289}} || Luis de Hoyos || || || 
+|-
+| {{Parada CRTM|1271}}|| Pico Artilleros-Luis de Hoyos || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|4641}}|| Pico Artilleros  || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1272}}|| Pico Artilleros-García Tapia || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|2284}} || Corregidor Antonio Mena || || || 
+|-
+| {{Parada CRTM|2287}} || Colegio Senara || || || 
+|-
+| {{Parada CRTM|2283}} || Avenida Moratalaz-Vinateros || || || 
+|-
+| {{Parada CRTM|2281}} || Plaza del Encuentro || || || 
+|-
+| {{Parada CRTM|1267}}|| Corregidor Sancho de Córdoba || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1265}}|| Entrearroyos || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|1263}}|| Media Legua || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1261}}|| Vinateros-Media Legua || {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|827}}||  Vinateros-Calle 30 || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || {{FFCC|MM 9|M}} <small>[[Estación de Estrella|Estrella]]</small> ||
+|-
+| {{Parada CRTM|825}}|| Estrella || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|30}} || || 
+|-
+| {{Parada CRTM|2279}} || Estrella Polar || || || 
+|- bgcolor=Salmon
+| {{Parada CRTM|2278}} || Cruz del Sur|| || || 
+|-
+| {{Parada CRTM|2125}} ||  Av. Mediterráneo-Conde de Casal || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2127}} ||  Mediterráneo || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2129}} ||  Mariano de Cavia || {{Línea/EMT Madrid|14}} || || 
+|-
+|{{Parada CRTM|2049}}
+|Reina Cristina
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+|{{Parada CRTM|2047}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C1}} {{Línea/Largo Recorrido VAC|VAC-246}}
+|
+|
+|-
+| {{Parada CRTM|2045}} || Estación de Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]]
+|-
+| {{Parada CRTM|2044}} || Ministerio de Agricultura || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|37}} || ||
+|-
+| {{Parada CRTM|1925}}|| Prado-Atocha || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1923}}||  Desamparados || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || || 
+|-
+| {{Parada CRTM|1920}}|| Antón Martín || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || {{FFCC|MM 1|M}} <small>[[Estación de Antón Martín|Antón Martín]]</small> ||
+|-
+| {{Parada CRTM|51258}}|| Atocha - Jacinto Benavente || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|26}} || || 
+|-
+|{{Parada CRTM|51232}}
+|Conde de Romanones-Tirso de Molina
+|
+|{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>
+|
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Jacinto Benavente Autobuses.svg|Mapa de la Plaza de Jacinto Benavente, que es una de las cabeceras de la línea, con los recorridos de los autobuses de la EMT que pasan por ella.
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece el '''32'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|32]]

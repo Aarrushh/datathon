@@ -1,0 +1,137 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea U EMT Madrid 02.jpg
+|mapa = Mapa línea U EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = Avenida de Séneca
+|fin = [[Paraninfo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 2,8 km (Ida)<br/>3,8 km (Vuelta)
+|paradas = 11 (Ida)<br/>12 (Vuelta)
+|primera_expedición = 07:15 (Ida)<br/>07:25 (Vuelta)
+|última_expedición = 21:48 (Ida)<br/>22:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6099H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6099H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__99___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LU.kmz KMZ Rutas CRTM]
+|circula= Lunes a viernes lectivos
+|estado=En servicio|inauguración=18 de diciembre de 1995|depósitos=C.O. Carabanchel}}
+La línea '''U''' (a efectos de numeración interna, ''99'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que recorre la [[Ciudad Universitaria de Madrid]] uniendo los diferentes centros entre sí. No sale en ningún punto de su recorrido del recinto, teniendo sus cabeceras en la avenida de Séneca y en la nueva Facultad de Informática de la [[Universidad Complutense de Madrid]].
+
+== Características ==
+Una de las funciones primordiales de esta línea es la conexión del Rectorado de la Universidad Complutense con todos los centros de la misma situados en la [[Ciudad Universitaria (Madrid)|Ciudad Universitaria]]. Tiene circuito neutralizado en el entorno de la avenida de Séneca.
+
+La línea, creada el 18 de diciembre de 1995, amplió el 12 de febrero de 2007 su recorrido desde el Paraninfo para proseguir por la calle C/ Juan del Rosal donde situó su nueva cabecera, a la vuelta volvía al Paraninfo por la C/ Profesor José García Santesmases.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=604|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=5 de julio de 2007|sitioweb=web.archive.org|fechaarchivo=5 de julio de 2007|urlarchivo=https://web.archive.org/web/20070705001746/http://www.emtmadrid.es/novelties/novelties.html?id=604|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a jueves lectivos'''
+|-
+| De 07:15 a 10:00 || cada 7-10 minutos
+|-
+| De 10:00 a 20:00 || cada 10 minutos
+|-
+|De 20:00 a 22:00
+|cada 10-19 minutos
+|- align="center"
+| colspan="2" | '''Viernes lectivos'''
+|-
+|De 07:15 a 14:00
+|cada 8-10 minutos
+|-
+|De 14:00 a 21:00
+|cada 15-16 minutos
+|-
+|De 21:00 a 22:00
+|cada 16-19 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Paraninfo ===
+Empezando en la avenida de Séneca, la línea gira a la derecha por la calle Martín Fierro, pasando junto al INEF y el complejo deportivo sur de la Ciudad Universitaria.
+
+Más adelante gira de nuevo a la derecha para subir por la avenida Juan de Herrera, dando servicio a la Escuela de Arquitectura de la [[Universidad Politécnica de Madrid|UPM]]. Al final de esta avenida llega a la Glorieta del Cardenal Cisneros. En esta glorieta toma la salida de la avenida Complutense.
+
+La línea efectúa varias paradas a lo largo de la avenida, dando servicio a la escuela de Agrónomos, las facultades de Odontología, Medicina, Farmacia, Ciencias de la Información, Matemáticas, Química y Física y la escuela de [[E.T.S.I. Telecomunicación (Universidad Politécnica de Madrid)|Telecomunicaciones]] hasta llegar a la cabecera del Paraninfo.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Paraninfo'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2415}} || JUAN HERRERA || {{Línea/EMT Madrid|46}} || ||
+|-
+| {{Parada CRTM|2417}} || Cardenal Cisneros || {{Línea/EMT Madrid|46}} || ||
+|-
+| {{Parada CRTM|1684}} || Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|1686}} || Escuela Agronómica || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1687}} || Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small> ||
+|-
+| {{Parada CRTM|1689}} || Avenida Complutense-Ciencias Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|1691}} || Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1693}} || Paraninfo-Matemáticas || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|4285}} || Paraninfo-Telecomunicaciones || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|3861}} || Paraninfo-Derecho || || ||
+|-
+| {{Parada CRTM|3862}} || PARANINFO (UNED) || || ||
+|}
+
+=== Sentido Avenida Séneca ===
+Desde su cabecera en el Paraninfo, la línea se incorpora a la calle Juan del Rosal, dando servicio a la Facultad de Derecho de la UCM y los centros de la UNED situados en esta calle. En este punto tiene su cabecera de regulación antes de continuar el recorrido neutralizado.
+
+Al final de la calle Juan del Rosal, la línea se incorpora a la calle Profesor José García Santesmases, donde se encuentra la nueva Facultad de Informática de la UCM, a la que presta servicio. Por esta calle sale de nuevo a la avenida Complutense en el extremo norte del Paraninfo, a la cual se incorpora hacia el corazón del campus universitario.
+
+En este tramo da servicio a las facultades de Derecho, Filosofía y Filología, Ciencias de la Información, Farmacia, Medicina y Odontología y la escuela de Agrónomos. Al acabar la avenida Complutense, tras girar en la plaza del Cardenal Cisneros a la izquierda, toma la [[Autovía del Noroeste|A-6]] durante un breve tramo donde tiene una parada junto al Rectorado de la UCM girando a continuación a la derecha para bajar por la avenida de Séneca, donde tiene su otra cabecera de regulación.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida Séneca'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3862}}|| PARANINFO (UNED) || || ||
+|-
+| {{Parada CRTM|3863}}|| Paraninfo-Informática || || ||
+|-
+| {{Parada CRTM|1696}}|| Paraninfo-Derecho || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1694}}|| Paraninfo-Filosofía || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|1692}}|| Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1690}}|| Avenida Complutense-Ciencias Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}}|| ||
+|-
+| {{Parada CRTM|1688}}|| Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small>||
+|-
+| {{Parada CRTM|1685}}|| Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1331}}|| Avenida de la Memoria || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|G}}|| ||
+|-
+| {{Parada CRTM|4306}}|| Séneca-Antonio de Nebrija || || ||
+|-
+|{{Parada CRTM|2413}}
+|Martín Fierro-Obispo Trejo
+|
+|
+|
+|-
+|{{Parada CRTM|2415}}
+|JUAN HERRERA
+|{{Línea/EMT Madrid|46}}
+|
+|
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|U]]

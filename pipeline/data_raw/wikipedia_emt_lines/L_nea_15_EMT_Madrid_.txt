@@ -1,0 +1,189 @@
+{{Ficha de transporte público/Bus
+|imagen = 15 en el terminal de La Elipa (Madrid) agosto 2021.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]] y [[Ciudad Lineal (Madrid)|Ciudad Lineal]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[La Elipa]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,1 km (Ida)<br/>6,4 km (Vuelta)
+|paradas = 19 (Ida)<br/>21 (Vuelta)
+|primera_expedición = 07:00 (Ida); 06:32 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:02 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6015H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6015H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__15___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L15.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''15''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con [[La Elipa]].
+
+== Características ==
+La primitiva línea 15 de la EMT, creada en septiembre de 1955, tenía el itinerario ''Plaza de Santo Domingo - Glorieta de Cuatro Caminos'', sustituyendo a la línea 6 de tranvías.
+
+En 1962 se amplió su recorrido a la plaza de San Amaro por la calle de Bravo Murillo y, a principios de los años 1970, absorbe el recorrido de la entonces línea ''11'': ''Puerta del Sol - Doctor Esquerdo'', quedando como ''Pza. San Amaro - Doctor Esquerdo''.
+
+A mediados de los años 1980, se peatonalizó parte de la calle Preciados, por lo que la línea vio recortado su recorrido a ''Puerta del Sol - Doctor Esquerdo'', absorbiendo su recorrido entre Cuatro Caminos y San Amaro la línea [[Línea 3 (EMT Madrid)|3]] y quedando su cabecera en las dársenas de la Puerta del Sol.
+
+A finales de los años 1980, la línea prolongó su recorrido por la calle Alcalde Sainz de Baranda y pasó al otro lado de la [[M-30]] entrando en La Elipa. Al mismo tiempo, se creó una variante (15 con raya roja) que partía de la avenida de Felipe II (a mitad del recorrido de la línea 15) y se desviaba al final de la calle del Alcalde Sainz de Baranda para atender la parte norte del barrio de Estrella, situada en torno al Parque de Roma.
+
+Con la reorganización de la nomenclatura, debida a la instalación generalizada de teleindicadores electrónicos en lugar de tablillas, la variante de la línea 15 se convirtió en la línea [[Línea 215 (EMT Madrid)|215]], que sigue complementando a la 15 en el tramo antes mencionado.
+
+En abril de 2006, la cabecera central se desplazó de las dársenas de la Puerta del Sol a la calle de Sevilla, debido a las peatonalización casi total de la misma, en la que el área intermodal existente fue eliminada. La denominación sin embargo se mantuvo y sigue siendo una línea radial que une el centro de Madrid con La Elipa, pasando por el área intermodal de la avenida de Felipe II.
+
+El 26 de mayo de 2014, cambia el nombre de la cabecera de Sol por "Sol-Sevilla".<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=http://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 11:00 || cada 10-16 minutos
+|-
+|De 11:00 a 21:00
+|cada 15-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 18-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-20 minutos
+|-
+| De 10:00 a 22:00 || cada 13-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+| cada 17-30 minutos
+|-
+| De 10:00 a 21:00 || cada 16-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 16-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido La Elipa ===
+[[Archivo:Cambios horarios en la EMT durante la Navidad 01.jpg|alt=|miniaturadeimagen|279x279px|Autobús de línea en la [[Plaza de Cibeles]].]]
+La línea inicia su recorrido en la calle Cedaceros, para luego seguir hasta salir a la calle de Alcalá.
+
+Por la calle de Alcalá baja hasta la [[Plaza de Cibeles]], la atraviesa, después pasa junto a la [[Puerta de Alcalá]] (Plaza de la Independencia) y sigue adelante por la [[calle de Alcalá]] penetrando en el distrito de [[Salamanca (Madrid)|Salamanca]].
+
+Recorre esta calle hasta la intersección con la avenida de Felipe II, donde gira a la derecha para incorporarse a la misma y poco después de nuevo para tomar la calle Narváez, por la que circula hasta la intersección con la calle Sainz de Baranda, por la que circula a continuación.
+
+Al final de la calle Sainz de Baranda, continúa por la Avda del Mqués de Corbera tras cruzar el puente sobre la [[M-30]]. Al final de dicha avenida gira por la calle Santa Prisca y acaba su recorrido en la avenida de Daroca junto a la plaza de Agustín González.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''La Elipa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2711}}|| SOL-SEVILLA (C/ Cedaceros-Los Madrazo) ||{{Línea/EMT Madrid|20}} ||  {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5239}}|| Círculo de Bellas Artes|| {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|70}} ||  Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|751}} ||Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|- 
+| {{Parada CRTM|5093}}||  Felipe II|| {{Línea/EMT Madrid|C1}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2154}} || O'Donnell-Narváez || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|2156}} || Narváez-Ibiza || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|2158}} || Sáinz de Baranda-Narváez || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2160}} || Sáinz de Baranda-Maiquez || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2162}} || Metro Sáinz de Baranda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|215}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2164}} || Marqués de Lozoya  || {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2166}} || Sáinz de Baranda-Parque Roma || || ||
+|-
+| {{Parada CRTM|2168}} || Torrespaña|| {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|958}} ||  Marqués de Corbera-Ricardo Ortiz || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|960}} || Marqués de Corbera-Montejurra|| {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|962}} ||  Marqués de Corbera-Gerardo Cordón|| {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4369}} || Santa Prisca || || ||
+|-
+| {{Parada CRTM|4474}} || LA ELIPA (Pza. Agustín González)|| || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Sol / Sevilla ===
+[[Archivo:Busmadrid15B.png|miniaturadeimagen|Autobús de línea en la [[calle de Alcalá]].]]
+La línea inicia su recorrido en la Plaza de Agustín González, desde la cual toma la avenida de Daroca para girar enseguida a la izquierda a la calle Santa Prisca.
+
+Desde este punto el recorrido es igual al de la ida pero en sentido contrario hasta llegar a la [[calle de Alcalá]] pasada la [[Plaza de Cibeles]], donde sube directamente por la misma hasta girar a la izquierda por las calles Sevilla, Carrera de San Jerónimo y Cedaceros.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sol''' / '''Sevilla
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4474}} || LA ELIPA (Pza. Agustín González) ||  || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4370}} || Santa Prisca  || || ||
+|-
+| {{Parada CRTM|965}} || Metro La Elipa || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} 
+|{{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|963}} ||  Marqués de Corbera-Gerardo Cordón|| {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|961}} ||  Marqués de Corbera-Montejurra || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|959}} ||  Marqués de Corbera-Ricardo Ortiz|| {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|2169}} || Torrespaña || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|2167}} || Sáinz de Baranda-Parque Roma || || ||
+|-
+| {{Parada CRTM|2165}} || Marqués de Loyola  || {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2163}} ||Metro Sáinz de Baranda|| {{Línea/EMT Madrid|215}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small>||
+|-
+| {{Parada CRTM|2161}} || Sáinz de Baranda-Maiquez || {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2159}} || Sáinz de Baranda-Narváez || {{Línea/EMT Madrid|215}} || ||
+|-
+| {{Parada CRTM|2157}} || Narváez-Ibiza|| {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> ||
+|-
+| {{Parada CRTM|2155}}|| O'Donnell-Narváez|| {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid|C2}} || ||
+|- 
+| {{Parada CRTM|5034}}|| Felipe II || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|215}} {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}}|| {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|778}} || Metro Príncipe de Vergara || {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|152}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small> ||
+|-
+| {{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|161}} || Puerta de Alcalá|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}} ||  Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3689}}
+|Sevilla ''(solo descenso)''
+|{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid 0|002}}
+| rowspan="2" |{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|2711}}|| SOL-SEVILLA (C/ Cedaceros-Los Madrazo) ||{{Línea/EMT Madrid|20}}
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|15]]

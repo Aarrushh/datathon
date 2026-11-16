@@ -1,0 +1,842 @@
+{
+ "gtfs_transitemt": {
+  "members_dated": {
+   "agency.txt": "2013-11-25",
+   "calendar.txt": "2026-11-14",
+   "calendar_dates.txt": "2026-11-14",
+   "frequencies.txt": "2026-11-14",
+   "routes.txt": "2026-11-14",
+   "shapes.txt": "2026-11-14",
+   "stops.txt": "2026-11-14",
+   "stop_times.txt": "2026-11-13",
+   "trips.txt": "2026-11-12"
+  },
+  "validity": [
+   "20261114",
+   "20271231"
+  ],
+  "calendar_dates": [
+   "20261121:842:1",
+   "20261122:842:1",
+   "20261207:FE:1",
+   "20261207:LA:2",
+   "20261208:FE:1",
+   "20261208:LA:2",
+   "20261225:FE:1",
+   "20261225:LA:2"
+  ],
+  "agency": [
+   {
+    "agency_id": "EMT",
+    "agency_name": "Empresa Municipal de Transportes",
+    "agency_url": "http://www.emtmadrid.es",
+    "agency_timezone": "Europe/Madrid",
+    "agency_lang": "es",
+    "agency_phone": "0034915804260"
+   }
+  ],
+  "shapes": 474,
+  "geodesic_over_shape_dist_min_median_max": [
+   0.9871,
+   1.0004,
+   1.0098
+  ],
+  "by_date": {
+   "2026-11-17": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-18": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-24": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-25": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-12-01": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-12-02": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-12-08": {
+    "in_validity": true,
+    "services": [
+     "FE",
+     "LJ"
+    ],
+    "trips": 23035,
+    "routes": 226,
+    "blocks": 1197,
+    "km_shape_dist": 207203.7,
+    "km_geodesic": 207264.1
+   },
+   "2026-12-09": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-12-15": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-12-16": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-16": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-19": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338946.3,
+    "km_geodesic": 339053.2
+   },
+   "2026-11-20": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "VV"
+    ],
+    "trips": 38708,
+    "routes": 232,
+    "blocks": 2191,
+    "km_shape_dist": 345852.2,
+    "km_geodesic": 345959.5
+   },
+   "2026-11-28": {
+    "in_validity": true,
+    "services": [
+     "SA"
+    ],
+    "trips": 24892,
+    "routes": 220,
+    "blocks": 1288,
+    "km_shape_dist": 227798.1,
+    "km_geodesic": 227867.6
+   },
+   "2026-11-29": {
+    "in_validity": true,
+    "services": [
+     "FE"
+    ],
+    "trips": 20708,
+    "routes": 220,
+    "blocks": 1022,
+    "km_shape_dist": 187353.5,
+    "km_geodesic": 187410.5
+   }
+  },
+  "routes_total": 239,
+  "routes_not_active_on_ref": [
+   "172SF",
+   "SE6",
+   "SE702",
+   "SE704",
+   "SE721"
+  ],
+  "direction_ids_on_ref": [
+   "0",
+   "1"
+  ],
+  "ref_trips_with_stop_times": 38396,
+  "ref_distinct_route_dir_shape_departure": 38392,
+  "ref_first_departure": "04:30",
+  "ref_last_departure": "29:50",
+  "ref_last_arrival": "30:39",
+  "ref_trips_departing_at_or_after_24h": 758,
+  "frequencies_rows": 86161,
+  "frequencies_rows_for_ref_trips": 38196,
+  "frequencies_window_over_headway_min_median_max": [
+   1.0,
+   14.999,
+   299.994
+  ]
+ },
+ "gtfs_portal_copy": {
+  "members_dated": {
+   "routes.txt": "2026-11-13",
+   "stops.txt": "2026-11-13",
+   "trips.txt": "2026-11-13",
+   "frequencies.txt": "2026-11-13",
+   "calendar_dates.txt": "2026-11-13",
+   "calendar.txt": "2026-11-13",
+   "agency.txt": "2026-11-13",
+   "stop_times.txt": "2026-11-13",
+   "shapes.txt": "2026-11-13"
+  },
+  "validity": [
+   "20261112",
+   "20271231"
+  ],
+  "calendar_dates": [
+   "20261121:842:1",
+   "20261122:842:1",
+   "20261207:FE:1",
+   "20261207:LA:2",
+   "20261208:FE:1",
+   "20261208:LA:2",
+   "20261225:FE:1",
+   "20261225:LA:2"
+  ],
+  "agency": [
+   {
+    "agency_id": "EMT",
+    "agency_name": "Información oficial: Consorcio Regional de Transportes de Madrid",
+    "agency_url": "http://www.crtm.es",
+    "agency_timezone": "Europe/Madrid",
+    "agency_lang": "es",
+    "agency_phone": "0034915804260"
+   }
+  ],
+  "shapes": 474,
+  "geodesic_over_shape_dist_min_median_max": [
+   0.9871,
+   1.0004,
+   1.0098
+  ],
+  "by_date": {
+   "2026-11-17": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-18": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-24": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-25": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-12-01": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-12-02": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-12-08": {
+    "in_validity": true,
+    "services": [
+     "FE",
+     "LJ"
+    ],
+    "trips": 23035,
+    "routes": 226,
+    "blocks": 1197,
+    "km_shape_dist": 207200.5,
+    "km_geodesic": 207260.9
+   },
+   "2026-12-09": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-12-15": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-12-16": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-16": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-19": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "LJ"
+    ],
+    "trips": 38396,
+    "routes": 234,
+    "blocks": 2106,
+    "km_shape_dist": 338944.7,
+    "km_geodesic": 339051.6
+   },
+   "2026-11-20": {
+    "in_validity": true,
+    "services": [
+     "LA",
+     "VV"
+    ],
+    "trips": 38708,
+    "routes": 232,
+    "blocks": 2191,
+    "km_shape_dist": 345849.0,
+    "km_geodesic": 345956.3
+   },
+   "2026-11-28": {
+    "in_validity": true,
+    "services": [
+     "SA"
+    ],
+    "trips": 24892,
+    "routes": 220,
+    "blocks": 1288,
+    "km_shape_dist": 227794.6,
+    "km_geodesic": 227864.1
+   },
+   "2026-11-29": {
+    "in_validity": true,
+    "services": [
+     "FE"
+    ],
+    "trips": 20708,
+    "routes": 220,
+    "blocks": 1022,
+    "km_shape_dist": 187351.9,
+    "km_geodesic": 187408.9
+   }
+  },
+  "routes_total": 238,
+  "routes_not_active_on_ref": [
+   "172SF",
+   "SE702",
+   "SE704",
+   "SE721"
+  ],
+  "direction_ids_on_ref": [
+   "0",
+   "1"
+  ],
+  "ref_trips_with_stop_times": 38396,
+  "ref_distinct_route_dir_shape_departure": 38392,
+  "ref_first_departure": "04:30",
+  "ref_last_departure": "29:50",
+  "ref_last_arrival": "30:39",
+  "ref_trips_departing_at_or_after_24h": 758,
+  "frequencies_rows": 86599,
+  "frequencies_rows_for_ref_trips": 38384,
+  "frequencies_window_over_headway_min_median_max": [
+   1.0,
+   14.999,
+   299.994
+  ]
+ },
+ "supply": {
+  "rows": 1057303,
+  "date_range": [
+   "2026-01-01",
+   "2026-09-30"
+  ],
+  "n_dates": 273,
+  "tue_wed_from_2026-09-14": {
+   "2026-09-15": {
+    "day_type": "LA",
+    "lines": 232,
+    "sum_line_peaks": 1933,
+    "bus_hours": 27083,
+    "network_peak": 1762,
+    "network_peak_band": 8,
+    "bands": [
+     0,
+     30
+    ]
+   },
+   "2026-09-16": {
+    "day_type": "LA",
+    "lines": 233,
+    "sum_line_peaks": 1917,
+    "bus_hours": 26858,
+    "network_peak": 1743,
+    "network_peak_band": 9,
+    "bands": [
+     0,
+     30
+    ]
+   },
+   "2026-09-22": {
+    "day_type": "LA",
+    "lines": 232,
+    "sum_line_peaks": 2003,
+    "bus_hours": 28066,
+    "network_peak": 1838,
+    "network_peak_band": 9,
+    "bands": [
+     0,
+     30
+    ]
+   },
+   "2026-09-23": {
+    "day_type": "LA",
+    "lines": 232,
+    "sum_line_peaks": 1992,
+    "bus_hours": 27844,
+    "network_peak": 1829,
+    "network_peak_band": 9,
+    "bands": [
+     0,
+     30
+    ]
+   },
+   "2026-09-29": {
+    "day_type": "LA",
+    "lines": 233,
+    "sum_line_peaks": 2023,
+    "bus_hours": 28130,
+    "network_peak": 1855,
+    "network_peak_band": 9,
+    "bands": [
+     0,
+     30
+    ]
+   },
+   "2026-09-30": {
+    "day_type": "LA",
+    "lines": 232,
+    "sum_line_peaks": 1998,
+    "bus_hours": 27902,
+    "network_peak": 1837,
+    "network_peak_band": 9,
+    "bands": [
+     0,
+     30
+    ]
+   }
+  },
+  "ref_peak_distribution": {
+   "min": 1,
+   "max": 29,
+   "lines_with_1_bus": 3
+  }
+ },
+ "ridership": {
+  "date_range": [
+   "2026-01-01",
+   "2026-09-30"
+  ],
+  "n_dates": 273,
+  "total_2026_to_date": 363163960,
+  "2026-09-30": {
+   "passengers": 1804139,
+   "lines": 232
+  },
+  "bands": [
+   "H00",
+   "H01",
+   "H02",
+   "H03",
+   "H04",
+   "H05",
+   "H06",
+   "H07",
+   "H08",
+   "H09",
+   "H10",
+   "H11",
+   "H12",
+   "H13",
+   "H14",
+   "H15",
+   "H16",
+   "H17",
+   "H18",
+   "H19",
+   "H20",
+   "H21",
+   "H22",
+   "H23",
+   "M00",
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07"
+  ],
+  "total_2025": 512085714
+ },
+ "fleet": {
+  "rows": 12920,
+  "active_2025-12-31": 2210,
+  "vehicles_with_conflicting_versions_on_cut": 0,
+  "by_fuel": {
+   "EL": 452,
+   "GN": 1748,
+   "H": 10
+  },
+  "by_typeCapacity": {
+   "01": 2068,
+   "02": 85,
+   "03": 20,
+   "04": 13,
+   "06": 24
+  },
+  "fuel_x_type": {
+   "EL/01": 408,
+   "EL/03": 20,
+   "EL/06": 24,
+   "GN/01": 1650,
+   "GN/02": 85,
+   "GN/04": 13,
+   "H/01": 10
+  },
+  "ze_share_pct": 20.9
+ },
+ "ree": {
+  "emissions_tco2eq": 29526808.343999997,
+  "generation_mwh": 272405349.5500004,
+  "factor_computed": 0.10839290929042605,
+  "factor_published": 0.10839290929042573,
+  "datetime": "2025-01-01T00:00:00.000+01:00",
+  "values_in_series": 1,
+  "emissions_title": "Emisiones y factor de emisión de CO2 en generación no renovables",
+  "generation_title": "Generación por tecnología",
+  "emissions_last_update": "2026-05-11T21:41:15.000+02:00",
+  "generation_last_update": "2026-05-11T21:41:15.000+02:00"
+ },
+ "line_match": {
+  "gtfs_lines": 234,
+  "supply_lines": 232,
+  "both": 232,
+  "gtfs_only": {
+   "730": [
+    "SE730",
+    41.208
+   ],
+   "766": [
+    "SE766",
+    52.554
+   ]
+  },
+  "supply_only": [],
+  "ridership_lines_not_in_gtfs": [],
+  "gtfs_lines_not_in_ridership": [
+   "730",
+   "766"
+  ]
+ },
+ "avg_km_screen": {
+  "lines": 232,
+  "gt_300": [
+   "112",
+   "164",
+   "179",
+   "200",
+   "203",
+   "88"
+  ],
+  "n_gt_240": 27,
+  "network_km_per_peak_bus": 169.6
+ },
+ "line_groups_on_reference_pair": {
+  "110": {
+   "lines": 175,
+   "km": 303891.9,
+   "peak_buses": 1752,
+   "lines_without_supply": 0,
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "... 175 lines"
+   ],
+   "km_share_pct": 89.66,
+   "peak_share_pct": 87.69
+  },
+  "120": {
+   "lines": 6,
+   "km": 3171.4,
+   "peak_buses": 16,
+   "lines_without_supply": 0,
+   "labels": [
+    "T11",
+    "T23",
+    "T32",
+    "T31",
+    "T61",
+    "T41"
+   ],
+   "km_share_pct": 0.94,
+   "peak_share_pct": 0.8
+  },
+  "155": {
+   "lines": 2,
+   "km": 559.7,
+   "peak_buses": 7,
+   "lines_without_supply": 0,
+   "labels": [
+    "M1",
+    "M3"
+   ],
+   "km_share_pct": 0.17,
+   "peak_share_pct": 0.35
+  },
+  "160": {
+   "lines": 5,
+   "km": 4333.3,
+   "peak_buses": 18,
+   "lines_without_supply": 0,
+   "labels": [
+    "SE709",
+    "SE718",
+    "BR1",
+    "SE832",
+    "SE833"
+   ],
+   "km_share_pct": 1.28,
+   "peak_share_pct": 0.9
+  },
+  "171": {
+   "lines": 7,
+   "km": 5533.4,
+   "peak_buses": 51,
+   "lines_without_supply": 2,
+   "labels": [
+    "SE730",
+    "SE766",
+    "SE3",
+    "SC1",
+    "SC2",
+    "S10",
+    "SE2"
+   ],
+   "km_share_pct": 1.63,
+   "peak_share_pct": 2.55
+  },
+  "210": {
+   "lines": 6,
+   "km": 8962.8,
+   "peak_buses": 55,
+   "lines_without_supply": 0,
+   "labels": [
+    "E",
+    "F",
+    "G",
+    "A",
+    "H",
+    "U"
+   ],
+   "km_share_pct": 2.64,
+   "peak_share_pct": 2.75
+  },
+  "320": {
+   "lines": 31,
+   "km": 8817.3,
+   "peak_buses": 90,
+   "lines_without_supply": 0,
+   "labels": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "... 31 lines"
+   ],
+   "km_share_pct": 2.6,
+   "peak_share_pct": 4.5
+  },
+  "410": {
+   "lines": 1,
+   "km": 3192.0,
+   "peak_buses": 7,
+   "lines_without_supply": 0,
+   "labels": [
+    "203"
+   ],
+   "km_share_pct": 0.94,
+   "peak_share_pct": 0.35
+  },
+  "420": {
+   "lines": 1,
+   "km": 484.4,
+   "peak_buses": 2,
+   "lines_without_supply": 0,
+   "labels": [
+    "N27"
+   ],
+   "km_share_pct": 0.14,
+   "peak_share_pct": 0.1
+  }
+ },
+ "two_feed_copies": {
+  "routes_same_km": 233,
+  "routes_differing": [
+   "524"
+  ]
+ }
+}

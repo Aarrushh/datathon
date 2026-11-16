@@ -1,0 +1,269 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 8306 - Línea 82.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Chamberí]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Estación de Pitis|Pitis]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10 km aprox
+|paradas = 37 (Ida)<br>36 (Vuelta)
+|primera_expedición = 06:30 (Ida) 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida) 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6082H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6082H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__82_A__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L82.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''82''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Moncloa|Moncloa]] con la [[estación de Pitis]], situada en el área residencial de [[Arroyo del Fresno]].
+
+== Características ==
+Esta línea conecta el intercambiador multimodal de Moncloa con la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]], la Colonia Puerta de Hierro, buena parte del barrio de [[Peñagrande]] y la estación de [[Pitis (Metro de Madrid)|Pitis]], en el PAU de [[Arroyo del Fresno]]. Además, conecta [[Peñagrande]] con su hospital de referencia, en el pasado la [[Hospital Universitario Puerta de Hierro Majadahonda|Clínica Puerta de Hierro]], y actualmente la Clínica de la Concepción. Por este motivo, la línea sufrió una modificación de su recorrido en octubre de 2008 añadiendo nuevas paradas en la calle Isaac Peral y la avenida de los Reyes Católicos frente a la clínica mencionada.
+
+El 17 de septiembre de 2018, la línea se extendió desde el Barrio de Peñagrande hasta la estación de Pitis, para conectarla con dicha estación y las líneas 49 y 64 de EMT.<ref>{{Cita web|url=https://www.espormadrid.es/2018/09/las-lineas-de-autobus-emt-23-82-y-123.html|título=Las líneas de autobús EMT 23, 82 y 123 llegan a Villaverde-Cruce, Pitis y Butarque|fechaacceso=6 de agosto de 2020|apellido=MiguelS|nombre=Escrito por}}</ref>
+
+El 19 de enero de 2021, la línea modifica su itinerario en la zona de Arroyo del Fresno. De esta forma, deja de circular por la Av. Arroyo del Monte en su totalidad para desviarse antes, por las calles Irene Caba Alba y María de Maeztu.<ref>{{Cita web|url=https://ia601409.us.archive.org/29/items/20210119-modificacion-itinerario-82-n-20/20210119-Modificacion-Itinerario-82-N20.pdf|título=Modificación de itinerarios líneas 82-N20|autor=EMT Madrid|fecha=19 de enero de 2021}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 08:00
+|cada 5-15 minutos
+|-
+| De 08:00 a 21:00 || cada 5-9 minutos
+|-
+| De 21:00 a 23:00 || cada 8-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 19-33 minutos
+|-
+| De 08:00 a 23:00 || cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 25-33 minutos
+|-
+| De 09:00 a 22:00 || cada 19-25 minutos
+|-
+| De 22:00 a 23:00 || cada 22-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Pitis ===
+La línea inicia su recorrido en la calle Arcipreste de Hita, girando después a la derecha por la calle de Meléndez Valdés. Gira hacia la [[Calle de la Princesa (Madrid)|calle de la Princesa]] en sentido norte, pasando por delante del Cuartel General del Ejército del Aire y la Junta Municipal de Distrito de [[Moncloa-Aravaca]]. Toma la calle Isaac Peral girando a la izquierda.
+
+Sube esta calle hasta la Plaza de Cristo Rey, donde se dirige hacia la avenida de los Reyes Católicos, por la que se incorpora momentáneamente a la [[Autovía del Noroeste|A-6]] hasta desviarse hacia la Glorieta del Cardenal Cisneros, por donde toma la avenida Complutense.
+
+La línea recorre la avenida en su totalidad parando frente a varias facultades hasta salir de la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] y tomar la avenida de Miraflores en dirección a la Colonia Puerta de Hierro.
+
+Dentro de la colonia circula por las calles Navalperal, Alfonso Fernández Clausells, Isla de Oza y San Martín de Porres, al final de la cual llega a la avenida de la Ilustración ([[M-30]]), que franquea por la Glorieta de Francisco Bayeu para subir hacia el barrio de [[Peñagrande]] por las calles Cantalejo y Arroyofresno.
+
+Dentro del barrio de [[Peñagrande]] circula por las calles Fresnedillas, Gabriela Mistral, Alfonso Rodríguez Castelao, Leopoldo Alas Clarín, Doctor Reinosa, Alejandro Casona y Rosalía de Castro. Después se incorpora a la calle de Arroyo del Monte, por la que circula brevemente hasta girar a la calle de Irene Caba Alba para posteriormente desviarse por la calle de María de Maeztu. La recorre hasta el cruce con la calle Senda del Infante, que recorrerá hasta llegar a la calle Gloria Fuertes, por la que transita brevemente para llegar a la cabecera de Pitis en la calle María Casares.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pitis'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3047}}|| Moncloa (C/ Arcipreste de Hita, 3) || || rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3688}} || Moncloa || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} 
+|-
+| {{Parada CRTM|4021}} || Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|743}} || Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1">El acceso se encuentra a unos 200-300 m de la parada en la calle Cea Bermúdez</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4175}} || Fundación Jiménez Díaz || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1684}} || Cardenal Cisneros || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1686}} || Escuela Agronómica  || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1687}} || Metro Ciudad Universitaria || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small> ||
+|-
+| {{Parada CRTM|1689}} || Avenida Complutense-Ciencias Información|| {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1691}} || Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1693}} || Paraninfo-Matemáticas || {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|4285}} || Paraninfo-Telecomunicaciones || {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1697}} || Paraninfo-CIEMAT || || ||
+|-
+| {{Parada CRTM|1699}} || Avenida de Miraflores-Dehesa de la Villa || || ||
+|-
+| {{Parada CRTM|1701}} || Navalperal-Madrigal || || ||
+|-
+| {{Parada CRTM|1703}} || Fernandez Clausells-Mártires Maristas || {{Línea/EMT Madrid|137}}  || ||
+|-
+| {{Parada CRTM|1705}} || Fernandez Clausells-Isla de Oza || {{Línea/EMT Madrid|137}}  || ||
+|-
+| {{Parada CRTM|3391}} || Isla de Oza-San Martín de Porres || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1709}} || San Martín de Porres-Artesa de Segre || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1711}} || San Martín de Porres-Guisando || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|3756}} || Glorieta Francisco Bayéu  || || ||
+|-
+| {{Parada CRTM|1716}} || Cantalejo-Chapinería || || ||
+|-
+| {{Parada CRTM|1718}} || Cantalejo-Arroyofresno || || ||
+|-
+| {{Parada CRTM|1720}} || Arroyofresno-Herrera Oria || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1722}} || Fresnedillas || || ||
+|-
+| {{Parada CRTM|1724}} || Gabriela Mistral-Alas Clarín || || ||
+|-
+| {{Parada CRTM|1726}} || Rodríguez Castelao-Gabriela Mistral || || ||
+|-
+| {{Parada CRTM|1633}} || Rodríguez Castelao-Rosalía de Castro || {{Línea/EMT Madrid|67}}|| ||
+|-
+| {{Parada CRTM|1635}} || Barrio Peñagrande || || ||
+|-
+| {{Parada CRTM|1730}} || Alejandro Casona-Doctor Reinosa || || ||
+|-
+| {{Parada CRTM|5729}} || Rosalía de Castro-Ramón Gómez de la Serna || || ||
+|-
+|{{Parada CRTM|1629}}
+|Rosalía de Castro-Gómez de la Serna
+|{{Línea/EMT Madrid|67}}
+|
+|
+|-
+|{{Parada CRTM|4819}}
+|Irene Caba Alba-María de Maeztu
+|
+|
+|
+|-
+|{{Parada CRTM|4821}}
+|María de Maeztu-María Montessori
+|
+|
+|
+|-
+|{{Parada CRTM|4823}}
+|María de Maeztu-Teresa Claramunt
+|
+|{{FFCC|MM 7|M}} <small>[[Estación de Arroyofresno|Arroyofresno]]</small>
+|
+|-
+| {{Parada CRTM|4282}} || Estación de Pitis  ||  {{Línea/EMT Madrid|64}}|| rowspan="2" |{{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|4292}} || PITIS (C/ María Casares) ||  {{Línea/EMT Madrid|64}}
+|}
+
+=== Sentido Moncloa ===
+[[Archivo:Línea 82 (EMT Madrid) - 4708.jpg|miniaturadeimagen|Autobús de línea por el PAU de Arroyo del Fresno]]
+* En Pitis, desde María Casares toma directamente la calle María de Maeztu en vez de volver por la calle Gloria Fuertes.
+* Dentro de la Colonia Puerta de Hierro, circulan por la calle José Fentanés en vez de por Alfonso Fernández Clausells.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros 
+|-
+|{{Parada CRTM|4292}}
+|PITIS (C/ María Casares)
+|{{Línea/EMT Madrid|64}}
+|{{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|4824}}
+|María de Maeztu-Teresa Claramunt
+|{{Línea/EMT Madrid|170}}
+|{{FFCC|MM 7|M}} <small>[[Estación de Arroyofresno|Arroyofresno]]</small>
+|
+|-
+|{{Parada CRTM|4822}}
+|María de Maeztu-María Montessori
+|{{Línea/EMT Madrid|170}}
+|
+|
+|-
+|{{Parada CRTM|4820}}
+|Irene Caba Alba-María de Maeztu
+|
+|
+|
+|-
+|{{Parada CRTM|1630}}
+|Rosalía de Castro-Gómez de la Serna
+|{{Línea/EMT Madrid|67}}
+|
+|
+|-
+| {{Parada CRTM|1738}}|| Barrio Peñagrande || || ||
+|-
+| {{Parada CRTM|1731}}|| Alejandro Casona-Doctor Reinosa || || ||
+|-
+| {{Parada CRTM|1729}}|| Rodríguez Castelao-Doctor Reinosa || || ||
+|-
+| {{Parada CRTM|1634}}|| Rodríguez Castelao-Rosalía de Castro || {{Línea/EMT Madrid|67}}|| ||
+|-
+| {{Parada CRTM|1727}}|| Rodríguez Castelao-Gabriela Mistral || || ||
+|-
+| {{Parada CRTM|1725}}|| Gabriela Mistral-Alas Clarín || || ||
+|-
+| {{Parada CRTM|1723}}|| Fresnedillas || || ||
+|-
+| {{Parada CRTM|1721}}|| Arroyofresno-Herrera Oria || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1719}}|| Cantalejo-Arroyofresno || || ||
+|-
+| {{Parada CRTM|1717}}|| Cantalejo-Chapinería || || ||
+|-
+| {{Parada CRTM|1715}}|| Glorieta Francisco Bayéu || || ||
+|-
+| {{Parada CRTM|1713}}|| Doctor Castroviejo-Avenida Miraflores || || ||
+|-
+| {{Parada CRTM|1712}}|| San Martín de Porres-Guisando || || ||
+|-
+| {{Parada CRTM|1710}}|| San Martín de Porres-Artesa de Segre || || ||
+|-
+| {{Parada CRTM|5716}}|| Isla de Oza-San Martín de Porres || || ||
+|-
+| {{Parada CRTM|1706}} || José Fentanes-Isla de Oza || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1704}} || José Fentanes-Mártires Maristas || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|5309}} || Navalperal-Madrigal || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1700}} || Avenida de Miraflores-Dehesa de la Villa || || ||
+|-
+| {{Parada CRTM|1698}} || Paraninfo-CIEMAT || || ||
+|-
+| {{Parada CRTM|5370}} || Paraninfo-Informática || {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|1696}} || Paraninfo-Derecho || {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1694}} || Paraninfo-Filosofía || {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1692}} || Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1690}} || Avenida Complutense-Ciencias Información || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1688}} || Metro Ciudad Universitaria || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small> ||
+|-
+| {{Parada CRTM|1685}} || Cardenal Cisneros || {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1331}} || Avenida de la Memoria || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|4514}} || Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]<ref name="ref_duplicada_1" /></small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4022}} || Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|3047}}|| Moncloa (C/ Arcipreste de Hita, 3) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|82]]

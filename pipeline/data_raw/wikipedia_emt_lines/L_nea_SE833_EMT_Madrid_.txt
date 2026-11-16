@@ -1,0 +1,146 @@
+{{Ficha de transporte público/Bus
+|título = Línea SE833
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|imagen = EMT Madrid 2342 - Línea SE833.jpg
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inauguración = 16 de octubre de 2024
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Las Tablas (Madrid)|Las Tablas]]
+|por = el Nudo de Manoteras y la Avenida de Burgos
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 13 '''(Ida)''' <br> 13 '''(Vuelta)'''
+|primera_expedición = 07:00 '''(Ida)''' <br> 07:30 '''(Vuelta)'''
+|última_expedición = 20:00 '''(Ida)''' <br> 20:30 '''(Vuelta)'''
+|operador = [[Empresa Municipal de Transportes de Madrid|EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6833H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6833H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__833___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LSE833.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|estado = En servicio
+|nº_autobuses = 1
+}}
+El Servicio Especial (S.E.) codificado como '''''SE833''''', que a efectos de numeración interna es la línea '''833''', de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Plaza de Castilla|plaza de Castilla]] con [[Las Tablas (Madrid)|Las Tablas]], a través del carril bus segregado de la avenida de [[Burgos]].
+
+== Características ==
+Entró en servicio el 16 de octubre de 2024. Une la [[Estación de Plaza de Castilla|plaza de Castilla]] con [[Las Tablas (Madrid)|Las Tablas]], atravesando el nudo de [[Apóstol Santiago (Madrid)|Manoteras]] y la [[Autovía del Norte|A-1]] por el nuevo carril bus segregado construido en la avenida de [[Burgos]]. Dicho carril entró en servicio el 15 de octubre de 2024, tras un periodo de obras de aproximadamente un año, y circula brevemente contrasentido de la vía de servicio.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/comienza-la-construccion-de-un-carril-bus-en-la-avenida-de-burgos-para-fomentar-la-movilidad-sostenible-y-reducir-los-tiempos-de-viaje/|título=Comienza la construcción de un carril bus en la avenida de Burgos para fomentar la movilidad sostenible y reducir los tiempos de viaje|fechaacceso=2024-10-12|sitioweb=Diario de Madrid|idioma=es}}</ref><ref>{{Cita web|url=https://www.crtm.es/comunicacion/actualidad-del-servicio/novedades/15102024-la-comunidad-de-madrid-crea-un-nuevo-servicio-especial-de-emt-que-conecta-plaza-de-castilla-y-las-tablas/|título=La Comunidad de Madrid crea un nuevo servicio especial de EMT que conecta Plaza de Castilla y Las Tablas|fechaacceso=2024-10-15|sitioweb=CRTM|idioma=es}}</ref><ref>{{Cita web|url=https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/15102024-la-comunidad-de-madrid-inaugura-un-carril-bus-en-la-avenida-de-burgos-para-reducir-los-tiempos-de-viaje-en-la-a-1-en-horas-punta/|título=La Comunidad de Madrid inaugura un carril bus en la Avenida de Burgos para reducir los tiempos de viaje en la A-1 en horas punta|fechaacceso=2024-10-15|sitioweb=CRTM|idioma=es}}</ref><ref>{{Cita web|url=https://www.comunidad.madrid/notas-prensa/2024/10/15/comunidad-madrid-inaugura-carril-bus-avenida-burgos-reducir-tiempos-viaje-1-horas-punta|título=La Comunidad de Madrid inaugura un carril bus en la Avenida de Burgos para reducir los tiempos de viaje en la A-1 en horas punta|fechaacceso=2024-10-15|sitioweb=Comunidad de Madrid|idioma=es}}</ref>
+
+En su creación contó con servicios cada 30 minutos por sentido, que fueron reducidos el 6 de octubre de 2025 a un servicio cada hora por sentido.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Todo el año'''
+|- align=center
+| colspan=28 style="background-color:LightSkyBlue" | '''Lunes a viernes laborables'''
+|- align=center
+| colspan=14 style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" | '''Plaza de Castilla > Las Tablas''' || colspan=14 style="background-color:#0079bc;color:white" | '''Las Tablas > Plaza de Castilla'''
+|- align=center
+| '''07''' || '''08''' || '''09''' || '''10''' || '''11''' || '''12''' ||  '''13''' || '''14''' || '''15''' || '''16''' || '''17''' || '''18''' || '''19''' || style="border-right: solid 4px LightSkyBlue" | '''20''' || '''07''' || '''08''' || '''09''' || '''10''' || '''11''' || '''12''' ||  '''13''' || '''14''' || '''15''' || '''16''' || '''17''' || '''18''' || '''19''' || '''20'''
+|- align=center style="vertical-align:top"
+<!-- IDA -->
+<!-- 07 --> | 00
+<!-- 08 --> | 00
+<!-- 09 --> | 00
+<!-- 10 --> | 00
+<!-- 11 --> | 00
+<!-- 12 --> | 00
+<!-- 13 --> | 00
+<!-- 14 --> | 00
+<!-- 15 --> | 00
+<!-- 16 --> | 00
+<!-- 17 --> | 00
+<!-- 18 --> | 00
+<!-- 19 --> | 00
+<!-- 20 --> | style="border-right: solid 4px LightSkyBlue" | 00
+<!-- VUELTA -->
+<!-- 07 --> | 30
+<!-- 08 --> | 30
+<!-- 09 --> | 30
+<!-- 10 --> | 30
+<!-- 11 --> | 30
+<!-- 12 --> | 30
+<!-- 13 --> | 30
+<!-- 14 --> | 30
+<!-- 15 --> | 30
+<!-- 16 --> | 30
+<!-- 17 --> | 30
+<!-- 18 --> | 30
+<!-- 19 --> | 30
+<!-- 20 --> | 30
+|}
+
+== Recorrido y paradas ==
+La [[Empresa Municipal de Transportes de Madrid|EMT]] utiliza códigos diferentes en las paradas de sus líneas. De cara al público se muestran aquellas numeradas por la [[Empresa Municipal de Transportes de Madrid|EMT]], a pesar de que internamente el [[Consorcio Regional de Transportes de Madrid|CRTM]] tiene una numeración correcta para el [[Sistema de ayuda a la explotación|SAE]].
+=== Sentido Las Tablas ===
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Las Tablas'''
+! Código SAE !! Código EMT !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]]
+|-
+| '''5912''' || {{Parada CRTM|5459}} || [[Plaza de Castilla (Madrid)|Plaza Castilla]] || Calle de [[Mateo Inurria]] - [[Plaza de Castilla (Madrid)|Plaza de Castilla]] || Calle de [[Mateo Inurria]] Nº5 || {{Línea/EMT Madrid|SE704}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 1}} {{FFCC|MM 9}} {{FFCC|MM 10}} [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|-
+| '''3484''' || {{Parada CRTM|30}} || [[Plaza de Castilla (Madrid)|Plaza Castilla]] || Calle de [[Mateo Inurria]] - [[Plaza de Castilla (Madrid)|Plaza de Castilla]] || Calle de [[Mateo Inurria]] Nº1 || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 1}} {{FFCC|MM 9}} {{FFCC|MM 10}} [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|-
+| '''1661''' || {{Parada CRTM|207}} || [[Ducado de Pastrana|Duque de Pastrana]] || Calle de [[Mateo Inurria]] - Paseo de [[La Habana]] || Calle de [[Mateo Inurria]] Nº50 || {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 9}} [[Estación de Duque de Pastrana|Duque de Pastrana]]
+|-
+| '''2884''' || {{Parada CRTM|145}} || [[Estación de Bambú|Bambú]] || Avenida de [[Burgos]] Nº16 || Avenida de [[Burgos]] Nº25 || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 1}} [[Estación de Bambú|Bambú]]
+|-
+| '''2885''' || {{Parada CRTM|126}} || Avenida de [[Burgos]] || Avenida de [[Burgos]] Nº30 || Avenida de [[Burgos]] Nº30 || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6921''' || {{Parada CRTM|50043}} || Nudo de Manoteras || Avenida de [[Burgos]] - Nudo de Manoteras || Avenida de [[Burgos]] Nº85 || {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6971''' || {{Parada CRTM|51107}} || Carretera de [[Fuencarral-El Pardo|Fuencarral]] a [[Hortaleza]] || || Carretera de [[Fuencarral-El Pardo|Fuencarral]] a [[Hortaleza]] Nº14 || {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6972''' || {{Parada CRTM|51108}} || Quintanadueñas - [[Somport|Puerto de Somport]] || || Calle Quintanadueñas Nº4 || {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6306''' || {{Parada CRTM|272}} || Quintanadueñas || Calle Quintanadueñas || Calle Quintanadueñas Nº12 || {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''5489''' || {{Parada CRTM|3775}} || [[Camino de Santiago]] - [[San Juan de Ortega (Burgos)|San Juan de Ortega]] || Avenida del [[Camino de Santiago]] - Calle de [[San Juan de Ortega (Burgos)|San Juan de Ortega]] || Avenida del [[Camino de Santiago]] Nº1 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}} {{Línea/EMT Madrid N|N24}} ||
+|-
+| '''6461''' || {{Parada CRTM|3773}} || [[Camino de Santiago]] - [[San Millán de la Cogolla|San Millán Cogolla]] || Avenida del [[Camino de Santiago]] - Paseo de [[San Millán de la Cogolla]] || Avenida del [[Camino de Santiago]] Nº35 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6460''' || {{Parada CRTM|4513}} || [[Estación de Las Tablas|Metro Las Tablas]] || Avenida del [[Camino de Santiago]] - Avenida de [[Santo Domingo de la Calzada]] || Avenida del [[Camino de Santiago]] Nº50 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 10}} {{FFCC|MLM 1}} [[Estación de Las Tablas|Las Tablas]]
+|-
+| '''5514''' || {{Parada CRTM|3796}} || [[Estación de Las Tablas|Metro Las Tablas]] || Avenida del [[Camino de Santiago]] - Avenida de [[Santo Domingo de la Calzada]] || Avenida del [[Camino de Santiago]] Nº43 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 10}} {{FFCC|MLM 1}} [[Estación de Las Tablas|Las Tablas]]
+|}
+
+=== Sentido Plaza de Castilla ===
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código SAE !! Código EMT !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]]
+|-
+| '''5514''' || {{Parada CRTM|3796}} || [[Estación de Las Tablas|Metro Las Tablas]] || Avenida del [[Camino de Santiago]] - Avenida de [[Santo Domingo de la Calzada]] || Avenida del [[Camino de Santiago]] Nº43 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 10}} {{FFCC|MLM 1}} [[Estación de Las Tablas|Las Tablas]]
+|-
+| '''6462''' ||{{Parada CRTM|4492}} || [[Camino de Santiago]] - [[San Millán de la Cogolla|San Millán Cogolla]] || Avenida del [[Camino de Santiago]] - Paseo de [[San Millán de la Cogolla]] || Avenida del [[Camino de Santiago]] Nº35 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''5488''' || {{Parada CRTM|3774}} || [[Camino de Santiago]] - [[San Juan de Ortega (Burgos)|San Juan de Ortega]] || Avenida del [[Camino de Santiago]] - Calle de [[San Juan de Ortega (Burgos)|San Juan de Ortega]] || Avenida del [[Camino de Santiago]] Nº29 || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6305''' || {{Parada CRTM|271}} || Foresta || Calle Foresta Nº13 || Calle Foresta Nº13 || {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''6973''' || {{Parada CRTM|51109}} || [[Somport|Puerto de Somport]] || || Calle del [[Somport|Puerto de Somport]] Nº8 || {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''2916''' || {{Parada CRTM|3602}} || Avenida de [[Burgos]] Nº93 || Avenida de [[Burgos]] Nº93 || Avenida de [[Burgos]] Nº93 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|151}} {{Línea/Interurbanos Madrid|152C}} {{Línea/Interurbanos Madrid|153}} {{Línea/Interurbanos Madrid|154C}} {{Línea/Interurbanos Madrid|155}} {{Línea/Interurbanos Madrid|155B}} {{Línea/Interurbanos Madrid|156}} {{Línea/Interurbanos Madrid|157}} {{Línea/Interurbanos Madrid|157C}} {{Línea/Interurbanos Madrid|159}} {{Línea/Interurbanos Madrid|161}} {{Línea/Interurbanos Madrid|171}} {{Línea/Interurbanos Madrid N|N101}} {{Línea/Interurbanos Madrid N|N102}} {{Línea/Interurbanos Madrid N|N103}} ||
+|-
+| '''2917''' || {{Parada CRTM|3264}} || Avenida de [[Burgos]] Nº89 || Avenida de [[Burgos]] Nº93 || Avenida de [[Burgos]] Nº93 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}} ||
+|-
+| '''3507''' || {{Parada CRTM|3265}} || Avenida de [[Burgos]] - Avenida de Manoteras || Avenida de [[Burgos]] Nº87 - Paso Elevado || Avenida de [[Burgos]] Nº87 || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|151}} {{Línea/Interurbanos Madrid|152C}} {{Línea/Interurbanos Madrid|153}} {{Línea/Interurbanos Madrid|154C}} {{Línea/Interurbanos Madrid|155}} {{Línea/Interurbanos Madrid|155B}} {{Línea/Interurbanos Madrid|156}} {{Línea/Interurbanos Madrid|157}} {{Línea/Interurbanos Madrid|157C}} {{Línea/Interurbanos Madrid|159}} {{Línea/Interurbanos Madrid|161}} {{Línea/Interurbanos Madrid|171}} {{Línea/Interurbanos Madrid N|N101}} {{Línea/Interurbanos Madrid N|N102}} {{Línea/Interurbanos Madrid N|N103}} ||
+|-
+| '''2918''' || {{Parada CRTM|5061}} || Nudo de Manoteras || Avenida de [[Burgos]] Nº85 || Avenida de [[Burgos]] Nº85 || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}} ||
+|-
+| '''2919''' || {{Parada CRTM|3266}} || San Luis - Avenida de [[Burgos]] || Avenida de [[Burgos]] - Avenida de San Luis || Avenida de [[Burgos]] Nº40 || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}} ||
+|-
+| '''2901''' || {{Parada CRTM|124}} || Bambú - Yuca || Calle del Bambú - Calle de la Yuca || Calle del Bambú Nº33 || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|150}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}} {{Línea/Interurbanos Madrid|171}} || {{FFCC|MM 1}} [[Estación de Bambú|Bambú]]
+|-
+| '''629''' || {{Parada CRTM|2149}} || [[Ducado de Pastrana|Duque de Pastrana]] || Plaza del [[Ducado de Pastrana|Duque de Pastrana]] || Plaza del [[Ducado de Pastrana|Duque de Pastrana]] Nº6 || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 9}} [[Estación de Duque de Pastrana|Duque de Pastrana]]
+|-
+| '''5912''' || {{Parada CRTM|5459}} || [[Plaza de Castilla (Madrid)|Plaza Castilla]] || Calle de [[Mateo Inurria]] - [[Plaza de Castilla (Madrid)|Plaza de Castilla]] || Calle de [[Mateo Inurria]] Nº5 || {{Línea/EMT Madrid|SE704}} {{Línea/EMT Madrid|SE833}} || {{FFCC|MM 1}} {{FFCC|MM 9}} {{FFCC|MM 10}} [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

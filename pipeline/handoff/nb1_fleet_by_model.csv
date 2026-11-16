@@ -1,0 +1,19 @@
+trade,model,technology,size,units_end_2025,capacity,mean_age_years
+MERCEDES,CIT-GNC,CNG,standard,717,77.0,6.54
+SCANIA,N280 GNC,CNG,standard,543,78.0,6.15
+SOLARIS,URBINO12-G,CNG,standard,250,86.0,3.43
+IRIZAR,IEBUS,battery-electric,standard,146,87.0,2.35
+BYD,K9UB,battery-electric,standard,125,74.0,2.82
+SOLARIS,URBINO12-E,battery-electric,standard,90,72.0,2.12
+MAN,313FGNC,CNG,standard,81,83.0,14.41
+MERCEDES,CITGNC-ART,CNG,articulated,54,122.0,8.53
+MAN,LIONS CITY,CNG,standard,42,78.0,8.9
+IRIZAR,I2E,battery-electric,standard,35,77.0,6.78
+MAN,313GNC-ART,CNG,articulated,31,118.0,12.99
+SOLARIS,URBINO9-EL,battery-electric,other,20,50.0,0.92
+CARBUS,WOLTA,battery-electric,other,18,31.0,6.81
+SCANIA,280GNC-AER,CNG,standard,17,68.0,2.94
+BREDA,VIVACITY,CNG,other,13,41.0,14.25
+IRIZAR,IETRAM,battery-electric,standard,12,80.0,2.52
+CAETANO,CITYGOLDH2,hydrogen,standard,10,74.0,0.88
+RAMPINI,E60,battery-electric,other,6,32.0,4.05

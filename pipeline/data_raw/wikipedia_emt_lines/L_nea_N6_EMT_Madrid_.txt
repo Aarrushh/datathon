@@ -1,0 +1,522 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N6 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[El Cañaveral]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 40 (Ida)<br/>41 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:30 (Vuelta)
+|última_expedición = 05:10 (Ida) 05:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6506H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6506H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_506___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN6.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio}}
+La línea '''N6''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[El Cañaveral]].
+
+== Características ==
+La línea, al igual que la mayoría de las [[Líneas nocturnas de la EMT Madrid|líneas nocturnas de Madrid]] de la red de [[Strigiformes|''búhos'']], empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo.
+
+Además de unir el centro de [[Madrid]] con el barrio de [[El Cañaveral]] por la noche, atiende los barrios de Ibiza ([[Retiro (Madrid)|Retiro]]); [[Ventas (Madrid)|Ventas]] y [[Pueblo Nuevo (Madrid)|Pueblo Nuevo]] ([[Ciudad Lineal]]); [[Arcos (Madrid)|Arcos]], [[Hellín (Madrid)|Hellín]], [[Amposta (Madrid)|Amposta]] y [[Rosas (Madrid)|Rosas]] ([[San Blas (Madrid)|San Blas]]); y [[Casco Histórico de Vicálvaro]] y [[Valderrivas]] ([[Vicálvaro]]).
+
+La anterior línea N6 (creada en octubre de 1974), unía la [[Puerta del Sol (Madrid)|Puerta del Sol]] con [[Villaverde Alto]], con un itinerario que combinaba los de las actuales líneas [[Línea N14 (EMT Madrid)|N14]] y [[Línea N15 (EMT Madrid)|N15]]. En aquel momento, parte del recorrido actual de la línea N6 quedaba cubierto por la línea [[Línea N2 (EMT Madrid)|N2]].
+
+Al ampliarse la red nocturna de 11 a 20 líneas en mayo de 1994, la línea N6 pasó a realizar el recorrido ''Plaza de Cibeles - Las Musas'', prácticamente igual al actual pero limitado a la calle Julia García Boután. Este recorrido se vio ampliado hasta el Paseo de Ginebra por el barrio de Las Rosas en octubre de 2002, al pasar la red nocturna de 20 a 26 líneas, cambiando la denominación por la actual.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Entrevías.
+
+El 10 de abril de 2023 la línea se amplía hasta el desarrollo urbanístico de [[El Cañaveral]], dotando al nuevo barrio de un servicio nocturno de transporte. Allí establece un circuito neutralizado.<ref>{{Cita web|url=https://www.emtmadrid.es/getattachment/a1b53cb4-8ed8-46bd-a67a-8e697f3ad603/20230410-Ampliacion-Itinerario-N6.aspx|título=Ampliación línea N6|autor=EMT Madrid|fecha=10 de abril de 2023|urlarchivo=https://web.archive.org/web/20230410113926/https://www.emtmadrid.es/getattachment/a1b53cb4-8ed8-46bd-a67a-8e697f3ad603/20230410-Ampliacion-Itinerario-N6.aspx|fechaarchivo=10 de abril de 2023|fechaacceso=10 de abril de 2023|deadurl=}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > El Cañaveral'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''El Cañaveral > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|30
+|15
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > El Cañaveral'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''El Cañaveral > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|15<br>35<br>55
+|15<br>35<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>30<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+== Recorrido y paradas ==
+Partiendo de la [[Plaza de Cibeles]], la línea se dirige hacia la [[calle de Alcalá]] en dirección al este. Recorre esta calle hasta pasada la [[Puerta de Alcalá]], donde se desvía hacia la derecha circulando por la calle O'Donnell, que atraviesa en su tramo urbano.
+
+Antes de llegar a la parte en que la calle O'Donnell se convierte en la M-23, la línea se desvía por la calle Alcalde Sainz de Baranda en dirección a [[La Elipa]]. Al final de esta calle cruza sobre la M-30 en un puente y se incorpora al otro lado a la Avenida del Marqués de Corbera.
+
+Recorre esta avenida entera así como su continuación natural, la calle Francisco Villaespesa, que también recorre entera y sigue de frente por la calle Ascao, que recorre hasta la intersección con la calle Luis Ruiz, por la que circula hasta girar a la izquierda y tomar la calle Braulio Gutiérrez, por la cual sale a la [[calle de los Hermanos García Noblejas]], que toma en sentido sur.
+
+Circula por esta calle hasta la intersección con la calle Pobladura del Valle, donde gira a la izquierda para entrar por ésta y adentrarse en el distrito de [[San Blas-Canillejas]]. Recorre esta calle entera hasta desembocar en la Avenida de Canillejas a Vicálvaro, que toma hacia el norte hasta llegar a la intersección con la calle Julia García Boután, por la que circula girando a la derecha hasta que gira de nuevo a la derecha para circular por la calle Suecia, por la que llega al barrio de Las Rosas, y circula por el Paseo de Ginebra y la Avenida de Guadalajara.
+
+Después toma la avenida de Canillejas a Vicálvaro para después girar hacia la calle Villablanca. En [[El Cañaveral]], tomas las calles Boyer, Torrejón de la Calzada, avenida Miguel Delibes, Ilusión, Aloe Vera, Igualdad, avenida Blas de Lezo, Cerro del Tesoro, Suertes de la Villa, Alcalde Andrés Dávila, Luis Ocaña, Victoria Kent, Concejal Victorino Granizo y vuelta a la avenida Miguel Delibes.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario salvo en el barrio de [[Pueblo Nuevo (Madrid)|Pueblo Nuevo]], donde la línea se incorpora directamente a la calle Ascao desde la [[calle de los Hermanos García Noblejas]], sin circular por las calles Luis Ruiz ni Braulio Gutiérrez.
+
+=== Sentido El Cañaveral ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''El Cañaveral'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|70}}|| CIBELES || {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|51323}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|3686}}|| O'Donnell-Retiro || ||
+|
+|-
+| {{Parada CRTM|157}}|| O'Donnell-Narváez || ||
+|
+|-
+| {{Parada CRTM|155}}|| O'Donnell-Maiquez || ||
+|
+|-
+| {{Parada CRTM|153}}|| Metro O'Donnell || {{Línea/EMT Madrid EA N}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|2168}}|| Torrespaña || ||
+|
+|-
+| {{Parada CRTM|958}}|| Marqués de Corbera-Ricardo Ortiz || ||
+|
+|-
+| {{Parada CRTM|960}}|| Marqués de Corbera-Montejurra || ||
+|
+|-
+| {{Parada CRTM|962}}|| Marqués de Corbera-Gerardo Cordón || || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>
+|
+|-
+| {{Parada CRTM|966}}|| Marqués de Corbera-Avenida de Daroca || ||
+|
+|-
+| {{Parada CRTM|968}}|| Francisco Villaespesa-Lago Constanza || ||
+|
+|-
+| {{Parada CRTM|970}}|| Francisco Villaespesa-Ezequiel Solana || ||
+|
+|-
+| {{Parada CRTM|4462}}|| Ascao || || {{FFCC|MM 7|M}} <small>[[Estación de Ascao|Ascao]]</small>
+|
+|-
+| {{Parada CRTM|974}}|| Ascao-Luis Ruiz || ||
+|
+|-
+| {{Parada CRTM|976}}|| Luis Ruiz || ||
+|
+|-
+| {{Parada CRTM|977}}|| Braulio Gutiérrez || ||
+|
+|-
+| {{Parada CRTM|244}}|| Metro García Noblejas || {{Línea/Interurbanos Madrid N|N203}}|| {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small>
+|
+|-
+| {{Parada CRTM|4708}}|| Hermanos García Noblejas-Gandhi || {{Línea/Interurbanos Madrid N|N203}}||
+|
+|-
+| {{Parada CRTM|250}}|| Hermanos García Noblejas-Centro Salud || {{Línea/Interurbanos Madrid N|N203}}||
+|
+|-
+| {{Parada CRTM|2338}}|| Pobladura del Valle-Arcos de Jalón || ||
+|
+|-
+| {{Parada CRTM|2340}}|| Pobladura del Valle-San Román del Valle || ||
+|
+|-
+| {{Parada CRTM|2342}}|| Amposta-Pobladura del Valle || ||
+|
+|-
+| {{Parada CRTM|3408}}|| Pobladura del Valle-Alconera || ||
+|
+|-
+| {{Parada CRTM|2353}}|| Metro San Blas || ||{{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>
+|
+|-
+| {{Parada CRTM|4522}}|| Avenida de Canillejas-Pobladura Valle || ||
+|
+|-
+| {{Parada CRTM|5238}}|| Avenida Canillejas-Julia García Boután || ||
+|
+|-
+| {{Parada CRTM|4443}}|| Julia García Boután-Niza || ||
+|
+|-
+| {{Parada CRTM|4416}}|| Suecia-Manchester || ||
+|
+|-
+| {{Parada CRTM|4414}}|| Suecia-Bucarest || ||
+|
+|-
+| {{Parada CRTM|1070}} || Las Rosas || || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small>
+|
+|-
+|{{Parada CRTM|4197}}
+|Avenida de Canillejas-Aquitania || ||{{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>||
+|-
+|{{Parada CRTM|4559}}
+|Villablanca-Lago Van || || ||
+|-
+|{{Parada CRTM|4563}}
+|Villablanca-Sepiolita || {{Línea/EMT Madrid N|N7}} || ||
+|-
+|{{Parada CRTM|3875}}
+|Villablanca-Gran Vía del Este || {{Línea/EMT Madrid N|N7}} || ||
+|-
+|{{Parada CRTM|4796}}
+|Torrejón de la Calzada-Cerceda || || ||
+|-
+|{{Parada CRTM|4801}}
+|Miguel Delibes-Alto del Esparragal || || ||
+|-
+|{{Parada CRTM|51003}}
+|Miguel Delibes-Mario Moreno Cantinflas || || ||
+|-
+|{{Parada CRTM|5049}}
+| Blas de Lezo-Ilusión || || ||
+|-
+|{{Parada CRTM|5937}}
+| EL CAÑAVERAL (C/ Alcalde Andrés Madrid Dávila) || || ||
+|}
+
+=== Sentido Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|5937}}
+|EL CAÑAVERAL (C/ Alcalde Andrés Madrid Dávila)
+|
+|
+|
+|-
+|{{Parada CRTM|5310}}
+|Luis Ocaña-Gales
+|
+|
+|
+|-
+|{{Parada CRTM|5304}}
+|Victoria Kent-Arroyo Cañaveral
+|
+|
+|
+|-
+|{{Parada CRTM|50007}}
+|Concejal V. Granizo-Victoria Kent
+|
+|
+|
+|-
+|{{Parada CRTM|4722}}
+|Miguel Delibes-Cantinflas
+|
+|
+|
+|-
+|{{Parada CRTM|4803}}
+|Miguel Delibes-Alto del Esparragal
+|
+|
+|
+|-
+|{{Parada CRTM|4797}}
+|Torrejón de la Calzada-Cerceda
+|
+|
+|
+|-
+|{{Parada CRTM|3876}}
+|Villablanca-Gran Vía del Este
+|{{Línea/EMT Madrid N|N7}}
+|
+|
+|-
+|{{Parada CRTM|4564}}
+|Villablanca-Sepiolita
+|{{Línea/EMT Madrid N|N7}}
+|
+|
+|-
+|{{Parada CRTM|4560}}
+|Villablanca-Lago Van
+|
+|
+|
+|-
+|{{Parada CRTM|4611}}
+|Avenida de Canillejas-Suecia
+|{{Línea/EMT Madrid N|N7}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>
+|
+|-
+|{{Parada CRTM|4451}}
+|Las Rosas
+|
+|{{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small>
+|
+|-
+|{{Parada CRTM|4413}}
+|Suecia-Bucarest
+|
+|
+|
+|-
+|{{Parada CRTM|4415}}
+|Suecia-Manchester
+|
+|
+|
+|-
+|{{Parada CRTM|4444}}
+|Julia García Boután-Niza
+|
+|
+|
+|-
+|{{Parada CRTM|3410}}
+|Avenida Canillejas-Julia García Boután
+|
+|
+|
+|-
+|{{Parada CRTM|4523}}
+|Avenida de Canillejas-Pobladura del Valle
+|
+|
+|
+|-
+|{{Parada CRTM|2352}}
+|Metro San Blas
+|
+|{{FFCC|MM 7|M}} <small>[[Estación de San Blas|San Blas]]</small>
+|
+|-
+|{{Parada CRTM|2354}}
+|Pobladura del Valle-Alconera
+|
+|
+|
+|-
+|{{Parada CRTM|2343}}
+|Amposta-Pobladura del Valle
+|
+|
+|
+|-
+|{{Parada CRTM|2341}}
+|Pobladura del Valle-San Román del Valle
+|
+|
+|
+|-
+|{{Parada CRTM|2339}}
+|Pobladura del Valle-Arcos de Jalón
+|
+|
+|
+|-
+|{{Parada CRTM|252}}
+|Hermanos García Noblejas-Centro Salud
+|{{Línea/Interurbanos Madrid N|N203}}
+|
+|
+|-
+|{{Parada CRTM|248}}
+|Hermanos García Noblejas-Gandhi
+|{{Línea/Interurbanos Madrid N|N203}}
+|
+|
+|-
+|{{Parada CRTM|245}}
+|Metro García Noblejas
+|{{Línea/Interurbanos Madrid N|N203}}
+|{{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small>
+|
+|-
+|{{Parada CRTM|999}}
+|Ascao-Julián Camarillo
+|
+|
+|
+|-
+|{{Parada CRTM|975}}
+|Ascao-Luis Ruiz
+|
+|
+|
+|-
+|{{Parada CRTM|5510}}
+|Ascao
+|
+|{{FFCC|MM 7|M}} <small>[[Estación de Ascao|Ascao]]</small>
+|
+|-
+|{{Parada CRTM|971}}
+|Francisco Villaespesa-Ezequiel Solana
+|
+|
+|
+|-
+|{{Parada CRTM|969}}
+|Francisco Villaespesa-Lago Constanza
+|
+|
+|
+|-
+|{{Parada CRTM|967}}
+|Francisco Villaespesa-Hermanos Gómez
+|
+|
+|
+|-
+|{{Parada CRTM|965}}
+|Metro La Elipa
+|
+|{{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>
+|
+|-
+|{{Parada CRTM|961}}
+|Marqués de Corbera-Montejurra
+|
+|
+|
+|-
+|{{Parada CRTM|959}}
+|Marqués de Corbera-Ricardo Ortiz
+|
+|
+|
+|-
+|{{Parada CRTM|2169}}
+|Torrespaña
+|
+|
+|
+|-
+|{{Parada CRTM|152}}
+|Doctor Esquerdo-O'Donnell
+|
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+|{{Parada CRTM|154}}
+|O'Donnell-Maiquez
+|
+|
+|
+|-
+|{{Parada CRTM|156}}
+|O'Donnell-Narváez
+|
+|
+|
+|-
+|{{Parada CRTM|158}}
+|O'Donnell-Retiro
+|{{Línea/EMT Madrid N|N8}}
+|
+|
+|-
+|{{Parada CRTM|161}}
+|Puerta de Alcalá
+|{{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+|{{Parada CRTM|70}}
+|CIBELES
+|{{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N7}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ascao Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ascao|Ascao]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N6'''.
+Archivo:Barrio de Pueblo Nuevo Autobuses.svg|Mapa del barrio de [[Pueblo Nuevo (Madrid)|Pueblo Nuevo]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N6'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N6]]

@@ -1,0 +1,262 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 150 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[Virgen del Cortijo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,3 km (Ida)<br/>13,5 km (Vuelta)
+|paradas = 44 (Ida)<br>45 (Vuelta)
+|primera_expedición = 06:40 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:45 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6150H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6150H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__150___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L150.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+[[File:150_EMT_Madrid.jpg|thumb|Plaza Cibeles, agosto de 2020|275px]]
+La línea '''150''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con la Colonia [[Virgen del Cortijo]] a través del eje de la [[Paseo de la Castellana|Castellana]].
+
+== Características ==
+La línea se creó el 21 de septiembre de 1989, al reordenarse las antiguas líneas de microbús M3, M4 y M12 que pasaron a denominarse 147, 148 y 150 respectivamente.<ref>{{Cita web|url=https://twitter.com/emtmadrid/status/910889073820209153|título=Reordenación líneas 147, 148 y 150|autor=EMT Madrid|fecha=21 de septiembre de 2017|sitioweb=Twitter|idioma=es}}</ref> Tiene circuito neutralizado dentro de la Colonia Virgen del Cortijo.
+
+El 26 de mayo de 2014 cambió el nombre de la cabecera de «Sol» por «Sol-Sevilla».<ref>{{cita web|autor=Administrador|título=Nombres de ubicación de cabecera más compresibles en EMT Madrid|url=https://blog.emtmadrid.es/2014/05/27/nombres-de-ubicacion-de-cabecera-mas-compresibles-en-emt-madrid/|obra=Blog oficial de la EMT Madrid|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref><ref>{{cita web|autor=Ayuntamiento de Madrid|título=La EMT cambia el nombre de 19 líneas|url=http://www.madrid.es/portales/munimadrid/es/Inicio/Ayuntamiento/Medios-de-Comunicacion/Notas-de-prensa/La-EMT-cambia-el-nombre-de-19-lineas?vgnextfmt=default&vgnextoid=7fb6dc498bc36410VgnVCM1000000b205a0aRCRD&vgnextchannel=6091317d3d2a7010VgnVCM100000dc0ca8c0RCRD|fechaacceso=27 de mayo de 2014|fecha=27 de mayo de 2014|idioma=castellano}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 21:00 || cada 7-12 minutos
+|-
+|De 21:00 a 23:00
+|cada 11-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 13-23 minutos
+|-
+|De 11:00 a 19:00
+|cada 13-16 minutos
+|-
+| De 19:00 a 23:00 || cada 16-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 17-25 minutos
+|-
+| De 11:00 a 20:00 || cada 16-18 minutos
+|-
+|De 20:00 a 23:00
+|cada 18-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Virgen del Cortijo ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Colonia Virgen del Cortijo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5907}}|| SOL-SEVILLA (C/ Cedaceros, 1) || {{Línea/EMT Madrid|5}} || {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5239}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|53}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|65}}|| BIblioteca Nacional || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small> ||
+|-
+| {{Parada CRTM|66}}|| Colón || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|62}}|| Castellana-Ministerio Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || || 
+|-
+| {{Parada CRTM|60}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|5333}}|| Emilio Castelar || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|56}}|| Gregorio Marañón || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> ||
+|-
+| {{Parada CRTM|54}}|| Barrio de la Ciencia || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|52}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || rowspan="2" |{{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small><ref name=":0">Acceso a la estación de cercanías en la calle Raimundo Fernández Villaverde</ref> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|50}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|47}}|| Azca || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|42}}||  Lima-Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|44}}|| Santiago Bernabéu || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|147}} || 
+|-
+| {{Parada CRTM|4709}} || Rafael Salgado || || || 
+|-
+| {{Parada CRTM|98}} || Padre Damián-Rafael Salgado || || || 
+|-
+| {{Parada CRTM|100}} || Padre Damián-Lázaro Galdiano || || || 
+|-
+| {{Parada CRTM|102}} || Alberto Alcocer-Padre Damián || || || 
+|-
+| {{Parada CRTM|104}} || Padre Damián-Pedro Muguruza || || || 
+|-
+| {{Parada CRTM|106}} || Madre Molas || || || 
+|-
+| {{Parada CRTM|108}} || Fray Bernardino Sahagún || || || 
+|-
+| {{Parada CRTM|110}} || Alfonso XIII-Paseo de La Habana || || || 
+|-
+| {{Parada CRTM|112}} || Plaza del Perú || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || || 
+|-
+| {{Parada CRTM|115}} || Pío XII || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small>  ||
+|-
+| {{Parada CRTM|117}} || Pío XII-Comandante Franco || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|119}} || Nunciatura || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|3629}} || Pío XII-La Paloma || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|146}} || Pío XII-Avenida de Burgos || {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|145}} || Bambú || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 1|M}} <small>[[Estación de Bambú|Bambú]]</small>||
+|-
+| {{Parada CRTM|3594}} || Avenida de Burgos-Yuca || {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|126}} || Avenida de Burgos || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|128}} || San Luis-Avenida de Burgos || {{Línea/EMT Madrid|129}}|| ||
+|-
+| {{Parada CRTM|130}} || Condado de Treviño || {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|132}} || Serrano Galvache || {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|134}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|136}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|138}} || Pinar de Chamartín || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|140}} || Arturo Soria-M11 || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|5846}} || Fuente de la Mora || || {{FFCC|MLM 1|M}} {{FFCC|CM 1}} {{FFCC|CM CIVIS}} <small>[[Estación de Fuente de la Mora|Fuente de la Mora]]</small> ||
+|-
+| {{Parada CRTM|5661}} || Ingeniero Herrera-Fuente de la Mora || || ||
+|-
+| {{Parada CRTM|5404}} || Metro Virgen del Cortijo || {{Línea/EMT Madrid|174}} || {{FFCC|MLM 1|M}} <small>[[Estación de Virgen del Cortijo|Virgen del Cortijo]]</small> ||
+|-
+| {{Parada CRTM|5405}} || Avenida de Manoteras-Fuente de la Mora || {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|5407}} || VIRGEN DEL CORTIJO (Av. Manoteras, frente Nº 34) || || || 
+|}
+
+=== Sentido Sol / Sevilla ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5407}} || VIRGEN DEL CORTIJO (Av. Manoteras, frente Nº 34) || || || 
+|-
+| {{Parada CRTM|5658}} || Avenida de Manoteras || || || 
+|-
+| {{Parada CRTM|5659}} || Camino Fuente de la Mora || || || 
+|-
+| {{Parada CRTM|3648}} || Fuente de la Mora || ||{{FFCC|MLM 1|M}} {{FFCC|CM 1}} {{FFCC|CM CIVIS}} <small>[[Estación de Fuente de la Mora|Fuente de la Mora]]</small>||
+|-
+| {{Parada CRTM|5660}} || Ingeniero Herrera-Fuente de la Mora || || || 
+|-
+| {{Parada CRTM|139}} || Arturo Soria-M11 || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|137}} || Pinar de Chamartín || {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| {{FFCC|MM 1|M}} {{FFCC|MM 4|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Pinar de Chamartín|Pinar de Chamartín]]</small> ||
+|-
+| {{Parada CRTM|135}} || Arturo Soria-Cultura || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|129}}|| || 
+|-
+| {{Parada CRTM|133}} || San Luis-Arturo Soria || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|131}} || Serrano Galveche || {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|129}} || Condado de Treviño || {{Línea/EMT Madrid|129}} {{Línea/Interurbanos Madrid|158}}|| ||
+|-
+| {{Parada CRTM|127}} || San Luis-Avenida de Burgos || {{Línea/EMT Madrid|129}}|| ||
+|-
+| {{Parada CRTM|125}} || Avenida de Burgos || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|124}} || Bambú-Yuca || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 1|M}} <small>[[Estación de Bambú|Bambú]]</small> ||
+|-
+| {{Parada CRTM|123}} || Bambú || {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} {{Línea/Interurbanos Madrid|171}}|| ||
+|-
+| {{Parada CRTM|120}} || Pío XII-La Paloma || || || 
+|-
+| {{Parada CRTM|118}} || Nunciatura || {{Línea/EMT Madrid|16}} || || 
+|-
+| {{Parada CRTM|116}} || Pío XII-Comandante Franco || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|114}} || Pío XII || {{Línea/EMT Madrid|16}} {{Línea/EMT Madrid|29}} || {{FFCC|MM 9|M}} <small>[[Estación de Pío XII|Pío XII]]</small> ||
+|-
+| {{Parada CRTM|535}} || Plaza del Perú || || || 
+|-
+| {{Parada CRTM|109}} || Alfonso XIII-Paseo de La Habana || || || 
+|-
+| {{Parada CRTM|107}} || Fray Bernardino Sahagún || || || 
+|-
+| {{Parada CRTM|105}} || Madre Molas || || || 
+|-
+| {{Parada CRTM|103}} || Padre Damián-Pedro Muguruza || || || 
+|-
+| {{Parada CRTM|101}} || Alberto Alcocer-Padre Damián || || || 
+|-
+| {{Parada CRTM|99}} || Padre Damián-Lázaro Galdiano || || || 
+|-
+| {{Parada CRTM|97}} || Padre Damián-Rafael Salgado || || || 
+|-
+|{{Parada CRTM|51173}}
+|Padre Damián-Concha Espina
+|
+|
+|
+|-
+| {{Parada CRTM|4179}} || Lima-Santiago Bernabéu (Av. Concha Espina) || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|120}} || rowspan=2 | {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|41}}|| Lima-Santiago Bernabéu (Pº Castellana, 93) || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} ||
+|-
+| {{Parada CRTM|5340}}|| Azca || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || 
+|-
+| {{Parada CRTM|48}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || rowspan="3" | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small><ref name=":0" /> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|49}}|| Nuevos Ministerios Cercanías || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|51}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|53}}|| Museo Ciencias Naturales || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|147}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4337}}|| Gregorio Marañón || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|57}}|| Emilio Castelar || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || || 
+|-
+| {{Parada CRTM|59}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small> ||
+|-
+| {{Parada CRTM|61}}|| Castellana-Ministerio del Interior || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || || 
+|-
+| {{Parada CRTM|63}}|| Colón ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} || {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} || || 
+|-
+| {{Parada CRTM|68}}|| Recoletos ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>||
+|-
+| {{Parada CRTM|73}}|| Cibeles ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|3689}}|| Sevilla ''(solo descenso)''|| {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid 0|002}} || rowspan="2" | {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5907}}|| SOL-SEVILLA (C/ Cedaceros, 1) || {{Línea/EMT Madrid|5}} 
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabéu|Santiago Bernabéu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''150'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|150]]

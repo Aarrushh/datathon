@@ -1,0 +1,173 @@
+{{no confundir|la [[Línea 1 (EMT Madrid)|línea 1]]}}
+{{Ficha de transporte público/Bus
+|color_fondo=#00AECF
+|imagen = 001 EMT Madrid 2.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]]
+|inicio = [[Estación de Atocha]]
+|fin = [[Estación de Moncloa|Moncloa]]
+|sistema = [[Anexo:Líneas de la EMT Madrid|EMT Madrid]]
+|zonas_tarifarias = ''Gratuita''
+|operador = [[Empresa Municipal de Transportes de Madrid|EMT Madrid]]
+|autoridad = [[Consorcio Regional de Transportes de Madrid|CRTM]]
+|paradas = 19 (Ida)<br/>18 (Vuelta)
+|primera_expedición = 07:00
+|última_expedición = 23:00 (Ida)<br/>23:30 (Vuelta)
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6361H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6361H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__361___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L001.kmz KMZ Rutas CRTM]|longitud=4,86 km (Ida)<br/>4,38 km (Vuelta)|circula=Todos los días|estado=En servicio|flota=Irizar IE bus (Vinílos Madrid 360, "línea 0 emisiones")<br>Irizar I2E bus (Vinílos Madrid 360, "línea 0 emisiones")|depósitos=C.O. Fuencarral|inauguración=18 de febrero de 2020}}
+La línea '''<abbr title="léase «cero cero uno»">001</abbr>''' (a efectos de numeración interna, ''361'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] conecta entre sí los intercambiadores de la [[estación de Atocha]] y [[Estación de Moncloa|Moncloa]], en un trayecto que atraviesa la zona de bajas emisiones del centro conocida como [[Madrid Central]].<ref>{{cita noticia|título=La primera línea cero de autobús entre Atocha Renfe y Moncloa empieza a funcionar hoy|url=https://www.emtmadrid.es/Noticias/La-primera-linea-cero-de-autobus-entre-Atocha-Renf.aspx|fechaacceso=18 de febrero de 2020|obra=EMT Madrid|fecha=18 de febrero de 2020|urlarchivo=https://web.archive.org/web/20200218121649/https://www.emtmadrid.es/Noticias/La-primera-linea-cero-de-autobus-entre-Atocha-Renf.aspx|fechaarchivo=18 de febrero de 2020}}</ref><ref>{{cita web|título=Línea Cero {{!}} Línea bus 001|url=https://www.emtmadrid.es/Imagenes/banners/dossiere_linea_cero_V2.aspx|obra=EMT Madrid|fechaacceso=18 de febrero de 2020|formato=PDF}}</ref>
+
+== Características ==
+Esta línea fue puesta en servicio el 18 de febrero de 2020. Forma parte de las denominadas "líneas Cero", por lo que opera solamente con autobuses eléctricos. El recorrido es gratuito en su integridad, aunque, al deber constar el viaje, será entregado en el mismo autobús un billete o se deberá pasar el abono por la validadora sin cobro alguno para que sirva como justificante de haber realizado el viaje. Debido a este carácter gratuito los autobuses lucen un azul aguamarina ligeramente diferente del de los demás autobuses, de modo que son fácilmente diferenciables a simple vista.
+
+El 3 de enero de 2021 cambió la denominación de su cabecera en Atocha Renfe, pasando a ser "Estación de Atocha - Moncloa".
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#00AECF;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 07:00 a 14:00
+|cada 8-12 minutos
+|-
+|De 14:00 a 20:00
+|cada 7-8 minutos
+|-
+|De 20:00 a 23:00
+|cada 9-20 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 07:00 a 10:00
+|cada 13-26 minutos
+|-
+|De 10:00 a 21:00
+|cada 10-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-24 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 10:00
+|cada 13-26 minutos
+|-
+|De 10:00 a 21:00
+|cada 10-14 minutos
+|-
+|De 21:00 a 23:00
+|cada 14-25 minutos
+|}
+
+== Recorrido y paradas ==
+La línea tiene un recorrido corto por el centro de la ciudad, y se solapa en gran medida con muchas otras líneas. En particular, comparte más de la mitad del recorrido con la [[línea 1 (EMT Madrid)|línea 1]], con la que coincide desde Moncloa hasta Cibeles, pasando por la calle Princesa y la Gran Vía.
+
+=== Sentido Moncloa ===
+Desde el intercambiador de Atocha, la línea discurre por el paseo de Infanta Isabel, paseo del Prado, plaza de Cánovas del Castillo, plaza Cibeles, calle Alcalá, Gran Vía, calle Princesa y plaza de Moncloa, hasta su cabecera en Moncloa, en la calle Arcipreste de Hita.
+
+Es la única línea que yendo por Alcalá desde el oeste toma en Cibeles el Paseo del Prado hacia Atocha.
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5710}} || ESTACIÓN DE ATOCHA || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px]] [[Archivo:Madrid-MetroRENFE.svg|20x20px]]
+|-
+| {{Parada CRTM|5453}} || Ministerio de Agricultura || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|82}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} || ||
+|-
+| {{Parada CRTM|5511}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|78}} || Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|69}} || Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|5135}} || Círculo de Bellas Artes ||{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} 
+| ||
+|-
+| {{Parada CRTM|5137}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|4094}} || Gran Vía-Montera || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|002}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+|{{Parada CRTM|9}} || Gran Vía-Callao || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]] ||[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+|{{Parada CRTM|168}} || Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|148}} || {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small> ||
+|-
+| {{Parada CRTM|283}} || Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} || rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small> || rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|1750}} || Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} 
+|-
+| {{Parada CRTM|172}} || Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small> ||
+|-
+| {{Parada CRTM|734}} || Princesa-Rey Francisco || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|736}} || Argüelles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|738}} || Altamirano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| ||
+|-
+| {{Parada CRTM|4816}} || Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]] [[Archivo:MadridMetro-BusInterurbano.svg|20px]]
+|-
+| {{Parada CRTM|51033}}|| MONCLOA (C/ Arcipreste de Hita) || || [[Archivo:MadridMetro-EMT.svg|20px]]
+|}
+
+=== Sentido Estación de Atocha ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario.
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Estación de Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|51033}}|| MONCLOA (C/ Arcipreste de Hita) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]] [[Archivo:MadridMetro-BusInterurbano.svg|20px]]
+|-
+| {{Parada CRTM|737}} || Altamirano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|735}} || Argüelles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|193}} || Princesa-Rey Francisco || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|173}} || Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]] ||
+|-
+|{{Parada CRTM|741}}
+|Plaza de España
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|171}} || Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} 
+|-
+| {{Parada CRTM|169}} || Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small> ||
+|-
+| {{Parada CRTM|723}} || Gran Vía-Callao || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|724}} || Gran Vía-Montera || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+| {{Parada CRTM|5138}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|164}} || Gran Vía-Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|002}} || ||
+|-
+| {{Parada CRTM|90}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|76}} || Banco de España || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}||{{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|77}} || Neptuno || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|79}} || Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>||[[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|5710}} || ESTACIÓN DE ATOCHA || || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px]] [[Archivo:Madrid-MetroRENFE.svg|20x20px]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Bus línea 001 EMT Madrid 02.jpg|Un bus en la calle Princesa
+Archivo:Bus línea 001 EMT Madrid 03.jpg|Un bus en la Plaza del Emperador Carlos V
+Archivo:Bus línea 001 EMT Madrid 04.jpg|Un bus en la Plaza de España
+Archivo:Bus línea 001 EMT Madrid 01.jpg|Un bus estacionado en su cabecera de Atocha
+</gallery>
+
+== Referencias ==
+<references/>
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|0]]

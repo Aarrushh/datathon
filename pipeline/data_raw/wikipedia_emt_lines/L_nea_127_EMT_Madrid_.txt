@@ -1,0 +1,199 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 127 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamberí]], [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Cuatro Caminos|Cuatro Caminos]]
+|fin = Ciudad de los Periodistas
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,5 km (Ida)<br/>7,2 km (Vuelta)
+|paradas = 27 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6127H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6127H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__127___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L127.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''127''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Cuatro Caminos|Glorieta de Cuatro Caminos]] con la Ciudad de los Periodistas.
+
+== Características ==
+Esta línea da servicio a la parte norte del [[Barrio del Pilar]], conocida como Ciudad de los Periodistas pasando por los barrios de [[Bellas Vistas]] ([[Tetuán (Madrid)|Tetuán]]) y [[Valdezarza]] ([[Moncloa-Aravaca]]). Antiguamente su denominación era ''Cuatro Caminos-Peñagrande''.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 10-20 minutos
+|-
+| De 08:00 a 20:00 || cada 10-12 minutos
+|-
+|De 20:00 a 22:00
+|cada 11-20 minutos
+|- align="center"
+| colspan="2" | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00
+| cada 13-26 minutos
+|-
+|De 10:00 a 22:00
+|cada 13-16 minutos
+|-
+| De 22:00 a 23:00 || cada 15-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 15-28 minutos
+|-
+| De 10:00 a 22:00 || cada 15-16 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Ciudad de los Periodistas ===
+La línea inicia su recorrido en la dársena situada en el principio de la [[Avenida de la Reina Victoria]], junto a la [[Glorieta de Cuatro Caminos]]. Desde aquí sale por la citada avenida en dirección oeste, que recorre hasta la intersección con la Avenida de Pablo Iglesias, que toma girando a la derecha, y abandona en seguida girando de nuevo a la derecha por la Avenida del Doctor Federico Rubio y Galí.
+
+A continuación, la línea recorre esta avenida hasta que se vuelve a cruzar con la Avenida de Pablo Iglesias, circulando entonces por ésta al girar una vez más a la derecha. Al final de esta avenida, llega a la Glorieta de Rocío Dúrcal, donde se incorpora brevemente a la calle de Francos Rodríguez hacia el oeste abandonándola en el cruce siguiente girando a la derecha por la Avenida del Santo Ángel de la Guarda, que recorre entera al igual que su continuación, la calle del Alcalde Martín de Alzaga. Al final, gira a la derecha por la calle de Antonio Machado.
+
+Recorre la calle de Antonio Machado hasta el final, siguiendo de frente por la calle de César Manrique, que recorre entera hasta llegar a la Glorieta de Mariano Salvador Maella, donde toma la salida de la calle Isla de Tabarca, que recorre hasta girar a la derecha por la calle de Fermín Caballero. La línea recorre esta calle hasta la intersección con la calle Ginzo de Limia, donde gira a la derecha para incorporarse a ésta, teniendo su cabecera cerca de la [[estación de Herrera Oria]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad de los Periodistas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2481}} || CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1418}}|| Cruz Roja || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|1666}}|| Rubio y Galí-Almansa || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1668}}|| Rubio y Galí-Aranjuez || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1670}}|| Rubio y Galí-Jerónima Llorente || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1672}} || Rubio y Galí-Pablo Iglesias || || ||
+|-
+| {{Parada CRTM|1674}} || Metro Francos Rodríguez (Av. Pablo Iglesias, 92) || {{Línea/EMT Madrid|132}} || rowspan="2" | {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1577}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} 
+|-
+| {{Parada CRTM|1643}}|| Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1645}}|| Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1647}}|| Martín Alzaga-Altea || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1649}}|| Martín Alzaga-Artajona || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1651}}|| Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1653}} || Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1655}} || Antonio Machado-Centro Cultural || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1657}} || Metro Antonio Machado || {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Antonio Machado|Antonio Machado]]</small> ||
+|-
+| {{Parada CRTM|1516}} || César Manrique-La Cabrera || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1514}} || César Manrique-Chantada || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1663}} || Glorieta Salvador Maella || {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1624}}|| Fermín Caballero-Isla de Tabarca || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1622}}|| Fermín Caballero-Islas Cíes || {{Línea/EMT Madrid|67}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1620}}|| Fermín Caballero-Isla de Arosa || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1359}}|| Fermín Caballero-Betanzos || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1618}}|| Plaza de Cieza || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1616}}|| Colegio Valdeluz || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1614}}|| Metro Herrera Oria || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|133}} || rowspan="2" | {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1665}} || CIUDAD PERIODISTAS (C/ Ginzo de Limia, 47) ||
+|}
+
+=== Sentido Cuatro Caminos ===
+Desde su cabecera en la calle de Ginzo de Limia, la línea gira a la derecha por la calle de Santiago de Compostela, que abandona en el siguiente cruce girando de nuevo a la derecha por la calle del Pintor Francisco Llorens, que recorre entera girando al final a la izquierda por la calle de Fermín Caballero.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1665}}|| CIUDAD PERIODISTAS (C/ Ginzo de Limia, 47) || || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3421}} || Santiago de Compostela-Pintor Llorens || || ||
+|-
+| {{Parada CRTM|1615}}|| Colegio Valdeluz || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1617}}|| Plaza de Cieza || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1360}}|| Fermín Caballero-Betanzos || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1619}}|| Fermín Caballero-Isla de Arosa || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1621}}|| Fermín Caballero-Islas Cíes || {{Línea/EMT Madrid|67}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1623}}|| Fermín Caballero-Isla de Tabarca || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1664}} || Glorieta Salvador Maella ||{{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1513}} || César Manrique-Chantada || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1515}} || César Manrique-La Cabrera || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1658}} || Metro Antonio Machado || {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Antonio Machado|Antonio Machado]]</small> ||
+|-
+| {{Parada CRTM|1656}} || Antonio Machado-Centro Cultural || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1654}} || Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|4643}}|| Antonio Machado-Sinesio Delgado || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1652}}|| Antonio Machado-Isla de Oza || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1650}}|| Martín Alzaga-Artajona || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1648}}|| Martín Alzaga-Altea || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1646}}|| Santo Ángel de la Guarda-Arciniega || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1644}}|| Santo Ángel de la Guarda-General Cadenas || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1578}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} 
+| rowspan="2" |{{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1675}} || Metro Francos Rodríguez (Av. Pablo Iglesias) || {{Línea/EMT Madrid|132}} 
+|-
+| {{Parada CRTM|1673}} || Rubio y Galí-Pablo Iglesias || || ||
+|-
+| {{Parada CRTM|1671}}|| Rubio y Galí-Jerónima Llorente || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1669}}|| Rubio y Galí-Aranjuez || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1667}}|| Rubio y Galí-Almansa || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|5098}}|| Cruz Roja || {{Línea/EMT Madrid|44}} || ||
+|-
+| {{Parada CRTM|1417}}|| Cruz Roja || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|4284}}|| Cuatro Caminos || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|F}} || rowspan=2 | {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2481}} || CUATRO CAMINOS ||
+|}
+
+== Enlaces externos ==
+{{Relación OSM|1760540|127: Ciudad de los Periodistas - Glorieta de Cuatro Caminos}}
+{{Relación OSM|1760541|127: Glorieta de Cuatro Caminos - Ciudad de los Periodistas}}
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|127]]

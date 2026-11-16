@@ -1,0 +1,209 @@
+=== page 1 ===
+393548-2026 Page 1/5
+See the notice on TED website
+393548-2026 - Licitación
+España – Trabajos de construcción de cocheras de autobuses – Redacción del Proyecto 
+Constructivo visado y ejecución de las obras para la construcción del Centro de Operaciones de 
+la Elipa de la EMT Madrid.
+OJ S 109/2026 09/06/2026
+Anuncio de contrato o de concesión. Régimen normal
+Obras
+1. Comprador
+1.1.  Comprador
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Naturaleza jurídica del comprador: Empresa pública bajo el control de una autoridad local
+Actividad de la entidad adjudicadora: Servicios de ferrocarriles urbanos, tranvías, trolebuses o 
+autobuses
+2. Procedimiento
+2.1.  Procedimiento
+Título: Redacción del Proyecto Constructivo visado y ejecución de las obras para la 
+construcción del Centro de Operaciones de la Elipa de la EMT Madrid.
+Descripción: El objeto del presente contrato es la redacción del Proyecto Constructivo visado 
+y ejecución de las obras para la construcción del Centro de Operaciones de la Elipa de la 
+EMT Madrid.
+Identificador del procedimiento: d33bf5ef-1404-452d-8bf3-50faa843d3e2
+Identificador interno: 26/057/1
+Tipo de procedimiento: Abierto
+El procedimiento está acelerado: no
+2.1.1.  Finalidad
+Naturaleza del contrato: Obras
+Clasificación principal (cpv): 45213314 Trabajos de construcción de cocheras de autobuses
+Clasificación adicional (cpv): 45000000 Trabajos de construcción, 45223100 Montaje de 
+estructuras metálicas, 45310000 Trabajos de instalación eléctrica, 71242000 Elaboración de 
+proyectos y diseños, presupuestos
+2.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+2.1.3.  Valor
+Valor estimado, IVA excluido: 161 187 450,22 EUR
+2.1.4.  Información general
+Base jurídica: 
+Directiva 2014/25/UE
+2.1.6.  Motivos de exclusión
+Fuentes de los motivos de exclusión: Anuncio
+=== page 2 ===
+393548-2026 Page 2/5
+Incumplimiento de obligaciones basadas en motivos de exclusión puramente nacionales: 
+Motivos nacionales.
+5. Lote
+5.1.  Lote: LOT-0000
+Título: Redacción del Proyecto Constructivo visado y ejecución de las obras para la 
+construcción del Centro de Operaciones de la Elipa de la EMT Madrid.
+Descripción: El objeto del presente contrato es la redacción del Proyecto Constructivo visado 
+y ejecución de las obras para la construcción del Centro de Operaciones de la Elipa de la 
+EMT Madrid.
+Identificador interno: 26/057/1
+5.1.1.  Finalidad
+Naturaleza del contrato: Obras
+Clasificación principal (cpv): 45213314 Trabajos de construcción de cocheras de autobuses
+Clasificación adicional (cpv): 45000000 Trabajos de construcción, 45223100 Montaje de 
+estructuras metálicas, 45310000 Trabajos de instalación eléctrica, 71242000 Elaboración de 
+proyectos y diseños, presupuestos
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+5.1.3.  Duración estimada
+Duración: 32 Meses
+5.1.4.  Renovación
+Número máximo de renovaciones: 0
+5.1.6.  Información general
+Participación reservada: 
+La participación no está reservada.
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.9.  Criterios de selección
+Fuentes de los criterios de selección: Anuncio
+Criterio: Volumen de negocios anual general
+Descripción del criterio de selección: Cifra anual de negocio
+Criterio: Referencias sobre obras específicas
+Descripción del criterio de selección: Trabajos realizados
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Calidad
+Descripción: Ampliación plazo garantía.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 15
+Criterio: 
+Tipo: Calidad
+=== page 3 ===
+393548-2026 Page 3/5
+Descripción: Compromiso certificado de sostenibilidad.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 4
+Criterio: 
+Tipo: Calidad
+Descripción: Compromiso gestión comunicación interna y externa proyecto:.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 4
+Criterio: 
+Tipo: Calidad
+Descripción: Elaboración maqueta 3D.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 3
+Criterio: 
+Tipo: Precio
+Descripción: Oferta Económica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 49
+Criterio: 
+Tipo: Calidad
+Descripción: Aporte infografias, simulaciones.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 5
+Criterio: 
+Tipo: Calidad
+Descripción: Memoria Tecnica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 20
+5.1.11.  Pliegos de contratación
+Dirección de los pliegos de contratación: https://contrataciondelestado.es/wps/poc?
+uri=deeplink:detalle_licitacion&idEvl=Ur6AGavvBpkUqXM96WStVA%3D%3D
+5.1.12.  Condiciones de la contratación pública
+Condiciones de presentación: 
+Presentación electrónica: Obligatoria
+Dirección para la presentación: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+detalle_licitacion&idEvl=Ur6AGavvBpkUqXM96WStVA%3D%3D
+Lenguas en las que pueden presentarse las ofertas o solicitudes de participación: español
+Catálogo electrónico: No autorizada
+Plazo de recepción de ofertas: 09/07/2026 23:59:00 (UTC+02:00) Hora de Europa Oriental, 
+hora de verano de Europa Central
+Duración durante la cual la oferta debe permanecer válida: 6 Meses
+Información sobre la apertura pública: 
+Fecha de apertura: 10/09/2026 10:00:00 (UTC+02:00) Hora de Europa Oriental, hora de 
+verano de Europa Central
+Lugar: Apertura Ofertas
+Condiciones del contrato: 
+La ejecución del contrato debe realizarse en el marco de programas de empleo protegido: No
+=== page 4 ===
+393548-2026 Page 4/5
+Condiciones relativas a la ejecución del contrato: Es condición especial de ejecución del 
+contrato, que durante todo el periodo de ejecución el adjudicatario deberá mantener la 
+plantilla adscrita al mismo, sin que proceda suspensión o extinción de los contratos de trabajo 
+de la plantilla salvo las suspensiones o extinciones consecuencia de la voluntad de la persona 
+trabajadora o las que sean consecuencia de despidos disciplinarios..
+Facturación electrónica: Permitida
+Se utilizarán pedidos electrónicos: sí
+Se utilizará el pago electrónico: sí
+Forma jurídica que deba adoptar un grupo de licitadores que resulte adjudicatario de un 
+contrato: Persona jurídica o física, indistintamente.
+Estructura financiera: Las establecidas en el apartado L del Anexo I PCG.
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública
+Información sobre los plazos de revisión: Será de aplicación el régimen de invalidez y 
+reclamaciones del Título VII, capítulo I y II del RDL 3/2020, artículos 114 a 122. El órgano 
+competente para conocer de la reclamación será el Tribunal Administrativo de Contratación 
+Pública de la Comunidad de Madrid, ante quien deberá presentarse la reclamación.
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+8. Organizaciones
+8.1.  ORG-0001
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Número de registro: 51011200144880
+Número de registro: A28046316
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Punto de contacto: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Teléfono: +34 912093839
+Dirección de internet: http://www.emtmadrid.es
+Perfil de comprador: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+Otros puntos de contacto: 
+Denominación oficial: Tribunal Administrativo de Contratación Pública
+Localidad: Madrid
+Código postal: 28010
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+=== page 5 ===
+393548-2026 Page 5/5
+Teléfono: 917206346
+Otros puntos de contacto: 
+Denominación oficial: Info Adicional
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Funciones de esta organización: 
+Comprador
+Organización que proporciona información adicional sobre el procedimiento de contratación
+Organización encargada de los procedimientos de recurso
+Información del anuncio
+Identificador/versión del anuncio: 8156842d-4bbe-4d28-951d-73c55d92c573  -  01
+Tipo de formulario: Licitación
+Tipo de anuncio: Anuncio de contrato o de concesión. Régimen normal
+Subtipo de anuncio: 17
+Fecha de envío del anuncio: 08/06/2026 14:37:38 (UTC+02:00) Hora de Europa Oriental, hora 
+de verano de Europa Central
+Lenguas en las que este anuncio está disponible oficialmente: español
+Número de publicación del anuncio: 393548-2026
+Número de la edición del DO S: 109/2026
+Fecha de publicación: 09/06/2026

@@ -1,0 +1,375 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen =
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Valderrivas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 13,9 km (Ida)<br/>14,3 km (Vuelta)
+|paradas = 35 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6507H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6507H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_507___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN7.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|anterior=[[Línea N6 (EMT Madrid)]]|siguiente=[[Línea N8 (EMT Madrid)]]}}
+La línea '''N7''' de la [[EMT Madrid|EMT]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el barrio de [[Valderrivas]] ([[Vicálvaro]]). Es la variante nocturna de las líneas [[Línea 106 (EMT Madrid)|106]] y [[Línea E3 (EMT Madrid)|E3]].
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo.
+
+La primitiva línea N7 (creada en octubre de 1974) unía la [[Plaza de Cibeles]] con [[Carabanchel]], sirviendo en aquel entonces a [[Vicálvaro]] la línea [[Línea N3 (EMT Madrid)|N3]]. En mayo de 1994, al ampliarse la red de 11 a 20 líneas, la línea N7 pasó a tener el itinerario ''Pza. Cibeles - Vicálvaro'', pasando por los barrios de Ibiza y Estrella ([[Retiro (Madrid)|Retiro]]) y por [[Moratalaz]], que mantuvo hasta octubre de 2002, cuando la red pasó de 20 a 24 líneas. En ese momento, dejó de circular por los barrios de Ibiza y Estrella así como dejó de servir [[Moratalaz]], adoptando el recorrido actual por la [[calle de Alcalá]] y la Avenida de Daroca.
+
+Finalmente, el 18 de mayo de 2009, se amplió su recorrido para dar servicio al barrio de Valderrivas, sin cambiar la denominación de la línea. El 22 de mayo de 2017 se cambió la denominación para adaptarla a su verdadera cabecera, pasando la línea a denominarse ''Cibeles-Valderrivas''.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Entrevías.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Valderrivas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Valderrivas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Valderrivas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Valderrivas > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valderrivas ===
+Partiendo de la [[Plaza de Cibeles]], la línea se dirige hacia la [[calle de Alcalá]] para circular por la misma pasar el Puente de las Ventas sobre la [[M-30]], girando entonces a la derecha para incorporarse a la Avenida de Daroca.
+
+Recorre esta avenida hasta la intersección con la calle de Francisco Largo Caballero, girando a la izquierda para tomar esta y poco después a la derecha por la calle Nicolás Salmerón, que recorre entera desembocando en la Plaza de Alsacia.
+
+Desde esta plaza, sale por la calle Aquitania, que recorre hasta la intersección con la Avenida de Canillejas a Vicálvaro, donde gira a la derecha para incorporarse a esta. Por esta avenida entra en Vicálvaro llegando a la Plaza de la Vicalvarada, donde sigue de frente por el Paseo de los Artilleros, que abandona en la siguiente intersección girando a la derecha por la calle Calahorra.
+
+A través de esta calle, la línea llega a la Avenida de Daroca en el tramo de [[Vicálvaro]], que recorre hasta el final, siguiendo de frente por la calle San Cipriano, por la que circula hasta la intersección con la calle Caños de San Pedro. En este punto se desvía por esta para girar de nuevo y tomar la calle Forges, por la que llega a la calle Jardín de la Duquesa, que toma para salir a la calle Villablanca, que toma en dirección sureste.
+
+Circulando por la calle Villablanca, la línea llega hasta la intersección con la Gran Vía del Este, que recorre brevemente para girar a la derecha por la calle San Cipriano, que abandona en la siguiente intersección girando a la izquierda para tomar la calle Minerva.
+
+Finalmente, la línea circula por la calle Minerva hasta la intersección con la calle Molino Viejo, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Valderrivas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|70}}|| CIBELES || {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|162}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid N|N8}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|751}}|| Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|-
+| {{Parada CRTM|755}}||Felipe II
+| {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|680}}|| Alcalá-Hermosilla || {{Línea/EMT Madrid N|N5}} ||
+|
+|-
+| {{Parada CRTM|682}}|| Alcalá-Manuel Becerra || {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|685}}|| Alcalá-Parque Bomberos || {{Línea/EMT Madrid N|N5}} ||
+|
+|-
+| {{Parada CRTM|756}}|| Ventas || {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>
+|
+|-
+| {{Parada CRTM|1078}}|| Avenida de Daroca-Ricardo Ortiz || ||{{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>
+|
+|-
+| {{Parada CRTM|4567}}|| Avenida de Daroca-Apóstol Santiago || ||
+|
+|-
+| {{Parada CRTM|1079}}|| Avenida de Daroca-Mateo García || ||
+|
+|-
+| {{Parada CRTM|953}}|| Avenida de Daroca-Miguel de Unamuno || ||
+|
+|-
+| {{Parada CRTM|1080}}|| Avenida de Daroca-Santa Prisca || ||
+|
+|-
+| {{Parada CRTM|1082}}|| Cementerio La Almudena || ||
+|
+|-
+| {{Parada CRTM|1084}}|| Largo Caballero-Avenida Daroca || || {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small>
+|
+|-
+| {{Parada CRTM|261}} || Nicolás Salmerón-Crematorio || ||
+|
+|-
+| {{Parada CRTM|257}} || Nicolás Salmerón-Paredes de Nava || ||
+|
+|-
+| {{Parada CRTM|5323}}|| Nicolás Salmerón-Alsacia || ||
+|
+|-
+| {{Parada CRTM|4635}}|| Alsacia || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small>
+|
+|-
+| {{Parada CRTM|4636}}|| Aquitania-Capri || ||
+|
+|-
+| {{Parada CRTM|4637}} || Aquitania-República Eslovaca || ||
+|
+|-
+| {{Parada CRTM|4210}} || Aquitania-Toscana || || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>
+|
+|-
+| {{Parada CRTM|3758}}|| Plaza de la Vicalvarada || ||
+|
+|-
+| {{Parada CRTM|1076}}|| Calahorra || ||
+|
+|-
+| {{Parada CRTM|1066}}|| Avenida de Daroca-Calahorra || ||
+|
+|-
+| {{Parada CRTM|4546}}|| Metro Vicálvaro || {{Línea/Interurbanos Madrid N|N203}}|| {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small>
+|
+|-
+| {{Parada CRTM|4552}}|| San Cipriano || {{Línea/Interurbanos Madrid N|N203}} || {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small>
+|
+|-
+| {{Parada CRTM|4555}}|| San Cipriano-Forges || ||
+|
+|-
+| {{Parada CRTM|4570}}|| Forges-Jardín de la Duquesa || ||
+|
+|-
+| {{Parada CRTM|4563}}|| Villablanca-Sepiolita || {{Línea/EMT Madrid N|N6}}||
+|
+|-
+| {{Parada CRTM|3875}}|| Villablanca-Gran Vía del Este || {{Línea/EMT Madrid N|N6}}||
+|
+|-
+| {{Parada CRTM|5108}}|| Puerta Arganda || {{Línea/Interurbanos Madrid N|N203}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>
+|
+|-
+| {{Parada CRTM|5110}}|| San Cipriano-Minerva || ||
+|
+|-
+| {{Parada CRTM|5112}}|| Minerva-Omega || ||
+|
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS (C/ Minerva-C/ Molino Viejo) || ||
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* Circula por la calle Toscana y la Avenida de Guadalajara en lugar de la calle Aquitania.
+* Llegando al principio de la Avenida de Daroca, se desvía a la derecha por la calle Mateo García, por la que sale a la [[calle de Alcalá]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|5116}} || VALDERRIVAS (C/ Minerva-C/ Molino Viejo) || ||
+|
+|-
+| {{Parada CRTM|5115}}|| Minerva-Caliza || ||
+|
+|-
+| {{Parada CRTM|5113}}|| Minerva-Omega || ||
+|
+|-
+| {{Parada CRTM|5111}}|| San Cipriano-Minerva || ||
+|
+|-
+| {{Parada CRTM|5109}} || Puerta Arganda || {{Línea/Interurbanos Madrid N|N203}} || {{FFCC|MM 9|M}} <small>[[Estación de Puerta de Arganda|Puerta de Arganda]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vicálvaro (Cercanías Madrid)|Vicálvaro]]</small>
+|
+|-
+| {{Parada CRTM|3876}}|| Villablanca-Gran Vía del Este || {{Línea/EMT Madrid N|N6}}||
+|
+|-
+| {{Parada CRTM|4564}}|| Villablanca-Sepiolita || {{Línea/EMT Madrid N|N6}}||
+|
+|-
+| {{Parada CRTM|5532}} || Forges-Jardín de la Duquesa || ||
+|
+|-
+| {{Parada CRTM|1069}} || San Cipriano || {{Línea/Interurbanos Madrid N|N203}}|| {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small>
+|
+|-
+| {{Parada CRTM|1074}} || Metro Vicálvaro || {{Línea/Interurbanos Madrid N|N203}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small>
+|
+|-
+| {{Parada CRTM|4549}}|| Avenida de Daroca-Calahorra || {{Línea/Interurbanos Madrid N|N203}}||
+|
+|-
+| {{Parada CRTM|5367}} || Artilleros-Calahorra || ||
+|
+|-
+| {{Parada CRTM|4548}} || Plaza de la Vicalvarada || ||
+|
+|-
+| {{Parada CRTM|4611}}|| Avenida de Canillejas-Suecia || {{Línea/EMT Madrid N|N6}} ||
+|
+|-
+| {{Parada CRTM|4509}}|| Avenida de Guadalajara-Albericia || ||  {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>
+|
+|-
+| {{Parada CRTM|4507}}|| Avenida de Guadalajara-República Eslovaca || ||
+|
+|-
+| {{Parada CRTM|4400}}|| Avenida de Guadalajara-Capri || ||
+|
+|-
+|{{Parada CRTM|4655}}
+|Alsacia
+|
+|{{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small>
+|
+|-
+| {{Parada CRTM|5324}}|| Nicolás Salmerón-Alsacia || ||
+|
+|-
+| {{Parada CRTM|256}}|| Nicolás Salmerón-Paredes de Navas || ||
+|
+|-
+| {{Parada CRTM|260}} || Nicolas Salmerón-Crematorio || ||
+|
+|-
+| {{Parada CRTM|1085}}|| Avenida de Daroca-Arriaga || ||  {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small>
+|
+|-
+| {{Parada CRTM|1083}}|| Cementerio La Almudena || ||
+|
+|-
+| {{Parada CRTM|1081}}|| Avenida de Daroca-Santa Prisca || ||
+|
+|-
+| {{Parada CRTM|952}}|| Avenida de Daroca-Miguel de Unamuno || ||
+|
+|-
+| {{Parada CRTM|1091}}|| Avenida de Daroca-Mateo García || ||
+|
+|-
+| {{Parada CRTM|1092}}|| Alcalá-Alcalde López Casero || ||
+|
+|-
+| {{Parada CRTM|759}}|| El Carmen || {{Línea/EMT Madrid N|N5}}
+|{{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>
+|
+|-
+| {{Parada CRTM|757}}|| Ventas || {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>
+|
+|-
+| {{Parada CRTM|684}}|| Manuel Becerra || {{Línea/EMT Madrid N|N5}} ||
+|
+|-
+| {{Parada CRTM|683}}|| Alcalá-Manuel Becerra || {{Línea/EMT Madrid N|N5}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|681}}|| Alcalá-Hermosilla || {{Línea/EMT Madrid N|N5}} ||
+|
+|-
+| {{Parada CRTM|754}}|| Felipe II || {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>
+|
+|-
+| {{Parada CRTM|4055}}|| Escuelas Aguirre-Casa Árabe || {{Línea/EMT Madrid N|N2}} {{Línea/EMT Madrid N|N3}} {{Línea/EMT Madrid N|N5}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>
+|
+|-
+| {{Parada CRTM|161}}|| Puerta de Alcalá || {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}} || {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small>
+|
+|-
+| {{Parada CRTM|70}}|| CIBELES || {{Línea/EMT Madrid N|N5}} {{Línea/EMT Madrid N|N6}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N7'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N7'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N7]]

@@ -1,0 +1,245 @@
+{{Ficha de transporte público/Bus
+|imagen = 2264linea172.png
+|ciudad = [[Madrid]]
+|distritos = [[Hortaleza]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Mar de Cristal|Mar de Cristal]]
+|fin = [[Distrito Telefónica|Telefónica]] (<abbr title="de lunes a viernes">L-V</abbr>)<hr/>[[Las Tablas (Madrid)|Las Tablas]] (<abbr title="sábados, domingos y festivos">SDF</abbr>)
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 13,6{{esd}}km (Ida); 12,6{{esd}}km (Vuelta) (<abbr title="de lunes a viernes">L-V</abbr>)<br/>11,8{{esd}}km (Ida); 11,9{{esd}}km (Vuelta) (<abbr title="sábados, domingos y festivos">SDF</abbr>)
+|paradas = 35 (Ida); 36 (Vuelta) (<abbr title="de lunes a viernes">L-V</abbr>)<br/>32 (Ida); 34 (Vuelta) (<abbr title="sábados, domingos y festivos">SDF</abbr>)
+|primera_expedición = 06:20 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6172H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6172H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__172___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L172.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro
+}}
+La línea '''172''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Mar de Cristal|Glorieta del Mar de Cristal]] con la sede de [[Telefónica]], limitando su recorrido a [[Las Tablas (Madrid)|Las Tablas]] los sábados, domingos y festivos.
+
+== Historia ==
+La línea 172 comenzó a prestar servicio en octubre de 2003 como un servicio especial con el recorrido ''[[Estación de Mar de Cristal|Mar de Cristal]] - [[Sanchinarro]]'', que adoptó su numeración actual en abril de 2004. Posteriormente, en noviembre de 2005 se amplió hasta [[Las Tablas (Madrid)|Las Tablas]], siendo dos años después ampliada de nuevo hasta la sede de [[Telefónica]].
+
+El 13 de marzo de 2017, la línea sufrió una modificación de su recorrido en Las Tablas, dentro de la reorganización de la red en esa zona, que también trajo consigo cambios en la línea [[Línea 176 (EMT Madrid)|176]] y la creación de la línea [[Línea 175 (EMT Madrid)|175]].<ref>{{Cita web|url=https://ia601405.us.archive.org/3/items/20170307-reordenacion-las-tablas-dossier-v-1.3/20170307_Reordenaci%C3%B3n_Las_Tablas_Dossier_V1.3.pdf|título=Reordenación líneas de bus Las Tablas|autor=EMT Madrid|fecha=7 de marzo de 2017}}</ref> 
+
+== Características ==
+Esta línea conecta entre sí la sede de [[Telefónica]] (de lunes a viernes laborables), [[Las Tablas (Madrid)|Las Tablas]], [[Sanchinarro]], [[Hortaleza]] y [[Estación de Mar de Cristal|Mar de Cristal]].
+
+Su codificación a efectos internos los sábados, domingos y festivos es ''372''.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 12-20 minutos
+|-
+|De 07:00 a 19:00
+|cada 13-17 minutos
+|-
+| De 19:00 a 23:00 || cada 16-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00 || cada 20-25 minutos
+|-
+|De 11:00 a 22ː00
+|cada 20 minutos
+|-
+| De 22:00 a 23:00 || cada 20-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00<br />De 22:00 a 23:00 || cada 20-30 minutos
+|-
+| De 11:00 a 22:00 || cada 20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Las Tablas / Telefónica ===
+'''{{v|Nota}}:''' Las paradas resaltadas en azul tienen servicio solo de lunes a viernes laborables.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Las Tablas / Telefónica'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4603}} || MAR DE CRISTAL || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|480}} || Sandro Pertini || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|481}} || Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|483}} || Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|485}} || Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|487}} || Santos de la Humosa || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || ||
+|-
+| {{Parada CRTM|4931}} || San Luis-Santos de la Humosa || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1844}} || San Luis-Solsona || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|1842}} || Colonia Pinar del Rey || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|5338}} || San Luis-Estación Hortaleza || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|5411}} || Estación Hortaleza-Virgen del Carmen || || || 
+|-
+| {{Parada CRTM|5413}} || Estación Hortaleza-Chaves Nogales || || || 
+|-
+| {{Parada CRTM|5415}} || Estación Hortaleza-Polideportivo || || || 
+|-
+| {{Parada CRTM|5417}} || Alcalá Zamora-Antonio Saura || || || 
+|-
+| {{Parada CRTM|5400}} || Pi y Margall-Alcalá Zamora ||{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5255}}|| Pi y Margall-Príncipe Carlos ||{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5402}} || Alcalde Moreno Torres ||{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+|{{Parada CRTM|51060}}
+|Ingeniero Emilio Herrera-Princesa Éboli
+|
+|
+|
+|-
+| {{Parada CRTM|5419}} || Príncipe Carlos-Ingeniero Herrera || || ||
+|-
+| {{Parada CRTM|5421}} || Metro Blasco Ibáñez || || {{FFCC|MLM 1|M}} <small>[[Estación de Blasco Ibáñez|Blasco Ibáñez]]</small> ||
+|-
+| {{Parada CRTM|5927}}|| Niceto Alcalá Zamora-Ana de Austria || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|5928}}|| Niceto Alcalá Zamora-María Tudor || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|BR1}}|| ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5865}} || Sauceda-Abetal || {{Línea/EMT Madrid T|T61}} || || 
+|-
+| {{Parada CRTM|5867}} || Sauceda-Azul || {{Línea/EMT Madrid T|T61}} || || 
+|-
+| {{Parada CRTM|4488}} || Valcarlos-Puente La Reina || || || 
+|-
+| {{Parada CRTM|4490}} || Camino de Santiago-Valcarlos || || || 
+|-
+| {{Parada CRTM|3869}} || Camino de Santiago-Atapuerca || {{Línea/EMT Madrid|176}} || || 
+|-
+| {{Parada CRTM|3775}} || Camino de Santiago-San Juan de Ortega || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3773}} || Camino de Santiago-San Millán Cogolla || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|4513}} || Metro Las Tablas || {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>||
+|-
+| {{Parada CRTM|402}} || Camino de Santiago-Palas de Rey || {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3767}} || Monte del Gozo || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid T|T61}}|| || 
+|- bgcolor=lightblue
+| {{Parada CRTM|3765}} || Ronda Comunicación-Edificio Oeste 2 || {{Línea/EMT Madrid T|T61}} || || 
+|- bgcolor=lightblue
+| {{Parada CRTM|3763}}|| Ronda Comunicación-Edificio Norte 1 || {{Línea/EMT Madrid T|T61}} || {{FFCC|MM 10|M}} <small>[[Estación de Ronda de la Comunicación|Ronda de la Comunicación]]</small> ||
+|- bgcolor=lightblue
+| {{Parada CRTM|5872}}|| TELEFÓNICA (Ronda de la Comunicación-Edificio Norte) ||{{Línea/EMT Madrid T|T61}} || || 
+|}
+
+=== Sentido Mar de Cristal ===
+'''{{v|Nota}}:''' La parada resaltada en azul tiene servicio solo de lunes a viernes laborables.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|- bgcolor=lightblue
+|{{Parada CRTM|5872}}|| TELEFÓNICA (Ronda de la Comunicación-Edificio Norte) ||{{Línea/EMT Madrid T|T61}} ||{{FFCC|MM 10|M}} <small>[[Estación de Ronda de la Comunicación|Ronda de la Comunicación]]</small>||
+|- bgcolor=lightblue
+|{{Parada CRTM|5864}}
+|Ronda Comunicación-Edificio Central
+|{{Línea/EMT Madrid T|T61}}
+|
+|
+|-
+| {{Parada CRTM|3766}} || LAS TABLAS || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid T|T61}} || || 
+|-
+| {{Parada CRTM|4493}} || rowspan="2" | Metro Las Tablas || {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} || rowspan="2" | {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3796}} || {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|SE833}}||
+|-
+| {{Parada CRTM|4492}} || Camino de Santiago-San Millán Cogolla || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3774}} || Camino de Santiago-San Juan de Ortega || {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3776}} || Camino de Santiago-Atapuerca || || || 
+|-
+| {{Parada CRTM|4491}} || Camino de Santiago-Valcarlos || || || 
+|-
+| {{Parada CRTM|4489}} || Valcarlos-Puente La Reina || || || 
+|-
+| {{Parada CRTM|5868}} || Sauceda-Azul ||{{Línea/EMT Madrid T|T61}} || || 
+|-
+| {{Parada CRTM|5866}}|| Sauceda-Abetal ||{{Línea/EMT Madrid T|T61}} || || 
+|-
+| {{Parada CRTM|5850}} || Alcalá Zamora-María Tudor || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5426}}|| Ana de Austria-Alcalá Zamora || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|5427}} || Metro Blasco Ibáñez || || {{FFCC|MLM 1|M}} <small>[[Estación de Blasco Ibáñez|Blasco Ibáñez]]</small>  ||
+|-
+| {{Parada CRTM|5420}} || Príncipe Carlos-Ingeniero Herrera || || || 
+|-
+|{{Parada CRTM|51059}}
+|Ingeniero Emilio Herrera-Princesa Éboli
+|
+|
+|
+|-
+| {{Parada CRTM|5921}}|| Francisco Pi y Margall-Alcalde Moreno Torres || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5397}} || Pi y Margall-Príncipe Carlos || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5399}} || Pi y Margall-Alcalá Zamora || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5418}} || Alcalá Zamora-Antonio Saura || || || 
+|-
+| {{Parada CRTM|5416}} || Estación Hortaleza-Polideportivo || || || 
+|-
+| {{Parada CRTM|5414}} || Estación Hortaleza-Chaves Nogales || || || 
+|-
+| {{Parada CRTM|5412}} || Estación Hortaleza-Virgen del Carmen || || || 
+|-
+| {{Parada CRTM|5337}} || San Luis-Estación Hortaleza || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|1841}} || Colonia Pinar del Rey || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|1843}} || San Luis-Solsona || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|1845}} || San Luis-Santos de la Humosa || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|125}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2892}} || Santos de la Humosa || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|486}} || Valdetorres de Jarama-Rogelio Muñoz || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|484}} || Valdetorres de Jarama-Ángel Luis Herrán || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|482}} || Valdetorres de Jarama-Sandro Pertini || {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+| {{Parada CRTM|489}} || Arequipa || {{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|120}} {{Línea/EMT Madrid|125}} || || 
+|-
+|{{Parada CRTM|4599}}
+|Mar de Cristal ''(solo descenso)''
+|{{Línea/EMT Madrid|87}} {{Línea/EMT Madrid|120}}
+| rowspan="2" |{{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4603}} || MAR DE CRISTAL ||
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Mar de Cristal Autobuses.svg|Mapa de la [[estación de Mar de Cristal]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''172'''.
+File:Estación de Las Tablas.svg|Mapa de la [[estación de Las Tablas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''172'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|172]]

@@ -1,0 +1,132 @@
+[
+ {
+  "key": "elipa_20mw",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-adjudica-la-ejecucion-de-las-obras-del-nuevo-centro-de-operaciones-de-la-elipa/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "subestacion electrica de hasta 20 mw": false,
+   "32 meses": false,
+   "112.119.303": false,
+   "318": false
+  }
+ },
+ {
+  "key": "sanchinarro_8mw",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-instalara-114-pantografos-para-electrificar-el-centro-de-operaciones-de-sanchinarro/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "8 mw": false,
+   "12 meses": false,
+   "12.581.413,59": false,
+   "20 puntos de recarga": false
+  }
+ },
+ {
+  "key": "budget_2026_70",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-emt-madrid-para-2026-rozara-los-900-millones-de-euros/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "70 nuevos autobuses electricos": false,
+   "47,7 millones": false
+  }
+ },
+ {
+  "key": "budget_2027_65",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/el-presupuesto-de-emt-madrid-para-2027-superara-los-930-millones-de-euros/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "65 autobuses electricos": false,
+   "34,3 millones": false
+  }
+ },
+ {
+  "key": "no_cng_2023",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/la-emt-incorpora-a-su-flota-100-limpia-los-ultimos-autobuses-propulsados-por-gas-natural-comprimido-que-tendra-la-ciudad/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "exclusivamente, en autobuses 100 % electricos": false,
+   "exclusivamente": false
+  }
+ },
+ {
+  "key": "carabanchel_118",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/arranca-la-nueva-estacion-de-carga-electrica-de-emt-madrid-en-carabanchel-que-puede-abastecer-de-energia-a-118-autobuses-a-la-vez/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "6,7 millones": false,
+   "11,3 millones": false,
+   "40 cargadores": false,
+   "320 puntos de recarga": false
+  }
+ },
+ {
+  "key": "las_tablas_620",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-adjudica-el-proyecto-para-construir-el-nuevo-centro-de-operaciones-de-las-tablas/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "620 autobuses": false,
+   "subestacion": false
+  }
+ },
+ {
+  "key": "fuencarral_20",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-avanza-en-su-estrategia-de-electrificacion-con-la-nueva-carga-inteligente-para-autobuses/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "20 autobuses electricos conectados": false
+  }
+ },
+ {
+  "key": "cng_520",
+  "url": "https://diario.madrid.es/blog/notas-de-prensa/la-emt-invierte-177-millones-en-la-compra-de-520-autobuses-de-gas-y-50-electricos/",
+  "accessed": "2026-11-15",
+  "status": 403,
+  "ctype": "text/html",
+  "found": {
+   "151,5 millones": false,
+   "520": true
+  },
+  "ctx": {
+   "520": "rio.madrid.es/blog/notas-de-prensa/la-emt-invierte-177-millones-en-la-compra-de-520-autobuses-de-gas-y-50-electricos/\" on this server. reference #18.88f31402.1794705570.c12e3ba https://errors.edgesuit"
+  }
+ },
+ {
+  "key": "fraunhofer_150",
+  "url": "https://publica-rest.fraunhofer.de/server/api/core/bitstreams/c7b00dbe-d594-4ccf-9e01-6f70eecb5ca0/content",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "ctype": "application/pdf;charset=UTF-8",
+  "note": "pdf 352779 bytes; phrase search not done on binary",
+  "found": {
+   "150": false
+  }
+ },
+ {
+  "key": "tender_24_141_2",
+  "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GwK8w6ZtYg7IGlsa0Wad%2Bw%3D%3D",
+  "accessed": "2026-11-15",
+  "status": 200,
+  "ctype": "text/html; charset=UTF-8",
+  "found": {
+   "24/141/2": false,
+   "energia": false,
+   "electrica": false
+  }
+ }
+]

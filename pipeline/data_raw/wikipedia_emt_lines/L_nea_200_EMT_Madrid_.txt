@@ -1,0 +1,319 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 200 EMT Madrid.jpg
+|imagen2 = Scania_5135_EMT.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Hortaleza]], [[San Blas-Canillejas]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Avenida de América|Avenida de América]]
+|fin = [[Aeropuerto Madrid-Barajas|Aeropuerto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 16,5 km (Ida)<br/>19,1 km (Vuelta)
+|paradas = 6 (Ida)<br/>7 (Vuelta)
+|circula = Todos los días
+|estado = En servicio
+|primera_expedición = 05:00 (Ida)<br/>05:10 (Vuelta)
+|última_expedición = 23:30
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [http://www.emtmadrid.es/data/mapasLineas/Linea200A.png Horario Ida EMT]<br>[http://www.emtmadrid.es/data/mapasLineas/Linea200B.png Horario Vuelta EMT]<br>[https://www.crtm.es/6__200___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L200.kmz KMZ Rutas CRTM]
+|mapa_bs =
+{{BS-2|uKHSTa|{{FFCC|MM 4|S}} {{FFCC|MM 6|S}} {{FFCC|MM 7|S}} {{FFCC|MM 9|S}}|[[Estación de Avenida de América|Avenida de América]]}}
+{{BS-2|uHST||Puente de CEA}}
+{{BS-2|uHST|{{FFCC|MM 5|S}}|[[Estación de Canillejas|Canillejas]]}}
+{{BS-2|uHST||Aeropuerto T1}}
+{{BS-2|uHST|{{FFCC|MM 8|S}}|Aeropuerto T2}}
+{{BS-2|uSPLa}}
+{{BS-2|uvSTR-BHF|O1=vNULfg||Aeropuerto T3}}
+{{BS-2|uSPLe}}
+{{BS-2|uKHSTe|{{FFCC|MM 8|S}} {{FFCC|CM 1|S}}|Aeropuerto T4}}
+|tamaño_imagen=275px
+|tamaño_imagen2=275px
+|flota=Scania C280C Castrosua New City GNC Aeropuerto
+|depósitos=C.O. Sanchinarro
+}}
+La línea '''200''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el intercambiador de [[Estación de Avenida de América|Avenida de América]] con el [[aeropuerto de Madrid-Barajas]].
+
+== Características ==
+Esta línea une con pocas paradas el intercambiador multimodal de [[Estación de Avenida de América|Avenida de América]] con el [[aeropuerto de Madrid-Barajas]].
+
+La línea se creó el 13 de noviembre de 2004,<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=162|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=5 de diciembre de 2004|sitioweb=web.archive.org|fechaarchivo=5 de diciembre de 2004|urlarchivo=https://web.archive.org/web/20041205062949/http://www.emtmadrid.es/novelties/novelties.html?id=162|deadurl=}}</ref> desde 1974 daba servicio al Aeropuerto la [[línea 89 (EMT Madrid)|línea 89]] desde la terminal subterránea de [[Plaza de Colón (Madrid)|plaza de Colón]] pasando por la superficie junto al intercambiador de [[Estación de Avenida de América|Avenida de América]]. La nueva línea 200 contaba con la novedad de ser de carácter convencional e integrada con el resto de las líneas de la EMT, teniendo validez para viajar en ella los títulos comunes del sistema de transporte de Madrid (Metrobús, abono de transportes, etc.). La anterior línea 89 tenía un precio superior.
+
+No obstante, la línea 89 duró un tiempo más, hasta el 31 de enero de 2005, y a partir del día siguiente solo la línea 200 comunicaba el centro de Madrid con al aeropuerto.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=184|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=4 de febrero de 2005|sitioweb=web.archive.org|fechaarchivo=4 de febrero de 2005|urlarchivo=https://web.archive.org/web/20050204222342/http://www.emtmadrid.es/novelties/novelties.html?id=184|deadurl=}}</ref>
+
+Hasta la apertura de la Terminal 4, la línea se llamó ''Avenida de América - Aeropuerto'', pasando a denominarse ''Avenida de América - Aeropuerto T1-T2-T3'' tras la apertura de la Terminal 4 y creación de la línea [[Línea 204 (EMT Madrid)|204]]. Hasta el 5 de noviembre de 2010 fue así y tenía circuito neutralizado por dentro del aeropuerto, pasando en un solo sentido por la calzada de llegada de las tres terminales y usando la parada de la Terminal 4 como cabecera de regulación.
+
+A partir de dicha fecha, se fusionó con la línea 204 desapareciendo el circuito neutralizado, de modo que usa la calzada de salidas en un sentido y la de llegadas en otro y recupera la denominación original.
+
+Debido a las obras de remodelación del [[Estación de Avenida de América|intercambiador de Avenida de América]], a partir de enero de 2012 la línea desplazó su cabecera en la dársena 18 del nivel -2 a la [[Calle del Príncipe de Vergara|calle Príncipe de Vergara, n.º 102]].<ref>{{cita noticia|nombre1=20minutos.es|título=La Avenida de América estará 20 meses en obras|url=http://www.20minutos.es/noticia/1219400/0/avenida-america/intercambiador/obras/|fechaacceso=13 de febrero de 2015|obra=20 Minutos|fecha=14 de noviembre de 2011}}</ref> Durante el periodo de obras, se creó una parada en superficie junto al acceso del intercambiador en el sentido de ida, en la propia avenida de América con la calle Francisco Silvela. En el sentido de vuelta se crearon dos paradas adicionales (avenida de América-Cartagena y avenida de América-Francisco Silvela). Tras la finalización de las obras el 17 de septiembre de 2014, la terminal de autobuses subterránea recuperó su actividad normal pero las líneas de la [[Empresa Municipal de Transportes de Madrid|EMT Madrid]] con cabecera en avenida de América (incluida la línea 200) mantuvieron sus cabeceras en superficie considerándose aún como un cambio provisional.<ref>{{cita web|nombre1=MiguelS|título=Finalizan las obras del intercambiador de Avenida de América|url=http://www.espormadrid.es/2014/09/finalizan-las-obras-del-intercambiador.html|obra=espormadrid.es|idioma=castellano|fecha=17 de septiembre de 2014|fechaacceso=13 de febrero de 2015}}</ref> Finalmente, el 10 de febrero de 2015 las líneas mencionadas regresan a la terminal subterránea de autobuses, ocupando la línea 200 la dársena 11 y suprimiendo las paradas provisionales que se crearon con motivo de la salida del intercambiador de la línea. Sólo se ha mantenido la parada 5788 como cabecera de la línea en los servicios que presta antes de las 6:00, pues el intercambiador no abre hasta esa hora.<ref>{{cita web|nombre1=EMT Madrid|título=Los autobuses de la EMT de Madrid ya pueden entrar al Intercambiador de Avenida de América|url=http://blog.emtmadrid.es/2015/02/06/los-autobuses-de-la-emt-de-madrid-ya-pueden-entrar-al-intercambiador-de-avenida-de-america/|obra=Blog de la EMT Madrid|idioma=castellano|fecha=6 de febrero de 2015|fechaacceso=13 de febrero de 2015}}</ref>
+
+La retirada de los históricos Mercedes-Benz Citaro Facelift diésel de numeración 4623-4628, titulares de la línea desde inicios de la década de 2010, tuvo lugar el 30 de diciembre de 2022, este mismo día la línea también dejó de estar fletada por el centro de operaciones de Fuencarral, para ser trasladada al de Sanchinarro. Este hecho supuso que la línea 200 fuera la última en seguir utilizando autobuses propulsados por diésel/biodiésel y que tras la retirada de estos autobuses, la [[EMT Madrid|EMT]] fuera la primera empresa de autobuses urbanos de una gran ciudad en toda Europa en no utilizar ningún autobús diésel, siendo todos los autobuses propulsados por gas natural comprimido o por baterías eléctricas. En la tabla de la línea se ve el contraste entre ambos modelos de autobús.<ref>{{cita web |url=https://www.elmundo.es/madrid/2022/12/30/63adcc84fdddfff8668b458c.html/|título=Retirado el último autobús diésel de la EMT: "se ha cumplido el compromiso de mantener una flota 100% limpia" (El Mundo)|fechaarchivo=30 de diciembre de 2022|fechaacceso = 20 de enero de 2023}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="38" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="19" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Avenida de América > Aeropuerto'''
+| colspan="19" style="background-color:#0079bc;color:white" |'''Aeropuerto > Avenida de América'''
+|- align="center"
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|00<br />20<br />40
+|00<br />12<br />24<br />36<br />48
+|00<br />12<br />24<br />36<br />48
+|01<br />14<br />26<br />39<br />52
+|04<br />17<br />30<br />43<br />56
+|10<br />23<br />37<br />50
+|03<br />16<br />29<br />42<br />55
+|18<br />21<br />34<br />47
+|00<br />13<br />26<br />39<br />52
+|06<br />20<br />34<br />48
+|02<br />16<br />30<br />44<br />58
+|12<br />26<br />40<br />54
+|08<br />23<br />37<br />51
+|06<br />21<br />36<br />51
+|05<br />19<br />33<br />47
+|01<br />14<br />28<br />41<br />54
+|08<br />21<br />35<br />49
+|03<br />17<br />31<br />48
+| style="border-right: solid 4px LightSkyBlue" |05<br />30
+|10<br />30<br />48
+|06<br />24<br />38<br />52
+|05<br />18<br />30<br />42<br />54
+|06<br />18<br />31<br />44<br />56
+|09<br />22<br />34<br />47
+|00<br />13<br />26<br />39<br />52
+|05<br />18<br />31<br />44<br />57
+|10<br />23<br />36<br />49
+|02<br />15<br />28<br />41<br />54
+|08<br />22<br />36<br />50
+|04<br />18<br />32<br />46
+|00<br />14<br />28<br />42<br />56
+|10<br />24<br />38<br />53
+|07<br />21<br />36<br />51
+|06<br />20<br />34<br />48
+|02<br />16<br />30<br />43<br />56
+|09<br />22<br />35<br />48
+|02<br />16<br />30<br />44<br />58
+|14<br />30
+|- align="center"
+| colspan="38" style="background-color:LightSkyBlue" |'''Sábados laborables, domingos y festivos'''
+|- align="center"
+| colspan="19" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Avenida de América > Aeropuerto'''
+| colspan="19" style="background-color:#0079bc;color:white" |'''Aeropuerto > Avenida de América'''
+|- align="center"
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''05'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|00<br />20<br />40
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />16<br />32<br />48
+|04<br />20<br />36<br />52
+|08<br />24<br />40<br />56
+|12<br />28<br />44
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />30<br />45
+|00<br />15<br />31<br />48
+| style="border-right: solid 4px LightSkyBlue" |05<br />30
+|10<br />30<br />48
+|06<br />24<br />40<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|02<br />27<br />43<br />59
+|15<br />31<br />47
+|03<br />19<br />35<br />51
+|07<br />23<br />39<br />55
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />41<br />56
+|11<br />26<br />42<br />58
+|14<br />30
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aeropuerto ===
+La línea inicia su recorrido en la dársena 11 del intercambiador subterráneo de la [[estación de Avenida de América]]; sin embargo, los servicios que parten de avenida de América antes de las 6 de la mañana comienzan su recorrido en la parada 5788 en superficie, en la [[Avenida de América (Madrid)|Avenida de América, n.º 4]], puesto que el intercambiador no está abierto. En Avenida de América la línea tiene conexión con varias líneas de autobús urbanas y líneas interurbanas del corredor 2, además de poseer conexión con cuatro líneas del [[Metro de Madrid]]. Continúa por la [[Autovía del Nordeste|A-2]] en dirección a la periferia.
+
+Circulando por la misma tiene una primera parada bajo el Puente de la Cea, que da servicio a los barrios de San Pascual y San Juan Bautista ([[Ciudad Lineal]]). Después tiene otra parada en la Glorieta de [[Canillejas (Madrid)|Canillejas]]. En esta zona tiene correspondencia con las líneas [[Línea 77 (EMT Madrid)|77]], [[Línea 88 (EMT Madrid)|88]], [[Línea 101 (EMT Madrid)|101]], [[Línea 105 (EMT Madrid)|105]], [[Línea 114 (EMT Madrid)|114]], [[Línea 115 (EMT Madrid)|115]], [[Línea 140 (EMT Madrid)|140]], [[Línea 151 (EMT Madrid)|151]] y [[Línea 165 (EMT Madrid)|165]], existe correspondencia con la [[estación de Canillejas]] y tienen su cabecera cerca las líneas interurbanas [[Línea 211 (Interurbanos Madrid)|211]], [[Línea 212 (Interurbanos Madrid)|212]], [[Línea 213 (Interurbanos Madrid)|213]], [[Línea 256 (Interurbanos Madrid)|256]], [[Línea 827 (Interurbanos Madrid)|827]] y [[Línea 828 (Interurbanos Madrid)|828]] además de ser esta parada de paso para las líneas interurbanas que circulan por la A-2.
+
+Poco después la línea abandona la A-2 para tomar la autovía M-14 en dirección al [[Aeropuerto de Madrid-Barajas]], donde tiene paradas frente a las terminales 1 y 2 en la calzada de salidas y vuelve a salir a la citada autovía para llegar hasta la Terminal 4, donde tiene su cabecera en la calzada de llegadas.
+
+'''NOTA:''' La parada indicada en azul sustituye a la parada del intercambiador en los servicios de las 05:00, 05:20 y 05:40 en sentido Aeropuerto.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Aeropuerto'''
+! Código !! Denominación EMT 
+!Denominación completa
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] 
+|-
+| {{Parada CRTM|4244}} '''*''' || Avenida de América 
+|[[Estación de Avenida de América|Intercambiador de Avenida de América]] - Dársena 11
+|[[Avenida de América (Madrid)|Avenida de América]] Nº13|| {{Línea/EMT Madrid|200}}|| {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|- bgcolor=#99CCFF
+| {{Parada CRTM|5788}} '''*''' || Avenida de América 
+|[[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Francisco Silvela]]
+|[[Avenida de América (Madrid)|Avenida de América]] Nº4|| {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid N|261}} {{Línea/Interurbanos Madrid N|282}} {{Línea/Interurbanos Madrid N|N202}}|| {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|-
+| {{Parada CRTM|1284}} || Puente de CEA 
+|[[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Arturo Soria]]
+|[[Autovía del Nordeste|A-2]] km. 5,4|| {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2">'''Sólo permite la subida de viajeros'''</ref>||
+|-
+| {{Parada CRTM|5617}} || Canillejas 
+|[[Estación de Canillejas|Canillejas]]
+|Calle de Josefa Valcárcel Nº152|| {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|261}}<ref name="S2" />{{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2" />|| {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|-
+| {{Parada CRTM|3539}} || Aeropuerto T1-Salidas 
+|[[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T1]] - Salidas
+|Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid N|N32}}||
+|-
+| {{Parada CRTM|4853}} || Aeropuerto T2-Salidas 
+|[[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T2]] - Salidas
+|Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|824}}<ref name="D" />|| {{FFCC|MM 8|M}} <small>[[Estación de Aeropuerto T1-T2-T3|Aeropuerto T1-T2-T3]]</small>
+|-
+| {{Parada CRTM|3649}} || Aeropuerto T4 
+|Avenida de la [[Hispanidad]] - [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T4]]
+|Avenida de la [[Hispanidad]] Nº1|| {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}|| {{FFCC|MM 8|M}} {{FFCC|CM 1}} <small>[[Estación de Aeropuerto T4|Aeropuerto T4]]</small> 
+|}
+
+=== Sentido Avenida de América ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario exceptuando que tiene una parada más (junto a la Terminal 3) y que el paso por las terminales 1, 2 y 3 es a través de la calzada de llegadas en lugar de la calzada de salidas.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida de América'''
+! Código !! Denominación EMT 
+!Denominación completa
+!Ubicación!! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] 
+|-
+| {{Parada CRTM|3649}} || Aeropuerto T4 
+|Avenida de la [[Hispanidad]] - [[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T4]]
+|Avenida de la [[Hispanidad]] Nº1|| {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}|| {{FFCC|MM 8|M}} {{FFCC|CM 1}} <small>[[Estación de Aeropuerto T4|Aeropuerto T4]]</small>
+|-
+| {{Parada CRTM|4707}} || Aeropuerto T3 
+|[[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T3]]
+|Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||
+|-
+| {{Parada CRTM|3542}} || Aeropuerto T2-Llegadas 
+|[[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T2]] - Llegadas
+|Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|824}} || {{FFCC|MM 8|M}} <small>[[Estación de Aeropuerto T1-T2-T3|Aeropuerto T1-T2-T3]]</small>
+|-
+| {{Parada CRTM|5195}} || Aeropuerto T1-Llegadas 
+|[[Aeropuerto Adolfo Suárez Madrid-Barajas|Aeropuerto T1]] - Llegadas
+|Avenida de la [[Hispanidad]] S/Nº|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}}||
+|-
+| {{Parada CRTM|1293}} || Canillejas
+|[[Avenida de América (Madrid)|Avenida de América]] - [[Estación de Canillejas|Canillejas]]
+|Avenida de [[Logroño]] Nº4|| {{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N32}}|| {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|-
+| {{Parada CRTM|1285}} || Puente de CEA 
+|[[Avenida de América (Madrid)|Avenida de América]] - [[Calle de Arturo Soria]]
+|[[Autovía del Nordeste|Avenida de América]] km. 6,4|| {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|200}} {{Línea/EMT Madrid N|N32}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|261}}<ref name="D">'''Sólo permite el descenso de viajeros'''</ref>{{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="D" />||
+|-
+| {{Parada CRTM|4244}} || Avenida de América 
+|[[Estación de Avenida de América|Intercambiador de Avenida de América]]
+|[[Avenida de América (Madrid)|Avenida de América]] Nº13|| ''Descenso en las dársenas 8 y 9''|| {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|}
+
+== Véase también ==
+* [[Aeropuerto de Madrid-Barajas]]
+* [[Empresa Municipal de Transportes de Madrid]]
+* [[Estación de Avenida de América]]
+* [[Estación de Canillejas]]
+
+== Notas ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+* [https://www.crtm.es/ Página web del Consorcio Regional de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|200]]

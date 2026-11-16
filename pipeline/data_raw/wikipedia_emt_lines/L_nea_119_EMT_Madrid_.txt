@@ -1,0 +1,217 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 119 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Carabanchel]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza del Emperador Carlos V|Atocha]]
+|fin = Barrio Goya
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,9 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 28 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 06:20 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6119H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6119H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__119___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L119.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''119''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Plaza del Emperador Carlos V|Atocha]] con el Barrio de Goya (distrito de [[Latina (Madrid)|Latina]]).
+
+== Características ==
+Esta línea conecta la [[estación de Atocha]] (caminando algunos metros) con el barrio donde se encontraba la antigua estación ferroviaria de Goya pasando por el interior del [[San Isidro (Madrid)|barrio de San Isidro]] (distrito de [[Carabanchel]]).
+
+Originalmente, la línea 119 de la [[Empresa Municipal de Transportes de Madrid|EMT]] realizaba el trayecto ''Glorieta Carlos V - Colonia Tercio Terol'' y sustituía la línea periférica P-19 que fue municipalizada por la EMT.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> Fue creada el 20 de mayo de 1980 y fue ampliado su recorrido a través de la calle Alhambra y la calle del Concejal Francisco José Jiménez Martín hasta el barrio de Goya para dar cobertura al mismo además de cambiar la denominación ''Glorieta Carlos V'' por ''Atocha''.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 07:00
+|cada 12-20 minutos
+|-
+| De 07:00 a 21:00 || cada 12-17 minutos
+|-
+| De 21:00 a 23:00 || cada 15-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 17-22 minutos
+|-
+|De 08:00 a 21:00
+|cada 17-20 minutos
+|-
+| De 21:00 a 23:00 || cada 20-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-30 minutos
+|-
+|De 10:00 a 21:00
+|cada 17-21 minutos
+|-
+| De 21:00 a 23:00 || cada 20-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Goya ===
+La línea inicia su recorrido en el [[Paseo de Santa María de la Cabeza]], en un punto muy próximo a la [[estación de Atocha]], paseo por el que sale para empezar su recorrido girando enseguida a la derecha por la calle Marqués de la Valdavia, que recorre entera girando al final a la izquierda para incorporarse a la Ronda de Atocha.
+
+A continuación, circula por la Ronda de Atocha y su continuación, [[Ronda de Valencia]], hasta llegar a la [[Glorieta de Embajadores]], que atraviesa saliendo por el paseo de las Acacias, que recorre entera hasta la [[Glorieta de las Pirámides]], que abandona para cruzar sobre el [[río Manzanares]] llegando a la Glorieta del Marqués de Vadillo.
+
+Desde esta glorieta sale por la calle General Ricardos, que recorre hasta llegar a la intersección con la calle Blasa Pérez, girando a la derecha para incorporarse a la misma entrando en el barrio de San Isidro.
+
+Por dentro del barrio de San Isidro, la línea circula por las calles de Blasa Pérez, Tercio, Ervigio, Fragata, Zaida y El Toboso, saliendo al final de esta última a la avenida de Nuestra Señora de Valvanera en dirección a la Glorieta de los Cármenes, donde acaba esta avenida.
+
+Desde esta glorieta, la línea sale por la calle Alhambra, que recorre hasta la intersección con la calle del Concejal Francisco José Jiménez Martín, que toma girando a la derecha. Por esta calle llega hasta casi el final y gira a la izquierda para circular por la calle de Pablo Sarasate, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio de Goya'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2308}} || ATOCHA (Pº Sta. María de la Cabeza, 4) || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2309}} || Marqués de la Valdavia || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} || || 
+|-
+| {{Parada CRTM|84}}|| Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|320}}|| Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|C03}}|| {{FFCC|MM 3|M}} [[Archivo:Madrid-MetroLinea5.svg|15x15px]] {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|322}}|| Embajadores-Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}}
+|
+|
+|-
+| {{Parada CRTM|324}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 3|M}} [[Archivo:Madrid-MetroLinea5.svg|15x15px]] <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|326}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|4669}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|327}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|329}}|| Marqués de Vadillo || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>||
+|-
+| {{Parada CRTM|5624}}|| General Ricardos-Iglesia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|4239}}|| General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|5560}}|| General Ricardos-Camino Viejo Leganés || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|3032}}|| Urgel || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small>||
+|-
+| {{Parada CRTM|3156}} || Blasa Pérez-General Ricardos || || || 
+|-
+| {{Parada CRTM|3158}} || El Tercio || || || 
+|-
+| {{Parada CRTM|3160}} || Ervigio || || || 
+|-
+| {{Parada CRTM|3565}} || Roger de Flor || || || 
+|-
+| {{Parada CRTM|3163}} || Zaida-Centro Social || || || 
+|-
+| {{Parada CRTM|3165}} || Arroyo de las Pavas || || || 
+|-
+| {{Parada CRTM|2553}} || Metro Carpetana || {{Línea/EMT Madrid|55}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2554}} || Los Cármenes || {{Línea/EMT Madrid|55}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2262}} || Laguna || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small> ||
+|-
+| {{Parada CRTM|3167}} || Concejal Francisco Jiménez-Alhambra || || || 
+|-
+| {{Parada CRTM|3169}} || Concejal Francisco Jiménez-Viñegra || || || 
+|-
+| {{Parada CRTM|4533}} || Concejal Francisco Jiménez-Cocheras || || || 
+|-
+| {{Parada CRTM|4535}} || Concejal Francisco Jiménez-Caramuel || || || 
+|-
+| {{Parada CRTM|4512}} || BARRIO GOYA (C/ Pablo Sarasate frente al Nº 6) || || || 
+|}
+
+=== Sentido Atocha ===
+El recorrido de vuelta es igual a la ida pero en sentido contrario con algunas excepciones:
+* Al principio de su recorrido sale a la calle Caramuel, por la que circula hasta la intersección con la calle del Concejal Francisco José Jiménez Martín girando a la derecha para circular por ella.
+* Dentro del barrio de San Isidro, circula por la casi totalidad de la calle El Toboso en vez de circular por las calles Tercio, Ervigio, Fragata y Zaida, desviándose al final por la calle Blasa Pérez para salir a la calle General Ricardos.
+* Al franquear el [[río Manzanares]] lo hace el túnel bajo la [[M-30]] en vez del puente paralelo al [[Puente de Toledo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4512}} || BARRIO GOYA (C/ Pablo Sarasate frente al Nº 6) || || || 
+|-
+| {{Parada CRTM|5347}} || Caramuel-Sepúlveda || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4536}} || Concejal Francisco Jiménez-Caramuel || || || 
+|-
+| {{Parada CRTM|4534}} || Concejal Francisco Jiménez-Cocheras || || || 
+|-
+| {{Parada CRTM|3170}} || Concejal Francisco Jiménez-Viñegra || || || 
+|-
+| {{Parada CRTM|3168}} || Concejal Francisco Jiménez-Alhambra || || ||
+|-
+| {{Parada CRTM|5094}} || Laguna || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|158}}|| {{FFCC|MM 6|M}} {{FFCC|CM 5}} <small>[[Estación de Laguna|Laguna]]</small>||
+|-
+| {{Parada CRTM|5100}} || Alhambra-Cullera || {{Línea/EMT Madrid|31}} {{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|2555}} || Los Cármenes || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|158}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|639}} || Valvanera-Laguna || {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|55}} || || 
+|-
+| {{Parada CRTM|4766}}|| Metro Carpetana || {{Línea/EMT Madrid|55}} || {{FFCC|MM 6|M}} <small>[[Estación de Carpetana|Carpetana]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3166}} || Arroyo de las Pavas || || || 
+|-
+| {{Parada CRTM|3914}} || Zaida-Centro Social || || || 
+|-
+| {{Parada CRTM|3915}} || El Toboso-Matilde Hernández || || || 
+|-
+| {{Parada CRTM|3916}} || El Toboso-Ervigio || || || 
+|-
+| {{Parada CRTM|3917}} || El Toboso-Blasa Pérez || || || 
+|-
+| {{Parada CRTM|3157}} || Blasa Pérez-General Ricardos || || || 
+|-
+| {{Parada CRTM|336}}|| Urgel || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} || {{FFCC|MM 5|M}} <small>[[Estación de Urgel|Urgel]]</small>||
+|-
+| {{Parada CRTM|334}}|| General Ricardos-Camino Viejo Leganés || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|5625}}|| General Ricardos-Comandante Fontanes || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|331}}|| General Ricardos-Iglesia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|330}}|| Marqués de Vadillo || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|328}}|| Pirámides || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|380}}|| Pirámides Cercanías || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|381}}|| Olmos || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|325}}|| Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Acacias|Acacias]]</small>||
+|-
+| {{Parada CRTM|323}}|| Embajadores-Acacias || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} || ||
+|-
+| {{Parada CRTM|321}}|| Embajadores-Ronda de Valencia || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid 0|C03}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> 
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|85}}|| Teatro Circo Price || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|C03}}|| || 
+|-
+| {{Parada CRTM|2308}} || ATOCHA (Pº Sta. María de la Cabeza, 4) || {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''119'''.
+Archivo:Acacias Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Acacias|Acacias]] con los recorridos de las líneas de autobuses, entre las que aparece el '''119'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|119]]

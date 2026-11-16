@@ -1,0 +1,212 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 1017 - Línea 110.jpg
+|mapa = Mapa línea 110 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]] y [[Ciudad Lineal (Madrid)|Ciudad Lineal]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[Cementerio de la Almudena]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 5,7 km (Ida)<br/>7,2 km (Vuelta)
+|paradas = 21 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 09:00 (Ida)<br/>09:30 (Vuelta)
+|última_expedición = 17:45 (Ida); 18:55 (Ida SIN entrar en el cementerio) <br/>18:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6110H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6110H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__110___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L110.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral|inauguración=18 de mayo de 1980}}
+La línea '''110''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con el [[Cementerio de la Almudena]] ([[Ventas (Ciudad Lineal)|Ciudad Lineal]]).
+
+== Características ==
+[[Archivo:110 en Pl. Manuel Becerra (Madrid) agosto 2021.jpg|alt=110 en Pl. Manuel Becerra (Madrid) agosto 2021|miniaturadeimagen|276x276px|110 en Pl. Manuel Becerra, agosto de 2021.]]
+La línea 110 se creó el 18 de mayo de 1980, siendo herencia de una línea periférica municipalizada (la P-10).<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> Tiene una frecuencia de paso muy baja, como tradicionalmente la tenía su antecesora, pues los horarios de apertura de la necrópolis son limitados y la demanda potencial baja, sin embargo, a la vez que se municipalizó la P-10, también se municipalizó la línea P-10 con raya roja, que dio lugar a la línea 110 con raya roja, la cual reforzaba el servicio entre la Plaza de Manuel Becerra y [[La Elipa (Madrid)|La Elipa]]. Esta variante pasó a ser la línea [[Línea 210 (EMT Madrid)|210]] en el año 2000. Ambas tienen exactamente el mismo recorrido, pero la línea 210 se queda a las puertas de la necrópolis (sin entrar en ella), y por el otro extremo llega hasta [[Estación de Diego de León|Diego de León]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="20" style="background-color:LightSkyBlue" |'''Todos los días'''
+|- align="center"
+| colspan="10" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Manuel Becerra > Cementerio de La Almudena'''
+| colspan="10" style="background-color:#0079bc;color:white" |'''Cementerio de La Almudena > Manuel Becerra'''
+|- align="center"
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+| style="border-right: solid 4px LightSkyBlue" |'''18'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|- align="center" style="vertical-align:top"
+|00<br />35
+|10<br />45
+|20<br />55
+|30
+|05<br />40
+|15<br />50
+|25<br />
+|00<br />35
+|10<br />45
+| style="border-right: solid 4px LightSkyBlue" |'''20*<br />55*'''
+|30
+|05<br />40
+|15<br />50
+|25
+|00<br />35
+|10<br />45
+|20<br />55
+|30
+|05<br />40
+|15<br />
+|- align="center"
+| colspan="20" |'''*Finalizan en La Elipa (Santa Irene - Trece Rosas), sin entrar en el cementerio.'''
+|}
+
+== Recorrido y paradas ==
+=== Sentido Cementerio La Almudena ===
+La línea inicia su recorrido en la dársena central de la calle Francisco Silvela junto a la Plaza de Manuel Becerra, desde la cual se dirige a la plaza y sale de la misma por la [[calle de Alcalá]], circulando por la misma pasar el Puente de las Ventas sobre la [[M-30]], girando entonces a la derecha para incorporarse a la avenida de Daroca.
+
+Circula brevemente por esta avenida y gira a la derecha por la calle de Ricardo Ortiz, que recorre hasta desembocar en la avenida del Marqués de Corbera, a la que se incorpora girando a la izquierda.
+
+Llegando al final de la avenida, la línea gira a la derecha para circular por la calle Santa Felicidad, que recorre entera siguiendo de frente al final por su continuación natural, la calle José Luis de Arrese, que recorre hasta girar a la izquierda por la calle Santa Irene.
+
+A través de esta calle, la línea llega al [[Cementerio de la Almudena]], entrando en el recinto a través de la puerta situada en la avenida de las Trece Rosas esquina Santa Irene. Dentro del recinto tiene 5 paradas, la última de éstas es la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cementerio de La Almudena'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3761}} || MANUEL BECERRA (C/ Francisco Silvela, 2) || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}}|| Alcalá-Parque de Bomberos || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|756}}|| Ventas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1078}}|| Avenida de Daroca-Ricardo Ortiz || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>||
+|-
+| {{Parada CRTM|3063}}|| Ricardo Ortiz-San Marcelo || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3065}}|| Ricardo Ortiz-San Emilio || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3067}}|| Ricardo Ortiz-San Secundino || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|958}}|| Marqués de Corbera-Ricardo Ortiz || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|960}}|| Marqués de Corbera-Montejurra || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|962}}|| Marqués de Corbera-Gerardo Cordón || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3069}}|| Santa Felicidad-Iglesia || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>||
+|-
+| {{Parada CRTM|3071}}|| Santa Felicidad || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3073}}|| Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|4473}}|| Blas de Otero-Santa Irene || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3076}}|| Santa Irene || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3077}}|| Santa Irene-Trece Rosas || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3079}} || Cementerio La Almudena-Parada 1 || || ||
+|-
+| {{Parada CRTM|3081}} || Cementerio La Almudena-Parada 2 || || ||
+|-
+| {{Parada CRTM|3082}} || Cementerio La Almudena-Parada 3 || || ||
+|-
+| {{Parada CRTM|3084}} || Cementerio La Almudena-Parada 4 || || ||
+|-
+| {{Parada CRTM|3086}} || CEMENTERIO LA ALMUDENA (Parada 5) || || ||
+|}
+
+=== Sentido Plaza de Manuel Becerra ===
+* Tiene 3 paradas más dentro de la necrópolis.
+* En vez de circular por la avenida de Daroca, lo hace por la calle de José María Fernández Lanseros.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3086}} || CEMENTERIO LA ALMUDENA (Parada 5) || || ||
+|-
+| {{Parada CRTM|3085}} || Cementerio La Almudena-Parada 6 || || ||
+|-
+| {{Parada CRTM|3083}} || Cementerio La Almudena-Parada 7 || || ||
+|-
+| {{Parada CRTM|3087}} || Cementerio La Almudena-Parada 8 || || ||
+|-
+| {{Parada CRTM|3088}} || Cementerio La Almudena-Parada 9 || || ||
+|-
+| {{Parada CRTM|3089}} || Cementerio La Almudena-Parada 10 || || ||
+|-
+| {{Parada CRTM|3090}} || Cementerio La Almudena-Parada 11 || || ||
+|-
+| {{Parada CRTM|3080}} || Cementerio La Almudena-Parada 12 || || ||
+|-
+| {{Parada CRTM|3078}}|| La Elipa || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3735}}|| Santa Irene || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3091}}|| Blas de Otero-Santa Irene || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3074}}|| Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3072}}|| Santa Felicidad || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3070}}|| Santa Felicidad-Iglesia || {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|965}}|| Metro La Elipa || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>||
+|-
+| {{Parada CRTM|963}}|| Marqués de Corbera-Gerardo Cordón || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|961}}|| Marqués de Corbera-Montejurra || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|959}}|| Marqués de Corbera-Ricardo Ortiz || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3068}}|| Ricardo Ortiz-San Secundino || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3066}}|| Ricardo Ortiz-San Emilio || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3064}}|| Ricardo Ortiz-San Marcelo || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3093}}|| Avenida de Daroca-Ricardo Ortiz || {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3092}}|| El Carmen || {{Línea/EMT Madrid|210}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>||
+|-
+| {{Parada CRTM|757}}|| Ventas || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}}|| Alcalá-Parque de Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3761}} || MANUEL BECERRA (C/ Francisco Silvela, 2) || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''110'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''110'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|110]]

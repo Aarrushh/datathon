@@ -1,0 +1,146 @@
+{{Ficha de transporte público/Bus
+|imagen = Las líneas universitarias de EMT no circulan en Semana Santa 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamberí]] y [[Moncloa-Aravaca]]
+|sistema = [[Anexo:Líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]
+|fin = [[Ciudad Universitaria de Madrid|Ciudad Universitaria]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,4 km (ida)<br/>3,2 km (vuelta)
+|paradas = 16 (ida)<br/>11 (vuelta)
+|primera_expedición = 07:30 (Ida)<br/>07:42 (Vuelta)
+|última_expedición = 22:05 (Ida)<br/>22:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6091H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6091H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__91___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LF.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes lectivos
+|estado=En servicio
+|mapa_plantilla = Sí
+|mapa = {{map draw
+ | latitude = 40.449093   |frameless=yes | longitude = -3.71832 | zoom = 13
+ | marker-size = small | marker-color = #4682B4
+ | geotype1 = LineString  | stroke1 = #0000FF
+   | coordinates1 = 40.446934, -3.704879; 40.446971, -3.70548; 40.447063, -3.705643; 40.447147, -3.708121;  40.447219, -3.709135; 40.446147, 	-3.713697; 40.447903, -3.714443; 40.44874, -3.716605; 40.449072, -3.716364; 40.449153,	-3.716139; 40.449333, -3.716279; 40.449194, 	-3.716504; 40.449121, -3.718594; 40.448938, -3.720057; 40.448485, -3.721602; 40.447906, -3.724507; 40.44807, -3.724829; 40.44855,	-3.725187; 40.448362, -3.727097; 40.452686, -3.727966; 40.453095, -3.728513; 40.453037, -3.72921; 40.452633, -3.729594; 40.452364, 	-3.729669; 40.448204, -3.728911; 40.447899, -3.731676; 40.44774, -3.73318; 40.447877, -3.733519; 40.450011, -3.733965; 40.450089,	-3.734158; 40.449983, -3.735188; 40.449819, -3.735333; 40.448495, -3.735083; 40.448381, -3.734911; 40.448449, -3.734116
+ | geotype2 = LineString | stroke2 = #FF0000
+ | coordinates2 = 40.448456, -3.734076; 40.448486, -3.733652; 40.447898, -3.733509; 40.447702, -3.733145; 40.447698, -3.732501; 40.44784,	-3.731711; 40.447968, -3.730603; 40.448534, -3.725137; 40.448383, -3.724848; 40.446806, -3.724663; 40.44554, -3.720973; 40.445675,	-3.720318; 40.446142, -3.719919; 40.446697, -3.719431; 40.446832, -3.71898; 40.446689, -3.718149; 40.446671, 	-3.717134; 40.445726, -3.714543; 40.447039, -3.709071; 40.446767, -3.704216; 40.446722, -3.703861; 40.446918, -3.703583; 40.447199,	-3.70377; 40.447142, -3.704183; 40.446977, -3.704395; 40.446914, -3.704757;
+}}
+|depósitos=C.O. Fuencarral}}
+La línea '''F''' (a efectos de numeración interna, ''91'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que recorre la [[Ciudad Universitaria de Madrid]] y la une con la [[Estación de Cuatro Caminos|Glorieta de Cuatro Caminos]].
+
+== Características ==
+Como todas las líneas universitarias, ésta es una línea corta que vertebra la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] saliendo de [[Estación de Cuatro Caminos|Cuatro Caminos]] por la avenida de la Reina Victoria.
+
+La línea tiene recorridos diferentes en cada sentido, así cuando se dirige a la Facultad de Filosofía B, la línea rodea el Paraninfo, mientras que en dirección a Cuatro Caminos no pasa por el mismo. De igual manera, la bajada y la subida desde el final de la [[avenida de Reina Victoria]] a la [[Ciudad Universitaria de Madrid]] se hacen por diferentes vías.
+
+En septiembre de 2009, el horario de la línea se recortó, de modo que ahora ya no circula los sábados por la tarde.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a jueves lectivos'''
+|-
+| De 07:00 a 14:00 || cada 4-7 minutos
+|-
+| De 14:00 a 20:00 || cada 6-8 minutos
+|-
+|De 20:00 a 22:00
+|cada 9-18 minutos
+|- align="center"
+| colspan="2" | '''Viernes lectivos'''
+|-
+| De 07:00 a 14:00 || cada 5-9 minutos
+|-
+| De 14:00 a 20:00 || cada 10-14 minutos
+|-
+|De 20:00 a 22:00
+|cada 13-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Ciudad Universitaria ===
+En dirección a la Facultad de Filosofía B desde [[Estación de Cuatro Caminos|Cuatro Caminos]], la línea F sale desde la dársena situada en el centro de la avenida de la Reina Victoria directamente a la avenida que recorre hasta desviarse a la derecha por la calle Beatriz de Bobadilla.
+
+Tras recorrer esta calle en su totalidad, se incorpora al Paseo Juan XXIII para inmediatamente girar a la izquierda por la calle Ramiro de Maeztu, por la que baja hacia la Ciudad Universitaria saliendo al final de ésta a la calle José Antonio Novais, que pasa junto a las Facultades de Ciencias Geológicas y Biológicas.
+
+A continuación, gira a la derecha por la avenida Complutense rodeando el Paraninfo. En este tramo da servicio a las facultades de Mátemáticas, Química y Física, las escuelas de [[E.T.S.I. Telecomunicación (Universidad Politécnica de Madrid)|Telecomunicaciones]] e [[Facultad de Informática (Universidad Complutense de Madrid)|Informática]] y las facultades de Derecho y Filosofía y Filología.
+
+Al final del rodeo del Paraninfo gira a la derecha hacia la calle Profesor Aranguren para dar servicio a la escuela de [[E.T.S.I. Caminos, Canales y Puertos (Universidad Politécnica de Madrid)|Caminos, Canales y Puertos]] y finalmente a la facultad de [[Facultad de Geografía e Historia (Universidad Complutense de Madrid)|Geografía e Historia]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Universitaria'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2480}} || CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1418}} || Cruz Roja || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|1416}} || Ibáñez Ibero || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2712}} || Beatriz de Bobadilla || {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|3278}} || Ramiro de Maeztu-Juan XXIII || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|5140}} || Ramiro de Maeztu-Bernardo Torre Rojas || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|3292}} || Ingeniería de Montes y Medio Natural || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|3274}} || Ciencias Biológicas y Geológicas || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1693}} || Paraninfo-Matemáticas || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|4285}} || Paraninfo-Telecomunicaciones || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|5370}} || Paraninfo-Informática || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|1696}} || Paraninfo-Derecho || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1694}} || Paraninfo-Filosofía || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|4287}} || Escuela de Caminos || {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|4289}} || Filosofía B || {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|4290}} || CIUDAD UNIVERSITARIA || {{Línea/EMT Madrid|G}} || ||
+|}
+
+=== Sentido Cuatro Caminos ===
+[[Archivo:Guzmán el Bueno Autobuses.svg|thumb|Mapa zonal de la estación de metro de [[Estación de Guzmán el Bueno|Guzmán el Bueno]] con los recorridos de las líneas de autobuses, entre las que aparece el '''F'''.|200px]]
+La línea, en sentido [[estación de Cuatro Caminos|Cuatro Caminos]], inicia su recorrido en la calle Profesor Aranguren junto a la Facultad de Geografía e Historia, y la recorre dando servicio también a la escuela de [[E.T.S.I. Caminos, Canales y Puertos (Universidad Politécnica de Madrid)|Caminos, Canales y Puertos]].
+
+Al acabar la calle Profesor Aranguren, continúa recta por su continuación, José Antonio Novais, pasando frente a la Facultad de Ciencias Biológicas y Geológicas. Al final de esta calle gira a la izquierda por la avenida Gregorio del Amo, que recorre en su totalidad hasta la Plaza de la Isla de Alborán, donde continúa su recorrido por la avenida de la Moncloa hasta llegar a la Glorieta del Presidente García Moreno.
+
+En este punto la línea toma la avenida de la Reina Victoria, que recorre en su totalidad hasta llegar a la Glorieta de Cuatro Caminos, en la que da la vuelta para colocarse en la dársena central de la avenida donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4290}} || CIUDAD UNIVERSITARIA || {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|4288}} || Escuela de Caminos || {{Línea/EMT Madrid|G}} || ||
+|-
+| {{Parada CRTM|4291}} || Avenida Complutense-Jardín Botánico || || ||
+|-
+| {{Parada CRTM|3273}} || Ciencias Biológicas y Geológicas || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|3276}} || Gregorio del Amo || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|5316}} || Vicente Aleixandre || || {{FFCC|MM 6|M}} <small>[[Estación de Vicente Aleixandre|Vicente Aleixandre]]</small> ||
+|-
+| {{Parada CRTM|185}} || Metro Guzmán el Bueno || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small> ||
+|-
+| {{Parada CRTM|1415}} || Ibáñez Ibero || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|C1}} || || [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|1417}} || Cruz Roja || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|C1}} || ||
+|-
+| {{Parada CRTM|4284}} || Cuatro Caminos ''(solo descenso)'' || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|127}} || rowspan=2 | {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px]]
+|-
+| {{Parada CRTM|2480}} || CUATRO CAMINOS ||
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|F]]

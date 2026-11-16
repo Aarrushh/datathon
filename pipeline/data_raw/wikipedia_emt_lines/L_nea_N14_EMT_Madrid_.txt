@@ -1,0 +1,339 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = EMT desvía 39 líneas y reubica la cabecera de los búhos por la manifestación del Orgullo 2018 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Arganzuela]] y [[Villaverde (Madrid)|Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = Villaverde Alto
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 31 (Ida)<br/>35 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6514H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6514H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_514___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN14.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|anterior=[[Línea N13 (EMT Madrid)]]|siguiente=[[Línea N15 (EMT Madrid)]]
+|imagen2=Madrid 00 45 18 956000.jpeg|tamaño_imagen=275px|tamaño_imagen2=275px}}
+La línea '''N14''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con [[Villaverde Alto]]. Su recorrido es en gran parte similar al que realizan las líneas diurnas 18 y 22.
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Esta línea circula hasta Villaverde Alto.
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Villaverde Alto'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Villaverde Alto > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Villaverde Alto'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Villaverde Alto > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villaverde Alto ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Villaverde Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|76}}|| BANCO DE ESPAÑA ||{{Línea/EMT Madrid N|N13}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|77}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|1167}} || Reina Sofía || ||
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|1926}} || Palos de la Frontera || ||{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+| {{Parada CRTM|1927}} || Santa María de la Cabeza || {{Línea/Interurbanos Madrid N|463}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}} ||
+|
+|-
+| {{Parada CRTM|1931}} || Jaime El Conquistador-Embajadores || ||
+|
+|-
+| {{Parada CRTM|1933}} || Jaime El Conquistador || ||
+|
+|-
+| {{Parada CRTM|1122}}|| Casa del Reloj || {{Línea/EMT Madrid N|N12}} ||
+|
+|-
+| {{Parada CRTM|1124}}|| Legazpi-Matadero  || {{Línea/EMT Madrid N|N12}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N12, N13 y N14|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|5718}}|| Glorieta de Cádiz  || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} ||
+|
+|-
+| {{Parada CRTM|5719}}|| Almendrales  || {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>
+|
+|-
+| {{Parada CRTM|5720}}|| Avenida de Córdoba  || {{Línea/EMT Madrid N|N13}} || 
+|
+|-
+| {{Parada CRTM|1132}}|| Hospital 12 de Octubre  || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>
+|
+|-
+| {{Parada CRTM|1135}}|| San Fermín-Orcasur  || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small>
+|
+|-
+| {{Parada CRTM|1137}}|| Avenida de Andalucía-Avenida los Rosales  || {{Línea/EMT Madrid N|N13}} ||
+|
+|-
+| {{Parada CRTM|1139}}|| Verbena de la Paloma-La Chulapona  || ||
+|
+|-
+| {{Parada CRTM|1143}}|| Bohemios-La del Manojo de Rosas  || ||
+|
+|-
+| {{Parada CRTM|1145}}|| La del Manojo de Rosas-Anoeta  || ||
+|
+|-
+| {{Parada CRTM|1189}}|| Virgen de los Desamparados-Totanes  || ||
+|
+|-
+| {{Parada CRTM|1191}}|| Alcocer-Paseo Talleres  || ||
+|
+|-
+| {{Parada CRTM|1193}}|| Puente Alcocer  || ||{{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small>
+|
+|-
+| {{Parada CRTM|1195}}|| Junta Municipal Villaverde  || ||
+|
+|-
+| {{Parada CRTM|1196}} || Villaverde Alto  || ||
+|
+|-
+| {{Parada CRTM|2179}}|| Alberto Palacios-Aladierna  || ||
+|
+|-
+| {{Parada CRTM|2181}}|| Alberto Palacios-Juan Peñalver  || ||
+|
+|-
+| {{Parada CRTM|2857}} || Astillero  || ||
+|
+|-
+| {{Parada CRTM|3901}} || Villaverde Alto Cercanías || || {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small>
+|
+|-
+| {{Parada CRTM|2852}} || Domingo Párraga-Real de Pinto || ||
+|
+|-
+| {{Parada CRTM|2848}} || VILLAVERDE ALTO (C/ Resina) || ||
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|2848}} || VILLAVERDE ALTO (C/ Resina) || ||
+|
+|-
+| {{Parada CRTM|2851}} || Domingo Párraga-Real de Pinto || ||
+|
+|-
+| {{Parada CRTM|3900}} || Villaverde Alto Cercanías || || {{FFCC|MM 3|M}} {{FFCC|CM 4}} {{FFCC|CM 5}} <small>[[Estación de Villaverde Alto|Villaverde Alto]]</small>
+|
+|-
+| {{Parada CRTM|2856}} || Astilleros || ||
+|
+|-
+| {{Parada CRTM|5211}}|| Alberto Palacios-Ferroviarios || ||
+|
+|-
+| {{Parada CRTM|5214}} || Ferroviarios || ||
+|
+|-
+| {{Parada CRTM|2813}} || Villalonso-Puebla de Sanabria || ||
+|
+|-
+| {{Parada CRTM|2811}} || Junta Municipal Villaverde || ||
+|
+|-
+| {{Parada CRTM|1194}} || Puente Alcocer || ||{{FFCC|CM 5}} <small>[[Estación de Puente Alcocer|Puente Alcocer]]</small>
+|
+|-
+| {{Parada CRTM|1192}} || Alcocer-Paseo Talleres || ||
+|
+|-
+| {{Parada CRTM|1190}}|| Virgen de los Desamparados-Totanes || ||
+|
+|-
+| {{Parada CRTM|1146}}|| Anoeta-Arechavaleta || ||
+|
+|-
+| {{Parada CRTM|1147}}|| Alegría de la Huerta-Anoeta || ||
+|
+|-
+| {{Parada CRTM|1148}}|| Alegría de la Huerta-Bohemios || ||
+|
+|-
+| {{Parada CRTM|1140}}|| Verbena de la Paloma-La Chulapona || ||
+|
+|-
+| {{Parada CRTM|4728}}|| Avenida de Andalucía-Centro Comercial || {{Línea/EMT Madrid N|N13}} ||
+|
+|-
+| {{Parada CRTM|1138}}|| Avenida de Andalucía-Avenida los Rosales || {{Línea/EMT Madrid N|N13}} ||
+|
+|-
+| {{Parada CRTM|1136}}|| San Fermín-Orcasur  || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small>
+|
+|-
+| {{Parada CRTM|1134}}|| Avenida de Andalucía-San Fermín  || {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} ||
+|
+|-
+| {{Parada CRTM|5380}}|| Hospital 12 Octubre || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>
+|
+|-
+| {{Parada CRTM|5702}}|| Avenida de Córdoba || {{Línea/EMT Madrid N|N13}} ||
+|
+|-
+| {{Parada CRTM|5703}}|| Almendrales || {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small>
+|
+|-
+| {{Parada CRTM|5704}}|| Glorieta de Cádiz || {{Línea/EMT Madrid N|N13}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} ||
+|
+|-
+| {{Parada CRTM|1125}}|| Legazpi-Matadero || {{Línea/EMT Madrid N|N12}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N12, N13 y N14|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|1123}}|| Casa del Reloj || {{Línea/EMT Madrid N|N12}} ||
+|
+|-
+| {{Parada CRTM|1934}} || Jaime El Conquistador || ||
+|
+|-
+| {{Parada CRTM|1932}} || Jaime El Conquistador-Embajadores || ||
+|
+|-
+| {{Parada CRTM|1929}} || Santa María de la Cabeza || ||
+|
+|-
+| {{Parada CRTM|1930}} || Ferrocarril || || {{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias]]</small> <small>{{FFCC|CM 10}} [[Estación de Delicias (Cercanías Madrid)|Delicias]]</small>
+|
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N807}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+|{{Parada CRTM|89}}
+|Delicias-Atocha
+|
+|
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|76}}|| BANCO DE ESPAÑA ||{{Línea/EMT Madrid N|N13}}
+| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Almendrales Autobuses.svg|Mapa zonal de la [[estación de Almendrales]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''N14'''.
+Archivo:Villaverde Alto Autobuses.svg|Mapa zonal de la [[estación de Villaverde Alto]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''N14'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N14]]

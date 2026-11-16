@@ -1,0 +1,229 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 134 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Montecarmelo]]
+|por = el [[El Pilar (Madrid)|Barrio del Pilar]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,3 km (Ida)<br/>10,5 km (Vuelta)
+|paradas = 32 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 06:25 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:10 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6134H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6134H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__134___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L134.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=17 de abril de 1980|depósitos=C.O. Sanchinarro}}
+La línea '''134''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Montecarmelo]].
+
+== Características ==
+[[Archivo:EMT - 8503 - Flickr - antoniovera1.jpg|thumb|Autobús de la línea en Plaza de Castilla, 2014]]
+La línea 134 nació como "Pza. Castilla - Viviendas Telefónica", el 17 de abril de 1980, sustituyendo uno de los ramales de la P-24, que era una línea periférica explotada por la empresa TRAPSA.
+
+Cambió su denominación en 1990 a ''Pza. de Castilla - Mirasierra'', pasando por el [[Barrio del Pilar]] y la Ciudad Sanitaria del Hospital La Paz en sentido Plaza de Castilla.
+
+El 23 de octubre de 2007 se amplió la línea hasta [[Montecarmelo]], y en diciembre de 2009 se reubicó su cabecera en Plaza de Castilla en la isla 4 del intercambiador situada en superficie.
+
+Comparte origen y destino con la línea [[Línea 178 (EMT Madrid)|178]], sin embargo la 134 pasa por el barrio del Pilar y la zona central de Mirasierra, en vez de usar la [[M-607]] como la 178, que únicamente cubre un poco de la zona norte de Mirasierra antes de meterse en Montecarmelo.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00  || cada 9-15 minutos
+|-
+| De 08:00 a 20:00 || cada 8-13 minutos
+|-
+| De 20:00 a 23:00 || cada 9-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 19-25 minutos
+|-
+| De 10:00 a 21:00 || cada 19-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 19-27 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 23-33 minutos
+|-
+| De 09:00 a 23:00 || cada 24-27 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Montecarmelo ===
+La línea inicia su recorrido en la dársena 46 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]]. Desde aquí sale al [[Paseo de la Castellana]] en dirección norte, circulando por el mismo hasta la intersección con la avenida de Monforte de Lemos, a la que se incorpora girando a la izquierda.
+
+La línea recorre esta avenida hasta llegar a la intersección con la calle Ginzo de Limia, que toma girando a la derecha. Circula a continuación por esta calle hasta el final, girando a la izquierda para tomar la avenida del Cardenal Herrera Oria. Circula entonces por ésta hasta girar a la derecha para tomar la calle de La Masó, entrando en [[Mirasierra]].
+
+Una vez en Mirasierra, la línea circula por las calles de La Masó, Cerro del Castañar, Moralzarzal, de nuevo La Masó y Costa Brava, saliendo de [[Mirasierra]] tras girar en esta calle a la izquierda para entrar en [[Montecarmelo]] por la calle del Monasterio de las Huelgas.
+
+Al final de la calle Monasterio de las Huelgas, la línea gira a la derecha para circular por la avenida del Monasterio de Silos, que recorre hasta el final, tomando la avenida del Monasterio de El Escorial, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Montecarmelo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5610}}|| PLAZA CASTILLA (intercambiador - dársena 46) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}} || Castellana-José Vasconcelos|| {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|3826}} || Castellana-Ravel || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1489}} || Cuatro Torres ||{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|1732}} || Monforte de Lemos-Parque Norte || {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|4651}} || Monforte de Lemos-Polideportivo || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1734}} || Monforte de Lemos-Puentecesures || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1736}} || Monforte de Lemos-Parque Bomberos || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1544}}|| Ginzo de Limia-La Vaguada || {{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|5329}}|| Reales Academias-IMSERSO ||{{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|1546}}|| Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid|49}} {{Línea/Interurbanos Madrid|815}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1548}}|| Metro Herrera Oria ||{{Línea/EMT Madrid|49}} {{Línea/Interurbanos Madrid|815}} || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4730}}|| Herrera Oria-Roda de Bará|| {{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|1739}} || Herrera Oria-La Masó || || ||
+|-
+| {{Parada CRTM|1741}} || La Masó-Saloú || || ||
+|-
+| {{Parada CRTM|1743}} || Ruber Internacional || || ||
+|-
+| {{Parada CRTM|1745}} || Cerro del Castañar ||{{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|4968}} || Mirasierra ||{{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1749}} || La Masó-Moralzarzal || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1751}} || La Masó-Nuria || || ||
+|-
+| {{Parada CRTM|1753}} || La Masó-Marbella || || ||
+|-
+| {{Parada CRTM|1762}}|| Costa Brava-La Masó || {{Línea/EMT Madrid|178}} || ||
+|-
+| {{Parada CRTM|1760}}|| Costa Brava-Fuenfría || {{Línea/EMT Madrid|178}} || ||
+|-
+| {{Parada CRTM|3623}}|| Paco de Lucía ||{{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}} || {{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small> ||
+|-
+| {{Parada CRTM|3634}}|| Monasterio Huelgas-Monasterio Paular || {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|2864}}|| Monasterio Silos-Monasterio Huelgas || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|2968}}|| Monasterio Silos-Monasterio Montesclaros || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|2970}}|| Monasterio Silos-Avenida Montecarmelo || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|1021}}|| Metro Montecarmelo ||{{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| {{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small> ||
+|-
+| {{Parada CRTM|1022}}|| Monasterio Silos-Monasterio Liébana || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|1025}}|| Monasterio Silos-Monasterio Sobrado || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3279}}|| MONTECARMELO (C/ Monasterio de Arlanza) ||{{Línea/EMT Madrid|178}} || ||
+|}
+
+=== Sentido Plaza de Castilla ===
+La línea empieza su recorrido en la avenida del Monasterio de El Escorial, circulando por ésta hasta girar a la izquierda por la avenida del Santuario de Valverde. Recorre esta avenida hasta el final, girando a la izquierda de nuevo por la avenida del Monasterio de Silos, que abandona en la siguiente intersección girando a la derecha por la calle de Monasterio de las Huelgas.
+
+A través de esta calle, la línea sale de [[Montecarmelo]] y entra en [[Mirasierra]] girando a la izquierda por la calle Costa Brava. Desde este punto el recorrido de vuelta es igual al de ida pero en sentido contrario (La Masó, Moralzarzal, Cerro del Castañar, La Masó, Avda. Cardenal Herrera Oria, Ginzo de Limia y Avda. Monforte de Lemos) hasta llegar a la intersección de la avenida de Monforte de Lemos con la calle Pedro Rico.
+
+En este punto, gira a la izquierda para tomar la calle Pedro Rico, atravesando la Ciudad Sanitaria La Paz por esta calle y Arzobispo Morcillo, al final de la cual sale al [[Paseo de la Castellana]], por el que circula hasta llegar a su cabecera, en el [[Estación de Plaza de Castilla|intercambiador de Plaza de Castilla]].
+
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros 
+|-
+| {{Parada CRTM|3279}}|| MONTECARMELO (C/ Monasterio de Arlanza) ||{{Línea/EMT Madrid|178}} || ||
+|-
+| {{Parada CRTM|1026}}|| Monasterio Escorial-Monasterio Sobrado || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|1028}}|| Monasterio Escorial-Monasterio Liébana || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|1029}}|| Metro Montecarmelo ||{{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| {{FFCC|MM 10|M}} <small>[[Estación de Montecarmelo|Montecarmelo]]</small>||
+|-
+| {{Parada CRTM|3626}}|| Monasterio Escorial-Avenida Montecarmelo || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3628}}|| Monasterio Escorial-Montesclaros || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3627}}|| Monasterio Escorial-Monasterio Huelgas || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3625}}|| Santuario Valverde-Monasterio Silos || {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3624}}|| Monasterio Huelgas-Monasterio Silos || {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3635}}|| Monasterio Huelgas.Monasterio Paular || {{Línea/EMT Madrid|178}}|| ||
+|-
+|{{Parada CRTM|3622}}
+|Paco de Lucía
+|{{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|178}}
+|{{FFCC|MM 9|M}} <small>[[Estación de Paco de Lucía|Paco de Lucía]]</small> {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Paco de Lucía|Mirasierra-Paco de Lucía]]</small>
+|
+|-
+| {{Parada CRTM|1759}}|| Costa Brava-Fuenfría || {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|1761}}|| Costa Brava-La Masó || {{Línea/EMT Madrid|178}}|| ||
+|-
+| {{Parada CRTM|3996}}|| La Masó-Marbella || || ||
+|-
+| {{Parada CRTM|1752}}|| La Masó-Nuria || || ||
+|-
+| {{Parada CRTM|3296}}|| La Masó-Moralzarzal || {{Línea/EMT Madrid|133}}|| ||
+|-
+| {{Parada CRTM|1748}}|| Moralzarzal || || ||
+|-
+| {{Parada CRTM|1746}}|| Cerro del Castañar || || ||
+|-
+| {{Parada CRTM|1744}}|| Ruber Internacional || || ||
+|-
+| {{Parada CRTM|1742}}|| La Masó-Saloú || || ||
+|-
+| {{Parada CRTM|1740}}|| Herrera Oria-Ventisquero de la Condesa || || ||
+|-
+| {{Parada CRTM|1549}}|| Metro Herrera Oria ||{{Línea/EMT Madrid|49}} {{Línea/Interurbanos Madrid|815}}|| {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1547}}|| Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid|49}} {{Línea/Interurbanos Madrid|815}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5330}}|| Reales Academias-IMSERSO ||{{Línea/EMT Madrid|49}}|| ||
+|-
+| {{Parada CRTM|1545}}|| Ginzo de Limia-La Vaguada || {{Línea/EMT Madrid|49}}|| ||
+|-
+| {{Parada CRTM|3392}}|| Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1737}}|| Monforte de Lemos-Parque Bomberos || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1735}}|| Monforte de Lemos-Puentecesures || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1733}}|| Monforte de Lemos-Parque Norte || {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|5363}}|| Hospital La Paz-Maternidad || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1640}}|| Hospital La Paz ||{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|3932}}|| Castellana-Cuatro Torres ||{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|3933}}|| Cuatro Torres ||{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1526}}|| Castellana-Luis Esteban || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1527}}|| Castellana-Matilde Landa || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|5610}}|| PLAZA CASTILLA (intercambiador - dársena 46) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|134]]

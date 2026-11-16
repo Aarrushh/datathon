@@ -1,0 +1,207 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 64 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]
+|fin = [[Estación de Pitis|Pitis]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,9 km (Ida)<br/>9,4 km (Vuelta)
+|paradas = 30 (Ida)<br/>26 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6064H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6064H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__64___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L64.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Fuencarral|inauguración=26 de abril de 1971}}
+La línea '''64''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Glorieta de Cuatro Caminos]] con la estación de [[Estación de Pitis|Pitis]].
+
+== Características ==
+Esta línea comunica la estación de [[Estación de Pitis|Pitis]] y el área residencial de [[Arroyo del Fresno]] con el barrio de Valdezarza y una pequeña parte del barrio de [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] ([[Moncloa-Aravaca]]), además de con el barrio de Bellas Vistas ([[Tetuán (Madrid)|Tetuán]]). Entre las dos líneas que prestan servicio a [[Arroyo del Fresno]] es la que más se acerca al centro de [[Madrid]].
+
+Es la única línea que recorre entera en uno de los sentidos la calle Francos Rodríguez.
+
+Tiene su origen en la línea de tranvías número 3 Cuatro Caminos - Peña Grande,<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> posteriormente el 15 de agosto de 1965 se renumera la línea como 73 y pasa a ser servidas por tranvías modernos PCC. El 27 de agosto de 1967, la línea 73 acorta su recorrido a Estrecho, al eliminarse la circulación tranviaria entre Cuatro Caminos y Estrecho. El 26 de abril de 1971 fue suprimida la línea de tranvía y sustituida por esta línea 64 de autobús, con un recorrido similar.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2010/05/el-tranvia-de-la-paloma-iii.html|título=El tranvía de la Paloma (III)|fechaacceso=6 de agosto de 2020}}</ref>
+
+Con el fin de ampliar la cobertura de servicio de transporte público en la zona de Arroyo del Fresno, el día 24 de julio de 2004 la línea prolongó su recorrido (en sentido Arroyo de Fresno)  desde su cabecera en Gta. Pradera de los Corralillos continuando por C/ Senda del Infante a Gta. Pradera de las Vaquerizas, donde estableció su nueva cabecera. En sentido Glorieta Cuatro Caminos desde Gta. Pradera de las Vaquerizas continuó por C/ Senda del Infante, Gta. Pradera de los Corralillos a su ruta habitual.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=131|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=10 de agosto de 2004|sitioweb=web.archive.org|fechaarchivo=10 de agosto de 2004|urlarchivo=https://web.archive.org/web/20040810125734/http://www.emtmadrid.es/novelties/novelties.html?id=131|deadurl=}}</ref> El 24 de octubre de 2016 la línea amplió su recorrido en la cabecera norte, hasta la estación de Pitis.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 05:00 a 07:00 || cada 10-17 minutos
+|-
+| De 07:00 a 19:00 || cada 9-12 minutos
+|-
+|De 19:00 a 23:00
+|cada 10-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 05:00 a 09:00 || cada 15-23 minutos
+|-
+| De 09:00 a 22:00 || cada 13-17 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 18-24 minutos
+|-
+| De 10:00 a 22:00 || cada 15-20 minutos
+|-
+|De 22:00 a 23:00
+|cada 17-28 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Pitis ===
+La línea inicia su recorrido en la [[Estación de Cuatro Caminos|Glorieta de Cuatro Caminos]], desde la cual sale por la [[Calle de Bravo Murillo|calle Bravo Murillo]] hacia el norte, circulando por la misma hasta la intersección con la calle Lope de Haro, donde gira a la izquierda para incorporarse a ella.
+
+La línea recorre entera la calle Lope de Haro desembocando en la calle Francos Rodríguez, que recorre hasta el final, pasado el parque de la Dehesa de la Villa. En ese punto sigue de frente por la calle Antonio Machado hasta llegar a la intersección con la calle Isla de Oza, por la cual se adentra en la Colonia Puerta de Hierro. Dentro de esta colonia circula por esta calle y posteriormente gira a la derecha circulando por la calle de Nueva Zelanda y su continuación, la calle de Juan José López Ibor, hasta salir de la colonia al llegar al final de esta calle y girar a la derecha para tomar la calle Doctor Ramón Castroviejo.
+
+Por esta calle circula hasta llegar a la Glorieta de Mariano Salvador Maella, donde toma la calle Joaquín Lorenzo, girando a la derecha unos m más allá para circular por la calle Islas Aleutianas. Recorre entera la calle Islas Aleutianas, al final de la cual se incorpora a la avenida del Cardenal Herrera Oria.
+
+Por esta avenida circula hasta la intersección con la avenida del Ventisquero de la Condesa, donde gira a la izquierda incorporándose a esta y entrando en el área residencial de [[Arroyo del Fresno]] por dicha avenida, que recorre hasta la intersección con la calle Valle de Enmedio, donde gira a la izquierda para tomar esta, que recorre hasta la Glorieta de la Pradera de los Corralillos, donde sale por la Senda del Infante hasta llegar a la Glorieta de la Pradera de las Vaquerizas, la cual atraviesa siguiendo la calle Senda del Infante hasta llegar a la Glorieta de Olga Ramos, la cual atraviesa para continuar por la calle María Casares hasta la estación de Pitis donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pitis '''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1566}} || CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1568}} || Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1569}} || Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1571}} || Estrecho || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small> ||
+|-
+| {{Parada CRTM|1572}} || Bravo Murillo-Lope de Haro || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1573}} || Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1575}} || Francos Rodríguez-Numancia || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}} || ||
+|-
+| {{Parada CRTM|1577}} || Metro Francos Rodríguez || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1579}} || Instituto La Paloma || || ||
+|-
+| {{Parada CRTM|1581}} || Francos Rodríguez-Antonio Machado || || ||
+|-
+| {{Parada CRTM|1583}} || Antonio Machado-Martín Alzaga || || ||
+|-
+| {{Parada CRTM|1585}} || Isla de Oza-Aurora || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1587}} || Nueva Zelanda-Ruperto Andrés || || ||
+|-
+| {{Parada CRTM|1589}} || López Ibor-Isla Cristina || || ||
+|-
+| {{Parada CRTM|1591}} || Doctor Castroviejo-López Ibor || || ||
+|-
+| {{Parada CRTM|3733}} || Joaquín Lorenzo-Doctor Castroviejo || {{Línea/EMT Madrid|42}} || ||
+|-
+|{{Parada CRTM|51244}}
+|Joaquín Lorenzo-Islas Marquesas
+|{{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}}
+|
+|
+|-
+| {{Parada CRTM|5950}}|| Islas Aleutianas-Joaquín Lorenzo || || ||
+|-
+| {{Parada CRTM|1594}}|| Islas Aleutianas-Herrera Oria || || ||
+|-
+| {{Parada CRTM|1354}}|| Herrera Oria-Islas Marquesas || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|5456}}|| Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}}|| ||
+|-
+| {{Parada CRTM|1356}}|| Herrera Oria-Isla de Arosa || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}|| {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small>||
+|-
+| {{Parada CRTM|1565}}|| Lacoma || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|124}}|| ||
+|-
+| {{Parada CRTM|1595}}|| Herrera Oria-Ventisquero de la Condesa || || ||
+|-
+| {{Parada CRTM|1563}}|| Ventisquero de la Condesa-Cerro Minguete || || ||
+|-
+| {{Parada CRTM|4436}}|| Pradera de Corralillos || || ||
+|-
+| {{Parada CRTM|4402}}|| Pradera de Vaquerizas || || ||
+|-
+| {{Parada CRTM|4404}}|| Senda del Infante-Olga Ramos|| || ||
+|-
+| {{Parada CRTM|4282}}|| Estación de Pitis ''(solo descenso)''||{{Línea/EMT Madrid|82}}|| rowspan="2" |{{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4292}}|| PITIS (C/ María Casares)||{{Línea/EMT Madrid|82}} 
+|}
+
+=== Sentido Cuatro Caminos ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario excepto en tres puntos:
+* Circula por la calle Cerro Minguete en vez de Valle de Enmedio.
+* Al final de su paso por la calle Islas Aleutianas, la línea toma directamente la calle Juan José López Ibor, sin pasar por la calle del Doctor Ramón Castroviejo y la Glorieta de Mariano Salvador Maella.
+* En lugar de circular por la calle Lope de Haro, recorre la calle Francos Rodríguez hasta que desemboca en la [[calle de Bravo Murillo]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Cuatro Caminos'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4292}} || PITIS (C/ María Casares) || {{Línea/EMT Madrid|82}}|| {{FFCC|MM 7|M}} {{FFCC|CM 7}} {{FFCC|CM 8}} [[Estación de Pitis|<small>Pitis</small>]]||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4405}} || Senda del Infante-Olga Ramos|| {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|170}}|| ||
+|-
+| {{Parada CRTM|4403}} || Pradera de Vaquerizas || || ||
+|-
+| {{Parada CRTM|1560}} || Pradera de Corralillos || || ||
+|-
+| {{Parada CRTM|1559}} || Senda del Infante-Cerro Minguete || {{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|1597}} || Ventisquero de la Condesa-Cerro Minguete || || ||
+|-
+| {{Parada CRTM|1596}} || Herrera Oria-Ventisquero de la Condesa || || ||
+|-
+| {{Parada CRTM|1357}} || Herrera Oria-Isla de Arosa || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1355}} || Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|5652}} || Herrera Oria-Islas Marquesas|| {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1598}} || Islas Aleutianas-Herrera Oria || || ||
+|-
+| {{Parada CRTM|5996}}|| López Ibor-Joaquín Lorenzo || {{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1592}}|| Doctor Castroviejo-López Ibor || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1590}}|| López Ibor-Isla Cristina || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1588}}|| Nueva Zelanda-Ruperto Andrés || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|5628}}|| Sainz de Robles-Antonio Machado || {{Línea/EMT Madrid|137}}|| ||
+|-
+| {{Parada CRTM|1584}}|| Antonio Machado-Martín Alzaga || || ||
+|-
+| {{Parada CRTM|1582}}|| Francos Rodríguez-Antonio Machado || || ||
+|-
+| {{Parada CRTM|1580}}|| Instituto La Paloma || || ||
+|-
+| {{Parada CRTM|1578}}|| Metro Francos Rodríguez || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|132}}|| {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1576}}|| Francos Rodríguez-Numancia || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1574}}|| Francos Rodríguez-Villaamil || {{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1599}}|| Estrecho || {{Línea/EMT Madrid|128}}|| {{FFCC|MM 1|M}} <small>[[Estación de Estrecho|Estrecho]]</small>||
+|-
+| {{Parada CRTM|1570}}|| Teruel || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1600}}|| Alvarado || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|128}}|| {{FFCC|MM 1|M}} <small>[[Estación de Alvarado|Alvarado]]</small>||
+|-
+| {{Parada CRTM|1566}}|| CUATRO CAMINOS || || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|64]]

@@ -1,0 +1,37 @@
+{
+ "query": "Avenida de las Trece Rosas, 28017 Madrid, España",
+ "results": [
+  {
+   "place_id": 294229782,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 77091215,
+   "lat": "40.4228975",
+   "lon": "-3.6479337",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053419141680018274,
+   "addresstype": "tertiary",
+   "name": "Avenida de las Trece Rosas",
+   "display_name": "Avenida de las Trece Rosas, La Elipa, Ventas, Ciudad Lineal, Madrid, Comunidad de Madrid, 28017, España",
+   "address": {
+    "road": "Avenida de las Trece Rosas",
+    "quarter": "La Elipa",
+    "suburb": "Ciudad Lineal",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28017",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.4188701",
+    "40.4269133",
+    "-3.6491662",
+    "-3.6469595"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N13 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]],  [[Arganzuela]], [[Usera]] y [[Villaverde (Madrid)|Villaverde]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = San Cristóbal
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 27 (Ida)<br/>31 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6513H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6513H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_513___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN13.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio}}
+La línea '''N13''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con San Cristóbal. Realiza un recorrido similar al de las líneas 102 (entre Atocha y Méndez Álvaro), 148 (entre Méndez Álvaro y Legazpi), 59 (entre Legazpi y San Cristóbal) y 23 (en su desvío por El Espinillo)
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Esta línea circula hasta San Cristóbal. 
+
+La primitiva línea N13 fue creada en mayo de 1994 en la ampliación de 11 a 20 líneas de la red nocturna de la ciudad, con el recorrido ''Plaza de Cibeles-Carabanchel Bajo'', con un recorrido similar a la actual línea [[Línea N16 (EMT Madrid)|N16]]. La entonces línea [[Línea N10 (EMT Madrid)|N10]] ''Plaza de Cibeles-Colonia San Cristóbal de los Ángeles'' realizaba el recorrido actual de la N13 sin pasar por Méndez Álvaro y teniendo un recorrido en ambos sentidos en el barrio de Villaverde Bajo.
+
+Adoptó su actual recorrido y cabeceras en octubre de 2002 con la ampliación de la red nocturna de 20 a 24 líneas. 
+
+Desde su anterior denominación de N10 en 1994 hasta mayo de 2017 la línea circulaba por el Paseo de las Delicias y la calle Batalla del Salado, hasta que fue modificado su recorrido para prestar servicio al barrio del Planetario, pasando previamente por Méndez Álvaro.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > San Cristóbal'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''San Cristóbal > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > San Cristóbal'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''San Cristóbal > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>40<br>55
+|10<br>25<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|10<br>30<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+== Recorrido y paradas ==
+=== Sentido San Cristóbal ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''San Cristóbal'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] !! Otros
+|-
+| {{Parada CRTM|76}} || Banco de España || Pº Prado-Banco de España || [[Paseo del Prado]] Nº2 || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|77}} || Neptuno || Pza.Cánovas del Castillo || [[Calle de Cervantes]] Nº44 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || ||
+|-
+| {{Parada CRTM|79}} || Museo del Prado-Jardín Botánico || Pº Prado-Pza.Platería Mtnez. || [[Paseo del Prado]] Nº22 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || ||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || Pº Prado-Atocha || [[Paseo del Prado]] Nº48 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || {{FFCC|Andando|20}}{{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}}
+|-
+| {{Parada CRTM|1401}} || Estación de Atocha || Av.Cdad.Barcelona-Estación Atocha || [[Avenida de la Ciudad de Barcelona]] Nº2 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N25}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small> || [[Archivo:Madrid-MetroRENFE.svg|vínculo=|21x21px]] {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/Interurbanos Madrid N|N802}} {{Línea/Interurbanos Madrid N|N803}} {{Línea/Interurbanos Madrid N|N804}}
+|-
+| {{Parada CRTM|5160}} || Metro Menéndez Pelayo || Comercio Nº 2 || Calle del [[Comercio]] Nº2 || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small> ||
+|-
+| {{Parada CRTM|3913}} || Amanecer en Méndez Álvaro || Plaza Amanecer en Méndez Álvaro || [[Calle de Méndez Álvaro]] Nº40 || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1967}} || Méndez Álvaro-REPSOL || Méndez Álvaro-Meneses || [[Calle de Méndez Álvaro]] Nº54 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1969}} || Metro Méndez Álvaro || Méndez Álvaro-Pedro Bosch || [[Calle de Méndez Álvaro]] Nº64 || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]]</small> ||
+|-
+| {{Parada CRTM|3366}} || Tierno Galván-Planetario || Av.Planetario-Parque E.Tierno Galván || [[Avenida del Planetario]] Nº12 || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|3360}} || Nudo Sur || Av.Planetario-Embajadores || [[Avenida del Planetario]] Nº34 || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|5512}} || Plaza de Italia || Paseo del Molino-Embajadores || Paseo del Molino Nº19 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|2916}} || Legazpi || PºMolino-Pza.Legazpi || Paseo del Molino Nº3 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid|180}} {{Línea/Interurbanos Madrid|423}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid T|T32}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|N12}}
+|-
+| {{Parada CRTM|5718}} || Glorieta de Cádiz || Avda. Córdoba-Gta.Cádiz || Avenida de [[Córdoba (España)|Córdoba]] Nº2 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || ||
+|-
+| {{Parada CRTM|5719}} || Almendrales || Av.Córdoba-Piedrabuena || Avenida de [[Córdoba (España)|Córdoba]] Nº21 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small> ||
+|-
+| {{Parada CRTM|5720}} || Avenida de Córdoba || Av.Córdoba-Tomelloso || Avenida de [[Córdoba (España)|Córdoba]] Nº27 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} ||  ||
+|-
+| {{Parada CRTM|1132}} || Hospital 12 de Octubre || Av. Córdoba-Hospital 12 de Octubre || Avenida de [[Córdoba (España)|Córdoba]] Nº49 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|N15}}
+|-
+| {{Parada CRTM|1135}} || San Fermín-Orcasur || Av.Andalucía-Av.Poblados || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] S/Nº || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small> ||
+|-
+| {{Parada CRTM|1137}} || Avenida de Andalucía-Avenida los Rosales || Av.Andalucía-Av.Los Rosales || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº32 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} ||  ||
+|-
+| {{Parada CRTM|3195}} || Orovilla-Generosidad || Av.Orovilla-Generosidad || Avenida Orovilla Nº48 || {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|3413}} || Orovilla-Dulzura || Avda.Orovilla-Dulzura || Avenida Orovilla Nº62 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|3414}} || Villafuerte || Villafuerte-Ctra. Villaverde || Calle [[Villafuerte (Valladolid)|Villafuerte]] Nº23 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1794}} || Carretera de Vallecas-Sáhara || Ctra. Villaverde a Vallecas-Sáhara || Carretera de [[Villaverde]] a [[Vallecas]] Nº10 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1176}} || Villaverde Cruce || Av.Andalucía-Alcocer || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº38 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo-Cruce|Villaverde Bajo-Cruce]]</small> || {{FFCC|Andando|20}}{{Línea/Interurbanos Madrid N|N403}}
+|-
+| {{Parada CRTM|1178}} || María Droc-San Dalmacio || María Droc-San Dalmacio || Paseo de María Droc Nº2 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de San Cristóbal|San Cristóbal]]</small> ||
+|-
+| {{Parada CRTM|1179}} || Burjasot || Burjasot-Beniferri || Calle [[Burjasot]] Nº4 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} ||  ||
+|-
+| {{Parada CRTM|1180}} || San Cristóbal || Godella Nº70 || Calle [[Godella]] Nº70 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} ||  ||
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] !! Otros
+|-
+| {{Parada CRTM|1180}} || San Cristóbal || Godella Nº70 || Calle [[Godella]] Nº70 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} ||  ||
+|-
+| {{Parada CRTM|1180}} || Rocafort-Moncada || Rocafort-Moncada || Calle [[Rocafort (Valencia)|Rocafort]] S/Nº || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de San Cristóbal|San Cristóbal]]</small> ||
+|-
+| {{Parada CRTM|1177}} || Villaverde Cruce || Av.Andalucía-Dulzura || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº38 || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} <small>[[Estación de Villaverde Bajo-Cruce|Villaverde Bajo-Cruce]]</small> || {{FFCC|Andando|20}}{{Línea/Interurbanos Madrid N|N403}}
+|-
+| {{Parada CRTM|1440}} || Martínez Seco-Villaverde Cruce || J.José Mtnez.Seco-E.Macarena || Calle de Juan José Martínez Seco Nº4 || {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|123}} {{Línea/Interurbanos Madrid|411}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|1444}} || Martínez Seco-Diamante || J.José Mtnez.Seco-Diamante || Calle de Juan José Martínez Seco Nº60 || {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|123}} {{Línea/Interurbanos Madrid|411}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|1446}} || Campos Ibáñez-Martínez Seco || Campos Ibáñez-J.José Mtnez.Seco || Calle Campos Ibáñez Nº6 || {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|1446}} || Pilar Lorengar-Andrea Jordán || Pilar Lorengar-Andrea Jordán || Calle de [[Pilar Lorengar]] Nº9 || {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|3415}} || Villafuerte || Villafuerte-Crta.Villaverde a Vallecas || Calle Villafuerte Nº2 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|3200}} || Orovilla-Dulzura || Av.Orovilla-Dulzura || Avenida Orovilla Nº55 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|3196}} || Orovilla-Generosidad || Av.Orovilla-Generosidad || Avenida Orovilla Nº49 || {{Línea/EMT Madrid|123}} {{Línea/EMT Madrid N|N13}} || || 
+|-
+| {{Parada CRTM|4728}} || Avenida de Andalucía-Centro Comercial || Avda. Andalucía-Unanimidad || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº38 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} || || 
+|-
+| {{Parada CRTM|1138}} || Avenida de Andalucía-Avenida los Rosales || Av.Andalucía-Av.Los Rosales || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] S/Nº || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} ||  ||
+|-
+| {{Parada CRTM|1136}} || San Fermín-Orcasur || Av.Andalucía-Oteiza || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº9 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small> ||
+|-
+| {{Parada CRTM|1134}} || Avenida de Andalucía-San Fermín || Av.Andalucía-Mezquita || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº20 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} ||
+|-
+| {{Parada CRTM|5380}} || Hospital 12 Octubre || Av.Córdoba-Hospital 12 de Octubre || Avenida de [[Córdoba (España)|Córdoba]] Nº49 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|423}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|429}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} {{Línea/Largo Recorrido VAC|VAC-158}} {{Línea/Largo Recorrido VAC|VAC-231}}|| {{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|N15}}
+|-
+| {{Parada CRTM|5702}} || Avenida de Córdoba || Avda.Córdoba Nº27 || Avenida de [[Córdoba (España)|Córdoba]] Nº25 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} ||  ||
+|-
+| {{Parada CRTM|5703}} || Almendrales || Av.Córdoba Nº19 || Avenida de [[Córdoba (España)|Córdoba]] Nº15 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 3|M}} <small>[[Estación de Almendrales|Almendrales]]</small> ||
+|-
+| {{Parada CRTM|5704}} || Glorieta de Cádiz || Avda. Córdoba-Antonio López || Avenida de [[Córdoba (España)|Córdoba]] Nº3 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/Interurbanos Madrid|421}} {{Línea/Interurbanos Madrid|422}} {{Línea/Interurbanos Madrid|424}} {{Línea/Interurbanos Madrid|426}} {{Línea/Interurbanos Madrid|447}} {{Línea/Interurbanos Madrid|448}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/Interurbanos Madrid N|N401}} {{Línea/Interurbanos Madrid N|N402}} || ||
+|-
+| {{Parada CRTM|3201}} || Legazpi-Paseo del Molino || Paseo del Molino-Plaza Legazpi || Paseo del Molino Nº2 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/Interurbanos Madrid|423}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|N12}}
+|-
+| {{Parada CRTM|5054}} || Plaza de Italia || Pº Molino-Embajadores || Paseo del Molino Nº8 || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|3359}} || Nudo Sur || Av.Planetario-Embajadores || [[Avenida del Planetario]] S/Nº || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|3365}} || Tierno Galván-Planetario || Av. Planetario-Meneses || [[Avenida del Planetario]] Nº13 || {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1970}} || Metro Méndez Álvaro || Méndez Álvaro-Pedro Bosch || [[Calle de Méndez Álvaro]] Nº64 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]]</small> ||
+|-
+| {{Parada CRTM|1968}} || Méndez Álvaro-REPSOL || Méndez Álvaro Nº57 || [[Calle de Méndez Álvaro]] Nº57 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|1971}} || Amanecer en Méndez Álvaro || Méndez Álvaro-Comercio || [[Calle de Méndez Álvaro]] Nº33 || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|5221}} || Méndez Álvaro-Áncora || Méndez Álvaro-Áncora || [[Calle de Méndez Álvaro]] Nº22 || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || ||
+|-
+| {{Parada CRTM|5222}} || Méndez Álvaro-Estación de Atocha || Méndez Álvaro-Murcia || [[Calle de Méndez Álvaro]] Nº14 || {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small> || [[Archivo:Madrid-MetroRENFE.svg|vínculo=|21x21px]]
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || Pº Prado-Atocha || [[Paseo del Prado]] S/Nº || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/Interurbanos Madrid N|N801}} {{Línea/Interurbanos Madrid N|N802}} {{Línea/Interurbanos Madrid N|N803}} {{Línea/Interurbanos Madrid N|N804}} {{Línea/Interurbanos Madrid N|N805}} {{Línea/Interurbanos Madrid N|N806}} {{Línea/Interurbanos Madrid N|N807}}
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || Pº Prado-Pza.Murillo || [[Paseo del Prado]] Nº22 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| ||
+|-
+| {{Parada CRTM|78}}|| Neptuno || Pza.Cánovas del Castillo || [[Plaza de Cánovas del Castillo]] Nº2 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| ||
+|-
+| {{Parada CRTM|76}} || Banco de España || Pº Prado-Banco de España || [[Paseo del Prado]] Nº2 || {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Almendrales Autobuses.svg|Mapa zonal de la [[estación de Almendrales]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''N13'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N13]]

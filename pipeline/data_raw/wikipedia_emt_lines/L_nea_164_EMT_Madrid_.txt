@@ -1,0 +1,265 @@
+{{Ficha de transporte público/Bus|ciudad=[[Madrid]]|distritos=[[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|imagen=EMT Madrid 2080 - Línea 164.jpg|inicio=[[Estación de Moncloa|Moncloa]]|fin=[[El Pardo (Madrid)|El Pardo]]|zonas_tarifarias={{ZtM|A}}|longitud=13,91 km (Ida)<br>13,55 km (Vuelta)|paradas=21 (Ida)<br>18 (Vuelta)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6164H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6164H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__164___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L164.kmz KMZ Rutas CRTM]|circula=Todos los días|estado=En servicio|inauguración=1 de diciembre de 2024|primera_expedición=06:25 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)|última_expedición=00:00 (Ida)<br/>23:30 (Vuelta)|depósitos=C.O. Sanchinarro}}La línea '''164''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Estación de Moncloa|intercambiador de Moncloa]] con [[El Pardo (Madrid)|El Pardo]].
+
+== Características ==
+Esta línea fue puesta en servicio el 1 de diciembre de 2024. Procede de la antigua concesión '''VCM-600 Madrid - El Pardo''', prestada por la empresa Alacuber ''(perteneciente a [[Avanza Movilidad Integral]])''. Heredó el recorrido de la [[Línea 601 (Interurbanos Madrid)|línea interurbana 601]].<ref>{{Cita web|url=https://www.elpardo.net/2024/11/07/164-179-nuevas-lineas-autobuses-el-pardo/|título=164, 179 y N31, las nuevas líneas de autobuses de El Pardo - El Pardo|fechaacceso=2024-11-14|autor=elpardo.net|fecha=2024-11-07|idioma=es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 07:00
+|cada 15-18 minutos
+|-
+|De 07:00 a 22:00
+|cada 11-16 minutos
+|-
+|De 22:00 a 23:00
+|cada 20 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables'''
+|-
+|De 06:00 a 11:00
+|cada 15-25 minutos
+|-
+|De 11:00 a 21:00
+|cada 15 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-20 minutos
+|- align="center"
+| colspan="2" |'''Domingos y festivos'''
+|-
+|De 07:00 a 11:00
+|cada 15-30 minutos
+|-
+|De 11:00 a 21:00
+|cada 15 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido El Pardo ===
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''El Pardo'''
+!Código
+!Parada
+!Común con
+!Conexión con Metro
+|-
+|{{Parada CRTM|15525}}
+|Moncloa (Paseo de Moret)
+|{{Línea/EMT Madrid|62}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|-
+|{{Parada CRTM|1330}}
+|Cardenal Cisneros
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1332}}
+|Escuela Agronómica
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1334}}
+|Palacio de la Moncloa
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1338}}
+|Veterinaria
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1341}}
+|Parque Deportivo Puerta de Hierro
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1343}}
+|Instituto Llorente
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|5793}}
+|Escuela ESCP
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|6315}}
+|Carretera del Pardo-Alberca
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6316}}
+|Carretera del Pardo-Tiro Pichón
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6317}}
+|Carretera del Pardo-Puente de Renfe
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6318}}
+|Carretera del Pardo-Acuartelamiento Marva
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6319}}
+|Avenida del Palacio-Regimiento Transmisiones
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|10887}}
+|Carretera del Pardo-Avenida de la Guardia
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6320}}
+|Paseo de El Pardo 5
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6321}}
+|Paseo de El Pardo 43
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6322}}
+|Paseo de El Pardo-Campaña
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6323}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6324}}
+|Carretera de Colmenar Viejo
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|51106}}
+|Carretera de Colmenar-Batallón
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|179}}
+|
+|}
+
+=== Sentido Moncloa ===
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''Moncloa'''
+!Código
+!Parada
+!Común con
+!Conexión con Metro
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6326}}
+|Paseo de El Pardo-Campaña
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6327}}
+|Paseo de El Pardo 20
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6328}}
+|Paseo de El Pardo-Carboneros
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6329}}
+|Avenida de la Guardia-Soldado
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6330}}
+|Avenida de la Guardia-Brunete
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6331}}
+|Carretera del Pardo-Parque Central Ingenieros
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6332}}
+|Carretera del Pardo-Puente de Renfe
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6333}}
+|Carretera del Pardo-Tiro Pichón
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|6334}}
+|Carretera del Pardo - M-40
+|{{Línea/EMT Madrid|179}}
+|
+|-
+|{{Parada CRTM|1346}}
+|Centro de Estudios Europe
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1344}}
+|Instituto Llorente
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1342}}
+|Parque Deportivo Puerta de Hierro
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}}
+|
+|-
+|{{Parada CRTM|23}}
+|Estadística-Geografía e Historia
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1335}}
+|Palacio de la Moncloa
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1333}}
+|Escuela Agronómica
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}
+|
+|-
+|{{Parada CRTM|1331}}
+|Avenida de la Memoria
+|{{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}}
+|
+|-
+|{{Parada CRTM|740}}
+|Moncloa 
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|164]]

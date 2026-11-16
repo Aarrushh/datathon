@@ -1,0 +1,170 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #76470C
+|imagen = Línea T11 (EMT Madrid) - 2085.jpg
+|pie = Cabecera en Mar de Cristal, julio de 2024
+|ciudad = [[Madrid]]
+|distritos = [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Mar de Cristal|Mar de Cristal]]
+|fin = Cristalia
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 2,5 km (Ida)<br/>2,7 km (Vuelta)
+|paradas = 10 (Ida)<br/>9 (Vuelta)
+|primera_expedición = 06:30 (Ida)<br/>06:45 (Vuelta)
+|última_expedición = 21:30 (Ida)<br/>21:45 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6451H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6451H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__451___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_LT11.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|nº_autobuses=2
+|estado=En servicio|inauguración=23 de abril de 2007|depósitos=C.O. Sanchinarro}}
+La línea '''T11''' (a efectos de numeración interna, ''451'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Mar de Cristal]] con el Parque Empresarial Cristalia.
+
+== Características ==
+La línea forma parte de la subred ''TCT'' ([[Transporte al Centro de Trabajo]]) de la [[Empresa Municipal de Transportes de Madrid|EMT]] que comunica los principales centros de trabajo de [[Madrid]] con el intercambiador multimodal más cercano a los mismos, siendo la primera de este tipo que se puso en marcha a partir del 23 de abril de 2007.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#76470C;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="32" style="background-color:BurlyWood" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="16" style="background-color:#76470C;color:white;border-right: solid 4px BurlyWood" |'''Mar de Cristal > Cristalia'''
+| colspan="16" style="background-color:#76470C;color:white" |'''Cristalia > Mar de Cristal'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+| style="border-right: solid 4px BurlyWood" |'''21'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|- align="center" style="vertical-align:top"
+|30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+| style="border-right: solid 4px BurlyWood" |00<br>30
+|45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>45
+|}
+
+== Recorrido y paradas ==
+=== Sentido P. E. Cristalia ===
+La línea inicia su recorrido en la Glorieta del Mar de Cristal, donde tienen la cabecera varias líneas urbanas y hay correspondencia con la red de [[Metro de Madrid]]. Desde aquí sale por la calle Arequipa en dirección este.
+
+Al finalizar la calle Arequipa, la línea sigue de frente por la calle Aconcagua hasta cruzar sobre la autopista [[M-40]] en la Glorieta del Río Urubamba, saliendo por la calle de la Ribera del Loira, que enseguida abandona girando a la izquierda para circular por la calle Tomás Redondo.
+
+La línea circula por esta calle entera hasta desembocar en la Vía de los Poblados, que toma en sentido noroeste, circulando hasta el final de la misma, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Parque Empresarial Cristalia'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4602}} || MAR DE CRISTAL || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4900}} || Arequipa-Emigrantes || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|171}} || ||
+|-
+| {{Parada CRTM|4901}} || Arequipa-Aconcagua || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|171}} || ||
+|-
+| {{Parada CRTM|4896}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|171}} || ||
+|-
+| {{Parada CRTM|3884}} || Tomás Redondo-Ribera del Loira || || ||
+|-
+| {{Parada CRTM|3885}} || Tomás Redondo-Juan Zaragüeta || || ||
+|-
+| {{Parada CRTM|3887}} || Tomás Redondo-Vía de los Poblados || || ||
+|-
+| {{Parada CRTM|3889}} || Vía de los Poblados || || ||
+|-
+| {{Parada CRTM|3891}} || Vía de los Poblados-Cristalia || || ||
+|-
+| {{Parada CRTM|3892}} || CRISTALIA || || ||
+|}
+
+=== Sentido Mar de Cristal ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario excepto al llegar a la Glorieta del Mar de Cristal, que lo hace por la calle Ayacucho en vez de la calle Arequipa, pues ambas son de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Mar de Cristal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3892}} || CRISTALIA || || ||
+|-
+| {{Parada CRTM|3893}} || Gregorio Sánchez Herráez || || ||
+|-
+| {{Parada CRTM|3890}} || Vía de los Poblados || || ||
+|-
+| {{Parada CRTM|3888}} || Tomás Redondo-Vía de los Poblados || || ||
+|-
+| {{Parada CRTM|3886}} || Tomás Redondo-Juan Zaragüeta || || ||
+|-
+| {{Parada CRTM|5548}} || Tomás Redondo-Ribera del Loira || || ||
+|-
+| {{Parada CRTM|4895}} || Aconcagua-Nevado Cumbal || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|171}} || ||
+|-
+| {{Parada CRTM|4897}} || Ayacucho-Nevado del Ruiz || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|171}} || ||
+|-
+| {{Parada CRTM|4602}} || MAR DE CRISTAL || || {{FFCC|MM 4|M}} {{FFCC|MM 8|M}} <small>[[Estación de Mar de Cristal|Mar de Cristal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Mar de Cristal Autobuses.svg|Mapa zonal de la estación de Mar de Cristal con las líneas de autobús que pasan por la zona, entre las que se encuentra la línea '''T11'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas trabajo de la EMT Madrid|T11]]

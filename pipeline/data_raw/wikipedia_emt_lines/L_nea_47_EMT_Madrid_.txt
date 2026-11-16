@@ -1,0 +1,265 @@
+{{Ficha de transporte público/Bus
+|imagen = BusLinea47EMTMadrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Usera]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza del Emperador Carlos V|Atocha]]
+|fin = [[Carabanchel Alto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,7 km (Ida)<br/>9,8 km (Vuelta)
+|paradas = 38 (Ida)<br/>35 (Vuelta)
+|primera_expedición = 05:45 (Ida); 05:05 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6047H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6047H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__47_A__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L47.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|flota=|depósitos=C.O. Carabanchel}}
+La línea '''47''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Atocha]] con [[Carabanchel Alto]].
+
+== Características ==
+El recorrido originario de esta línea discurría entre Atocha y Usera, sustituyendo a la antigua línea 37 de tranvía, que hacía el mismo recorrido. Con el paso del tiempo, la línea prolongó su recorrido desde [[Usera]] por el nuevo barrio de Abrantes ([[Carabanchel]]) hasta el Polígono Aguacate ([[Carabanchel Alto]]), itinerario que mantuvo hasta los años 90, cambiando posteriormente la cabecera del Polígono Aguacate al casco histórico de Carabanchel Alto, en el Camino de las Cruces, juntándose con la cabecera de la [[Línea 35 (EMT Madrid)|línea 35]] entonces.
+
+Tras la desaparición de la antigua [[línea 117 (EMT Madrid)|línea 117]], que a su vez fue creada para sustituir a la periférica P-17, el 27 de marzo de 1980 se le añade una variante a la línea 47 dando servicio a la colonia San José Obrero (en el barrio de Puerta Bonita), señalizada como 47 con línea roja. Esta línea compartía recorrido con la principal hasta un poco más allá de la Plaza Elíptica, separándose al principio de la avenida de Abrantes. Con la reorganización de la nomenclatura debida a la instalación generalizada de teleindicadores electrónicos en lugar de tablillas, la variante de la línea 47 se convirtió en la [[línea 247 (EMT Madrid)|línea 247]], que sigue complementando a la 47 entre [[Estación de Atocha|Atocha]] y [[Estación de Plaza Elíptica|Plaza Elíptica]].
+
+La línea conecta el intercambiador de transportes de [[Estación de Atocha|Atocha]], pasando por la Plaza de Legazpi, con parte de [[Usera]], el intercambiador de transportes de [[Estación de Plaza Elíptica|Plaza Elíptica]], el barrio de Abrantes ([[Carabanchel]]) y [[Carabanchel Alto]].
+
+En la conexión de [[Carabanchel Alto]] con el centro de [[Madrid]], la línea 47 se complementa con las líneas [[Línea 35 (EMT Madrid)|35]] y [[Línea 118 (EMT Madrid)|118]]. Las citadas líneas prestan servicio a los barrios de San Isidro, Opañel, Vista Alegre y Puerta Bonita, mientras que la línea 47 atiende el barrio de Abrantes, todos ellos dentro del distrito de [[Carabanchel]]. Las tres prestan servicio al barrio de Buenavista ([[Carabanchel Alto]]). Sin embargo, la línea 47 se limita al casco histórico, la 35 atiende tanto el casco histórico como el ensanche y la 118 la zona industrial y el ensanche.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 12-15 minutos
+|-
+| De 20:00 a 23:00 || cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 10:00
+|cada 18-28 minutos
+|-
+| De 10:00 a 23:00 || cada 17-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 21-25 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Carabanchel Alto ===
+La línea inicia su recorrido en la calle Tortosa, cerca de la [[estación de Atocha]]. Nada más empezar, gira a la derecha para incorporarse a la calle Áncora, que recorre entera siguiendo tras la intersección con el Paseo de las Delicias por la calle Palos de la Frontera hasta la intersección con la calle Batalla del Salado, donde gira a la izquierda para bajar por ella.
+
+Al final de la calle Batalla del Salado, la línea gira a la izquierda por la calle Embajadores, que recorre hasta la Plaza de la Beata María Ana de Jesús, donde gira a la derecha para circular por el Paseo de las Delicias hasta la Plaza de Legazpi.
+
+Saliendo de la Plaza, franquea el [[río Manzanares]] por el Puente de Andalucía o de la Princesa hasta llegar a la Glorieta de Cádiz, donde toma la salida de la calle Marcelo Usera, por la que se adentra en el distrito de [[Usera]].
+
+Recorre esta calle entera hasta llegar a la Plaza Elíptica, saliendo de esta plaza por la avenida de Oporto, ya en el distrito de [[Carabanchel]]. Al poco de empezar la avenida, gira a la izquierda para incorporarse a la avenida de Abrantes. Circula por esta avenida dando servicio al barrio homónimo y llegando al final gira a la derecha por la calle Besolla, que recorre entera girando al final a la izquierda para circular por la calle Carcastillo, al final de la cual gira a la izquierda de nuevo para circular por la calle Belzunegui, a través de la cual sale a la avenida de los Poblados.
+
+A continuación, la línea circula por la avenida de los Poblados, abandonándola temporalmente para circular por la calle Antonia Rodríguez Sacristán y la avenida de Carabanchel Bajo, y saliendo de nuevo a la avenida citada hasta la intersección con la calle Eugenia de Montijo.
+
+En este punto gira a la izquierda para circular por la calle Eugenia de Montijo hasta la intersección con la avenida de Carabanchel Alto, donde se desvía a la izquierda para circular por esta avenida.
+
+Dentro de [[Carabanchel Alto]], la línea circula por las calles Alfredo Aleix, Piqueñas y Camino de las Cruces, donde tiene su cabecera en la esquina con la calle Marianistas.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Carabanchel Alto'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}}|| Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-
+|{{Parada CRTM|2421}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+| {{Parada CRTM|1976}}|| Centro Dotacional Arganzuela || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|-
+| {{Parada CRTM|1186}}|| Ferrocarril || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || ||
+|-
+| {{Parada CRTM|1187}}|| Batalla del Salado-Embajadores || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1188}}|| Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1170}}|| Legazpi || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1935}} || Glorieta de Cádiz || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2423}} || Marcelo Usera-Olvido || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2424}} || Marcelo Usera-Ferroviarios || {{Línea/EMT Madrid|247}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]] ||
+|-
+| {{Parada CRTM|2426}} || Marcelo Usera-Gabriel Usera || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2428}} || Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2430}} || Plaza Elíptica || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3929}}|| Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}
+|-
+|{{Parada CRTM|51093}}
+|Braganza-Vía Lusitana
+|{{Línea/EMT Madrid|247}}
+|
+|
+|-
+| {{Parada CRTM|2434}} || Abrantes-Oporto || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2436}} || Abrantes-Portalegre || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2438}} || Abrantes-Pelícano || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2439}} || Metro Abrantes || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|2441}} || Abrantes-Carrero Juan Ramón || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2443}} || Las Meninas || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2446}} || Besolla || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small> ||
+|-
+| {{Parada CRTM|2448}} || Carcastillo || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2450}} || Belzuneguí || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2452}} || Metro San Francisco || {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2453}}|| Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid|155}} || ||
+|-
+| {{Parada CRTM|2456}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2458}}|| Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2460}}|| Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2462}}|| Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|379}}|| Plaza del Parterre || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|377}}|| Plaza de la Emperatriz || {{Línea/EMT Madrid|35}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4019}}|| Metro Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small>||
+|-
+| {{Parada CRTM|1158}}|| Avenida Carabanchel Alto-Gómez Arteche || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|1159}}|| Alfredo Aleix-Centro Integrado || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1160}}|| Alfredo Aleix-Gómez Arteche || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1161}}|| Piqueñas-Jacobo || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1162}} || CARABANCHEL ALTO (Cº Cruces) || {{Línea/EMT Madrid|35}} || || 
+|}
+
+=== Sentido Atocha ===
+La línea inicia su recorrido en el Camino de las Cruces esquina calle Marianistas. Circulando por el camino de las Cruces, gira enseguida a la derecha para incorporarse a la calle Marianistas, al final de la cual se incorpora a la calle Gómez de Arteche, por la que sale a la avenida de Carabanchel Alto.
+
+A partir de aquí, el recorrido de vuelta es igual al de ida en sentido contrario excepto en los siguientes puntos:
+* El paso por la calle Belzunegui y primer tramo recorrido de la avenida de los Poblados lo hace por las calles Aliseda, Albares de la Ribera y Belzunegui.
+* La línea circula por las calles Braganza y Vía Lusitana en vez de por avenida de Oporto antes de llegar a la Plaza Elíptica.
+* Al pasar la Plaza de Legazpi, la línea sube por el Paseo de las Delicias hasta la intersección con la calle Tortosa, donde gira a la derecha para circular por esta calle hasta la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Atocha'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1162}} || CARABANCHEL ALTO (Cº Cruces) || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1163}}|| Marianistas || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1164}}|| Gómez Arteche-Alzina || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|1165}}|| Avenida Carabanchel Alto-Gómez Arteche || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|4020}}|| Metro Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| {{FFCC|MM 11|M}} <small>[[Estación de Carabanchel Alto|Carabanchel Alto]]</small>||
+|-
+| {{Parada CRTM|376}}|| Plaza de la Emperatriz || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|139}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|378}}|| Plaza del Parterre || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|139}} {{Línea/Interurbanos Madrid|481}} {{Línea/Interurbanos Madrid|482}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|491}} {{Línea/Interurbanos Madrid|492}} {{Línea/Interurbanos Madrid|493}}|| || 
+|-
+| {{Parada CRTM|2463}}|| Avenida de los Poblados-Eugenia Montijo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2461}}|| Avenida de los Poblados-Carabachel Bajo || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2459}}|| Antonia Rodríguez Sacristán-Centro Salud || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2457}}|| Antonia Rodríguez Sacristán || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2454}} || Plaza de los Navarros || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small> ||
+|-
+| {{Parada CRTM|2455}} || Albares de la Rivera-Belzuneguí || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2451}} || Belzuneguí || {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2449}} || Carcastillo || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|2447}} || Besolla || {{Línea/EMT Madrid|108}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small> ||
+|-
+| {{Parada CRTM|2444}} || Las Meninas || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2442}} || Abrantes-Carrero Juan Ramón || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2440}} || Metro Abrantes || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|5046}} || Abrantes-Pelícano || {{Línea/EMT Madrid|108}} {{Línea/Interurbanos Madrid|484}} || || 
+|-
+| {{Parada CRTM|2437}} || Abrantes-Portalegre || {{Línea/EMT Madrid|108}} || || 
+|-
+| {{Parada CRTM|4661}} || Braganza || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|3903}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2431}} || Plaza Elíptica-Marcelo Usera || {{Línea/EMT Madrid|247}}
+|
+|-
+| {{Parada CRTM|2429}} || Marcelo Usera-Rafaela Ybarra || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2427}} || Marcelo Usera-Gabriel Usera || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|2425}} || Marcelo Usera-Ferroviarios || {{Línea/EMT Madrid|247}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]] ||
+|-
+| {{Parada CRTM|4352}}|| Marcelo Usera-Olvido || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1936}} || Glorieta de Cádiz || {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|3858}} || Legazpi || {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}}|| Beata || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|5036}}|| Delicias-Cáceres || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+|{{Parada CRTM|1183}}
+|Estación de Delicias
+|{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias]]</small> <small>{{FFCC|CM 10}}  [[Estación de Delicias (Cercanías Madrid)|Delicias]]</small>
+|
+|-
+|{{Parada CRTM|1184}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-bgcolor=Salmon
+| {{Parada CRTM|2420}} || Atocha (C/ Tortosa, 4) || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|-bgcolor=Orange
+|{{Parada CRTM|51241}}
+|Atocha (C/ Murcia)
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]] [[Archivo:Madrid-MetroRENFE.svg|11px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|47]]

@@ -1,0 +1,287 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N15 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Arganzuela]] , [[Carabanchel]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Hospital 12 de Octubre]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 34 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6515H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6515H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_515___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN15.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|anterior=[[Línea N14 (EMT Madrid)]]|siguiente=[[Línea N16 (EMT Madrid)]]
+}}
+La línea '''N15''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el [[Hospital 12 de Octubre]]. Realiza un recorrido similar al de las líneas diurnas 34 (entre Cibeles y Pirámides), 23 (entre Pirámides y la glorieta de Cádiz), 47/247 (en su recorrido por la calle Marcelo Usera), 81 (entre Marcelo Usera y su final) y 78/116 (en Orcasur).
+
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. 
+
+La línea N15 fue creada en mayo de 1994 con la ampliación de 11 a 20 líneas de la red nocturna de la ciudad. Su primer recorrido fue ''Plaza de Cibeles-Aluche'', que actualmente realiza la línea [[Línea N18 (EMT Madrid)|N18]]. Usera disponía entonces de la línea [[Línea N12 (EMT Madrid)|N12]] que tenía un recorrido similar al de la actual N15, sin el circuito neutralizado en Orcasitas y Orcasur, teniendo el mismo recorrido de ida y vuelta por el corazón del barrio de Orcasitas. 
+
+Con la ampliación de 20 a 24 líneas realizado en octubre de 2002, la línea N15 pasa a tener su recorrido actual, estableciendo en Orcasitas y Orcasur un circuito neutralizado modificando el recorrido de vuelta que pasa a circular por la Avenida de los Poblados. 
+
+El 30 de septiembre de 2013 modificó su recorrido para dejar de pasar por [[Plaza Elíptica]] (en sentido Orcasur) y entrar directamente por Rafaela Ybarra.
+
+El 29 de noviembre de 2023, la línea se ha ampliado al [[Hospital 12 de Octubre]], dejando de tener circuito neutralizado en Orcasitas y Orcasur, aunque los recorridos de ida y vuelta son muy distintos. Su nueva cabecera se situó junto a la [[Estación de Hospital 12 de Octubre|estación de Metro]], hasta el 26 de enero de 2026, cuando una vez derruido el edificio de la Residencia General y reorganizados los viales internos, amplió su recorrido al nuevo edificio de hospitalización y a Urgencias, teniendo una nueva cabecera junto a la [[Estación de Doce de Octubre|estación de Cercanías]] del hospital.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Hospital 12 de Octubre'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Hospital 12 de Octubre > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Hospital 12 de Octubre'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Hospital 12 de Octubre > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital 12 de Octubre ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Hospital 12 de Octubre'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] !! Otros
+|-
+| {{Parada CRTM|5442}} || Cibeles || Plaza de Cibeles || [[Paseo del Prado]] Nº2 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|77}} || Neptuno || Pza.Cánovas del Castillo || [[Calle de Cervantes]] Nº44 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || ||
+|-
+| {{Parada CRTM|79}} || Museo del Prado-Jardín Botánico || Pº Prado-Pza.Platería Mtnez. || [[Paseo del Prado]] Nº22 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || ||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || Pº Prado-Atocha || [[Paseo del Prado]] Nº48 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> ||
+|-
+| {{Parada CRTM|83}} || Reina Sofía || Pza.Emperador Carlos V || [[Plaza del Emperador Carlos V]] Nº7 || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC1}} || || rowspan="3" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|84}} || Teatro Circo Price || Ronda de Atocha || [[Ronda de Atocha]] Nº32 || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC1}} ||
+|-
+| {{Parada CRTM|320}} || Embajadores-Ronda de Valencia || Ronda de Valencia || [[Ronda de Valencia]] Nº14 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|NC1}} {{Línea/Largo Recorrido VAC|VAC-246}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>
+|-
+| {{Parada CRTM|322}} || Embajadores-Acacias || Pº Acacias-Gta.Embajadores || [[Paseo de las Acacias]] Nº2 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|326}} || Olmos || Pº Acacias-Pº Olmos || [[Paseo de las Acacias]] Nº32 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|327}} || Pirámides || Pº Acacias-Gta.Pirámides || [[Paseo de las Acacias]] Nº60 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small> ||
+|-
+| {{Parada CRTM|918}} || Marqués de Vadillo || Antonio López-Gta.Mques.Vadillo || Calle de [[Antonio López García|Antonio López]] Nº4 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|920}} || Antonio López-Inmaculada Concepción || Antonio López-Inmaculada Concepción || Calle de [[Antonio López García|Antonio López]] Nº46 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|922}} || Puente Praga || Antonio López-Pte.Praga || Calle de [[Antonio López García|Antonio López]] Nº88 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|924}} || Antonio López-Mariblanca || Antonio López-Mariblanca || Calle de [[Antonio López García|Antonio López]] Nº134 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|928}} || Glorieta de Cádiz || Antonio López-Amparo Usera || Calle de [[Antonio López García|Antonio López]] Nº164 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2423}} || Marcelo Usera-Olvido || Marcelo Usera-Olvido || Calle de [[Marcelo Usera]] Nº46 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2424}} || Marcelo Usera-Ferroviarios || Marcelo Usera-Ferroviarios || Calle de [[Marcelo Usera]] Nº76 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]] ||
+|-
+| {{Parada CRTM|2426}} || Marcelo Usera-Gabriel Usera || Marcelo Usera-Gabriel Usera || Calle de [[Marcelo Usera]] Nº114 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|5875}} || Rafaela Ybarra-Marcelo Usera || Rafaela Ybarra-Marcelo Usera || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº3 || {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1947}} || Junta Municipal Usera || Av.Rafaela Ybarra-Dolores Barranco || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº8 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1951}} || Rafaela Ybarra-Pradolongo || Av.Rafaela Ybarra-Pque.de la Paloma || Avenida del [[Cerro de los Ángeles]] Nº27 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1953}} || Polideportivo Orcasitas || Av.Rafaela Ybarra-Pque.de la Paloma || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº52 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1957}} || Rafaela Ybarra-Cestona || Av.Rafaela Ybarra-Cestona || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº72 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2824}} || Unidad || Unidad-Rafaela Ybarra || Calle Unidad S/Nº || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|4624}} || Gran Avenida-Camino Viejo Villaverde || Gran Avenida-Cº Viejo Villaverde || Gran Avenida Nº10 || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2828}} || Plaza de la Asociación || Gran Avenida-Pza.Asociación || Gran Avenida Nº24 || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2830}} || Campotejar-Gran Avenida || Campotejar-Gran Avenida || Calle de [[Campotéjar]] Nº19 || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2832}} || Campotejar-Fernando Ortiz || Campotejar-Fernando Ortiz || Calle de [[Campotéjar]] Nº24 || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small> ||
+|-
+| {{Parada CRTM|5287}} || Orcasur-Pza del Pueblo || Av.Orcasur-Pza.Pueblo || Avenida de [[Orcasur]] Nº49 || {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|5256}} || Avenida de los Poblados-Avenida Orcasur || Av.Orcasur-Moreja || Avenida de [[Orcasur]] Nº74 || {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1134}} || Avenida de Andalucía-San Fermín || Av.Andalucía-Mezquita || [[Avenida de Andalucía (Madrid)|Avenida de Andalucía]] Nº20 || {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/Interurbanos Madrid|411}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|51250}}|| Hospital 12 de Octubre-Urgencias || Hospital 12 de Octubre-Urgencias|| Avenida de [[Córdoba (España)|Córdoba]] Nº41|| {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}}|| ||
+|-
+|{{Parada CRTM|51251}}
+|Hospital 12 de Octubre-Entrada Principal
+|Hospital 12 de Octubre-Entrada Principal
+|Avenida de [[Córdoba (España)|Córdoba]] Nº41
+|{{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}}
+|
+|
+|-
+|{{Parada CRTM|51254}}
+|Hospital 12 de Octubre-Tolosa Latour
+|Hospital 12 de Octubre-Tolosa Latour
+|Avenida de [[Córdoba (España)|Córdoba]] Nº39
+|{{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}}
+|{{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>
+|
+|}
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Denominación EMT !! Denominación completa !! Ubicación !! Líneas de la parada !! [[Metro de Madrid|Metro]] / [[Cercanías Madrid|Cercanías]] !! Otros
+|-
+| {{Parada CRTM|51254}}|| Hospital 12 de Octubre-Tolosa Latour || Hospital 12 de Octubre-Tolosa Latour|| Avenida de [[Córdoba (España)|Córdoba]] Nº39|| {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}}|| {{FFCC|CM 5}} <small>[[Estación de Doce de Octubre|Doce de Octubre]]</small>||
+|-
+|{{Parada CRTM|5721}}
+|Hospital 12 Octubre
+|Av.Córdoba-Hospital 12 de Octubre
+|Avenida de [[Córdoba (España)|Córdoba]] Nº49
+|{{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Hospital 12 de Octubre|Hospital 12 de Octubre]]</small>
+|
+|-
+|{{Parada CRTM|5378}}
+|Glorieta de Málaga
+|Av.Andalucía-Gta.Málaga
+|Avenida de [[Córdoba (España)|Córdoba]] Nº49
+|{{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|22}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|79}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}}
+|
+|
+|-
+| {{Parada CRTM|2794}} || Avenida Poblados-Eduardo Barreiros || Eduardo Barreiros-Av.Poblados || Calle de [[Eduardo Barreiros]] S/Nº || {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 3|M}} <small>[[Estación de San Fermín-Orcasur|San Fermín-Orcasur]]</small> ||
+|-
+| {{Parada CRTM|2874}} || Avenida de los Poblados-Avenida Orcasur || Av.Poblados-Av.Orcasur || [[Avenida de los Poblados]] Nº154 || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2875}} || Avenida de los Poblados-Tolosa Latour || Av.Poblados-Dr.Tolosa Latour || [[Avenida de los Poblados]] Nº150 || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|3172}} || Avenida de los Poblados-Expropiación || Av.Poblados-Expropiación || [[Avenida de los Poblados]] Nº169 || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|4814}} || Avenida de los Poblados-Rafaela Ybarra || Av.Rafaela Ybarra-Av.Poblados || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº89 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|78}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|4815}} || Polideportivo Orcasitas || Av.Rafaela Ybarra-R.Beltrán Rózpide || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº83 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|5288}} || Rafaela Ybarra-Parque de la Paloma || Av.Rafaela Ybarra-Parque de la Paloma || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº77 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|1948}} || Junta Municipal Usera || Av.Rafaela Ybarra-Dolores Barranco || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº18 || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|4646}} || Rafaela Ybarra-Marcelo Usera || Rafaela Ybarra-Marcelo Usera || Avenida de [[Rafaela Ybarra de Vilallonga|Rafaela Ybarra]] Nº1 || {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2427}} || Marcelo Usera-Gabriel Usera || Marcelo Usera-Gabriel Usera || Calle de [[Marcelo Usera]] Nº109 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|2425}} || Marcelo Usera-Ferroviarios || Marcelo Usera-Ferroviarios || Calle de [[Marcelo Usera]] Nº69 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 6|M}} <small>[[Estación de Usera|Usera]] ||
+|-
+| {{Parada CRTM|4352}}|| Marcelo Usera-Olvido || Marcelo Usera-Olvido || Calle de [[Marcelo Usera]] Nº43 || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|929}} || Glorieta de Cádiz || Antonio López-Amparo Usera || Calle de [[Antonio López García|Antonio López]] Nº131 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|925}} || Antonio López-Mariblanca || Antonio López-Mariblanca || Calle de [[Antonio López García|Antonio López]] Nº101 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|923}} || Puente Praga || Antonio López-Pte.Praga || Calle de [[Antonio López García|Antonio López]] Nº65 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|921}} || Antonio López-Inmaculada Concepción || Antonio López-Inmaculada Concepción || Calle de [[Antonio López García|Antonio López]] Nº39 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|919}} || Marqués de Vadillo || Antonio López-Gta.Marqués de Vadillo || Calle de [[Antonio López García|Antonio López]] Nº5 || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 5|M}} <small>[[Estación de Marqués de Vadillo|Marqués de Vadillo]]</small> ||
+|-
+| {{Parada CRTM|328}} || Pirámides || Pº Acacias-Gta.Pirámides || [[Paseo de las Acacias]] Nº69 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 5|M}} {{FFCC|CM 10}} <small>[[Estación de Pirámides|Pirámides]]</small> ||
+|-
+| {{Parada CRTM|381}} || Olmos || Pº Acacias-Pº Olmos || [[Paseo de las Acacias]] Nº43 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|323}} || Embajadores-Acacias || Pº Acacias-Gta.Embajadores || [[Paseo de las Acacias]] Nº5 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || ||
+|-
+| {{Parada CRTM|321}} || Embajadores-Ronda de Valencia || Ronda de Valencia || [[Ronda de Valencia]] Nº7 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/Largo Recorrido VAC|VAC-246}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> || {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|85}}|| Teatro Circo Price || Ronda de Atocha Nº35 || [[Ronda de Atocha]] Nº37 || {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC2}} ||
+| rowspan="2" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}}
+|-
+| {{Parada CRTM|4985}}|| Reina Sofía || Ronda de Atocha-Pº Sta.Mª Cabeza || [[Ronda de Atocha]] Nº1 || {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|NC2}}
+|
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || Pº Prado-Atocha || [[Paseo del Prado]] S/Nº || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid E|E1}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} || {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> ||
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || Pº Prado-Pza.Murillo || [[Paseo del Prado]] Nº22 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| ||
+|-
+| {{Parada CRTM|78}}|| Neptuno || Pza.Cánovas del Castillo || [[Plaza de Cánovas del Castillo]] Nº2 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}} {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| ||
+|-
+| {{Parada CRTM|5442}} || Cibeles || Plaza de Cibeles || [[Paseo del Prado]] Nº2 || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N15}} || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> || [[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N15]]

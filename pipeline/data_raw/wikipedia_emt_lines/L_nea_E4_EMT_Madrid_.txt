@@ -1,0 +1,125 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #DF7626
+|imagen = La EMT conectará San Blas-Canillejas con el Hospital Ramón y Cajal (02).jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Valdebernardo]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,6 km (Ida)<br/>7,9 km (Vuelta)
+|paradas = 10 (Ida)<br/>12 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6404H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6404H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__404___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE4.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral|inauguración=24 de octubre de 2016}}
+La línea '''E4''' (a efectos de numeración interna, ''404'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el área intermodal de la [[Estación de Goya (Metro de Madrid)|Avenida de Felipe II]] con Valdebernardo ([[Vicálvaro]]).
+
+== Características ==
+La línea E4 forma parte de la subred de líneas exprés de la EMT de Madrid, que tienen en común sus pocas paradas y un recorrido mayoritariamente por autovías y plataformas habilitadas a tal efecto. Fue puesta en marcha el 24 de octubre de 2016 y utiliza el carril bus de la [[calle de O'Donnell]], al igual que las líneas [[Línea E2 (EMT Madrid)|E2]], [[Línea E3 (EMT Madrid)|E3]] y [[Línea E5 (EMT Madrid)|E5]].
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#DF7626;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 5-12 minutos
+|-
+| De 07:00 a 21:00 || cada 5-10 minutos
+|-
+| De 21:00 a 23:00 || cada 9-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 15-22 minutos
+|-
+| De 09:00 a 17:00 || cada 12-16 minutos
+|-
+| De 17:00 a 23:00 || cada 8-16 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 14-25 minutos
+|-
+|De 10:00 a 23:00
+|cada 12-16 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebernardo ===
+La línea inicia su recorrido en la calle de Goya con Fernán González y, a diferencia de las E2 y E3, continúa por ella hasta llegar a Doctor Esquerdo. Tras realizar una parada, gira a la izquierda para tomar la prolongación de O'Donnell, abandonando ésta en la salida a la calle Fuente Carrantona, girando a la derecha.
+
+Después de atender mediante tres paradas a los barrios de Marroquina y Horcajo (Moratalaz), gira a la izquierda por la calle Hacienda de Pavones, pasando poco después en las dársenas del área intermodal de Pavones. Continúa por la Hacienda de Pavones hasta llegar al puente que atraviesa la [[Autopista M-40|M-40]]. Lo cruza y llega hasta el barrio de Valdebernardo (Vicálvaro). Una vez allí, se recorre el bulevar José Prat hasta llegar a la calle Cordel de Pavones, dónde está situada la cabecera. 
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Valdebernardo'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|255}} || FELIPE II (C/ Goya, 80) || {{Línea/EMT Madrid|30}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|150}} || Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> ||
+|-
+| {{Parada CRTM|5362}} || Fuente Carrantona-José Bergamín || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|1059}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|1057}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4371}} || Pavones || {{Línea/EMT Madrid|71}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4373}} || Centro de Salud Pavones || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|3495}} || José Prat-Ladera de Los Almendros || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|1048}} || José Prat-Indalecio Prieto || || ||
+|-
+| {{Parada CRTM|4586}} || CORDEL DE PAVONES || || ||
+|}
+
+=== Sentido Felipe II ===
+El recorrido de vuelta es muy similar al de ida exceptuando que, en vez de girar por Doctor Esquerdo y Goya, continúa por O'Donnell y llega a la cabecera por la calle de Narváez.
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Avenida de Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4586}} || CORDEL DE PAVONES || || ||
+|-
+| {{Parada CRTM|1824}} || Indalecio Prieto-José Prat || {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|3496}} || José Prat-Ladera de Los Almendros || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|4374}} || Centro de Salud Pavones || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} || ||
+|-
+| {{Parada CRTM|4372}} || Pavones || {{Línea/EMT Madrid|71}} || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1056}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|1058}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|140}} || || 
+|-
+| {{Parada CRTM|5361}} || Fuente Carrantona-José Bergamín || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|5620}} || Metro O'Donnell || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/EMT Madrid EA}} || {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small> ||
+|-
+| {{Parada CRTM|5619}} || O'Donnell-Narváez || {{Línea/EMT Madrid E|E2}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}}|| ||
+|-
+| {{Parada CRTM|2215}}|| Felipe II || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid E|E5}}|| rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>||
+|-
+| {{Parada CRTM|255}} || FELIPE II (C/ Goya, 80) || {{Línea/EMT Madrid|30}} || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece el '''E4'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas exprés de la EMT Madrid|E4]]

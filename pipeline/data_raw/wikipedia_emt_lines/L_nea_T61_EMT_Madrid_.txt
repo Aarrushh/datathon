@@ -1,0 +1,125 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #76470C
+|imagen = Bus línea T61 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Fuencarral (Cercanías Madrid)|Estación de Fuencarral]] ([[Cercanías Madrid|Cercanías]])
+|fin = [[Las Tablas (Madrid)|Las Tablas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,1 km (Ida)<br/>7,7 km (Vuelta)
+|paradas = 13
+|primera_expedición = 06:35 (Ida)<br/>07:00 (Vuelta)
+|última_expedición = 22:00 (Ida)<br/>22:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6455H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6455H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__455___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LT61.kmz KMZ Rutas CRTM]
+|circula = Lunes a viernes laborables
+|estado=En servicio
+|depósitos=C.O. Sanchinarro|inauguración=10 de enero de 2009}}
+La línea '''T61''' (a efectos de numeración interna, ''455'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Fuencarral (Cercanías Madrid)|estación de Fuencarral]] de [[Cercanías Madrid]] con el PAU de [[Las Tablas (Madrid)|Las Tablas]], atravesando la sede de [[Telefónica]] ([[Distrito Telefónica|Distrito C]]).
+
+== Características ==
+La línea forma parte de la subred ''TCT'' ([[Transporte al Centro de Trabajo]]) de la [[Empresa Municipal de Transportes de Madrid|EMT]] que se puso en marcha a partir de 2007 para crear una serie de líneas de autobús que comunicasen los principales centros de trabajo de Madrid con el intercambiador multimodal más cercano a los mismos.
+
+Esta línea existe como T61 desde el 10 de enero de 2009, si bien su recorrido ya lo hacía antes un Servicio Especial (SE763) ''Estación de Cercanías Fuencarral - Telefónica'', que fue creada el 26 de septiembre de 2005.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=316|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=22 de diciembre de 2005|sitioweb=web.archive.org|fechaarchivo=22 de diciembre de 2005|urlarchivo=https://web.archive.org/web/20051222150938/http://www.emtmadrid.es/novelties/novelties.html?id=316|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#76470C;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 09:00 || cada 8-10 minutos
+|-
+| De 09:00 a 19:00 || cada 9-13 minutos
+|-
+|De 19:00 a 22:00
+|cada 12-18 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Las Tablas ===
+La línea inicia su recorrido junto a la [[Estación de Fuencarral (Cercanías Madrid)|estación de Fuencarral]] de la red de [[Cercanías Madrid]], saliendo por la calle Antonio de Cabezón hasta salir a la calle Nuestra Señora de Valverde, por la que se dirige hacia el norte hasta desembocar en la carretera [[M-603]] (Fuencarral-Alcobendas).
+
+Tras dejar a la derecha el PAU de [[Las Tablas (Madrid)|Las Tablas]], la línea abandona la carretera para entrar al [[Distrito C]], donde tiene 2 paradas en la Ronda de la Comunicación, en los edificios central y oeste. Finalmente se adentra en este barrio hasta llegar hasta la calle Castiello de Jaca.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Las Tablas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+|-
+| {{Parada CRTM|2994}} || ESTACIÓN FUENCARRAL || || {{FFCC|CM 4}} <small>[[Estación de Fuencarral (Cercanías Madrid)|Fuencarral]]</small>
+|-
+| {{Parada CRTM|3386}} || Nuestra Señora Valverde-Alonso Quijano || {{Línea/Interurbanos Madrid|154}} || 
+|-
+| {{Parada CRTM|3881}} || Carretera de Alcobendas-Bercianos || {{Línea/EMT Madrid|170}} {{Línea/Interurbanos Madrid|154}} ||
+|-
+| {{Parada CRTM|3984}} || Carretera de Alcobendas-Isabel Colbrand || {{Línea/Interurbanos Madrid|154}} || 
+|-
+| {{Parada CRTM|5872}} || Telefónica ||{{Línea/EMT Madrid|172}}||{{FFCC|MM 10|M}} <small>[[Estación de Ronda de la Comunicación|Ronda de la Comunicación]]</small>
+|-
+| {{Parada CRTM|5864}} || Ronda Comunicación-Edificio Central ||{{Línea/EMT Madrid|172}}|| 
+|-
+| {{Parada CRTM|3766}} || Las Tablas || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} ||
+|-
+| {{Parada CRTM|3615}} || Metro Las Tablas || {{Línea/EMT Madrid|170}}||{{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>
+|-
+| {{Parada CRTM|3611}}|| Metro Palas de Rey || {{Línea/EMT Madrid|170}}||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|-
+| {{Parada CRTM|5865}} || Sauceda-Abetal || {{Línea/EMT Madrid|172}} || 
+|-
+| {{Parada CRTM|5867}} || Sauceda-Azul || {{Línea/EMT Madrid|172}} || 
+|-
+| {{Parada CRTM|5869}} || Atapuerca-San Juan de Ortega || || 
+|-
+| {{Parada CRTM|5871}} || LAS TABLAS (C/ Castiello de Jaca, frente al N.º 11-13) || || 
+|}
+
+=== Sentido Estación de Cercanías Fuencarral ===
+El recorrido de vuelta es idéntico al de la ida pero en sentido contrario.
+
+{| class="wikitable center"
+|+ style="background:#76470C;color:white"| Sentido: '''Estación de Cercanías Fuencarral'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+|-
+| {{Parada CRTM|5871}} || LAS TABLAS (C/ Castiello de Jaca, frente al N.º 11-13) || || 
+|-
+| {{Parada CRTM|5870}} || Atapuerca-San Juan de Ortega || || 
+|-
+|{{Parada CRTM|5868}}
+|Sauceda-Azul
+|{{Línea/EMT Madrid|172}}
+|
+|-
+| {{Parada CRTM|5866}} || Sauceda-Abetal ||{{Línea/EMT Madrid|172}} || 
+|-
+| {{Parada CRTM|3610}} || Metro Palas de Rey || {{Línea/EMT Madrid|170}}||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|-
+| {{Parada CRTM|3614}}|| Metro Las Tablas || {{Línea/EMT Madrid|170}}||{{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>
+|-
+| {{Parada CRTM|3767}} || Monte del Gozo || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} ||
+|-
+| {{Parada CRTM|3765}} || Ronda Comunicación-Edificio Oeste 2 || {{Línea/EMT Madrid|172}}|| 
+|-
+| {{Parada CRTM|3763}} || Ronda Comunicación-Edificio Norte 1 ||{{Línea/EMT Madrid|172}}||{{FFCC|MM 10|M}} <small>[[Estación de Ronda de la Comunicación|Ronda de la Comunicación]]</small>
+|-
+| {{Parada CRTM|3985}} || Carretera de Alcobendas-M40 || {{Línea/Interurbanos Madrid|154}} || 
+|-
+| {{Parada CRTM|3882}} || Carretera de Alcobendas-Bercianos || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|175}} {{Línea/Interurbanos Madrid|154}} ||
+|-
+| {{Parada CRTM|3399}} || Nuestra Señora Valverde-Alonso Quijano || {{Línea/Interurbanos Madrid|154}} || 
+|-
+| {{Parada CRTM|2994}} || ESTACIÓN FUENCARRAL || || {{FFCC|CM 4}} <small>[[Estación de Fuencarral (Cercanías Madrid)|Fuencarral]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Estación de Las Tablas.svg|Mapa de la [[estación de Las Tablas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''T61'''.
+</gallery>
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas trabajo de la EMT Madrid|T61]]

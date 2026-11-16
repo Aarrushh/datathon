@@ -1,0 +1,280 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T18:14:47Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 30975837,
+   "bounds": {
+    "minlat": 40.3396917,
+    "minlon": -3.7393677,
+    "maxlat": 40.3402039,
+    "maxlon": -3.7387927
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 109190395,
+   "bounds": {
+    "minlat": 40.3758478,
+    "minlon": -3.6784742,
+    "maxlat": 40.3765417,
+    "maxlon": -3.6775929
+   },
+   "tags": {
+    "barrier": "fence",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 136005929,
+   "bounds": {
+    "minlat": 40.407065,
+    "minlon": -3.720803,
+    "maxlat": 40.4074304,
+    "maxlon": -3.7201642
+   },
+   "tags": {
+    "building": "civic",
+    "frequency": "50",
+    "location": "indoor",
+    "name": "Subestación de los Melancólicos",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000;132000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 210253161,
+   "bounds": {
+    "minlat": 40.3897372,
+    "minlon": -3.7505836,
+    "maxlat": 40.3900875,
+    "maxlon": -3.7501085
+   },
+   "tags": {
+    "power": "substation",
+    "source": "bing, unsure"
+   }
+  },
+  {
+   "type": "way",
+   "id": 321996814,
+   "bounds": {
+    "minlat": 40.3500859,
+    "minlon": -3.7025523,
+    "maxlat": 40.3504339,
+    "maxlon": -3.7021221
+   },
+   "tags": {
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 386090861,
+   "bounds": {
+    "minlat": 40.4034043,
+    "minlon": -3.7030254,
+    "maxlat": 40.4037886,
+    "maxlon": -3.7026176
+   },
+   "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "12",
+    "addr:postcode": "28005",
+    "addr:street": "Calle de Martín de Vargas",
+    "building": "industrial",
+    "name": "Subestación Transformadora \"Embajadores\"",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 402836661,
+   "bounds": {
+    "minlat": 40.3828128,
+    "minlon": -3.7467544,
+    "maxlat": 40.3832557,
+    "maxlon": -3.746113
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "power": "substation",
+    "substation": "distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 402953777,
+   "bounds": {
+    "minlat": 40.3863057,
+    "minlon": -3.7179175,
+    "maxlat": 40.3867402,
+    "maxlon": -3.7172158
+   },
+   "tags": {
+    "building": "industrial",
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "Subestación de Antonio Leyva",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 427863114,
+   "bounds": {
+    "minlat": 40.3990606,
+    "minlon": -3.733723,
+    "maxlat": 40.3991923,
+    "maxlon": -3.733564
+   },
+   "tags": {
+    "building": "transformer_tower",
+    "building:levels": "1",
+    "name": "CR via carpetana 47",
+    "operator": "Iberdrola",
+    "power": "substation",
+    "ref": "45150040",
+    "roof:shape": "flat"
+   }
+  },
+  {
+   "type": "way",
+   "id": 530022642,
+   "bounds": {
+    "minlat": 40.3838924,
+    "minlon": -3.7600866,
+    "maxlat": 40.3846297,
+    "maxlon": -3.7591607
+   },
+   "tags": {
+    "name": "Subestación de tracción eléctrica Aluche",
+    "operator": "Ferrocarril Metropolitano de Madrid",
+    "power": "substation",
+    "substation": "traction"
+   }
+  },
+  {
+   "type": "way",
+   "id": 571337141,
+   "bounds": {
+    "minlat": 40.3445573,
+    "minlon": -3.7245936,
+    "maxlat": 40.3449998,
+    "maxlon": -3.7237187
+   },
+   "tags": {
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "45000;15000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 584446732,
+   "bounds": {
+    "minlat": 40.3775909,
+    "minlon": -3.6807762,
+    "maxlat": 40.3786163,
+    "maxlon": -3.6800922
+   },
+   "tags": {
+    "power": "substation",
+    "substation": "traction"
+   }
+  },
+  {
+   "type": "way",
+   "id": 664505575,
+   "bounds": {
+    "minlat": 40.3646655,
+    "minlon": -3.7485728,
+    "maxlat": 40.3651655,
+    "maxlon": -3.7480288
+   },
+   "tags": {
+    "name": "Subestación Aguacate",
+    "operator": "Red Eléctrica de España",
+    "operator:short": "REE",
+    "operator:wikidata": "Q1551220",
+    "operator:wikipedia": "es:Red Eléctrica de España",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 846174414,
+   "bounds": {
+    "minlat": 40.3835207,
+    "minlon": -3.6933354,
+    "maxlat": 40.3840286,
+    "maxlon": -3.6929594
+   },
+   "tags": {
+    "building": "yes",
+    "power": "substation",
+    "substation": "transformer"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1047121895,
+   "bounds": {
+    "minlat": 40.4012313,
+    "minlon": -3.7069791,
+    "maxlat": 40.4014443,
+    "maxlon": -3.7066347
+   },
+   "tags": {
+    "building": "service",
+    "layer": "-1",
+    "location": "underground",
+    "operator": "Unión Fenosa Distribución",
+    "operator:short": "UFD",
+    "operator:wikidata": "Q63533453",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1093163537,
+   "bounds": {
+    "minlat": 40.379023,
+    "minlon": -3.7628559,
+    "maxlat": 40.3794817,
+    "maxlon": -3.7622095
+   },
+   "tags": {
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "power": "substation"
+   }
+  }
+ ]
+}

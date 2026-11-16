@@ -1,0 +1,227 @@
+{{Ficha de transporte público/Bus
+|imagen =EMT Madrid 8472.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[Barajas]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Avenida de América|Avenida de América]]
+|fin = [[Ifema|Feria de Madrid]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,4 km (Ida)<br/>9,7 km (Vuelta)
+|paradas = 30 (Ida)<br>31 (Vuelta)
+|primera_expedición = 06:20 (Ida); 06:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6122H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6122H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__122___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L122.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=20 de diciembre de 1993|depósitos=C.O. Sanchinarro}}
+La línea '''122''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Estación de Avenida de América|intercambiador de Avenida de América]] con el [[recinto ferial de IFEMA]] ([[Estación de Feria de Madrid|Feria de Madrid]]), situado en el [[Campo de las Naciones]].
+
+== Características ==
+Los origines de esta línea la tenemos en noviembre de 1991, en un anuncio de la feria SIMO que se celebraba en el nuevo Parque Ferial Juan Carlos I (primer nombre que tuvo [[IFEMA]]). Para llevar a los visitantes a las nuevas instalaciones la [[EMT Bus (Madrid)|EMT]] creó una línea regular de autobuses SE (Servicio Especial) entre Metro Arturo Soria y el Parque Ferial.<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1999/05/08/pagina-30/33495775/pdf.html?search=emt%20madrid%20nueva%20l%C3%ADnea%20autobus|título=Edición del martes, 12 noviembre 1991, página 30 - Hemeroteca - Lavanguardia.es|fechaacceso=2022-07-01|sitioweb=hemeroteca.lavanguardia.com}}</ref> Dos años más tarde, el 20 de diciembre de 1993, la EMT convirtió su línea SE en una línea permanente, que no circulara solamente los días de feria y por ello creó la línea 122. Empezó prestando servicio con el itinerario ''Arturo Soria - Campo de las Naciones'' tras la construcción de los recintos feriales. Esta línea prestaba servicio de lunes a viernes laborables, y los fines de semana y festivos lo hacía la línea 122 con raya roja partiendo de [[Estación de Nuevos Ministerios|Nuevos Ministerios]].<ref>{{Cita noticia|título=Autobús al Campo de las Naciones|url=https://elpais.com/diario/1993/12/20/madrid/756390260_850215.html|periódico=El País|fecha=19 de diciembre de 1993|fechaacceso=6 de agosto de 2020|issn=1134-6582|idioma=es|nombre=Agencia|apellidos=Servimedia}}</ref>
+
+Este servicio se mantuvo así hasta la inauguración de la terminal subterránea de autobuses de la [[estación de Avenida de América]], ampliándose entonces la línea por la calle de Arturo Soria y la [[Autovía del Nordeste|A-2]] hasta la misma. En ese momento pasó a ser ''Avenida de América - Campo de las Naciones'', que circulaba todos los días y desapareció la variante con raya roja. Así, la variante actual de la línea, codificada internamente como 322, se compone de expediciones que comparten recorrido con la línea principal y lo prolongan hasta la Puerta Norte del recinto ferial.
+
+En julio de 2007, con motivo de la inauguración de una nueva sede del [[Ministerio de Educación y Ciencia (España, 2004-2008)|Ministerio de Educación]] en el barrio de [[San Pascual (Madrid)|San Pascual]], la línea vio modificado su recorrido para pasar cerca de la misma, de modo que ahora atraviesa el Parque de las Avenidas y parte de San Pascual en vez de incorporarse a la [[calle de Arturo Soria]] directamente desde la [[Autovía del Nordeste|A-2]].
+
+El 26 de junio de 2017, la línea cambia su denominación para comenzar a denominarse ''Avenida de América - Feria de Madrid'', para asemejarse a la [[Estación de Feria de Madrid|estación homónima]] de [[Metro de Madrid|Metro]], que también vio modificado su nombre en esa misma fecha.
+
+Además de prestar servicio en el Campo de las Naciones, la línea presta servicio al barrio de Piovera ([[Hortaleza]]).
+
+Desde 2015 existe planteada una ampliación de la línea desde [[Ifema|Feria de Madrid]] hasta el barrio de [[Valdebebas]] aprobada por el Ayuntamiento de Madrid, pero todavía no se ha llevado a cabo.<ref>{{Cita web|url=https://www.europapress.es/madrid/noticia-asamblea-aprueba-mas-autobuses-linea-especial-valdebebas-estudiar-prolongacion-lineas-122-174-20151001191349.html|título=La Asamblea aprueba más autobuses de la línea especial a Valdebebas|fechaacceso=2 de febrero de 2019|agencia=Europa Press|fecha=1 de octubre de 2015|sitioweb=www.europapress.es}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 10-18 minutos
+|-
+|De 08:00 a 21:00
+|cada 10-13 minutos
+|-
+| De 21:00 a 23:00 || cada 13-19 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 19-25 minutos
+|-
+|De 08:00 a 20:00
+|cada 19 minutos
+|-
+| De 20:00 a 23:00 || cada 17-21 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 08:00<br/>De 20:00 a 23:00
+| cada 24-33 minutos
+|-
+|De 08:00 a 20:00
+|cada 24 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Feria de Madrid ===
+La línea inicia su recorrido en la dársena 12 de la terminal subterránea de autobuses de la [[estación de Avenida de América]]. Aquí tienen también su cabecera las líneas [[Línea 114 (EMT Madrid)|114]], [[Línea 115 (EMT Madrid)|115]] y [[Línea 200 (EMT Madrid)|200]], existe correspondencia con cuatro líneas de [[Metro de Madrid]] y tienen su cabecera varias líneas interurbanas que circulan por el corredor 2.
+
+Desde este lugar, sale por la [[Avenida de América (Madrid)|Avenida de América]] que recorre hasta la primera salida, entrando al Parque de las Avenidas por la calle Berlín, por la que llega hasta la Plaza de Venecia, saliendo de la misma por la calle Bristol, que acaba cruzando el Puente de La Paz sobre la [[M-30]] para entrar en el barrio de [[San Pascual (Ciudad Lineal)|San Pascual]] por la avenida de Badajoz.
+
+La línea circula entonces por la avenida de Badajoz hasta girar a la izquierda por la calle de Torrelaguna, que recorre cruzando sobre la [[Autovía del Nordeste|A-2]] y entrando en el Parque de San Juan Bautista, barrio en el que abandona la calle Torrelaguna girando a la derecha por la calle Ramírez de Arellano, por la que desemboca en la [[calle de Arturo Soria]] girando a la izquierda.
+
+A continuación, la línea circula por [[Calle de Arturo Soria|Arturo Soria]] hasta girar a la derecha por la calle Ulises, que recorre hasta pasar la intersección con la calle Asura, donde gira a la derecha para tomar la calle Moscatelar. A continuación, circula por esta calle hasta la Plaza del Liceo, donde toma la calle Silvano en dirección noreste. Circula entonces la línea por esta calle hasta la intersección con la avenida de Machupichu, donde se sitúa el [[Centro comercial Palacio de Hielo|Palacio de Hielo]]. Después, gira a la derecha para circular por dicha avenida hasta el final.
+
+Al final de la avenida de Machupichu, la línea gira a la izquierda para tomar la avenida de los Andes en dirección al Campo de las Naciones. Al final de la avenida de los Andes cruza sobre la autopista M-40 y entra en el Campo de las Naciones por la avenida del Consejo de Europa, que recorre hasta la Glorieta de Juan de Borbón. En la glorieta toma la salida de la avenida de la Capital de España-Madrid, que recorre hasta el final, donde tienen su cabecera todas las expediciones, al lado de la [[estación de Feria de Madrid]] (antes llamada ''Campo de las Naciones'') y el acceso al recinto ferial [[IFEMA]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Feria de Madrid'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4245}} || AVENIDA DE AMÉRICA (intercambiador - dársena 12) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3908}} || Avenida Guindalera-Camilo José Cela || || ||
+|-
+| {{Parada CRTM|5817}}|| Plaza de Venecia || {{Línea/EMT Madrid|53}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|694}}|| Tanatorio M30 || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|696}}|| Avenida de Badajoz || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|5466}}|| Torrelaguna-Avenida de Badajoz || {{Línea/EMT Madrid|53}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|699}}|| Torrelaguna-Condesa de Venadito || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|701}}|| Torrelaguna-Ramírez de Arellano (C/ Torrelaguna, 64) || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|3909}} || Torrelaguna-Ramírez de Arellano (C/ Ramírez de Arellano, 19) || || ||
+|-
+| {{Parada CRTM|3910}} || Nuestra Señora de América || || ||
+|-
+| {{Parada CRTM|225}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|4331}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|223}} || Arturo Soria-Bueso Pineda || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|383}}|| Ulises-Arturo Soria || {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small> ||
+|-
+| {{Parada CRTM|385}}|| Ulises-Asura || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|387}}|| Moscatelar-Parma || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|389}}|| Moscatelar-Milán || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|391}}|| Plaza del Liceo || {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Esperanza|Esperanza]]</small> ||
+|-
+| {{Parada CRTM|393}}|| Silvano-Esperanza || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|395}}|| Silvano-Alcorisa || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|397}}|| Silvano-El Algabeño || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|3582}} || Machupichu-Silvano || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4913}} || Machupichu-Manuel Rodrigo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3584}} || Machupichu-Florencio Castillo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3586}} || Machupichu-Papa Negro || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3588}} || Avenida de los Andes-Machupichu || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4885}} || Avenida de los Andes-Centro Comercial || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|5022}} || Consejo de Europa-Juan de Borbón || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}}|| ||
+|-
+| {{Parada CRTM|405}} || Parque Juan Carlos I || {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|5827}}|| FERIA DE MADRID (Avda. Partenón n.º 11) || {{Línea/Interurbanos Madrid|828}} || {{FFCC|MM 8|M}} [[Estación de Feria de Madrid|<small>Feria de Madrid</small>]]|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Avenida de América ===
+El recorrido de vuelta es igual al de ida salvo en el paso por el barrio de San Juan Bautista, donde circula por la calle Emilio Vargas en vez de hacerlo por Ramírez de Arellano, puesto que ambas son de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida de América'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5827}}|| FERIA DE MADRID (Avda. Partenón n.º 11) ||{{Línea/Interurbanos Madrid|828}} || {{FFCC|MM 8|M}} [[Estación de Feria de Madrid|<small>Feria de Madrid</small>]]|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5097}} || Feria de Madrid (Av. Capital de España: Madrid) || {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|406}} || Parque Juan Carlos I || {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|828}} || ||
+|-
+| {{Parada CRTM|5023}} || Consejo de Europa-Juan de Borbón || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|828}}|| ||
+|-
+| {{Parada CRTM|4886}} || Avenida de los Andes-Centro Comercial || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|4902}} || Avenida de los Andes-Machupichu || {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|3587}} || Machupichu-Papa Negro || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3585}} || Machupichu-Florencio Castillo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4914}} || Machupichu-Manuel Rodrigo || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3583}} || Machupichu-Silvano || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|153}} || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|398}}|| Silvano-El Algabeño || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|396}}|| Silvano-Alcorisa || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|394}}|| Silvano-Esperanza || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|392}}|| Plaza del Liceo || {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Esperanza|Esperanza]]</small> ||
+|-
+| {{Parada CRTM|390}}|| Moscatelar-Milán || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|388}}|| Moscatelar-Parma || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|386}}|| Ulises-Asura || {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|384}}|| Ulises-Arturo Soria || {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|222}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|224}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|3125}} || Nuestra Señora de América || {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|3911}} || Torrelaguna-Emilio Vargas || || ||
+|-
+| {{Parada CRTM|700}}|| Torrelaguna-Condesa de Venadito || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|698}}|| Torrelaguna-Avenida de Badajoz || {{Línea/EMT Madrid|53}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|276}}
+|Avenida de Badajoz
+|{{Línea/EMT Madrid|53}}
+|
+|
+|-
+| {{Parada CRTM|695}}|| Tanatorio M30 || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|709}}|| Bristol || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|2374}} || Avenida de la Guindalera || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|74}}|| ||
+|-
+| {{Parada CRTM|3684}} || Avenida Guindalera-Camilo José Cela || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|4770}} || Avenida de América-Corazón de María || {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4245}} || AVENIDA DE AMÉRICA (intercambiador - dársena 12) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Autobuses Avenida de América.svg|Mapa de la distribución de dársenas del intercambiador de [[estación de Avenida de América|Avenida de América]] con la distribución de cabeceras de las líneas de autobuses, entre las que aparece la línea '''122'''.
+Archivo:Campo de las Naciones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Feria de Madrid|Feria de Madrid]] con los recorridos de las líneas de autobuses, entre los que aparece el '''122'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|122]]

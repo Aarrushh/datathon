@@ -1,0 +1,33 @@
+{
+ "place_id": 293343937,
+ "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+ "osm_type": "way",
+ "osm_id": 31723691,
+ "lat": "40.4796108",
+ "lon": "-3.6833299",
+ "category": "highway",
+ "type": "tertiary",
+ "place_rank": 26,
+ "importance": 0.053419141680018274,
+ "addresstype": "tertiary",
+ "name": "Calle de Mauricio Legendre",
+ "display_name": "Calle de Mauricio Legendre, Colonia de San Cristóbal, Castilla, Chamartín, Madrid, Comunidad de Madrid, 28046, España",
+ "address": {
+  "road": "Calle de Mauricio Legendre",
+  "neighbourhood": "Colonia de San Cristóbal",
+  "quarter": "Castilla",
+  "suburb": "Chamartín",
+  "city": "Madrid",
+  "state": "Comunidad de Madrid",
+  "ISO3166-2-lvl4": "ES-MD",
+  "postcode": "28046",
+  "country": "España",
+  "country_code": "es"
+ },
+ "boundingbox": [
+  "40.4763595",
+  "40.4802002",
+  "-3.6840185",
+  "-3.6832140"
+ ]
+}

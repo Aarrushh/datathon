@@ -1,0 +1,130 @@
+{{Ficha de transporte público/Bus|autoridad=[[CRTM]]|ciudad=[[Madrid]]|distritos=[[Latina (Madrid)|Latina]]|inicio=[[Estación de Batán|Batán]]|fin=[[Lucero (Madrid)|Lucero]]|imagen=|operador=[[EMT Madrid]]|paradas=15|primera_expedición=06:00|última_expedición=23:30|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|circula=Todos los días|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6866H1.pdf Horario CRTM]<br>[https://www.crtm.es/6_866___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LSE3.kmz KMZ Rutas CRTM]|zonas_tarifarias=''Gratuita''|color_texto=white|estado=En servicio|inauguración=15 de enero de 2025|clausura=|nº_autobuses=3|depósitos=C.O. Carabanchel}}
+El Servicio Especial codificado como '''''SE3''''', que a efectos de numeración interna es la línea '''866''', de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une de forma circular [[Estación de Batán|Batán]] con [[Lucero (Madrid)|Lucero]].
+
+== Historia ==
+* '''15 de enero de 2025''': Creación de la línea, bajo la numeración ''896'', con motivo de las obras de soterramiento de la [[Autovía del Suroeste|autovía A-5]].<ref>{{Cita web|url=https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/Incidencias-de-Trafico/Principales-incidencias-en-la-ciudad/Plan-de-movilidad-con-motivo-de-las-obras-de-soterramiento-de-la-A-5/?vgnextfmt=default&vgnextoid=7728a21d96934910VgnVCM2000001f4a900aRCRD&vgnextchannel=cbe0aa2dedcb1610VgnVCM2000001f4a900aRCRD|título=Plan de movilidad con motivo de las obras de soterramiento de la A-5 - Ayuntamiento de Madrid|fechaacceso=2025-01-13|sitioweb=www.madrid.es|idioma=es}}</ref>
+* '''10 de febrero de 2025''': Ampliación de recorrido por la calle Villasandino, coincidiendo con el cierre de varios pasos inferiores para peatones, y comienzo de la gratuidad del servicio especial. Para ello, la línea cambió su numeración interna y pasó a ser la línea ''866''.<ref>{{Cita web|url=https://www.ultimahora.es/noticias/comunidades/2025/02/03/2318761/servicio-especial-emt-para-unir-autobus-barrios-lucero-batan-sera-gratuito-partir-del-dia-10.html|título=El servicio especial de EMT para unir en autobús los barrios de Lucero y Batán será gratuito a partir del día 10|fechaacceso=2025-02-03|apellido=Press|nombre=Europa|fecha=2025-02-03|sitioweb=Ultima Hora|idioma=es}}</ref>
+* '''31 de mayo de 2025''': Ampliación horaria temporal debido a las obras de automatización de la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid|Metro]], adaptándose al habitual del suburbano.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/EMT-Madrid-fletara-dos-servicios-especiales-y-una.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - EMT Madrid fletará dos servicios especiales y una lanzadera durante las obras de la línea 6 de Metro|fechaacceso=2025-05-25|sitioweb=www.emtmadrid.es}}</ref>
+* '''6 de septiembre de 2025''': Recuperación de horarios previos a las obras de Metro.
+
+== Características ==
+Esta línea une la estación de [[Estación de Batán|Batán]] con el barrio de [[Lucero (Madrid)|Lucero]], realizando un recorrido circular de un solo sentido (antihorario). Su objetivo es dar servicio a las viviendas colindantes con las obras.
+
+Tiene una dotación máxima de 3 autobuses.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 06:00 a 22:00
+|cada 9-10 minutos
+|-
+|De 22:00 a 23:30
+|cada 10-15 minutos
+|- align="center"
+| colspan="2" |'''Sábados laborables, domingos y festivos'''
+|-
+|De 06:00 a 22:00
+|cada 10 minutos
+|-
+|De 22:00 a 23:30
+|cada 10-15 minutos
+|}
+Paso por la calle de Sepúlveda '''aproximadamente''' '''10 minutos después''' de su salida de [[Estación de Batán|Batán]]. Duración del recorrido circular completo aproximadamente 30 minutos.
+
+== Recorrido y paradas ==
+El recorrido, que es circular y de un solo sentido, empieza frente a la [[estación de Batán]], dirigiéndose hacia el este para recorrer las calles de Villamanín y Villasandino antes de pasar de nuevo por Batán. Desde ahí, se dirige hacia [[Estación de Casa de Campo|Casa de Campo]] por el Camino de Campamento. Sigue por las calles de Los Yébenes y Sepúlveda, baja a la calle de Cebreros cerca de [[Estación de Lucero|Lucero]], y la recorre hasta la altura de la calle Carlina. Contiúa por dicha calle hasta incorporarse a la A-5, de la que recorre un pequeño trozo hasta la calle Villagarcía, por donde tuerce. Finalmente, gira hacia la calle Villamanín para volver a acabar en Batán.<ref>{{Cita web|url=https://www.crtm.es/tu-transporte-publico/autobuses-emt/lineas/6_866___|título=Consorcio Regional de Transportes de Madrid - CRTM Inicio|fechaacceso=2026-05-06|nombre=Consorcio Regional de Transportes de Madrid|sitioweb=www.crtm.es|idioma=es}}</ref>
+{| class="wikitable center"
+|+ style="background:#0079bc;border - bottom:4px solid;color:white" |'''Línea SE3: Batán > Lucero > Batán'''
+!Código
+!Parada
+!Líneas de la parada
+!Conexiones con Metro
+|-
+|{{Parada CRTM|51122}}
+|Batán
+|{{Línea/EMT Madrid|SE3}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small>
+|-
+|{{Parada CRTM|51123}}
+|Villamanín-Villavaliente
+|{{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|51124}}
+|Villasandino-Villamanín
+|{{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|2626}}
+|Batán
+|{{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small>
+|-
+|{{Parada CRTM|2628}}
+|Camino de Campamento-Villagarcía
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|2630}}
+|Camino de Campamento-Colonia Lourdes
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|2632}}
+|Camino de Campamento-San Roberto
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|5336}}
+|Casa de Campo
+|{{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|{{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Casa de Campo|Casa de Campo]]</small>
+|-
+|{{Parada CRTM|5192}}
+|Sepúlveda-Los Yébenes
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|1475}}
+|Sepúlveda-Concejal Francisco Jiménez
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|1473}}
+|Sepúlveda-CIFSE
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|51127}}
+|Sepúlveda-Cebreros
+|{{Línea/EMT Madrid|36}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|51129}}
+|Cebreros-Sepúlveda
+|{{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|4987}}
+|Villamanín
+|{{Línea/EMT Madrid|65}} {{Línea/EMT Madrid|SE3}}
+|
+|-
+|{{Parada CRTM|51122}}
+|Batán
+|{{Línea/EMT Madrid|SE3}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Batán|Batán]]</small>
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/Home Página oficial de la EMT Madrid]
+* [https://www.crtm.es/ Página oficial del Consorcio de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Servicios especiales de la EMT Madrid|SE]]

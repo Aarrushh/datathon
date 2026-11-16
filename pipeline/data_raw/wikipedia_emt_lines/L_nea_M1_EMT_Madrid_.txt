@@ -1,0 +1,127 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #EEE936
+|color_texto = #717174
+|imagen = [[Archivo:EMT Madrid 9009 y 73.jpg|275px]]
+|tipo = Minibús
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]] y [[Arganzuela]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]]
+|fin = [[Glorieta de Embajadores|Embajadores]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 2,3 km (Ida)<br/>2,4 km (Vuelta)
+|paradas = 10
+|primera_expedición = 08:20 (Ida)<br/>08:00 (Vuelta)
+|última_expedición = 21:00 (Ida)<br/>20:35 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6601H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6601H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__601___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LM1.kmz KMZ Rutas CRTM]
+|circula=Lunes a sábados laborables|estado=En servicio|depósitos=C.O. Carabanchel|flota=Rampini E60}}
+La línea '''M1''' (a efectos de numeración interna, ''601'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Puerta del Sol|Sol]] / [[Estación de Sevilla (Metro de Madrid)|Sevilla]] con la [[glorieta de Embajadores]].
+
+== Características ==
+[[File:M1_EMT_Madrid.jpg|thumb|Calle Sevilla, agosto de 2020 |275px]]
+Esta línea forma la red ''Minibús'' de la EMT. Fue inaugurada el 13 de febrero de 2008 junto a la ahora extinta [[línea M2 (EMT Madrid)|M2]] y funciona con microbuses eléctricos de la marca Car-bus.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#EEE936;color:#717174" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 08:00 a 11:00
+| cada 9-15 minutos
+|-
+| De 11:00 a 19:00
+| cada 9-10 minutos
+|-
+| De 19:00 a 21:00 || cada 10-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 08:00 a 10:00
+| cada 13-20 minutos
+|-
+| De 10:00 a 18:00 || cada 13-15 minutos
+|-
+| De 18:00 a 21:00 || cada 15-20 minutos
+|- align=center
+| colspan="2" |'''Domingos y festivos'''
+|- align=center
+| colspan="2" |SIN SERVICIO
+|}
+
+=== Material móvil ===
+Dadas las características de esta línea (circulación por calles estrechas, por las que un autobús convencional no puede atravesar), se ha optado por un material móvil específico para ella.
+
+Desde su estreno hasta diciembre de 2021, funcionaron los minibuses ''Gulliver'', fabricados por la empresa italiana Tecnobus. Debido a sus reducidas dimensiones, solamente contaban con una única puerta, tanto de acceso como de salida. Se trataba de unos minibuses de propulsión 100% eléctrica y cero emisiones, lo cual le permitía moverse sin problemas por las áreas de prioridad residencial (APR) del distrito Centro.
+
+Actualmente se presta servicio con vehículos de similares características, los Car-bus Wolta. Algunas diferencias son los teleindicadores, el pasillo interior y su diseño (los Gulliver son más anchos y cortos que los Wolta)
+
+En caso de que el acceso a la calle Huertas estuviese cerrado, los conductores disponen de una tarjeta que, tras pasarla por un lector, les permite el paso. La maniobrabilidad de estos minibuses es similar a la de un turismo.
+
+== Recorrido y paradas ==
+=== Sentido Embajadores ===
+{| class="wikitable center"
+|+ style="background-color:#EEE936;border-bottom:4px solid;color:#717174" | Sentido: '''Embajadores'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5837}}|| Sevilla || ||{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4040}} || Canalejas || {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| || 
+|-
+| {{Parada CRTM|51181}}|| San Sebastián-Atocha || {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| || 
+|-
+| {{Parada CRTM|4042}} || Benavente || {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|51229}}|| Tirso de Molina || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || {{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>  || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4043}} || Magdalena || || || 
+|-
+| {{Parada CRTM|4044}} || San Carlos || || || 
+|-
+| {{Parada CRTM|4045}} || Lavapiés || || {{FFCC|MM 3|M}} <small>[[Estación de Lavapiés|Lavapiés]]</small> || 
+|-
+| {{Parada CRTM|4060}} || Miguel Servet || || || 
+|-
+| {{Parada CRTM|4057}} || Embajadores || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5|S}} <small>[[Estación de Embajadores|Embajadores]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+[[Archivo:Madrid - EMT Línea M1 - 121212 145503.jpg|derecha|sinmarco|247x247px]]
+
+=== Sentido Sol / Sevilla ===
+{| class="wikitable center"
+|+ style="background-color:#EEE936;border-bottom:4px solid;color:#717174" | Sentido: '''Sol / Sevilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4057}} || Embajadores || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5|S}} <small>[[Estación de Embajadores|Embajadores]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4035}} || Mercado San Fernando || || || 
+|-
+| {{Parada CRTM|4036}} || Embajadores-Centro Mayores || || || 
+|-
+| {{Parada CRTM|4037}} || Cascorro || || || 
+|-
+| {{Parada CRTM|4058}} || Colegiata || || || 
+|-
+| {{Parada CRTM|51146}}|| Colegiata-Tirso de Molina || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}||{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4025}} || Benavente || {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| || 
+|-
+| {{Parada CRTM|4039}} || Canalejas || {{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid M|M3}}|| || 
+|-
+| {{Parada CRTM|1049}} || Carrera de San Jerónimo-Cedaceros || {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid 0|002}}|| || 
+|-
+|{{Parada CRTM|5837}}|| Sevilla || || {{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Jacinto Benavente Autobuses.svg|Mapa de la Plaza de Jacinto Benavente con los recorridos de las líneas de autobuses, entre las que aparece el '''M1'''.
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''M1'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|M1]]

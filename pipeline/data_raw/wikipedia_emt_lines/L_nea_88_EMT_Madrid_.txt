@@ -1,0 +1,276 @@
+{{Ficha de transporte público/Bus
+|imagen=Burillo_8817_SE744.jpg
+|ciudad=[[Madrid]]
+|distritos=[[San Blas-Canillejas]]
+|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio=[[Estación de Canillejas|Canillejas]]
+|fin=[[Rejas (Madrid)|Rejas]]
+|zonas_tarifarias={{ZtM|A}}
+|longitud=15,2 km (Total)
+|paradas=17
+|operador=[[EMT Madrid]]
+|autoridad=[[CRTM]]
+|primera_expedición=06:00 (<abbr title="lunes a viernes laborables">L-V</abbr>) 08:20 (<abbr title="sábados laborables, domingos y festivos">SDF</abbr>)
+|última_expedición=21:00
+|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6088H1.pdf Horario CRTM]<br>[https://www.crtm.es/6__88___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L88.kmz KMZ Rutas CRTM]
+|imagen2=8268_EMT.jpg
+|tamaño_imagen2=250px
+|tamaño_imagen=250px
+|circula=Todos los días
+|estado=En servicio
+|nº_autobuses=2 (<abbr title="lunes a viernes laborables">L-V</abbr>)<br>1 (<abbr title="sábados laborables, domingos y festivos">SDF</abbr>)
+|depósitos=C.O. Sanchinarro}}
+La línea '''88''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Canillejas|Canillejas]] con [[Rejas (Madrid)|Rejas]].
+
+== Historia ==
+La primera vez que se usó la numeración «88» fue entre el 16 de febrero de 1975 y el 27 de marzo de 1980, uniendo Legazpi con el [[Hospital 12 de Octubre]] llamado por aquel entonces ''Residencia 1º de Octubre''. Fue integrada en las líneas [[Línea 81 (EMT Madrid)|81]] y [[Línea 85 (EMT Madrid)|85]].
+
+Posteriormente, en febrero de 1983, volvió a emerger con el recorrido Plaza de Legazpi-Mercamadrid. Desde el 12 de diciembre de 2006 comenzó a funcionar 24 horas de lunes a sábado, siendo la primera línea de toda la red en circular las 24 horas del día.<ref>{{Cita web|url=https://blog.emtmadrid.es/2022/06/06/la-primera-linea-de-bus-a-mercamadrid-la-l88/|título=La primera línea de bus a Mercamadrid, la L88|fechaacceso=14 de enero de 2024|sitioweb=El blog de la EMT|idioma=es}}</ref> Fue incluida en la subred ''TCT'' ([[Transporte al Centro de Trabajo]]), adoptando la denominación [[Línea T32 (EMT Madrid)|T32]], en diciembre de 2007.<ref>{{Cita web|url=https://www.madridiario.es/noticia/203338/transportes/asi-se-movia-madrid-hasta-1985.html|título=Así se movía Madrid hasta 1985|fechaacceso=5 de agosto de 2020|apellido=Madridiario|sitioweb=Madridiario|idioma=es}}</ref>
+
+== Características ==
+La línea actual comenzó a prestar servicio, con la denominación ''SE744'', a las 16 horas del 9 de diciembre de 2022 para unir al área intermodal de [[Estación de Canillejas|Canillejas]] con la Colonia Fin de Semana y el barrio de [[Rejas (Madrid)|Rejas]].<ref>{{Cita web|url=https://twitter.com/BarrioDeRejas/status/1597620263155564544|título=Nueva línea 744|autor=BarrioDeRejas|fecha=29 de noviembre de 2022|sitioweb=Twitter}}</ref> En un principio, solo iba a recorrer la zona industrial una vez pasada la Colonia Fin de Semana, pero finalmente su cabecera se establece en Canillejas, recorriendo todo el barrio de Rejas, y complementando el servicio de las líneas 77, 167 y a las líneas que recorren la A-2 hacia [[Torrejón de Ardoz]] y [[Alcalá de Henares]]. Asimismo, solo iba a prestar servicio seis meses para evaluar su funcionamiento "en una zona que registra necesidades de movilidad de carácter laboral".<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-pondra-en-marcha-un-proyecto-piloto-con-una-nueva-linea-de-la-emt-en-el-barrio-de-rejas/|título=El Ayuntamiento pondrá en marcha un proyecto piloto con una nueva línea de la EMT en el barrio de Rejas|fechaacceso=10 de octubre de 2022|sitioweb=diario.madrid.es}}</ref>
+
+Desde el 22 de abril de 2023, la línea circula los fines de semana y festivos.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/las-lineas-de-la-emt-165-y-166-al-ramon-y-cajal-y-el-s-e-canillejas-rejas-funcionaran-fines-de-semana-y-festivos/|título=Las líneas de la EMT 165 y 166 al Ramón y Cajal y el SE Canillejas-Rejas funcionarán fines de semana y festivos|fechaacceso=2023-04-17|sitioweb=Diario de Madrid|idioma=es}}</ref>
+
+Desde el 15 de enero de 2024, la línea pasó a denominarse línea 88.<ref>{{Cita web|url=https://www.emtmadrid.es/Noticias/Los-Servicios-Especiales-Sol-Puerta-de-Toledo-y-Ca.aspx|título=Los Servicios Especiales Sol-Puerta de Toledo y Canillejas-Rejas se consolidan como líneas convencionales de EMT|fechaacceso=2024-01-12|sitioweb=EMT Madrid|idioma=es}}</ref>
+
+=== Funcionamiento ===
+La línea entera tiene circuito neutralizado, y su cabecera de regulación se encuentra en Canillejas, por lo que una vez llegado a la calle de Lola Flores se puede continuar viaje sin ser necesario cambiar de autobús.
+
+Tiene una frecuencia de 22-23 minutos en laborables, y 45 los fines de semana y festivos.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="16" style="background-color:LightSkyBlue;color:black" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="16" style="background-color:#0079bc;color:white" |'''Línea 88: Canillejas > Rejas > Canillejas'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|- align="center" style="vertical-align:top"
+|00<br>22<br>45
+|07<br>30<br>52
+|15<br>37
+|00<br>22<br>45
+|07<br>30<br>52
+|15<br>37
+|00<br>22<br>45
+|07<br>30<br>52
+|15<br>37
+|00<br>22<br>45
+|07<br>30<br>52
+|15<br>37
+|00<br>22<br>45
+|07<br>30<br>52
+|15<br>37
+|00
+|- align="center"
+| colspan="16" style="background-color:LightSkyBlue;color:black" |'''Sábados laborables, domingos y festivos'''
+|- align="center"
+| colspan="16" style="background-color:#0079bc;color:white" |'''Línea 88: Canillejas > Rejas > Canillejas'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|- align="center" style="vertical-align:top"
+|
+|
+|20
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00<br>45
+|30
+|15
+|00
+|}
+Paso por la calle de Lola Flores '''aproximadamente 20 minutos después''' de su salida de [[Estación de Canillejas|Canillejas]]. Duración del recorrido circular completo aproximadamente 45 minutos.
+
+== Recorrido y paradas ==
+La línea inicia su recorrido en el intercambiador de Canillejas, en la parada donde también tiene cabecera el servicio especial hacia el [[Estadio Metropolitano (Madrid)|Estadio Metropolitano]]. A continuación, una vez fuera de la glorieta, se incorpora a la A-2 dirección Zaragoza, hasta llegar a la vía de servicio, recorriéndola hasta llegar a la calle Yécora, a la cual accede girando a la derecha. 
+
+Una vez llega al final, gira a la izquierda hacia la avenida del Invierno, llegando a la Colonia Fin de Semana. Dentro de esta colonia, recorre la plaza del Verano, y las avenidas Fermina Sevillano y Gumersindo Llorente, volviendo a la vía de servicio de la A-2, pasando junto al hotel Auditorium y la fábrica de IVECO (Pegaso City). 
+
+Después, recorre las calles de Lola Flores y Padre Poveda, adentrándose brevemente y sin efectuar paradas en el término municipal de [[Coslada]], para tomar el Camino de Rejas en incorporarse a la autovía M-21, volviendo a la Colonia Fin de Semana por la avenida del Invierno, pero en vez de volver a la calle de Yécora, continúa por la calle Arcaute, llegando al Polígono de Las Mercedes.
+
+Dentro de esta zona recorre las calles Arcaute, Samaniego, Campezo y Deyanira. Una vez terminada la calle de Deyanira y llegado al centro de salud, recorre la carretera de acceso a la estación de O'Donnell, y finalmente, recorre la calle Alcalá y vuelve a Canillejas, completando su recorrido circular.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |'''Línea 88'''
+!Código
+!Denominación EMT
+!Denominación completa
+!Ubicación
+!Líneas de la parada
+![[Metro de Madrid|Metro]]
+|-
+|{{Parada CRTM|5714}}
+|Canillejas
+|Intercambiador Canillejas
+|Calle de Josefa Valcárcel Nº152
+|{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|SE721}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|- 
+|{{Parada CRTM|7205}}
+|Avenida Aragón-Campezo
+|[[Autovía del Nordeste|Carretera A-2]] - Polígono Industrial Las Mercedes
+|[[Autovía del Nordeste|Avenida de Aragón]] Nº328
+|{{Línea/EMT Madrid|88}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2">'''Sólo permite la subida de viajeros'''</ref>
+|
+|-
+|{{Parada CRTM|3679}}
+|Yécora-Fuentelviejo
+|Yécora-Fuentelviejo
+|Calle de [[Yécora (Álava)|Yécora]] Nº4
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+|
+|- 
+|{{Parada CRTM|3677}}
+|Yécora-Nanclares de Oca
+|Yécora-Nanclares de Oca
+|Calle de [[Yécora (Álava)|Yécora]] Nº21
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+|
+|-
+|{{Parada CRTM|4077}}
+|Yécora-Invierno
+|Yécora-Arcaute
+|Calle de [[Yécora (Álava)|Yécora]] Nº43
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+|
+|-
+|{{Parada CRTM|5529}}
+|Fin de Semana
+|Av.Fermina Sevillano Fte.32
+|Avenida de Fermina Sevillano Nº27
+|{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}}
+|
+|-
+|{{Parada CRTM|7208}}
+|Avenida Aragón-Ingeniero Torres Quevedo
+|[[Autovía del Nordeste|Carretera A-2]] - Hotel
+|[[Autovía del Nordeste|Avenida de Aragón]] Nº400
+|{{Línea/EMT Madrid|88}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2" />
+|
+|-
+|{{Parada CRTM|7209}}
+|Avenida Aragón-Parque Empresarial Pegaso
+|[[Autovía del Nordeste|Carretera A-2]] - [[Pegaso (automóviles)|Pegaso]] City
+|[[Autovía del Nordeste|Avenida de Aragón]] km. 14,1
+|{{Línea/EMT Madrid|88}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Interurbanos Madrid N|N202}} {{Línea/Largo Recorrido VAC|VAC-243}}<ref name="S2" />
+|
+|-
+|{{Parada CRTM|5343}}
+|Lola Flores-Padre Poveda
+|Lola Flores-Padre Poveda
+|Calle de [[Lola Flores]] Nº20
+|{{Línea/EMT Madrid|88}} {{Línea/Interurbanos Madrid|283}}
+|
+|-
+|{{Parada CRTM|3673}}
+|Arcaute
+|Arcaute-Aramayona
+|Calle de [[Arcaute]] Nº11
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|3514}}
+|Samaniego-Campezo
+|Samaniego-Campezo
+|Calle de [[Samaniego]] Nº7
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|290}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|4053}}
+|Deyanira-Campezo
+|Deyanira Nº61
+|Calle de [[Deyanira]] Nº61
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|1426}}
+|Deyanira-Pirra
+|Deyanira 17
+|Calle de [[Deyanira]] Nº17
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|1400}}
+|Deyanira-Euterpe
+|Deyanira-Euterpe
+|Calle de [[Deyanira]] Nº15
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|51002}}
+|Ctra. Acceso Estación O'Donnell - Pirra
+|Ctra. Acceso Estación O'Donnell-Pirra
+|Carretera de Acceso a la Estación de O'Donnell Nº10
+|{{Línea/EMT Madrid|88}}
+|
+|-
+|{{Parada CRTM|3404}}
+|Alcalá-Ciudad Pegaso
+|Alcalá-Ciudad Pegaso
+|[[Calle de Alcalá]] Nº724
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|3406}}
+|Alcalá-Avenida Séptima
+|Alcalá Nº712
+|[[Calle de Alcalá]] Nº712
+|{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|88}} {{Línea/EMT Madrid N|N5}}
+|
+|-
+|{{Parada CRTM|5714}}
+|Canillejas
+|Intercambiador Canillejas
+|Calle de Josefa Valcárcel Nº152
+|{{Línea/EMT Madrid|88}} {{Línea/EMT Madrid|SE721}}
+|{{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>
+|}
+
+== Notas y referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|88]]

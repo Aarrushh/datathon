@@ -1,0 +1,6 @@
+depot_name,buses_in_window,buses_leaving_before_0600,managed_mw_window_0600,managed_mw_own_pullout,connection_mw,unmet_mwh_0600,unmet_mwh_own_pullout,increase_pct,label_0600,label_own_pullout
+Carabanchel,455,131,16.065,16.065,17.3,0.0,0.0,0.0,Ready,Ready
+Fuencarral,520,105,18.497,18.497,7.75,0.0,0.102,0.0,Critical,Critical
+La Elipa,341,93,11.926,11.926,20.0,0.594,0.594,0.0,Ready,Ready
+Entrevías,405,112,13.124,13.124,2.65,0.272,0.272,0.0,Critical,Critical
+Sanchinarro,292,60,12.116,12.116,3.235,0.0,0.0,0.0,Critical,Critical

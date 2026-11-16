@@ -1,0 +1,321 @@
+{{Ficha de transporte público/Bus|color_fondo=#000000|color_texto=#ffd511|ciudad=[[Madrid]]|distritos=[[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Estación de Moncloa|Moncloa]]|fin=[[El Pardo (Madrid)|El Pardo]]|zonas_tarifarias={{ZtM|A}}|longitud=14,08 km (Ida)<br>12,86 km (Vuelta)|paradas=21 (Ida)<br/>18 (Vuelta)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6531H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6531H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_531___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN31.kmz KMZ Rutas CRTM]|circula=Todos los días|estado=En servicio|anterior=[[Línea NC2 (EMT Madrid)]]|inauguración=1 de diciembre de 2024|primera_expedición=00:20 (Ida)<br>00:15 (Vuelta)|última_expedición=05:35 (Ida) 05:30 (Vuelta) (<abbr title="de domingo a viernes y festivos">D-V, F</abbr>)<br/>06:10 (Ida) 06:05 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)|nº_autobuses=2|siguiente=[[Línea N32 (EMT Madrid)]]}}La línea '''N31''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Estación de Moncloa|Moncloa]] con [[El Pardo (Madrid)|El Pardo]]. Se trata de la versión nocturna de la [[Línea 164 (EMT Madrid)|línea 164]].
+
+== Características ==
+Esta línea fue puesta en servicio el 1 de diciembre de 2024, aunque el primer servicio se realiza la noche del 1 al 2 de diciembre. Procede de la antigua concesión '''VCM-600 Madrid - El Pardo''', prestada por la empresa Alacuber ''(perteneciente a [[Avanza Movilidad Integral]])''. Heredó el recorrido de la [[Línea 601 (Interurbanos Madrid)|línea interurbana 601]].<ref>{{Cita web|url=https://www.elpardo.net/2024/11/07/164-179-nuevas-lineas-autobuses-el-pardo/|título=164, 179 y N31, las nuevas líneas de autobuses de El Pardo - El Pardo|fechaacceso=2024-11-14|autor=elpardo.net|fecha=2024-11-07|idioma=es}}</ref>
+
+A diferencia del resto de la red urbana nocturna, la línea mantiene los mismos horarios todos los días de la semana, a excepción de una expedición adicional los sábados y vísperas de festivo.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año'''
+|- align="center"
+| colspan="18" style="background-color:#ffd511;color:#000000" |'''Todos los días'''
+|- align="center"
+| colspan="9" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Moncloa > El Pardo'''
+| colspan="9" style="background-color:#000000;color:#ffd511" |'''El Pardo > Moncloa'''
+|- align="center"
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|'''07'''
+|- align="center" style="vertical-align:top"
+|
+|20<br>55
+|30
+|05<br>40
+|15<br>50
+|25
+|00<br>35
+|<span style="color:red">'''10'''</span>
+| style="border-right: solid 4px  #ffd511" |
+|
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|<span style="color:red">'''05'''</span>
+|
+|- align="center"
+| colspan="18" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+
+=== Sentido El Pardo ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''El Pardo'''
+!Código
+!Parada
+!Común con
+!Conexión con Metro
+!Otros
+|-
+|{{Parada CRTM|11980}}
+|Moncloa-Ministerio del Aire
+|{{Línea/Interurbanos Madrid N|N602}} {{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N905}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N21}} {{Línea/EMT Madrid N|N28}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+|{{Parada CRTM|1330}}
+|Cardenal Cisneros
+|{{Línea/EMT Madrid N|N28}}
+|
+|
+|-
+|{{Parada CRTM|1332}}
+|Escuela Agronómica
+|{{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1334}}
+|Palacio de la Moncloa
+|{{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1338}}
+|Veterinaria
+|{{Línea/Interurbanos Madrid N|N604}} {{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1341}}
+|Parque Deportivo Puerta de Hierro
+|
+|
+|
+|-
+|{{Parada CRTM|1343}}
+|Instituto Llorente
+|
+|
+|
+|-
+|{{Parada CRTM|5793}}
+|Escuela ESCP
+|
+|
+|
+|-
+|{{Parada CRTM|6315}}
+|Carretera del Pardo-Alberca
+|
+|
+|
+|-
+|{{Parada CRTM|6316}}
+|Carretera del Pardo-Tiro Pichón
+|
+|
+|
+|-
+|{{Parada CRTM|6317}}
+|Carretera del Pardo-Puente de Renfe
+|
+|
+|
+|-
+|{{Parada CRTM|6318}}
+|Carretera del Pardo-Acuartelamiento Marva
+|
+|
+|
+|-
+|{{Parada CRTM|6319}}
+|Avenida del Palacio-Regimiento Transmisiones
+|
+|
+|
+|-
+|{{Parada CRTM|10887}}
+|Carretera del Pardo-Avenida de la Guardia
+|
+|
+|
+|-
+|{{Parada CRTM|6320}}
+|Paseo de El Pardo Nº5
+|
+|
+|
+|-
+|{{Parada CRTM|6321}}
+|Paseo de El Pardo Nº43
+|
+|
+|
+|-
+|{{Parada CRTM|6322}}
+|Paseo de El Pardo-Campaña
+|
+|
+|
+|-
+|{{Parada CRTM|6323}}
+|Carretera de Colmenar-Regimiento
+|
+|
+|
+|-
+|{{Parada CRTM|6324}}
+|Carretera de Colmenar Viejo
+|
+|
+|
+|-
+|{{Parada CRTM|51106}}
+|Carretera de Colmenar-Batallón
+|
+|
+|
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|
+|
+|
+|}
+
+=== Sentido Moncloa ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Moncloa'''
+!Código
+!Parada
+!Común con
+!Conexión con Metro
+!Otros
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|
+|
+|
+|-
+|{{Parada CRTM|6326}}
+|Paseo de El Pardo-Campaña
+|
+|
+|
+|-
+|{{Parada CRTM|6327}}
+|Paseo de El Pardo Nº20
+|
+|
+|
+|-
+|{{Parada CRTM|6328}}
+|Paseo de El Pardo-Carboneros
+|
+|
+|
+|-
+|{{Parada CRTM|6329}}
+|Avenida de la Guardia-Soldado
+|
+|
+|
+|-
+|{{Parada CRTM|6330}}
+|Avenida de la Guardia-Brunete
+|
+|
+|
+|-
+|{{Parada CRTM|6331}}
+|Carretera del Pardo-Parque Central Ingenieros
+|
+|
+|
+|-
+|{{Parada CRTM|6332}}
+|Carretera del Pardo-Puente de Renfe
+|
+|
+|
+|-
+|{{Parada CRTM|6333}}
+|Carretera del Pardo-Tiro Pichón
+|
+|
+|
+|-
+|{{Parada CRTM|6334}}
+|Carretera del Pardo - M-40
+|
+|
+|
+|-
+|{{Parada CRTM|1346}}
+|Centro de Estudios Europe
+|
+|
+|
+|-
+|{{Parada CRTM|1344}}
+|Instituto Llorente
+|
+|
+|
+|-
+|{{Parada CRTM|1342}}
+|Parque Deportivo Puerta de Hierro
+|
+|
+|
+|-
+|{{Parada CRTM|23}}
+|Estadística-Geografía e Historia
+|{{Línea/Interurbanos Madrid N|N602}} {{Línea/Interurbanos Madrid N|N604}} {{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1335}}
+|Palacio de la Moncloa
+|{{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1333}}
+|Escuela Agronómica
+|{{Línea/Interurbanos Madrid N|N602}} {{Línea/Interurbanos Madrid N|N604}} {{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N902}} {{Línea/Interurbanos Madrid N|N903}} {{Línea/Interurbanos Madrid N|N906}} {{Línea/Interurbanos Madrid N|N907}}
+|
+|
+|-
+|{{Parada CRTM|1331}}
+|Avenida de la Memoria
+|
+|
+|
+|-
+|{{Parada CRTM|11980}}
+|Moncloa-Ministerio del Aire
+|{{Línea/Interurbanos Madrid N|N602}} {{Línea/Interurbanos Madrid N|N901}} {{Línea/Interurbanos Madrid N|N905}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N21}} {{Línea/EMT Madrid N|N28}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N31]]

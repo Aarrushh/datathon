@@ -1,0 +1,15 @@
+pipeline/data_raw/peers/web_text/hsl_ebus.txt	https://www.hsl.fi/en/hsl/electric-buses	2025 600 52|approximately 650|emission-free by 2035|charged in bus depots|EUR 30,000
+pipeline/data_raw/peers/web_text/hsl_sahkobussit_fi.txt	https://www.hsl.fi/hsl/sahkobussit	2024 547 40|päästötöntä vuonna 2035|noin 650
+pipeline/data_raw/peers/web_text/hsl_2025_figures.txt	https://www.hsl.fi/en/hsl/hsl-in-2025/2025-in-figures	Bus routes 268|Buses 20,270|Buses 57
+pipeline/data_raw/peers/web_text/hsl_opendata.txt	https://www.hsl.fi/en/opendata	Creative Commons BY 4.0|two months|latest GTFS
+pipeline/data_raw/peers/web_text/hsl_env.txt	https://www.hsl.fi/en/hsl/electric-buses/environmental-performance-in-figures	41.5%|Nordic wind
+pipeline/data_raw/peers/web_text/hsl_stt_20260526.txt	https://www.sttinfo.fi/tiedote/72080935/hsln-hallituksen-paatoksia-2652026?lang=fi	noin 92 prosenttia|nettonolla|100 prosenttia
+pipeline/data_raw/peers/web_text/bvg_emob.txt	https://www.bvg.de/de/unternehmen/nachhaltige-mobilitaet/flotte/e-mobilitaet	fossilfrei|Endhaltestellen im Stadtgebiet|ein Drittel|Netz.berlastungen|laufenden Betrieb
+pipeline/data_raw/peers/web_text/bvg_pm_20260318.txt	https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/2026-03-18-voll-auf-kurs-zur-elektromoilitaet	rund 280 E-Bussen|Bis 2035|270 E-Gelenkbusse|Fertigstellung im Jahr 2027
+pipeline/data_raw/peers/berlin_docs/BVG-in-Zahlen-2025.pdf	https://www.bvg.de/dam/jcr:b7825abf-7399-4ead-bdd1-5d315d94808a/BVG-in-Zahlen-2025.pdf	Fahrzeuge gesamt 1.532|davon Elektrobusse 277|Linienanzahl Tag.Nacht 155|Nutzwagenkilometer|Anzahl e-Ladestationen
+pipeline/data_raw/peers/berlin_docs/BVG-Lagebericht-Jahresabschluss-2025.pdf	https://www.bvg.de/dam/jcr:f9b658f4-e2f6-4c3d-902c-59b45674b701/BVG-Lagebericht-Jahresabschluss-2025.pdf	Inbetriebnahme ist f.r 2028|Inbetriebnahme der K.penicker|278 Fahrzeuge|50 Omnibusse mit Elektro|parallel zum
+pipeline/data_raw/peers/web_text/electrive_bvg_20250113.txt	https://www.electrive.net/2025/01/13/nicht-rein-elektrisch-bvg-weicht-e-bus-ziele-auf/	HVO100|227 der rund|36 Endhaltestellen|Ladeinfrastruktur zu bezuschussen
+pipeline/data_raw/peers/web_text/heise_bvg.txt	https://www.heise.de/en/news/But-not-fully-electric-by-2030-Berlin-cancels-its-e-bus-ambitions-10436963.html	251 electric buses|completely halted|limited personnel|delay in the construction
+pipeline/data_raw/peers/web_text/sb_bvg_marzahn.txt	https://www.sustainable-bus.com/news/bvg-fast-charging-station-marzahn-s-bahn/	20 terminal locations|Six of these|complement|around 550
+pipeline/data_raw/peers/web_text/sb_bvg_sub.txt	https://www.sustainable-bus.com/news/bvg-tender-subcontractors-electric-buses/	eight percent|around 25 routes|106 battery|beginning of 2030
+pipeline/data_raw/peers/web_text/bvg_pm_20260511_sub.txt	https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/20260511-pm-subunternehmen-e-busse	Prozent|106|Subunternehm|2030

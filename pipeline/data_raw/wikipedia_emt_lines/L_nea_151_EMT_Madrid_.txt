@@ -1,0 +1,185 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 151 EMT Madrid.jpg
+|mapa = Mapa línea 151 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Canillejas|Canillejas]]
+|fin = [[Estación de Barajas|Barajas]]
+|por = [[Corralejos]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,6 km (Ida)<br/>6,5 km (Vuelta)
+|paradas = 23 (Ida)<br/>22 (Vuelta)
+|primera_expedición = 06:10 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6151H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6151H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__151___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L151.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''151''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une las estaciones de [[Estación de Canillejas|Canillejas]] y [[Estación de Barajas|Barajas]].
+
+== Características ==
+Esta línea se creó originalmente con el recorrido ''Canillejas - Los Coronales'', dando servicio a la [[Alameda de Osuna]] y la barriada Los Coronales del barrio de [[Corralejos]].<ref>{{Cita web|url=https://ia601505.us.archive.org/22/items/esquema151emtmadrid/linea151A.pdf|título=Esquema línea 151|fecha=Marzo de 2004}}</ref> Tras abrirse un puente sobre la autovía [[M-11]] que comunica los barrios de Corralejos y [[Timón (Madrid)|Timón]], la línea se prolongó el 11 de noviembre de 2008 por el Ensanche de [[Barajas]] hasta terminar junto a la [[estación de Barajas]] de [[Metro de Madrid]].<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=1060|título=EMT - The Municipal Transport Company, S.A. - Service info & latest news|fechaacceso=7 de agosto de 2020|fecha=17 de diciembre de 2008|sitioweb=web.archive.org|fechaarchivo=17 de diciembre de 2008|urlarchivo=https://web.archive.org/web/20081217105633/http://www.emtmadrid.es/novelties/novelties.html?id=1060|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 15-17 minutos
+|-
+| De 07:00 a 22:00 || cada 12-16 minutos
+|-
+|De 22:00 a 23:00
+|cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 23:00 || cada 25-28 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 26-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barajas ===
+La línea inicia su recorrido en las dársenas del área intermodal de la glorieta de [[Canillejas (Madrid)|Canillejas]]. En esta zona tienen también su cabecera las líneas [[Línea 101 (EMT Madrid)|101]] y [[Línea 140 (EMT Madrid)|140]], existe correspondencia con la [[estación de Canillejas]] de [[Metro de Madrid]] y paran las líneas [[Línea 77 (EMT Madrid)|77]], [[Línea 105 (EMT Madrid)|105]], [[Línea 114 (EMT Madrid)|114]], [[Línea 115 (EMT Madrid)|115]], [[Línea 165 (EMT Madrid)|165]] y [[Línea 200 (EMT Madrid)|200]]. Tienen además su cabecera cerca de la línea 151 las líneas interurbanas [[Línea 211 (Interurbanos Madrid)|211]], [[Línea 212 (Interurbanos Madrid)|212]], [[Línea 213 (Interurbanos Madrid)|213]], [[Línea 256 (Interurbanos Madrid)|256]], [[Línea 827 (Interurbanos Madrid)|827]] y [[Línea 828 (Interurbanos Madrid)|828]]; además de tener parada de paso las líneas interurbanas que circulan por la [[Autovía del Nordeste|A-2]].
+
+Desde este lugar, sale a la glorieta de Canillejas y toma la avenida de Logroño, que recorre brevemente para girar a la derecha por la calle Jardines de Aranjuez, al final de la cual gira a la izquierda para incorporarse al Paseo de la Alameda de Osuna. La línea circula por este paseo hasta la intersección con la calle Carabela, donde gira a la derecha para circular por esta hasta la intersección con la calle Corbeta, donde gira a la izquierda para incorporarse a esta, que recorre hasta el final siguiendo de frente por la calle Manuel Aguilar Muñoz. Abandona esta calle en la siguiente intersección girando a la derecha para circular por el Paseo de la Alameda de Osuna. Al final de este paseo, gira a la derecha por la calle de los Brezos, que recorre entera para desembocar en la avenida de Logroño girando a la izquierda.
+
+Recorre brevemente la avenida de Logroño para girar enseguida a la derecha por la calle Bahía de Almería, entrando en la barriada de Los Coronales. Dentro de esta circula por las calles Bahía de Almería, Bahía de Palma y Bahía de la Concha, saliendo del barrio por la calle Valhondo al cruzar sobre la autovía M-11 por un puente.
+
+A través de la calle Valhondo, la línea entra en el Ensanche de Barajas ([[Timón (Madrid)|barrio de Timón]]), circulando por la misma hasta la intersección con la calle Playa de Barlovento, donde gira a la izquierda para circular por la misma hasta la intersección con la calle Playa de Zarauz, girando a la derecha para circular por esta recorriéndola entera y desembocando en la calle Playa de América, que también recorre entera.
+
+Al final de la calle Playa de América, la línea desemboca en la calle Playa de Riazor, que recorre hasta llegar al cruce con la calle de Arroyomolino. Toma dicha vía para luego girar a la izquierda por la calle Alhaurín, desembocar en la avenida de Logroño y volver a Playa de Riazor, junto a la [[estación de Barajas]] de [[Metro de Madrid]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Barajas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|5715}}|| CANILLEJAS (Área Intermodal) || ||{{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|2108}}|| Avenida de Logroño-Canillejas ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|165}}||  ||
+|-
+|{{Parada CRTM|3535}}|| Jardines de Aranjuez ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}}||  ||
+|-
+|{{Parada CRTM|2978}}|| Parque del Capricho ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}}||  ||
+|-
+|{{Parada CRTM|2980}}|| Alameda de Osuna-Rambla ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}}||  ||
+|-
+|{{Parada CRTM|2982}}|| Alameda de Osuna-Carabela ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}}||  ||
+|-
+|{{Parada CRTM|3536}}|| Carabela-Balandro ||{{Línea/EMT Madrid|101}}||  ||
+|-
+|{{Parada CRTM|3028}}|| Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}}||  ||
+|-
+|{{Parada CRTM|5422}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small>||
+|-
+|{{Parada CRTM|1308}}|| Paseo de la Alameda de Osuna 80 ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}}||  ||
+|-
+|{{Parada CRTM|1309}}|| Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}||  ||[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|5197}}|| Avenida de Logroño-Bahía de Almería || ||  ||
+|-
+|{{Parada CRTM|5198}}|| Bahía de Palma-Bahía de Almería ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+|{{Parada CRTM|5199}}|| Bahía de Pollensa-Bahía de Gando || ||  ||
+|-
+|{{Parada CRTM|4170}}|| Bahía de la Concha ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+|{{Parada CRTM|4158}}|| Valhondo-Tornado || ||  ||
+|-
+|{{Parada CRTM|5845}}|| Valhondo-Ciclón ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}}
+|  || 
+|-
+|{{Parada CRTM|4162}}|| Playa de Barlovento ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+|{{Parada CRTM|5592}}|| Playa de Zarauz ||  ||  ||
+|-
+|{{Parada CRTM|4164}}|| Playa de América ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+|{{Parada CRTM|4166}}|| Playa de Riazor ||  ||  ||
+|-
+|{{Parada CRTM|51135}}|| Arroyomolino-Alhaurín ||
+|
+|
+|-
+|{{Parada CRTM|4169}}|| BARAJAS (C/ Playa de Riazor) 
+|{{Línea/EMT Madrid|166}}
+|{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Canillejas ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con dos excepciones:
+* Dentro de Los Coronales, la línea circula por la calle Bahía de Palma en vez de Bahía de Almería.
+* Dentro del barrio Alameda de Osuna, circula por las calles Manuel Aguilar Muñoz, Avenida de Cantabria, Plaza del Mar, Avenida de la Hispanidad y la vía de servicio de la [[Autovía del Nordeste|A-2]] en vez de hacerlo por el Paseo de la Alameda de Osuna, Carabela, Corbeta, Manuel Aguilar Muñoz y Los Brezos.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Canillejas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4169}} || BARAJAS (C/ Playa de Riazor) ||{{Línea/EMT Madrid|166}}
+|{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4167}} || Playa de Riazor ||  || ||
+|-
+| {{Parada CRTM|4165}} || Playa de América ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+| {{Parada CRTM|5593}} || Playa de Zarauz ||  || ||
+|-
+| {{Parada CRTM|4163}} || Playa de Barlovento ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+| {{Parada CRTM|5844}}|| Valhondo-Ciclón ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}}
+|  || 
+|-
+| {{Parada CRTM|4159}} || Valhondo-Tornado || || ||
+|-
+| {{Parada CRTM|4171}} || Bahía de la Concha ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+| {{Parada CRTM|5202}} || Bahía de Pollensa-Bahía de Gando || || ||
+|-
+| {{Parada CRTM|5203}} || Bahía de Palma-Bahía de Almería ||{{Línea/EMT Madrid|166}}
+|  ||
+|-
+| {{Parada CRTM|5204}} || Avenida de Logroño-Bahía de Palma || || ||
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}|| ||[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1310}} || Manuel Aguilar-Avenida de Logroño ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|5428}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small> ||
+|-
+| {{Parada CRTM|2974}} || Avenida de Cantabria-Centro de Salud(nº23) ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1303}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1301}} || Plaza del Mar ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1299}} || Nudo Eisenhower ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1297}} || Avenida de América-Ciudad Pegaso ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1295}} || Avenida de América-Instituto Barajas ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1293}} || Canillejas||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|200}} ||  || rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5715}} || CANILLEJAS (Área Intermodal) || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> 
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+[[Categoría:Líneas de la EMT Madrid|151]]
+{{Control de autoridades}}

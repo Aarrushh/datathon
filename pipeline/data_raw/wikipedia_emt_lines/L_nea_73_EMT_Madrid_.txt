@@ -1,0 +1,232 @@
+{{Ficha de transporte público/Bus
+|imagen = Línea 73 (EMT Madrid) - 2314.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Diego de León|Diego de León]]
+|fin = [[Estación de Feria de Madrid|Feria de Madrid]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,2 km (Ida)<br/>8,8 km (Vuelta)
+|paradas = 29 (Ida) <br/> 30 (Vuelta)
+|primera_expedición = 06:15 (Ida); 05:40 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6073H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6073H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__73___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L73.kmz KMZ Rutas CRTM]
+|última_expedición=23:30 (Ida); 23:00 (Vuelta)|estado=En servicio|circula=Todos los días|inauguración=3 de febrero de 1974|depósitos=C.O. Sanchinarro}}
+La línea '''73''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Diego de León]] con [[Estación de Feria de Madrid|Feria de Madrid]].
+
+== Características ==
+Esta línea comenzó el 3 de febrero de 1974, heredando el recorrido de una antigua línea periférica (P-1) que unía [[Madrid]] con el pueblo de [[Canillas (Madrid)|Canillas]] partiendo de la [[estación de Diego de León]],<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> como lo hace la [[línea 72 (EMT Madrid)|línea 72]] para [[Hortaleza]]. Conecta este barrio con una parte del distrito de [[Salamanca (Madrid)|Salamanca]] así como con los barrios de [[Prosperidad (barrio)|Prosperidad]] y Ciudad Jardín, atravesando buena parte de la calle López de Hoyos.
+
+Dentro del barrio de [[Canillas (Hortaleza)|Canillas]], esta línea cubre principalmente el entorno de la Carretera de Canillas y la calle Mota del Cuervo así como el tramo final de la calle Silvano, mientras que la [[línea 120 (EMT Madrid)|línea 120]], que también da servicio al barrio, cubre el entorno de las calles Moscatelar y Silvano, además de cubrir el entorno de la calle Mota del Cuervo, igual que la línea 73. Si bien la denominación de la línea no cambió con el paso del tiempo, la situación de la cabecera en Canillas ha variado según ha crecido el barrio.
+
+El día 25 de febrero de 2019 se amplió la línea, desde su terminal en Canillas, hasta [[Ifema|Feria de Madrid.]] Allí establece su cabecera frente a la terminal de la [[línea 122 (EMT Madrid)|línea 122]].<ref>{{Cita web|url=https://ia801005.us.archive.org/32/items/20190225ampliacionlinea73/20190225-Ampliacion-Linea-73.pdf.2.png|título=Ampliación de itinerario a Feria de Madrid|fechaacceso=14 de febrero de 2021|fecha=25 de febrero de 2019|fechaarchivo=16 de noviembre de 2019}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 9-20 minutos
+|-
+| De 08:00 a 20:00 || cada 9-13 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 18-33 minutos
+|-
+| De 09:00 a 22:00 || cada 16-22 minutos
+|-
+|De 22:00 a 23:00
+|cada 18-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-30 minutos
+|-
+| De 10:00 a 21:00 || cada 18-20 minutos
+|-
+|De 21:00 a 23:00
+|cada 19-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Feria de Madrid ===
+La línea inicia su recorrido en la calle Francisco Silvela, junto a los accesos de la [[estación de Diego de León]], teniendo la cabecera común con la [[línea 72 (EMT Madrid)|línea 72]] y correspondencia con varias líneas. Nada más empezar, toma la misma calle Francisco Silvela en dirección norte hasta la intersección con la [[Calle del Príncipe de Vergara|calle Príncipe de Vergara]], donde gira a la derecha para incorporarse a dicha calle, y poco después de nuevo a la derecha para tomar la calle López de Hoyos.
+
+La línea circula a continuación por la calle López de Hoyos hasta el final del tramo central de la misma, donde gira a la izquierda para incorporarse a la calle Padre Claret, al final de la cual desemboca en la avenida de Ramón y Cajal, por la que cruza sobre la [[M-30]], desviándose poco después a la izquierda por la calle López de Hoyos de nuevo, ahora en su tramo periférico.
+
+A partir de aquí la línea recorre la calle López de Hoyos hasta la Glorieta de Pilar Miró, donde se desvía por la Carretera de Canillas, que recorre entera, siguiendo de frente al final de la misma por la calle Mota del Cuervo.
+
+Circula por esta calle hasta girar a la derecha por la calle Las Pedroñeras, que recorre hasta el final de la misma, en la Plaza de Andrés Jáuregui, donde sale a la calle Silvano, que recorre hasta llegar al final de la misma (puente sobre la autopista [[M-40]]), para después continuar por avenida Partenón hasta llegar a Feria de Madrid.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" |Sentido: '''Feria de Madrid'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|785}} || DIEGO DE LEÓN (C/ Francisco Silvela, 54) ||{{Línea/EMT Madrid|72}} || {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|788}}
+|Intercambiador de Avenida de América
+|{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid|72}}
+|{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5237}}|| Príncipe de Vergara-Francisco Silvela ||{{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|52}}|||  || 
+|-
+| {{Parada CRTM|2009}}|| López de Hoyos-Príncipe de Vergara ||{{Línea/EMT Madrid|9}}||  || 
+|-
+| {{Parada CRTM|2011}}|| López de Hoyos-Cartagena ||{{Línea/EMT Madrid|9}}||  ||
+|-
+| {{Parada CRTM|2013}}|| Prosperidad ||{{Línea/EMT Madrid|9}}||{{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2015}}|| López de Hoyos-Cardenal Silíceo ||{{Línea/EMT Madrid|9}}||  ||
+|-
+| {{Parada CRTM|2017}}|| López de Hoyos-Pantoja ||{{Línea/EMT Madrid|9}}||  ||
+|-
+| {{Parada CRTM|2020}}|| Metro Alfonso XIII ||{{Línea/EMT Madrid|9}}||{{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small>||
+|-
+| {{Parada CRTM|4721}}|| López de Hoyos-Padre Claret ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|2022}}|| Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|408}}|| Avenida de la Paz ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|120}}||{{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small>||
+|-
+| {{Parada CRTM|2024}}|| López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|72}}|| ||
+|-
+| {{Parada CRTM|2026}}|| López de Hoyos-Arturo Soria ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}}||  ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2027}}|| López de Hoyos-Navarro Amandi ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}}||  ||
+|-
+| {{Parada CRTM|5545}}|| Junta Municipal de Hortaleza ||  ||  ||
+|-
+| {{Parada CRTM|2757}}|| Carretera de Canillas-Carril del Conde ||  ||  ||
+|-
+| {{Parada CRTM|2759}}|| Carretera de Canillas-Benita Ávila ||  ||  ||
+|-
+| {{Parada CRTM|2761}}|| Carretera de Canillas-Gomeznarro ||  ||  ||
+|-
+| {{Parada CRTM|2763}}|| Carretera de Canillas-Utrillas ||  ||  ||
+|-
+| {{Parada CRTM|2765}}|| Carretera de Canillas-Torquemada ||  ||  ||
+|-
+| {{Parada CRTM|2767}}|| Carretera de Canillas-Emigrantes ||  ||  ||
+|-
+| {{Parada CRTM|474}}|| Motilla del Palancar ||{{Línea/EMT Madrid|120}}||{{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|472}}|| Mota del Cuervo ||{{Línea/EMT Madrid|120}}||  ||
+|-
+| {{Parada CRTM|470}}|| Pedroñeras-El Provencio ||{{Línea/EMT Madrid|120}}||  ||
+|-
+| {{Parada CRTM|2769}}|| Plaza Andrés Jáuregui ||  ||  ||
+|-
+| {{Parada CRTM|2771}}|| Silvano-Haendel ||  ||  ||
+|-
+|{{Parada CRTM|2571}}|| Partenón-Ribera del Sena ||  ||  ||
+|-
+|{{Parada CRTM|407}}
+|FERIA DE MADRID
+|{{Línea/EMT Madrid|SE709}}
+|{{FFCC|MM 8|M}} [[Estación de Feria de Madrid|<small>Feria de Madrid</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Diego de León ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con tres excepciones:
+* En el tramo próximo a la intersección de López de Hoyos y Arturo Soria, la línea circula por las calles Navarro Amandi y [[Calle de Arturo Soria|Arturo Soria]], volviendo a girar para continuar por López de Hoyos.
+* Circula por la avenida de Alfonso XIII en lugar de la calle Padre Claret.
+*No circula por la calle Príncipe de Vergara, tomando la calle Francisco Silvela directamente desde la glorieta de López de Hoyos.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Diego de León'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+|{{Parada CRTM|407}}
+|FERIA DE MADRID
+|{{Línea/EMT Madrid|SE709}}
+|{{FFCC|MM 8|M}} [[Estación de Feria de Madrid|<small>Feria de Madrid</small>]]
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+|{{Parada CRTM|2573}}
+|Partenón-Ribera del Sena
+|
+|
+|
+|-
+| {{Parada CRTM|2772}} || Silvano-Haendel ||  || ||
+|-
+| {{Parada CRTM|2770}} || Plaza Andrés Jáuregui ||  || ||
+|-
+| {{Parada CRTM|469}} || Pedroñeras-El Provencio ||{{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|471}} || Mota del Cuervo ||{{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|473}} || Motilla del Palancar ||{{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|2768}} || Carretera de Canillas-Emigrantes ||  || {{FFCC|MM 4|M}} <small>[[Estación de Canillas|Canillas]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2766}} || Carretera de Canillas-Torquemada ||  || ||
+|-
+| {{Parada CRTM|2764}} || Carretera de Canillas-Utrillas ||  || ||
+|-
+| {{Parada CRTM|2762}} || Carretera de Canillas-Gomeznarro ||  || ||
+|-
+| {{Parada CRTM|2760}} || Carretera de Canillas-Benita Ávila ||  || ||
+|-
+| {{Parada CRTM|2758}} || Carretera de Canillas-Carril del Conde ||  || ||
+|-
+| {{Parada CRTM|2756}} || Junta Municipal de Hortaleza ||  || ||
+|-
+| {{Parada CRTM|4538}}|| López de Hoyos-Navarro Amandi ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2025}} || López de Hoyos-Clínica San Juan de Dios ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|409}} || Avenida de la Paz ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|120}} || {{FFCC|MM 4|M}} <small>[[Estación de Avenida de la Paz|Avenida de la Paz]]</small> ||
+|-
+| {{Parada CRTM|462}} || Padre Claret-Ramón y Cajal ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|120}} || ||
+|-
+| {{Parada CRTM|310}} || Alfonso XIII-Pradillo ||{{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|40}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|72}} || ||
+|-
+| {{Parada CRTM|2021}} || Metro Alfonso XIII ||{{Línea/EMT Madrid|9}} || {{FFCC|MM 4|M}} <small>[[Estación de Alfonso XIII|Alfonso XIII]]</small> ||
+|-
+| {{Parada CRTM|2018}} || López de Hoyos-Pantoja ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2016}} || López de Hoyos-Cardenal Silíceo ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2014}} || Prosperidad ||{{Línea/EMT Madrid|9}} || {{FFCC|MM 4|M}} <small>[[Estación de Prosperidad|Prosperidad]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|268}}|| López de Hoyos-Cartagena ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|2010}} || López de Hoyos-Príncipe de Vergara ||{{Línea/EMT Madrid|9}} || ||
+|-
+| {{Parada CRTM|5784}}|| Francisco Silvela-Príncipe de Vergara ||
+| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|789}} || Intercambiador de Avenida de América ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|787}} || Hospital de la Princesa ||{{Línea/EMT Madrid|72}} || rowspan=2 | {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|785}} || DIEGO DE LEÓN (C/ Francisco Silvela, 54) ||{{Línea/EMT Madrid|72}}
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''73'''.
+Archivo:Prosperidad Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Prosperidad|Prosperidad]] con los recorridos de las líneas de autobuses, entre las que aparece el '''73'''.
+Archivo:Campo de las Naciones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Feria de Madrid|Feria de Madrid]] con los recorridos de las líneas de autobuses, entre los que aparece el '''73'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|73]]

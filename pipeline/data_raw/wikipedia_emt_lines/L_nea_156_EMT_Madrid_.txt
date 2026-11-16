@@ -1,0 +1,153 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 156 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]] y [[Arganzuela]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[Estación de Legazpi|Legazpi]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,3 km (Ida)<br/>6,0 km (Vuelta)
+|paradas = 21 (Ida)<br/>20 (Vuelta)
+|primera_expedición = 06:00 (Ida)<br/>05:30 (Vuelta)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6156H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6156H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__156___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L156.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías|inauguración=3 de noviembre de 2009}}
+La línea '''156''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con la [[plaza de Legazpi]].
+
+== Características ==
+La línea 156 inició su servicio el día 3 de noviembre de 2009, y une las plazas de Manuel Becerra y de Legazpi atravesando la [[calle del Doctor Esquerdo]] y una parte del distrito de [[Arganzuela]]. Es una línea que no tiene mucha demanda, ya que su recorrido es coincidente con el de la [[Línea 6 (Metro de Madrid)|línea 6]] de [[Metro de Madrid|Metro]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 9-15 minutos
+|-
+| De 20:00 a 23:00 || cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 07:00 || cada 17-30 minutos
+|-
+| De 07:00 a 22:00 || cada 14-18 minutos
+|-
+| De 22:00 a 23:00 || cada 16-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00
+|cada 18-26 minutos
+|-
+|De 10:00 a 23:00
+|cada 14-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Legazpi ===
+La línea empieza en la Plaza de Manuel Becerra, donde comparte cabecera con la línea [[Línea 143 (EMT Madrid)|143]]. Recorre la calle de Doctor Esquerdo hasta el final, continuando por la prolongación de ésta (Pedro Bosch y Avenida del Planetario). Luego, se mete por la calle de Embajadores. Aquí gira a la izquierda para coger el Paseo del Molino, estableciendo al final de este su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|147}} ||  MANUEL BECERRA || {{Línea/EMT Madrid|143}} ||{{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1427}} ||Manuel Becerra || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid E|E5}}|| ||
+|-
+| {{Parada CRTM|148}} || Doctor Esquerdo-Goya|| {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|C1}}|| || 
+|-
+| {{Parada CRTM|150}} || Casa de la Moneda  || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid E|E4}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1256}} || Hospital Gregorio Marañón || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4712}} ||  Metro Sainz de Baranda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4714}} || Samaria || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1431}} || Nazaret || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1433}} || Metro Conde de Casal || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4716}} || Conde de Casal-Doctor Esquerdo || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|1435}} || Doctor Esquerdo-Cavanilles|| {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|1437}} || Pacífico|| {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|56}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3719}} || Estación de Méndez Álvaro-Estación Sur|| || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3367}} || Avenida del Planetario-Estación Sur || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|3366}} || Tierno Galván-Planetario || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4101}} || Avenida del Planetario || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|3360}} || Nudo Sur || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|2906}} || Bronce || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|5512}} || Plaza de Italia || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}}|| || 
+|-
+| {{Parada CRTM|2916}} || Legazpi || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3644}} || LEGAZPI (Pº Molino) || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} 
+|}
+
+=== Sentido Manuel Becerra ===
+El recorrido de vuelta es exactamente igual que el ida, pero en sentido contrario.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3644}} || LEGAZPI (Pº Molino) || {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5054}} || Plaza de Italia || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|2905}} || Bronce || {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|180}} {{Línea/EMT Madrid T|T32}} || || 
+|-
+| {{Parada CRTM|3359}} || Nudo Sur || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4100}} || Avenida del Planetario || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|3365}} || Tierno Galván-Planetario || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4802}} || Estación de Méndez Álvaro-Estación Sur || {{Línea/EMT Madrid|8}} || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3720}} || Pacífico || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|56}}|| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1436}} || Doctor Esquerdo-Cavanilles || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|4717}} || Conde de Casal-Doctor Esquerdo || {{Línea/EMT Madrid|56}} || || 
+|-
+| {{Parada CRTM|1434}} || Metro Conde de Casal || {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1432}} || Nazaret || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4715}} || Samaria || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4713}} || Metro Sainz de Baranda || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 6|M}} {{FFCC|MM 9|M}} <small>[[Estación de Sainz de Baranda|Sainz de Baranda]] <small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1257}} || Hospital Gregorio Marañón || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|5822}} || Doctor Esquerdo-O'Donnell || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} || ||
+|-
+| {{Parada CRTM|151}} || Casa de la Moneda || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} 
+|{{FFCC|MM 6|M}} <small>[[Estación de O'Donnell|O'Donnell]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|149}} || Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|1428}} || Manuel Becerra || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|147}} || MANUEL BECERRA || {{Línea/EMT Madrid|143}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|156]]

@@ -1,0 +1,251 @@
+{{Ficha de transporte público/Bus
+|imagen = Linea106 ago2020.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Manuel Becerra|Manuel Becerra]]
+|fin = [[Vicálvaro]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11 km
+|paradas = 36
+|primera_expedición = 06:15 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:55 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6106H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6106H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__106___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L106.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=1 de abril de 1980
+|depósitos=C.O. Fuencarral}}
+La línea '''106''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con [[Vicálvaro]].
+
+== Características ==
+La línea 106 comenzó el 1 de abril de 1980 al sustituir las líneas periférica P-6 Ventas - Vicálvaro y P-7 Ventas - Barrio de Bilbao, éstas acabaron la concesión el día anterior que pasaron a manos de la EMT.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> 
+
+La línea unía originalmente [[Estación de Ventas|Ventas]] con [[Vicálvaro]] a través de un tramo de la [[calle de Alcalá]] y la avenida de Daroca. Años después se amplió desde Ventas hasta Manuel Becerra y pasó a dar un rodeo por el sur de los distritos de [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[San Blas-Canillejas]], pero tras quedar la avenida de Daroca partida en dos por el nudo donde se cruza la autopista [[M-40]] con la [[Autopista Radial 3]], la línea pasó a circular por la Calle de Aquitania (la vuelta por la avenida de Guadalajara), entrando a [[Vicálvaro]] por la avenida de Canillejas a Vicálvaro.
+
+El recorrido dentro de [[Vicálvaro]] se ha ido ampliando con el crecimiento del distrito, atendiendo actualmente parte del casco histórico y parte de [[Ambroz (Madrid)|Ambroz]].
+
+El 9 de enero de 2012 se amplió su recorrido en Vicálvaro. Se trataba de dotar de transporte público a la nueva zona residencial conocida como La Catalana (en el barrio de Ambroz del distrito de Vicálvaro). Prolongó su recorrido desde su antigua cabecera en la calle de Villablanca hasta el mencionado desarrollo urbanístico a través de la carretera a la estación de O'Donnell y las calles de Francisca Torres Catalán y Abad Juan Catalán. La denominación y horario de la línea no experimentaron cambios.<ref>{{Cita web|url=https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/Las-lineas-10-y-106-amplian-su-recorrido/?vgnextfmt=default&vgnextoid=d201a33fd8da4310VgnVCM2000000c205a0aRCRD&vgnextchannel=a12149fa40ec9410VgnVCM100000171f5a0aRCRD|título=Las líneas 10 y 106 amplían su recorrido - Ayuntamiento de Madrid|fechaacceso=18 de agosto de 2020|sitioweb=www.madrid.es|idioma=es}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 10-14 minutos
+|-
+|De 20:00 a 23:00
+|cada 12-23 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-25 minutos
+|-
+| De 10:00 a 21:00 || cada 14-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 16-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 20-30 minutos
+|-
+| De 10:00 a 22:00 || cada 18-20 minutos
+|-
+| De 22:00 a 23:00 || cada 17-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Vicálvaro ===
+La línea inicia su recorrido en la Plaza de Manuel Becerra, desde la cual sale por la [[calle de Alcalá]] para circular por la misma hasta pasar el Puente de las Ventas sobre la [[M-30]], girando entonces a la derecha para incorporarse a la avenida de Daroca.
+
+Recorre esta avenida hasta la intersección con la calle de Francisco Largo Caballero, girando a la izquierda para tomar ésta y poco después a la derecha por la calle Nicolás Salmerón, que recorre entera desembocando en la Plaza de Alsacia.
+
+Desde esta plaza, sale por la calle Aquitania, que recorre hasta la intersección con la avenida de Canillejas a Vicálvaro, donde gira a la derecha para incorporarse a ésta. Por esta avenida entra en Vicálvaro llegando a la Plaza de la Vicalvarada, donde sigue de frente por el Paseo de los Artilleros, que abandona en la siguiente intersección girando a la derecha por la calle Calahorra.
+
+A través de esta calle, la línea llega a la avenida de Daroca en el tramo de [[Vicálvaro]], que recorre hasta el final, siguiendo de frente por la calle San Cipriano, por la que circula hasta la intersección con la calle Caños de San Pedro. En este punto se desvía por ésta para girar de nuevo y tomar la calle Forges, por la que llega a la calle Jardín de la Duquesa, que toma para salir a la calle Villablanca, que toma en dirección sureste.
+
+Circulando por la calle Villablanca, la línea llega hasta la intersección con la Gran Vía del Este y continúa hacia el nuevo desarrollo de La Catalana por las calles Abad Juan Catalán y carretera de Vicálvaro a la estación de O'Donnell, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Vicálvaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3749}} || MANUEL BECERRA || || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque de Bomberos || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|756}} || Ventas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>||
+|-
+| {{Parada CRTM|1078}} || Avenida de Daroca-Ricardo Ortiz || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>||
+|-
+| {{Parada CRTM|4567}} || Avenida de Daroca-Apóstol Santiago || || ||
+|-
+| {{Parada CRTM|1079}} ||Avenida de Daroca-Mateo García
+| || ||
+|-
+| {{Parada CRTM|953}} ||Avenida de Daroca-Miguel de Unamuno
+| || ||
+|-
+| {{Parada CRTM|1080}} || Avenida de Daroca-Santa Prisca || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1082}} || Cementerio La Almudena || || ||
+|-
+| {{Parada CRTM|1084}} || Largo Caballero-Avenida Daroca || || {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small> ||
+|-
+| {{Parada CRTM|263}} || Cementerio Civil || || ||
+|-
+| {{Parada CRTM|261}} || Nicolás Salmerón-Crematorio || || ||
+|-
+| {{Parada CRTM|259}} || Nicolás Salmerón-Matamorosa || || ||
+|-
+| {{Parada CRTM|257}} || Nicolás Salmerón-Paredes de Nava || || ||
+|-
+| {{Parada CRTM|5323}} || Nicolás Salmerón-Alsacia || || ||
+|-
+| {{Parada CRTM|4635}}|| Alsacia || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E2}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4636}}|| Aquitania-Capri || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|3658}}|| Aquitania-Nuremberg || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4637}}|| Aquitania-República Eslovaca || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4210}}|| Aquitania-Toscana || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small> ||
+|-
+| {{Parada CRTM|1210}}|| Avenida de Canillejas-Toscana || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|4612}}|| Avenida de Canillejas-M40 || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|3758}}|| Plaza de la Vicalvarada || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|1213}}|| Artilleros-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|1076}}|| Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1066}}|| Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|1067}}|| Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|130}} || ||
+|-
+| {{Parada CRTM|4546}}|| Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small>||
+|-
+| {{Parada CRTM|4552}}|| San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small>||
+|-
+| {{Parada CRTM|4555}}|| San Cipriano-Forges || {{Línea/EMT Madrid|4}} || ||
+|-
+| {{Parada CRTM|4568}} || Forges-Efigenia || || ||
+|-
+| {{Parada CRTM|4570}} || Forges-Jardín de la Duquesa || || ||
+|-
+| {{Parada CRTM|4563}} || Villablanca-Sepiolita || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|159}}|| ||
+|-
+| {{Parada CRTM|3875}} || Villablanca-Gran Vía del Este || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|159}}|| ||
+|-
+| {{Parada CRTM|5772}}|| Abad Juan Catalán || || ||
+|-
+| {{Parada CRTM|5445}}|| VICÁLVARO (Ctra. Vicálvaro a E. O'Donnell, 17) || || ||
+|}
+
+=== Sentido Manuel Becerra ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con dos excepciones:
+* Circula por la avenida de Guadalajara en vez de hacerlo por la calle Aquitania.
+* Llegando al principio de la avenida de Daroca, se desvía por la calle Mateo García para salir a la [[calle de Alcalá]], pues el tramo inicial de la avenida de Daroca es de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5445}}|| VICÁLVARO (Ctra. Vicálvaro a E. O'Donnell, 17) || || ||
+|-
+| {{Parada CRTM|3876}} || Villablanca-Gran Vía del Este || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|159}}|| ||
+|-
+| {{Parada CRTM|4564}} || Villablanca-Sepiolita || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid|159}}|| ||
+|-
+| {{Parada CRTM|4571}} || Forges-Jardín de la Duquesa || || ||
+|-
+| {{Parada CRTM|4569}} || Forges-Efigenia || || ||
+|-
+| {{Parada CRTM|4556}}|| San Cipriano-Forges || {{Línea/EMT Madrid|4}} || ||
+|-
+| {{Parada CRTM|1069}}|| San Cipriano || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de San Cipriano|San Cipriano]]</small>||
+|-
+| {{Parada CRTM|1074}}|| Metro Vicálvaro || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid E|E3}} {{Línea/EMT Madrid E|E5}} {{Línea/Interurbanos Madrid|287}} || {{FFCC|MM 9|M}} <small>[[Estación de Vicálvaro (Metro de Madrid)|Vicálvaro]]</small>||
+|-
+| {{Parada CRTM|4647}}|| Avenida de Daroca-Campus Universitario || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} || ||
+|-
+| {{Parada CRTM|4549}}|| Avenida de Daroca-Calahorra || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|100}} || ||
+|-
+| {{Parada CRTM|5367}} || Artilleros-Calahorra || || ||
+|-
+| {{Parada CRTM|4548}} || Plaza de la Vicalvarada || {{Línea/EMT Madrid|100}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|4613}} || Avenida de Canillejas-M40 || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || || 
+|-
+| {{Parada CRTM|1211}} || Avenida de Canillejas-Toscana || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4611}}|| Avenida de Canillejas-Suecia || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4509}}|| Avenida de Guadalajara-Albericia || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small> ||
+|-
+| {{Parada CRTM|4507}}|| Avenida de Guadalajara-República Eslovaca || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4400}}|| Avenida de Guadalajara-Capri || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}} || ||
+|-
+| {{Parada CRTM|4655}}|| Alsacia || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid E|E2}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5324}}|| Nicolás Salmerón-Alsacia || {{Línea/EMT Madrid|70}}|| ||
+|-
+| {{Parada CRTM|256}}|| Nicolás Salmerón-Paredes de Navas || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|258}}|| Nicolás Salmerón-Matamorosa || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|260}}|| Nicolas Salmerón-Crematorio || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|262}}|| Cementerio Civil || {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|1086}} || Largo Caballero-Avenida Daroca || || ||
+|-
+| {{Parada CRTM|1085}} || Avenida de Daroca-Arriaga || || {{FFCC|MM 2|M}} <small>[[Estación de La Almudena|La Almudena]]</small> ||
+|-
+| {{Parada CRTM|1083}} || Cementerio La Almudena || || ||
+|-
+| {{Parada CRTM|1081}} || Avenida de Daroca-Santa Prisca || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|952}} ||Avenida de Daroca-Miguel de Unamuno
+| || ||
+|-
+| {{Parada CRTM|1091}} ||Avenida de Daroca-Mateo García
+| || ||
+|-
+| {{Parada CRTM|1092}} || Alcalá-Alcalde López Casero || || ||
+|-
+| {{Parada CRTM|759}} || El Carmen || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|146}} 
+|{{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small>||
+|-
+| {{Parada CRTM|757}}|| Ventas || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}}|| Alcalá-Parque de Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|684}}|| Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3749}}|| MANUEL BECERRA ||
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''106'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''106'''.
+Archivo:Linea106 ago2020 2.jpg|Final de la línea en el Barrio La Catalana de Vicálvaro.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|106]]

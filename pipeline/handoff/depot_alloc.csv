@@ -1,0 +1,235 @@
+line_id,depot_name,depot_alt_rule,deadhead_km_est
+1,Fuencarral,Fuencarral,123.181
+2,La Elipa,La Elipa,152.282
+3,Fuencarral,La Elipa,206.984
+4,La Elipa,La Elipa,93.587
+5,Fuencarral,Fuencarral,91.241
+6,Carabanchel,Carabanchel,102.907
+7,Sanchinarro,Fuencarral,93.953
+8,Entrevías,La Elipa,128.492
+9,Sanchinarro,Sanchinarro,238.637
+10,Entrevías,Entrevías,146.303
+11,Fuencarral,Fuencarral,75.383
+12,La Elipa,La Elipa,65.155
+14,Fuencarral,La Elipa,221.084
+15,La Elipa,La Elipa,38.776
+16,Fuencarral,Fuencarral,90.043
+17,Carabanchel,Carabanchel,167.873
+18,Entrevías,Entrevías,94.112
+19,Entrevías,La Elipa,405.744
+20,Entrevías,La Elipa,212.048
+21,Fuencarral,La Elipa,288.195
+22,Carabanchel,Carabanchel,52.785
+23,Entrevías,Entrevías,177.767
+24,Entrevías,Entrevías,96.531
+25,Carabanchel,Carabanchel,219.249
+26,La Elipa,La Elipa,78.404
+27,Fuencarral,Fuencarral,297.126
+28,La Elipa,La Elipa,203.936
+29,Sanchinarro,Fuencarral,113.269
+30,La Elipa,La Elipa,87.34
+31,Carabanchel,Carabanchel,161.232
+32,Entrevías,La Elipa,172.409
+33,Carabanchel,Carabanchel,26.616
+34,Carabanchel,Carabanchel,313.151
+35,Carabanchel,Carabanchel,136.647
+36,Carabanchel,Carabanchel,95.872
+37,Entrevías,La Elipa,113.559
+38,La Elipa,La Elipa,96.025
+39,Carabanchel,Carabanchel,186.656
+40,Fuencarral,La Elipa,101.715
+41,Carabanchel,Carabanchel,58.856
+42,Fuencarral,Fuencarral,49.306
+43,Fuencarral,La Elipa,124.281
+44,Fuencarral,Fuencarral,123.575
+45,Entrevías,Entrevías,172.211
+46,Carabanchel,La Elipa,165.471
+47,Carabanchel,Carabanchel,89.388
+48,La Elipa,La Elipa,80.57
+49,Fuencarral,Fuencarral,149.689
+50,Carabanchel,Carabanchel,42.236
+51,Fuencarral,Fuencarral,82.753
+52,Fuencarral,Fuencarral,93.455
+53,Sanchinarro,La Elipa,197.023
+54,Entrevías,Entrevías,123.192
+55,Carabanchel,Carabanchel,119.649
+56,La Elipa,La Elipa,93.239
+57,Entrevías,Entrevías,62.13
+58,Entrevías,La Elipa,74.014
+59,Entrevías,Entrevías,59.067
+60,Carabanchel,Carabanchel,121.179
+61,La Elipa,La Elipa,139.714
+62,Entrevías,Entrevías,147.755
+63,La Elipa,La Elipa,135.614
+64,Fuencarral,Fuencarral,82.988
+65,Carabanchel,Carabanchel,145.188
+66,Fuencarral,Fuencarral,73.148
+67,Fuencarral,Fuencarral,59.157
+C1,Carabanchel,La Elipa,377.839
+C2,Carabanchel,La Elipa,362.876
+70,Fuencarral,La Elipa,258.563
+71,La Elipa,La Elipa,87.786
+72,Sanchinarro,Sanchinarro,79.012
+73,Sanchinarro,La Elipa,96.14
+74,La Elipa,La Elipa,93.288
+75,Carabanchel,La Elipa,79.303
+76,Carabanchel,Carabanchel,30.692
+77,La Elipa,La Elipa,172.354
+78,Entrevías,Entrevías,62.818
+79,Carabanchel,Carabanchel,41.531
+81,Carabanchel,Carabanchel,27.474
+82,Fuencarral,Fuencarral,230.436
+83,Fuencarral,Fuencarral,147.249
+85,Entrevías,Entrevías,140.485
+86,Carabanchel,Entrevías,82.362
+87,Sanchinarro,Sanchinarro,49.946
+88,Sanchinarro,La Elipa,38.149
+E,Entrevías,La Elipa,41.86
+F,Fuencarral,Fuencarral,113.163
+G,Fuencarral,Fuencarral,191.778
+A,Carabanchel,Carabanchel,329.601
+H,Carabanchel,Carabanchel,142.682
+U,Fuencarral,Fuencarral,60.249
+100,La Elipa,La Elipa,31.852
+101,Sanchinarro,Sanchinarro,55.466
+102,Entrevías,Entrevías,119.687
+103,Entrevías,Entrevías,70.414
+104,Sanchinarro,Sanchinarro,53.275
+105,Sanchinarro,La Elipa,87.068
+106,La Elipa,La Elipa,82.384
+107,Sanchinarro,Fuencarral,23.991
+108,Carabanchel,Carabanchel,17.415
+109,La Elipa,La Elipa,18.854
+110,La Elipa,La Elipa,8.235
+111,Entrevías,Entrevías,25.269
+112,Sanchinarro,Sanchinarro,54.228
+113,La Elipa,La Elipa,83.514
+114,Sanchinarro,La Elipa,238.858
+115,Sanchinarro,Sanchinarro,297.802
+116,Entrevías,Entrevías,100.668
+118,Carabanchel,Carabanchel,127.672
+119,Carabanchel,Carabanchel,76.593
+120,Sanchinarro,Fuencarral,66.644
+121,Carabanchel,Carabanchel,71.147
+122,Sanchinarro,La Elipa,93.977
+123,Entrevías,Entrevías,57.719
+124,Fuencarral,Fuencarral,115.808
+125,Sanchinarro,Fuencarral,67.653
+126,Fuencarral,Fuencarral,60.0
+127,Fuencarral,Fuencarral,48.42
+128,Fuencarral,Fuencarral,68.084
+129,Fuencarral,Fuencarral,16.138
+130,Entrevías,Entrevías,125.982
+131,Carabanchel,Carabanchel,78.979
+132,Fuencarral,Fuencarral,118.864
+133,Fuencarral,Fuencarral,270.611
+134,Fuencarral,Fuencarral,63.904
+135,Fuencarral,Fuencarral,14.548
+136,Entrevías,Entrevías,30.078
+137,Fuencarral,Fuencarral,74.812
+138,Carabanchel,Carabanchel,246.822
+139,Carabanchel,Carabanchel,70.494
+140,La Elipa,La Elipa,83.906
+141,Entrevías,Entrevías,41.61
+142,Entrevías,La Elipa,154.017
+143,La Elipa,La Elipa,118.334
+144,Entrevías,Entrevías,56.279
+145,Entrevías,La Elipa,114.001
+146,La Elipa,La Elipa,164.378
+147,Fuencarral,Fuencarral,240.384
+148,Entrevías,La Elipa,87.505
+149,Fuencarral,Fuencarral,70.492
+150,Sanchinarro,Fuencarral,199.218
+151,Sanchinarro,Sanchinarro,67.501
+152,Entrevías,La Elipa,59.567
+153,Sanchinarro,Sanchinarro,106.734
+155,Carabanchel,Carabanchel,57.054
+156,Entrevías,La Elipa,76.635
+158,Carabanchel,Carabanchel,106.871
+159,La Elipa,La Elipa,110.584
+160,Fuencarral,Fuencarral,136.842
+161,Carabanchel,Fuencarral,257.66
+162,Fuencarral,Fuencarral,217.909
+163,Fuencarral,Fuencarral,58.327
+164,Fuencarral,Fuencarral,126.607
+165,Sanchinarro,Fuencarral,136.508
+166,Sanchinarro,Fuencarral,55.015
+167,La Elipa,La Elipa,86.056
+170,Sanchinarro,Fuencarral,77.642
+171,Sanchinarro,Sanchinarro,54.082
+172,Sanchinarro,Sanchinarro,59.165
+173,Sanchinarro,Fuencarral,63.344
+174,Sanchinarro,Sanchinarro,107.539
+175,Fuencarral,Fuencarral,40.725
+176,Fuencarral,Fuencarral,84.73
+177,Fuencarral,Fuencarral,26.117
+178,Fuencarral,Fuencarral,57.697
+179,Fuencarral,Fuencarral,62.111
+180,Entrevías,Entrevías,10.305
+200,Sanchinarro,Sanchinarro,79.915
+203,Sanchinarro,La Elipa,126.295
+210,La Elipa,La Elipa,29.124
+215,La Elipa,La Elipa,9.112
+247,Carabanchel,Carabanchel,24.292
+310,Entrevías,Entrevías,29.437
+001,Entrevías,La Elipa,161.058
+002,Carabanchel,Carabanchel,110.582
+C03,Carabanchel,Carabanchel,109.58
+E1,Carabanchel,Carabanchel,114.715
+E2,La Elipa,La Elipa,47.478
+E3,La Elipa,La Elipa,150.319
+E4,La Elipa,La Elipa,68.058
+E5,La Elipa,La Elipa,173.917
+T11,Sanchinarro,Sanchinarro,7.319
+T23,La Elipa,La Elipa,14.305
+T32,Entrevías,Entrevías,21.911
+T31,Entrevías,Entrevías,15.544
+T61,Fuencarral,Fuencarral,32.449
+T41,Carabanchel,Carabanchel,21.724
+H1,Entrevías,La Elipa,49.026
+N1,Sanchinarro,Sanchinarro,32.389
+N2,Sanchinarro,Sanchinarro,45.793
+N3,Sanchinarro,La Elipa,45.26
+N4,Sanchinarro,La Elipa,52.683
+N5,La Elipa,La Elipa,57.066
+N6,La Elipa,La Elipa,65.049
+N7,Entrevías,La Elipa,45.114
+N8,La Elipa,La Elipa,24.1
+N9,Entrevías,La Elipa,48.682
+N10,Entrevías,La Elipa,22.668
+N11,Entrevías,Entrevías,33.65
+N12,Entrevías,Entrevías,35.553
+N13,Entrevías,Entrevías,34.098
+N14,Carabanchel,Entrevías,39.976
+N15,Entrevías,Entrevías,27.832
+N16,Carabanchel,Carabanchel,33.545
+N17,Carabanchel,Carabanchel,33.861
+N18,Carabanchel,Carabanchel,41.128
+N19,Carabanchel,Carabanchel,39.934
+N20,Fuencarral,Fuencarral,41.871
+N21,Fuencarral,Fuencarral,38.35
+N22,Fuencarral,Fuencarral,32.033
+N23,Fuencarral,Fuencarral,39.859
+N24,Sanchinarro,Fuencarral,46.089
+N25,Entrevías,La Elipa,42.309
+N26,Carabanchel,Carabanchel,39.449
+N27,Sanchinarro,Sanchinarro,33.225
+N28,Fuencarral,Fuencarral,39.162
+NC1,Entrevías,La Elipa,31.539
+NC2,La Elipa,La Elipa,23.662
+N31,Fuencarral,Fuencarral,42.107
+N32,Sanchinarro,Sanchinarro,26.471
+M1,Carabanchel,La Elipa,62.597
+M3,Carabanchel,Carabanchel,24.566
+SE709,Sanchinarro,Sanchinarro,32.172
+SE718,La Elipa,La Elipa,18.841
+SE730,Carabanchel,Carabanchel,7.833
+SE766,Entrevías,Entrevías,8.08
+BR1,Sanchinarro,Sanchinarro,85.366
+SE832,Carabanchel,Carabanchel,24.634
+SE833,Sanchinarro,Fuencarral,9.623
+SE3,Carabanchel,Carabanchel,44.46
+SC1,Entrevías,La Elipa,196.014
+SC2,Entrevías,La Elipa,210.613
+S10,Fuencarral,Fuencarral,109.547
+SE2,Carabanchel,Carabanchel,28.37

@@ -1,0 +1,212 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 5568 - Línea 67.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Peñagrande]]
+|por = [[La Paz (Madrid)|La Paz]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,3 km (Ida)<br/>8,0 km (Vuelta)
+|paradas = 27 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="lunes a sábados laborables">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6067H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6067H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__67___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L67.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Fuencarral}}
+La línea '''67''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla (Madrid)|Plaza de Castilla]] con el [[Peñagrande|barrio de Peñagrande]].
+
+== Características ==
+[[Archivo:MERCEDES CITARO EMT MADRID.jpg|miniaturadeimagen|367x367px|Autobús de línea en su cabecera de Peñagrande]]
+Es una línea que conecta el barrio de [[Peñagrande]] con el [[Barrio del Pilar (Madrid)|Barrio del Pilar]] y, en último término, el intercambiador multimodal de [[Estación de Plaza de Castilla|Plaza de Castilla]]. Además, conecta [[Peñagrande]] con los hospitales Ramón y Cajal y el Hospital La Paz, que si bien este último no es el que corresponde al barrio, se encuentra en el mismo distrito.
+
+=== Frecuencias ===
+{| class="wikitable"
+|- align=center
+| style="background-color:#0079bc;color:white" colspan=2 | '''Sentido Peñagrande'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| colspan="2"|A las 06:00, 06:30, 06:45
+|-
+| De 07:00 a 20:00 || cada 9-14 minutos
+|- align=center
+| style="background-color:#0079bc;color:white" colspan=2 | '''Sentido Plaza de Castilla'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 20:00
+|cada 9-14 minutos
+|- align=center
+| style="background-color:#0079bc;color:white" colspan=2 | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|- align="center"
+|De 20:00 a 23:00
+|cada 12-19 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 16-29 minutos
+|-
+| De 09:00 a 23:00 || cada 16-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 16-30 minutos
+|-
+| De 10:00 a 15:00 || cada 16-23 minutos
+|-
+|De 15:00 a 23:00
+|cada 22-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Peñagrande ===
+La línea inicia su recorrido en la dársena 51 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]]. Desde aquí sale al [[Paseo de la Castellana]] en dirección norte, circulando por el mismo hasta la intersección con la avenida de Monforte de Lemos, a la que se incorpora girando a la izquierda.
+
+Tras recorrer la primera manzana de esta avenida, gira a la derecha para entrar en la Ciudad Sanitaria La Paz por la calle Pedro Rico, abandonándola a los pocos metros girando a la izquierda para tomar la calle Arzobispo Morcillo, que deja en la segunda intersección para circular por la calle Julio Palacios hasta desembocar de nuevo en la calle Pedro Rico, que recorre hasta la intersección con la calle Arzobispo Morcillo, donde gira a la derecha para cruzar la avenida de la Ilustración y subir por la calle Narcís Monturiol hasta el final de la misma.
+
+Al final de la calle Narcís Monturiol, la línea gira a la derecha para circular por la calle Sangenjo hasta la siguiente intersección, donde toma la calle Fermín Caballero. Por esta calle atraviesa la Ciudad de los Periodistas, en el norte del [[El Pilar (Madrid)|Barrio del Pilar]], girando al final de la misma a la derecha por la calle Isla de Tabarca. Al final de esta calle cruza la avenida del Cardenal Herrera Oria y se incorpora a la calle Ramón Gómez de la Serna, ya en el barrio de [[Peñagrande]].
+
+Dentro del barrio de Peñagrande circula por las calles Ramón Gómez de la Serna, Rosalía de Castro, Alfonso Rodríguez Castelao y Leopoldo Alas Clarín, teniendo la cabecera en la intersección de las calles Doctor Reinosa y Leopoldo Alas Clarín.
+
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Barrio de Peñagrande'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5605}} ||PLAZA CASTILLA (intercambiador - dársena 51)
+| || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}}|| Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}}<br/>{{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || ||
+|-
+| {{Parada CRTM|3826}}|| Castellana-Ravel || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1489}}|| Cuatro Torres || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}}|| ||
+|-
+| {{Parada CRTM|1602}}|| Hospital La Paz || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1604}} || Arzobispo Morcillo-Facultad Medicina || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1606}} || Julio Palacios || || ||
+|-
+| {{Parada CRTM|1608}} || Pedro Rico-Julio Palacios || || ||
+|-
+| {{Parada CRTM|1610}} || Pedro Rico-Arzobispo Morcillo || || ||
+|-
+| {{Parada CRTM|1374}} || Narcís Monturiol || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1376}} || Barrio del Pilar || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1377}} || Fermín Caballero-Sangenjo || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1612}}|| Fermín Caballero-Patones || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|4741}}||Metro Herrera Oria || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1615}}|| Colegio Valdeluz || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1617}}|| Plaza de Cieza || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1360}}|| Fermín Caballero-Betanzos || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1619}} || Fermín Caballero-Isla de Arosa || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1621}} || Fermín Caballero-Islas Cíes || {{Línea/EMT Madrid|127}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1623}} || Fermín Caballero-Isla de Tabarca || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1550}} || Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|49}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1625}} || Gómez de la Serna-Colonia El Pino || || ||
+|-
+| {{Parada CRTM|1627}} || Gómez de la Serna-Alejandro Casona || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1629}} || Rosalía de Castro-Gómez de la Serna || {{Línea/EMT Madrid|82}}|| ||
+|-
+| {{Parada CRTM|1631}} || Rosalía de Castro-Gabriela Mistral || || ||
+|-
+| {{Parada CRTM|1633}} || Rodríguez Castelao-Rosalía de Castro || {{Línea/EMT Madrid|82}} || ||
+|-
+| {{Parada CRTM|5267}}|| BARRIO PEÑAGRANDE (C/ Doctor Reinosa, 21) || || ||
+|}
+
+=== Sentido Plaza de Castilla ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario hasta llegar a la intersección de la calle Fermín Caballero con Ginzo de Limia. En este punto, sube por Ginzo de Limia unos metros y gira a la derecha por la calle Valencia de Don Juan, que recorre entera girando al final de la misma a la derecha por la calle Alfredo Marqueríe, que recorre hasta el final así como su continuación, la calle Santiago de Compostela, por la que circula hasta la intersección con la calle Narcís Monturiol.
+
+De nuevo el recorrido de vuelta es igual al de ida pero en sentido contrario hasta llegar a la intersección de las calle Arzobispo Morcillo con Pedro Rico, donde sigue de frente hasta salir al [[Paseo de la Castellana]] girando a la derecha, vía por la que se dirige a su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros 
+|-
+| {{Parada CRTM|5267}}|| BARRIO PEÑAGRANDE (C/ Doctor Reinosa, 21) || || ||
+|-
+| {{Parada CRTM|1634}} || Rodríguez Castelao-Rosalía de Castro || {{Línea/EMT Madrid|82}} || ||
+|-
+| {{Parada CRTM|1632}} || Rosalía de Castro-Gabriela Mistral || || ||
+|-
+| {{Parada CRTM|1630}} || Rosalía de Castro-Gómez de la Serna || {{Línea/EMT Madrid|82}}|| ||
+|-
+| {{Parada CRTM|1628}} || Gómez de la Serna-Alejandro Casona || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1626}} || Gómez de la Serna-Colonia El Pino || || ||
+|-
+| {{Parada CRTM|1551}} || Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|49}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1624}} || Fermín Caballero-Isla de Tabarca || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1622}} || Fermín Caballero-Islas Cíes || {{Línea/EMT Madrid|127}} || {{FFCC|MM 7|M}} <small>[[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]</small> ||
+|-
+| {{Parada CRTM|1620}} || Fermín Caballero-Isla de Arosa || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1359}} || Fermín Caballero-Betanzos || {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1618}} || Plaza de Cieza || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1616}} || Colegio Valdeluz || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1614}} || Metro Herrera Oria || {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || {{FFCC|MM 9|M}} <small>[[Estación de Herrera Oria|Herrera Oria]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1636}} || Valencia de Don Juan-Ginzo de Limia || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|5382}} || Valencia de Don Juan-Patones || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1637}} || Valencia de Don Juan-Alfredo Marquerie || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1638}} || Alfredo Marquerie-Sangenjo || || ||
+|-
+| {{Parada CRTM|1639}} || Narcís Monturiol || {{Línea/EMT Madrid|83}} || ||
+|-
+| {{Parada CRTM|1611}} || Pedro Rico-Arzobispo Morcillo || || ||
+|-
+| {{Parada CRTM|1609}} || Pedro Rico-Julio Palacios || || ||
+|-
+| {{Parada CRTM|1607}} || Julio Palacios || || ||
+|-
+| {{Parada CRTM|1605}} || Arzobispo Morcillo-Facultad Medicina || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|5363}}|| Hospital La Paz-Maternidad || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1640}}|| Hospital La Paz || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| [[Archivo:Madrid-MetroLinea10.svg|15px]] <small>[[Estación de Begoña|Begoña]]</small> ||
+|-
+| {{Parada CRTM|3932}}|| Castellana-Cuatro Torres || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|3933}}|| Cuatro Torres || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1526}}|| Castellana-Luis Esteban || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1527}}|| Castellana-Matilde Landa || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|5605}}||PLAZA CASTILLA (intercambiador - dársena 51)
+| || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|67]]

@@ -1,0 +1,156 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 175 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Las Tablas (Madrid)|Las Tablas]] Norte
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = <!-- ¿? -->
+|paradas = 17 (Ida)<br/>15 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6175H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6175H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__175___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L175.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|inauguración=13 de marzo de 2017
+|depósitos=C.O. Sanchinarro}}
+La línea '''175''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Las Tablas (Madrid)|Las Tablas]] (norte).
+
+== Características ==
+Fue creada el 13 de marzo de 2017, tras una reorganización de la red en Las Tablas que también trajo consigo cambios en las líneas 172 y 176. De esta última absorbió gran parte de su recorrido anterior por el barrio.<ref>{{Cita web|url=https://ia601405.us.archive.org/3/items/20170307-reordenacion-las-tablas-dossier-v-1.3/20170307_Reordenaci%C3%B3n_Las_Tablas_Dossier_V1.3.pdf|título=Reordenación líneas de bus Las Tablas|autor=EMT Madrid|fecha=7 de marzo de 2017}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 10-15 minutos
+|-
+| De 07:00 a 21:00 || cada 9-14 minutos
+|-
+|De 21:00 a 23:00
+|cada 11-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 20-25 minutos
+|-
+| De 09:00 a 21:00 || cada 20 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 20-30 minutos
+|-
+| De 09:00 a 21:00 || cada 20 minutos
+|-
+|De 21:00 a 23:00
+|cada 20-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Las Tablas Norte ===
+La línea comienza en el intercambiador de Plaza de Castilla donde coincide con las demás líneas de la EMT que salen de esta plaza. Desde Plaza de Castilla circula por el Paseo de la Castellana, el cual recorre hasta su intersección con la [[M-607]]. Se incorpora a esta vía, la cual recorre hasta el barrio de Las Tablas, al cual entra por la calle Federico Mompou. Por este barrio circula por las calles Isabel Colbrand, Tierra de Melide, Avenida Camino de Santiago, Paseo San Millán de la Cogolla y calle Valcarlos, donde tiene su cabecera.
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Las Tablas Norte'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5608}} || PLAZA CASTILLA (intercambiador - dársena 48) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}} || Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|1488}} || Castellana-Marqués Torrelaguna || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2653}} || Cuatro Torres || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} ||  || 
+|-
+| {{Parada CRTM|3252}} || Castellana-Hospital La Paz || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/Interurbanos Madrid|712}} {{Línea/Interurbanos Madrid|713}} {{Línea/Interurbanos Madrid|716}} {{Línea/Interurbanos Madrid|721}} {{Línea/Interurbanos Madrid|722}} {{Línea/Interurbanos Madrid|724}} {{Línea/Interurbanos Madrid|725}} {{Línea/Interurbanos Madrid|726}} {{Línea/Interurbanos Madrid|815}} {{Línea/Interurbanos Madrid|876}}|| {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> ||
+|-
+| {{Parada CRTM|3670}} || Hospital Ramón y Cajal ||{{Línea/EMT Madrid|178}} {{Línea/Interurbanos Madrid|712}} {{Línea/Interurbanos Madrid|713}} {{Línea/Interurbanos Madrid|714}} {{Línea/Interurbanos Madrid|716}} {{Línea/Interurbanos Madrid|721}} {{Línea/Interurbanos Madrid|722}} {{Línea/Interurbanos Madrid|724}} {{Línea/Interurbanos Madrid|725}} {{Línea/Interurbanos Madrid|726}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] 
+|
+|
+|
+|
+|
+|-
+| {{Parada CRTM|399}} || Federico Mompou-Isabel Colbrand || || || 
+|-
+| {{Parada CRTM|4501}} || Isabel Colbrand-Molinaseca || || || 
+|-
+|{{Parada CRTM|4382}}
+|Isabel Colbrand-Palas de Rey
+|
+|
+|
+|-
+| {{Parada CRTM|4502}}|| Glorieta de Lalín || || ||
+|-
+| {{Parada CRTM|4493}}|| rowspan="2" | Metro Las Tablas || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|176}}|| rowspan="2" | {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>||
+|-
+| {{Parada CRTM|3796}}|| {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}}||
+|-
+| {{Parada CRTM|3870}}|| Camino de Santiago-San Millán Cogolla || || ||
+|-
+| {{Parada CRTM|3771}}|| San Millán de la Cogolla-Atapuerca || || ||
+|-
+| {{Parada CRTM|3769}}|| Valcarlos-San Millán de la Cogolla || || ||
+|-
+| {{Parada CRTM|4508}} || LAS TABLAS NORTE (C/ Valcarlos) || ||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|
+|}
+
+=== Sentido Plaza de Castilla ===
+En sentido inverso el recorrido es el mismo con la variación que desde la calle Tierra de Melide sale a la rotonda de la M-603, toma directamente la carretera de Fuencarral a Alcobendas hasta la intersección con la M-607 la cual recorrerá hasta el paseo de la Castellana.
+{| class="wikitable center"
+|+ style="background:#0079BC;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4508}} || LAS TABLAS NORTE (C/ Valcarlos) || ||{{FFCC|MLM 1|M}} <small>[[Estación de Palas de Rey|Palas de Rey]]</small>
+|-
+| {{Parada CRTM|3768}} || Valcarlos-San Millán de la Cogolla || || || 
+|-
+| {{Parada CRTM|3770}} || San Millán de la Cogolla-Atapuerca || || || 
+|-
+| {{Parada CRTM|3772}} || Camino de Santiago-San Millán Cogolla || || || 
+|-
+| {{Parada CRTM|4513}} || Metro Las Tablas || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|SE833}}|| rowspan="2" | {{FFCC|MM 10|M}} {{FFCC|MLM 1|M}} <small>[[Estación de Las Tablas|Las Tablas]]</small>||
+|-
+| {{Parada CRTM|402}} || Camino de Santiago-Palas de Rey || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|176}} ||
+|-
+| {{Parada CRTM|4503}} || Glorieta de Lalín || || ||
+|-
+| {{Parada CRTM|4506}} || Isabel Colbrand-María Tubau || || || 
+|-
+| {{Parada CRTM|3882}} || Carretera de Alcobendas-Bercianos || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid T|T61}} {{Línea/Interurbanos Madrid|154}}|| ||
+|-
+| {{Parada CRTM|955}} || Hospital Ramón y Cajal || {{Línea/EMT Madrid|178}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5521}} || Castellana-Hospital La Paz || {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small> || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3933}} || Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1526}} || Castellana-Luis Esteban || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1527}} || Castellana-Matilde Landa || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|5608}} || PLAZA CASTILLA (intercambiador - dársena 48) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Estación de Las Tablas.svg|Mapa de la [[estación de Las Tablas]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''175'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|175]]

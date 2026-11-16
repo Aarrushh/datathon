@@ -1,0 +1,210 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 113 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]], [[Moratalaz]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Méndez Álvaro|Méndez Álvaro]]
+|fin = [[Estación de Ciudad Lineal|Ciudad Lineal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 7,5 km (Ida)<br/>7,3 km (Vuelta)
+|paradas = 27
+|primera_expedición = 05:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6113H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6113H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__113___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L113.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=1 de abril de 1980|depósitos=C.O. Entrevías}}
+La línea '''113''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[estación de Méndez Álvaro]] con el [[Estación de Ciudad Lineal|intercambiador de Ciudad Lineal]].
+
+== Características ==
+[[Archivo:113 en Ciudad Lineal (Madrid) agosto 2021.jpg|alt=113 en Ciudad Lineal (Madrid) agosto 2021|miniaturadeimagen|279x279px|113 en Ciudad Lineal (Madrid), agosto de 2021.]]
+La línea 113 se creó el 1 de abril de 1980<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> y hereda el recorrido de la línea periférica P-13 al desaparecer esta codificación y asumir su gestión la [[Empresa Municipal de Transportes de Madrid|EMT]]. El recorrido original era ''Barrio de Quintana - Puente de Vallecas'', pasando por [[Moratalaz]] y [[La Elipa]], el cual se prolongó en 1997 hasta la [[estación de Méndez Álvaro]] coincidiendo con la apertura de la nueva [[Estación Sur de Autobuses]] de largo recorrido.
+
+Asimismo, en marzo de 2010 se amplió su recorrido otra vez, ahora hasta la plaza de Ciudad Lineal, para favorecer así la conexión con la terminal de autobuses urbanos e interurbanos de [[Estación de Ciudad Lineal|Ciudad Lineal]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-14 minutos
+|-
+| De 08:00 a 22:00 || cada 8-11 minutos
+|-
+| De 22:00 a 23:00 || cada 11-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-32 minutos
+|-
+| De 09:00 a 21:00 || cada 12-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 16-31 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 14-34 minutos
+|-
+| De 11:00 a 21:00 || cada 15-19 minutos
+|-
+|De 21:00 a 23:00
+|cada 18-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Ciudad Lineal ===
+La línea inicia su recorrido en la calle del Ombú, junto a uno los accesos a la Estación Sur de Autobuses y la [[estación de Méndez Álvaro]] de las redes de [[Metro de Madrid]] y [[Cercanías Madrid]]. Desde aquí sale por dicha calle hasta desembocar en la calle de la Retama girando a la izquierda. Por la calle de la Retama circula hasta el final, pasando bajo las vías del tren y se incorpora a la calle del Cerro Negro, que recorre entera desembocando en el nudo del [[Puente de Vallecas]].
+
+Tras pasar este intercambiador, la línea se mete por el barrio de [[Numancia (Madrid)|Numancia]] dando servicio a la avenida de Peña Prieta y las calles Alfonso XIII, Santa Marta y Sierra Toledana, que desemboca en Moratalaz tras pasar sobre la [[A-3]] en la Plaza del Corregidor Alonso de Aguilar.
+
+En esta plaza continúa de frente por la calle del Arroyo de la Media Legua, que recorre entera siguiendo de frente por la avenida de las Trece Rosas, ya dentro del barrio de [[La Elipa]]. Circula por esta avenida hasta girar a la izquierda por la calle Santa Irene, que recorre entera desembocando en la calle Poeta Blas de Otero girando a la derecha. Por esta calle circula hasta el final y sigue de frente por la calle Santa Felicidad, que recorre entera.
+
+A continuación, la línea sale a la avenida del Marqués de Corbera girando a la derecha, y circula hasta el final continuando de frente por la calle Francisco Villaespesa, que recorre hasta la intersección con la calle Hermanos Machado, por la cual se mete girando a la izquierda. Circula por esta calle hasta el final, incorporándose a la [[calle de Alcalá]] en dirección a la Plaza de Ciudad Lineal, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4324}} || MÉNDEZ ÁLVARO (C/ Ombú) || || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] </small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3368}}|| Méndez Álvaro-Centro Comercial|| {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4975}}|| Cerro Negro || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|50075}}|| Puente de Vallecas || || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4325}}|| Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|141}} 
+|-
+| {{Parada CRTM|1980}}|| Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|5540}}|| Alfonso XIII-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}}|| || 
+|-
+| {{Parada CRTM|5541}}|| Santa Marta-Alfonso XIII || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}}|| || 
+|-
+| {{Parada CRTM|1984}}|| Mercado Doña Carlota || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|1986}}|| Sierra Elvira-Sierra Toledana || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|833}} || Corregidor Alonso Aguilar || || || 
+|-
+| {{Parada CRTM|1263}} || Media Legua || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|3102}} || Vinateros-Media Legua || || || 
+|-
+| {{Parada CRTM|3103}} || García Tapia-Media Legua || || || 
+|-
+| {{Parada CRTM|3078}}|| La Elipa || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3735}}|| Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3091}}|| Blas de Otero-Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3074}}|| Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3072}}|| Santa Felicidad || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3070}}|| Santa Felicidad-Iglesia || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|966}} || Marqués de Corbera-Avenida de Daroca || {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|3105}} || Hermanos Machado-Carlos Hernández || || || 
+|-
+| {{Parada CRTM|5621}} || Hermanos Machado-San Juan de la Cuesta || || || 
+|-
+| {{Parada CRTM|2332}} || Quintana || {{Línea/EMT Madrid|38}} || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small> ||
+|-
+| {{Parada CRTM|2334}}|| Pueblo Nuevo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|109}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small>||
+|-
+|{{Parada CRTM|2336}}
+|Alcalá-Arcones Gil
+|{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|109}}
+|
+|
+|-
+| {{Parada CRTM|1199}}|| CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Méndez Álvaro ===
+La línea inicia su recorrido en el intercambiador de [[Estación de Ciudad Lineal|Ciudad Lineal]], dirigiéndose por la [[calle Alcalá]] igual que en el recorrido de ida, hasta el cruce con la calle José María de Pereda, por la que circula hasta desembocar en la calle de Francisco Villaespesa.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario hasta salir de [[Moratalaz]] (Avenida del Marqués de Corbera, Santa Felicidad, Poeta Blas de Otero, Santa Irene, Avenida de las Trece Rosas y Arroyo de la Media Legua).
+
+Pasando el puente sobre la [[A-3]], entra en el barrio de Numancia del distrito [[Puente de Vallecas]] por la calle Sierra Elvira, continuando al final de ésta por la avenida de Peña Prieta hasta llegar al [[Puente de Vallecas]]. Sale de este nudo por la calle Cerro Negro, que recorre entera siguiendo al final de frente por la calle de la Retama, que recorre hasta la intersección con la calle del Acanto. Gira a la derecha y sube por esta calle hasta tomar la calle del Ombú, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Méndez Álvaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1199}}|| CIUDAD LINEAL (dársenas plaza) || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|104}} {{Línea/EMT Madrid|109}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2337}}|| Alcalá-Arcones Gil || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|109}} || || 
+|-
+| {{Parada CRTM|2335}}|| Pueblo Nuevo || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|109}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small>||
+|-
+| {{Parada CRTM|2333}} || Quintana || {{Línea/EMT Madrid|38}} || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small> ||
+|-
+| {{Parada CRTM|5651}} || José María Pereda-San Juan de la Cuesta || || || 
+|-
+| {{Parada CRTM|3107}} || José María Pereda-Carlos Hernández || || || 
+|-
+| {{Parada CRTM|967}} || Francisco Villaespesa-Hermanos Gómez || {{Línea/EMT Madrid|28}} || || 
+|-
+| {{Parada CRTM|3069}}|| Santa Felicidad-Iglesia || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} <small>[[Estación de La Elipa|La Elipa]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3071}}|| Santa Felicidad || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3073}}|| Blas de Otero-Santa Genoveva || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|4473}}|| Blas de Otero-Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3076}}|| Santa Irene || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3077}}|| Santa Irene-Trece Rosas || {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|210}} || || 
+|-
+| {{Parada CRTM|3104}} || García Tapia-Media Legua || || || 
+|-
+| {{Parada CRTM|3101}} || Vinateros-Media Legua || || || 
+|-
+| {{Parada CRTM|1262}} ||  Media Legua || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|32}} || || 
+|-
+| {{Parada CRTM|1988}}|| Corregidor Alonso Aguilar || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|51000}}|| Sierra Toledana-Sierra Elvira || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|51001}}|| Doctor Lozano-Sierra Toledana || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|1983}}|| Peña Prieta-Pico Almanzor || {{Línea/EMT Madrid|8}} || || 
+|-
+| {{Parada CRTM|1981}}|| Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1979}}|| Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|141}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3371}}|| Játiva  || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4976}}|| Cerro Negro || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|4323}} || Acanto || || || 
+|-
+| {{Parada CRTM|5566}} || Ombú-Acanto || || || 
+|-
+| {{Parada CRTM|4324}} || MÉNDEZ ÁLVARO (C/ Ombú) || || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] </small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Quintana Autobuses.svg|Mapa zonal de la [[estación de Quintana]] con los recorridos de los autobuses que circulan en superficie, entre los cuales se encuentra el '''113'''.
+Archivo:Pueblo Nuevo Autobuses.svg|Mapa zonal de la [[estación de Pueblo Nuevo]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''113'''.
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la [[estación de Ciudad Lineal]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''113'''.
+File:Madrid Metro +113.svg|Mapa esquemático del Metro de Madrid con el recorrido aproximado de la línea 113 de la EMT, que tiene un recorrido exterior a la línea circular del metro.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|113]]

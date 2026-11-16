@@ -1,0 +1,241 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 105 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Ciudad Lineal|Ciudad Lineal]]
+|fin = [[Barajas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,9 km (Ida)<br/>12,5 km (Vuelta)
+|paradas = 33
+|primera_expedición = 05:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:10 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6105H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6105H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__105___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L105.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=17 de abril de 1980}}
+La línea '''105''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Estación de Ciudad Lineal|plaza de Ciudad Lineal]] con [[Barajas]].
+
+== Historia ==
+La línea 105 se creó el 17 de abril de 1980, al terminarse la concesión de servicio de la línea periférica P-5 de la empresa Trapsa y pasar a la EMT. La línea P-5 estaba explotada por Trapsa y se creó el 17 de octubre de 1967 y tenía un doble itinerario: al ir de Cruz de los Caídos (actual Av. Arturo Soria con calle Alcalà) al pueblo de Barajas y desde Cruz de los Caídos a la colonia de Nuestra Señora de Loreto. Ambos trayectos pasaron a ser realizados por esta nueva línea 105, que iba desde la Cruz de los Caídos, por la Av. Aragón, Gutiérrez Canales, Luis de la Magta, Isis, Av. de Logroño, de donde se bifurcaba por calle Las Alas a la Pza. Nuestra Señora de Loreto y por la Av. General a la Plaza Mayor de Barajas.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>
+
+La primitiva línea 105 ''Cruz de los Caídos - Barajas'' no circulaba por el interior del polígono industrial de Julián Camarillo, sino que iba directamente por la entonces avenida de Aragón (hoy parte de la [[calle de Alcalá]]), además de que su recorrido en [[Barajas]] se limitaba al casco histórico, pues el barrio de Timón no estaba urbanizado.
+
+En 1998, con la reducción del recorrido de la línea [[Línea 109 (EMT Madrid)|109]], la línea 105 pasó a circular por el interior del polígono industrial de Julián Camarillo, y en 1999, tras haber rebautizado el lugar conocido como ''Cruz de los Caídos'' con el nombre de ''plaza de Ciudad Lineal'', la nomenclatura de la cabecera cambió para reflejarlo.
+
+En marzo de 2010, con la llegada de la [[línea 113 (EMT Madrid)|línea 113]] al [[intercambiador de Ciudad Lineal]], la línea 105 trasladó su cabecera de las dársenas de la plaza a la [[calle de los Hermanos García Noblejas]].
+
+Desde agosto de 2026, la línea deja de circular por la Plaza Mayor de Barajas debido a su peatonalización.
+
+== Características ==
+Esta línea acerca a los vecinos de los barrios de Alameda de Osuna, Timón y Casco Histórico de Barajas a los intercambiadores multimodales de [[Estación de Canillejas|Canillejas]] y [[Estación de Ciudad Lineal|Ciudad Lineal]] circulando entre ambos por la [[calle de Alcalá]] y el interior del polígono industrial de Julián Camarillo.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 16-19 minutos
+|-
+| De 07:00 a 21:00 || cada 13-18 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-25 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 22-35 minutos
+|-
+| De 09:00 a 21:00 || cada 21-24 minutos
+|-
+|De 21:00 a 23:00
+|cada 24-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 21-39 minutos
+|-
+| De 10:00 a 22:00 || cada 21-23 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-30 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Barajas ===
+La línea inicia su recorrido en la [[calle de los Hermanos García Noblejas]], enlazando en este punto con las líneas [[Línea 4 (EMT Madrid)|4]], [[Línea 38 (EMT Madrid)|38]], [[Línea 48 (EMT Madrid)|48]], [[Línea 70 (EMT Madrid)|70]], [[Línea 77 (EMT Madrid)|77]], [[Línea 104 (EMT Madrid)|104]], [[Línea 109 (EMT Madrid)|109]], [[Línea 113 (EMT Madrid)|113]], [[Línea 286 (Interurbanos Madrid)|286]], [[Línea 288 (Interurbanos Madrid)|288]] y [[Línea 289 (Interurbanos Madrid)|289]] y la [[estación de Ciudad Lineal]] de [[Metro de Madrid]]. Desde aquí circula por esta avenida hasta girar a la izquierda por la calle Julián Camarillo, que recorre hasta la intersección con la calle San Romualdo, donde gira a la izquierda para incorporarse a esta, que recorre hasta el final girando a la derecha para tomar la [[calle de Alcalá]].
+
+A continuación, la línea circula por la [[calle de Alcalá]] hasta la intersección con la calle Gutiérrez Canales, por la que se desvía girando a la izquierda. Circula por esta calle hasta cruzar sobre la [[Autovía del Nordeste|A-2]], siguiendo de frente por la calle Guadalajara hasta la primera intersección, donde gira a la derecha para circular por la calle Vizconde Uzqueta, que recorre hasta llegar a la Glorieta de Medusa, donde gira a la derecha para circular por la calle Luis de la Mata, al final de la cual gira a la izquierda circulando por la [[Avenida de América (Madrid)|vía de servicio]] de la A-2, circulando por ella hasta el nudo de [[Canillejas (Madrid)|Canillejas]].
+
+Al llegar a este nudo, sale por la avenida de Logroño hacia el norte, abandonándola enseguida para circular por la calle Jardines de Aranjuez hasta desembocar en el Paseo de la Alameda de Osuna, que toma girando a la izquierda. Circula por este paseo hasta el final, girando a la derecha por la calle de los Brezos, que recorre entera para desembocar en la avenida de Logroño, a la que se incorpora circulando en dirección al casco histórico de [[Barajas]].
+
+Llegando al casco histórico de [[Barajas]], la línea gira a la derecha por la avenida General hasta llegar a la calle Gonzalo de Céspedes, que toma girando a la izquierda y sale por ella y su continuación, la calle Alanís, a la avenida de Logroño, por la que circula otra vez en dirección norte hasta la intersección con la calle del Timón, donde gira a la izquierda para circular por la misma.
+
+Dentro del barrio de Timón, la línea circula por la calle del Timón, que recorre entera girando al final a la izquierda para tomar la calle Alcañiz, girando poco después a la derecha para circular por la calle de la Playa del Sardinero, que recorre entera, siguiendo de frente al final por la calle Valhondo, que abandona enseguida para circular por la calle del Ciclón girando a la derecha. Al final de esta calle, gira a la izquierda por la calle Sotavento, girando a la derecha al final de esta para tomar la calle Mistral, donde tiene su cabecera próxima a la Glorieta de los Vientos.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barajas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5458}} || CIUDAD LINEAL (C/ Hnos. García Noblejas frente N.º{{esd}}5) ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|240}} || Vital Aza-Albasanz ||{{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|3006}} || Ascao-Julián Camarillo || || ||
+|-
+| {{Parada CRTM|3008}} || Julián Camarillo-Albarracín || || ||
+|-
+| {{Parada CRTM|3010}} || Julián Camarillo-Santa Leonor || || ||
+|-
+| {{Parada CRTM|4764}} || Julián Camarillo-Rufino González || || ||
+|-
+| {{Parada CRTM|3012}} || Julián Camarillo-Miguel Yuste || || ||
+|-
+| {{Parada CRTM|40}} || San Romualdo-Julián Camarillo || || ||
+|-
+| {{Parada CRTM|4530}} || San Romualdo-Albasanz || || ||
+|-
+| {{Parada CRTM|4532}} || Alcalá-25 de Septiembre || || ||
+|-
+| {{Parada CRTM|2951}} || Alcalá-Avenida Canillejas ||{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|SE721}}|| {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano ||{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2976}} || Gutiérrez Canales ||{{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|1289}} || Glorieta de la Medusa ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|2108}} || Avenida de Logroño-Canillejas ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|165}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3535}} || Jardines de Aranjuez ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|2978}} || Parque del Capricho ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|2980}} || Alameda de Osuna-Rambla ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|2982}} || Alameda de Osuna-Carabela ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|2984}} || Alameda de Osuna || || ||
+|-
+| {{Parada CRTM|1308}} || Paseo de la Alameda de Osuna 80 ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1309}} || Brezos ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}  ||  ||
+|-
+| {{Parada CRTM|1311}} || Avenida de Logroño-Brezos ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|4922}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1313}} || Avenida de Logroño-San Severo ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1315}} || Avenida de Logroño-Ariadna ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1317}} || Avenida General ||{{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1321}} || Avenida de Logroño-Algemesí ||{{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|2986}} || Nuestra Señora de Loreto || || ||
+|-
+| {{Parada CRTM|2987}} || Timón-Alcañiz || || ||
+|-
+| {{Parada CRTM|5844}}|| Valhondo-Ciclón || {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2990}} || Ciclón || || ||
+|-
+| {{Parada CRTM|2991}} || BARAJAS (C/ Mistral) || || ||
+|}
+
+=== Sentido Plaza de Ciudad Lineal ===
+La línea empieza su recorrido en la calle Mistral próxima a la Glorieta de los Vientos, glorieta en la que toma la salida de la calle del Huracán. Recorre esta calle entera girando al final a la izquierda para circular por la calle Valhondo, al final de la cual gira a la derecha para incorporarse a la calle Playa de Barlovento, que recorre hasta la Glorieta Playa de San Lorenzo, por donde toma la salida de la calle Alcañiz.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* La línea recorre la calle Playa de Barlovento y Glorieta Playa de San Lorenzo en vez de recorrer entera la calle Playa del Sardinero.
+* La línea circula por las calles Gran Poder, las Alas y Algemesí en vez de recorrer entera la calle del Timón.
+* Dentro del casco histórico de [[Barajas]] realiza un recorrido prácticamente igual a la ida por la avenida General y la calle Planeta.
+* Dentro de la Alameda de Osuna, la línea circula por la calle Manuel Aguilar Muñoz en vez de circular por la calle de los Brezos, y recorre el Paseo de la Alameda de Osuna hasta el final en lugar de circular por el tramo inicial de la avenida de Logroño.
+* Dentro del barrio de Palomas, pasado el nudo de [[Canillejas (Madrid)|Canillejas]], la línea circula por las calles Isis, Vizconde Uzqueta, Luis de la Mata y Eduardo Mazón en vez de Vizconde Uzqueta y Luis de la Mata.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Lineal'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2991}} || BARAJAS (C/ Mistral) || || ||
+|-
+| {{Parada CRTM|2992}} || Huracán || || ||
+|-
+| {{Parada CRTM|5845}} || Valhondo-Ciclón ||{{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|2988}} || Timón-Alcañiz || || ||
+|-
+| {{Parada CRTM|5825}}|| Nuestra Señora de Loreto || || ||
+|-
+| {{Parada CRTM|1322}} || Avenida de Logroño-Algemesí ||{{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|51289}}|| Planeta-Avenida Logroño ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1316}} || Avenida de Logroño-Ariadna ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1314}} || Avenida de Logroño-San Severo ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|4921}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1312}} || Avenida de Logroño-Brezos ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}} || ||
+|-
+| {{Parada CRTM|1310}} || Manuel Aguilar-Avenida de Logroño ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|2985}} || Alameda de Osuna || || ||
+|-
+| {{Parada CRTM|2983}} || Alameda de Osuna-Carabela || || ||
+|-
+| {{Parada CRTM|2981}} || Alameda de Osuna-Rambla ||  || ||
+|-
+| {{Parada CRTM|1293}} || Canillejas||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|200}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1185}} || Glorieta de la Medusa ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|1291}} || Guadalajara ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|2975}} || Gutiérrez Canalez ||{{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano ||{{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2952}} || Alcalá-Avenida Canillejas ||{{Línea/EMT Madrid|77}} || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|4515}} || Avenida 25 de Septiembre || || ||
+|-
+| {{Parada CRTM|4531}} || San Romualdo-Albasanz || || ||
+|-
+| {{Parada CRTM|4529}} || San Romualdo-Julián Camarillo || || ||
+|-
+| {{Parada CRTM|3013}} || Julián Camarillo-Miguel Yuste || || ||
+|-
+| {{Parada CRTM|4765}} || Julián Camarillo-Rufino González || || ||
+|-
+| {{Parada CRTM|3011}} || Julián Camarillo-Santa Leonor || || ||
+|-
+| {{Parada CRTM|3009}} || Julián Camarillo-Albarracín || || ||
+|-
+| {{Parada CRTM|3007}} || Ascao-Julián Camarillo || || ||
+|-
+| {{Parada CRTM|241}} || Vital Aza-Albasanz ||{{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|239}} || Ciudad Lineal ||{{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|5458}} || CIUDAD LINEAL (C/ Hnos. García Noblejas frente N.º{{esd}}5) ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ciudad Lineal|Ciudad Lineal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''105'''.
+Archivo:Suanzes Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Suanzes|Suanzes]] con los recorridos de las líneas de autobuses, entre los que aparece el '''105'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|105]]

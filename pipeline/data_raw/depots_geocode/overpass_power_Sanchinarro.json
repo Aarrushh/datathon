@@ -1,0 +1,213 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-05-31T22:37:44Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "way",
+   "id": 162546245,
+   "bounds": {
+    "minlat": 40.4716054,
+    "minlon": -3.6513204,
+    "maxlat": 40.4716453,
+    "maxlon": -3.6512616
+   },
+   "tags": {
+    "man_made": "street_cabinet",
+    "power": "substation",
+    "substation": "minor_distribution",
+    "utility": "power"
+   }
+  },
+  {
+   "type": "way",
+   "id": 251407376,
+   "bounds": {
+    "minlat": 40.490545,
+    "minlon": -3.6607566,
+    "maxlat": 40.4909,
+    "maxlon": -3.6604366
+   },
+   "tags": {
+    "building": "yes",
+    "frequency": "50",
+    "location": "indoor",
+    "name": "Subestación de Sanchinarro",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 309090493,
+   "bounds": {
+    "minlat": 40.4642306,
+    "minlon": -3.6218297,
+    "maxlat": 40.4647252,
+    "maxlon": -3.6212663
+   },
+   "tags": {
+    "building": "service",
+    "name": "SET Campo de las Naciones",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 334176172,
+   "bounds": {
+    "minlat": 40.4799453,
+    "minlon": -3.6578984,
+    "maxlat": 40.4804302,
+    "maxlon": -3.657244
+   },
+   "tags": {
+    "name": "SET Cuevas de Alamanzora",
+    "operator": "Unión Fenosa Distribución",
+    "operator:short": "UFD",
+    "operator:wikidata": "Q63533453",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000;45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 402415638,
+   "bounds": {
+    "minlat": 40.4738841,
+    "minlon": -3.677735,
+    "maxlat": 40.4741088,
+    "maxlon": -3.6774851
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "power": "substation",
+    "substation": "transition",
+    "voltage": "132000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 402415643,
+   "bounds": {
+    "minlat": 40.4817133,
+    "minlon": -3.6798309,
+    "maxlat": 40.4822343,
+    "maxlon": -3.679064
+   },
+   "tags": {
+    "frequency": "50",
+    "location": "outdoor",
+    "name": "SET",
+    "operator": "Adif",
+    "operator:wikidata": "Q358752",
+    "power": "substation",
+    "substation": "traction"
+   }
+  },
+  {
+   "type": "way",
+   "id": 580090586,
+   "bounds": {
+    "minlat": 40.4723355,
+    "minlon": -3.6646364,
+    "maxlat": 40.4725855,
+    "maxlon": -3.6642387
+   },
+   "tags": {
+    "building": "yes",
+    "name": "SET Hortaleza",
+    "operator": "Red Eléctrica de España",
+    "operator:short": "REE",
+    "operator:wikidata": "Q1551220",
+    "operator:wikipedia": "es:Red Eléctrica de España",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "220000;45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 580090588,
+   "bounds": {
+    "minlat": 40.4724584,
+    "minlon": -3.6642903,
+    "maxlat": 40.4727,
+    "maxlon": -3.6640598
+   },
+   "tags": {
+    "building": "yes",
+    "name": "SET Hotaleza",
+    "operator": "UFD",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 833472687,
+   "bounds": {
+    "minlat": 40.4867787,
+    "minlon": -3.6041742,
+    "maxlat": 40.4871165,
+    "maxlon": -3.6036693
+   },
+   "tags": {
+    "name": "Subestación Valdebebas",
+    "power": "substation"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1059507810,
+   "bounds": {
+    "minlat": 40.4844486,
+    "minlon": -3.6046505,
+    "maxlat": 40.4846084,
+    "maxlon": -3.6045497
+   },
+   "tags": {
+    "building": "service",
+    "power": "substation",
+    "substation": "minor_distribution"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1265571811,
+   "bounds": {
+    "minlat": 40.4811256,
+    "minlon": -3.6804731,
+    "maxlat": 40.4814959,
+    "maxlon": -3.6799776
+   },
+   "tags": {
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "45000"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1469307478,
+   "bounds": {
+    "minlat": 40.4758788,
+    "minlon": -3.6436951,
+    "maxlat": 40.475933,
+    "maxlon": -3.6435779
+   },
+   "tags": {
+    "power": "substation"
+   }
+  }
+ ]
+}

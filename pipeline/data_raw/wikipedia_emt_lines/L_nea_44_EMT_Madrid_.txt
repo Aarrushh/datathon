@@ -1,0 +1,195 @@
+{{Ficha de transporte público/Bus
+|imagen = 10 líneas de EMT refuerzan su servicio en el distrito Centro 01.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Moncloa-Aravaca]], [[Chamberí]] y [[Tetuán (Madrid)|Tetuán]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Callao|Callao]]
+|fin = Marqués de Viana
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,9 km (Ida)<br/>6,7 km (Vuelta)
+|paradas = 26
+|primera_expedición = 06:15 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:04 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6044H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6044H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__44___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L44.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''44''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza del Callao]] con la calle Marqués de Viana ([[Tetuán (Madrid)|Tetuán]]).
+
+== Características ==
+Esta línea radial da acceso directo al centro de [[Madrid]] a los barrios occidentales del distrito de [[Tetuán (Madrid)|Tetuán]] así como a parte del barrio de [[Vallehermoso (Madrid)|Vallehermoso]] ([[Chamberí]]).
+
+Hasta el 6 de agosto de 2009 tenía su cabecera en la misma [[Plaza del Callao]], pero al ser ahora peatonal dicha plaza ha sido trasladada a la [[Calle de San Bernardo (Madrid)|calle San Bernardo]] manteniendo la misma denominación.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-15 minutos
+|-
+|De 08:00 a 20:00
+|cada 8-11 minutos
+|-
+| De 20:00 a 23:00 || cada 11-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-21 minutos
+|-
+| De 10:00 a 22:00 || cada 11-16 minutos
+|-
+|De 22:00 a 23:00
+|cada 12-19 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00 || cada 14-21 minutos
+|-
+| De 11:00 a 23:00 || cada 12-19 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Marqués de Viana ===
+La línea inicia su recorrido en la [[Calle de San Bernardo (Madrid)|calle San Bernardo]], cerca de la [[Plaza de Santo Domingo (Madrid)|Plaza de Santo Domingo]]. Desde aquí sube hasta la citada plaza y sale de ella por la [[calle Jacometrezo]], que recorre entera hasta desembocar en la [[Gran Vía (Madrid)|Gran Vía]] girando a la izquierda. A continuación baja por la [[Gran Vía (Madrid)|Gran Vía]] hasta llegar a la [[Plaza de España (Madrid)|plaza de España]], atraviesa la plaza y sale por la [[Calle de la Princesa (Madrid)|calle Princesa]], que recorre entera.
+
+Al final de esta calle, gira a la derecha por la calle Fernández de los Ríos e inmediatamente a la izquierda por la calle Isaac Peral, por la que sube hasta la Plaza de Cristo Rey, donde sale por el Paseo de San Francisco de Sales. Sube por este paseo hasta la intersección con la calle General Ibáñez Ibero, donde gira a la izquierda por la misma, que recorre entera hasta salir a la avenida de Reina Victoria, girando poco después a la izquierda para incorporarse a la avenida de Pablo Iglesias e inmediatamente a la derecha por la avenida del Doctor Federico Rubio y Galí.
+
+La línea recorre esta avenida entera, girando al final de la misma a la derecha para circular por la calle Francos Rodríguez hasta la glorieta de Rocío Dúrcal, donde gira a la izquierda bajando por la calle Ofelia Nieto hasta el final de la misma, girando a la derecha para incorporarse a la calle Marqués de Viana, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Marqués de Viana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5572}} || CALLAO (C/ San Bernardo) || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|168}}|| Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid 0|001}} 
+|{{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>||
+|-
+| {{Parada CRTM|283}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid 0|001}} || rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1750}}|| Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}} 
+|-
+| {{Parada CRTM|172}}|| Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small> ||
+|-
+| {{Parada CRTM|734}}|| Princesa-Rey Francisco || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| ||
+|-
+| {{Parada CRTM|736}}|| Argüelles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|738}}|| Altamirano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| ||
+|-
+| {{Parada CRTM|4816}}|| Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4021}}|| Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}
+|
+|
+|-
+| {{Parada CRTM|743}}|| Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C1}}|| {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1">El acceso se encuentra a unos 200-300 m de la parada en la calle Cea Bermúdez</ref>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|803}} || Cristo Rey-San Francisco de Sales || {{Línea/EMT Madrid|12}} || ||
+|-
+| {{Parada CRTM|2390}} || San Francisco de Sales || {{Línea/EMT Madrid|12}} || ||
+|-
+| {{Parada CRTM|2392}} || Guzmán el Bueno-San Francisco de Sales || || ||
+|-
+| {{Parada CRTM|2394}} || Ibáñez Ibero || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5591}} || Cruz Roja || || ||
+|-
+| {{Parada CRTM|1666}} || Rubio y Galí-Almansa || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1668}} || Rubio y Galí-Aranjuez || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1670}} || Rubio y Galí-Jerónima Llorente || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|2396}} || Rubio y Galí-Pablo Iglesias || || ||
+|-
+| {{Parada CRTM|2398}} || Rubio y Galí-Francisco de Diego || || ||
+|-
+| {{Parada CRTM|2400}} || Rubio y Galí-Francos Rodríguez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1676}} || Metro Francos Rodríguez || {{Línea/EMT Madrid|128}}|| {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small> ||
+|-
+| {{Parada CRTM|1678}} || Ofelia Nieto || {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|2402}} || Ofelia Nieto-Paseo de la Dirección || || ||
+|-
+| {{Parada CRTM|3895}} || MARQUÉS DE VIANA || || ||
+|}
+
+=== Sentido Plaza del Callao ===
+La línea inicia su recorrido en la calle Marqués de Viana próxima a la intersección con el Paseo de la Dirección, al cual se incorpora de inmediato para circular hasta la intersección con la calle Ofelia Nieto, a la cual se incorpora girando a la izquierda.
+
+A partir de aquí el recorrido es igual al de ida pero en sentido contrario excepto en el paso por Moncloa, donde circula Arcipreste de Hita en vez de Fernández de los Ríos para incorporarse a la [[Calle de la Princesa (Madrid)|calle Princesa]], así como en la llegada a la cabecera, donde se incorpora a la [[Calle de San Bernardo (Madrid)|calle San Bernardo]] girando directamente desde la [[Gran Vía (Madrid)|Gran Vía]].
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Callao'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3895}} || MARQUÉS DE VIANA|| || ||
+|-
+| {{Parada CRTM|4009}} || Pº Dirección-Las Almortas || {{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|2403}} || Ofelia Nieto-Paseo de la Dirección || || ||
+|-
+| {{Parada CRTM|1679}} || Ofelia Nieto || {{Línea/EMT Madrid|128}}|| ||
+|-
+| {{Parada CRTM|1677}} || Metro Francos Rodríguez || {{Línea/EMT Madrid|128}}|| {{FFCC|MM 7|M}} <small>[[Estación de Francos Rodríguez|Francos Rodríguez]]</small> ||
+|-
+| {{Parada CRTM|2401}} || Rubio y Galí-Francos Rodríguez || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2399}} || Rubio y Galí-Francisco de Diego || || ||
+|-
+| {{Parada CRTM|2397}} || Rubio y Galí-Pablo Iglesias || || ||
+|-
+| {{Parada CRTM|1671}} || Rubio y Galí-Jerónima Llorente || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1669}} || Rubio y Galí-Aranjuez || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|1667}} || Rubio y Galí-Almansa || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|5098}} || Cruz Roja || {{Línea/EMT Madrid|127}} || ||
+|-
+| {{Parada CRTM|2395}} || Ibáñez Ibero || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2393}} || Guzmán el Bueno-San Francisco de Sales || || ||
+|-
+| {{Parada CRTM|2391}} || San Francisco de Sales || || ||
+|-
+| {{Parada CRTM|2389}}|| Cristo Rey-San Francisco de Sales || || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4514}}|| Cristo Rey || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|C2}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small><ref name="ref_duplicada_1" />
+|-
+| {{Parada CRTM|4022}}|| Junta Municipal Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} || ||
+|-
+| {{Parada CRTM|3687}}|| Moncloa || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|737}}|| Altamirano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|735}}|| Argüelles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|193}}|| Princesa-Rey Francisco || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|173}}|| Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small> ||
+|-
+| {{Parada CRTM|741}}|| Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}|| rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5139}} || Gran Vía-Plaza de España || {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|148}} 
+|-
+| {{Parada CRTM|5572}} || CALLAO (C/ San Bernardo) || || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Guzmán el Bueno|Guzmán el Bueno]] con los recorridos de las líneas de autobuses, entre las que aparece el '''44'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|44]]

@@ -1,0 +1,933 @@
+{
+ "api": "https://es.wikipedia.org/w/api.php",
+ "pages": {
+  "Línea 109 (EMT Madrid)": {
+   "file": "L_nea_109_EMT_Madrid_.txt",
+   "last_edit": "2026-11-08T12:56:36Z"
+  },
+  "Línea 1 (EMT Madrid)": {
+   "file": "L_nea_1_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:58:18Z"
+  },
+  "Línea 10 (EMT Madrid)": {
+   "file": "L_nea_10_EMT_Madrid_.txt",
+   "last_edit": "2026-10-13T00:48:01Z"
+  },
+  "Línea 11 (EMT Madrid)": {
+   "file": "L_nea_11_EMT_Madrid_.txt",
+   "last_edit": "2026-02-13T12:02:11Z"
+  },
+  "Línea 12 (EMT Madrid)": {
+   "file": "L_nea_12_EMT_Madrid_.txt",
+   "last_edit": "2026-10-12T00:13:04Z"
+  },
+  "Línea 100 (EMT Madrid)": {
+   "file": "L_nea_100_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:02:46Z"
+  },
+  "Línea 101 (EMT Madrid)": {
+   "file": "L_nea_101_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T01:47:59Z"
+  },
+  "Línea 104 (EMT Madrid)": {
+   "file": "L_nea_104_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T19:36:25Z"
+  },
+  "Línea 105 (EMT Madrid)": {
+   "file": "L_nea_105_EMT_Madrid_.txt",
+   "last_edit": "2026-10-30T01:41:44Z"
+  },
+  "Línea 102 (EMT Madrid)": {
+   "file": "L_nea_102_EMT_Madrid_.txt",
+   "last_edit": "2026-10-20T00:16:29Z"
+  },
+  "Línea 103 (EMT Madrid)": {
+   "file": "L_nea_103_EMT_Madrid_.txt",
+   "last_edit": "2026-11-05T01:35:26Z"
+  },
+  "Línea 106 (EMT Madrid)": {
+   "file": "L_nea_106_EMT_Madrid_.txt",
+   "last_edit": "2026-10-30T01:42:01Z"
+  },
+  "Línea 107 (EMT Madrid)": {
+   "file": "L_nea_107_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:47:32Z"
+  },
+  "Línea 108 (EMT Madrid)": {
+   "file": "L_nea_108_EMT_Madrid_.txt",
+   "last_edit": "2026-02-23T09:47:37Z"
+  },
+  "Línea 110 (EMT Madrid)": {
+   "file": "L_nea_110_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:14:44Z"
+  },
+  "Línea 115 (EMT Madrid)": {
+   "file": "L_nea_115_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T01:48:38Z"
+  },
+  "Línea 114 (EMT Madrid)": {
+   "file": "L_nea_114_EMT_Madrid_.txt",
+   "last_edit": "2026-11-12T23:53:26Z"
+  },
+  "Línea 112 (EMT Madrid)": {
+   "file": "L_nea_112_EMT_Madrid_.txt",
+   "last_edit": "2026-10-27T02:04:22Z"
+  },
+  "Línea 111 (EMT Madrid)": {
+   "file": "L_nea_111_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:14:57Z"
+  },
+  "Línea 113 (EMT Madrid)": {
+   "file": "L_nea_113_EMT_Madrid_.txt",
+   "last_edit": "2026-11-05T01:35:52Z"
+  },
+  "Línea 116 (EMT Madrid)": {
+   "file": "L_nea_116_EMT_Madrid_.txt",
+   "last_edit": "2026-11-09T01:53:09Z"
+  },
+  "Línea 118 (EMT Madrid)": {
+   "file": "L_nea_118_EMT_Madrid_.txt",
+   "last_edit": "2026-10-27T02:05:16Z"
+  },
+  "Línea 119 (EMT Madrid)": {
+   "file": "L_nea_119_EMT_Madrid_.txt",
+   "last_edit": "2026-11-07T01:17:37Z"
+  },
+  "Línea 120 (EMT Madrid)": {
+   "file": "L_nea_120_EMT_Madrid_.txt",
+   "last_edit": "2026-02-13T12:00:46Z"
+  },
+  "Línea 121 (EMT Madrid)": {
+   "file": "L_nea_121_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:48:13Z"
+  },
+  "Línea 122 (EMT Madrid)": {
+   "file": "L_nea_122_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:48:54Z"
+  },
+  "Línea 123 (EMT Madrid)": {
+   "file": "L_nea_123_EMT_Madrid_.txt",
+   "last_edit": "2026-11-03T00:45:01Z"
+  },
+  "Línea 124 (EMT Madrid)": {
+   "file": "L_nea_124_EMT_Madrid_.txt",
+   "last_edit": "2026-11-06T01:39:52Z"
+  },
+  "Línea 125 (EMT Madrid)": {
+   "file": "L_nea_125_EMT_Madrid_.txt",
+   "last_edit": "2026-09-03T08:56:48Z"
+  },
+  "Línea 126 (EMT Madrid)": {
+   "file": "L_nea_126_EMT_Madrid_.txt",
+   "last_edit": "2026-11-08T01:58:41Z"
+  },
+  "Línea 127 (EMT Madrid)": {
+   "file": "L_nea_127_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T18:32:49Z"
+  },
+  "Línea 128 (EMT Madrid)": {
+   "file": "L_nea_128_EMT_Madrid_.txt",
+   "last_edit": "2026-11-12T05:23:26Z"
+  },
+  "Línea 129 (EMT Madrid)": {
+   "file": "L_nea_129_EMT_Madrid_.txt",
+   "last_edit": "2026-11-12T23:55:50Z"
+  },
+  "Línea 130 (EMT Madrid)": {
+   "file": "L_nea_130_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T18:29:11Z"
+  },
+  "Línea 131 (EMT Madrid)": {
+   "file": "L_nea_131_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T18:27:38Z"
+  },
+  "Línea 132 (EMT Madrid)": {
+   "file": "L_nea_132_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:22:39Z"
+  },
+  "Línea 133 (EMT Madrid)": {
+   "file": "L_nea_133_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T18:21:26Z"
+  },
+  "Línea 134 (EMT Madrid)": {
+   "file": "L_nea_134_EMT_Madrid_.txt",
+   "last_edit": "2026-11-12T01:52:37Z"
+  },
+  "Línea 001 (EMT Madrid)": {
+   "file": "L_nea_001_EMT_Madrid_.txt",
+   "last_edit": "2026-04-27T16:46:05Z"
+  },
+  "Línea 002 (EMT Madrid)": {
+   "file": "L_nea_002_EMT_Madrid_.txt",
+   "last_edit": "2026-03-27T18:49:19Z"
+  },
+  "Línea 15 (EMT Madrid)": {
+   "file": "L_nea_15_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:09:02Z"
+  },
+  "Línea 14 (EMT Madrid)": {
+   "file": "L_nea_14_EMT_Madrid_.txt",
+   "last_edit": "2026-10-14T00:14:57Z"
+  },
+  "Línea 16 (EMT Madrid)": {
+   "file": "L_nea_16_EMT_Madrid_.txt",
+   "last_edit": "2026-10-04T00:19:16Z"
+  },
+  "Línea 17 (EMT Madrid)": {
+   "file": "L_nea_17_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:14:05Z"
+  },
+  "Línea 151 (EMT Madrid)": {
+   "file": "L_nea_151_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T01:48:51Z"
+  },
+  "Línea 140 (EMT Madrid)": {
+   "file": "L_nea_140_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:16:16Z"
+  },
+  "Línea 136 (EMT Madrid)": {
+   "file": "L_nea_136_EMT_Madrid_.txt",
+   "last_edit": "2026-11-12T23:56:16Z"
+  },
+  "Línea 153 (EMT Madrid)": {
+   "file": "L_nea_153_EMT_Madrid_.txt",
+   "last_edit": "2026-06-20T08:50:25Z"
+  },
+  "Línea 142 (EMT Madrid)": {
+   "file": "L_nea_142_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:51:22Z"
+  },
+  "Línea 135 (EMT Madrid)": {
+   "file": "L_nea_135_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T18:18:46Z"
+  },
+  "Línea 143 (EMT Madrid)": {
+   "file": "L_nea_143_EMT_Madrid_.txt",
+   "last_edit": "2026-05-08T08:39:00Z"
+  },
+  "Línea 156 (EMT Madrid)": {
+   "file": "L_nea_156_EMT_Madrid_.txt",
+   "last_edit": "2026-03-23T09:27:26Z"
+  },
+  "Línea 148 (EMT Madrid)": {
+   "file": "L_nea_148_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:40:31Z"
+  },
+  "Línea 152 (EMT Madrid)": {
+   "file": "L_nea_152_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:32:48Z"
+  },
+  "Línea 145 (EMT Madrid)": {
+   "file": "L_nea_145_EMT_Madrid_.txt",
+   "last_edit": "2026-05-08T08:44:35Z"
+  },
+  "Línea 141 (EMT Madrid)": {
+   "file": "L_nea_141_EMT_Madrid_.txt",
+   "last_edit": "2026-03-09T00:09:12Z"
+  },
+  "Línea 144 (EMT Madrid)": {
+   "file": "L_nea_144_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:05:27Z"
+  },
+  "Línea 174 (EMT Madrid)": {
+   "file": "L_nea_174_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T21:37:19Z"
+  },
+  "Línea 173 (EMT Madrid)": {
+   "file": "L_nea_173_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T20:02:19Z"
+  },
+  "Línea 172 (EMT Madrid)": {
+   "file": "L_nea_172_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T06:12:45Z"
+  },
+  "Línea 162 (EMT Madrid)": {
+   "file": "L_nea_162_EMT_Madrid_.txt",
+   "last_edit": "2026-10-02T10:11:52Z"
+  },
+  "Línea 161 (EMT Madrid)": {
+   "file": "L_nea_161_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:11:01Z"
+  },
+  "Línea 160 (EMT Madrid)": {
+   "file": "L_nea_160_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:12:42Z"
+  },
+  "Línea 155 (EMT Madrid)": {
+   "file": "L_nea_155_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:28:37Z"
+  },
+  "Línea 150 (EMT Madrid)": {
+   "file": "L_nea_150_EMT_Madrid_.txt",
+   "last_edit": "2026-04-24T08:37:27Z"
+  },
+  "Línea 149 (EMT Madrid)": {
+   "file": "L_nea_149_EMT_Madrid_.txt",
+   "last_edit": "2026-08-01T23:16:03Z"
+  },
+  "Línea 147 (EMT Madrid)": {
+   "file": "L_nea_147_EMT_Madrid_.txt",
+   "last_edit": "2026-04-24T08:37:09Z"
+  },
+  "Línea 146 (EMT Madrid)": {
+   "file": "L_nea_146_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:53:07Z"
+  },
+  "Línea 139 (EMT Madrid)": {
+   "file": "L_nea_139_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T19:55:30Z"
+  },
+  "Línea 138 (EMT Madrid)": {
+   "file": "L_nea_138_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T16:31:36Z"
+  },
+  "Línea 137 (EMT Madrid)": {
+   "file": "L_nea_137_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T16:32:46Z"
+  },
+  "Línea 171 (EMT Madrid)": {
+   "file": "L_nea_171_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T21:36:58Z"
+  },
+  "Línea 165 (EMT Madrid)": {
+   "file": "L_nea_165_EMT_Madrid_.txt",
+   "last_edit": "2026-09-23T14:49:55Z"
+  },
+  "Línea 166 (EMT Madrid)": {
+   "file": "L_nea_166_EMT_Madrid_.txt",
+   "last_edit": "2026-08-04T10:23:22Z"
+  },
+  "Línea 159 (EMT Madrid)": {
+   "file": "L_nea_159_EMT_Madrid_.txt",
+   "last_edit": "2026-08-31T22:21:21Z"
+  },
+  "Línea 163 (EMT Madrid)": {
+   "file": "L_nea_163_EMT_Madrid_.txt",
+   "last_edit": "2026-10-02T10:12:56Z"
+  },
+  "Línea 167 (EMT Madrid)": {
+   "file": "L_nea_167_EMT_Madrid_.txt",
+   "last_edit": "2026-03-09T12:31:17Z"
+  },
+  "Línea 170 (EMT Madrid)": {
+   "file": "L_nea_170_EMT_Madrid_.txt",
+   "last_edit": "2026-08-25T13:48:54Z"
+  },
+  "Línea 164 (EMT Madrid)": {
+   "file": "L_nea_164_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:05:42Z"
+  },
+  "Línea 158 (EMT Madrid)": {
+   "file": "L_nea_158_EMT_Madrid_.txt",
+   "last_edit": "2026-02-05T15:24:09Z"
+  },
+  "Línea 4 (EMT Madrid)": {
+   "file": "L_nea_4_EMT_Madrid_.txt",
+   "last_edit": "2026-09-30T23:52:01Z"
+  },
+  "Línea 31 (EMT Madrid)": {
+   "file": "L_nea_31_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T18:46:23Z"
+  },
+  "Línea 28 (EMT Madrid)": {
+   "file": "L_nea_28_EMT_Madrid_.txt",
+   "last_edit": "2026-10-18T00:51:51Z"
+  },
+  "Línea 2 (EMT Madrid)": {
+   "file": "L_nea_2_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:51:27Z"
+  },
+  "Línea 3 (EMT Madrid)": {
+   "file": "L_nea_3_EMT_Madrid_.txt",
+   "last_edit": "2026-10-14T00:14:31Z"
+  },
+  "Línea 310 (EMT Madrid)": {
+   "file": "L_nea_310_EMT_Madrid_.txt",
+   "last_edit": "2026-10-16T00:43:22Z"
+  },
+  "Línea 18 (EMT Madrid)": {
+   "file": "L_nea_18_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:25:08Z"
+  },
+  "Línea 19 (EMT Madrid)": {
+   "file": "L_nea_19_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:07:31Z"
+  },
+  "Línea 20 (EMT Madrid)": {
+   "file": "L_nea_20_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:52:14Z"
+  },
+  "Línea 21 (EMT Madrid)": {
+   "file": "L_nea_21_EMT_Madrid_.txt",
+   "last_edit": "2026-10-30T01:36:51Z"
+  },
+  "Línea 22 (EMT Madrid)": {
+   "file": "L_nea_22_EMT_Madrid_.txt",
+   "last_edit": "2026-10-15T00:37:54Z"
+  },
+  "Línea 23 (EMT Madrid)": {
+   "file": "L_nea_23_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:11:25Z"
+  },
+  "Línea 24 (EMT Madrid)": {
+   "file": "L_nea_24_EMT_Madrid_.txt",
+   "last_edit": "2026-10-04T00:19:32Z"
+  },
+  "Línea 25 (EMT Madrid)": {
+   "file": "L_nea_25_EMT_Madrid_.txt",
+   "last_edit": "2026-02-22T08:54:27Z"
+  },
+  "Línea 215 (EMT Madrid)": {
+   "file": "L_nea_215_EMT_Madrid_.txt",
+   "last_edit": "2026-02-23T09:50:59Z"
+  },
+  "Línea 26 (EMT Madrid)": {
+   "file": "L_nea_26_EMT_Madrid_.txt",
+   "last_edit": "2026-10-17T00:11:41Z"
+  },
+  "Línea 27 (EMT Madrid)": {
+   "file": "L_nea_27_EMT_Madrid_.txt",
+   "last_edit": "2026-10-14T07:07:01Z"
+  },
+  "Línea 29 (EMT Madrid)": {
+   "file": "L_nea_29_EMT_Madrid_.txt",
+   "last_edit": "2026-10-11T00:06:14Z"
+  },
+  "Línea 30 (EMT Madrid)": {
+   "file": "L_nea_30_EMT_Madrid_.txt",
+   "last_edit": "2026-10-17T00:11:54Z"
+  },
+  "Línea 32 (EMT Madrid)": {
+   "file": "L_nea_32_EMT_Madrid_.txt",
+   "last_edit": "2026-10-28T01:13:44Z"
+  },
+  "Línea 33 (EMT Madrid)": {
+   "file": "L_nea_33_EMT_Madrid_.txt",
+   "last_edit": "2026-11-14T01:12:39Z"
+  },
+  "Línea 34 (EMT Madrid)": {
+   "file": "L_nea_34_EMT_Madrid_.txt",
+   "last_edit": "2026-10-17T00:12:07Z"
+  },
+  "Línea 35 (EMT Madrid)": {
+   "file": "L_nea_35_EMT_Madrid_.txt",
+   "last_edit": "2026-10-17T00:12:24Z"
+  },
+  "Línea 36 (EMT Madrid)": {
+   "file": "L_nea_36_EMT_Madrid_.txt",
+   "last_edit": "2026-10-13T00:48:39Z"
+  },
+  "Línea 37 (EMT Madrid)": {
+   "file": "L_nea_37_EMT_Madrid_.txt",
+   "last_edit": "2026-11-11T01:43:04Z"
+  },
+  "Línea 38 (EMT Madrid)": {
+   "file": "L_nea_38_EMT_Madrid_.txt",
+   "last_edit": "2026-10-19T01:26:42Z"
+  },
+  "Línea 39 (EMT Madrid)": {
+   "file": "L_nea_39_EMT_Madrid_.txt",
+   "last_edit": "2026-10-13T00:48:52Z"
+  },
+  "Línea 40 (EMT Madrid)": {
+   "file": "L_nea_40_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:17:47Z"
+  },
+  "Línea 41 (EMT Madrid)": {
+   "file": "L_nea_41_EMT_Madrid_.txt",
+   "last_edit": "2026-10-28T01:13:57Z"
+  },
+  "Línea 42 (EMT Madrid)": {
+   "file": "L_nea_42_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:44:29Z"
+  },
+  "Línea 247 (EMT Madrid)": {
+   "file": "L_nea_247_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:45:21Z"
+  },
+  "Línea 200 (EMT Madrid)": {
+   "file": "L_nea_200_EMT_Madrid_.txt",
+   "last_edit": "2026-10-20T00:16:02Z"
+  },
+  "Línea 210 (EMT Madrid)": {
+   "file": "L_nea_210_EMT_Madrid_.txt",
+   "last_edit": "2026-10-18T00:56:11Z"
+  },
+  "Línea 178 (EMT Madrid)": {
+   "file": "L_nea_178_EMT_Madrid_.txt",
+   "last_edit": "2026-11-11T01:47:47Z"
+  },
+  "Línea Exprés Aeropuerto (EMT Madrid)": {
+   "file": "L_nea_Expr_s_Aeropuerto_EMT_Madrid_.txt",
+   "last_edit": "2026-02-27T11:46:15Z"
+  },
+  "Línea 177 (EMT Madrid)": {
+   "file": "L_nea_177_EMT_Madrid_.txt",
+   "last_edit": "2026-02-06T08:30:40Z"
+  },
+  "Línea 176 (EMT Madrid)": {
+   "file": "L_nea_176_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T20:07:56Z"
+  },
+  "Línea 180 (EMT Madrid)": {
+   "file": "L_nea_180_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T20:09:45Z"
+  },
+  "Línea 175 (EMT Madrid)": {
+   "file": "L_nea_175_EMT_Madrid_.txt",
+   "last_edit": "2026-10-01T21:04:31Z"
+  },
+  "Línea 179 (EMT Madrid)": {
+   "file": "L_nea_179_EMT_Madrid_.txt",
+   "last_edit": "2026-08-11T05:01:08Z"
+  },
+  "Línea 5 (EMT Madrid)": {
+   "file": "L_nea_5_EMT_Madrid_.txt",
+   "last_edit": "2026-08-31T21:51:36Z"
+  },
+  "Línea 6 (EMT Madrid)": {
+   "file": "L_nea_6_EMT_Madrid_.txt",
+   "last_edit": "2026-10-10T01:04:24Z"
+  },
+  "Línea 7 (EMT Madrid)": {
+   "file": "L_nea_7_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:03:59Z"
+  },
+  "Línea 8 (EMT Madrid)": {
+   "file": "L_nea_8_EMT_Madrid_.txt",
+   "last_edit": "2026-10-07T00:38:41Z"
+  },
+  "Línea 61 (EMT Madrid)": {
+   "file": "L_nea_61_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T01:56:27Z"
+  },
+  "Línea 50 (EMT Madrid)": {
+   "file": "L_nea_50_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:27:02Z"
+  },
+  "Línea 51 (EMT Madrid)": {
+   "file": "L_nea_51_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:59:20Z"
+  },
+  "Línea 75 (EMT Madrid)": {
+   "file": "L_nea_75_EMT_Madrid_.txt",
+   "last_edit": "2026-02-11T12:08:46Z"
+  },
+  "Línea 43 (EMT Madrid)": {
+   "file": "L_nea_43_EMT_Madrid_.txt",
+   "last_edit": "2026-10-15T00:38:54Z"
+  },
+  "Línea 45 (EMT Madrid)": {
+   "file": "L_nea_45_EMT_Madrid_.txt",
+   "last_edit": "2026-03-09T00:52:19Z"
+  },
+  "Línea 44 (EMT Madrid)": {
+   "file": "L_nea_44_EMT_Madrid_.txt",
+   "last_edit": "2026-10-16T00:45:31Z"
+  },
+  "Línea 46 (EMT Madrid)": {
+   "file": "L_nea_46_EMT_Madrid_.txt",
+   "last_edit": "2026-10-15T00:39:55Z"
+  },
+  "Línea 47 (EMT Madrid)": {
+   "file": "L_nea_47_EMT_Madrid_.txt",
+   "last_edit": "2026-10-13T00:51:30Z"
+  },
+  "Línea 48 (EMT Madrid)": {
+   "file": "L_nea_48_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:45:34Z"
+  },
+  "Línea 49 (EMT Madrid)": {
+   "file": "L_nea_49_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:12:19Z"
+  },
+  "Línea 52 (EMT Madrid)": {
+   "file": "L_nea_52_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:52:47Z"
+  },
+  "Línea 53 (EMT Madrid)": {
+   "file": "L_nea_53_EMT_Madrid_.txt",
+   "last_edit": "2026-10-20T00:13:18Z"
+  },
+  "Línea 54 (EMT Madrid)": {
+   "file": "L_nea_54_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:09:17Z"
+  },
+  "Línea 65 (EMT Madrid)": {
+   "file": "L_nea_65_EMT_Madrid_.txt",
+   "last_edit": "2026-08-27T21:09:55Z"
+  },
+  "Línea 56 (EMT Madrid)": {
+   "file": "L_nea_56_EMT_Madrid_.txt",
+   "last_edit": "2026-11-06T01:35:47Z"
+  },
+  "Línea 57 (EMT Madrid)": {
+   "file": "L_nea_57_EMT_Madrid_.txt",
+   "last_edit": "2026-11-13T10:43:13Z"
+  },
+  "Línea 74 (EMT Madrid)": {
+   "file": "L_nea_74_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:13:15Z"
+  },
+  "Línea 58 (EMT Madrid)": {
+   "file": "L_nea_58_EMT_Madrid_.txt",
+   "last_edit": "2026-10-11T00:09:08Z"
+  },
+  "Línea 59 (EMT Madrid)": {
+   "file": "L_nea_59_EMT_Madrid_.txt",
+   "last_edit": "2026-10-18T00:54:40Z"
+  },
+  "Línea 62 (EMT Madrid)": {
+   "file": "L_nea_62_EMT_Madrid_.txt",
+   "last_edit": "2026-04-05T13:22:18Z"
+  },
+  "Línea 63 (EMT Madrid)": {
+   "file": "L_nea_63_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T01:57:45Z"
+  },
+  "Línea 64 (EMT Madrid)": {
+   "file": "L_nea_64_EMT_Madrid_.txt",
+   "last_edit": "2026-10-15T00:41:04Z"
+  },
+  "Línea 66 (EMT Madrid)": {
+   "file": "L_nea_66_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:46:00Z"
+  },
+  "Línea 67 (EMT Madrid)": {
+   "file": "L_nea_67_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:21:17Z"
+  },
+  "Línea 70 (EMT Madrid)": {
+   "file": "L_nea_70_EMT_Madrid_.txt",
+   "last_edit": "2026-11-09T21:04:22Z"
+  },
+  "Línea 71 (EMT Madrid)": {
+   "file": "L_nea_71_EMT_Madrid_.txt",
+   "last_edit": "2026-10-20T00:13:44Z"
+  },
+  "Línea 72 (EMT Madrid)": {
+   "file": "L_nea_72_EMT_Madrid_.txt",
+   "last_edit": "2026-10-15T00:41:50Z"
+  },
+  "Línea 73 (EMT Madrid)": {
+   "file": "L_nea_73_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:12:32Z"
+  },
+  "Línea 76 (EMT Madrid)": {
+   "file": "L_nea_76_EMT_Madrid_.txt",
+   "last_edit": "2026-11-03T12:24:19Z"
+  },
+  "Línea 77 (EMT Madrid)": {
+   "file": "L_nea_77_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:46:13Z"
+  },
+  "Línea 78 (EMT Madrid)": {
+   "file": "L_nea_78_EMT_Madrid_.txt",
+   "last_edit": "2026-10-18T00:55:06Z"
+  },
+  "Línea 79 (EMT Madrid)": {
+   "file": "L_nea_79_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:42:45Z"
+  },
+  "Línea 81 (EMT Madrid)": {
+   "file": "L_nea_81_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:46:27Z"
+  },
+  "Línea 60 (EMT Madrid)": {
+   "file": "L_nea_60_EMT_Madrid_.txt",
+   "last_edit": "2026-11-01T01:47:19Z"
+  },
+  "Línea 55 (EMT Madrid)": {
+   "file": "L_nea_55_EMT_Madrid_.txt",
+   "last_edit": "2026-04-18T10:41:34Z"
+  },
+  "Línea 82 (EMT Madrid)": {
+   "file": "L_nea_82_EMT_Madrid_.txt",
+   "last_edit": "2026-09-22T00:32:03Z"
+  },
+  "Línea G (EMT Madrid)": {
+   "file": "L_nea_G_EMT_Madrid_.txt",
+   "last_edit": "2026-10-05T00:22:10Z"
+  },
+  "Línea F (EMT Madrid)": {
+   "file": "L_nea_F_EMT_Madrid_.txt",
+   "last_edit": "2026-10-11T00:04:55Z"
+  },
+  "Línea A (EMT Madrid)": {
+   "file": "L_nea_A_EMT_Madrid_.txt",
+   "last_edit": "2026-10-04T02:23:57Z"
+  },
+  "Línea H (EMT Madrid)": {
+   "file": "L_nea_H_EMT_Madrid_.txt",
+   "last_edit": "2026-10-04T00:18:19Z"
+  },
+  "Línea E (EMT Madrid)": {
+   "file": "L_nea_E_EMT_Madrid_.txt",
+   "last_edit": "2026-10-11T00:05:08Z"
+  },
+  "Línea 9 (EMT Madrid)": {
+   "file": "L_nea_9_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:58:37Z"
+  },
+  "Línea E1 (EMT Madrid)": {
+   "file": "L_nea_E1_EMT_Madrid_.txt",
+   "last_edit": "2026-10-27T02:00:20Z"
+  },
+  "Línea H1 (EMT Madrid)": {
+   "file": "L_nea_H1_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T22:34:44Z"
+  },
+  "Línea N1 (EMT Madrid)": {
+   "file": "L_nea_N1_EMT_Madrid_.txt",
+   "last_edit": "2025-12-18T11:39:33Z"
+  },
+  "Línea N2 (EMT Madrid)": {
+   "file": "L_nea_N2_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:54:28Z"
+  },
+  "Línea 83 (EMT Madrid)": {
+   "file": "L_nea_83_EMT_Madrid_.txt",
+   "last_edit": "2026-10-30T01:40:21Z"
+  },
+  "Línea 85 (EMT Madrid)": {
+   "file": "L_nea_85_EMT_Madrid_.txt",
+   "last_edit": "2026-10-31T01:13:26Z"
+  },
+  "Línea 86 (EMT Madrid)": {
+   "file": "L_nea_86_EMT_Madrid_.txt",
+   "last_edit": "2026-10-30T01:40:34Z"
+  },
+  "Línea 87 (EMT Madrid)": {
+   "file": "L_nea_87_EMT_Madrid_.txt",
+   "last_edit": "2026-11-05T01:34:34Z"
+  },
+  "Línea E2 (EMT Madrid)": {
+   "file": "L_nea_E2_EMT_Madrid_.txt",
+   "last_edit": "2026-11-05T01:36:59Z"
+  },
+  "Línea N20 (EMT Madrid)": {
+   "file": "L_nea_N20_EMT_Madrid_.txt",
+   "last_edit": "2026-11-11T01:46:16Z"
+  },
+  "Línea E3 (EMT Madrid)": {
+   "file": "L_nea_E3_EMT_Madrid_.txt",
+   "last_edit": "2026-08-20T08:30:01Z"
+  },
+  "Línea M1 (EMT Madrid)": {
+   "file": "L_nea_M1_EMT_Madrid_.txt",
+   "last_edit": "2026-02-01T13:11:27Z"
+  },
+  "Línea C1 (EMT Madrid)": {
+   "file": "L_nea_C1_EMT_Madrid_.txt",
+   "last_edit": "2026-08-21T17:33:34Z"
+  },
+  "Línea C2 (EMT Madrid)": {
+   "file": "L_nea_C2_EMT_Madrid_.txt",
+   "last_edit": "2026-02-12T22:49:57Z"
+  },
+  "Línea N10 (EMT Madrid)": {
+   "file": "L_nea_N10_EMT_Madrid_.txt",
+   "last_edit": "2025-01-25T10:06:53Z"
+  },
+  "Línea N11 (EMT Madrid)": {
+   "file": "L_nea_N11_EMT_Madrid_.txt",
+   "last_edit": "2026-05-13T23:37:40Z"
+  },
+  "Línea N12 (EMT Madrid)": {
+   "file": "L_nea_N12_EMT_Madrid_.txt",
+   "last_edit": "2026-08-03T03:09:11Z"
+  },
+  "Línea N13 (EMT Madrid)": {
+   "file": "L_nea_N13_EMT_Madrid_.txt",
+   "last_edit": "2026-10-19T12:35:50Z"
+  },
+  "Línea N14 (EMT Madrid)": {
+   "file": "L_nea_N14_EMT_Madrid_.txt",
+   "last_edit": "2025-05-30T12:07:10Z"
+  },
+  "Línea N15 (EMT Madrid)": {
+   "file": "L_nea_N15_EMT_Madrid_.txt",
+   "last_edit": "2026-03-22T21:34:32Z"
+  },
+  "Línea N16 (EMT Madrid)": {
+   "file": "L_nea_N16_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T20:17:47Z"
+  },
+  "Línea N17 (EMT Madrid)": {
+   "file": "L_nea_N17_EMT_Madrid_.txt",
+   "last_edit": "2025-02-17T13:49:51Z"
+  },
+  "Línea N18 (EMT Madrid)": {
+   "file": "L_nea_N18_EMT_Madrid_.txt",
+   "last_edit": "2025-02-03T15:12:15Z"
+  },
+  "Línea N19 (EMT Madrid)": {
+   "file": "L_nea_N19_EMT_Madrid_.txt",
+   "last_edit": "2026-08-01T06:22:21Z"
+  },
+  "Línea N21 (EMT Madrid)": {
+   "file": "L_nea_N21_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T20:21:22Z"
+  },
+  "Línea N22 (EMT Madrid)": {
+   "file": "L_nea_N22_EMT_Madrid_.txt",
+   "last_edit": "2026-06-16T22:52:44Z"
+  },
+  "Línea N23 (EMT Madrid)": {
+   "file": "L_nea_N23_EMT_Madrid_.txt",
+   "last_edit": "2024-12-17T21:00:10Z"
+  },
+  "Línea E4 (EMT Madrid)": {
+   "file": "L_nea_E4_EMT_Madrid_.txt",
+   "last_edit": "2026-11-13T22:24:50Z"
+  },
+  "Línea C03 (EMT Madrid)": {
+   "file": "L_nea_C03_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T22:40:56Z"
+  },
+  "Línea E5 (EMT Madrid)": {
+   "file": "L_nea_E5_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T10:11:15Z"
+  },
+  "Línea M3 (EMT Madrid)": {
+   "file": "L_nea_M3_EMT_Madrid_.txt",
+   "last_edit": "2026-02-01T13:13:36Z"
+  },
+  "Línea 88 (EMT Madrid)": {
+   "file": "L_nea_88_EMT_Madrid_.txt",
+   "last_edit": "2026-08-20T07:13:44Z"
+  },
+  "Línea BR1 (EMT Madrid)": {
+   "file": "L_nea_BR1_EMT_Madrid_.txt",
+   "last_edit": "2026-09-29T21:34:46Z"
+  },
+  "Línea N5 (EMT Madrid)": {
+   "file": "L_nea_N5_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:55:27Z"
+  },
+  "Línea U (EMT Madrid)": {
+   "file": "L_nea_U_EMT_Madrid_.txt",
+   "last_edit": "2026-10-13T00:47:38Z"
+  },
+  "Línea N8 (EMT Madrid)": {
+   "file": "L_nea_N8_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:57:11Z"
+  },
+  "Línea N3 (EMT Madrid)": {
+   "file": "L_nea_N3_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:54:58Z"
+  },
+  "Línea N4 (EMT Madrid)": {
+   "file": "L_nea_N4_EMT_Madrid_.txt",
+   "last_edit": "2026-11-13T08:29:49Z"
+  },
+  "Línea N6 (EMT Madrid)": {
+   "file": "L_nea_N6_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:55:50Z"
+  },
+  "Línea T41 (EMT Madrid)": {
+   "file": "L_nea_T41_EMT_Madrid_.txt",
+   "last_edit": "2026-10-26T16:46:39Z"
+  },
+  "Línea T32 (EMT Madrid)": {
+   "file": "L_nea_T32_EMT_Madrid_.txt",
+   "last_edit": "2026-11-08T01:56:57Z"
+  },
+  "Línea T31 (EMT Madrid)": {
+   "file": "L_nea_T31_EMT_Madrid_.txt",
+   "last_edit": "2026-11-02T01:47:33Z"
+  },
+  "Línea T23 (EMT Madrid)": {
+   "file": "L_nea_T23_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T21:37:38Z"
+  },
+  "Línea T61 (EMT Madrid)": {
+   "file": "L_nea_T61_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T21:42:07Z"
+  },
+  "Línea T11 (EMT Madrid)": {
+   "file": "L_nea_T11_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T21:35:07Z"
+  },
+  "Línea N7 (EMT Madrid)": {
+   "file": "L_nea_N7_EMT_Madrid_.txt",
+   "last_edit": "2026-10-24T09:56:14Z"
+  },
+  "Línea N9 (EMT Madrid)": {
+   "file": "L_nea_N9_EMT_Madrid_.txt",
+   "last_edit": "2026-08-21T17:34:47Z"
+  },
+  "Línea N24 (EMT Madrid)": {
+   "file": "L_nea_N24_EMT_Madrid_.txt",
+   "last_edit": "2026-04-24T08:38:00Z"
+  },
+  "Línea N25 (EMT Madrid)": {
+   "file": "L_nea_N25_EMT_Madrid_.txt",
+   "last_edit": "2025-10-01T17:24:39Z"
+  },
+  "Línea N26 (EMT Madrid)": {
+   "file": "L_nea_N26_EMT_Madrid_.txt",
+   "last_edit": "2026-11-13T13:34:58Z"
+  },
+  "Línea SE718 (EMT Madrid)": {
+   "file": "L_nea_SE718_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T23:05:23Z"
+  },
+  "Línea N28 (EMT Madrid)": {
+   "file": "L_nea_N28_EMT_Madrid_.txt",
+   "last_edit": "2026-02-03T20:28:59Z"
+  },
+  "Línea NC1 (EMT Madrid)": {
+   "file": "L_nea_NC1_EMT_Madrid_.txt",
+   "last_edit": "2026-08-21T17:34:07Z"
+  },
+  "Línea NC2 (EMT Madrid)": {
+   "file": "L_nea_NC2_EMT_Madrid_.txt",
+   "last_edit": "2026-11-11T07:54:24Z"
+  },
+  "Línea SE709 (EMT Madrid)": {
+   "file": "L_nea_SE709_EMT_Madrid_.txt",
+   "last_edit": "2026-09-30T14:36:16Z"
+  },
+  "Línea SE2 (EMT Madrid)": {
+   "file": "L_nea_SE2_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T23:08:09Z"
+  },
+  "Línea SE3 (EMT Madrid)": {
+   "file": "L_nea_SE3_EMT_Madrid_.txt",
+   "last_edit": "2026-05-06T13:15:45Z"
+  },
+  "Línea SE832 (EMT Madrid)": {
+   "file": "L_nea_SE832_EMT_Madrid_.txt",
+   "last_edit": "2026-02-15T23:06:46Z"
+  },
+  "Línea SE833 (EMT Madrid)": {
+   "file": "L_nea_SE833_EMT_Madrid_.txt",
+   "last_edit": "2025-10-21T17:29:51Z"
+  },
+  "Línea N31 (EMT Madrid)": {
+   "file": "L_nea_N31_EMT_Madrid_.txt",
+   "last_edit": "2026-02-23T10:27:43Z"
+  },
+  "Línea SC1 (EMT Madrid)": {
+   "file": "L_nea_SC1_EMT_Madrid_.txt",
+   "last_edit": "2026-08-19T13:51:22Z"
+  },
+  "Línea SC2 (EMT Madrid)": {
+   "file": "L_nea_SC2_EMT_Madrid_.txt",
+   "last_edit": "2026-08-19T13:52:05Z"
+  },
+  "Línea N32 (EMT Madrid)": {
+   "file": "L_nea_N32_EMT_Madrid_.txt",
+   "last_edit": "2026-11-05T14:21:59Z"
+  },
+  "Línea S10 (EMT Madrid)": {
+   "file": "L_nea_S10_EMT_Madrid_.txt",
+   "last_edit": "2026-11-06T19:35:29Z"
+  }
+ },
+ "redirects": {
+  "Línea 203 (EMT Madrid)": "Línea Exprés Aeropuerto (EMT Madrid)",
+  "Línea N27 (EMT Madrid)": "Línea Exprés Aeropuerto (EMT Madrid)"
+ }
+}

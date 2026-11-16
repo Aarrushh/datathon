@@ -1,0 +1,111 @@
+city,step,value,note
+Helsinki,routes in feed,459,
+Helsinki,routes with a bus route_type,406,"types ['701', '702', '704']"
+Helsinki,perimeter trips in feed (all days),"355,328",0 repeated trip_id dropped
+Helsinki,calendar.txt validity,20261113-20270111,
+Helsinki,calendar_dates.txt range,20261119-20270106,
+Helsinki,service_ids active on the date,509,
+Helsinki,perimeter trips active on the date,"19,286",on 390 route_ids
+Helsinki,stop_times rows read / kept for the day,"12,496,191","kept 587,638"
+Helsinki,perimeter shapes with geometry,"1,003","feed distance on 1,003"
+Helsinki,shape check: feed distance / geometry (median),1.0025,unit check: should be close to 1
+Helsinki,trip km source: stop_times shape_dist_traveled,"19,286",
+Helsinki,trips with no usable distance (excluded),0,
+Helsinki,"duplicate trips (same route, ends and times)",0,dropped
+Helsinki,bus lines with >=1 trip (distinct public codes),390,390 route_ids
+Helsinki,trips counted,"19,286",
+Helsinki,scheduled in-service km,"289,726.9",
+Helsinki,cross-check: same trips with stop-to-stop geometry km,"259,519.0",ratio 1.116
+Helsinki,run time (s),13,
+Berlin,routes in feed,1287,
+Berlin,routes with a bus route_type,1066,types ['700']
+Berlin,routes of the perimeter operator,223,agency_id in ['796']
+Berlin,perimeter trips in feed (all days),"131,493",0 repeated trip_id dropped
+Berlin,calendar.txt validity,20261113-20271211,
+Berlin,calendar_dates.txt range,20261113-20271211,
+Berlin,service_ids active on the date,952,
+Berlin,perimeter trips active on the date,"29,207",on 215 route_ids
+Berlin,day trips that also have a frequencies.txt row,0,"not expanded (trips are listed one by one, as in NB1)"
+Berlin,stop_times rows read / kept for the day,"5,785,831","kept 702,850"
+Berlin,perimeter shapes with geometry,"2,083",feed distance on 0
+Berlin,trip km source: shape geometry,"29,207",
+Berlin,trips with no usable distance (excluded),0,
+Berlin,"duplicate trips (same route, ends and times)",0,dropped
+Berlin,bus lines with >=1 trip (distinct public codes),215,215 route_ids
+Berlin,trips counted,"29,207",
+Berlin,scheduled in-service km,"291,769.9",
+Berlin,cross-check: same trips with stop-to-stop geometry km,"270,394.1",ratio 1.079
+Berlin,run time (s),10,
+Brussels,routes in feed,87,
+Brussels,routes with a bus route_type,65,types ['3']
+Brussels,perimeter trips in feed (all days),"36,623",0 repeated trip_id dropped
+Brussels,calendar.txt validity,20261109-20261206,
+Brussels,calendar_dates.txt range,20261111-20261203,
+Brussels,service_ids active on the date,74,
+Brussels,perimeter trips active on the date,"11,153",on 53 route_ids
+Brussels,stop_times rows read / kept for the day,"1,297,729","kept 245,555"
+Brussels,perimeter shapes with geometry,376,feed distance on 376
+Brussels,shape check: feed distance / geometry (median),1.0017,unit check: should be close to 1
+Brussels,trip km source: shapes shape_dist_traveled,"11,153",
+Brussels,trips with no usable distance (excluded),0,
+Brussels,"duplicate trips (same route, ends and times)",0,dropped
+Brussels,bus lines with >=1 trip (distinct public codes),53,53 route_ids
+Brussels,trips counted,"11,153",
+Brussels,scheduled in-service km,"96,576.9",
+Brussels,cross-check: same trips with stop-to-stop geometry km,"84,379.7",ratio 1.145
+Brussels,run time (s),2,
+Paris,routes in feed,2028,
+Paris,routes with a bus route_type,1969,types ['3']
+Paris,routes in the fixed perimeter list,303,6 listed route_ids not in this feed
+Paris,perimeter trips in feed (all days),"152,107",0 repeated trip_id dropped
+Paris,calendar.txt validity,20261111-20261213,
+Paris,calendar_dates.txt range,20261114-20261213,
+Paris,service_ids active on the date,265,
+Paris,perimeter trips active on the date,"53,003",on 303 route_ids
+Paris,stop_times rows read / kept for the day,"8,553,904","kept 1,387,199"
+Paris,perimeter shapes with geometry,"1,491",feed distance on 0
+Paris,trip km source: shape geometry,"53,003",
+Paris,trips with no usable distance (excluded),0,
+Paris,"duplicate trips (same route, ends and times)",3,dropped
+Paris,bus lines with >=1 trip (distinct public codes),303,303 route_ids
+Paris,trips counted,"53,000",
+Paris,scheduled in-service km,"523,071.2",
+Paris,cross-check: same trips with stop-to-stop geometry km,"456,153.3",ratio 1.147
+Paris,run time (s),14,
+Paris_A,routes in feed,2028,
+Paris_A,routes with a bus route_type,1969,types ['3']
+Paris_A,routes in the fixed perimeter list,254,6 listed route_ids not in this feed
+Paris_A,perimeter trips in feed (all days),"129,163",0 repeated trip_id dropped
+Paris_A,calendar.txt validity,20261111-20261213,
+Paris_A,calendar_dates.txt range,20261114-20261213,
+Paris_A,service_ids active on the date,265,
+Paris_A,perimeter trips active on the date,"44,792",on 254 route_ids
+Paris_A,stop_times rows read / kept for the day,"8,553,904","kept 1,189,974"
+Paris_A,perimeter shapes with geometry,"1,216",feed distance on 0
+Paris_A,trip km source: shape geometry,"44,792",
+Paris_A,trips with no usable distance (excluded),0,
+Paris_A,"duplicate trips (same route, ends and times)",3,dropped
+Paris_A,bus lines with >=1 trip (distinct public codes),254,254 route_ids
+Paris_A,trips counted,"44,789",
+Paris_A,scheduled in-service km,"449,719.1",
+Paris_A,cross-check: same trips with stop-to-stop geometry km,"390,677.5",ratio 1.151
+Paris_A,run time (s),13,
+Madrid,routes in feed,239,
+Madrid,routes with a bus route_type,239,types ['3']
+Madrid,perimeter trips in feed (all days),"86,635",0 repeated trip_id dropped
+Madrid,calendar.txt validity,20261114-20271231,
+Madrid,calendar_dates.txt range,20261121-20261225,
+Madrid,service_ids active on the date,2,
+Madrid,perimeter trips active on the date,"38,396",on 234 route_ids
+Madrid,day trips that also have a frequencies.txt row,38196,"not expanded (trips are listed one by one, as in NB1)"
+Madrid,stop_times rows read / kept for the day,"2,226,146","kept 979,379"
+Madrid,perimeter shapes with geometry,474,feed distance on 474
+Madrid,shape check: feed distance / geometry (median),0.9996,unit check: should be close to 1
+Madrid,trip km source: stop_times shape_dist_traveled,"38,396",
+Madrid,trips with no usable distance (excluded),0,
+Madrid,"duplicate trips (same route, ends and times)",0,dropped
+Madrid,bus lines with >=1 trip (distinct public codes),234,234 route_ids
+Madrid,trips counted,"38,396",
+Madrid,scheduled in-service km,"338,944.7",
+Madrid,cross-check: same trips with stop-to-stop geometry km,"296,895.1",ratio 1.142
+Madrid,run time (s),6,

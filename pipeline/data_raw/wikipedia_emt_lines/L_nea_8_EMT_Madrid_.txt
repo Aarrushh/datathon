@@ -1,0 +1,287 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 8 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]], [[Moratalaz]] y [[Vicálvaro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inauguración=29 de marzo de 1970
+|ampliación=1998
+|inicio = [[Plaza de Legazpi|Legazpi]]
+|fin = [[Valdebernardo]]
+|depósitos = C.O. Entrevías
+|circula=Todos los días
+|estado=En servicio
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,9 km (Ida)<br/>11,7 km (Vuelta)
+|paradas = 40
+|primera_expedición = 06:05 (Ida); 05:30 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:15 (Ida)<br/>22:40 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6008H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6008H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__8___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L8.kmz KMZ Rutas CRTM]
+}}
+La línea '''8''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Legazpi]] con el barrio de [[Valdebernardo]], en el distrito de [[Vicálvaro]].
+
+== Historia ==
+La primera línea de la EMT que recibió el número 8 en su nomenclatura no tenía nada que ver con ésta. Fue puesta en servicio el 16 de abril de 1949, en sustitución del disco 79 de tranvía, con dos trayectos:
+* El Viso – Independencia
+* López de Hoyos – Glorieta Mariano de Cavia
+
+En marzo de 1955 se suprimió el servicio tras concederse la explotación de la línea a la empresa Angel Samperio Abascal.
+
+Dos años después, en abril de 1957, la línea 8 volvió a manos de EMT con el recorrido Cedaceros – Colonia Retiro, ya establecido en 1951. Posteriormente, fue prolongada en 1961 hasta Conde de Casal y en 1964 hasta la avenida del Mediterráneo. El 28 de abril de 1968, la línea 8 dejó de prestar servicio al ser fusionada con la línea 14.
+
+La actual línea 8 fue puesta en servicio el 29 de marzo de 1970. Unía Legazpi con el Puente de Vallecas y pasaba por la calle Hoyuelo hasta el 27 de julio de 1972, momento en el es prolongada a [[Moratalaz]] y comienza a pasar por el puente de Pedro Bosch, siendo la primera línea que presta servicio al barrio de [[Estación de Méndez Álvaro|Méndez Álvaro]] recorriendo la calle del mismo nombre.<ref>{{Cita web|url=https://blog.emtmadrid.es/2025/01/09/la-linea-8-la-linea-de-los-diversos-recorridos/|título=La línea 8, la línea de los diversos recorridos {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2025-01-09|idioma=es}}</ref>
+
+En 1998, con la consolidación del barrio de Valdebernardo en [[Vicálvaro]], se prolongó esta línea hacia el mismo para mejorar sus comunicaciones.
+
+== Características ==
+La línea comunica estos dos puntos sin pasar por el centro de [[Madrid]]. Es por tanto una línea transversal que pasa junto a la [[Estación de Méndez Álvaro|Estación Sur de Autobuses]], el [[Puente de Vallecas]] y [[Moratalaz]].
+
+Esta línea pertenece desde 2001 a las cocheras de la [[EMT Madrid|EMT]] en el barrio de [[Entrevías]], en [[Vallecas]]. Anteriormente, la línea estaba alojada en las cocheras de [[La Elipa]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 20:00 || cada 9-12 minutos
+|-
+| De 20:00 a 23:00 || cada 12-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 20-25 minutos
+|-
+|De 10:00 a 21:00
+|cada 17-21 minutos
+|-
+| De 21:00 a 23:00 || cada 21-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 20:00 || cada 20-22 minutos
+|-
+| De 20:00 a 23:00 || cada 22-28 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Valdebernardo ===
+La línea inicia su recorrido en la Plaza de Legazpi, en las dársenas situadas junto al acceso de la [[Estación de Legazpi|estación de metro]]. Desde aquí sale por el Paseo de las Delicias subiendo por el mismo hasta llegar a la nueva [[Estación de Delicias (Cercanías Madrid)|estación de Delicias]] de cercanías, donde gira a la derecha por la calle Ramírez de Prado. Recorre esta calle en su totalidad saliendo a la [[Calle de Méndez Álvaro|calle Méndez Álvaro]], donde gira a la derecha para incorporarse a la misma.
+
+Recorriendo [[Calle de Méndez Álvaro|Méndez Álvaro]] llega a la intersección con la calle Pedro Bosch y gira por ésta a la izquierda, parando junto a la Estación Sur de Autobuses. Por esta calle llega a la intersección con la [[avenida de la Ciudad de Barcelona]], que recorre en dirección sur hasta llegar al [[Puente de Vallecas]].
+
+Tras pasar este intercambiador, la línea se mete por el barrio de Numancia dando servicio a la avenida de Peña Prieta y las calles Alfonso XIII, Santa Marta y Sierra Toledana, que desemboca en Moratalaz tras pasar sobre la [[A-3]] en la Plaza del Corregidor Alonso de Aguilar.
+
+En esta plaza gira a la derecha para incorporarse a la avenida de Moratalaz, por la que sube hasta llegar a la Plaza del Encuentro, donde vuelve a girar a la derecha para tomar la calle Arroyo Fontarrón.
+
+En Arroyo Fontarrón, la línea circula hasta la intersección con la calle Encomienda de Palacios, por la cual se mete girando a la izquierda. Circula por esta calle casi hasta el final, girando poco antes del final a la izquierda por la calle Valdebernardo, aún en [[Moratalaz]], llegando por esta calle a la intersección con Hacienda de Pavones, calle a la que se incorpora girando a la derecha.
+
+Sale de Moratalaz por Hacienda de Pavones entrando en Valdebernardo por el Bulevar José Prat. Dentro de este barrio da servicio al Bulevar José Prat, la calle Copérnico, el Bulevar Indalecio Prieto, la calle Juglares y finalmente la calle Tren de Arganda, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Valdebernardo'''
+! Código!! Parada!! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5128}} || LEGAZPI || {{Línea/EMT Madrid|45}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1182}} || Beata|| {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|5036}} || Delicias-Cáceres || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1964}} || Estación de Delicias || || {{FFCC|MM 3|M}} <small>[[Estación de Delicias (Metro de Madrid)|Delicias ''(Metro)'']]</small> <br/>{{FFCC|CM 10}} <small>[[Estación de Delicias (Cercanías Madrid)|Delicias ''(Cercanías)'']]</small> ||
+|-
+| {{Parada CRTM|5558}} || Ramírez de Prado-General Lacy|| || || 
+|-
+| {{Parada CRTM|1966}} || Ramírez de Prado-Vara del Rey|| || || 
+|-
+| {{Parada CRTM|1965}} || Ramírez de Prado-Juan de Mariana|| || || 
+|-
+| {{Parada CRTM|1967}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|5467}} || Metro Méndez Álvaro || || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4802}} || Estación de Méndez Álvaro-Estación Sur || {{Línea/EMT Madrid|156}}
+|
+|-
+| {{Parada CRTM|5143}}|| Pacífico ||
+| {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1410}} || Ciudad de Barcelona-Seco || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}} || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4325}}|| Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}} 
+|-
+| {{Parada CRTM|1980}} || Peña Prieta || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|5540}} || Alfonso XIII-Peña Prieta || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|5541}} || Santa Marta-Alfonso XIII || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1984}} || Mercado Doña Carlota || {{Línea/EMT Madrid|113}} || || 
+|- 
+| {{Parada CRTM|1986}} || Sierra Elvira-Sierra Toledana || {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|5472}} || Corregidor Alonso Aguilar || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|834}} || Parque Darwin || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|3354}} || Plaza del Encuentro || || || 
+|-
+| {{Parada CRTM|1990}} || Arroyo Fontarrón-Francisco de Luján || || || 
+|-
+| {{Parada CRTM|1992}} || Arroyo Fontarrón-Encomienda de Palacios || || || 
+|-
+| {{Parada CRTM|1994}} || Encomienda de Palacios-Arroyo Fontarrón || || || 
+|-
+| {{Parada CRTM|1995}} || Encomienda de Palacios-Pico Artilleros || || || 
+|-
+| {{Parada CRTM|1996}} || Encomienda de Palacios-Tacona || || || 
+|-
+| {{Parada CRTM|1997}} || Fuente Carrantona-Encomienda de Palacios || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|1999}} || Encomienda de Palacios-Valdebernardo || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|4516}} || Valdebernardo-Hacienda de Pavones || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|4373}} || Centro de Salud Pavones || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|3495}}|| José Prat-Ladera de los Almendros || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|5028}} || Copérnico || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5030}} || Indalecio Prieto-Copérnico || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|3497}} || Indalecio Prieto-José Prat || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|1826}} || Indalecio Prieto-Los Pinillas || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small>||
+|-
+| {{Parada CRTM|1828}} || Indalecio Prieto-Los Juglares || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|5032}} || Indalecio Prieto-<u>Los Juglares</u>|| || || 
+|-
+| {{Parada CRTM|5033}} || VALDEBERNARDO (C/ Tren de Arganda) || || || 
+|}
+
+=== Sentido Plaza de Legazpi ===
+La línea inicia su recorrido en la calle Tren de Arganda, desde la que se incorpora al Bulevar Indalecio Prieto, que recorre hacia el sur hasta el final girando a la derecha por la calle Copérnico, de nuevo a la derecha por Ladera de Almendros y a la izquierda por el Bulevar José Prat. A partir del puente sobre la M-40 sale del barrio de Valdebernardo e inicia su recorrido por [[Moratalaz]].
+
+En Moratalaz, el recorrido es igual el de la ida pero en sentido contrario (Hacienda de Pavones, Valdebernardo, Encomienda de Palacios, Arroyo Fontarrón y avenida de Moratalaz).
+
+Pasando el puente sobre la [[A-3]], entra en el barrio de Numancia del distrito [[Puente de Vallecas]] por la calle Sierra Elvira, continuando al final de ésta por la avenida de Peña Prieta hasta llegar al [[Puente de Vallecas]].
+
+De nuevo el recorrido es similar a la ida ([[avenida de la Ciudad de Barcelona]], Pedro Bosch y [[Calle de Méndez Álvaro|Méndez Álvaro]]) pero una vez en Méndez Álvaro, la línea continúa hasta girar por la calle Áncora. A partir de aquí, dentro del distrito de [[Arganzuela]], discurre por las calles Áncora, Batalla del Salado, Embajadores y Paseo de las Delicias, llegando al final del mismo a la Plaza de Legazpi.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Legazpi'''
+! Código!! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5033}} || VALDEBERNARDO (C/ Tren de Arganda) || || || 
+|-
+| {{Parada CRTM|1829}} || Valdebernardo || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} || || 
+|-
+| {{Parada CRTM|1827}} || Indalecio Prieto-Los Pinillas || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|130}} || {{FFCC|MM 9|M}} <small>[[Estación de Valdebernardo|Valdebernardo]]</small> ||
+|-
+| {{Parada CRTM|5027}} || Indalecio Prieto-José Prat || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5031}} || Indalecio Prieto-Copérnico || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|5029}} || Copérnico || {{Línea/EMT Madrid|71}} || || 
+|-
+| {{Parada CRTM|3496}}|| José Prat-Ladera de los Almendros || {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|4374}} || Centro de Salud Pavones || {{Línea/EMT Madrid|30}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid E|E4}} || || 
+|-
+| {{Parada CRTM|2001}} || Valdebernardo-Hacienda de Pavones || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|2000}} || Encomienda de Palacios-Valdebernardo || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|1998}} || Fuente Carrantona-Encomienda de Palacios || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|849}} || Encomienda de Palacios-Tacona || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|850}} || Encomienda de Palacios-Pico Artilleros || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|844}} || Encomienda de Palacios-Arroyo Fontarrón || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|1993}} || Arroyo Fontarrón-Encomienda de Palacios || || || 
+|-
+| {{Parada CRTM|1991}} || Arroyo Fontarrón-Francisco de Luján || || || 
+|-
+| {{Parada CRTM|1989}} || Plaza del Encuentro || || || 
+|-
+| {{Parada CRTM|835}} || Parque Darwin || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|5473}} || Corregidor Alonso Aguilar || {{Línea/EMT Madrid|20}}|| || 
+|-
+| {{Parada CRTM|1988}} || Corregidor Alonso Aguilar || {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|51000}}|| Sierra Toledana-Sierra Elvira || {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|51001}}|| Doctor Lozano-Sierra Toledana || {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1983}} || Peña Prieta-Pico Almanzor || {{Línea/EMT Madrid|113}} || || 
+|-
+| {{Parada CRTM|1981}} || Peña Prieta || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}} || || 
+|-
+| {{Parada CRTM|1979}}|| Puente de Vallecas-Peña Prieta || {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|113}} {{Línea/EMT Madrid|141}} || rowspan="2" | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|2057}}
+|Puente de Vallecas
+|{{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|141}}
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1411}}
+|Ciudad de Barcelona-Seco
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|141}} {{Línea/EMT Madrid|310}}
+|
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|1978}}
+|Pacífico
+|{{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}}
+|{{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1970}} || Metro Méndez Álvaro || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} || {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]] || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1968}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|1971}} || Amanecer en Méndez Álvaro || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|152}} || || 
+|-
+| {{Parada CRTM|5144}} || Méndez Álvaro-Bustamante || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1973}} || Méndez Álvaro-Áncora || {{Línea/EMT Madrid|102}} || || 
+|-
+|{{Parada CRTM|2421}}
+|Metro Palos de la Frontera
+|{{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|247}}
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+|{{Parada CRTM|1976}}
+|Centro Dotacional Arganzuela
+|{{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}}
+|
+|
+|-
+| {{Parada CRTM|1186}} || Ferrocarril || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1187}} || Batalla del Salado-Embajadores || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1188}} || Beata || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1170}} || Legazpi || {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|76}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|247}} || rowspan=2 | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5128}} || LEGAZPI || {{Línea/EMT Madrid|45}}
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|8]]

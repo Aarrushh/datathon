@@ -1,0 +1,223 @@
+{{Ficha de transporte público/Bus
+|imagen = 140 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moratalaz]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Pavones|Pavones]]
+|fin = [[Estación de Canillejas|Canillejas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,7 km (Ida)<br/>8,8 km (Vuelta)
+|paradas = 30
+|primera_expedición = 05:45 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:00 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6140H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6140H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__140___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L140.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''140''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une entre sí las áreas intermodales de [[Estación de Pavones|Pavones]] y [[Estación de Canillejas|Canillejas]].
+
+== Historia ==
+Esta línea empezó circulando entre la estación de Portazgo y la Colonia Jesús Divino Obrero en 1975. Más tarde, su recorrido fue ampliado hasta Atocha, uniendo la glorieta del Emperador Carlos V y Palomeras Sureste a través de la [[avenida de la Ciudad de Barcelona]], la avenida de la Albufera y la Colonia El Sardinero. Tenía una variante (140 con raya roja) que, desde la calle Pío Felipe, se dirigía hacia el polígono de Fontarrón. Como curiosidad se estudió ampliarla primero hasta la zona de San Diego, hacia 1978, pero finalmente esa remodelación no se llevó a cabo.
+
+La variante desapareció en 1990 para ser sustituida por la línea [[Línea 141 (EMT Madrid)|141]], y la línea 140 con ese recorrido desapareció en 1996, absorbiendo su recorrido por la Colonia El Sardinero y Palomeras Sureste la línea [[Línea 54 (EMT Madrid)|54]], que vio modificado su itinerario.
+
+La línea 140 reapareció el 28 de marzo de 1998, mientras se terminaba de construir el desarrollo de [[Rosas (Madrid)|Las Rosas]], con un recorrido muy similar al actual. El 21 de julio de 2005, la línea prolongó su recorrido desde la calle Fuente Carrantona y estableció su cabecera en el nuevo área intermodal de Pavones. En octubre de 2010, la línea extendió su recorrido hasta el área intermodal de Canillejas. Con la prolongación hasta esta nueva cabecera, la línea alcanzó una longitud media de 8,749 km, que mantiene en la actualidad.<ref>{{Cita web|url=https://blog.emtmadrid.es/2021/03/28/la-actual-linea-140/|título=La actual línea 140. {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-03-31|apellido=EMTMadrid|fecha=2021-03-28|idioma=es}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+== Características ==
+La línea comunica [[Canillejas (Madrid)|Canillejas]] (barrio y [[Estación de Canillejas|estación de metro]]) con [[Moratalaz]] ([[estación de Pavones]] y [[Horcajo (Madrid)|barrio de Horcajo]]), atravesando vías importantes de los distritos de [[Moratalaz]] y [[San Blas-Canillejas]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 10-16 minutos
+|-
+| De 07:00 a 21:00 || cada 10-14 minutos
+|-
+|De 21:00 a 23:00
+|cada 13-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 18-30 minutos
+|-
+|De 10:00 a 21:00
+|cada 16-20 minutos
+|-
+| De 21:00 a 23:00 || cada 20-23 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 19-34 minutos
+|-
+| De 10:00 a 21:00 || cada 19-22 minutos
+|-
+| De 21:00 a 23:00 || cada 20-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Canillejas ===
+La línea inicia su recorrido en el [[Estación de Pavones|intercambiador de Pavones]], en las dársenas situadas junto al metro en la calle Hacienda de Pavones, punto desde el cual sale a la calle Fuente Carrantona girando a la derecha.
+
+A continuación, recorre dicha calle hasta llegar a la plaza de Alsacia, donde toma la salida de la calle de Aquitania. Recorre esta calle entera siguiendo de frente al final por la calle de Suecia.
+
+Circula por esta calle hasta girar a la izquierda por la calle María Sevilla Diago, que recorre hasta girar a la derecha por la avenida de Canillejas a Vicálvaro. Circulando por esta avenida, gira a la derecha para tomar la calle Fenelón, que abandona enseguida girando a la izquierda por la calle Lucano, que recorrerá hasta la intersección con la calle del Canal del Bósforo, que toma girando otra vez a la izquierda. Por la calle del Canal del Bósforo sale de nuevo a la Avenida de Canillejas a Vicálvaro girando a la derecha, y la recorre hasta desembocar en la [[calle de Alcalá]] girando a la derecha.
+
+Llegando a las proximidades del intercambiador de Canillejas, la línea gira a la izquierda por la avenida de Jaca, para girar a la derecha por la calle de Josefa Valcárcel hasta llegar al intercambiador de Canillejas, donde establece su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Canillejas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3031}}|| PAVONES (Intercambiador) || || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1054}} || Fuente Carrantona-Hacienda de Pavones || {{Línea/EMT Madrid|100}} || ||
+|-
+| {{Parada CRTM|1056}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|1058}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|4395}} || Fuente Carrantona-García Tapia|| || ||
+|-
+| {{Parada CRTM|5361}} || Fuente Carrantona-José Bergamín || {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|4763}} || Fuente Carrantona-Avenida de Daroca || {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4635}} || Alsacia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E2}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4636}} || Aquitania-Capri || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|3658}} || Aquitania-Nuremberg || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} || ||
+|-
+| {{Parada CRTM|4637}} || Aquitania-República Eslovaca || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4210}} || Aquitania-Toscana || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>||
+|-
+| {{Parada CRTM|4407}} || Suecia-Romanía || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4409}} || Suecia-Francfort || {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4411}} || Metro Las Rosas || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid E|E2}} || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small> ||
+|-
+| {{Parada CRTM|4413}} || Suecia-Bucarest || {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|4415}} || Suecia-Manchester || {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4417}} || Suecia-Catania || {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4419}} || Metro Las Musas || || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> ||
+|-
+| {{Parada CRTM|4421}} || Sevilla Diego-Avenida de Canillejas || {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|4497}} || Avenida de Canillejas-Fenelón || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|3941}} || Lucano-Fenelón || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|3942}} || Lucano-Canal del Bósforo || {{Línea/EMT Madrid|28}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4423}} || Canal del Bósforo-Avenida de Canillejas || || ||
+|-
+| {{Parada CRTM|5998}}|| Avenida de Canillejas-Néctar || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}}|| ||
+|-
+| {{Parada CRTM|2951}} || Alcalá-Avenida Canillejas || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|SE721}}|| {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|2953}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2955}} || Alcalá-Esfinge|| {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|4639}} || Avenida de Jaca || || ||
+|-
+| {{Parada CRTM|5713}} || CANILLEJAS (Área Intermodal) || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Pavones ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con varias salvedades:
+* Al inicio del recorrido, la línea se incorpora directamente a la calle de Alcalá, en lugar de circular por la avenida de Jaca y la calle de Josefa Valcárcel.
+* Dentro del barrio de [[Canillejas (Madrid)|Canillejas]], la línea circula por la calle de Etruria en lugar de hacerlo por la calle Fenelón.
+* Circula por la avenida de Arcentales y la avenida de Niza, girando desde ésta ya a la calle María Sevilla Diago.
+* Circula por la avenida de Canillejas a Vicálvaro y la avenida de Guadalajara, en lugar de hacerlo por la calle de Aquitania.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pavones'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5713}} || CANILLEJAS (Área Intermodal) || || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3407}} || Alcalá-Esfinge || {{Línea/EMT Madrid|77}} || ||
+|-
+| {{Parada CRTM|2954}} || Alcalá-San Mariano || {{Línea/EMT Madrid|77}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|4427}} || Torre Arias || {{Línea/EMT Madrid|153}} || {{FFCC|MM 5|M}} <small>[[Estación de Torre Arias|Torre Arias]]</small> ||
+|-
+| {{Parada CRTM|4426}} || Avenida de Canillejas-Néctar || {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|4424}} || Canal del Bósforo-Avenida de Canillejas || || ||
+|-
+| {{Parada CRTM|994}} || Lucano-Aquiles || || ||
+|-
+| {{Parada CRTM|2491}} || Lucano-Fenelón || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|2489}} || Etruria-Troya || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4783}} || Arcentales-Avenida de Canillejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|4784}} || Junta Municipal San Blas-Canillejas || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || || 
+|-
+| {{Parada CRTM|4420}} || Metro Las Musas || || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> ||
+|-
+| {{Parada CRTM|4418}} || Suecia-Catania || || ||
+|-
+| {{Parada CRTM|4416}} || Suecia-Manchester || {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|4414}} || Suecia-Bucarest || {{Línea/EMT Madrid|38}} || ||
+|-
+| {{Parada CRTM|4412}} || Metro Las Rosas || {{Línea/EMT Madrid E|E2}} || {{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small> ||
+|-
+| {{Parada CRTM|4410}} || Suecia-Francfort || {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4408}} || Suecia-Romanía || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|51011}}|| Suecia-Avenida de Canillejas || {{Línea/EMT Madrid|153}}|| ||
+|-
+| {{Parada CRTM|4509}} || Avenida de Guadalajara-Albericia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| {{FFCC|MM 2|M}} <small>[[Estación de Avenida de Guadalajara|Avenida de Guadalajara]]</small>||
+|-
+| {{Parada CRTM|4507}} || Avenida de Guadalajara-República Eslovaca || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/EMT Madrid E|E2}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4400}} || Avenida de Guadalajara-Capri || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|159}} {{Línea/Interurbanos Madrid|287}}|| ||
+|-
+| {{Parada CRTM|4655}} || Alsacia || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid E|E2}}|| {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4762}} || Fuente Carrantona-Avenida de Daroca || {{Línea/EMT Madrid E|E2}} || ||
+|-
+| {{Parada CRTM|5362}} || Fuente Carrantona-José Bergamín || {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|4396}} || Fuente Carrantona-García Tapia || || ||
+|-
+| {{Parada CRTM|1059}} || Fuente Carrantona-García Tapia || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|1057}} || Fuente Carrantona-Luis de Hoyos || {{Línea/EMT Madrid|100}} {{Línea/EMT Madrid E|E4}} || ||
+|-
+| {{Parada CRTM|1055}} || Fuente Carrantona-Hacienda de Pavones || {{Línea/EMT Madrid|100}} || ||
+|-
+| {{Parada CRTM|3031}}|| PAVONES (Intercambiador) || || {{FFCC|MM 9|M}} <small>[[Estación de Pavones|Pavones]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Pavones Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Pavones|Pavones]] con los recorridos de las líneas de autobuses, entre las que aparece el '''140'''.
+Archivo:Linea140 ago2020.jpg|alt=Final de la línea 140 en el intercambiador de Canillejas|Final de la línea 140 en el intercambiador de Canillejas
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|140]]

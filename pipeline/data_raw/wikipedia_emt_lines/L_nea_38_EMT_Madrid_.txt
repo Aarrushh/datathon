@@ -1,0 +1,235 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 38 EMT Madrid.jpg
+|mapa = Mapa línea 38 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Manuel Becerra|Manuel Becerra]]
+|fin = [[Rosas (Madrid)|Las Rosas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,5 km (Ida)<br/>9,7 km (Vuelta)
+|paradas = 34 (Ida)<br>33 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>22:58 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6038H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6038H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__38___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L38.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Fuencarral}}
+La línea '''38''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Manuel Becerra]] con [[Rosas (Madrid)|Las Rosas]] ([[San Blas-Canillejas]]).
+
+== Características ==
+La línea comunica esta plaza con el barrio de [[Rosas (Madrid)|Rosas]], pasando por la [[calle de Alcalá]] y la [[calle de los Hermanos García Noblejas]], así como atendiendo otras vías importantes del distrito de [[San Blas-Canillejas]], como las calles Pobladura del Valle y Amposta y las avenidas de Hellín y Arcentales.
+
+En sus orígenes, la línea unía la [[Plaza de Manuel Becerra]] con [[San Blas-Canillejas|San Blas]], teniendo su cabecera en el barrio de [[Hellín (Madrid)|Hellín]]. En marzo de 1998, se prolongó hasta el barrio de Las Rosas, teniendo desde entonces su cabecera en el Paseo de Ginebra.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 8-15 minutos
+|-
+| De 08:00 a 20:00 || cada 7-9 minutos
+|-
+| De 20:00 a 23:00 || cada 8-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 10-24 minutos
+|-
+| De 10:00 a 22:00 || cada 8-10 minutos
+|-
+|De 22:00 a 23:00
+|cada 9-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 14-35 minutos
+|-
+| De 10:00 a 21:00 || cada 11-14 minutos
+|-
+| De 21:00 a 23:00 ||cada 12-24 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Las Rosas ===
+La línea inicia su recorrido en la dársena central de la calle Francisco Silvela, junto a la [[Plaza de Manuel Becerra]], punto desde el cual sale a la plaza y toma la [[calle de Alcalá]] para circular por la misma hacia la periferia de la ciudad.
+
+La línea recorre la [[calle de Alcalá]] hasta llegar a la Plaza de Ciudad Lineal o Cruz de los Caídos, donde gira a la derecha para incorporarse a la [[calle de los Hermanos García Noblejas]].
+
+Recorre esta calle hasta girar a la izquierda por la calle Pobladura del Valle, callejeando por los barrios de Amposta y Hellín (tiene paradas en Pobladura del Valle, Amposta, Alberique, Avenida de Hellín y Albaida) hasta salir a la avenida de Canillejas a Vicálvaro por la calle Albaida.
+
+Desde esta avenida gira a la derecha por la avenida de Arcentales, que recorre hasta la Plaza de Grecia, donde gira a la derecha para tomar la avenida de Niza, por la que se adentra en el barrio de Las Rosas.
+
+Dentro del barrio, la línea circula por las calles Julia García Boután, Sofía, Suecia y, finalmente, el Paseo de Ginebra, donde tiene su cabecera en la intersección con la avenida de Niza.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Las Rosas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3761}} ||MANUEL BECERRA (C/ Francisco Silvela, 2) 
+| {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos|| {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|756}} || Ventas || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> ||
+|-
+| {{Parada CRTM|758}} || El Carmen || {{Línea/EMT Madrid|146}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small> ||
+|-
+| {{Parada CRTM|2330}} || Alcalá-Mateo García || || ||
+|-
+| {{Parada CRTM|2332}} || Quintana || {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small> ||
+|-
+| {{Parada CRTM|2334}} || Pueblo Nuevo || {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small> ||
+|-
+| {{Parada CRTM|2336}} || Alcalá-Arcones Gil || {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|5458}} || Ciudad Lineal || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|240}} || Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|242}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|244}} || Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|246}} || Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|4708}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|109}} || ||
+|-
+| {{Parada CRTM|250}} || Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|2338}} || Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2340}} || Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2342}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2344}} || Amposta-Alberique || || ||
+|-
+| {{Parada CRTM|2345}} || Alberique-Albaida || || ||
+|-
+| {{Parada CRTM|4441}} || Alberique-Comisaría || || ||
+|-
+| {{Parada CRTM|2351}} || Hellín-Alberique || {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|2349}} || Hellín-Albaida || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2484}} || Avenida de Canillejas-Albaida  || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|4783}} || Arcentales-Avenida de Canillejas || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|4784}} || Junta Municipal San Blas-Canillejas || {{Línea/EMT Madrid|140}} {{Línea/EMT Madrid|167}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || || 
+|-
+| {{Parada CRTM|3409}} || Las Rosas-Metro Las Musas || {{Línea/EMT Madrid E|E2}} || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> ||
+|-
+| {{Parada CRTM|4443}} || Julia García Boután-Niza || || ||
+|-
+| {{Parada CRTM|4445}} || Julia García Boután-Suecia || || ||
+|-
+| {{Parada CRTM|4447}} || Sofía-Manchester || || ||
+|-
+| {{Parada CRTM|4449}} || Sofía-Budapest || || ||
+|-
+| {{Parada CRTM|4414}} || Suecia-Bucarest || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4399}} || Ginebra-Suecia || ||{{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small>
+| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4451}} || LAS ROSAS (Pº Ginebra-Av. Niza) ||
+|
+|}
+
+=== Sentido Manuel Becerra ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario, exceptuando el paso por la avenida de Arcentales, que a la vuelta lo hace por la calle María Sevilla Diago.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Manuel Becerra'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4451}} || LAS ROSAS (Pº Ginebra-Av. Niza)|| ||{{FFCC|MM 2|M}} <small>[[Estación de Las Rosas|Las Rosas]]</small>
+| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4413}} || Suecia-Bucarest || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4450}} || Sofía-Budapest || || ||
+|-
+| {{Parada CRTM|4448}} || Sofía-Manchester || || ||
+|-
+| {{Parada CRTM|4446}} || Julia García Boután-Suecia || || ||
+|-
+| {{Parada CRTM|4444}} || Julia García Boután-Niza || || ||
+|-
+| {{Parada CRTM|4394}} || Metro Las Musas || || {{FFCC|MM 7|M}} <small>[[Estación de Las Musas|Las Musas]]</small> ||
+|-
+| {{Parada CRTM|4421}} || Sevilla Diago-Avenida de Canillejas || {{Línea/EMT Madrid|140}} || ||
+|-
+| {{Parada CRTM|4393}} || Avenida de Canillejas-Albaida || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}}|| ||
+|-
+| {{Parada CRTM|2348}} || Hellín-Albaida || {{Línea/EMT Madrid|153}} {{Línea/EMT Madrid|165}} || ||
+|-
+| {{Parada CRTM|2350}} || Hellín-Alberique || {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|4442}} || Alberique-Comisaría || || ||
+|-
+| {{Parada CRTM|4391}} || Alberique-Albaida || || ||
+|-
+| {{Parada CRTM|4392}} || Amposta-Alberique || || ||
+|-
+| {{Parada CRTM|2343}} || Amposta-Pobladura del Valle || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2341}} || Pobladura del Valle-San Román del Valle || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|2339}} || Pobladura del Valle-Arcos de Jalón || {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|252}} || Hermanos García Noblejas-Centro Salud || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|248}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|247}} || Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|245}} || Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|243}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|241}} || Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|239}} || Ciudad Lineal || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2337}} || Alcalá-Arcones Gil || {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || ||
+|-
+| {{Parada CRTM|2335}} || Pueblo Nuevo || {{Línea/EMT Madrid|109}} {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} {{FFCC|MM 7|M}} <small>[[Estación de Pueblo Nuevo|Pueblo Nuevo]]</small> ||
+|-
+| {{Parada CRTM|2333}} || Quintana || {{Línea/EMT Madrid|113}} || {{FFCC|MM 5|M}} <small>[[Estación de Quintana|Quintana]]</small> ||
+|-
+| {{Parada CRTM|2331}} || Alcalá-Mateo García
+|| || ||
+|-
+| {{Parada CRTM|759}} || El Carmen || {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 5|M}} <small>[[Estación de El Carmen|El Carmen]]</small> ||
+|-
+| {{Parada CRTM|757}} || Ventas || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}} || Alcalá-Parque Bomberos || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|684}} || Manuel Becerra || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|3761}} ||MANUEL BECERRA (C/ Francisco Silvela, 2) 
+| {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''38'''.
+Archivo:El Carmen Autobuses.svg|Mapa zonal de la estación de metro de [[estación de El Carmen|El Carmen]] con los recorridos de las líneas de autobuses, entre las que aparece el '''38'''.
+Archivo:Quintana Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Quintana|Quintana]] con los recorridos de las líneas de autobuses, entre las que aparece el '''38'''.
+Archivo:Pueblo Nuevo Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Pueblo Nuevo|Pueblo Nuevo]] con los recorridos de las líneas de autobuses, entre las que aparece el '''38'''.
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la [[estación de Ciudad Lineal]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''38'''.
+</gallery>
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|38]]

@@ -1,0 +1,397 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = Bus línea N21 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Moncloa-Aravaca]], [[Chamberí]], [[Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Arroyo del Fresno]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud =
+|paradas = 38 (Ida)
+35 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (D-J, F)
+00:00 (Ida) 23:30 (Vuelta) (VS, vF)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (D-J, F)
+05:45 (Ida) 05:30 (Vuelta) (V)
+07:00 (Ida) 06:15 (Vuelta) (S, vF)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6521H1.pdf Horario Ida CRTM]
+[https://www.crtm.es/datos_lineas/horarios/6521H2.pdf Horario Vuelta CRTM]
+[https://www.crtm.es/6_N_521___ Información línea CRTM]
+[https://www.crtm.es/datos_lineas/KML/M6_LN21.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N21''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el barrio de [[Arroyo del Fresno]]. Su recorrido es una mezcla entre las líneas diurnas 44 (entre Callao y Francos Rodríguez), 127 (entre Francos Rodríguez y Monforte de Lemos) y 64 (entre Cardenal Herrera Oria y Lacoma).
+== Características ==
+La línea, al igual que todas las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden de domingo a jueves con los de otras líneas para permitir el transbordo. Esta línea finaliza en Arroyo del Fresno.
+Las noches de los viernes, sábados y vísperas de festivo la línea está dotada con autobuses articulados, en vez de los habituales autobuses estándar. Esto se debe a que esta línea recorre lugares concurridos como el intercambiador de Moncloa, la Gran Vía y la calle de Princesa, zonas que se llenan bastante los fines de semana y festivos.
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px #ffd511" |'''Cibeles > Arroyo del Fresno'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Arroyo del Fresno > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00
+35
+|10
+45
+|20
+55
+|30
+|05
+40
+|15
+|
+| style="border-right: solid 4px #ffd511" |
+|40
+|15
+50
+|25
+|00
+35
+|10
+45
+|20
+|00
+45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px #ffd511" |'''Cibeles > Arroyo del Fresno'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Arroyo del Fresno > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00
+20
+40
+|00
+15
+30
+45
+|00
+15
+30
+45
+|00
+15
+30
+45
+|00
+15
+30
+45
+|05
+25
+45
+|'''15'''
+| style="border-right: solid 4px #ffd511" |'''00'''
+|30
+55
+|20
+40
+|00
+20
+35
+50
+|05
+20
+35
+50
+|05
+20
+35
+50
+|05
+20
+35
+50
+|10
+30
+'''50'''
+|'''15'''
+|- align="center"
+| colspan="16" |'''Sólo sábados y vísperas de festivo'''
+|}
+== Recorrido y paradas ==
+=== Sentido Arroyo del Fresno ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Arroyo del Fresno'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|3729}}|| CIBELES ||{{Línea/EMT Madrid N|N20}}
+| {{FFCC|MM 2|M}} [[Estación de Banco de España|Banco de España]]
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|5137}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} ||
+|
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} [[Estación de Gran Vía|Gran Vía]] {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} [[Estación de Sol|Sol]]
+|
+|-
+| {{Parada CRTM|9}}|| Gran Vía-Callao || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} [[Estación de Callao|Callao]]
+|
+|-
+| {{Parada CRTM|168}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}} || {{FFCC|MM 2|M}} [[Estación de Santo Domingo|Santo Domingo]]
+|
+|-
+|{{Parada CRTM|283}}
+|Gran Vía-Plaza de España
+|
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|
+|-
+| {{Parada CRTM|1750}}|| Plaza de España ||{{Línea/EMT Madrid N|NC1}}
+| rowspan="4" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|172}}|| Ventura Rodríguez || {{Línea/EMT Madrid N|NC1}}|| {{FFCC|MM 3|M}} [[Estación de Ventura Rodríguez|Ventura Rodríguez]]
+|-
+| {{Parada CRTM|736}}|| Argüelles || {{Línea/EMT Madrid N|NC1}}|| {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} [[Estación de Argüelles|Argüelles]]
+|-
+| {{Parada CRTM|738}}|| Altamirano || {{Línea/EMT Madrid N|NC1}}||
+|-
+| {{Parada CRTM|3688}}|| Moncloa || {{Línea/EMT Madrid N|NC1}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC2}} {{Línea/EMT Madrid N|N28}} {{Línea/EMT Madrid N|N31}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|4021}}|| Junta Municipal Moncloa ||
+|
+|
+|-
+| {{Parada CRTM|803}}|| Cristo Rey-San Francisco de Sales || || {{FFCC|MM 7|M}} [[Estación de Islas Filipinas|Islas Filipinas]]
+|
+|-
+| {{Parada CRTM|2392}}|| Guzmán el Bueno-San Francisco de Sales || ||
+|
+|-
+| {{Parada CRTM|2394}}|| Ibáñez Ibero || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} [[Estación de Guzmán el Bueno|Guzmán el Bueno]]
+|
+|-
+| {{Parada CRTM|1666}}|| Rubio y Galí-Almansa || ||
+|
+|-
+| {{Parada CRTM|1670}}|| Rubio y Galí-Jerónima Llorente || ||
+|
+|-
+| {{Parada CRTM|1672}}|| Rubio y Galí-Pablo Iglesias || ||
+|
+|-
+| {{Parada CRTM|1674}}|| Metro Francos Rodríguez (Av. Pablo Iglesias, 92) || || rowspan="2" | {{FFCC|MM 7|M}} [[Estación de Francos Rodríguez|Francos Rodríguez]]
+|
+|-
+| {{Parada CRTM|1577}}|| Metro Francos Rodríguez ||
+|
+|-
+| {{Parada CRTM|1643}}|| Santo Ángel de la Guarda-General Cadenas || ||
+|
+|-
+| {{Parada CRTM|1645}}|| Santo Ángel de la Guarda-Arciniega || ||
+|
+|-
+| {{Parada CRTM|1647}}|| Martín Alzaga-Altea || ||
+|
+|-
+| {{Parada CRTM|1649}}|| Martín Alzaga-Artajona || ||
+|
+|-
+| {{Parada CRTM|1653}}|| Antonio Machado-Sinesio Delgado || ||
+|
+|-
+| {{Parada CRTM|1655}}|| Antonio Machado-Centro Cultural || ||
+|
+|-
+| {{Parada CRTM|1657}}|| Metro Antonio Machado || || {{FFCC|MM 7|M}} [[Estación de Antonio Machado|Antonio Machado]]
+|
+|-
+| {{Parada CRTM|1516}}|| César Manrique-La Cabrera || ||
+|
+|-
+| {{Parada CRTM|1514}}|| César Manrique-Chantada || ||
+|
+|-
+| {{Parada CRTM|1624}}|| Fermín Caballero-Isla de Tabarca || ||
+|
+|-
+| {{Parada CRTM|1622}}|| Fermín Caballero-Islas Cíes || || {{FFCC|MM 7|M}} [[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]
+|
+|-
+| {{Parada CRTM|1620}}|| Fermín Caballero-Isla de Arosa || ||
+|
+|-
+| {{Parada CRTM|1361}}|| Isla de Arosa || ||
+|
+|-
+| {{Parada CRTM|1595}}|| Herrera Oria-Ventisquero de la Condesa || ||
+|
+|-
+| {{Parada CRTM|1564}}|| Ventisquero de la Condesa-Cerro Minguete || ||
+|
+|-
+| {{Parada CRTM|51145}}|| Riscos de Polanco || ||
+|
+|-
+| {{Parada CRTM|5207}}|| Metro Lacoma || || {{FFCC|MM 7|M}} [[Estación de Lacoma|Lacoma]]
+|
+|-
+| {{Parada CRTM|5223}} || ARROYO FRESNO (C/ Valle de Pinares) || ||
+|
+|}
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|5223}} || ARROYO FRESNO (C/ Valle de Pinares) || ||
+|
+|-
+| {{Parada CRTM|1596}} || Herrera Oria-Ventisquero de la Condesa || ||
+|
+|-
+| {{Parada CRTM|1358}} || Isla de Arosa || ||
+|
+|-
+| {{Parada CRTM|1619}} || Fermín Caballero-Isla de Arosa || ||
+|
+|-
+| {{Parada CRTM|1621}} || Fermín Caballero-Islas Cíes || || {{FFCC|MM 7|M}} [[Estación de Avenida de la Ilustración|Avenida de la Ilustración]]
+|
+|-
+| {{Parada CRTM|1623}} || Fermín Caballero-Isla de Tabarca || ||
+|
+|-
+| {{Parada CRTM|1513}} || César Manrique-Chantada || ||
+|
+|-
+| {{Parada CRTM|1515}} || César Manrique-La Cabrera || ||
+|
+|-
+| {{Parada CRTM|1658}} || Metro Antonio Machado || || {{FFCC|MM 7|M}} [[Estación de Antonio Machado|Antonio Machado]]
+|
+|-
+| {{Parada CRTM|1656}} || Antonio Machado-Centro Cultural || ||
+|
+|-
+| {{Parada CRTM|1654}} || Antonio Machado-Sinesio Delgado || ||
+|
+|-
+| {{Parada CRTM|1650}}|| Martín Alzaga-Artajona || ||
+|
+|-
+| {{Parada CRTM|1648}}|| Martín Alzaga-Altea || ||
+|
+|-
+| {{Parada CRTM|1646}}|| Santo Ángel de la Guarda-Arciniega || ||
+|
+|-
+| {{Parada CRTM|1644}}|| Santo Ángel de la Guarda-General Cadenas || ||
+|
+|-
+| {{Parada CRTM|1578}}|| Metro Francos Rodríguez || || rowspan="2" |{{FFCC|MM 7|M}} [[Estación de Francos Rodríguez|Francos Rodríguez]]
+|
+|-
+| {{Parada CRTM|1675}} || Metro Francos Rodríguez (Av. Pablo Iglesias) ||
+|
+|-
+| {{Parada CRTM|1673}} || Rubio y Galí-Pablo Iglesias || ||
+|
+|-
+| {{Parada CRTM|1671}} || Rubio y Galí-Jerónima Llorente || ||
+|
+|-
+| {{Parada CRTM|1667}} || Rubio y Galí-Almansa || ||
+|
+|-
+| {{Parada CRTM|2395}}|| Ibáñez Ibero || || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} [[Estación de Guzmán el Bueno|Guzmán el Bueno]]
+|
+|-
+| {{Parada CRTM|2393}}|| Guzmán el Bueno-San Francisco de Sales || ||
+|
+|-
+| {{Parada CRTM|2389}} || Cristo Rey-San Francisco de Sales || || [[Archivo:Madrid-MetroLinea7.svg|15px|Línea 7]] [[Estación de Islas Filipinas|Islas Filipinas]]
+|
+|-
+| {{Parada CRTM|4022}} || Junta Municipal Moncloa || ||
+|
+|-
+| {{Parada CRTM|3687}} || Moncloa || {{Línea/EMT Madrid N|NC2}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} [[Estación de Moncloa|Moncloa]]
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|N28}} {{Línea/EMT Madrid N|N31}} [[Archivo:MadridBusInterurbanoBuho.svg|20x20px|Cabecera de búhos interurbanos]]
+|-
+| {{Parada CRTM|737}}|| Altamirano || {{Línea/EMT Madrid N|NC2}}||
+| rowspan="4" |{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}}
+|-
+| {{Parada CRTM|735}}|| Argüelles || {{Línea/EMT Madrid N|NC2}}|| {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} [[Estación de Argüelles|Argüelles]]
+|-
+| {{Parada CRTM|173}} || Ventura Rodríguez || {{Línea/EMT Madrid N|NC2}}|| {{FFCC|MM 3|M}} [[Estación de Ventura Rodríguez|Ventura Rodríguez]]
+|-
+|{{Parada CRTM|741}}
+|Plaza de España
+|{{Línea/EMT Madrid N|NC2}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} [[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]
+|-
+| {{Parada CRTM|171}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}
+|
+|-
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}|| {{FFCC|MM 2|M}} [[Estación de Santo Domingo|Santo Domingo]]
+|
+|-
+| {{Parada CRTM|723}}|| Gran Vía-Callao || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}|| {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} [[Estación de Callao|Callao]]
+|
+|-
+| {{Parada CRTM|724}}|| Gran Vía-Montera || {{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}||{{FFCC|MM 1|M}} {{FFCC|MM 5|M}} [[Estación de Gran Vía|Gran Vía]] {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} [[Estación de Sol|Sol]]
+|
+|-
+|{{Parada CRTM|5138}}
+|Gran Vía-Pedro Zerolo
+|{{Línea/EMT Madrid N|N16}} {{Línea/EMT Madrid N|N18}} {{Línea/EMT Madrid N|N19}} {{Línea/EMT Madrid N|N20}}
+|
+|
+|-
+| {{Parada CRTM|3729}} || CIBELES ||{{Línea/EMT Madrid N|N20}}
+| {{FFCC|MM 2|M}} [[Estación de Banco de España|Banco de España]]
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+== Galería de imágenes ==
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la [[estación de Guzmán el Bueno]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''N21'''.
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N21]]

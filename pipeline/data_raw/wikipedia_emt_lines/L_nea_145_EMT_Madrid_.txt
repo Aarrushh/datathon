@@ -1,0 +1,239 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 145 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Retiro (Madrid)|Retiro]], [[Moratalaz]], [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Conde de Casal|Conde de Casal]]
+|fin = [[Ensanche de Vallecas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 12,2 km (Ida)<br/>11,3 km (Vuelta)
+|paradas = 28 (Ida)<br/>24 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6145H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6145H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__145___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L145.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías|inauguración=27 de junio de 1988}}
+La línea '''145''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la [[estación de Conde de Casal]] con el [[Ensanche de Vallecas]].
+
+== Características ==
+[[File:EMT - 3770 - Flickr - antoniovera1.jpg|thumb|Un autobús de la línea en 2007]]
+Fue creada el 27 de junio de 1988 a partir de la línea 63 con raya verde, haciendo el recorrido entre [[Conde de Casal]] y [[Santa Eugenia (Madrid)|Santa Eugenia]]. La ruta variaba de la que realizaba la línea [[Línea 63 (EMT Madrid)|63]] únicamente en que esta última efectuaba paradas en las calles de El Bosco y Arroyo Fontarrón, mientras que la variante con raya verde iba directa por la [[Autovía del Este|A-3]].
+
+Posteriormente, el 16 de octubre de 2007 se prolongó hasta el [[Ensanche de Vallecas]] junto con la [[Línea 142 (EMT Madrid)|142]], con el fin de servir a los vecinos de este nuevo desarrollo urbanístico.<ref>{{Cita web|url=https://www.europapress.es/madrid/noticia-lineas-142-145-emt-amplian-recorridos-dar-servicio-ensanche-vallecas-20071016130604.html|título=Las líneas 142 y 145 de la EMT amplían sus recorridos para dar servicio al Ensanche de Vallecas|fechaacceso=3 de agosto de 2020|apellido=Press|nombre=Europa|fecha=16 de octubre de 2007|sitioweb=www.europapress.es}}</ref>
+
+La línea da cobertura a la [[Universidad Politécnica de Madrid]] y al barrio de Santa Eugenia, así como al Ensanche de Vallecas y al Centro Comercial La Gavia.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 11-18 minutos
+|-
+| De 08:00 a 22:00 || cada 9-15 minutos
+|-
+| De 22:00 a 23:00 || cada 13-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 14-21 minutos
+|-
+| De 10:00 a 21:00 || cada 14-15 minutos
+|-
+|De 21:00 a 23:00
+|cada 15-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 16-30 minutos
+|-
+| De 10:00 a 22:00 || cada 16-18 minutos
+|-
+| De 22:00 a 23:00 || cada 17-25 minutos
+|}
+
+== Recorrido y paradas ==
+''NOTA: Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.''
+
+=== Sentido Ensanche de Vallecas ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ensanche de Vallecas'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro<br/>y Cercanías !! Otros
+|- bgcolor=Salmon
+| {{Parada CRTM|4218}} || CONDE DE CASAL || || {{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|51159}}
+|Abtao-Av. del Mediterráneo
+|
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2126}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|E}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|
+|-
+| {{Parada CRTM|3350}} || Mediterráneo-Pérez de Ayala || {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| || 
+|-
+| {{Parada CRTM|3351}} || Mediterráneo-Pío Felipe || {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| || 
+|-
+| {{Parada CRTM|3353}} || Mediterráneo-Pablo Neruda || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| || 
+|-
+| {{Parada CRTM|5150}} || Mediterráneo-Politécnico || {{Línea/EMT Madrid|63}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}
+| || 
+|-
+| {{Parada CRTM|2612}} || Mediterráneo-Democracia || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}
+| || 
+|-
+| {{Parada CRTM|2622}} || Mediterráneo-Puentelarra || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|3967}} || Santa Eugenia Cercanías || || {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} <small>[[Estación de Santa Eugenia|Santa Eugenia]]</small> ||
+|-
+| {{Parada CRTM|3968}} || Avenida Santa Eugenia 13 || || || 
+|-
+| {{Parada CRTM|3969}} || Avenida Santa Eugenia-Camino Vasares || || || 
+|-
+| {{Parada CRTM|2618}} || Avenida Santa Eugenia-Puentelarra || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2617}} || Avenida Santa Eugenia-Virgen las Viñas || {{Línea/EMT Madrid|63}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3970}} || Avenida Santa Eugenia-Fuentespina || || || 
+|-
+| {{Parada CRTM|3972}} || La Gavia-Villamayor de Santiago || || || 
+|-
+| {{Parada CRTM|3975}} || Las Gavia-Las Suertes || || || 
+|-
+| {{Parada CRTM|3977}} || La Gavia-Ensanche de Vallecas || || || 
+|-
+| {{Parada CRTM|3979}} || Metro La Gavia || || {{FFCC|MM 1|M}} <small>[[Estación de La Gavia|La Gavia]]</small> ||
+|-
+| {{Parada CRTM|3849}} || Ensanche de Vallecas-Peñaranda || || || 
+|-
+|{{Parada CRTM|4319}}
+|Ensanche de Vallecas-Gutiérrez Maroto
+|
+|
+|
+|-
+| {{Parada CRTM|3957}} || La Gavia-Centro Comercial || || || 
+|-
+| {{Parada CRTM|3959}} || Las Suertes-Cañada del Santísimo || || ||
+|-
+| {{Parada CRTM|4321}} || Las Suertes-Antonio Gades || || || 
+|-
+| {{Parada CRTM|5859}} || Cardenal Tarancón-Antonio Gades  || || || 
+|-
+| {{Parada CRTM|4322}} || Cardenal Tarancón-Pilar Madariaga || || || 
+|-
+| {{Parada CRTM|51081}}|| Gran Vía del Sureste-Las Suertes || || || 
+|-
+|{{Parada CRTM|51036}}
+|Gran Vía del Sureste-Ensanche Vallecas
+|
+|
+|
+|-
+| {{Parada CRTM|3935}} || ENSANCHE VALLECAS|| {{Línea/EMT Madrid|142}} ||{{FFCC|MM 1|M}} <small>[[Estación de Valdecarros|Valdecarros]]</small>
+|
+|}
+
+=== Sentido Conde de Casal ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Conde de Casal'''
+|-
+! Código !! Parada !! Común con !! Conexiones con Metro<br />y Cercanías !! Otros
+|-
+| {{Parada CRTM|3935}} || ENSANCHE VALLECAS|| {{Línea/EMT Madrid|142}} ||{{FFCC|MM 1|M}} <small>[[Estación de Valdecarros|Valdecarros]]</small>
+|
+|-
+| {{Parada CRTM|51082}}|| Gran Vía del Sureste-Las Suertes || || || 
+|-
+| {{Parada CRTM|5531}} || Las Suertes-Gran Vía del Sureste || || || 
+|-
+| {{Parada CRTM|5536}} || Las Suertes-Antonio Gades || || || 
+|-
+| {{Parada CRTM|4242}} || Las Suertes-Cañada del Santísimo || || ||
+|-
+| {{Parada CRTM|4112}} || La Gavia-Centro Comercial || || || 
+|-
+|{{Parada CRTM|4315}}
+|Gutiérrez Maroto-Centro Comercial
+|{{Línea/EMT Madrid|142}}
+|
+|
+|-
+| {{Parada CRTM|4320}} || Ensanche de Vallecas-Gutiérrez Maroto || || || 
+|-
+| {{Parada CRTM|3850}} || Ensanche de Vallecas-Peñaranda || || || 
+|-
+| {{Parada CRTM|3980}} || Metro La Gavia || || {{FFCC|MM 1|M}} <small>[[Estación de La Gavia|La Gavia]]</small> ||
+|-
+| {{Parada CRTM|3978}} || La Gavia-Ensanche de Vallecas || || || 
+|-
+| {{Parada CRTM|3976}} || La Gavia-Las Suertes || || || 
+|-
+| {{Parada CRTM|3973}} || La Gavia-Villamayor de Santiago || || || 
+|-
+| {{Parada CRTM|2616}} || Avenida Santa Eugenia-Fuentespina || {{Línea/EMT Madrid|63}} || || rowspan="3" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2615}} || Fuentespina || {{Línea/EMT Madrid|63}} || 
+|-
+| {{Parada CRTM|4788}} || Fuentespina-Centro de Salud || {{Línea/EMT Madrid|63}} || 
+|-
+| {{Parada CRTM|2614}} || Mediterráneo-Virgen de las Viñas || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2623}} || Mediterráneo-Castrillo de Aza || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2613}} || Mediterráneo-Democracia || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|313}} {{Línea/Interurbanos Madrid|326}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}}
+| ||
+|-
+| {{Parada CRTM|4283}} || Mediterráneo-Fuente Carrantona || {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|312}} {{Línea/Interurbanos Madrid|312A}} {{Línea/Interurbanos Madrid|313}} {{Línea/Interurbanos Madrid|326}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|336}} {{Línea/Interurbanos Madrid|337}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} {{Línea/Interurbanos Madrid|351}} {{Línea/Interurbanos Madrid|352}} {{Línea/Interurbanos Madrid|353}}
+| 
+|
+|-
+| {{Parada CRTM|3352}} || Mediterráneo-Pío Felipe || {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|334}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}} || 
+|
+|-
+| {{Parada CRTM|2611}} || Mediterráneo-Arroyo Fontarrón || {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|E}} {{Línea/Interurbanos Madrid|331}} {{Línea/Interurbanos Madrid|332}} {{Línea/Interurbanos Madrid|333}} {{Línea/Interurbanos Madrid|339}} {{Línea/Interurbanos Madrid|341}}|| 
+|
+|- bgcolor=Salmon
+| {{Parada CRTM|4218}}|| CONDE DE CASAL ||
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Orange
+|{{Parada CRTM|2125}}
+|Av. Mediterráneo-Conde de Casal
+|{{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|E}}
+|{{FFCC|MM 6|M}} <small>[[Estación de Conde de Casal|Conde de Casal]]</small>
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2127}}
+|Mediterráneo
+|{{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|63}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|2050}}
+|Mariano de Cavia
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|32}}
+|
+|
+|- bgcolor=Orange
+|{{Parada CRTM|51159}}
+|Abtao-Av. del Mediterráneo
+|
+|
+|
+|}
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|145]]

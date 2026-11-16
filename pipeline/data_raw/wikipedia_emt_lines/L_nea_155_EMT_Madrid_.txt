@@ -1,0 +1,190 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 155 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Carabanchel]] y [[Latina (Madrid)|Latina]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza Elíptica|Plaza Elíptica]]
+|fin = [[Estación de Aluche|Aluche]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,9 km (Ida)<br/>9,2 km (Vuelta)
+|paradas = 27 (Ida)<br/>28 (Vuelta)
+|primera_expedición = 05:45 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6155H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6155H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__155___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L155.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel}}
+La línea '''155''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Estación de Plaza Elíptica|intercambiador de Plaza Elíptica]] con [[Estación de Aluche|Aluche]].
+
+== Características ==
+Esta línea empezó a funcionar el 31 de julio de 2004 como un Servicio Especial bajo la numeración SE752 y denominación ''Aluche-PAU de Carabanchel''.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=132|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=10 de agosto de 2004|sitioweb=web.archive.org|fechaarchivo=10 de agosto de 2004|urlarchivo=https://web.archive.org/web/20040810165417/http://www.emtmadrid.es/novelties/novelties.html?id=132|deadurl=}}</ref> El 7 de mayo de 2005 y cuando el PAU de Carabanchel empezó a crecer, esta línea se prolongó desde el PAU de Carabanchel a la [[Plaza Elíptica]] y recibió su numeración actual ''155 Plaza Elíptica - Aluche''.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=238|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=10 de mayo de 2005|sitioweb=web.archive.org|fechaarchivo=10 de mayo de 2005|urlarchivo=https://web.archive.org/web/20050510231826/http://www.emtmadrid.es/novelties/novelties.html?id=238|deadurl=}}</ref>
+
+Actualmente da servicio a Carabanchel Alto, al PAU de Carabanchel, al Centro Comercial Islazul y al [[Aluche|barrio de Aluche]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 9-16 minutos
+|-
+| De 08:00 a 20:00 || cada 9-12 minutos
+|-
+| De 20:00 a 23:00 || cada 11-16 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 17-23 minutos
+|-
+| De 09:00 a 20:00 || cada 17-21 minutos
+|-
+|De 20:00 a 23:00
+|cada 20-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-24 minutos
+|-
+| De 10:00 a 21:00 || cada 18-21 minutos
+|-
+|De 21:00 a 23:00
+|cada 19-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Aluche ===
+[[Archivo:BYD155 en Aluche.2jpg.webp|miniaturadeimagen|Autobús BYD-Castrosua Nelec de línea 155 llegando a su cabecera en Aluche.]]
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Aluche'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3906}} || PLAZA ELÍPTICA (Intercambiador - dársena 3) || {{Línea/EMT Madrid|SE702}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3177}}|| Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || 
+|-
+| {{Parada CRTM|3179}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|5057}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3182}}|| Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|3184}}|| Metro San Francisco || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small>||
+|-
+| {{Parada CRTM|2453}}|| Avenida de los Poblados-Secoya || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || ||
+|-
+| {{Parada CRTM|3726}} || Óbolo || || || 
+|-
+| {{Parada CRTM|2960}} || Euro-Aguacate || || || 
+|-
+| {{Parada CRTM|2961}} || Euro-Peso Hispano || || || 
+|-
+| {{Parada CRTM|2962}} || Euro-Duro || || || 
+|-
+| {{Parada CRTM|3883}} || Euro-Maravedí || || || 
+|-
+| {{Parada CRTM|2964}} || La Peseta-Maravedí || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid E|E1}}|| || 
+|-
+| {{Parada CRTM|2965}} || La Peseta-Corona || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|649}} || La Peseta-Avenida Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3859}} || Metro La Peseta || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|687}} || La Peseta-Pinar de San José || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|719}} || La Peseta-Valle del Boi || || || 
+|-
+| {{Parada CRTM|720}} || La Peseta-La Fortuna || || || 
+|-
+| {{Parada CRTM|4265}}|| La Fortuna-Joaquín Turina || {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|487}}|| || 
+|-
+| {{Parada CRTM|359}} || Colonia Aviación || {{Línea/EMT Madrid|34}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}|| ||
+|-
+| {{Parada CRTM|361}} || Millán Astray || {{Línea/EMT Madrid|34}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}|| ||
+|-
+| {{Parada CRTM|774}} || Blas Cabrera-Casuarina || || || |
+|-
+| {{Parada CRTM|802}} || Vidauba-Rodrigo de Arana || || || 
+|-
+| {{Parada CRTM|903}} || Vidauba-Damasquillo || || || 
+|-
+| {{Parada CRTM|904}} || Junta Municipal Latina || || || 
+|-
+| {{Parada CRTM|5685}} || ALUCHE (Intercambiador) || || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza Elíptica ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza Elíptica'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5685}} || ALUCHE (Intercambiador) || || {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Aluche|Aluche]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4505}} || Junta Municipal Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|139}}||  || 
+|-
+| {{Parada CRTM|591}} || Vidauba-Damasquillo || || || 
+|-
+| {{Parada CRTM|598}} || Vidauba || || || 
+|-
+| {{Parada CRTM|611}} || Blas Cabrera-Casuarina || || || 
+|-
+| {{Parada CRTM|362}} || Millán Astray || {{Línea/EMT Madrid|34}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}|| ||
+|-
+| {{Parada CRTM|360}} || Colonia Aviación || {{Línea/EMT Madrid|34}} {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|487}}|| ||
+|-
+| {{Parada CRTM|627}} || La Fortuna-Joaquín Turina || {{Línea/Interurbanos Madrid|483}} {{Línea/Interurbanos Madrid|486}} {{Línea/Interurbanos Madrid|487}}|| || 
+|-
+| {{Parada CRTM|628}} || La Peseta-La Fortuna || || || 
+|-
+| {{Parada CRTM|637}} || La Peseta-Valle del Boi || || || 
+|-
+| {{Parada CRTM|640}} || La Peseta-Pinar de San José || {{Línea/EMT Madrid|35}} || || 
+|-
+| {{Parada CRTM|3860}} || Metro La Peseta || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|562}} || Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid E|E1}}|| || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1169}} || La Peseta-La Corona || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || || 
+|-
+| {{Parada CRTM|1891}} || Maravedí || || || 
+|-
+| {{Parada CRTM|2809}} || Euro-Maravedí || || || 
+|-
+| {{Parada CRTM|2861}} || Euro-Duro || || || 
+|-
+| {{Parada CRTM|2863}} || Euro-Peso Hispano || || || 
+|-
+| {{Parada CRTM|2877}} || Euro-Aguacate || || || 
+|-
+| {{Parada CRTM|2895}} || Euro-Óbolo || || || 
+|-
+| {{Parada CRTM|2935}} || Euro-Enrique de Oro || || || 
+|-
+| {{Parada CRTM|3185}}|| Metro San Francisco || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || {{FFCC|MM 11|M}} <small>[[Estación de San Francisco|San Francisco]]</small> ||
+|-
+| {{Parada CRTM|3183}}|| Avenida de los Poblados-Abrantes || {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} {{Línea/Interurbanos Madrid|484}} {{Línea/Interurbanos Madrid|485}}|| ||
+|-
+| {{Parada CRTM|3181}}|| Avenida de los Poblados-Vía Lusitana || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3180}}|| Avenida de los Poblados-Cochera EMT || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|3178}}|| Tanatorio Sur || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|121}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|5687}} || Avenida de los Poblados-Carretera Toledo || || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3906}} || PLAZA ELÍPTICA (Intercambiador - dársena 3) || {{Línea/EMT Madrid|SE702}} || {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> 
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Autobuses Plaza Elíptica.svg|Distribución de las líneas en las dársenas del intercambiador de [[Estación de Plaza Elíptica|Plaza Elíptica]], estando la cabecera del '''155''' en la dársena 3 (nivel -1).
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|155]]

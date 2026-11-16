@@ -1,0 +1,1669 @@
+
+[[page 1]]
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sähköbussien käytön aikaisen latauksen järjestäminen 
+HSL-alueella 
+ 
+RAPORTTI 26.5.2021 
+ 
+ 
+ 
+ 
+The Helsinki Open Charging System project is co-funded by the 
+ELENA Facility, managed by EIB and financed by the European Com-
+mission through the Horizon 2020 Programme. 
+ 
+ 
+ 
+
+[[page 2]]
+ 
+                                                                                                                                                              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HSL Helsingin seudun liikenne 
+Opastinsilta 6 A 
+PL 100, 00077 HSL00520 Helsinki 
+puhelin (09) 4766 4444 
+www.hsl.fi 
+ 
+Lisätietoja: Ville Uusi-Rauva, puhelin: 040 1791187 
+ ville.uusi-rauva@hsl.fi 
+ 
+ 
+ 
+Copyright: Kartat, graafit, ja muut kuvat 
+Kansikuva: WSP / Annakaisa Lehtinen 
+Taitto: HSL 
+ 
+Painopaikka 
+Helsinki 2021 
+[[page 3]]
+ 
+Esipuhe 
+Sähköbussien käytön aikaisen latauksen järjestäminen on suunniteltu HSL-alueella tähän 
+mennessä tapauskohtaisesti ja HSL-alueelta puuttuu kokonaiskuva sähköbussiliikenteen 
+lataustarpeista ja sähköbussien latauksen järjestämistavoista. Työssä on laadittu selvitys 
+sähköbussien käytön aikaisen latauksen järjestämisestä HSL-alueella ja muodostettu HSL-
+alueen sähköbussien latauksen iso kuva palvelemaan bussiliikenteen kilpailutusta ja liiken-
+nesuunnittelua. 
+ 
+Työtä on ohjannut ohjausryhmä, johon ovat kuuluneet seuraavat HSL:n edustajat: 
+ Ville Uusi-Rauva  
+ Lari Teittinen 
+ Anu Eloranta 
+ Ville Juselius 
+ 
+Työssä toteutettiin kattavat sidosryhmähaastattelut kaupungeille (Espoo, Helsinki, Vantaa), 
+liikennöitsijöille, latausoperaattoreille ja kalustotoimittajille. Työssä toteutettiin yhteensä 13 
+sidosryhmähaastattelua vuodenvaihteessa 2020-2021. Lisäksi työssä pidettiin alkuvuonna 
+2021 sidosryhmätapaaminen Helen Sähköverkon asiantuntijoiden kanssa. 
+ 
+WSP Finland Oy on ollut työssä konsulttina. Konsultilla työstä ovat vastanneet Annakaisa 
+Lehtinen, Simo Airaksinen, Antti Kataja ja Henri Miettinen. Lisäksi työssä on ollut mukana 
+Markus Nevalainen. Työ alkoi joulukuussa 2020 ja päättyi toukokuussa 2021. 
+ 
+ 
+ 
+ 
+[[page 4]]
+
+[[page 5]]
+ 
+Sisällysluettelo 
+1 Vertailu muihin joukkoliikennejärjestelmiin ................................................................... 7 
+1.1 Sähköbussit Suomessa .....................................................................................................7 
+1.2 Sähköbussit Pohjoismaissa ...............................................................................................8 
+1.3 Sähköbussit Alankomaissa ............................................................................................. 10 
+2 HSL:n liikenteen sähköistymisen taustalla vaikuttavat tavoitteet ja lainsäädäntö ....... 12 
+3 Yhteenveto sidosryhmähaastatteluista ...................................................................... 14 
+4 Ehdotus sähköbussien latauksen järjestämistavaksi .................................................. 20 
+4.1 Latauksen järjestämisen periaatteet ............................................................................... 20 
+4.2 Käytön aikaisen latauksen järjestämistapa ..................................................................... 21 
+4.3 Järjestämistapojen hyvät ja huonot puolet ...................................................................... 22 
+5 Latauksen yhteiskäyttöpotentiaali .............................................................................. 24 
+6 Linjasto- ja kapasiteettitarkastelut .............................................................................. 26 
+6.1 Linjastotarkastelu ............................................................................................................ 26 
+6.2 Kapasiteettitarkastelut ..................................................................................................... 29 
+7 Yhteenveto raportin luvuista 4-6 ................................................................................ 34 
+Liitteet .............................................................................................................................. 36 
+ 
+ 
+[[page 6]]
+
+[[page 7]]
+7 
+ 
+1 Vertailu muihin joukkoliikennejärjestelmiin 
+Työssä tehtiin kattava esimerkkitarkastelu sähköbussiliikenteeseen ja sähköbussien latauk-
+sen järjestämiseen Suomessa, muissa Pohjoismaissa sekä Alankomaissa. Seuraavassa 
+on esitetty esimerkkitarkastelujen keskeisimmät tulokset. Raportin liitteissä 1-3 on rapor-
+toitu kattavammin sähköbussiliikenteestä Suomessa, Pohjoismaissa sekä Alankomaissa. 
+ 
+Varikkolataukseen on päädytty muissa Suomen kaupungeissa sekä pääosassa muista 
+Pohjoismaisista kaupungeista. Varikkolatauksella vältetään monia haasteita, joita on termi-
+naalien ja päätepysäkkien tauspisteillä: julkisen tilan ahtaus, sähköliittymien järjestäminen, 
+latauslaitteiden yhteiskäyttö, terminaalien kapasiteetti jne. Ulkomailla monilla seuduilla va-
+rikot ovat julkisomisteisia, jolloin tilaaja voi edellyttää kilpailutuksessa varikkolatausjärjes-
+telmien toteuttamista kohteen varikolle. 
+ 
+Varikkolataus ei vielä kuitenkaan ole mahdollista kaikilla runkobussilinjoilla, joilla on tukeu-
+duttava sen sijaan käytön aikaiseen lataukseen. Pohjoismaista ei ole tunnistettu ratkaisuja, 
+joissa bussikalustoa olisi lisätty linjalle sitä varten, että osa kalustosta on ladattavana bus-
+siterminaalissa/päätepysäkillä tai varikolla. Sen sijaan ainakin Alankomaiden Eindhove-
+nissa bussikaluston määrää on yhdessä kohteessa lisätty 12 % varikkolatausta varten.  
+ 
+Tilaajan rooli latausjärjestelmien mahdollistamisessa on useimmiten sen fasilitointi. Tilaaja-
+organisaatiot ovat kokeneet hyväksi vastata liikennöinnin ulkopuolisista haasteista (laittei-
+den tilavaraukset, sähköliittymät), ja liikennöitsijät liikennöinnistä (lataustekniikka ja opera-
+tiivinen käyttö). Sikäli kun liikennöitsijät toteuttavat järjestelmiä julkiseen tilaan, laitteiden 
+omistajuus siirtyy tilaajalle liikennöintisopimuksen päätyttyä. Toimivimmissa ratkaisuissa 
+kohteet ovat riittävän suuria ja toisistaan erillisiä. Pantografit ovat pääsääntöisesti panto-
+down-laitteita ja käytössä päätepysäkkilatauspaikoilla. Joitakin poikkeuksia on, mutta 
+näissä tapauksissa kyse on varikkotilan ahtaudesta. 
+1.1 Sähköbussit Suomessa 
+HSL:n alueen ulkopuolella kolmella kaupunkiseudulla on sähköbusseja, minkä lisäksi kol-
+melle muulle kaupunkiseudulle on tulossa sähköbusseja vuoteen 2023 mennessä. Nykyisin 
+sähköbusseja on Turussa, Tampereella ja Lahdessa. Turun ja Tampereen sähköbussit, 
+joita on joitakin vuosia ollut liikenteessä yhteensä 10 kappaletta, ovat päätepysäkkiladatta-
+via sähköbusseja, joiden liikennöintiä ei ole kilpailutettu. Lahdessa on yksi sähköbussi, joka 
+on liikennöitsijän koekäytössä ja jolla liikennöitsijä on korvannut sopimuksensa dieselbus-
+siliikennettä. 
+ 
+Lähivuosina näille kaupunkiseuduille sekä Imatralle, Kuopioon ja Joensuuhun on tulossa 
+yhteensä 102 sähköbussia, joista puolet tulee Turkuun. Turun busseista suurin osa (42 kpl) 
+ovat telibusseja, kun muut ovat pääosin A1-kalustokoon kaksiakselisia busseja. Kaikkien 
+bussien lataus on varikolla liikennöitsijän vastuulla. Lahden busseissa on myös pantografi 
+[[page 8]]
+8 
+ 
+latausmahdollisuus. Lahdessa, Kuopiossa ja Turussa on vaadittu jonkin verran sähköbus-
+seja. Lisäksi kaupungit ovat tarjonneet lisäpisteitä suuremmasta sähköbussien määrästä. 
+Muissa kaupungeissa on annettu lisäpisteitä sähköbussikalustosta. 
+ 
+Liitteestä 1 on raportoitu kattavammin sähköbussiliikenteestä Suomessa. 
+ 
+ 
+Kuva 1. Sähköbussi latauksessa Turussa linjalla 1 Lentoasema-Satama. 
+1.2 Sähköbussit Pohjoismaissa 
+Norjassa järjestämistavan valintaa on ohjattu pääosin liikennöitsijöille. Bergenissä tilaaja 
+edellytti sähköbussiliikennettä ja niiden varikkolatausta. Tilaaja osoitti varikon ja sille kor-
+keajännitesähköä, mutta liikennöitsijä vastasi varsinaisista latausjärjestelmistä. Oslossa ti-
+laajan tavoitteena on fasilitoida kaikki latausratkaisut, joista liikennöitsijät toteuttavat par-
+haaksi näkemänsä ratkaisut.  
+ 
+Ruotsissa eri tilaajaorganisaatiot ovat tehneet erilaisia linjauksia. Tukholman seudulla ta-
+voitteena on tukeutua vain varikkolatauksen varaan, mutta seudulle ei kuitenkaan ole tu-
+lossa merkittävää määrää sähköbussiliikennettä useisiin vuosiin. Malmön seudulla sovelle-
+taan tapauskohtaista lähestymistapaa: läpi päivän tiheillä vuoroväleillä liikennöitävälle suu-
+ren kaluston linjoille toteutetaan päätepysäkkilatausjärjestelmiä, muille linjoille osoitetaan 
+varikkolataus. Göteborgin seudulla järjestämistapa on liikennöitsijän päätös, jonka tilaaja-
+organisaatio fasilitoi. 
+
+[[page 9]]
+9 
+ 
+ 
+Tanskassa Kööpenhaminan seudulla tilaajaorganisaatio valitsi HSL:n lähestymistavan kal-
+taisen lähestymistavan (latausta tarjotaan palveluna liikennöitsijöille), mutta tästä on osin 
+luovuttu liikennöitsijöiden kiinnostuksen puutteessa. Islannissa järjestämistavaksi on valittu 
+varikkolataus.  
+ 
+Suomen valtion tapa tukea sähköbussiliikenteen vaatimaa infraa on suhteessa muihin Poh-
+joismaihin alimitoitettua. Suomessa Energiavirasto on maksanut liikenteen infrastruktuuri-
+tukea vuosina 2018-2021 sähköisten ajoneuvojen latauspisteisiin ja kaasun tankkauspistei-
+siin. Infrastruktuurituki myönnetään vuosittain erillisen tarjouskilpailun perusteella ja mää-
+räraha paikallisen joukkoliikenteen latausjärjestelmiin on yhteensä enintään 750 000 euroa. 
+Vuoden 2020 tarjouskilpailuun jätettiin 14 tarjousta, joista vain 3 hyväksyttiin. Hyväksyttyjen 
+tarjousten yhteenlaskettu tukimäärä oli 530 000 euroa, joten esimerkiksi vuonna 2020 kaik-
+kea määrärahaa ei käytetty sähköbussiliikenteen tukemiseen. 
+ 
+Lisäksi, kuten Ruotsissakin, tuki ei kohdennu sinne, missä sillä olisi eniten vaikutusta säh-
+köbussien edistämiseen. Suomessa infrastruktuurituen myöntämisen yleisenä edellytyk-
+senä on, että hanketta tai hankkeeseen sisältyvää uutta teknologiaa ei toteutettaisi ilman 
+tukea. Tämä tekee haastavaksi tuen saamisen sähköbussiliikenteen kohteisiin, joihin on 
+toteutettava latausinfrastruktuuria tuen saamisesta riippumatta. Norjassa tuki on sidottu 
+bussiliikenteen kilpailutusten voittamiseen, joka helpottaa sähköbussiliikenteen järjestä-
+mistä. Norjassa sähköbussien latausjärjestelmiä on tuettu kymmenien miljoonien eurojen 
+edestä ja Ruotsissakin sähköbussiliikennettä tuetaan 8 miljoonan euron edestä vuosittain. 
+Suomen vastaava Energiaviraston infrastruktuurituki on murto-osan Norjan ja Ruotsin val-
+tion rahoituksesta. 
+ 
+Liikennöitsijöiden kokemukset vastaavat työssä tehtyä tarkastelua sähköbusseista Pohjois-
+maissa. Markkinat ovat erilaisia: Suomessa on kolme suurta liikennöitsijää (Nobina, Pohjo-
+lan Liikenne ja Koiviston Auto) ja paljon pieniä, kun taas Ruotsissa ja Norjassa ei ole pieniä 
+toimijoita muutaman suuren liikennöitsijän hallitsemilla markkinoilla. Ruotsissa ja Norjassa 
+liikennöintisopimukset ovat suuriin maantieteellisiin alueisiin sidottuja, ja kutakin aluetta tyy-
+pillisesti liikennöi vain yksi liikennöitsijä. Lisäksi Ruotsissa ja Norjassa isot kilpailutukset jär-
+jestetään neuvottelumenettelyllä, aika kilpailutuksen ja liikenteen alkamisen välillä on pi-
+dempi sekä kaluston varustelutaso ja hintataso ovat korkeampia.  
+ 
+Ruotsissa tilaajat on määrittäneet lataustehon ja paikat joihin liikennöitsijä voi järjestää tai 
+on velvoitettu järjestämään sähköbussien latauksen. Oslossa liikennöitsijä hankkii lataus-
+infran itse. Tilaaja (Ruter) oli määrittänyt, että latausinfran on oltava yhteensopiva muun 
+kaluston kanssa, eli käytännössä edellytettiin eurooppalaista latausstandardia. Panto-down 
+pikalataus on käytössä monessa kohteessa Ruotsissa ja Norjassa. 
+ 
+Liitteessä 2 on raportoitu kattavammin sähköbussiliikenteestä muissa Pohjoismaissa. 
+ 
+[[page 10]]
+10 
+ 
+ 
+Kuva 2. Sähköbusseja latauksessa Oslossa Norjassa. 
+1.3 Sähköbussit Alankomaissa 
+Alankomaissa rautatieliikenteen ulkopuolisen joukkoliikenteen järjestämisvastuu on pro-
+vinssien tai provinssien yhteenliittymien tilaajaorganisaatioilla. Nämä kokonaisuudessaan, 
+alle 10 tilaajaorganisaatiota, kilpailuttavat liikenteen noin 30 käyttöoikeussopimuskohteena, 
+joiden liikennöinnistä vastaavat enimmäkseen yksityiset yritykset. Alueellisten käyttöoikeus-
+sopimuskohteiden lisäksi maassa on jonkin verran linjakohtaisia kohteita. Alankomaiden 
+kolmen suurimman kaupungin (Amsterdamin, Rotterdamin ja Haagin) tapauksessa liiken-
+nöinnistä vastaa kunnallinen yhtiö. Kilpailutetuissa käyttöoikeussopimuskohteissa sopimus-
+kaudet ovat kuudesta vuodesta yli kymmeneen vuoteen ja kohteet ovat pääosin yli sadan 
+bussin tai satojen bussien laajuisia.  
+ 
+Alankomaiset tilaajaorganisaatiot ja maan liikenteestä vastaava ministeriö päättivät vuonna 
+2015 tilata vain sähköbussiliikennettä vuodesta 2025 alkaen ja liikennöidä vain sähköbus-
+seja vuodesta 2030 alkaen. Alankomaissa on yhteensä noin 5 200 aikataulutetun liikenteen 
+bussia, jotka palvelevat enimmäkseen paikallista ja alueellista liikennettä. Näistä busseista 
+sähköbusseja oli vuoden 2020 lopussa 1 163, eli noin 20 %. Vuoden 2021 aikana sähkö-
+bussien määrä kasvaa arviolta noin 500 sähköbussilla.   
+ 
+Alankomaissa käytetään laajasti päätepysäkkilatausta sähköbussien lataamiseen, mutta 
+useimmiten päätepysäkkiladattavia busseja ladataan myös varikolla. Päätepysäkkilatauk-
+sen suosioon saattaa vaikuttaa kotimaisen kalustotoimittajan VDL:n into tarjota nimen-
+omaan päätepysäkkilatausta oman kaluston lataukselle. Alankomaissa sähköbussien 
+
+[[page 11]]
+11 
+ 
+latauksesta vastaa liikennöitsijät omissa käyttöoikeussopimuskohteissaan. Alankomaissa 
+ei ole toistaiseksi yhtäkään tapausta, jossa latauslaitteita jaettaisiin eri liikennöitsijöiden vä-
+lillä. Vaikka alueelliset ja linjakohtaiset käyttöoikeussopimukset voivat johtaa liikennöitsijöi-
+den toimimiseen samoissa bussiterminaaleissa, oletettavasti myös tulevaisuudessa lataus-
+laitteiden osalta ei tule olemaan yhteiskäyttöisyyttä.  
+ 
+Liitteessä 3 on raportoitu kattavammin sähköbussiliikenteestä Alankomaissa. 
+ 
+[[page 12]]
+12 
+ 
+2 HSL:n liikenteen sähköistymisen taustalla vaikuttavat tavoitteet ja lainsäädäntö 
+HSL:n tilaaman joukkoliikenteen sähköistymistä edellyttää lainsäädäntö, joka on lähtöisin 
+Euroopan Unionin lainsäädännöstä. Euroopan Unioni (EU) edistää tieliikenteen muuttu-
+mista puhtaammaksi ja energiatehokkaammaksi puhtaiden ja energiatehokkaiden tieliiken-
+teen moottoriajoneuvojen direktiivillä 2019/1161 (Clean Vehicles Directive, CVD). Direktiivin 
+tärkeimmät tavoitteet ovat hiilidioksidi- (CO2), typen oksidien (NOx), pienhiukkaspäästöjen 
+(PM) ja melusaasteen alentaminen. Direktiiviä sovelletaan julkisiin kaupunkiliikenteen ajo-
+neuvo- ja liikennepalveluhankintoihin, ja se määrittää minimin puhtaiden ajoneuvojen osuu-
+delle hankintojen kokonaisautomääristä.  
+ 
+Direktiivin vähimmäisvaatimukset asettuvat kahdelle eri aikajaksolle: 2.8.2021–31.12.2025 
+ja 1.1.2026-31.12.2030. EU voi määrittää tulevaisuuteen lisää aikajaksoja, jossa päästö-
+vaatimukset tiukentuvat edelleen. Vaatimuksiin lasketaan kaikkien kummassakin aikajak-
+sossa tehtyjen hankintojen kokonaisautomäärät, kunkin aikajakson osalta erikseen. Direk-
+tiivin täyttymiseen lasketaan kilpailutukset, jotka käynnistyvät 2.8.2021 jälkeen. Tällä het-
+kellä avoinna olevien bussiliikenteen kilpailutusten ja aiemmin tilattujen kohteiden sähkö-
+busseja ei lasketa ensimmäiseen aikajaksoon. 
+ 
+HSL:n tilaamasta liikenteestä valtaosa on kokonaismassaltaan yli 5 tonnin linja-autoja, joi-
+den puhtaus määritetään ajoneuvon käyttövoiman mukaan. Puhtaan ajoneuvon mahdollisia 
+käyttövoimia ovat biopolttoaineet (pois lukien palmuöljyt), kaasupolttoaineet, sähkö ja vety. 
+Linja-autoliikenteelle on lisäksi asetettu erillinen alatavoite: puolet direktiivin vaatimasta 
+puhtaiden ajoneuvojen määrästä on oltava päästöttömiä sähkö- tai vetybusseja. Suomen 
+linja-autoliikenteen jäsenmaakohtainen tavoite vuosille 2021–2025 on 41 % puhtaita ajo-
+neuvoja ja 20,5 % päästöttömiä ajoneuvoja, vuosille 2026–2030 vastaavasti 59 % ja 29,5 
+%. Käytännössä päästöttömät ajoneuvot tulevat olemaan pääosin sähköbusseja. 
+ 
+ 
+Kuva 3. Lakiesitys puhtaiden ja energiatehokkaiden ajoneuvojen hankinnoista. 
+
+[[page 13]]
+13 
+ 
+Direktiivin tavoitteet on asetettu jäsenmaakohtaisesti, jolloin toimijakohtaisten tavoitteiden 
+määrittämisessä on kansallista liikkumavaraa. Suomen kansalliset tavoitteet määrittävä hal-
+lituksen esitys laiksi tieliikenteen puhtaiden ja energiatehokkaiden ajoneuvojen hankin-
+noista oli lausuntokierroksella talvella 2021. Lausuntokierrokselle toimitetussa aineistossa 
+luonnosteltiin toimijakohtaiset tavoitteet alueellisille hankintayksiköille. Linja-autoliikenteen 
+osalta HSL:n tavoitteeksi on määritetty 35 % osuus päästöttömiä linja-autoja kaikista han-
+kituista linja-autoista direktiivin ensimmäisellä hankinta-ajanjaksolla. Toisella hankintajak-
+solla tavoiteosuus päästöttömille linja-autoille on 60 %. Lakiluonnos esittää hankintayksi-
+köiden sanktioimista, mikäli ne eivät saavuta tavoitetta. 
+ 
+HSL oma tavoite on leikata ilmanlaatuun vaikuttavia lähipäästöjä (NOx, PM) ja hiilidioksidi-
+päästöjä (CO2) yli 90 % vuoden 2010 tasosta vuoteen 2025 mennessä. Tavoite saavutetaan 
+vaatimalla aikaisempaa korkeamman päästöluokituksen moottoreita, edellyttämällä kaikilla 
+diesel- ja kaasubusseilta uusiutuvia biopolttoaineita ja kasvattamalla määrätietoisesti säh-
+köbussien määrää. 
+ 
+HSL:n tavoite (ennen direktiivin voimaantuloa) sähköbussien määrälle vuonna 2025 on 30 
+% kaikesta HSL:n bussiliikenteestä. Määrällisesti tämä tavoite vastaa noin 400 sähköbussia 
+liikenteessä vuonna 2025. Tällä hetkellä HSL-alueella liikennöi noin 50 sähköbussia ja 
+määrä on kasvamassa kuluvan vuoden 2021 aikana noin 175 sähköbussiin. Lisäksi käyn-
+nissä olevassa bussiliikenteen kilpailutuksessa edellytetään vähintään noin 40 uutta säh-
+köbussia. Näin ollen HSL tavoitteen mukaisesti se tulee hankkimaan ensimmäisellä ajan-
+jaksolla 8/2021-2025 noin 200 uutta sähköbussia. Tavoite vastaa kohtuullisen hyvin kan-
+sallisen lakiluonnoksen esitystä HSL:n päästöttömien ajoneuvojen hankintamäärästä (35 % 
+kalustohankinnoista 2021-2025), kun oletetaan karkeasti HSL:n vuosittain hankkivan uutta 
+kalustoa noin 150 bussia (4 vuodessa noin 600 bussia). 
+ 
+HSL:n tavoite (ennen direktiivin voimaantuloa) sähköbussien määrälle vuonna 2030 on 50 
+% kaikesta HSL:n bussiliikenteestä. Määrällisesti tämä tavoite vastaa noin 600 sähköbussia 
+liikenteessä vuonna 2030. Näin ollen HSL tavoitteen mukaisesti se tulee hankkimaan toi-
+sella ajanjaksolla 2026-2030 noin 200 uutta sähköbussia. Kansallisen lakiluonnoksen esitys 
+HSL:n tavoitteesta tälle ajanjaksolle on 60 % päästöttömiä busseja kaikesta hankittavasta 
+kalustosta. Jos oletetaan karkeasti HSL:n vuosittain hankkivan uutta kalustoa noin 150 bus-
+sia (5 vuodessa noin 750 bussia), HSL:n tämän hetkinen tavoite sähköbussien määrälle 
+vuonna 2030 ei riitä lakiluonnoksen tavoitteen täyttymiseen. 
+ 
+HSL tulee tekemään uudet tavoitteet myöhemmin tänä vuonna sähköbussiliikenteen mää-
+rälle 2030. HSL:n näkökulmasta kansallinen CVD:tä toteuttava lakiluonnos on asettanut 
+HSL:lle liian korkean tavoitteen (60%) toiselle hankintajaksolle 2025-2030. Kansallisen la-
+kiesityksen tavoite HSL-alueelle on todella kova ja vaatisi noin 450 uuden sähköbussin han-
+kintaa toisella ajanjaksolla 2026-2030. HSL:n näkökulmasta kansallisen lakiesityksen pääs-
+töttömän linja-autokaluston 35 % tavoite vuoteen 2025 on kuitenkin toteutettavissa. 
+ 
+[[page 14]]
+14 
+ 
+3 Yhteenveto sidosryhmähaastatteluista 
+Työssä toteutettiin kattavat sidosryhmähaastattelut (13 kpl) kaupungeille (Espoo, Helsinki, 
+Vantaa), liikennöitsijöille, latausoperaattoreille ja kalustotoimittajille vuodenvaihteessa 
+2020-2021. Seuraavaan on kirjattu yhteenveto sidosryhmähaastatteluista. Lisäksi luvun 
+loppuun on kirjattu yhteenveto Helen Sähköverkon asiantuntijoiden tapaamisesta. 
+Käytön aikaisen latauksen tarve 
+Sidosryhmähaastatteluissa useat toimijat toivat esille, että akkuteknologian kehitys mahdol-
+listaa sähköbussikalustolle yhä pidemmät toimintasäteet. Tämä on johtanut siihen, että käy-
+tön aikaisen latauksen tarve pienenee tai jopa poistuu kokonaan. 
+ 
+Sähköbussien lataus pelkästään varikolla on isojen toimijoiden näkökulmasta mahdollista 
+toteuttaa, kun taas pienet toimijat toivoivat sidosryhmähaastatteluissa julkisesti toteutettua 
+käytön aikaista latausta toimintaedellytystensä tueksi. Useat toimijat toivoivat, että HSL ei 
+ohjaa markkinaa kumpaankaan suuntaan (varikkolataus vs. käytön aikainen lataus), vaan 
+mahdollistaa molemmat sähköbussiliikenteen latauksen toteutustavat ja jättää asian liiken-
+nöitsijöiden päätettäväksi kilpailutuksessa. 
+ 
+Erityisesti sähköbussien käytön aikaista latausta tarvitaan joidenkin toimijoiden mukaan tie-
+tyissä ajo-olosuhteissa (esim. kylmä talvipäivä) ja lisäksi aina, kun kyseessä on iso sähkö-
+bussikalusto (esim. nivelbussit) vilkkaasti liikennöidyllä runkobussilinjalla, jossa pitkät päi-
+väsuoritteet. Sidosryhmähaastatteluissa myös isot toimijat olivat sitä mieltä, että 18-metri-
+sillä nivelbusseilla ajettavat runkolinjat jopa 20-tuntisilla päiväsuoritteilla ovat ”poikkeus 
+sääntöön”: muusta kaupunkibussiliikenteestä poiketen niissä käytön aikainen lataus lienee 
+välttämätöntä. 
+ 
+Sen lisäksi, että akkuteknologian kehitys on mahdollistanut latauksen siirtymisen enemmän 
+varikolle, puoltaa sidosryhmähaastattelujen perusteella varikkolatausta myös muun mu-
+assa selkeä vastuunjako, liikenteen järjestämisen helppous liikennöitsijöille sekä vähem-
+män häiriöherkkä liikenne. Myös osan kaupunkien toiveena on, että käytön aikaisesta la-
+tauksesta voitaisiin luopua kokonaan lähitulevaisuudessa ja siirtyä varikkolataukseen. 
+ 
+Käytön aikainen lataus ei myöskään ole aina mahdollista, koska terminaalien kapasiteetti 
+ei riitä latauksen järjestämiseen. Joidenkin liikennöitsijöiden mukaan lataus terminaalissa 
+on aiheuttanut ruuhkaa ja epäselvyyttä latauspisteiden ja lähtölaitureiden käytössä. Termi-
+naaleissa tai päätepysäkeillä latauksessa on ongelmana, että ladatessa bussit viettävät 
+siellä enemmän aikaa, ja siihen ei ole välttämättä tilaa. Terminaaleja ei ole mahdollista laa-
+jentaa, sillä ne sijaitsevat tyypillisesti ahtaissa paikoissa. Terminaaleja ei ole suunniteltu 
+siihen, että varikolle kuuluvat toiminnot siirtyisivät terminaaleihin. 
+ 
+[[page 15]]
+15 
+ 
+Sähköbussien käytön aikaisen latauksen järjestämiseen terminaaleissa tai päätepysäkeillä 
+liittyy myös muita mahdollisia ongelmia, kuten kaupunkikuva- ja rakennuslupakysymykset. 
+Sidosryhmähaastatteluissa vaihtoehtoisena ajatuksena toimijat toivat esille, että pitäisikö 
+sähköbussien latauspisteet sijoittaa mieluummin terminaalin välittömään läheisyyteen, 
+mutta ei itse terminaalialueelle. 
+Latauksen sijainti ja lataustekniikka 
+Sähköbussien akkuteknologian kehitys on siirtänyt painetta latauksen järjestämisestä pika-
+pysäköintiin tai varikolle. Yleisesti on tiedossa, että muutamissa minuuteissa tehtävä nopea 
+pikalataus ei ole tavoiteltavaa, sillä se vaatii kalustolta ja latausinfralta paljon. Useat toimijat 
+toivoivat myös operatiivisista syistä sähköbussien käytön aikaisen latauksen järjestämistä 
+muualla kuin terminaalien lähtölaitureissa. 
+ 
+Lataustekniikka jakoi haastateltavien mielipiteitä. Toisten haastateltavien mielestä panto-
+grafilataus on kuljettajille vaikea ja kaapelillakin päästään tarvittaessa suuriin lataustehoihin 
+(maksimissaan 300 kW). Sidosryhmähaastatteluiden perusteella kaapelilataus on halvem-
+paa ja luotettavampaa, kuin pantografilataus sekä vaatii vähemmän huoltoa. Toisten haas-
+tateltavien mielestä taas pantografilataus on ensisijainen ratkaisu sähköbussien käytön ai-
+kaiseen lataukseen ja myös kuljettajan kannalta helpoin. 
+ 
+Pienkalustolinjoilla pantografilataus ei ole mahdollinen, vaan lataustekniikka nyt ja tulevai-
+suudessa on kaapelilataus. Sen sijaan ratkaisu isolle sähköbussikalustolle (esim. nivelbus-
+sit) vilkkaasti liikennöidyllä runkobussilinjalla on pantografilataus. Tällöin latausajat ovat ly-
+hyet ja kuljettaja ei ole kuitenkaan nousemassa pois autosta. Kaapelilataus voidaan joissain 
+tapauksissa sisällyttää palvelusopimuksiin, jotta pantografilataukselle on tarvittaessa vara-
+vaihtoehto. 
+ 
+Haastatteluissa osa toimijoista kritisoi HSL alueella käytössä olevaa panto-up -lataustek-
+niikkaa; kaikissa busseissa on turhaan pantografi katolla, kun pantografi voitaisiin asentaa 
+ainoastaan latauspisteeseen (panto-down). Pantografi on latauspisteessä paremmin suo-
+jassa (mm. liikenteen tärinä, lika) ja vaatii vähemmän huoltoa. 
+Kilpailutuksissa määritettävät asiat 
+Sidosryhmähaastattelujen perusteella tilaajan tulisi määrittää kilpailutuksiin bussikalusto, 
+käyttövoima/päästöjen pisteyttäminen sekä liikennesuoritteeseen liittyvät asiat. Lisäksi isot 
+toimijat toivoivat, että käytettävään lataustapaan tai lataustekniikkaan ei otettaisi kilpailutuk-
+sessa kantaa, vaan asia jätettäisiin liikennöitsijöiden päätettäväksi. Sen sijaan pienet toimi-
+jat toivoivat vahvempaa ohjausta HSL:n suunnasta ja selkeitä kannanottoja kilpailutuksessa 
+esimerkiksi sen suhteen, että onko kohteeseen mahdollista tarjota lisäauto käytön aikaista 
+latausta mahdollistamaan. 
+ 
+[[page 16]]
+16 
+ 
+Toimijat olivat varsin samaa mieltä siitä, että mikäli käytön aikaista latausta tarjotaan (HSL 
+yhteistyössä latausoperaattorin kanssa) kilpailutuksissa, se tulisi tarjota optiona, jolloin lii-
+kennöitsijät voivat hyödyntää tai olla hyödyntämättä latausmahdollisuutta. Useat toimijat 
+korostivat sidosryhmähaastatteluissa, että tällöin kilpailutuksessa on ilmoitettava HSL:n yh-
+teistyössä latausoperaattorin kanssa järjestämän käytön aikaisen latauksen todelliset kus-
+tannukset liikennöitsijälle. Osa pienistä toimijoista toivoi sitovaa määritystä käytön aikaiseen 
+lataukseen/varikkolataukseen, mikä selkeyttäisi ja tasapuolistaisi heidän näkemyksensä 
+mukaan kilpailuasetelmaa. 
+ 
+Kokonaistaloudellisesti voi olla edullisinta jättää kilpailutuksessa mahdollisimman paljon jär-
+jestämistapaa auki. Bussiliikennettä kilpailutettaessa on kuitenkin huomioitava, että osaa-
+mis- ja valmiustason ero toimijoiden välillä on valtava. Liian suuret investointikustannukset 
+tai liian suuret riskit sulkevat pienet toimijat pois. 
+ 
+Sidosryhmähaastatteluissa osa toimijoista toivoi, että kilpailutuksissa suunniteltaisiin bussi-
+liikenteen kokonaisuutta tarkemmin, sen sijaan että jokainen liikennöintikohde tarkastellaan 
+yksittäin tapauskohtaisesti. Tämän tueksi osa toimijoista esitti sidosryhmähaastatteluissa 
+pidemmän aikavälin suunnitelmaa siitä, kuinka lähtölaitureiden, pikapysäköintipaikkojen ja 
+päätepysäkkien kapasiteettia käytetään tulevaisuudessa kaikkialla HSL-alueella. 
+  
+Sidosryhmähaastatteluissa ehdotettiin, että kilpailutuksessa voitaisiin huomioida liikennöin-
+nin aikaisen ympäristökuormituksen lisäksi myös sähköbussien ja sähköbussin akkujen val-
+mistuksen aikainen ympäristökuormitus ja eettisyys. Osa tilaajista maailmalla on määrittä-
+nyt esim. maksimiakkukokoa tai lataustapaa. 
+Hyväksi koettavat sopimusmallit 
+Suurin osa toimijoista on sitä mieltä, että 7+3-vuotiset sopimukset ovat toimivia ja riittävän 
+pitkiä sähköbussien tuomiseksi liikenteeseen. Lataus- ja liikennöintisopimuskausien on ol-
+tava saman pituisia (sopimus + optiovuodet). Osa toimijoista toivoi yli 10 vuoden sopimus-
+kausia, mutta pitkien sopimusten osalta ongelmalliseksi voi muodostua esimerkiksi akku-
+teknologian käyttöikä. 
+ 
+Sidosryhmähaastatteluissa toivottiin bussien käyttöiän pidentämistä. Nykyään bussit pitää 
+poistaa liikenteestä 16 vuoden käytön jälkeen, mutta sähköbussit ovat huoltovapaampia ja 
+niiden käyttöikä on pidempi kuin dieselbusseilla. Bussien käyttöikää koskevaan toiveeseen 
+on jo HSL:n puolesta reagoitu. Tarjouskilpailusta 53/2021 alkaen sähköbussien käyttöikä 
+on kirjattu seuraavasti; kun uutena HSL:n liikenteeseen hankitun sähköbussin ensirekiste-
+röinnistä tulee täyteen 16 vuotta, hyväkuntoinen bussi voidaan hyväksyttää tilaajalla. Tilaaja 
+voi asettaa rajoituksia yli 16-vuotiaan sähköbussin käytölle. Sähköbussien käyttöikää voi-
+daan pidentää enintään 20 vuoteen. 
+ 
+Sidosryhmähaastatteluiden perusteella latauspisteet tulisi tarjota latauspalveluna sopimus-
+kaudelle, jonka jälkeen latausoperaattori vie laturit mukanaan. Lataustekniikka 
+[[page 17]]
+17 
+ 
+todennäköisesti kehittyy niin paljon, ettei laitteilla ole enää käyttöikää sopimuskauden jäl-
+keen. Latausjärjestelmän osalta pidempi-ikäistä on kuitenkin perussähköinfra (mm. kaape-
+loinnit, muuntajat, pääsähkökeskukset), joka ei ole helposti siirrettävissä.  
+Vastuu latauksen järjestämisestä 
+Latauksen järjestämisvastuun osoittaminen (HSL:lle vs. liikennöitsijälle) jakoi haastatelta-
+vien mielipiteitä. Espoon ja Vantaan kaupunkien mielestä HSL:n tulee aina lähtökohtaisesti 
+vastata sähköbussien käytön aikaisen latauksen järjestämisestä, kun taas Helsingin kau-
+pungin mielestä myös liikennöitsijä voi jossakin tapauksissa hoitaa latauksen. Osa isoista 
+liikennöitsijöistä on valmiita järjestämään myös itse sähköbussien käytön aikaisen latauk-
+sen, kun taas pienten liikennöitsijöiden toimintaedellytysten varmistamiseksi sähköbussien 
+latauksen tulisi olla HSL:n järjestämää.  
+ 
+Toisaalta myös osa isoista toimijoista näkee ainoana oikeana ratkaisuna HSL:n järjestämän 
+sähköbussien käytön aikaisen latauksen. Joidenkin toimijoiden mukaan liikennöitsijän jär-
+jestämä lataus aiheuttaisi kyseiselle liikennöitsijälle kilpailuetua ja vääristäisi kilpailutilan-
+netta. Osa haastateltavista näki, että jos liikennöitsijän annetaan itse järjestää lataus, vä-
+hintään sähköliittymän tulisi olla julkisen tahon (HSL/kaupunki) omistuksessa, jotta kilpailua 
+vääristävää yksinoikeutta sähköliittymään ei muodostu. Myös erään toimijan mielestä yksi 
+mahdollinen malli on se, että julkisen tahon (HSL/kaupunki) toimesta järjestettäisiin sähkö-
+bussien latauksen perusinfraa (kaapeloinnit, muuntajat jne.) ja latausinfran järjestäisi liiken-
+nöitsijä. Toinen toimija toi esille, että jos HSL haluaa, että liikennöitsijä jossakin kohteessa 
+järjestää latauksen itse, tulisi varata enemmän aikaa kilpailutukseen ja lisäksi kilpailutuksen 
+ja liikennöinnin käynnistämisen väliin (lisäksi lupa-asiat kunnossa tilaajan puolelta).  
+ 
+Haastateltavat toimijat olivat joistakin asioista myös enimmäkseen samaa mieltä. Suurin 
+osa toimijoista näki, että bussiterminaaleissa sähköbussien käytön aikainen lataus tulee olla 
+HSL:n järjestämää. Suurin osa toimijoista näki myös, että liikennöitsijälle voidaan tapaus-
+kohtaisesti antaa mahdollisuus järjestää sähköbussien käytön aikainen lataus pääte-
+pysäkillä, jossa ei ole muita bussilinjoja eikä muita liikennöitsijöitä koko sopimuskauden ai-
+kana. Kaikkien toimijoiden mielestä paras malli on sellainen, jossa mahdollisimman vähän 
+erillisiä toimijoita ja dialogi toimijoiden välillä säännöllistä. Lisäksi peräänkuulutettiin kunnol-
+lista tilaajaohjausta sekä liikennöitsijöiden että latausoperattoreiden suuntaan. 
+Toiminta tilanteissa, joissa latauspalvelua ei saada järjestettyä sovitusti 
+Haastateltavien mielestä on lähtökohtaisesti pyrittävä tilanteeseen, jossa latauspalvelua ei 
+jouduta keskeyttämään sopimuskauden aikana, eikä latauspisteitä jouduta siirtämään. La-
+tauspisteiden siirtäminen ei ole halpaa eikä liikennöitsijät halua tilaajasta/kaupungista joh-
+tuvien latauspisteiden siirtojen maksajaksi. Suunnitellut muutostyöt pitäisi pystyä liikennöin-
+tisopimusten ajalta ennakoimaan, mm. aluevastuullisten liikennesuunnittelijoiden osallistu-
+misella bussiliikenteen kilpailutuksen suunnitteluun. 
+ 
+[[page 18]]
+18 
+ 
+Sidosryhmähaastatteluissa toimijat toivoivat, että muutosriskit kirjattaisiin sopimuksissa sille 
+osapuolelle, jolla on niihin todellisia vaikutusmahdollisuuksia (kaupunki tai HSL). Liikennöit-
+sijällä esimerkiksi ei ole vaikutusvaltaa katutöihin tai muutoksiin terminaaleissa/pääte-
+pysäkeillä. Kaikkeen, mikä on liikennöitsijän tiedossa tarjouslaskentavaiheessa, voidaan 
+varautua, ja kaikki, mikä ei ole liikennöitsijän tiedossa, vaikuttaa suoraan tarjouksen hinnoit-
+teluun. 
+ 
+Osa toimijoista toivoi, että jos sähköbussien käytön aikainen lataus on HSL:n yhteistyössä 
+latausoperaattorin kanssa järjestämä, latauksen vikatilanteiden ajalta ei laskutettaisi liiken-
+nöitsijää ajamattomista vuoroista ja väärän bussikaluston käytöstä. Sen sijaan selkeät sank-
+tiojärjestelmät tulisi osoittaa latausoperaattoreille. Sähköbussiliikenteen riskienhallinnassa 
+on keskeistä, että latausvarmuus taataan tarvittavilla varasuunnitelmilla. Yleisesti kuitenkin 
+luotetaan siihen, että mahdollisissa ennakoimattomissa muutostilanteissa asioista voidaan 
+sopia ja ratkaisut ovat yhdessä löydettävissä. 
+Muita havaintoja sidosryhmähaastatteluista 
+Keskustelua herätti kysymys siitä, että tulisiko HSL:n suunnitella autokiertoihin latausaikoja. 
+Nykyiset HSL aikataulut eivät mahdollista käytön aikaista latausta, mikä ohjaa osaltaan 
+isompiin akkukapasiteetteihin ja lataukseen varikolla. Mikäli autokiertoihin jätettäisiin enem-
+män aikaa lähtöjen välillä, se helpottaisi sähköbussien käytön aikaisen latauksen järjestä-
+mistä, mikä taas osaltaan ohjaa pienempiin akkukapasiteetteihin. Osa toimijoista toivoi, että 
+HSL varaisi lataukseen aikaa autokierrossa. 
+Sidosryhmätapaaminen, Helen Sähköverkko 
+Helen Sähköverkon asiantuntijoiden mukaan sähköbussien latausjärjestelmä on järkevin 
+toteuttaa kohteessa (esim. päätepysäkki) yhdellä sähköliittymällä. SFS-standardi sähkö-
+asennusten teknisistä vaatimuksista velvoittaa, että sähköliittymät rakennetaan siten, että 
+samalla tontilla tai yhtenäisellä alueella koko sähköasennus liitetään yhdellä liittymisjohdolla 
+ja saadaan erotettua yhdellä pääkytkimellä. Koko asennuksen pitää säilyä selväpiirteisenä. 
+Yhteen sähköliittymään voidaan kuitenkin toteuttaa useampi sähköbussin latauslaite. Säh-
+köliittymän omistajalla on päätösvalta sähköliittymän käytöstä ja latauslaitteiden toteutuk-
+sesta. Käytännössä tämä tarkoittaa sitä, että jos kohteessa on tarvetta useamman liiken-
+nöitsijän sähköbussin lataukselle, olisi selkeintä toteuttaa lataus julkisen toimijan toimesta 
+keskitetysti. 
+ 
+Helen Sähköverkon näkemyksen mukaan sähköliittymän ja latausjärjestelmän perussäh-
+köinfran (mm. kaapeloinnit, muuntajat, pääsähkökeskukset) kannattaisi olla julkisen tahon 
+(HSL/kaupunki) omistuksessa koko infran elinkaaren ajan. Perussähköinfran käyttöikä on 
+20–40 vuotta, eikä sitä kannata purkaa liikennöintisopimuskausien välissä. Keskitetty omis-
+tus selkeyttää infran elinkaaren aikaisien huolto-, ylläpito- ja muutostöiden hallintaa. Todet-
+takoon, että työssä haastatellut kaupungit eivät halua lisää vastuuta sähköbussien latauk-
+sesta. Tällöin sähköbussien käytön aikaisen latauksen järjestäminen jää suurelta osin 
+[[page 19]]
+19 
+ 
+HSL:n vastuulle kuitenkin niin, että liikennöitsijän on mahdollista toteuttaa latausjärjestelmä 
+yhden liikennöitsijän päätepysäkillä. Helen Sähköverkon asiantuntijat korostivat, että tässä-
+kin tapauksessa jatkumo liikennöintisopimuskausien ylitse sähköliittymän ja perussäh-
+köinfran osalta on varmistettava. 
+ 
+[[page 20]]
+20 
+ 
+4 Ehdotus sähköbussien latauksen järjestämistavaksi 
+Työssä arvioitiin sähköbussien latauksen järjestämistavan kahta eri toteutusmallia sekä nii-
+den hyviä ja huonoja puolia. Työssä tarkasteltavat sähköbussien käytön aikaisen latauksen 
+järjestämistavat olivat seuraavat: 
+- HSL yhteistyössä latausoperaattorin kanssa järjestää latauksen tai 
+- liikennöitsijä järjestää sähköbussien latauksen. 
+ 
+Työssä käytön aikaisella latauksella tarkoitetaan liikennöintipäivän aikana julkisessa kau-
+punkitilassa tapahtuvaa sähköbussien latausta. Työssä arvioitiin edellä mainittujen latauk-
+sen järjestämistapojen soveltuvuutta bussiterminaaliin, usean liikennöitsijän käyttämälle 
+päätepysäkille ja yhden liikennöitsijän käyttämälle päätepysäkille. 
+ 
+Latauksen järjestämisen lähtökohtina ovat sähköbussien ja HSL-alueen ominaisuudet. 
+Viime aikoina sähköbussien akkukapasiteetti on suurentunut ja toimintamatka pidentynyt, 
+minkä seurauksena lataus on siirtymässä pääosin varikolle. HSL-alue poikkeaa monista 
+muista kansainvälisistä verrokeistaan siten, että alueella on useita pieniä bussiliikenteen 
+kilpailutuskohteita, eri liikennöitsijät operoivat samalla alueella, markkinassa on paljon pie-
+niä liikennöitsijöitä, kaupungit eivät halua lisää vastuuta sähköbussien latauksesta ja nykyi-
+set latauspalvelusopimukset sitovat HSL:n toimintaa. 
+ 
+Ennen kun lähdettiin muodostamaan ehdotusta sähköbussien käytön aikaisesta latauk-
+sesta HSL-alueella, haastateltiin kattavasti eri toimijoita (mm. liikennöitsijät, kalustovalmis-
+tajat, latausoperaattorit, kaupungit) ja lisäksi tehtiin kattava esimerkkitarkastelu sähköbus-
+siliikenteeseen Suomessa, muissa Pohjoismaissa sekä Alankomaissa. Yhteenveto sidos-
+ryhmähaastatteluista sekä muiden suomalaisten kaupunkiseutujen ja ulkomaisten esimerk-
+kitarkastelujen keskeisimmät tulokset on esitetty raportin luvuissa 1-3. 
+ 
+Seuraavassa on esitetty työn tuloksena syntynyt ehdotus sähköbussien latauksen järjestä-
+mistavaksi HSL-alueella. 
+4.1 Latauksen järjestämisen periaatteet 
+Pääperiaatteena on bussien lataaminen lähtökohtaisesti vain varikoilla. Työssä on tunnis-
+tettu tilanteita, jolloin sähköbusseja on tarve ladata myös päivän aikana. Käytön aikaista 
+latausta tarvitaan bussilinjoilla, joiden päiväsuorite on liian pitkä pelkällä varikkolatauksella 
+liikennöitäväksi. Käytön aikainen lataus tarjotaan bussiliikenteen kilpailutuksen optiona, jota 
+liikennöitsijät voivat hyödyntää tai olla hyödyntämättä. Tarjottaessa käytön aikaista latausta 
+kaupungit vastaavat lupaprosesseista ja maankäyttösopimuksista, mutta latauksen muusta 
+suunnittelusta, rakentamisesta ja operoinnista vastaa tapauskohtaisesti joko liikennöitsijä 
+tai HSL yhteistyössä latausoperaattorin kanssa. Seuraavassa kuvassa on esitetty sähkö-
+bussien latauksen järjestämisen periaatteet. 
+[[page 21]]
+21 
+ 
+ 
+Kuva 4. Latauksen järjestämisen periaatteet. 
+4.2 Käytön aikaisen latauksen järjestämistapa 
+Latauksen järjestämistapaan vaikuttaa, millaisessa ympäristössä sähköbusseja ladataan. 
+Jos busseja ladataan päätepysäkillä, joka on vain yhden liikennöitsijän käytössä ja jossa ei 
+ole ennakoituja maankäytön muutoksia sopimuskauden aikana, latauksen järjestämisestä 
+voi vastata liikennöitsijä (tai HSL yhteistyössä latausoperaattorin kanssa). Jos busseja la-
+dataan usean liikennöitsijän käyttämällä päätepysäkillä tai bussiterminaalissa, latauksen 
+järjestämisestä vastaa HSL yhteistyössä latausoperaattorin kanssa. Seuraavassa kuvassa 
+on esitetty sähköbussien käytön aikaisen latauksen järjestämistapa. 
+ 
+ 
+Kuva 5. Käytön aikaisen latauksen järjestämistapa. 
+
+[[page 22]]
+22 
+ 
+Käytön aikainen lataus järjestetään ensisijaisesti pantografilatauksena bussien pika-
+pysäköintipaikoilla. Liikennöitsijän järjestämän käytön aikaisen latauksen osalta määrite-
+tään bussiliikenteen kilpailutuksessa mm. latauksen sijainti ja lataustekniikka. Sähköbus-
+sien latausinfrastruktuurin käyttö julkisessa kaupunkitilassa mahdollistetaan koko sen elin-
+kaaren ajan määrittämällä, että ainakin sähköliittymä ja perussähköinfra (mm. kaapeloinnit, 
+muuntajat, pääsähkökeskukset) siirtyvät seuraavalle liikennöitsijälle/latausoperaatto-
+rille/HSL:lle sopimuskauden päätyttyä. HSL:n järjestämässä käytön aikaisessa latauksessa 
+latausoperaattorin, liikennöitsijän ja kalustovalmistajan välisen yhteistyön toimivuus varmis-
+tetaan säännöllisellä vuoropuhelulla. 
+ 
+Lähtökohtaisesti mahdollisuus sähköbussien käytön aikaiseen lataukseen tarjotaan vain 
+bussilinjoilla, joiden päiväsuorite on liian pitkä pelkällä varikkolatauksella liikennöitäväksi. 
+Työn seuraavissa vaiheissa on pyritty tunnistamaan päiväsuoritteeltaan pitkiä ja käytön ai-
+kaista latausta todennäköisimmin tarvitsevia bussilinjoja. Tämän perusteella on muodos-
+tettu karkea arvio sähköbussiliikenteen käytön aikaisesta lataustarpeesta (bussiterminaalit, 
+päätepysäkit) HSL-alueella. Tarkastelun tulokset on esitetty raportin luvussa 6. Lisäksi to-
+dettakoon, että sähköbussien latauksen keskittyessä enenevissä määrin varikoille tulee jul-
+kisen tahon (HSL/kaupunki) osaltaan mahdollistaa riittävä sähköverkon kapasiteetti varik-
+koalueilla. 
+ 
+HSL-alueella on tärkeää tarjota tasapuolinen bussiliikenteen kilpailutus ja markkina, jossa 
+myös pienillä liikennöitsijöillä on toimintaedellytyksiä. Pienten liikennöitsijöiden huomioi-
+miseksi ja toimintaedellytysten mahdollistamiseksi ehdotetaan, että bussiliikenteen kilpailu-
+tuksissa HSL tarjoaa optiona tilaajan järjestämää käytön aikaista latausta myös joissakin 
+pienissä kilpailutuskohteissa. Latausmahdollisuus bussiterminaalissa tai päätepysäkillä tar-
+jotaan optiona, jolloin liikennöitsijät voivat sen hyödyntää tai olla hyödyntämättä. Lisäksi 
+latauksen järjestämisen hintataso on oltava ennen bussiliikenteen kilpailutusta tiedossa ja 
+todelliset kustannukset on ilmoitettava ja allokoitava liikennöitsijän maksettavaksi. 
+4.3 Järjestämistapojen hyvät ja huonot puolet 
+Molemmissa, liikennöitsijän järjestämässä latauksessa ja HSL:n yhteistyössä latausope-
+raattorin kanssa järjestämässä latauksessa on hyvät ja huonot puolensa. HSL:n järjestä-
+män latauksen merkittävimmät hyvät puolet ovat se, että päätösvalta on julkisella taholla ja 
+se, että lähtökohdat sähköbussien lataukselle ovat tasapuoliset kaikille toimijoille (riippu-
+matta liikennöitsijän tai kalustotoimittajan koosta). Liikennöitsijän järjestämän latauksen 
+merkittävin hyvä puoli on se, että liikennöitsijä hoitaa kaiken eli molemmat liikennöinti ja 
+lataus ovat yhden toimijan vastuulla. 
+ 
+HSL:n järjestämässä sähköbussien käytön aikaisessa latauksessa merkittävin huono puoli 
+taas on se, että vastuu liikennöinnistä ja latauksesta jakautuu kahdelle eri toimijalle. Tällöin 
+liikennöitsijä vastaa liikennöinnistä ja latausoperaattori latauspalvelusta, minkä on todettu 
+vaikeuttavan mm. poikkeustilanteiden hallintaa. Liikennöitsijän järjestämän latauksen mer-
+kittävimmät huonot puolet ovat se, että liikennöitsijän alihankintaketjut latauksen 
+[[page 23]]
+23 
+ 
+järjestämisessä voivat olla pitkiä ja osaaminen hajautettua. Tämä työllistää enemmän kau-
+punkeja, kun ei ole yhtä rajapintaa liikennöitsijän suuntaan. Lisäksi pienten liikennöitsijöiden 
+toimintamahdollisuudet heikkenevät, kun heillä ei ole rahoituksellisesti, eikä välttämättä 
+osaamisenkaan puolesta samanlaisia mahdollisuuksia latauksen järjestämiseen kuin isoilla 
+liikennöitsijöillä. 
+Keskeisimmät hyvät puolet HSL:n ja latausoperaattorin järjestämässä latauksessa:  
++ narut ovat HSL:n käsissä (mm. mahdolliset muutostarpeet) 
++ tasapuolinen kaikille liikennöitsijöille 
++ latauksen toimintavarmuus hyvä (latausoperaattoreiden sanktiot kovat, jos lataus ei 
+toimi) 
++ latausoperaattorilla intressi kaikkien liikennöitsijöiden palvelemiseen (esim. varau-
+tuminen ennakkoon, yhteiskäyttöisyys) 
++ latausoperaattoreilla intressi latauspalvelun kehittämiseen 
+Keskeisimmät huonot puolet HSL:n ja latausoperaattorin järjestämässä latauksessa: 
+− liikennöitsijä vastaa vain sähköbussiliikenteestä ja latausoperaattori vastaa vain la-
+tauspalvelusta 
+− liikennöitsijä ei halua maksumieheksi, jos latauspalvelu ei toimi sovitusti 
+− poikkeustilanteiden hallinta haastavampaa (useita toimijoita, vastuutahoa vaikea 
+määrittää) 
+− latauksen järjestäminen mahdollisesti kalliimpaa 
+Keskeisimmät hyvät puolet liikennöitsijän järjestämässä latauksessa: 
++ molemmat liikennöinti ja lataus yhden toimijan vastuulla 
++ liikennöitsijä hoitaa kaiken, ei välikäsiä 
++ liikennöitsijällä enemmän työkaluja hoitaa poikkeustilanteet, kun vastaa kokonaisuu-
+desta 
++ latauksen järjestäminen mahdollisesti halvempaa (mm. mittakaavaetu) 
++ HSL:llä yksi asia vähemmän huolehdittavana 
+Keskeisimmät huonot puolet liikennöitsijän järjestämässä latauksessa: 
+− liikennöitsijän alihankintaketjut voivat olla pitkiä ja osaaminen hajautettua 
+− työllistää enemmän kaupunkeja (ei yhtä rajapintaa liikennöitsijän suuntaan mm. 
+sähkösuunnittelu, laitetoimittaja, latausoperaattori) 
+− pienten liikennöitsijöiden toimintamahdollisuudet heikkenevät 
+− liikennöitsijällä intressi vain oman liikenteensä hoitamiseen (esim. ei yhteiskäyttöpo-
+tentiaalia) 
+− latauksen toimintavarmuudesta ei ole vielä tietoa 
+ 
+[[page 24]]
+24 
+ 
+5 Latauksen yhteiskäyttöpotentiaali 
+Työssä tehtiin asiantuntija-arvio siitä, minkälaista yhteiskäyttöpotentiaalia käytännössä on 
+bussiterminaalien ja päätepysäkkien latauspisteillä niin liikennöitsijöiden kesken kuin mui-
+denkin toimijoiden kesken. Yhteiskäyttöisyyden mahdollisuuksia arvioitiin tilanteessa, jossa 
+HSL yhteistyössä latausoperaattorin kanssa järjestää sähköbussien käytön aikaisen latauk-
+sen ja tilanteessa, jossa liikennöitsijä järjestää sähköbussien latauksen. Ensin on esitetty 
+sidosryhmähaastattelujen keskeisin anti latauksen yhteiskäyttöpotentiaalista ja sen jälkeen 
+asiantuntija-arvio asiasta. 
+ 
+Haastateltujen toimijoiden mielestä latauspaikkojen yhteiskäyttöisyyttä on hienoa tavoitella, 
+varsinkin kun HSL:n aikataulusuunnittelu on koordinoitua koko seudun tasolla. Toisaalta 
+toimijat olivat epävarmoja siitä, että miten latauspaikkojen yhteiskäyttöisuus käytännössä 
+operatiivisesti mahdollistettaisiin. 
+ 
+Haastatellut toimijat olivat lähtökohtaisesti sitä mieltä, että yhteiskäyttöpotentiaalia ei ole 
+muiden toimijoiden (mm. jäte- tai jakeluautot) välillä ainakaan terminaalialueella, koska ter-
+minaalialueet ovat ahtaita, ja bussien aikataulut ovat tiukkoja. Muiden toimijoiden lataus 
+bussien ollessa varikolla yöllä tai ajossa ruuhka-aikana saattaisi olla teoriassa mahdollista, 
+mutta aikaikkunat ovat kovin pieniä. 
+ 
+Sidosryhmähaastatteluissa tuotiin esille, että terminaalin viereen voisi olla mahdollista ra-
+kentaa sivummalle latauslaitteita yhteiskäyttöön. Tällaiset terminaalin sivuilla olevat ”lataus-
+pysäköintialueet” voisivat myös ylipäätään mahdollistaa käytön aikaisen latauksen ruuh-
+kaisten terminaalien yhteydessä. Latauspysäköintialueella voisi olla taukotilat bussikuljetta-
+jille varikon tapaan. Autoja ladattaisiin silloin kun auto muutenkin seisoo ja samalla kuljettaja 
+voisi pitää lakisääteisen taukonsa (pidempiaikainen lataus vähintään 30 min). Todettakoon, 
+että tässä työssä ei ole tarkasteltu sähköbussien latausta tai latauksen yhteiskäyttöpotenti-
+aalia mahdollisilla latauspysäköintialueilla. VTT on tehnyt erillisen selvityksen keväällä 2021 
+aiheeseen liittyen. 
+ 
+Haastatellut toimijat olivat eri mieltä liikennöitsijöiden välisestä yhteiskäyttöpotentiaalista. 
+Osa ei nähnyt lainkaan yhteiskäyttöpotentiaalia, sillä liikennöitsijöiden tarve latauksella kes-
+kittyy samoihin aikoihin, jolloin hallintaoikeuden jakaminen olisi hyvin hankalaa. Vaikka la-
+tauspaikan hallintaoikeus olisi mahdollista jakaa, vikatilanteissa yhden liikennöitsijän ongel-
+mat heijastuisivat myös toisen liikenteeseen ja latausvuorojen valvominen olisi hankalaa. 
+ 
+Toisaalta osa haastateltavista näki latauksen yhteiskäytön liikennöitsijöiden välillä ehkä 
+mahdollisena, jos aikataulut pystyttäisiin suunnittelemaan riittävän väljiksi tai jos latauspaik-
+koja olisi riittävästi tarpeeseen nähden. Yksi mahdollisuus olisi jakaa lataustehoa liikennöit-
+sijöille niin, että latauspaikka olisi jokaiselle liikennöitsijälle oma, vaikkakin latausvirtaa syö-
+tettäisiin samasta tehoyksiköstä. 
+ 
+[[page 25]]
+25 
+ 
+Sidosryhmähaastatteluissa käydyn keskustelun pohjalta sekä asiantuntija-arviona voidaan 
+todeta, että bussiterminaaleissa ja päätepysäkeillä järjestetyllä latauksella ei ole yhteiskäyt-
+töpotentiaalia muiden toimijoiden (mm. jäte- tai jakeluautot) kanssa. Teoreettiset aikaikku-
+nat yhteiskäyttöiselle lataukselle ovat pieniä, eikä muut toimijat voi sovittaa päivärytmiään 
+HSL:n bussiliikenteen tarpeiden mukaisesti. Lisäksi bussiterminaalien ja päätepysäkkien 
+ensisijainen käyttötarkoitus HSL-alueella on bussien liikennöinti. 
+ 
+Yhteiskäyttöpotentiaalia myöskään liikennöitsijöiden välillä ei ole olemassa tilanteessa, 
+jossa liikennöitsijä järjestää käytön aikaisen latauksen. Liikennöitsijällä on tällöin omistusoi-
+keus sähköliittymään ja latausjärjestelmään sekä intressi vain oman liikenteensä hoitami-
+seen. 
+ 
+Lopputuloksena voidaankin todeta, että yhteiskäyttöpotentiaalia voi mahdollisesti olla aino-
+astaan liikennöitsijöiden välillä tilanteessa, jossa HSL yhteistyössä latausoperaattorin 
+kanssa järjestää sähköbussien käytön aikaisen latauksen. Tällöinkin on hyvin epävarmaa, 
+miten latauksen yhteiskäyttöisuus käytännössä operatiivisesti mahdollistetaan ja tiedetään, 
+että osa toimijoista vastustaa latauksen yhteiskäyttöä. Ristiriitoja voi aiheutua esimerkiksi 
+tilanteissa, joissa toinen liikennöitsijä ei yhtä tarkasti noudata sopimusvelvoitteita ja hyväk-
+syy itselleen enemmän pieniä myöhästymisiä. Tällöin myöhästymistapauksissa saatettai-
+siin aiheuttaa latauspaikan varaamisella myös toiselle liikennöitsijälle myöhästyminen aika-
+taulusta tai esimerkiksi kuljettajien taukoja ei voitaisi toteuttaa suunnitellusti. 
+ 
+Todennäköisimmin yhteiskäyttö voitaisiin mahdollistaa niin, että kaikille liikennöitsijöille olisi 
+erilliset latauspaikat (ei kiistaa hallintaoikeudesta) ja lataustehoa jaettaisiin näiden erillisten 
+latauspaikkojen välillä. Tässäkin tapauksessa haasteita muodostuu mm. lataustehon jaka-
+misen priorisoinnista ja kustannusjaosta. Latausjärjestelmän älykkyydellä ja latausoperaat-
+torin palveluohjauksella haasteet voitaisiin mahdollisesti saada kuitenkin ratkaistua. 
+ 
+Tässä työssä ei erityisesti suositella yhteiskäyttöä, mutta ei voida myöskään täysin poissul-
+kea sen mahdollisuutta. Todettakoon, että ennen sähköbussien latauksen yhteiskäytön 
+mahdollista toteutusta tulee HSL:llä olla pidemmän aikavälin suunnitelma ja kokonaiskuva 
+sähköbussilinjoista ja sähköbussien lataustarpeista bussiterminaaleissa ja päätepysäkeillä. 
+Tällöin mahdollinen tuleva latauksen yhteiskäyttö voidaan huomioida jo bussiliikenteen kil-
+pailutuksessa. Lisäksi HSL:n tulee määrittää ainakin sähköbussien käytön aikaisen latauk-
+sen yhteiskäyttöön liittyen lataustehon jakamisen priorisoinnin ja liikennöitsijöiden kustan-
+nusjaon periaatteet. Lisäksi liikennöintisopimuksissa tulee olla tarkat määritykset latauksen 
+yhteiskäytölle nyt ja tulevaisuudessa. 
+ 
+[[page 26]]
+26 
+ 
+6 Linjasto- ja kapasiteettitarkastelut 
+6.1 Linjastotarkastelu 
+Työssä muodostettiin karkea suuntaa antava arvio sähköbussiliikenteen käytön aikaisesta 
+lataustarpeesta (bussiterminaalit, päätepysäkit) HSL-alueella. Aikaisemmin sähköbussien 
+käytön aikainen lataustarve on arvioitu tapauskohtaisesti kilpailukierroksittain.  
+ 
+Linjastotarkastelun lähtökohtana on, että käytön aikaista latausta tarvitaan kaksiakselisen 
+kaluston ja telibussikaluston linjoilla, kun kaluston keskimääräinen päiväsuorite on yli 300 
+km sekä nivelbussilinjoilla, kun kaluston keskimääräinen päiväsuorite on yli 200 km. Linjas-
+totarkastelun lähtötietoina on käytetty HSL:n GTFS-aineistosta bussilinjojen pituuksia ja 
+lähtömääriä sekä Arttu Kuukankorven paikallisliikennesivujen automäärätietoja. Yhdistä-
+mällä edellä mainitut tiedot on laskettu yksittäisten linjojen tai yhdistettyjen autokiertojen 
+linjakokonaisuuksien kaluston keskimääräinen päiväsuorite, jota verrataan tarkastelun läh-
+tökohtaan. Tarkastelussa on mukana linjojen kaikki kirjainvariantit, vaikka näitä ei liikennöi-
+täisi kaikkina päivinä. Tarkastelun tulos, eli kaluston jakautuminen linjojen keskimääräisen 
+päiväsuoritteen mukaan, on esitetty seuraavassa kuvassa.  
+ 
+ 
+Rajanveto todennäköisesti ja mahdollisesti käytön aikaista latausta tarvitsevien linjojen vä-
+lillä on hankalaa, sillä suuresta keskimääräisestä päiväsuoritteesta huolimatta kohteen/lin-
+jan sisällä voi olla mahdollista järjestää sähköbussiliikenne pelkällä varikkolatauksella. Pää-
+tös lataustavasta riippuu keskimääräisen päiväsuoritteen lisäksi myös autokierroista ja ai-
+kataulurakenteesta sekä kilpailukohteen koosta ja rakenteesta. Vaikka yksittäistä linjaa 
+Kuva 6. Käytön aikaista latausta tarvitsevan kaluston määrä kaikesta HSL:n bussikalus-
+tosta. Tarkastelu sisältää kaiken nykyisen (talvikausi 2020-2021) liikenteen. 
+[[page 27]]
+27 
+ 
+liikennöitäessä olisi tarve käytön aikaiselle lataukselle, voi samassa kohteessa olla ruuhka-
+autoja, joiden ansiosta varikkolataus on toteutettavissa. Tarkastelussa tätä epävarmuutta 
+on kuvattu erillisellä vyöhykkeellä (päiväsuorite 250–300 km), joka on lisätty alkuperäisten 
+lähtökohtien rinnalle. Asetelma on myös mahdollista kääntää toisin päin: pitkät linjat voi olla 
+mahdollista ajaa varikkolatauksella, mikäli kohteessa on ruuhkabussikalustoa, joka mah-
+dollistaa riittävästi ja riittävän pitkiä päivätaukoja.  
+ 
+Tämän tarkastelun perusteella todennäköisesti käytön aikaista latausta tarvitsevia linjoja 
+ovat reitiltään pitkät linjat HSL-alueen reuna-alueille (Kirkkonummen linjat 171, 173, 174, 
+243, 901, 908 ja 911, Pohjois-Espoon linjat 244, 245, 246, 348 ja 582, Keravan linjat 641, 
+738, 972, 973, 978 ja 963, Sipoon linjat 785, 786, 787, 788, 841 ja 985), tiheästi liikennöi-
+tävät pitkät seudulliset poikittaislinjat ja säteittäiset linjat (Helsingin, Espoon ja Vantaan vä-
+liset pitkät seudulliset poikittaislinjat 533, 553, 560, 562, 576 ja 587 ja Helsingin keskustasta 
+lähtevät säteittäiset linjat 411, 415, 421, 431, 436, 611, 722, 724, 731 ja 739). Poikkeuksia 
+edellisiin ovat muutamat lyhyet, tiheästi liikennöitävät liityntälinjat, joita liikennöidään tiheästi 
+koko päivän ja joilla kertyy suuri päiväsuorite kutakin autoa kohden (Myyrmäen liityntälinja 
+335, metron liityntälinjat 90, 93, 96, 104 ja 159)  
+Nivelbussilinjat 
+Useimmat tulevat nivelbussilinjat ovat runkolinjoja, jotka ovat usein pitkiä, joilla on tiheä 
+liikenne läpi päivän ja joiden liikennöintiajat ovat laajoja. Nivelbussiinjoilla on muita linjoja 
+vähemmän ruuhkakalustoa ja päivätaukoja sekä muita linjoja enemmän suoritteita. Nämä 
+reunaehdot johtavat siihen, että pääsääntöisesti tulevien nivelbussilinjojen kaluston keski-
+määräinen päiväsuorite on yli 200 km, ellei runkolinja ole erityisen lyhyt ja todella ruuhka-
+painottunut. Tarkastelun perusteella on suositeltavaa, että lähtökohtaisesti kaikille nivelsäh-
+köbussilinjoille tarjotaan/mahdollistetaan käytön aikainen lataus. 
+Terminaalikohtainen tarkastelu 
+Terminaalikohtainen tarkastelu tehtiin kaikkien HSL:n bussiliikenteen päätepysäkkien 
+osalta (179 kpl). Terminaalitarkastelussa muodostettiin karkea suuntaa antava arvio säh-
+köbussiliikenteen käytön aikaisen lataustarpeen jakautumisesta bussiterminaaleihin ja pää-
+tepysäkkeihin HSL-alueella. Terminaalitarkastelussa on huomioitu vain karkealla tarkkuu-
+della kalustomäärän jakautuminen usean linjan kohteessa, jossa autokierrot ovat yhdistet-
+tyjä. Kalusto on jaettu linjojen yhteistä terminaalia vastakkaisille päätepysäkeille pääte-
+pysäkkien määrän mukaan kaavalla päätepysäkin kalustomäärä = sinne liikennöivän koh-
+teen automäärä / kohteen yhteisen päätepysäkin vastakkaisten päätepysäkkien määrä. 
+Seuraavassa kuvassa on esitetty ne päätepysäkit/terminaalit, joissa liikennöi yli 10 bussia 
+päivittäin. Liitteessä 4 on esitetty terminaalikohtaisen tarkastelun tuloksia tarkemmin. 
+[[page 28]]
+28 
+ 
+ 
+Kuva 7. HSL:n bussiterminaalien automäärät lataustarpeen mukaan. Kuvassa on esitetty 
+yli 10 auton terminaalit ja päätepysäkit. 
+
+[[page 29]]
+29 
+ 
+Tämän tarkastelun perusteella tarve käytön aikaiselle lataukselle ei kohdistu tasaisesti ter-
+minaalien välille. Suurin tarve sähköbussien käytön aikaiselle lataukselle on Matinkylässä, 
+Myyrmäessä, Rautatientorilla, Tikkurilassa, Elielinaukiolla/Kampissa ja Espoon keskuk-
+sessa. Käytön aikaiselle lataukselle on tarvetta useissa terminaaleissa, joihin päättyy pitkiä 
+linjoja tai runkolinjoja, kun taas muualla sille ei ole välttämättä lainkaan tarvetta. 
+Keskeiset johtopäätökset 
+Tarkastelun lähtökohtien ja lähtötietojen puitteissa voi määrittää kolmen kohdan nyrkki-
+säännön: käytön aikaista latausta tarvitaan nivel(runko)bussilinjoilla, C/D-vyöhykkeiden pit-
+känmatkaisilla linjoilla ja pitkillä sekä tiheästi kulkevilla ABC-vyöhykkeen linjoilla. Käytön 
+aikaisen latauksen tarve ei kohdistu tasaisesti bussiterminaaleihin. Niihin terminaaleihin, 
+joihin päättyy em. nyrkkisäännön liikennettä, lähes kaikki liikenne tarvitsee käytön aikaista 
+latausta, kun taas muualla ei ole välttämättä lainkaan tarvetta käytön aikaiselle lataukselle.  
+ 
+Yli puolella HSL:n bussiliikenteestä ei ole tarvetta käytön aikaiselle lataukselle (noin 650 
+autoa). Mahdollinen tarve lataukselle on noin neljänneksellä kalustosta, todennäköinen 
+tarve noin kuudenneksella kalustosta. Kun varikkoladattavien kaksiakselisten ja telibussien 
+päiväsuorite kasvaa 300 km -> 350 km, tarve käytön aikaiselle lataukselle vähenee murto-
+osaan nykyisestä. 300 km toimintasäteellä tarve käytön aikaiselle lataukselle on HSL-alu-
+eella noin 200 autolla, kun taas 350 km toimintasäteellä vain noin 30 autolla.  
+ 
+Uusien 250–300 km päiväsuoritteisten kohteiden linjojen kilpailutuksen ja suunnittelun yh-
+teydessä on erikseen varmistettava mahdollisuus liikennöidä ilman käytön aikaista latausta. 
+Tarvetta ei todennäköisesti ole, mutta tämä edellyttää kohteiden suunnittelua siten, että 
+kohteen sisällä liikennöitsijän on mahdollista toteuttaa kaikki autokierrot alle 300 km pitkinä. 
+Tarkastelun perusteella on suositeltavaa, että bussiliikenteen tulevia kilpailutuskohteita 
+muodostaessa HSL pyrkii yhdistämään linjoja varikkoladattavalle sähköbussiliikenteelle 
+suotuisiksi kohteiksi niin, että kohteessa on sopivassa suhteessa kokopäivä- ja ruuhkabus-
+silinjoja. 
+6.2 Kapasiteettitarkastelut 
+Työssä selvitettiin, miten sähköbussien käytön aikainen lataus vaikuttaa bussiterminaalien 
+ja päätepysäkkien liikenteelliseen kapasiteettiin. Vaikutuksia arvioitiin esimerkkitarkastelu-
+jen kautta. Esimerkkitarkasteluun valituista bussiterminaaleista (Leppävaara, Matinkylä) 
+tehtiin herkkyystarkasteluja erilaisilla skenaarioilla (mm. sähköbussien määrä, lataustapah-
+tuman kesto) pohjautuen oikeisiin aikataulutietoihin. Lisäksi esimerkkitarkasteluiden tulok-
+sista johdettiin yleistettyjä tulkintoja, joita voidaan soveltaa laajemminkin HSL-alueen bus-
+siterminaaleissa ja päätepysäkeillä. 
+Lähtökohdat 
+Tarkastelu on teoreettinen ja sen tulokset suuntaa antavia. Leppävaaran ja Matinkylän bus-
+siterminaalien osalta tarkasteltiin aamu- ja iltapäiväruuhkan välistä aikaa arkena klo 10-13. 
+[[page 30]]
+30 
+ 
+Esimerkkitarkasteluissa käytön aikaisen latauksen mahdolliset lisäbussien tarpeet katetaan 
+hyödyntämällä ruuhkabusseja. Lisäbussien tarvetta ei täten synny linjan/kohteen autojen 
+kokonaismäärää laskettaessa, vaan ruuhkabussien liikennöintiaikaa laajennetaan katta-
+maan myös päivätuntien liikennettä. Tarkastelussa on huomioitu aikataulun mukaiset bus-
+sien saapumis- ja lähtöajat terminaalista ja oletettu, että bussit saapuvat aikataulun mukai-
+sesti ajallaan bussiterminaaliin. Lisäksi on oletettu, ettei kuljettajien lounastaukoja tai muita 
+pitkiä taukoja pidetä bussiterminaalien pikapysäköintipaikoilla. 
+ 
+Leppävaaran bussiterminaalin esimerkkitarkastelun lähtökohtana on bussiliikenteen auto-
+kierrot talvikaudella 2019-2020. Matinkylän bussiterminaalin esimerkkitarkastelun lähtökoh-
+tana on bussiliikenne Länsimetron jatkeen aloitustilanteessa. Autokiertojen yksityiskohtia 
+molemmissa esimerkkitarkasteluissa on kuitenkin osittain sovellettu yleisemmälle tasolle. 
+ 
+Esimerkkitarkasteluun valituista bussiterminaaleista (Leppävaara, Matinkylä) tehtiin herk-
+kyystarkasteluja erilaisilla skenaarioilla. Tarkasteluissa verrattiin keskenään kolmea eri ske-
+naariota (VE0+, VE1 ja VE2) ja niiden vaikutuksia Leppävaaran ja Matinkylän bussitermi-
+naalien pikapysäköintipaikkojen tarpeeseen. VE0+ skenaariossa on tarkasteltu bussiliiken-
+nettä ilman käytön aikaista latausta. VE1 skenaariossa on tarkasteltu bussiliikennettä niin, 
+että terminaalista liikennöivien bussien kokonaismäärästä noin 10 % on käytön aikaista la-
+tausta tarvitsevia sähköbusseja. VE2 skenaariossa on tarkasteltu bussiliikennettä niin, että 
+terminaalista liikennöivien bussien kokonaismäärästä noin 50 % on käytön aikaista latausta 
+tarvitsevia sähköbusseja. Molemmissa VE1 ja VE2 skenaarioissa latausaika on noin 20 
+min/bussi/latauskerta. 
+Case Leppävaara 
+VE1 skenaariossa Leppävaarasta lähtevän bussiliikenteen autoista noin 10 % tarvitsee käy-
+tön aikaista latausta. Käytön aikaista latausta tarvitsevat sähköbussit (10 kpl) on sijoitettu 
+esimerkkitarkastelussa linjalle 111. VE1 skenaariossa arkipäivänä klo 10–13 busseja oli 
+yhtäaikaisesti Leppävaaran bussiterminaalin pikapysäköinnissä enimmillään 9 kpl. 
+ 
+VE2 skenaariossa Leppävaarasta lähtevän bussiliikenteen autoista noin 50 % tarvitsee käy-
+tön aikaista latausta. Käytön aikaista latausta tarvitsevat sähköbussit (40 kpl) on sijoitettu 
+esimerkkitarkastelussa linjoille 111, 203 ja 553. VE2 skenaariossa arkipäivänä klo 10–13 
+busseja oli yhtäaikaisesti Leppävaaran bussiterminaalin pikapysäköinnissä enimmillään 12 
+kpl. 
+ 
+VE0+ skenaariossa, jossa ei ole bussien käytön aikaista latausta, arkipäivänä klo 10–13 
+busseja oli yhtäaikaisesti Leppävaaran bussiterminaalin pikapysäköinnissä enimmillään 8 
+kpl. Seuraavissa kuvissa on esitetty sähköbussien käytön aikaisen latauksen vaikutuksia 
+Leppävaaran bussiterminaalin pikapysäköintipaikkojen tarpeeseen. 
+ 
+[[page 31]]
+31 
+ 
+ 
+ 
+ 
+Kuva 8. Sähköbussien käytön aikaisen latauksen vaikutuksia Leppävaaran bussiterminaa-
+lin pikapysäköintipaikkojen tarpeeseen. Tarkastelu on teoreettinen ja sen tulokset suuntaa 
+antavia. Ylin kuva kuvaa skenaariota VE0+, keskimmäinen VE1 ja alin VE2. 
+Esimerkkitarkastelussa käytettyjen lähtökohtien ja skenaarioiden perusteella sähköbussien 
+käytön aikainen lataus (noin 20 min/bussi/latauskerta) kasvattaa Leppävaaran bussitermi-
+naalin pikapysäköintipaikojen tarvetta. Kun noin 10 % autojen kokonaismäärästä oletettiin 
+hyödyntävän käytön aikaista latausta, kasvoi teoreettinen pikapysäköintipaikkojen tarve 
+päivätuntina kahdeksasta paikasta yhdeksään paikkaan (noin 13 % kasvu). Kun noin 50 % 
+autojen kokonaismäärästä oletettiin hyödyntävän käytön aikaista latausta, kasvoi teoreetti-
+nen pikapysäköintipaikkojen tarve päivätuntina kahdeksasta paikasta kahteentoista paik-
+kaan (50 % kasvu). 
+ 
+Esimerkkitarkasteluissa huomioitiin lisäksi VE0+ skenaarion ruuhkatunnin pikapysäköinti-
+paikkojen tarve (11 paikkaa). Ruuhkatunnin tarvetta voidaan pitää terminaalin mitoituksen 
+perustana. Tällöin huomataan, että VE1 skenaarion tilanteessa pikapysäköintipaikkojen 
+määrää ei olisi tarvetta lisätä Leppävaaran bussiterminaalissa, mutta VE2 skenaarion tilan-
+teessa pikapysäköintipaikkoja tarvittaisiin 1 paikka lisää (noin 10 % kasvu). Todellisuudessa 
+pikapysäköintipaikkojen määrän lisäystarve voi olla tätä suurempi, jos esim. terminaalin pi-
+kapysäköintipaikoilla seisoo busseja kuljettajien taukojen aikana. 
+Case Matinkylä 
+VE1 skenaariossa Matinkylästä lähtevän bussiliikenteen autoista noin 10 % tarvitsee käytön 
+aikaista latausta. Käytön aikaista latausta tarvitsevat sähköbussit (5 kpl) on sijoitettu 
+
+[[page 32]]
+32 
+ 
+esimerkkitarkastelussa linjalle 159. VE1 skenaariossa arkipäivänä klo 10–13 busseja oli 
+yhtäaikaisesti Matinkylän bussiterminaalin pikapysäköinnissä enimmillään 5 kpl. 
+ 
+VE2 skenaariossa Matinkylästä lähtevän bussiliikenteen autoista noin 50 % tarvitsee käytön 
+aikaista latausta. Käytön aikaista latausta tarvitsevat sähköbussit (25 kpl) on sijoitettu esi-
+merkkitarkastelussa linjoille 158, 159, 111, 112 ja 171-174. VE2 skenaariossa arkipäivänä 
+klo 10–13 busseja oli yhtäaikaisesti Matinkylän bussiterminaalin pikapysäköinnissä enim-
+millään 7 kpl. 
+ 
+VE0+ skenaariossa, jossa ei ole bussien käytön aikaista latausta, arkipäivänä klo 10–13 
+busseja oli yhtäaikaisesti Matinkylän bussiterminaalin pikapysäköinnissä enimmillään 4 kpl. 
+Seuraavissa kuvissa on esitetty sähköbussien käytön aikaisen latauksen vaikutuksia Ma-
+tinkylän bussiterminaalin pikapysäköintipaikkojen tarpeeseen. 
+ 
+ 
+ 
+ 
+Kuva 9. Sähköbussien käytön aikaisen latauksen vaikutuksia Matinkylän bussiterminaalin 
+pikapysäköintipaikkojen tarpeeseen. Tarkastelu on teoreettinen ja sen tulokset suuntaa an-
+tavia. Ylin kuva kuvaa skenaariota VE0+, keskimmäinen VE1 ja alin VE2.  
+Esimerkkitarkastelussa käytettyjen lähtökohtien ja skenaarioiden perusteella sähköbussien 
+käytön aikainen lataus (noin 20 min/bussi/latauskerta) kasvattaa Matinkylän bussiterminaa-
+lin pikapysäköintipaikojen tarvetta. Kun noin 10 % autojen kokonaismäärästä oletettiin hyö-
+dyntävän käytön aikaista latausta, kasvoi teoreettinen pikapysäköintipaikkojen tarve päi-
+vätuntina neljästä paikasta viiteen paikkaan (25 % kasvu). Kun noin 50 % autojen kokonais-
+määrästä oletettiin hyödyntävän käytön aikaista latausta, kasvoi teoreettinen pikapysäköin-
+tipaikkojen tarve päivätuntina neljästä paikasta seitsemään paikkaan (75 % kasvu). 
+ 
+
+[[page 33]]
+33 
+ 
+Esimerkkitarkasteluissa huomioitiin lisäksi VE0+ skenaarion ruuhkatunnin pikapysäköinti-
+paikkojen tarve (6 paikkaa). Ruuhkatunnin tarvetta voidaan pitää terminaalin mitoituksen 
+perustana. Tällöin huomataan, että VE1 skenaarion tilanteessa pikapysäköintipaikkojen 
+määrää ei olisi tarvetta lisätä Matinkylän bussiterminaalissa, mutta VE2 skenaarion tilan-
+teessa pikapysäköintipaikkoja tarvittaisiin 1 paikka lisää (noin 17 % kasvu). Todellisuudessa 
+pikapysäköintipaikkojen määrän lisäystarve voi olla tätä suurempi, jos esim. terminaalin pi-
+kapysäköintipaikoilla seisoo busseja kuljettajien taukojen aikana. 
+ 
+Liitteessä 5 on esitetty kapasiteettitarkasteluiden tuloksia tarkemmin. 
+Keskeiset johtopäätökset 
+Esimerkkitarkastelujen tuloksista voidaan johtaa ainakin seuraavia yleistettyjä tulkintoja ja 
+keskeisiä johtopäätöksiä. Näiden osalta on muistettava, että työssä tehty tarkastelu on teo-
+reettinen ja sen tulokset vain suuntaa antavia. 
+ 
+Bussiliikennettä on mahdollista sähköistää ilman lisäbusseja, jos linjalla/kohteessa on riit-
+tävästi ruuhkabusseja suhteessa kokopäiväbussien määrään ja sähköbussien käytön aikai-
+nen lataus ajoittuu päivätunneille. Jos käytön aikaista lataustarvetta ei kuitenkaan voida 
+esimerkkitarkastelujen mukaisesti ajoittaa päivätunneille, vaan busseja tulisi ladata bussi-
+terminaalissa tai päätepysäkillä myös aamu- ja/tai iltapäiväruuhkassa aiheuttaisi sähköbus-
+sien käytön aikainen lataus mahdollisesti lisäbussien tarvetta linjalla. 
+ 
+Huomioitaessa terminaalin mitoitus ruuhkatunnin käytön mukaan, nykyinen pikapysäköinti-
+paikkojen määrä terminaalissa voi mahdollistaa pienimuotoista sähköbussien käytön ai-
+kaista latausta ilman lisäpaikkojen tarvetta. Esimerkkitarkastelut kuitenkin osoittavat, että 
+kun sähköbussien käytön aikaisen latauksen tarve bussiterminaalissa on merkittävä, ei ny-
+kyinen pikapysäköintipaikkojen kapasiteetti ole riittävä. Kun noin 50 % autojen kokonais-
+määrästä oletettiin hyödyntävän käytön aikaista latausta, kasvoi teoreettinen pikapysäköin-
+tipaikkojen tarve noin 10-17 %. Todellisuudessa pikapysäköintipaikkojen määrän lisäys-
+tarve voi olla tätäkin suurempi, jos esim. terminaalin pikapysäköintipaikoilla seisoo busseja 
+kuljettajien taukojen aikana. 
+ 
+Terminaalin kapasiteetin lisäystarve on sitä suurempi mitä pidempiä aikoja bussiterminaa-
+lissa ladataan (esimerkkitarkasteluissa käytetty noin 20 min/bussi/latauskerta). Vaikutus pi-
+kapysäköintipaikkojen tarpeeseen olisi kuitenkin ollut vastaava myös lyhyemmällä (10 min) 
+latauksella, koska monella linjalla autokierrot eivät mahdollista sähköbussien käytön ai-
+kaista latausta saapumis- ja lähtöajan välissä, vaan lataaminen bussiterminaalissa tai pää-
+tepysäkillä siirtää bussikaluston automaattisesti seuraavalle lähdölle. 
+ 
+[[page 34]]
+34 
+ 
+7  Yhteenveto raportin luvuista 4-6 
+Sähköbussien latauksen järjestäminen HSL-alueella 
+- Sähköbussien lataus järjestetään lähtökohtaisesti liikennöitsijän toimesta vain vari-
+kolla. 
+- Mahdollisuus sähköbussien käytön aikaisen latauksen järjestämiseen tarjotaan vain 
+bussilinjoilla, joiden päiväsuorite on liian pitkä pelkällä varikkolatauksella liikennöi-
+täväksi. Lisäksi HSL voi tarjota optiona latausjärjestelmän joihinkin pieniin liiken-
+nöintikohteisiin, millä tuetaan pienten liikennöitsijöiden toimintaedellytyksiä. 
+- Sähköbussien käytön aikainen latausmahdollisuus tarjotaan tarvittaessa kilpailutuk-
+sessa optiona. 
+- Kaupungit mahdollistavat sähköbussien käytön aikaisen latauksen myöntämällä tar-
+vittavat luvat. 
+- Latausjärjestelmä hankitaan yhden toimijan kokonaispalveluna (HSL yhteistyössä 
+latausoperaattorin kanssa tai liikennöitsijä). 
+ 
+Sähköbussien käytön aikaisen latauksen osalta järjestämisvastuu HSL:n ja liikennöitsijöi-
+den välillä jakautuu seuraavasti. Jos busseja ladataan päätepysäkillä, joka on vain yhden 
+liikennöitsijän käytössä ja jossa ei ole ennakoituja maankäytön muutoksia sopimuskauden 
+aikana, latauksen järjestämisestä voi vastata liikennöitsijä (tai HSL yhteistyössä latausope-
+raattorin kanssa). Jos busseja ladataan usean liikennöitsijän käyttämällä päätepysäkillä tai 
+bussiterminaalissa, latauksen järjestämisestä vastaa HSL yhteistyössä latausoperaattorin 
+kanssa. 
+ 
+Käytön aikainen lataus järjestetään ensisijaisesti pantografilatauksena bussien pika-pysä-
+köintipaikoilla. Liikennöitsijän järjestämän käytön aikaisen latauksen osalta määritetään 
+bussiliikenteen kilpailutuksessa mm. latauksen sijainti ja lataustekniikka. Sähköbussien la-
+tausinfrastruktuurin käyttö julkisessa kaupunkitilassa mahdollistetaan koko sen elinkaaren 
+ajan määrittämällä, että ainakin sähköliittymä ja perussähköinfra (mm. kaapeloinnit, muun-
+tajat, pääsähkökeskukset) siirtyvät seuraavalle liikennöitsijälle/latausoperaattorille/HSL:lle 
+sopimuskauden päätyttyä. HSL:n järjestämässä käytön aikaisessa latauksessa latausope-
+raattorin, liikennöitsijän ja kalustovalmistajan välisen yhteistyön toimivuus varmistetaan 
+säännöllisellä vuoropuhelulla. 
+Latauksen yhteiskäyttöpotentiaali 
+Sähköbussien käytön aikaisella latauksella ei ole yhteiskäyttöpotentiaalia muiden toimijoi-
+den (mm. jäte- tai jakeluautot) kanssa eikä myöskään liikennöitsijöiden välillä tilanteessa, 
+jossa liikennöitsijä järjestää käytön aikaisen latauksen. Yhteiskäyttöpotentiaalia voi mahdol-
+lisesti olla ainoastaan liikennöitsijöiden välillä tilanteessa, jossa HSL yhteistyössä la-
+tausoperaattorin kanssa järjestää sähköbussien käytön aikaisen latauksen. Tällöinkin on 
+hyvin epävarmaa, miten latauksen yhteiskäyttöisuus käytännössä operatiivisesti mahdollis-
+tetaan ja tiedetään, että osa toimijoista vastustaa latauksen yhteiskäyttöä. 
+[[page 35]]
+35 
+ 
+Linjasto- ja kapasiteettitarkastelujen tulokset 
+Todennäköisimmin sähköbussien käytön aikaista latausta tarvitaan nivel(runko)bussilin-
+joilla, C/D-vyöhykkeiden pitkämatkaisilla linjoilla ja pitkillä sekä tiheästi kulkevilla ABC-vyö-
+hykkeen linjoilla. Käytön aikaisen latauksen tarve ei kohdistu tasaisesti bussiterminaaleihin 
+ja päätepysäkeille. Käytön aikaiselle lataukselle on tarvetta useissa terminaaleissa, joihin 
+päättyy pitkiä linjoja tai runkolinjoja, kun taas muualla sille ei ole välttämättä lainkaan tar-
+vetta. 
+ 
+Yli puolella HSL:n bussiliikenteestä ei ole tarvetta käytön aikaiselle lataukselle (noin 650 
+bussia). Mahdollinen tarve lataukselle on noin neljänneksellä kalustosta, todennäköinen 
+tarve noin kuudenneksella kalustosta. Kun varikkoladattavien kaksiakselisten ja telibussien 
+päiväsuorite kasvaa 300 km -> 350 km, tarve sähköbussien käytön aikaiselle lataukselle 
+vähenee murto-osaan nykyisestä. HSL-alueella 300 km toimintasäteellä tarve on noin 200 
+autolla, kun taas 350 km toimintasäteellä vain noin 30 autolla. 
+ 
+Nykyinen pikapysäköintipaikkojen määrä terminaalissa voi mahdollistaa pienimuotoista 
+sähköbussien käytön aikaista latausta ilman lisäpaikkojen tarvetta. Esimerkkitarkastelut kui-
+tenkin osoittavat, että kun sähköbussien käytön aikaisen latauksen tarve bussiterminaalissa 
+on merkittävä, ei nykyinen pikapysäköintipaikkojen kapasiteetti ole riittävä. Kun noin 50 % 
+autojen kokonaismäärästä oletettiin hyödyntävän käytön aikaista latausta, kasvoi teoreetti-
+nen pikapysäköintipaikkojen tarve noin 10-17 %. Todellisuudessa pikapysäköintipaikkojen 
+määrän lisäystarve voi olla tätä suurempi, jos esim. terminaalin pikapysäköintipaikoilla sei-
+soo busseja kuljettajien taukojen aikana. 
+ 
+Bussiliikennettä on mahdollista sähköistää ilman lisäbusseja, jos linjalla/kohteessa on riit-
+tävästi ruuhkabusseja suhteessa kokopäiväbussien määrään ja sähköbussien käytön aikai-
+nen lataus ajoittuu päivätunneille. Tarkastelun perusteella on suositeltavaa, että bussiliiken-
+teen tulevia kilpailutuskohteita muodostaessa HSL pyrkii yhdistämään linjoja sähköbussilii-
+kenteelle suotuisiksi kohteiksi niin, että kohteessa on sopivassa suhteessa kokopäivä- ja 
+ruuhkabussilinjoja. 
+ 
+[[page 36]]
+36 
+ 
+Liitteet 
+Liite 1. Sähköbussit Suomessa 
+Liite 2. Sähköbussit Pohjoismaissa 
+Liite 3. Sähköbussit Alankomaissa 
+Liite 4. Linjastotarkastelun terminaalikohtaiset tulokset 
+Liite 5. Kapasiteettitarkastelun tuloksia 
+[[page 37]]
+37 
+ 
+Liite 1. Sähköbussit Suomessa 
+Turku 
+Turussa liikennöi nykyisin 6 Linkkerin sähköbussia linjalla 1. Bussit ladataan pikalatauslait-
+teesta latautuvalla pantografilla. Busseja liikennöi Turun kaupunkiliikenne, jonka liikennettä 
+ei ole kilpailutettu. Kesällä 2021 kaupunkiseudun joukkoliikenteessä aloittaa 47 uutta säh-
+köbussia. Bussien liikennöitsijöinä ovat Nobina, joka liikennöi linjoja 6, 7, 7A, 32 ja 42, ja 
+LS-Liikennelinjat, joka liikennöi linjoja 8 ja 13. Nobinan kalusto on 42 BYD:n 47+3 -paik-
+kaista sähkötelibussia, ja tämä kalusto kattaa koko kilpailukohteen, jossa on myös yölinja 
+31 ja työmatkaliikennettä linjoilla 92 ja 93. Bussien toimintasäde on 400 km. LS-Liikenne-
+linjojen kalusto on 5 sähköbussia ja 4 uusiutuvalla biodieselillä ajettavaa bussia. Uusien 
+sähköbussien lataus on varikolla ja liikennöitsijän vastuulla. 
+ 
+Tampere 
+Tampereella liikennöi nykyisin 4 Solariksen sähköbussia linjalla 2. Bussit ladataan Pyyni-
+kintorin päätepysäkillä ja bussien liikennöinnistä vastaa TKL, jonka liikennettä ei ole kilpai-
+lutettu. Sähköbusseja tulossa lisää vuonna 2022, jolloin ainakin liityntälinjalle 8 on tulossa 
+varikkoladattava sähköbussi. Tämä sähköbussi tulee liikenteeseen VR:n ratikkasopimuk-
+sen optiona. 
+ 
+Lahti 
+Tällä hetkellä Lahdessa on yksi VDL:n sähköbussi, jonka Koiviston Auto on ottanut koe-
+käyttöön. Kesällä vuonna 2021 liikenteeseen on tulossa 18 uutta sähköbussia, joista yksi 
+on muiden vara-autona. Bussien liikennöitsijänä Koiviston Auto ja bussit ovat VDL Citea 
+A2-koon kalustoa (LLE-115, 35+4 paikkaa). Yksi busseista 43 + 3 -paikkainen, ja bussien 
+akkukapasiteetti on 282 kWh. Bussien lataus on liikennöitsijän vastuulla ja busseja ladataan 
+vain varikolla. Busseissa on myös pantografi-pikalatausmahdollisuus. Lahdessa on lisäksi 
+käynnissä kahden kohteen kilpailutus, joissa molemmissa on 10 autoa. Sähköbusseja ei 
+vaadita, mutta niistä saa lisäpisteitä, kuten aiemmassa kilpailussa, jossa lisäpisteillä tuli 
+myös sähköbusseja. 
+ 
+Kuopio 
+Tällä hetkellä Kuopiossa ei ole sähköbusseja. Kesällä vuonna 3021 liikenteeseen tulee 13 
+uutta sähköbussia. Bussien liikennöitsijänä on Kuopion Liikenne, joka on osa Koiviston Auto 
+-konsernia, ja bussit ovat VDL Citea-kalustoa (LLE-115, 35+4 paikkaa). Kalusto hankittu 
+samassa hankinnassa kuin Lahden sähköbussit, ja niiden akkukapasiteetti on myös 282 
+kWh. Bussien lataus on liikennöitsijän vastuulla ja autoissa pantografi-pikalatausmahdolli-
+suus, vaikka busseja ladataan vain varikolla. Kuopion kaupunki tarjosi hidaslatauspaikkoja 
+keskustasta (operaattorina Väre), mutta voittanut liikennöitsijä päätyi varikkolataukseen. 
+Hinnasta oli tarve tiedustella Väreeltä tarjouskilpailun aikana. 
+ 
+[[page 38]]
+38 
+ 
+Joensuu 
+Tällä hetkellä Joensuussa ei ole sähköbusseja. Kesällä 2022 kaupungin liikenteessä aloit-
+taa 13 uutta sähköbussia. Uusi liikennöintisopimus, joka alkaa jo kesällä 2021, sisältää vuo-
+den siirtymäkauden sähköbusseille. Bussien liikennöitsijänä on Länsilinjat, jonka voitta-
+massa kilpailutuksessa käyttövoima pisteytettiin, eli liikennöitsijöillä ei ollut pakkoa tarjota 
+sähköbusseja. Tällöin tavallisesti liikennöitsijä vastaa sähköbussien latauksesta, koska ti-
+laajalla ei ole etukäteen tiedossa, tarjotaanko sähköbusseja ja kuinka paljon niitä tarjotaan. 
+Länsilinjat on aiemmin saanut Energiavirastolta tukipäätöksen sähköbussien latausinfran 
+toteuttamiseen. 
+ 
+[[page 39]]
+39 
+ 
+Liite 2. Sähköbussit Pohjoismaissa 
+Muualla Pohjoismaissa kaupunkiseutujen joukkoliikenteeseen liittyvät organisaatiot ovat 
+samankaltaisia kuin Helsingin seudulla, paitsi että tilaajaorganisaatiot yleensä kattavat laa-
+jemman alueen. Ruotsissa, Norjassa ja Tanskassa joukkoliikenteen tilaajaorganisaatiot 
+ovat maakunnallisia organisaatiota, joiden rahoituspohja on kuitenkin samankaltainen kuin 
+HSL:n. Noin puolet tuloista ovat lipputuloja ja loput julkisorganisaatioiden subventiota. 
+Useimmilla kaupunkiseuduilla on myös erillinen organisaatio, joka vastaa joukkoliikenteen 
+infrastruktuurin omistuksesta. Nämä ovat usein hyvin samankaltaisia organisaatioita kuin 
+HKL.  
+ 
+Pohjoismaisen tarkastelun perusteella on havaittavissa, että osa kalustovalmistajista ja lii-
+kennöitsijöistä on jäänyt tai on jäämässä merkittävälle takamatkalle sähköbussien edistä-
+misessä. Kalustovalmistajien sähköbussien myyntimäärät poikkeavat toisistaan merkittä-
+västi. Volvo, VDL, Yutong ja BYD ovat kukin myyneet satoja sähköbusseja Pohjoismaihin, 
+kun taas Mercedes, Solaris ja MAN/Scania ovat myyneet vain joitakin kymmeniä sähköbus-
+seja Pohjoismaihin. Nobina ja Transdev vastaavat yhdessä suuremmasta osasta pohjois-
+maisten sähköbussien liikennettä kuin muut liikennöitsijät yhteensä. Muissa suurissa kau-
+pungeissa ei ole yhtä paljon pieniä liikennöitsijöitä kuten Helsingissä.  Kaupunkiseutujen 
+liikenteestä kilpailee keskenään enimmäkseen muutama suuri kansainvälinen toimija (Keo-
+lis, Nobina, Transdev, Arriva) ja muutamat julkisomistustaustaiset yhtiöt (Unibuss, Tide). 
+Jotkin pohjoismaisten tilaajaorganisaatioiden edustajat ovat esittäneet arvion, että osa ka-
+lustovalmistajista voi kadota, jos he eivät rivakasti osaa tarttua sähköbusseihin. 
+ 
+Ruotsi 
+Ruotsissa yleisesti valtio rahoittaa sähköbussien hankintaa Elbusspremien-tuella, jota 
+myöntää Ruotsin energiavirasto. Tuki on osoitettu kattamaan korkeintaan 40 % sähköbus-
+sien ja dieselbussien hintaerosta, ja tukea on haettava ennen bussikaluston tilaamista. Tu-
+kea ei voi käyttää sähköbussiliikenteen infraan. Tuelle on budjetoitu 80 MSEK ~ 8 M€ vuo-
+sittain vuosille 2018-2023. Vuonna 2018 tukea haki 18 tilaajaorganisaatiota ja 13 yritystä, 
+vuonna 2019 6 tilaajaorganisaatiota ja 20 yritystä. Tukihakemusten määrä ylittää tuelle 
+myönnetyn budjetin, eli kaikkia hakemuksia ei voi rahoittaa. Tuen kohdentumisesta ja hyö-
+dyllisyydestä on ristiriitaisia kokemuksia.  
+ 
+Valtio on lisäksi rahoittanut latausinfrastruktuuria Ruotsin luonnonsuojeluviraston Klimatkli-
+vet-rahaston kautta. Vuoden 2019 kesään mennessä viisi kuntaa tai kunnallista yhtiötä oli 
+hakenut yhteensä 21 MSEK (~ 2,1 M€) tukea latausinfrastruktuurin laajentamiseen, joka oli 
+karkeasti puolet hankkeiden kustannuksista. Klimatklivet-rahasto on tukenut vuoteen 2019 
+mennessä 4,7 MrdSEK (~ 470 M€) toimia Ruotsin ympäristöhaittojen pienentämiseksi kai-
+killa yhteiskunnan sektoreilla.  
+ 
+Valtio on myös rahoittanut latausinfrastruktuuria Stadsmiljöavtal-tuen kautta, jota on osoi-
+tettu tukemaan kaupunkiliikenteen muuttamista ympäristöystävällisemmäksi. Tuelle on on 
+budjetoitu 12 MrdSEK (~ 1,1 Mrd€) vuosille 2018-2029. 
+[[page 40]]
+40 
+ 
+ 
+Tukholman lääni 
+Tukholman läänin alueella joukkoliikenteen tilaajaorganisaatio on Trafikförvaltningen, jonka 
+joukkoliikennettä liikennöidään brändin Stockholms Lokaltrafik (SL) alla. Läänin bussiliiken-
+nettä tilataan 11 kilpailutuskohteessa ja liikenteen bussien määrä on noin 2 200. Bussilii-
+kennettä on jo 2017 lähtien liikennöity pelkästään uusiutuvilla polttoaineilla. Trafikförvaltnin-
+genin tavoitteena on toteuttaa sähköbussien lataus täysin varikoilla, jotka se omistaa vuok-
+raa liikennöitsijöille kohteiden kilpailutuksen yhteydessä. Trafikförvaltningen vastaa siitä, 
+että varikolle on toimiva ja riittävä sähköliittymä. Liikennöitsijä vastaa varsinaisten latausjär-
+jestelmien toteuttamisesta.   
+ 
+Ensimmäinen sähköbussikokeilu alkoi vuonna 2015 kahdeksalla päätepysäkkiladattavalla 
+hybridibussilla linjalla 73. Sähköbussit sisällytettiin normaaliin tarjouskilpailuprosessiin en-
+simmäistä kertaa vuoden 2019 neljässä kilpailutuksessa. Kohteissa edellytettiin noin 65-70 
+sähköbussia yhteensä noin 900 bussista. Kilpailutuksista kaksi (E19 Nacka / Värmdö ja E19 
+Huddinge / Botkyrka / Söderort) keskeytettiin lokakuussa 2020 COVID-19-pandemian, 
+Slussenin uudelleenrakennuksen ja metron laajennuksen aiheuttamien epävarmuuksien ta-
+kia. Kohteiden liikennöinti on 2021 asti Keoliksen vastuulla.  
+ 
+Tukholman keskustaan ei ole tulossa sähköbussiliikennettä ennen vuotta 2026. Keskustan 
+ja Lidingön kohde on ollut vuodesta 2014 alkaen Keoliksella. Sopimuksen optiokausi 2022-
+2026 päätettiin käyttää maaliskuussa 2020. Sopimus määrittää kaluston maksimi-iän, jonka 
+puitteissa suunnitellaan 15 varikkoladattavan nivelsähköbussin tuomista kohteen liikennöin-
+tiin. 
+ 
+Göteborgin seutu 
+Göteborgin seudulla joukkoliikenteen tilaajaorganisaatio on Västtrafik, joka tilaa noin 1 900 
+bussin liikenteen koko Länsi-Götanmaan läänin alueella. Erillinen organisaatio Västfasti-
+gheter vastaa joukkoliikenteen infrastruktuurin omistamisesta. 
+ 
+Göteborgin ensimmäiset sähköbussit tulivat kaupunkiin vuonna 2013. Linjalla 55 liikennöi-
+dään 4 sähköbussia ja 7 hybridiä, kaikki päätepysäkkiladattavia Volvoja. Linja ja tämä Elect-
+riCity-kokeilu lakkautetaan 2021 talvella. Kokeiluun sisältyi kirjaston yhteyteen rakennetun 
+sisätilapysäkin pilotointi. Laajemmin sähköbusseja tuotiin Göteborgin oman tuotannon lin-
+joille 2019. Lokakuussa 2019 (runko)linjalle 60 liikennöintiin tuotiin 30 sähköbussia, ja näitä 
+busseja liikennöidään myös linjoilla 59 ja 62. Busseja ladataan öisin varikolla ja myös linjo-
+jen päätepysäkeillä, ja niiden akkukapasiteetti on 200 kWh. Göteborgs Spårvägar (~sikäläi-
+nen HKL) vastaa liikennöinnistä ja latausjärjestelmän toteuttamisesta. Linjojen sähköistys 
+toteutettiin keskellä linjojen liikennöinnin sopimuskautta.  
+ 
+Göteborgin ensimmäinen varsinainen kilpailutus, joka sisälsi sähköbussiliikennettä, ratkesi 
+2019. Transdev voitti viisi kilpailukohdetta. Sopimukset ovat voimassa vuoden 2020 
+[[page 41]]
+41 
+ 
+joulukuusta vuoden 2030 joulukuuhun. Sopimukset sisältävät yhteensä 370 bussin liiken-
+nöinnin, ja näistä 157 ovat Volvon sähkönivelbusseja. Loppuosaa busseista liikennöidään 
+biopolttoaineilla. Kilpailutuksessa vaadittiin vain joitakin kymmeniä sähköbusseja, mutta kil-
+pailutuksen optiona oli suurempi määrä sähköbusseja. Västrafik päätti käyttää option kilpai-
+lun ratkaisemisen yhteydessä. Transdev tilasi kaikki bussit Volvolta, joka edelleen tilasi bus-
+sien latauslaitteet. Bussien akkukapasiteetti on 400 kWh, ja niitä ladataan osin öisin vari-
+kolla kaapelilla ja osin 19 päätepysäkkilatauspantografilla (pantodown, 450 kW). Latausinf-
+ran omistaa liikennöitsijä, mutta sopimuskauden jälkeen tilaaja. 
+ 
+Muualla läänin alueella Uddevallassa ensimmäiset sähköbussit aloittivat liikenteen vuonna 
+2019. Liikennöinnistä vastaa kunnan omistama Uddevalla Omnibus, ja sähköbussit tuotiin 
+liikenteeseen keskellä sopimuskautta. Sähköbusseja on neljä ja ne ovat varikkokaapelila-
+dattavia Volvon busseja. Volvo toimittaa bussit, niiden huollon ja niiden latauksen yhtenä 
+kokonaistoimituksena. Busseissa on myös pantodown-lataukseen tarvittavat virtakiskot ka-
+tolla.  
+ 
+Lidköpingin keskustan joukkoliikenne sähköistettiin kesällä 2019. Liikennöinnistä vastaa 
+Nobina, ja sähköistys tehtiin keskellä sopimuskautta. Uusi sähköbussikalusto, 10 varikko-
+kaapeliladattavaa BYD:n 12-metristä sähköbussia korvaavat täysin aikaisemmin käytetyn 
+kaluston. Lidköpingin sähköistyksen yhteydessä sähköbusseja tuotiin myös Boråsiin. 
+Västtrafikin yhteistyökumppani on tässäkin tapauksessa Nobina. Sähköistettävä liikenne on 
+kaupungin runkolinja 2, jonka liikennöintiin tuotiin 10 varikkokaapeliladattavaa BYD:n nivel-
+bussia.  
+Alen kunnan bussiliikenne sähköistettiin vuonna 2019. Nobina sai liikennöintisopimuksen 
+optiokauden, jota varten bussiliikenteen kalustoksi tuotiin viisi 8,7-metristä BYD:n varikko-
+kaapeliladattavaa bussia.  
+ 
+Kungsbackan kunnassa puolet kunnan kuudesta bussista sähköistettiin 2020 kesällä. Lii-
+kennöinnistä vastaa KE’S Bussar (pieni liikennöitsijä), ja sähköistys tehtiin liikennöintisopi-
+muksen optiokaudelle. Kolme sähköbussia ovat Volvon varikkokaapeliladattavia busseja, 
+loput 3 ovat hybridejä. 
+ 
+Malmön seutu 
+Malmön kaupunkiseudulla ja laajemmin Skånen läänissä joukkoliikenteen tilaajaorganisaa-
+tio on Skånetrafiken, jonka toimivalta-alue käsittää 33 kuntaa ja noin tuhannen bussin lii-
+kenteen. Liikennöinti on koottu 26 liikennöintikohteeseen. Skånetrafikenin tilaamaa bussilii-
+kennettä on jo vuodesta 2018 lähtien liikennöity täysin ilman fossiilisia polttoaineita. Suurin 
+osa busseista on biokaasubusseja, ja loput ovat sähköbusseja tai uusiutuvalla dieselillä 
+ajettavia busseja. 
+ 
+Malmössä linjalla 7 on ollut 2018 joulukuusta lähtien 13 Volvon sähköbussia. Busseja on 
+ladattu päätepysäkkien panto-down –latauslaitteilla ja myös öisin varikolla. Kaupungin bus-
+siliikennettä kilpailutettiin viimeksi vuoden 2020 lopussa, jolloin Nobina voitti jatkokauden. 
+[[page 42]]
+42 
+ 
+Nobina liikennöi kaikkia kaupungin neljää kohdetta. Uuden kilpailutuksen myötä kaupunkiin 
+tulee 80 uutta sähköbussia, joista suurin osa (60 kpl) on Volvon varikkoladattavia nivelbus-
+seja. Muut bussit ovat MANin ensimmäiset pohjoismaiset sähköbussit, 20x12m. Kilpailutus-
+ten yhteydessä Nobina toteuttaa varikkolatauslaitteet kaupungin omistamalle varikolle, jolle 
+tulee kaikkien bussien lataamiseen vaadittavat laitteet. Malmön seuraava superbussilinja 8 
+aloittaa liikennöinnin kaksoisnivelsähköbusseilla. Nykyisellä superbussilinjalla 5 liikennöi-
+dään kaksoisnivelisiä kaasuhybridejä. Linjan 8 24 kaksoisnivelsähköbussia tulevat olemaan 
+päätepysäkkiladattavia. Koska tarpeeseen sopivaa kalustoa on markkinoilla hyvin vähän, 
+lääni on päättänyt ostaa bussit Nobinalta (270 MSEK), jos Nobina ei voita seuraavaa sopi-
+muskautta. Nykyinen sopimus päättyy 2024, optiokausi päättyy 2027. 
+ 
+Landskronan kohteessa liikenne sähköistettiin kesken sopimuskauden talvella 2019. Kau-
+pungissa on toinen pohjoismaiden johdinautojärjestelmistä, ja se on myös maailman pienin. 
+Johtimet kattavat yhden linjan, jonka liikennöinti aloitettiin 2003 kolmella johdinautolla. Ny-
+kyään johdinautoja on viisi. Loput kaupungin joukkoliikenteestä (neljä linjaa) sähköistettiin 
+tammikuussa 2019. Linjoja liikennöi Nobina vuoteen 2024 asti, 14 BYD:n kaksiakselisella 
+varikkoladattavalla sähköbussilla.  
+ 
+Helsingborgin kilpailukohde kilpailutettiin kesällä 2019, jolloin kohteen liikennöinti siirtyi No-
+binalta Arrivalle. Sopimuskauden pituus on 8 vuotta. Uuden kilpailutuksen yhteydessä aloi-
+tettiin Helsingborgin uuden superbussilinjan HelsingborgsExpressenin liikennöinti. Super-
+bussilinjaa liikennöidään 13 kappaleella 18 metriä pitkillä nivelsähköbusseilla. Bussien ak-
+kukapasiteetti on 169 kWh, ja niitä ladataan päätepysäkeillä panto-up pikalatauslaitteilla. 
+Seuraavan superbussilinjan liikennöinti on tarkoitus aloittaa 2023, ja kohteen muita linjoja 
+liikennöidään biokaasulla.  
+ 
+Trelleborgin kohteessa liikenne sähköistyi syksyllä 2019.Kohteen liikennöinti siirtyi Trans-
+deviltä Bergkvarabussille. Kohde kattaa kaupungin sisäisten 10 bussin liikennöinnin ja kau-
+punkiseudun 33 seudullisen bussin liikennöinnin, ja se on voimassa 2027 asti. Kaupungin 
+sisäiset 10 bussia ovat kaksiakselisia Mercedeksen e-Citaro sähköbusseja. Busseja lada-
+taan varikolla öisin ja päivisin puolentoistatunnin ”pika”latauksella. Seudullista bussiliiken-
+nettä liikennöidään biokaasubusseilla.   
+ 
+Norja 
+Norjassa valtio tukee Suomea enemmän joukkoliikenteen sähköistymistä. Norjan ympäris-
+töministeriön kehitysyhtiö Enova on tukenut sähköbussien latausjärjestelmiä varsin avokä-
+tisesti niin Oslossa kuin muuallakin Norjassa. Enova jakaa vuosittain noin 160-170 M€ 
+edestä tukia kestävän kehityksen mahdollistamiseksi, mistä esimerkiksi: 74 MNOK (~7,2 
+M€) Oslo sør (etelä) –kilpailukohteen sähköbussien latausjärjestelmiin, 126 MNOK (~12M€) 
+Oslo indre by (keskusta) –kilpailukohteen sähköbussien latausjärjestelmiin ja 36 MNOK 
+Bergen sentrum kilpailukohteen latausjärjestelmiin. Suomen vastaava Energiaviraston inf-
+ratuki on murto-osan Norjan valtion rahoituksesta. 
+ 
+[[page 43]]
+43 
+ 
+Norjassa joukkoliikenteen tilaajaorganisaatiot ovat pääosin maakuntien itse johtamia tai 
+omistamia organisaatioita. Tilaajaorganisaatioiden ja maakuntien välinen suhde ei kuiten-
+kaan tällä hetkellä ole täysin selvä, sillä vuoden 2020 alussa Norjassa toteutettiin maakun-
+tauudistus, jossa maakuntien määrää vähennettiin yhdeksästätoista yhteentoista. Maakun-
+tauudistusta on kuitenkin toteutettu vaihtelevasti, sillä kaikki maakunnat eivät ole tyytyväisiä 
+uusiin rajoihin ja aluekokonaisuuksiin. 
+ 
+Oslon seutu 
+Oslossa joukkoliikenteen tilaamisesta vastaa Ruter, joka on 60 % Oslon kaupungin ja 40 % 
+ympäröivän Akershusin maakunnan yhteisomistama osakeyhtiö. Ruterin toimivalta-alue kä-
+sittää Oslon ja Akershusin 22 kunnan alueet, ja alue on noin 100 km sen eteläreunasta sen 
+pohjoisreunalle. Ruter tilaa vuosittain bussiliikennettä yli 350 M€/v. Oslon seudulla laajasti 
+ottaen on kuitenkin muitakin joukkoliikenneviranomaisia, ja niitä on yhteensä 6.  Oslossa on 
+HKL:n roolia vastaava Sporveien, joka on Oslon kaupungin omistaja yhtiö ja joka vastaa 
+joukkoliikenneinfrastuktuurin omistamisesta ja raideliikenteen operoinnista. Ruterin tavoit-
+teena vuonna 2019 oli toteuttaa sen tilaama joukkoliikenne täysin päästöttömästi vuonna 
+2028. Lauttapalvelut sähköistetään vuonna 2024, ja busseja sähköistetään lähes ripeintä 
+mahdollista vauhtia. Viimeiset dieselkalustolla operoitavat sopimukset päättyvät 2017. 
+ 
+ 
+Kuva: Ruterin tavoitepolku täysin lähipäästöttömään bussiliikenteeseen. 
+Ruterin ensimmäiset kokemukset sähköbussiliikenteen tilaamisesta on kuuden sähköbus-
+sin kokeiluista kolmella eri liikennöitsijältä vuodesta 2017 alkaen. Lataustavat olivat liiken-
+nöitsijöiden päättämiä: 
+• Pikalataus (400 kW) linjan 60 (linjasivu 12 km) toisella päätepysäkillä. 2 2-akselista 
+Solarisbussia, akkukapasiteetti 125 kWh, latausaika 8 min. 
+
+[[page 44]]
+44 
+ 
+• Pikalataus (300 kW) linjan 74 (linjasivu 14 km) toisella päätepysäkillä. 2 2-akselista 
+Solaris-bussia, akkukapasiteetti 75 kWh, latausaika 12 min.  
+• Hidaslataus (80 kW) Jernkrokenin varikolla linjalle 31 (linjasivu 24 km). 2 nivelbussia 
+(BYD), akkukapasiteetti 307 kWh, latausaika 3 h. 
+Vuonna 2019 kaupunkiin tuli 114 sähköbussia. Kalustoa on monipuolisesti eri valmistajilta 
+ja eri pituisina. Pääratkaisu näiden bussien latauksessa on 300 kW pikalataus varikolla, 
+minkä lisäksi varikolla on 50 kW hidaslatausta – kummatkin pantografeilla. 
+ 
+Ruter tilaa varikkoyhtiöltä (useimmiten Sporveien) tilaamansa bussiliikenteen tarpeisiin, ja 
+antaa varikkotilan vuokralle bussiliikenteen kilpailutuksen voittaneelle yritykselle 10 vuoden 
+sopimusjaksoissa. Ruter vastaa siitä, että varikoilla on riittävästi tilaa ja sähköverkkokapa-
+siteettia liikennöitsijöiden tarpeisiin – käytännössä toimenpiteistä vastaa varikkoyhtiö ja säh-
+köverkon omistaja, vaikkakin Ruterin toimesta. Ruter antaa liikennöitsijöille vapauden to-
+teuttaa parhaaksi näkemäkseen latausratkaisut. Latausinfrastruktuuri siirtyy 10 vuoden lii-
+kennöintisopimuksen jälkeen Ruterin omistukseen, mutta infraa saa hyödyntää seuraaval-
+lakin sopimuskaudella.  
+ 
+ 
+Kuva: Ruterin sähköbussien latauksen järjestämistapa. 
+ 
+Vuosina 2017-2019 Osloon ei toteutettu lisää latausjärjestelmiä katuverkkoon (alkuperäiset 
+1x400 kW ja 2x200kW säilyivät käytössä). Ruter on ottanut vastuulleen tarjota myös riittä-
+västi tilaa ja sähköverkon kapasiteettia päätepysäkkien latausjärjestelmille, joiden toteutta-
+misesta ja käytöstä liikennöitsijät ovat vastuussa. Vuonna 2019 varikoilla oli yhteensä 128 
+hidaslatauspaikkaa (40-80 kW) ja 26 pikalatauspaikkaa (300 kW). 
+ 
+Ruter tunnisti vuonna 2019 keskeiset opit ja kokemukset sähköbussiliikenteestä seuraa-
+vasti: Paikallinen joukkoliikennemarkkina on oppinut ja kehittynyt. Liikennöitsijät ovat 
+
+[[page 45]]
+45 
+ 
+kykeneviä hallitsemaan sähköbussien liikennöinnin (ja latauksen!) riskit, mutta tarvitsee tu-
+kea infran, varikoiden ja latauslaitteiden julkisen tilan tarpeiden kanssa. Pikalatausstandar-
+dien kehittäminen on hankalaa – hyvästä yhteistyöstä huolimatta pelikentällä on niin monta 
+pelaajaa, että prosessi vie aikaa. Sähköbussit kasvattavat bussiliikenteen tilatarvetta – sekä 
+päätepysäkeillä että varikoilla. Ei ole niinkään mahdollista tavoitella optimaalista latausrat-
+kaisumallia, sillä jo toimivan ratkaisun kehittäminen on usein ihan riittävän työn takana. Toi-
+mijoita on monta: varikkoyhtiö, sähköverkkoyhtiö, liikennöitsijä, tilaaja, mahdolliset sähkö-
+bussien latausjärjestelmien operaattorit, jne. Jos langaton lataus yleistyy tulevaisuudessa, 
+Ruter tarkastelisi strategiaansa uudestaan. Langaton latausinfrastruktuuri voisi olla yhteistä 
+myös muun ammattiliikenteen kanssa, jolloin latausratkaisut eivät koskisi vain busseja. 
+ 
+Bergenin seutu 
+Bergenin maakunnassa Vestlandissa (ent. Hordaland) joukkoliikenteen tilaamisesta vastaa 
+Skyss, ja sen toimintaa johtaa maakuntavaltuusto. Raitiotieliikenteen ja johdinautoliikenteen 
+infrasta vastaa Bybanen AS, joka on myös maakunnan täysin omistama yhtiö. Raitioliiken-
+teen liikennöinnin on voittanut Keolis. Skyssin rahoituksesta noin 45 % on lipputuloja ja 55 
+% julkista tukea. Vuonna 2019 Skyssin lipputulot ja veloitukset olivat 1 288 MNOK (~126 
+M€), maakunnan subventio oli 1 468 MNOK (~143 M€) ja kulut yhteensä olivat 2 765 MNOK 
+(~270 M€). 
+ 
+Bergenissä on toinen Pohjoismaiden kahdesta johdinautoliikennejärjestelmästä. Tosin Ber-
+genin johdinautojärjestelmä kattaa täysin vain linjan 2. Johdinautojärjestelmää on laajen-
+nettu osittain linjalle 6. Linjalla on 11 km virtajohtimia, mutta kaupungin keskustassa linjat 
+ajavat 2 km linjaosuuden 55 kWh akkujen varassa, jotka latautuvat johtimellisilla osuuksilla. 
+Vanha johdinautolinja on ollut toiminnassa vuodesta 1950. Uusi linjaosuus avattiin vuonna 
+2020. 
+ 
+Skyss kilpailutti kaksi suurinta kohdettaan Bergen sentrum ja Bergen nord kesällä 2019. 
+Tide AS (entinen maakunnallinen yhtiö ~ HELB) oli aikaisemmin vastannut molempien koh-
+teiden liikennöinnistä. Tide AS voitti kohteista pienemmän Bergen nordin, ja Keolis voitti 
+suuremman kohteen Bergen sentrum. Kummankin sopimuksen sopimuskaudet alkoivat 
+joulukuussa 2020 ja ovat voimassa kesään 2030 asti. Kohde Bergen nord ei sisällä sähkö-
+bussiliikennettä. Kohteessa vaadittiin, että suoritteista 86 % liikennöidään biokaasulla ja lo-
+put muilla biopoltoaineilla. 
+ 
+Kohteeseen Bergen sentrum sisältyy johdinautolinjojen liikennöinti, joka on 13 % kohteen 
+liikennöintisuoritteista. Liikennöitsijä vastaa uudesta johdinautokalustosta ja sen huollosta 
+liikennöinnin lisäksi. Bybanen AS vastaa johdininfrasta. Kohteen kilpailutuksessa vaadittiin, 
+että 62 % liikenteestä (~80 bussia) liikennöidään sähköbussiliikenteellä. Kohteessa liiken-
+nöitsijän käyttöön annettiin Mannsverkin varikko ja 35 pysäköintipaikkaa muualla kohteen 
+alueella. Varikolla ei ollut entuudestaan sähköbussien latausjärjestelmiä, mutta Skyss on 
+tilannut liikennöitsijöiden puolesta varikon alueelle korkeajännitesähköä. Liikennöitsijän 
+vastuulle jätettiin varsinaisten latauslaitteiden toteuttaminen, käyttö ja ylläpito. Valtion 
+[[page 46]]
+46 
+ 
+sähköyhtiö Enova oli päättänyt myöntää 40 % tukea latausjärjestelmän rahoittamiseen, joka 
+oli suuruudeltaan noin 18 MNOK (~ 1,75 M€). Kilpailutuksen voittanut Keolis toi liikentee-
+seen 100 % uusiutuvilla energialähteillä operoitavan kaluston: 102 varikkoladattavaa Yu-
+tong-bussia (88x12m 422 kWh, 14x15m), 10 Solaris johdinautoakkubussia (18m nivel) ja 
+26 HVO2 Volvo-bussia. Keolis toteutti Mannsverkin bussivarikolle 91 kaapelihidaslataus-
+paikkaa, jolla bussien lataamisessa kestää 5-6 tuntia. Latauslaitteet ovat täysin liikennöitsi-
+jän vastuulla sopimuskauden loppuun asti, mutta tämän jälkeen niiden omistajuus siirtyy 
+Skyssille, ja seuraavan sopimuskauden voittanut liikennöitsijä saa hyödyntää niitä. 
+ 
+Tanska 
+Kööpenhaminan seudulla joukkoliikenteen tilaajaorganisaatio on Movia, jonka toimivalta-
+alue kattaa Pääkaupunkialueen ja Sjællandin maakunnat pois lukien Bornholmin saari. 
+Movia vastaa noin 1 400 bussin liikenteen tilaamisesta. Suurta osaa Movian liikenteestä ei 
+tulla enää kilpailuttamaan muita kuin sähköbusseja, sillä suurimat omistajakunnat Kööpen-
+hamina ja Fredriksberg päättivät kesällä 2020 yhdessä kolmen muun Tanskan suurimman 
+kaupungin ja Tanskan liikenneministeriön kanssa kilpailuttaa kuntiensa alueelle pelkästään 
+täyssähköllä ajettavia busseja.    
+ 
+Movia on ottanut vastuun katuverkkoon toteutettavista pikalatauspaikoista, jotta liikennöit-
+sijän ei tarvitse kantaa latausjärjestelmien investointien riskiä. Keväällä 2018 Movia teki 
+puitesopimuksen Siemensin kanssa latauslaitteista. Kolmevuotisen sopimuksen puitteissa 
+Siemens vastaa sähköbussien latauslaitteiden toteuttamisesta katuverkkoon sikäli, kun 
+kunnat niitä tarvitsevat. Sopimuksen optiokaudet ovat yhteensä viisi vuotta. Puitesopimuk-
+sen yhteydessä valmistettujen laitteiden sopimukset ovat korkeintaan 12 vuotta pitkiä ja 
+liitettyjä liikennöintisopimuksiin. Liikennöitsijät voivat tilata latausta 150, 300 tai 450 kW te-
+holla. Latausoperaattori Siemens vastaa julkisen tilan latausjärjestelmistä ja sähköliitty-
+mästä, liikennöitsijä vastaa liikennöinnistä ja varikkolatauksesta ja Movia vastaa kokonai-
+suuden hallinnasta, sopimuksista ja julkisen tilan löytämisestä latausjärjestelmille.  
+ 
+ 
+Kuva: Movian latausmalli ja jako eri toimijoiden tehtävien välillä. 
+ 
+Joulukuuhun 2022 mennessä Movialla on liikenteessä yhteensä 284 sähköbussia. Viimeis-
+ten muutaman vuoden aikana Movia on jatkuvasti vaatinut kilpailutuksissa sähköbusseja, 
+ja sähköbusseja on tullut kunkin kilpailutuksen yhteydessä lisää noin 20-50 kpl. 
+
+[[page 47]]
+47 
+ 
+ 
+Islanti 
+Islannissa pääkaupunkiseudun joukkoliikenteestä vastaa Strætó, joka on Reykjavikin kau-
+pungin ja kuuden ympäryskunnan yhteisomistama yritys. Strætó liikennöi myös koko Islan-
+nin kattavaa maaseutuliikennettä, eli on käytännössä ainoa islantilainen aikataulutetun bus-
+siliikenteen operaattori.  
+Reykjavikissa ei ole toteutettu tilaaja/liikennöitsijä –tehtäväjakoa, ja Strætó on siis sekä 
+joukkoliikenteen operaattori että tilaaja.  
+ 
+Strætólla oli vuonna 2019 Reykjavikissa 138 dieselbussia, 14 sähköbussia ja 2 maakaasu-
+bussia. Strætón tavoitteena on tuoda kaupunkiin 50 sähköbussia vuonna 2023, kun sopi-
+mus nykyisten dieselbussien käytöstä osin päättyy. Vuoden 2023 jälkeen tavoitteena on 
+sähköistää liikenne täysin tuomalla liikenteeseen noin 10 sähköbussia vuosittain. Kaupun-
+gin 14 sähköbussia ovat varikkoladattavia Yutongeja. Kullakin ajoneuvolla on 324 kWh 
+akusto, 220 km toimintasäde ja noin 1 kWh/km keskimääräinen sähkönkulutus. Busseja 
+ladataan varikolla 750 kW konttilatausasemalla, jolla on 5 jakelupistettä, joista kullakin on 2 
+latauskaapelipaikkaa (latauspaikkoja yht. 10). Järjestelyllä voidaan ladata 10 bussia nel-
+jässä tunnissa. Ei ole tiedossa, tilaako Strætó latauksen palveluna, mutta se todennäköi-
+sesti omistaa latausinfran ja vastaa siten täysin kaikista lataukseen liittyvistä toiminnoista. 
+ 
+[[page 48]]
+48 
+ 
+Liite 3. Sähköbussit Alankomaissa 
+Alankomaissa bussi-, raitiotie-, lautta ja metroliikenteen järjestämisvastuu on vaihtelevasti 
+kaupunkien, kaupunkiseutujen, provinssien tai provinssien yhteenliittymien vastuulla. Nämä 
+eri tilaajaorganisaatiot kilpailuttavat liikenteen yksityisiltä yrityksiltä pääosin suurina alueel-
+lisina käyttöoikeussopimuskokonaisuuksina. Poikkeuksena tästä Alankomaiden kolmessa 
+suurimmassa kaupungissa Amsterdamissa, Rotterdamissa ja Haagissa kaiken joukkolii-
+kenteen operoinnista vastaavat kunnalliset yhtiöt, jotka ovat vastaavassa järjestyksessä 
+GVB, RET ja HTM. Maan hallituksen tavoitteena on saada myös näiden kaupunkien lii-
+kenne kilpailutettua. Eri tilaajaorganisaatiot muodostavat kaiken kaikkiaan noin 30 bussilii-
+kenteen kohdetta, jotka ovat pääosin suuria yli sadan bussin tai satojen bussien alueellisia 
+kokonaisuuksia. Rautatieliikenteestä vastaa pääosin valtio. Kattavan raideverkon johdosta 
+maassa on hyvin vähän pitkämatkaista bussiliikennettä, jolloin valtaosa maan noin 5 200 
+bussista liikennöi paikallisilla tai alueellisilla linjoilla. Kaikki maan joukkoliikenne on yhdis-
+tetty saman maksujärjestelmän alle, jolloin yksi ja sama matkakortti (OV-chipkaart) käy 
+maksuvälineenä kaikissa maan joukkoliikennevälineissä.  
+ 
+Alankomaiset tilaajaorganisaatiot ja maan liikenteestä vastaava ministeriö päättivät vuonna 
+2015, että vuodesta 2025 eteenpäin kaikki hankittavat bussit tulevat olemaan päästöttömiä 
+ja vuonna 2030 kaikki maassa liikennöivät bussit tulevat olemaan päästöttömiä. Eri organi-
+saatiot ovat olleet tähän tavoitteeseen sitoutuneita, minkä johdosta Alankomaat on Europan 
+edelläkävijä bussiliikenteen sähköistämisessä. Maan ensimmäiset markkinaehtoiset 43 
+sähköbussia tulivat liikenteeseen vuoden 2016 joulukuussa Eindhovenissa, minkä jälkeen 
+joulukuussa 2017 liikenteeseen tuli noin 100 bussia Schipholin lentokentän ympäristössä. 
+Maan viidessadas sähköbussi tuli liikenteeseen Leidenissa syyskuussa 2019, jolloin 10 % 
+maan bussiliikenteestä oli sähköistetty. Reilua vuotta myöhemmin vuoden 2020 joulu-
+kuussa lukumäärä kasvoi 1 163, joka vastaa noin 20 % maan busseista. 
+ 
+Vuoden 2021 aikana sähköbussien määrä kasvaa arviolta noin 500 bussilla. Sähköbussien 
+määrän kehitys ei jatku itsestään vuoden 2020 tahdissa, sillä tähän mennessä sähköistetyt 
+bussilinjat ovat enimmäkseen niitä, jotka on ollut helppo sähköistää. Sähköbussit ovat myös 
+johtamassa suurien sähköverkkoinvestointien tarpeeseen. Alankomaissa ei myöskään tois-
+taiseksi ole käytetty mitään tiettyä latausstandardia, joka ei toisaalta muodosta suurta hait-
+taa: yksikään alankomainen sähköbussin latauslaite ei ole useamman kuin yhden liikennöit-
+sijän käytössä. Tämä saattaa muuttua tulevaisuudessa, mutta ei myöskään välttämättä.  
+ 
+Amsterdamin kaupungissa suurinta osaa julkisesti järjestettyä bussiliikennettä operoi kun-
+nallinen yhtiö GVB. GVB:n vastuulla on kaiken kaikkiaan kaupungin 5 metrolinjaa, 14 rai-
+tiotielinjaa, 10 lauttalinjaa, 34 bussiliikenteen päivälinjaa ja 12 yölinjaa. Bussiliikenteen ka-
+lustoa on yhteensä 233 bussia. Näistä 31 ovat VDL:n sähköbusseja: 9 kaksiakselista bussia 
+ja 22 nivelsähköbussia. Pienempien bussien akkukapasiteetti on 216 kWh, isompien 288 
+kWh. Nämä bussit ovat peräisin vuoden 2018 joulukuussa ratkenneesta kalustovalmistajien 
+kilpailutuksesta, ja niiden liikennöinti alkoi keväällä 2020. Kaikki 31 bussia liikennöivät lin-
+joilla, joiden toinen pääteasema on Sloterdijkin bussiterminaalissa, jossa on seitsemän 450 
+[[page 49]]
+49 
+ 
+kW pikalatauslaitetta (panto-up). Bussien pääasiallinen lataustapa on päätepysäkkilataus, 
+mutta busseja ladataan myös öisin 31 hidaslatauslaitteella GVB:n läntisellä varikolla. La-
+tauslaitteiden toimittaja on Heliox. GVB:n tavoitteena on sähköistää bussiliikenne kokonaan 
+vuoteen 2025 mennessä, minkä tueksi GVB tulee tilaamaan vuosittain joitakin kymmeniä 
+sähköbusseja. Näiden lataus on määrä suorittaa päätepysäkkilatauksena, mahdollisesti tu-
+keutuen myös varikkolataukseen. Valintaa lataustekniikasta ei ole tehty yleisellä tasolla, 
+vaan se tehdään kierroskohtaisesti. 
+ 
+ 
+Kuva: Alankomaiden bussiliikenteen käyttöoikeussopimuskohteet ja bussien määrät pääs-
+töluokittain keväällä 2020. Myöhemmin vuonna 2020 kohteet 4 ja 9 yhdistyivät. Kohdetta 
+liikennöidään nykyisin 246 BYD:n sähköbussilla, joka on ollut Euroopan suurin sähköbus-
+sihankinta.   
+
+[[page 50]]
+50 
+ 
+ 
+Kuva: Amsterdamin kunnallisen bussiliikenteen operaattorin GVB:n sähköbussien tilaus-
+määrät vuosille 2022-2024. 
+ 
+ 
+Kuva: Alankomaisten käyttöoikeussopimuskohteiden liikennöitsijät vuoden 2021 tammi-
+kuussa. 
+
+[[page 51]]
+51 
+ 
+Liite 4. Linjastotarkasteluiden terminaalikohtaiset tulokset 
+ 
+
+[[page 52]]
+52 
+ 
+Liite 5. Kapasiteettitarkastelun tuloksia 
+ 
+
+[[page 53]]
+53 
+ 
+ 
+
+[[page 54]]
+54 
+ 
+ 
+
+[[page 55]]
+55 
+ 
+ 
+
+[[page 56]]
+56 
+ 
+ 
+
+[[page 57]]
+57 
+ 
+ 

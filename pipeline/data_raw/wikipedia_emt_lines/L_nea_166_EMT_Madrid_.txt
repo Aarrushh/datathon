@@ -1,0 +1,264 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 166 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Barajas]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Barajas]]
+|fin = [[Hospital Universitario Ramón y Cajal|Ramón y Cajal]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 15 (Ida)<br>17 (Vuelta)
+|primera_expedición = 06:45 (<abbr title="de lunes a viernes">L-V</abbr>) 07:20 (<abbr title="sábados, domingos y festivos">SDF</abbr>) (Ida)<br/>07:40 (<abbr title="de lunes a viernes">L-V</abbr>) 08:00 (<abbr title="sábados, domingos y festivos">SDF</abbr>) (Vuelta)
+|última_expedición = 19:30 (Ida)<br/>20:30 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6166H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6166H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__166___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L166.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Sanchinarro}}
+La línea '''166''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[Barajas]] con el [[Hospital Universitario Ramón y Cajal|Hospital Ramón y Cajal]]. 
+
+== Características ==
+Esta línea fue puesta en servicio bajo la denominación de ''SE722'' el 19 de marzo del 2018, circulando solo en días laborables.<ref>{{Cita web|url=https://elmiradordemadrid.es/barajas-y-el-hospital-ramon-y-cajal/|título=Barajas estrena su autobús hasta el hospital Ramón y Cajal|fechaacceso=29 de julio de 2020|apellido=Redacción|fecha=15 de marzo de 2018|sitioweb=El Mirador de Madrid. Periódico digital|idioma=es}}</ref> Adoptando la denominación actual el 1 de abril de 2019.<ref>{{cita web|título=El Servicio Especial ‘Barajas-Hospital Ramón y Cajal’ pasa a ser la línea 166|url=https://www.emtmadrid.es/Noticias/El-Servicio-Especial-%E2%80%98Barajas-Hospital-Ramon-y-Caj.aspx|obra=Página web oficial de EMT Madrid|fecha=29 de marzo de 2019|fechaacceso=29 de marzo de 2019|urlarchivo=https://web.archive.org/web/20190329203320/https://www.emtmadrid.es/Noticias/El-Servicio-Especial-%E2%80%98Barajas-Hospital-Ramon-y-Caj.aspx|fechaarchivo=29 de marzo de 2019}}</ref> Esta línea actúa como línea exprés entre el distrito de Barajas y el Hospital Ramón y Cajal, facilitando así una conexión directa a los vecinos del barrio de Barajas con su centro hospitalario de referencia, utilizando vías rápidas como la [[M-40]] en su recorrido que permiten llegar en 45 minutos.
+
+Desde el 22 de abril de 2023, la línea circula de lunes a domingo.<ref>{{Cita web|url=https://diario.madrid.es/blog/notas-de-prensa/las-lineas-de-la-emt-165-y-166-al-ramon-y-cajal-y-el-s-e-canillejas-rejas-funcionaran-fines-de-semana-y-festivos/|título=Las líneas de la EMT 165 y 166 al Ramón y Cajal y el SE Canillejas-Rejas funcionarán fines de semana y festivos|fechaacceso=2023-04-17|sitioweb=Diario de Madrid|idioma=es}}</ref>
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="28" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="14" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Barajas > Hospital Ramón y Cajal'''
+| colspan="14" style="background-color:#0079bc;color:white" |'''Hospital Ramón y Cajal > Barajas'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+| style="border-right: solid 4px LightSkyBlue" |'''19'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|- align="center" style="vertical-align:top"
+|45
+|10<br />35
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+| style="border-right: solid 4px LightSkyBlue" |00<br />30
+|40
+|05<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|00<br />30
+|- align="center"
+| colspan="28" style="background-color:LightSkyBlue" |'''Sábados laborables, domingos y festivos'''
+|- align="center"
+| colspan="14" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Barajas > Hospital Ramón y Cajal'''
+| colspan="14" style="background-color:#0079bc;color:white" |'''Hospital Ramón y Cajal > Barajas'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+| style="border-right: solid 4px LightSkyBlue" |'''19'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|- align="center" style="vertical-align:top"
+|
+|20
+|00<br />40
+|20
+|00<br />40
+|20
+|00<br />45
+|30
+|15
+|00<br />45
+|30
+|15
+|00<br />45
+| style="border-right: solid 4px LightSkyBlue" |30
+|
+|00<br />40
+|20
+|00<br />40
+|20
+|00<br />45
+|30
+|15
+|00<br />45
+|30
+|15
+|00<br />45
+|30
+|30
+|}
+
+== Recorrido y paradas ==
+=== Sentido Hospital Ramón y Cajal ===
+La línea inicia su recorrido en la calle Trespaderne (Barrio del Aeropuerto), siguiendo por la calle de la Cañada Real de Merinas. Cruzando por encima de la autovía [[M-14]] se adentra en la [[Alameda de Osuna]], donde circula por la avenida de la Hispanidad, la avenida de Cantabria, la calle de Manuel Aguilar Muñoz, el paseo de la Alameda de Osuna y la calle de Los Brezos. A continuación, la línea atraviesa la avenida de Logroño y accede al barrio de Corralejos por las calles Bahía de Almería, Bahía de Pollensa y Bahía de la Concha. Desde ahí, por la calle Valhondo, cruza el barrio de Corralejos y accede al Ensanche de Barajas, recorriendo las calles Playa de Barlovento, Playa de Zarauz, Playa de América y Plaza de Riazor, donde conecta con la estación de Metro de [[Estación de Barajas|Barajas]]. Finalmente, accede al casco histórico de Barajas por la avenida de Logroño, la calle Gonzalo de Céspedes, la avenida General y de nuevo la avenida de Logroño hasta la glorieta de la Ermita de la Virgen de la Soledad, donde la línea especial se convierte en servicio exprés circulando por las autovías [[M-11]] y [[M-607]] hasta el Hospital Ramón y Cajal, donde efectúa parada en el edificio de Consultas Externas antes de establecer cabecera frente a la entrada principal del centro hospitalario.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Hospital Ramón y Cajal'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|2112}} || Bº AEROPUERTO (C/ Trespaderne) || ||
+|
+|-
+| {{Parada CRTM|1302}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|115}} || 
+|
+|-
+| {{Parada CRTM|5422}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]] 
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1309}} || Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}}|| 
+|
+|-
+| {{Parada CRTM|5198}} || Bahía de Palma-Bahía de Almería ||{{Línea/EMT Madrid|151}}|| 
+|
+|-
+| {{Parada CRTM|4170}} || Bahía de la Concha ||{{Línea/EMT Madrid|151}}|| 
+|
+|-
+| {{Parada CRTM|5845}} || Valhondo-Ciclón ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|151}} ||
+|
+|-
+| {{Parada CRTM|4162}} || Playa de Barlovento ||{{Línea/EMT Madrid|151}}|| 
+|
+|-
+| {{Parada CRTM|4164}} || Playa de América ||{{Línea/EMT Madrid|151}}|| 
+|
+|-
+| {{Parada CRTM|4168}} || Metro Barajas || ||{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]] 
+|
+|-
+| {{Parada CRTM|1322}} || Avenida de Logroño-Algemesí ||{{Línea/EMT Madrid|105}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}  ||
+|
+|-
+| {{Parada CRTM|51289}}|| Planeta-Avenida Logroño ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || 
+|
+|-
+| {{Parada CRTM|1316}} || Avenida de Logroño-Ariadna ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}||
+|
+|-
+| {{Parada CRTM|4932}} || Hospital Ramón y Cajal-Consultas ||{{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}} {{Línea/EMT Madrid|BR1}}||
+|
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL ||{{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}} || {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Barajas ===
+El recorrido de vuelta es igual al de ida excepto en los siguientes puntos:
+
+* La línea circula por las calles de Antoniorrobles, San Modesto y la Avenida del Cardenal Herrera Oria hasta incorporarse a la [[M-607]] en lugar de acceder directamente al hospital desde la mencionada autovía.
+* Desde la calle Bahía de Pollensa, circula por las calles Bahía de Palma, avenida de Logroño, Manuel Aguilar Muñoz, avenida de Cantabria, Carabela, Cañada Real de Merinas, Medina de Pomar y Trespaderne, donde establece la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barajas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3270}} || HOSPITAL RAMÓN Y CAJAL ||{{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}}|| {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Ramón y Cajal|Ramón y Cajal]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3271}} || Antonio Robles-Hospital Ramón y Cajal ||{{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|165}} || || 
+|-
+| {{Parada CRTM|4934}} || Hospital Ramón y Cajal-Consultas ||{{Línea/EMT Madrid|125}} {{Línea/EMT Madrid|165}}|| || 
+|-
+| {{Parada CRTM|1315}} || Avenida de Logroño-Ariadna ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| || 
+|-
+| {{Parada CRTM|1317}} || Avenida General ||{{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|1321}} || Avenida de Logroño-Algemesí ||{{Línea/EMT Madrid|105}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| || 
+|-
+| {{Parada CRTM|4169}} || Barajas ||{{Línea/EMT Madrid|151}}||{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]] ||
+|-
+| {{Parada CRTM|4165}} || Playa de América ||{{Línea/EMT Madrid|151}}|| ||
+|-
+| {{Parada CRTM|4163}} || Playa de Barlovento ||{{Línea/EMT Madrid|151}}|| ||
+|-
+| {{Parada CRTM|5844}} || Valhondo-Ciclón ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|4171}} || Bahía de la Concha ||{{Línea/EMT Madrid|151}}|| ||
+|-
+| {{Parada CRTM|5203}} || Bahía de Palma-Bahía de Almería ||{{Línea/EMT Madrid|151}}|| ||
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}}|| || 
+|-
+| {{Parada CRTM|5428}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]] ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3121}} || Galeón-Carabela ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}}|| || 
+|-
+| {{Parada CRTM|5390}} || Medina de Pomar ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}}|| || 
+|-
+| {{Parada CRTM|2112}} || Bº AEROPUERTO (C/ Trespaderne) || || || 
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|166]]

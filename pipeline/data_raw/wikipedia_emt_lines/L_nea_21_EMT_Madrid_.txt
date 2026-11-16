@@ -1,0 +1,256 @@
+{{Ficha de transporte público/Bus
+|imagen = Efibús - más seguridad a bordo, menos contaminantes, mayor ahorro energético 01.jpg
+|mapa = Mapa línea 21 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Chamberí]], [[Salamanca (Madrid)|Salamanca]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Paseo del Pintor Rosales|Pintor Rosales]]
+|fin = [[Salvador (Madrid)|El Salvador]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,0 km (Ida)<br/>9,4 km (Vuelta)
+|paradas = 35 (Ida)<br/>33 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6021H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6021H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__21___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L21.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Fuencarral}}
+La línea '''21''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[paseo del Pintor Rosales]] con el barrio de [[Salvador (Madrid)|El Salvador]], en el distrito de [[San Blas-Canillejas]].
+
+== Características ==
+La línea comunica el eje de los [[Bulevares de Madrid|bulevares]] (Alberto Aguilera, Carranza, Sagasta y Génova) con el corazón del distrito de [[Salamanca (Madrid)|Salamanca]] y la [[Las Ventas|Plaza de Toros de las Ventas]], así como con el corazón del barrio de la Concepción y toca la parte oeste del barrio de El Salvador, puesto que la calle General Aranaz, donde la línea tiene su cabecera, es uno de los límites del barrio.
+
+El 19 de febrero de 1968 se suprimió la línea periférica P-3, al acabarse su concesión, esta línea de autobús 21 absorbió su recorrido entre Felipe II - Arturo Soria (López Aranda).<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref>
+
+Durante los años 1990 sufrió varias modificaciones en su recorrido, destacando los cambios de recorrido en ambos sentidos por el barrio de Guindalera, pasando a recorrer la calle Roberto Domingo (paralela a la [[M-30]]) en vez de circular por calles interiores de la parte sur de este barrio y cambios derivados de la reordenación de la circulación en el Barrio de la Concepción.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 
+| cada 5-10 minutos
+|-
+|De 08:00 a 21:00
+|cada 5-8 minutos
+|-
+| De 21:00 a 23:00 || cada 7-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 
+| cada 8-25 minutos
+|-
+|De 10:00 a 22:00
+|cada 7-11 minutos
+|-
+|De 22:00 a 23:00
+|cada 10-18 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 10-25 minutos
+|-
+| De 10:00 a 21:00 || cada 10-12 minutos
+|-
+| De 21:00 a 23:00 || cada 10-20 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de El Salvador ===
+La línea inicia su recorrido en el Paseo del Pintor Rosales, desde el cual toma la [[calle Marqués de Urquijo]] girando a la izquierda. Recorre esta calle entera así como su continuación natural, el eje de los bulevares, las calles [[Calle de Alberto Aguilera|Alberto Aguilera]], [[Calle de Carranza|Carranza]], [[Calle de Sagasta|Sagasta]] y [[Calle de Génova|Génova]], llegando al final a la [[Plaza de Colón (Madrid)|Plaza de Colón]].
+
+En la plaza continúa de frente por la [[calle de Goya]], por la que sube hasta la intersección con la [[calle de Alcalá]], girando a la izquierda para circular por la misma hacia la periferia de la ciudad.
+
+La línea recorre la [[calle de Alcalá]] hasta llegar a la [[Las Ventas|Plaza de Toros de Las Ventas]], donde gira a la izquierda para circular por la avenida de los Toreros. Desde esta avenida gira a la derecha para incorporarse a la calle Roberto Domingo, que recorre entera girando al final a la derecha por la avenida Donostiarra, que también recorre entera pasando sobre la [[M-30]] este.
+
+Llegando al final de esta avenida, en la plaza de José Banús, sale por la calle Virgen de Lluc, que recorre hasta la intersección con la calle Virgen del Sagrario, donde gira a la izquierda para incorporarse a esta última, que recorre hasta girar a la derecha por la calle Virgen de los Reyes, que recorre hasta la intersección con la calle Virgen de la Providencia, girando a la izquierda para circular por esta.
+
+Al llegar al final de la calle Virgen de la Providencia, gira a la derecha por la calle Virgen del Val, que recorre hasta el final y sigue de frente por la calle Juan Pérez Zúñiga. De nuevo en la siguiente intersección gira por la calle de las Baterías y al final de esta a la izquierda por la calle Fernández Caro.
+
+La línea recorre la calle Fernández Caro hasta que acaba en la [[calle Arturo Soria]], girando a la izquierda para incorporarse a la misma. Circula entonces por esta calle hasta la intersección con la calle Josefa Valcárcel, por donde gira para girar de nuevo a la derecha en la siguiente intersección por la calle General Aranaz, donde está su cabecera en el número 93 de esta calle.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''El Salvador'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4232}} || PINTOR ROSALES ||  {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|74}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4233}} || Marqués de Urquijo-Teleférico ||  || ||
+|-
+| {{Parada CRTM|1217}} || Marqués de Urquijo ||  || ||
+|-
+| {{Parada CRTM|1219}} || Argüelles ||  || {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1222}} || Alberto Aguilera-Galileo || {{Línea/EMT Madrid 0|C03}}
+|  ||
+|-
+| {{Parada CRTM|1223}} || Metro San Bernardo || {{Línea/EMT Madrid 0|C03}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de San Bernardo (Metro de Madrid)|San Bernardo]]</small> ||
+|-
+| {{Parada CRTM|2967}} || Bilbao ||{{Línea/EMT Madrid|147}} {{Línea/EMT Madrid 0|C03}} ||{{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1227}} || Sagasta ||{{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|C03}}||  ||
+|-
+| {{Parada CRTM|1229}} || Alonso Martínez ||{{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|C03}} ||{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5627}} || Metro Colón ||{{Línea/EMT Madrid|37}} {{Línea/EMT Madrid 0|C03}} ||{{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|670}} || Colón ||{{Línea/EMT Madrid|53}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|672}} || Goya-Velázquez ||{{Línea/EMT Madrid|53}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|674}} || Goya-Príncipe de Vergara ||{{Línea/EMT Madrid|53}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|676}} || Felipe II ||{{Línea/EMT Madrid|53}} || rowspan=2 | {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|678}} || Alcalá-Goya ||{{Línea/EMT Madrid|146}}
+|-
+| {{Parada CRTM|680}} || Alcala-Hermosilla ||{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|682}} || Alcalá-Manuel Becerra ||{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid E|E5}}|| {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|685}} || Alcalá-Parque Bomberos||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|686}} || Alcalá-Bocangel ||{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|1233}} || Ventas || {{Línea/EMT Madrid|53}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1234}} || Puente Calero || || ||
+|-
+| {{Parada CRTM|1236}} || Avenida Donostiarra ||{{Línea/EMT Madrid|48}} || || 
+|-
+| {{Parada CRTM|2477}} || José Banús ||{{Línea/EMT Madrid|48}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1238}} || Virgen de Lluc-José Banús ||  || ||
+|-
+| {{Parada CRTM|1240}} || Virgen de Lluc-José del Hierro ||  || ||
+|-
+| {{Parada CRTM|4520}} || Virgen de Lluc-Argentina ||  || ||
+|-
+| {{Parada CRTM|1241}} || José del Hierro-Polideportivo||  || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1242}} || Virgen del Sagrario-Virgen del Castañar ||  || {{FFCC|MM 7|M}} <small>[[Estación de Barrio de la Concepción|Barrio de la Concepción]]</small> ||
+|-
+| {{Parada CRTM|1243}} || Juan Pérez de Zúñiga-Torrelaguna ||  || ||
+|-
+| {{Parada CRTM|3659}} || Fernández Caro-Francisco Luján ||  || ||
+|-
+| {{Parada CRTM|3660}} || Fernández Caro-Agastia ||  || ||
+|-
+| {{Parada CRTM|231}} || Arturo Soria-Juan Pérez Zúñiga ||{{Línea/EMT Madrid|70}} || ||
+|-
+| {{Parada CRTM|5153}} || Arturo Soria-Pilar Cavero ||  || ||
+|-
+| {{Parada CRTM|229}} || Arturo Soria-Josefa Valcárcel ||{{Línea/EMT Madrid|70}} {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|5040}} || EL SALVADOR ||  || ||
+|}
+
+=== Sentido Paseo del Pintor Rosales ===
+La línea inicia su recorrido en la calle General Aranaz n.º 93 esquina José María Cavero, desde donde toma esta calle en sentido sur (el único autorizado de circulación) hasta girar a la derecha por la calle Marqués de Portugalete, que recorre entera hasta su intersección con la [[calle Arturo Soria]], donde continúa de frente por la calle Juan Pérez Zúñiga recorriéndola entera.
+
+Al final de esta calle gira a la izquierda por la calle Virgen de la Novena, por la que circula hasta girar a la derecha por la calle Virgen del Castañar, que recorre hasta la intersección con la calle Virgen del Sagrario, por la que circula a continuación girando a la izquierda.
+
+Recorre la calle Virgen del Sagrario hasta la intersección con la calle José del Hierro, por la que circula después girando a la derecha. Recorre esta calle hasta que desemboca en la calle Virgen de Lluc.
+
+A partir de aquí el recorrido es igual al de la ida en sentido contrario hasta llegar a la calle Marqués de Urquijo, donde la línea gira a la derecha por la calle Ferraz, circulando por la misma hasta girar por la calle Romero Robledo a la izquierda, llegando por esta al Paseo del Pintor Rosales, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pintor Rosales'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5040}} || EL SALVADOR ||  || ||
+|-
+| {{Parada CRTM|1250}} || Marqués de Portugalete ||  || ||
+|-
+| {{Parada CRTM|1248}} || Juan Pérez de Zúñiga-Arturo Soria ||  || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1246}} || Juan Pérez de Zúñiga ||  || ||
+|-
+| {{Parada CRTM|1244}} || Virgen de la Novena ||  || ||
+|-
+| {{Parada CRTM|1324}} || Barrio de la Concepción ||  || {{FFCC|MM 7|M}} <small>[[Estación de Barrio de la Concepción|Barrio de la Concepción]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|767}} || José del Hierro-Polideportivo ||  || ||
+|-
+| {{Parada CRTM|765}} || Parque Calero ||  || ||
+|-
+| {{Parada CRTM|1239}} || Virgen del Lluc-José Banús ||  || || rowspan=2 | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2478}} || José Banús ||{{Línea/EMT Madrid|48}} ||
+|-
+| {{Parada CRTM|1237}} || Avenida Donostiarra ||{{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|1235}} || Puente Calero ||  || ||
+|-
+| {{Parada CRTM|757}} || Ventas ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || {{FFCC|MM 2|M}} {{FFCC|MM 5|M}} <small>[[Estación de Ventas|Ventas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5146}} || Alcalá-Parque Bomberos ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|684}} || Manuel Becerra ||{{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|106}} {{Línea/EMT Madrid|110}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid|210}} || ||
+|-
+| {{Parada CRTM|683}} || Alcalá-Manuel Becerra ||{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|681}} || Alcalá-Hermosilla ||{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|679}} || Alcalá-Goya ||{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|4521}} || Felipe II ||{{Línea/EMT Madrid|53}} || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|675}} || Goya-Príncipe de Vergara ||{{Línea/EMT Madrid|53}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|673}} || Goya-Velázquez ||{{Línea/EMT Madrid|53}} || {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|671}} || Colón ||{{Línea/EMT Madrid|53}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1232}} || Metro Colón || {{Línea/EMT Madrid 0|C03}}
+|{{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1230}} || Alonso Martínez || {{Línea/EMT Madrid 0|C03}}
+|{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1228}} || Sagasta || {{Línea/EMT Madrid 0|C03}} 
+|  ||
+|-
+| {{Parada CRTM|1226}} || Bilbao ||{{Línea/EMT Madrid|147}} {{Línea/EMT Madrid 0|C03}} ||{{FFCC|MM 1|M}} {{FFCC|MM 4|M}} <small>[[Estación de Bilbao (Metro de Madrid)|Bilbao]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1224}} || Metro San Bernardo || {{Línea/EMT Madrid 0|C03}}
+|{{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de San Bernardo (Metro de Madrid)|San Bernardo]]</small>||
+|-
+| {{Parada CRTM|1325}} || Alberto Aguilera-Galileo ||{{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid 0|C03}} ||  ||
+|-
+| {{Parada CRTM|1221}} || Alberto Aguilera-Blasco de Garay ||{{Línea/EMT Madrid 0|002}} {{Línea/EMT Madrid 0|C03}} ||  ||
+|-
+| {{Parada CRTM|1220}} || Argüelles ||  || {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1218}} || Marqués de Urquijo-Teleférico ||  || ||
+|-
+| {{Parada CRTM|4026}} || Romero Robledo ||{{Línea/EMT Madrid|62}} || ||
+|-
+| {{Parada CRTM|4232}} || PINTOR ROSALES ||  {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|74}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:San Bernardo Autobuses.svg|Mapa zonal de la [[estación de San Bernardo (Madrid)]] con los accesos al Metro y los recorridos de los autobuses de la EMT que pasan por ella, entre los que se encuentra la línea '''21'''.
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''21'''.
+Archivo:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''21'''.
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''21'''.
+Archivo:Barrio de la Concepción Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Barrio de la Concepción|Barrio de la Concepción]] con los recorridos de las líneas de autobuses, entre las que aparece el '''21'''.
+</gallery>
+
+== Referencias ==
+<references/>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|21]]

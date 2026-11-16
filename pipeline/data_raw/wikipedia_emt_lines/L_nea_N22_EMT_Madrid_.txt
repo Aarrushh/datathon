@@ -1,0 +1,342 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #000000
+|color_texto = #ffd511
+|imagen = EMT Madrid 4707 - Línea N22.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Chamberí]], [[Tetuán (Madrid)|Tetuán]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[La Paz (Madrid)|Barrio de La Paz]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 
+|paradas = 31 (Ida)<br/>30 (Vuelta)
+|primera_expedición = 00:00 (Ida) 23:40 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>00:00 (Ida) 23:20 (Vuelta) (<abbr title="viernes, sábados y vísperas de festivo">VS, vF</abbr>)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6522H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6522H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_522___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN22.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días}}
+La línea '''N22''' de la [[EMT Madrid|empresa municipal de autobuses]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Cibeles]] con el [[La Paz (Madrid)|Barrio de La Paz]]. Su recorrido es una mezcla de las líneas 27 (de Cibeles a Plaza de Castilla), 49 (de Plaza de Castilla a Ginzo de Limia), 83 (por el Barrio del Pilar) y 67 (desde el inicio del Barrio de la Paz a la Avenida de la Ilustración).
+
+== Características ==
+La línea, al igual que la gran mayoría de las líneas nocturnas de Madrid de la red de ''búhos'', empieza su camino en la [[plaza de Cibeles]] y sus horarios de salida de la misma coinciden con los de otras líneas para permitir el transbordo. Desde el 30 de septiembre de 2013 deja de circular por Génova, Santa Engracia y Bravo Murillo, para hacerlo por el Paseo de Castellana.
+
+Desde el 29 de noviembre de 2023, la línea se ha ampliado al [[La Paz (Madrid)|Barrio de La Paz]], estableciendo su cabecera al lado del [[hospital Ramón y Cajal]] y dejando de tener circuito neutralizado en el [[El Pilar (Madrid)|Barrio del Pilar]].
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Barrio de La Paz'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Barrio de La Paz > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Cibeles > Barrio de La Paz'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Barrio de La Paz > Cibeles'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>37<br>52
+|07<br>22<br>37<br>52
+|07<br>22<br>37<br>52
+|07<br>22<br>37<br>52
+|07<br>22<br>37<br>52
+|07<br>25<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|20<br>45
+|10<br>30<br>50
+|10<br>27<br>42<br>57
+|12<br>27<br>42<br>57
+|12<br>27<br>42<br>57
+|12<br>27<br>42<br>57
+|12<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de La Paz ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Barrio de La Paz'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|72}}|| CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|65}}|| BIblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||{{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|66}}|| Colón ||{{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} || [[Archivo:Madrid-MetroLinea4.svg|15x15px]] <small>[[Estación de Colón|Colón]]</small>
+|
+|-
+| {{Parada CRTM|62}}|| Castellana-Ministerio Interior ||{{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|60}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small>
+|
+|-
+| {{Parada CRTM|5333}}|| Emilio Castelar || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|56}}|| Gregorio Marañón ||{{Línea/EMT Madrid N|N24}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>
+|
+|-
+| {{Parada CRTM|54}}|| Barrio de la Ciencia || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|52}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid N|N24}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|
+|-
+| {{Parada CRTM|50}}|| Nuevos Ministerios-Centro Comercial || {{Línea/EMT Madrid N|N24}}
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|47}}|| Azca || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|42}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>
+|
+|-
+| {{Parada CRTM|37}}|| Castellana-San Germán || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|35}}|| Cuzco || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small>
+|
+|-
+| {{Parada CRTM|33}}|| Castellana-Rosario Pino || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|29}}|| Juzgados Plaza Castilla || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|[[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|Líneas N22, N23 y N24]]
+|-
+| {{Parada CRTM|1532}} || Junta Municipal Tetuán || {{Línea/EMT Madrid N|N23}} ||
+|
+|-
+| {{Parada CRTM|5632}} || Pinos Alta-Bravo Murillo || || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>
+|
+|-
+| {{Parada CRTM|5633}} || Veza || ||
+|
+|-
+| {{Parada CRTM|5634}} || Plátano || ||
+|
+|-
+| {{Parada CRTM|5635}} || Arroyo || ||
+|
+|-
+| {{Parada CRTM|5636}} || Arroyo-Paseo de la Dirección || ||
+|
+|-
+| {{Parada CRTM|4264}}|| Paseo de la Dirección-Jaramagos || ||
+|
+|-
+| {{Parada CRTM|4354}}|| Blanco Argibay-Paseo de la Dirección || ||
+|
+|-
+| {{Parada CRTM|1542}} || Piedrafita del Cebrero || ||
+|
+|-
+| {{Parada CRTM|1503}} || Betanzos-Fernández Almagro || ||
+|
+|-
+| {{Parada CRTM|1364}} || Parque de La Vaguada || ||
+|
+|-
+| {{Parada CRTM|1366}} || Junta Municipal Fuencarral || ||
+|
+|-
+| {{Parada CRTM|1368}} || Monforte de Lemos-La Vaguada || || [[Archivo:Madrid-MetroLinea9.svg|15px|Línea 9]] <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+| {{Parada CRTM|1546}}|| Ginzo de Limia-Sangenjo || {{Línea/EMT Madrid N|N23}} ||
+|
+|-
+| {{Parada CRTM|5218}} || Patones-Sangenjo || ||
+|
+|-
+|{{Parada CRTM|51008}}
+|Alfredo Marquerie-Fermín Caballero
+|
+|
+|
+|}
+
+=== Sentido Plaza de Cibeles ===
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+|{{Parada CRTM|51008}}
+|Alfredo Marquerie-Fermín Caballero
+|
+|
+|
+|-
+|{{Parada CRTM|1639}}
+|Narcís Monturiol
+|
+|
+|
+|-
+|{{Parada CRTM|1379}}
+|López Aguado-Arzobispo Morcillo
+|
+|
+|
+|-
+|{{Parada CRTM|1371}}
+|Monforte de Lemos-Finisterre
+|
+|
+|
+|-
+|{{Parada CRTM|93}}
+|La Vaguada
+|
+|[[Archivo:Madrid-MetroLinea9.svg|15px|Línea 9]] <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>
+|
+|-
+| {{Parada CRTM|1367}} || Junta Municipal Fuencarral || ||
+|
+|-
+| {{Parada CRTM|1365}} || Parque de La Vaguada || ||
+|
+|-
+| {{Parada CRTM|1504}} || Betanzos-Fernández Almagro || ||
+|
+|-
+| {{Parada CRTM|1543}}|| Piedrafita del Cebrero || ||
+|
+|-
+| {{Parada CRTM|4355}}|| Blanco Argibay-Paseo de la Dirección || ||
+|
+|-
+| {{Parada CRTM|1539}}|| Blanco Argibay-Sorgo || ||
+|
+|-
+| {{Parada CRTM|1537}}|| Blanco Argibay-Pinos Baja || ||
+|
+|-
+| {{Parada CRTM|1535}}|| Blanco Argibay-Muller || ||
+|
+|-
+| {{Parada CRTM|5268}}|| Blanco Argibay-Mundillo || ||
+|
+|-
+| {{Parada CRTM|1533}} || Junta Municipal Tetuán || {{Línea/EMT Madrid N|N23}} || {{FFCC|MM 1|M}} <small>[[Estación de Valdeacederas|Valdeacederas]]</small>
+|
+|-
+| {{Parada CRTM|28}}|| Juzgados Plaza Castilla || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|[[Archivo:MadridBusInterurbanoBuho.svg|alt=|20x20px|Líneas N22, N23 y N24]]
+|-
+| {{Parada CRTM|32}}|| Castellana-Rosario Pino || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|34}}|| Cuzco || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 10|M}} <small>[[Estación de Cuzco|Cuzco]]</small>
+|
+|-
+| {{Parada CRTM|36}}|| Castellana-San Germán || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|41}}|| Lima-Santiago Bernabéu || {{Línea/EMT Madrid N|N24}} || {{FFCC|MM 10|M}} <small>[[Estación de Santiago Bernabéu|Santiago Bernabéu]]</small>
+|
+|-
+| {{Parada CRTM|5340}}|| Azca ||{{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|49}}|| Nuevos Ministerios-Cercanías || {{Línea/EMT Madrid N|N24}} || rowspan=2 | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2|S}} {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>
+|{{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|51}}|| Nuevos Ministerios-Castellana || {{Línea/EMT Madrid N|N24}}
+|
+|-
+| {{Parada CRTM|53}}|| Museo Ciencias Naturales || {{Línea/EMT Madrid N|N24}} ||
+|
+|-
+| {{Parada CRTM|4337}}|| Gregorio Marañón ||{{Línea/EMT Madrid N|N24}} || {{FFCC|MM 7|M}} {{FFCC|MM 10|M}} <small>[[Estación de Gregorio Marañón|Gregorio Marañón]]</small>
+|
+|-
+| {{Parada CRTM|57}}|| Emilio Castelar || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}}||
+|
+|-
+| {{Parada CRTM|59}}|| Castellana-Rubén Darío || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}}|| {{FFCC|MM 5|M}} <small>[[Estación de Rubén Darío|Rubén Darío]]</small>
+|
+|-
+| {{Parada CRTM|61}}|| Castellana-Ministerio del Interior || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|63}}|| Colón ||{{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small>
+|
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}} ||{{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|72}}|| CIBELES-CASA DE AMÉRICA (Paseo de Recoletos, 2) || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N25}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Santiago Bernabeu Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Santiago Bernabeu|Santiago Bernabeu]] con los recorridos de las líneas de autobuses, entre las que aparece el '''N22'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N22]]

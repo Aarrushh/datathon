@@ -1,0 +1,406 @@
+{
+ "version": 0.6,
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "osm3s": {
+  "timestamp_osm_base": "2026-11-14T17:48:21Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 1269959655,
+   "lat": 40.3707852,
+   "lon": -3.6802317,
+   "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Caja Mágica",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5084",
+    "shelter": "yes",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "tactile_paving": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704452,
+   "lat": 40.3703724,
+   "lon": -3.6803193,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Caja Mágica",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "5083",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704459,
+   "lat": 40.37401,
+   "lon": -3.6822013,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Lineal del Manzanares",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3740",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704460,
+   "lat": 40.3736815,
+   "lon": -3.6808123,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Lineal del Manzanares",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport": "platform",
+    "ref": "3741",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704467,
+   "lat": 40.3775284,
+   "lon": -3.6833477,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Viveros RAGA",
+    "operator": "EMT Madrid",
+    "public_transport": "platform",
+    "ref": "5081",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1439704468,
+   "lat": 40.377821,
+   "lon": -3.6832468,
+   "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Viveros RAGA",
+    "operator": "EMT Madrid",
+    "public_transport": "platform",
+    "ref": "5082",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2669055182,
+   "lat": 40.3738822,
+   "lon": -3.6713577,
+   "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ronda Sur-Montánchez",
+    "operator": "EMT Madrid",
+    "public_transport": "platform",
+    "ref": "3100",
+    "shelter": "no",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2669055183,
+   "lat": 40.3739728,
+   "lon": -3.6712462,
+   "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ronda Sur-Montánchez",
+    "operator": "EMT Madrid",
+    "public_transport": "platform",
+    "ref": "2938",
+    "shelter": "no",
+    "source": "https://navegapormadrid.emtmadrid.es/app/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 28816296,
+   "bounds": {
+    "minlat": 40.3729671,
+    "minlon": -3.6775999,
+    "maxlat": 40.3760495,
+    "maxlon": -3.6744172
+   },
+   "tags": {
+    "access": "private",
+    "depot": "bus",
+    "landuse": "depot",
+    "name": "Centro de operaciones de Entrevías",
+    "operator": "EMT Madrid"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760486,
+   "bounds": {
+    "minlat": 40.371313,
+    "minlon": -3.6899276,
+    "maxlat": 40.4072931,
+    "maxlon": -3.6546573
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Atocha",
+    "gtfs:route_id": "102",
+    "gtfs:shape_id": "102_A",
+    "name": "Bus 102: Atocha → Estación El Pozo",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "102",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Estación El Pozo",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760487,
+   "bounds": {
+    "minlat": 40.3728286,
+    "minlon": -3.693039,
+    "maxlat": 40.4083847,
+    "maxlon": -3.6554813
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Estación El Pozo",
+    "gtfs:route_id": "102",
+    "gtfs:shape_id": "102_B",
+    "name": "Bus 102: Estación El Pozo → Atocha",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "102",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Atocha",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760506,
+   "bounds": {
+    "minlat": 40.3734797,
+    "minlon": -3.676091,
+    "maxlat": 40.3985666,
+    "maxlon": -3.6644188
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Entrevías",
+    "gtfs:route_id": "111",
+    "gtfs:shape_id": "111_B",
+    "name": "Bus 111: Entrevías → Puente de Vallecas",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "111",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Puente de Vallecas",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760507,
+   "bounds": {
+    "minlat": 40.372657,
+    "minlon": -3.676091,
+    "maxlat": 40.3982429,
+    "maxlon": -3.6642555
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Puente de Vallecas",
+    "gtfs:route_id": "111",
+    "gtfs:shape_id": "111_A",
+    "name": "Bus 111: Puente de Vallecas → Entrevías",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "111",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Entrevías",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760896,
+   "bounds": {
+    "minlat": 40.3661887,
+    "minlon": -3.6950086,
+    "maxlat": 40.3940528,
+    "maxlon": -3.6575159
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Estación El Pozo",
+    "gtfs:route_id": "180",
+    "gtfs:shape_id": "180_B",
+    "name": "Bus 180: Estación El Pozo → Arganzuela - Planetario",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "180",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Arganzuela - Planetario",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760897,
+   "bounds": {
+    "minlat": 40.3661887,
+    "minlon": -3.6955469,
+    "maxlat": 40.3934958,
+    "maxlon": -3.6569234
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Arganzuela - Planetario",
+    "gtfs:route_id": "180",
+    "gtfs:shape_id": "180_A",
+    "name": "Bus 180: Arganzuela - Planetario → Estación El Pozo",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "180",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Estación El Pozo",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760904,
+   "bounds": {
+    "minlat": 40.3574107,
+    "minlon": -3.6955469,
+    "maxlat": 40.3914373,
+    "maxlon": -3.6536491
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Mercamadrid",
+    "gtfs:route_id": "453",
+    "gtfs:shape_id": "453_B",
+    "name": "Bus T32: Mercamadrid → Pza. De Legazpi",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "T32",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Pza. De Legazpi",
+    "type": "route"
+   }
+  },
+  {
+   "type": "relation",
+   "id": 1760905,
+   "bounds": {
+    "minlat": 40.3575399,
+    "minlon": -3.6939378,
+    "maxlat": 40.3904442,
+    "maxlon": -3.6539142
+   },
+   "tags": {
+    "colour": "#0072CE",
+    "from": "Pza. de Legazpi",
+    "gtfs:route_id": "453",
+    "gtfs:shape_id": "453_A",
+    "name": "Bus T32: Pza. de Legazpi → Mercamadrid",
+    "network": "Empresa Municipal de Transportes de Madrid",
+    "network:short": "EMT Madrid",
+    "network:wikidata": "Q1094755",
+    "operator": "Empresa Municipal de Transportes de Madrid",
+    "operator:short": "EMT Madrid",
+    "operator:wikidata": "Q1094755",
+    "public_transport:version": "2",
+    "ref": "T32",
+    "route": "bus",
+    "source": "https://navegapormadrid.emtmadrid.es/app/",
+    "to": "Mercamadrid",
+    "type": "route"
+   }
+  }
+ ]
+}

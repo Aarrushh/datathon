@@ -1,0 +1,284 @@
+{{Ficha de transporte público/Bus
+|color_fondo= #000000
+|color_texto= #ffd511
+|ciudad=[[Madrid]]
+|distritos=[[Centro (Madrid)|Centro]], [[Salamanca (Madrid)|Salamanca]], [[Retiro (Madrid)|Retiro]], [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio=[[Estación de Alonso Martínez|Alonso Martínez]]
+|fin=[[Estación de Villa de Vallecas|Villa de Vallecas]]
+|zonas_tarifarias={{ZtM|A}}
+|longitud=
+|paradas=25 (Ida)<br/>24 (Vuelta)
+|primera_expedición = 00:00 (Ida)<br/>23:40 (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>) 23:30 (<abbr title="viernes, sábados y vísperas de festivo">V, S, vF</abbr>) (Vuelta)
+|última_expedición = 05:15 (Ida) 05:45 (Vuelta) (<abbr title="de domingo a jueves y festivos">D-J, F</abbr>)<br/>05:45 (Ida) 05:30 (Vuelta) (<abbr title="viernes">V</abbr>)<br/>07:00 (Ida) 06:15 (Vuelta) (<abbr title="sábados y vísperas de festivo">S, vF</abbr>)
+|operador=[[EMT Madrid]]
+|autoridad=[[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6525H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6525H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6_N_525___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LN25.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|anterior=[[Línea N24 (EMT Madrid)]]|siguiente=[[Línea N26 (EMT Madrid)]]
+}}
+La línea '''N25''' de la [[EMT Madrid|Empresa Municipal de Transportes]] de [[Madrid]] es una línea nocturna que conecta la [[Plaza de Alonso Martínez (Madrid)|Plaza de Alonso Martínez]] con el distrito de [[Villa de Vallecas]].
+
+== Características ==
+Esta línea fue inaugurada la madrugada del 29 al 30 de septiembre de 2013 tras la supresión de los [[Búho Metro|búhometros]], realizando parte del recorrido de la [[Línea 1 (Metro de Madrid)|línea 1]] del [[Metro de Madrid|Metro]]. En concreto el recorrido que realiza es aquel comprendido entre las estaciones de [[Estación de Alonso Martínez|Alonso Martínez]] y [[Estación de Villa de Vallecas|Villa de Vallecas]] del Metro.
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Entrevías.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#000000;color:#ffd511" |'''Todo el año (excepto Semana Santa, Verano y Navidad)'''
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Domingos a jueves y festivos'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Alonso Martínez > Villa de Vallecas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Villa de Vallecas > Alonso Martínez'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>35
+|10<br>45
+|20<br>55
+|30
+|05<br>40
+|15
+|
+| style="border-right: solid 4px  #ffd511" |
+|40
+|15<br>50
+|25
+|00<br>35
+|10<br>45
+|20
+|00<br>45
+|
+|- align="center"
+| colspan="16" style="background-color:#ffd511;color:#000000" |'''Viernes, sábados y vísperas de festivo'''
+|- align="center"
+| colspan="8" style="background-color:#000000;color:#ffd511;border-right: solid 4px  #ffd511" |'''Alonso Martínez > Villa de Vallecas'''
+| colspan="8" style="background-color:#000000;color:#ffd511" |'''Villa de Vallecas > Alonso Martínez'''
+|- align="center"
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+| style="border-right: solid 4px  #ffd511" |'''07'''
+|'''23'''
+|'''00'''
+|'''01'''
+|'''02'''
+|'''03'''
+|'''04'''
+|'''05'''
+|'''06'''
+|- align="center" style="vertical-align:top"
+|00<br>20<br>40
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>15<br>30<br>45
+|00<br>20<br>45
+|<span style="color:red">'''15'''</span>
+| style="border-right: solid 4px  #ffd511" |<span style="color:red">'''00'''</span>
+|30<br>55
+|20<br>40
+|00<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|05<br>20<br>35<br>50
+|10<br>30<br><span style="color:red">'''50'''</span>
+|<span style="color:red">'''15'''</span>
+|- align="center"
+| colspan="16" |<span style="color:red">'''Sólo sábados y vísperas de festivo'''</span>
+|}
+
+== Recorrido y paradas ==
+=== Sentido Villa de Vallecas ===
+Comenzando su recorrido en la céntrica [[Plaza de Alonso Martínez]], la línea N25 discurre por el [[Paseo de la Castellana]], continuando por [[Plaza de Colón (Madrid)|Colón]] y [[Paseo de Recoletos|Recoletos]] hasta llegar a la [[Plaza de Cibeles]]. Desde este momento la línea continúa su recorrido por las calles Alcalá y Sevilla, desde donde continuará por Carrera de San Jerónimo para llegar a la [[plaza de Neptuno]] y seguir por [[Paseo del Prado]] hasta [[Plaza del Emperador Carlos V|Atocha]]. Desde allí continuará por la [[Avenida de la Ciudad de Barcelona]] y [[Avenida de la Albufera]], dando cobertura al distrito de [[Puente de Vallecas]], hasta llegar a su cabecera de [[Villa de Vallecas]].
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Villa de Vallecas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|491}}|| ALONSO MARTÍNEZ (C/ Almagro, 4) || {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>
+|
+|-
+| {{Parada CRTM|61}}|| Castellana-Ministerio Interior|| {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|63}}|| Colón || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small>||
+|-
+| {{Parada CRTM|5626}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N26}}
+|{{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|73}}|| Cibeles || {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+|[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+|{{Parada CRTM|1049}}
+|Carrera de San Jerónimo-Cedaceros
+|
+|{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+|
+|-
+| {{Parada CRTM|77}}|| Neptuno|| {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|79}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|81}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}||{{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>||
+|-
+| {{Parada CRTM|1401}} || Estación de Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N13}}|| {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:Madrid-MetroRENFE.svg|vínculo=|21x21px]] {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|1404}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]] </small>
+|
+|-
+| {{Parada CRTM|1408}} || Pacífico || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]] </small>
+|
+|-
+| {{Parada CRTM|2058}} || Puente de Vallecas || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]] </small>
+|
+|-
+| {{Parada CRTM|1001}} || Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid N|N10}} ||
+|
+|-
+| {{Parada CRTM|1003}} || Nueva Numancia || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]] </small>
+|
+|-
+| {{Parada CRTM|1005}} || Avenida de la Albufera-Sierra del Cadi || ||
+|
+|-
+| {{Parada CRTM|1007}} || Portazgo-Estadio de Vallecas || || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]] </small>
+|
+|-
+| {{Parada CRTM|1009}} || Buenos Aires || || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] </small>
+|
+|-
+| {{Parada CRTM|1013}} || Alto del Arenal || || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]] </small>
+|
+|-
+| {{Parada CRTM|1015}} || Avenida de la Albufera-Pablo Neruda || ||
+|
+|-
+| {{Parada CRTM|1017}} || Metro Miguel Hernández || || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] </small>
+|
+|-
+| {{Parada CRTM|1019}} || Avenida de la Albufera-Miguel Hernández || ||
+|
+|-
+| {{Parada CRTM|1023}} || Avenida de la Albufera-Cocherón Villa || ||
+|
+|-
+| {{Parada CRTM|5163}} || Sierra de Guadalupe-San Jaime || {{Línea/EMT Madrid N|N9}} || {{FFCC|MM 1|M}} <small>[[Estación de Vallecas / Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} <small>[[Estación de Vallecas / Sierra de Guadalupe|Vallecas]]</small>
+|
+|-
+| {{Parada CRTM|1030}} || VILLA VALLECAS (Pza. Juan de Malasaña) || {{Línea/EMT Madrid N|N9}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]] </small>
+|
+|}
+
+=== Sentido Alonso Martínez ===
+El recorrido de vuelta es el mismo exceptuando que:
+
+* Al llegar a la Plaza de Neptuno, en lugar de girar hacia Carrera de San Jerónimo la línea continúa por el Paseo del Prado hasta llegar a Cibeles, desde donde continúa realizando el mismo recorrido de ida.
+
+{| class="wikitable center"
+|+ style="background:black;border-bottom:4px solid;color:#ffd511" | Sentido: '''Alonso Martínez'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1030}} || VILLA VALLECAS (Pza. Juan de Malasaña) || {{Línea/EMT Madrid N|N9}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]] </small>
+|
+|-
+| {{Parada CRTM|4367}} || Sierra Guadalupe || || {{FFCC|MM 1|M}} <small>[[Estación de Vallecas / Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} <small>[[Estación de Vallecas / Sierra de Guadalupe|Vallecas]]</small>
+|
+|-
+| {{Parada CRTM|1024}} || Avenida de la Albufera-Cocherón Villa|| ||
+|
+|-
+| {{Parada CRTM|1020}} || Avenida de la Albufera-Miguel Hernández || ||
+|
+|-
+| {{Parada CRTM|1018}} || Metro Miguel Hernández || || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]] </small>
+|
+|-
+| {{Parada CRTM|1016}} || Avenida de la Albufera-Pablo Neruda || ||
+|
+|-
+| {{Parada CRTM|1014}} || Alto del Arenal || || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]] </small>
+|
+|-
+| {{Parada CRTM|1010}} || Buenos Aires|| || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]] </small>
+|
+|-
+| {{Parada CRTM|1008}} || Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]] </small>
+|
+|-
+| {{Parada CRTM|1006}} || Avenida de la Albufera-Sierra del Cadi || {{Línea/EMT Madrid N|N10}} ||
+|
+|-
+| {{Parada CRTM|1004}} || Nueva Numancia || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]] </small>
+|
+|-
+| {{Parada CRTM|1002}} || Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid N|N10}} ||
+|
+|-
+| {{Parada CRTM|4864}} || Puente de Vallecas || {{Línea/EMT Madrid N|N10}} ||{{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]] </small>
+|
+|-
+| {{Parada CRTM|1409}} || Pacífico || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} {{FFCC|MM 6|M}} <small>[[Estación de Pacífico|Pacífico]] </small>
+|
+|-
+| {{Parada CRTM|1405}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]] </small>
+|
+|-
+| {{Parada CRTM|2178}} || Museo de Antropología || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:Madrid-MetroRENFE.svg|vínculo=|21x21px]] {{FFCC|Andando|20}}{{Línea/EMT Madrid N|NC1}} {{Línea/EMT Madrid N|NC2}}
+|-
+| {{Parada CRTM|82}}|| Prado-Atocha || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>
+|
+|-
+| {{Parada CRTM|5511}}|| Museo del Prado-Jardín Botánico || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+| {{Parada CRTM|78}}|| Neptuno || {{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}} {{Línea/EMT Madrid N|N12}} {{Línea/EMT Madrid N|N13}} {{Línea/EMT Madrid N|N14}} {{Línea/EMT Madrid N|N15}} {{Línea/EMT Madrid N|N17}} {{Línea/EMT Madrid N|N26}}||
+|
+|-
+|{{Parada CRTM|5443}}
+|Cibeles-Ayuntamiento
+|{{Línea/EMT Madrid N|N9}} {{Línea/EMT Madrid N|N10}} {{Línea/EMT Madrid N|N11}}
+| rowspan="2" |{{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>
+| rowspan="2" |[[Archivo:MadridBusBuho.svg|20px|Líneas N1, N2, N3, N4, N5, N6, N7, N8, N9, N10, N11, N12, N13, N14, N15, N16, N17, N18, N19, N20, N21, N22, N23, N24, N25, N26 y Exprés Aeropuerto (N27)|link=Líneas nocturnas de la EMT Madrid]]
+|-
+| {{Parada CRTM|72}}|| Cibeles-Casa de América || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N26}}
+|-
+| {{Parada CRTM|65}}|| Biblioteca Nacional || {{Línea/EMT Madrid N|N1}} {{Línea/EMT Madrid N|N4}} {{Línea/EMT Madrid N|N22}} {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N24}} {{Línea/EMT Madrid N|N26}}||{{FFCC|CM 2|S}} {{FFCC|CM 7|S}} {{FFCC|CM 8|S}} {{FFCC|CM 10|S}} <small>[[Estación de Recoletos|Recoletos]]</small>
+|
+|-
+| {{Parada CRTM|1232}}|| Metro Colón|| {{Línea/EMT Madrid N|N23}} {{Línea/EMT Madrid N|N26}}||{{FFCC|MM 4|M}} <small>[[Estación de Colón|Colón]]</small> 
+|
+|-
+| {{Parada CRTM|491}}|| ALONSO MARTÍNEZ (C/ Almagro, 4) || {{Línea/EMT Madrid N|N26}}|| {{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 10|M}} <small>[[Estación de Alonso Martínez|Alonso Martínez]]</small>
+|
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas nocturnas de la EMT Madrid|N25]]

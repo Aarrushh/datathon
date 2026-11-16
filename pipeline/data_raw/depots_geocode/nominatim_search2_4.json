@@ -1,0 +1,38 @@
+{
+ "query": "Acuartelamiento Fuencarral, Madrid",
+ "results": [
+  {
+   "place_id": 294795736,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 24409532,
+   "lat": "40.5142531",
+   "lon": "-3.6810730",
+   "category": "landuse",
+   "type": "military",
+   "place_rank": 24,
+   "importance": 0.08008580834668495,
+   "addresstype": "military",
+   "name": "Acuartelamiento de Artillería de Fuencarral \"Capitán Guiloche\"",
+   "display_name": "Acuartelamiento de Artillería de Fuencarral \"Capitán Guiloche\", 3, Fuencarral, Fuencarral-El Pardo, Madrid, Comunidad de Madrid, 28049, España",
+   "address": {
+    "military": "Acuartelamiento de Artillería de Fuencarral \"Capitán Guiloche\"",
+    "house_number": "3",
+    "suburb": "Fuencarral",
+    "city_district": "Fuencarral-El Pardo",
+    "city": "Madrid",
+    "state": "Comunidad de Madrid",
+    "ISO3166-2-lvl4": "ES-MD",
+    "postcode": "28049",
+    "country": "España",
+    "country_code": "es"
+   },
+   "boundingbox": [
+    "40.5125227",
+    "40.5160776",
+    "-3.6834589",
+    "-3.6786536"
+   ]
+  }
+ ]
+}

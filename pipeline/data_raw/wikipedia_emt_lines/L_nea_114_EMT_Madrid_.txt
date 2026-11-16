@@ -1,0 +1,217 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 2181 - L114.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Avenida de América|Avenida de América]]
+|fin = [[Aeropuerto (Madrid)|Barrio del Aeropuerto]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 13,9 km (Ida)<br/>13,1 km (Vuelta)
+|paradas = 31 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6114H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6114H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__114___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L114.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Sanchinarro}}
+La línea '''114''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Estación de Avenida de América|intercambiador de Avenida de América]] con el [[Aeropuerto (Madrid)|Barrio del Aeropuerto]] (distrito de [[Barajas]]).
+
+== Características ==
+Esta línea conecta el [[Aeropuerto (Madrid)|barrio del Aeropuerto]] así como el Centro de Carga Aérea del [[Aeropuerto de Madrid-Barajas]] con la [[Alameda de Osuna]] y los intercambiadores multimodales de [[Estación de Canillejas|Canillejas]] y [[Estación de Avenida de América|Avenida de América]] circulando entre ambos por el Polígono Quinta de Los Molinos.
+
+La línea 114 originalmente tenía el itinerario ''Avenida de América - Barrio Blanco'', herencia de una antigua línea periférica. Este itinerario se cambió por el actual al abrirse al público la terminal subterránea de autobuses de la [[estación de Avenida de América]], ubicándose en ella la nueva cabecera y llevando la línea hasta el [[Aeropuerto (Madrid)|barrio del Aeropuerto]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 8-14 minutos
+|-
+| De 07:00 a 21:00 || cada 5-12 minutos
+|-
+|De 21:00 a 23:00
+|cada 12-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 24-33 minutos
+|-
+| De 08:00 a 22:00 || cada 24-27 minutos
+|-
+|De 22:00 a 23:00
+|cada 25-30 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 25-35 minutos
+|-
+| De 09:00 a 22:00 || cada 25-27 minutos
+|-
+|De 22:00 a 23:00
+|cada 26-30 minutos
+|}
+
+== Recorrido y paradas ==
+[[Archivo:2310_Línea_114_EMT.jpg|miniaturadeimagen|Autobús de la línea en 2022]]
+=== Sentido Barrio del Aeropuerto ===
+La línea inicia su recorrido en la dársena 13 de la terminal subterránea de autobuses de la [[estación de Avenida de América]]. Aquí tienen también su cabecera las líneas [[Línea 115 (EMT Madrid)|115]], [[Línea 122 (EMT Madrid)|122]] y [[Línea 200 (EMT Madrid)|200]], existe correspondencia con cuatro líneas de [[Metro de Madrid]] y tienen su cabecera varias líneas interurbanas que circulan por el corredor de la A-2.
+
+Desde este lugar sale por la [[Avenida de América (Madrid)|A-2]], que recorre hasta la primera salida de la autovía tras atravesar sobre un puente la [[M-30]], entrando en la calle Agastia, que abandona enseguida girando a la izquierda por la calle Hernández de Tejada. Recorre esta calle entera, siguiendo al final de frente por la calle Josefa Valcárcel, que recorre hasta la intersección con la calle Juan Rizzi. Por esta última circula girando a la derecha y desemboca en la calle Juan Ignacio Luca de Tena, por la que atraviesa el Polígono Quinta de Los Molinos hasta llegar a la Glorieta de Ricardo Velázquez Bosco. En esta glorieta sale por la calle Marquesado de Santa Marta.
+
+Recorre entera la calle Marquesado de Santa Marta y desemboca de nuevo en la calle Josefa Valcárcel, por la que circula en paralelo a la [[Autovía del Nordeste|A-2]]. Abandona esta calle al llegar a la intersección con la calle Gutiérrez Canales, cruzando por el puente situado al final de la calle Gutiérrez Canales sobre la [[Autovía del Nordeste|A-2]].
+
+A continuación, la línea circula por la calle Guadalajara hasta la primera intersección, donde gira a la derecha para circular por la calle Vizconde Uzqueta, que recorre hasta llegar a la Glorieta de Medusa, donde gira a la derecha para circular por la calle Luis de la Mata, al final de la cual gira a la izquierda circulando por la [[Avenida de América (Madrid)|vía de servicio]] de la [[Autovía del Nordeste|A-2]].
+
+Circula por la [[Avenida de América (Madrid)|vía de servicio]] de la [[Autovía del Nordeste|A-2]] pasando el nudo de [[Canillejas (Madrid)|Canillejas]] hasta que llega a la intersección con la calle Obenque, que toma girando a la izquierda y entrando en el barrio de la [[Alameda de Osuna]]. Recorre esta calle entera girando al final a la derecha para circular por la calle de la Canoa hasta llegar a la Plaza del Mar. En esta plaza sale por la avenida de Cantabria, que recorre hasta la Plaza del Navío, donde toma la calle de la Carabela, girando poco después a la izquierda por la calle del Galeón, que recorre hasta el final girando a la derecha por la calle del Bergantín, por la que sale a la avenida de la Hispanidad. Por esta avenida se dirige hacia el barrio del Aeropuerto, cruzando sobre la autovía M-14, al otro lado de la cual se dirige hacia la terminal de carga del [[Aeropuerto de Madrid-Barajas]].
+
+La línea circula junto al centro de carga aérea por la avenida Central, al final de la cual gira a la derecha por la calle 5 Sur desembocando en la Cañada Real de Merinas. Por esta vía llega al [[Aeropuerto (Madrid)|barrio del Aeropuerto]], entrando en el mismo por la calle Trespaderne, que recorre hasta el final, donde gira a la izquierda por la calle Medina de Pomar. Recorre esta calle entera, girando de nuevo a la izquierda al final por la calle Salinas del Rocío, al final de la cual de nuevo gira a la izquierda para tomar la calle Trespaderne, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio del Aeropuerto'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4246}} || AVENIDA DE AMÉRICA (intercambiador - dársena 13) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2123}} || Hernández de Tejada ||{{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|3500}} || Arturo Soria-Josefa Valcárcel || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3108}} || Josefa Valcárlcel-General Aranaz || || ||
+|-
+| {{Parada CRTM|3563}} || Josefa Valcárcel-INE ||{{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|3110}} || Josefa Valcárcel-Juan Rizi ||  || ||
+|-
+| {{Parada CRTM|3111}} || Diario ABC ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|3113}} || Juan Ignacio Luca de Tena-Juana I ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|3116}} || Juan Ignacio Luca de Tena-Botánico ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|4434}} || Los Molinos ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|4818}}|| Marquesado Santa Marta-R. Velázquez Bosco || || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3119}} || Marquesado de Santa Marta ||  || ||
+|-
+| {{Parada CRTM|5317}} || Josefa Valcárcel-Gutiérrez Canales ||{{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1289}} || Glorieta de la Medusa ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1292}} || Canillejas||{{Línea/EMT Madrid|115}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1294}} || Avenida de América-Instituto Barajas ||{{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1296}} || Avenida de América-Ciudad Pegaso ||{{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|4953}} || Obenque-Velero ||  || {{FFCC|MM 5|M}} <small>[[Estación de El Capricho|El Capricho]]</small> ||
+|-
+| {{Parada CRTM|4955}} || Balandro-Canoa ||  || ||
+|-
+| {{Parada CRTM|4956}} || Plaza del Mar ||  || ||
+|-
+| {{Parada CRTM|5331}} || Avenida de Cantabria ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} || ||
+|-
+| {{Parada CRTM|1302}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|3121}} || Galeón-Carabela ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|3122}} || Galeón-Bergatín ||  || ||
+|-
+| {{Parada CRTM|3537}} || Centro de Carga Aérea ||{{Línea/EMT Madrid|101}} || ||
+|-
+| {{Parada CRTM|4376}} || Centro de Carga Aérea 1 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|4378}} || Centro de Carga Aérea 2 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|4380}} || Centro de Carga Aérea 4 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|3636}} || Cañada Real de Merinas ||{{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|5390}} || Medina de Pomar ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|2969}} || BARRIO AEROPUERTO (C/ Trespaderne) ||{{Línea/EMT Madrid|112}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Avenida de América ===
+La línea empieza su recorrido en la calle Trespaderne, por la cual sale a la Cañada Real de Merinas saliendo por ella del [[Aeropuerto (Madrid)|barrio del Aeropuerto]] en dirección al Centro de Carga Aérea del [[Aeropuerto de Madrid-Barajas]], que atraviesa por la avenida Central, saliendo al final de ésta a la avenida de la Hispanidad.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario hasta entrar en la Alameda de Osuna, donde la línea recorre entera la avenida de Cantabria en lugar de circular por las calles de la Carabela y del Galeón, y saliendo de la Plaza del Mar circula por la calle Batel en vez de la calle de la Canoa.
+
+De nuevo el recorrido de vuelta es igual al de ida hasta pasar el nudo de [[Canillejas (Madrid)|Canillejas]], momento en que la línea circula por la [[Avenida de América (Madrid)|vía de servicio]] de la [[Autovía del Nordeste|A-2]], sale a la autovía y de inmediato se desvía para tomar la calle de las Peonías, y al final de ésta, gira en la Glorieta del Yucatán para cruzar por el Puente Felipe Juvara sobre la [[Autovía del Nordeste|A-2]].
+
+Al otro lado del puente llega a la Glorieta de Ricardo Velázquez Bosco, saliendo de la misma por la calle de Juan Ignacio Luca de Tena, que recorre entera siguiendo de frente por la calle de Telémaco y su continuación, la calle de Angelita Cavero, al final de la cual sale a la [[calle de Arturo Soria]] girando a la derecha. Circula brevemente por esta calle hasta la intersección con la calle Emilio Vargas, saliendo por ésta a la [[Autovía del Nordeste|A-2]].
+
+De nuevo el recorrido de vuelta es igual al de ida pero en sentido contrario hasta llegar a la cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida de América'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|2969}} || BARRIO AEROPUERTO (C/ Trespaderne) ||{{Línea/EMT Madrid|112}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4379}} || Centro de Carga Aérea 3 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|4377}} || Centro de Carga Aérea 2 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|4375}} || Centro de Carga Aérea 1 ||{{Línea/Interurbanos Madrid|822}} {{Línea/Interurbanos Madrid|824}} || ||
+|-
+| {{Parada CRTM|2971}} || Galeón-Bergatín || || ||
+|-
+| {{Parada CRTM|2972}} || Plaza de la Goleta ||  || ||
+|-
+| {{Parada CRTM|2973}} || Avenida de Cantabria-Bergatín ||  || ||
+|-
+| {{Parada CRTM|2974}} || Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} ||  ||
+|-
+| {{Parada CRTM|1303}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|4957}} || Plaza del Mar ||  || ||
+|-
+| {{Parada CRTM|4958}} || Balandro-Canoa || || ||
+|-
+| {{Parada CRTM|4954}} || Obenque-Velero ||  || {{FFCC|MM 5|M}} <small>[[Estación de El Capricho|El Capricho]]</small> ||
+|-
+| {{Parada CRTM|1297}} || Avenida de América-Ciudad Pegaso ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1295}} || Avenida de América-Instituto Barajas ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1293}} || Canillejas||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|200}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5348}} || Glorieta del Yucatán || || ||
+|-
+| {{Parada CRTM|4435}}|| Los Molinos ||  {{Línea/EMT Madrid|146}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3115}} || Juan Ignacio Luca de Tena-Botánico ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|3114}} || Juan Ignacio Luca de Tena-Juana I-Juana I ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|3112}} || Diario ABC ||{{Línea/EMT Madrid|146}} || ||
+|-
+| {{Parada CRTM|4879}} || Telémaco-INE || || ||
+|-
+| {{Parada CRTM|4878}} || Angelita Cavero ||  || ||
+|-
+| {{Parada CRTM|229}} || Arturo Soria-Josefa Valcárcel ||{{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|70}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3125}} || Nuestra Señora de América ||{{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|1283}} || Avenida de América-Parque Avenidas ||{{Línea/EMT Madrid|115}} || ||[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4770}} || Avenida de América-Corazón de María ||{{Línea/EMT Madrid|115}} {{Línea/EMT Madrid|122}} || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4246}} || AVENIDA DE AMÉRICA (intercambiador - dársena 13) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Autobuses Avenida de América.svg|Mapa de la distribución de dársenas del intercambiador de [[estación de Avenida de América|Avenida de América]] con la distribución de cabeceras de las líneas de autobuses, entre las que aparece la línea '''114'''.
+</gallery>
+
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|114]]

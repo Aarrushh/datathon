@@ -1,0 +1,225 @@
+{{Ficha de transporte público/Bus
+|imagen = 2319_Línea_115_EMT.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Chamartín]], [[Ciudad Lineal (Madrid)|Ciudad Lineal]], [[San Blas-Canillejas]], [[Hortaleza]] y [[Barajas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Avenida de América|Avenida de América]]
+|fin = [[Barajas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 13,2 km (Ida)<br/>13,6 km (Vuelta)
+|paradas = 24 (Ida)<br/>27 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:50 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6115H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6115H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__115___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L115.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|depósitos=C.O. Sanchinarro
+|inauguración=17 de abril de 1980
+}}
+La línea '''115''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Estación de Avenida de América|intercambiador de Avenida de América]] con [[Barajas]].
+
+== Historia ==
+La línea 115 se creó el 17 de abril de 1980, al terminarse la concesión de servicio de la línea periférica P-5 de la empresa Trapsa y pasar a la EMT. La nueva línea 115 comenzó circulando entre Diego de León y Nuestra Señora de Loreto, y Diego de León y Barajas y venía a sustituir uno de los ramales de la P-5 que partía desde Diego de León.<ref>{{Cita web|url=http://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> El itinerario circulaba por Francisco Silvela, Av. América, Aeropuerto, Rioja, Ibarra, Pº Alameda de Osuna, M. Aguirre Muñoz, Av. Logroño  y allí se bifurcaba por calle Las Alas a la Pza. Nuestra Señora de Loreto y por la Av. General a la Plaza Mayor de Barajas.<ref>{{Cita noticia|título=Otras cuatro líneas periféricas serán sustituidas por autobuses de la EMT|url=https://elpais.com/diario/1980/04/15/madrid/324645857_850215.html|periódico=El País|fecha=14 de abril de 1980|fechaacceso=5 de agosto de 2020|issn=1134-6582|idioma=es|nombre=El|apellidos=País}}</ref>Al abrirse al público la terminal subterránea de autobuses de la [[estación de Avenida de América]], dejó su terminal de Diego de León para trasladarlo a la nueva estación.
+
+Desde agosto de 2026, la línea deja de circular por la Plaza Mayor de Barajas debido a su peatonalización.
+
+[[Archivo:Linea 115 agosto 2020.jpg|miniaturadeimagen|Final en Nuestra Señora de Loreto]]
+
+== Características ==
+Esta línea acerca a los vecinos de los barrios de [[Alameda de Osuna]] y [[Casco Histórico de Barajas]] a los intercambiadores multimodales de [[Estación de Canillejas|Canillejas]] y [[Estación de Avenida de América|Avenida de América]] circulando entre ambos por la [[Autovía del Nordeste|A-2]] y su vía de servicio.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 7-10 minutos
+|-
+| De 07:00 a 20:00 || cada 5-9 minutos
+|-
+|De 20:00 a 23:00
+|cada 7-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 15-25 minutos
+|-
+|De 09:00 a 23:00
+|cada 14-20 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 17-26 minutos
+|-
+| De 10:00 a 22:00 || cada 16-18 minutos
+|-
+|De 22:00 a 23:00
+|cada 20-25 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barajas ===
+La línea inicia su recorrido en la dársena 14 de la terminal subterránea de autobuses de la [[estación de Avenida de América]]. Aquí tienen también su cabecera las líneas [[Línea 114 (EMT Madrid)|114]], [[Línea 122 (EMT Madrid)|122]], [[Línea 200 (EMT Madrid)|200]] y existe correspondencia con cuatro líneas de [[Metro de Madrid]] y tienen su cabecera varias líneas interurbanas que circulan por el corredor 2.
+
+Desde este lugar, sale por la [[Avenida de América (Madrid)|Avenida de América]], que recorre hasta la salida 5 de la autovía, donde se incorpora a la calle Josefa Valcárcel, por la que circula en paralelo a la [[Autovía del Nordeste|A-2]]. Abandona esta calle al llegar a la intersección con la calle Gutiérrez Canales, cruzando por el puente situado al final de la calle Gutiérrez Canales sobre la [[Autovía del Nordeste|A-2]].
+
+A continuación, la línea circula por la calle Guadalajara hasta la primera intersección, donde gira a la derecha para circular por la calle Vizconde Uzqueta, que recorre hasta llegar a la Glorieta de Medusa, donde gira a la derecha para circular por la calle Luis de la Mata, al final de la cual gira a la izquierda circulando por la vía de servicio de la [[Autovía del Nordeste|A-2]].
+
+Circula por la vía de servicio de la A-2 pasando el nudo de [[Canillejas]], y continua de frente por la continuación natural de esta vía, la avenida de la Hispanidad, hasta llegar a la Plaza del Mar. En esta plaza sale por la avenida de Cantabria, dentro de la [[Alameda de Osuna]], que recorre hasta la Plaza del Navío, donde toma la calle de la Carabela, girando en la siguiente intersección a la izquierda por la calle Corbeta, que recorre hasta el final siguiendo de frente por la calle Manuel Aguilar Muñoz. Abandona esta calle en la siguiente intersección girando a la derecha para circular por el Paseo de la Alameda de Osuna. Al final de este paseo, gira a la derecha por la calle de los Brezos, que recorre entera para desembocar en la avenida de Logroño, a la que se incorpora circulando en dirección al casco histórico de [[Barajas]].
+
+Llegando al casco histórico de [[Barajas]], la línea gira a la derecha por la calle de Gonzalo de Céspedes hasta llegar a la calle Ayerbe. Circula por esta calle hasta girar a la izquierda por la calle Júpiter. Tras tomar la calle Doblada, se incorpora a la avenida de Logroño.
+
+Circula por la calle del Timón hasta la intersección con la calle Gran Poder, por la que se desvía girando a la izquierda. Por esta calle llega a la Plaza de Nuestra Señora de Loreto, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barajas'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4247}} || AVENIDA DE AMÉRICA (intercambiador - dársena 14) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1284}} || Puente de CEA || {{Línea/EMT Madrid|200}} {{Línea/Interurbanos Madrid|222}} {{Línea/Interurbanos Madrid|223}} {{Línea/Interurbanos Madrid|224}} {{Línea/Interurbanos Madrid|224A}} {{Línea/Interurbanos Madrid|226}} {{Línea/Interurbanos Madrid|227}} {{Línea/Interurbanos Madrid|229}} {{Línea/Interurbanos Madrid|281}} {{Línea/Interurbanos Madrid|282}} {{Línea/Interurbanos Madrid|283}} {{Línea/Interurbanos Madrid|284}} {{Línea/Largo Recorrido VAC|VAC-243}}|| ||
+|-
+| {{Parada CRTM|3563}} || Josefa Valcárcel-INE || {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|5317}}|| Josefa Valcárcel-Gutiérrez Canales || {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|1289}}|| Glorieta de la Medusa  || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|1292}}|| Canillejas || {{Línea/EMT Madrid|114}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1294}}|| Avenida de América-Instituto Barajas || {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|1296}}|| Avenida de América-Ciudad Pegaso ||{{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|1298}} || Nudo Eisenhower ||  || ||
+|-
+| {{Parada CRTM|5331}} || Avenida de Cantabria || {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|1302}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|166}}  ||  ||
+|-
+| {{Parada CRTM|3028}}|| Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|5422}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small> ||
+|-
+| {{Parada CRTM|1308}} || Paseo de la Alameda de Osuna 80 ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1309}} || Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||  ||
+|-
+| {{Parada CRTM|1311}} || Avenida de Logroño-Brezos || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|4922}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1313}} || Avenida de Logroño-San Severo || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1315}} || Avenida de Logroño-Ariadna || {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|5969}}|| Gonzalo de Céspedes-Avenida de Logroño || || ||
+|-
+| {{Parada CRTM|51284}}|| Ayerbe-Aries || || ||
+|-
+| {{Parada CRTM|51285}}|| Ayerbe-Zodiaco || || ||
+|-
+|{{Parada CRTM|17306}}
+|Avenida Logroño 164
+|
+|{{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>
+|
+|-
+| {{Parada CRTM|1323}} || BARAJAS (Pza. Nuestra Señora de Loreto)  || || ||
+|}
+
+=== Sentido Avenida de América ===
+La línea empieza su recorrido en la Plaza de Nuestra Señora de Loreto, saliendo de la misma por la calle Gran Poder. Recorre esta calle hasta la intersección con la calle de las Alas, girando a la izquierda para incorporarse a la misma, y en la siguiente intersección a la derecha para circular por la calle Algemesí, al final de la cual gira a la izquierda y se incorpora a la avenida de Logroño.
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario con algunas excepciones:
+* Antes de tomar la calle de Ayerbe, circula por la Plaza de Pajarones y la Carretera de Alcobendas a Barajas, en lugar de tomar la calle Júpiter.
+* Dentro del casco histórico de [[Barajas]], circula por la calle Planeta en lugar de tomar la calle de Gonzalo de Céspedes, pues ambas son de sentido único.
+* Dentro del barrio Alameda de Osuna, la línea circula por la calle Manuel Aguilar Muñoz en vez de circular por la calle de los Brezos y el Paseo de la Alameda de Osuna, y no circula por la calle Carabela, se incorpora directamente a la avenida de Cantabria.
+* Dentro del barrio de Palomas, la línea circula por las calles Isis, Vizconde Uzqueta, Luis de la Mata, Eduardo Mazón, Guadalajara, Vizconde Uzqueta e Isis en vez de Vizconde Uzqueta y Luis de la Mata.
+* En lugar de circular por la calle Josefa Valcárcel, circula por la [[Avenida de América (Madrid)|Avenida de América]] (vía de servicio de la [[Autovía del Nordeste|A-2]]).
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Avenida de América'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1323}} || BARAJAS (Pza. Nuestra Señora de Loreto) || || ||
+|-
+| {{Parada CRTM|51302}}|| Avenida de Logroño-Algemesí || || ||
+|-
+| {{Parada CRTM|51286}}|| Avenida Logroño-Pajarones || || {{FFCC|MM 8|M}} <small>[[Estación de Barajas|Barajas]]</small>||
+|-
+|{{Parada CRTM|51287}}
+|Ayerbe-Zodiaco
+|
+|
+|
+|-
+|{{Parada CRTM|51288}}
+|Ayerbe-Aries
+|
+|
+|
+|-
+| {{Parada CRTM|51289}}|| Planeta-Avenida Logroño ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1316}} || Avenida de Logroño-Ariadna ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|166}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1314}} || Avenida de Logroño-San Severo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|4921}} || Avenida de Logroño-Polideportivo ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/Interurbanos Madrid|211}} {{Línea/Interurbanos Madrid|212}} {{Línea/Interurbanos Madrid|213}} {{Línea/Interurbanos Madrid|256}} {{Línea/Interurbanos Madrid|827}}|| ||
+|-
+| {{Parada CRTM|1312}} || Avenida de Logroño-Brezos ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} || ||
+|-
+| {{Parada CRTM|4924}} || Avenida de Logroño-Bahía de Cádiz ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}|| ||
+|-
+| {{Parada CRTM|1310}} || Manuel Aguilar-Avenida de Logroño ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|5428}}|| Corbeta-La Rioja ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|166}}||{{FFCC|MM 5|M}} <small>[[Estación de Alameda de Osuna|Alameda de Osuna]]</small> ||
+|-
+| {{Parada CRTM|2974}} || Avenida de Cantabria-Centro de Salud ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1303}} || Plaza del Navío ||{{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1301}} || Plaza del Mar ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|112}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1299}} || Nudo Eisenhower ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1297}} || Avenida de América-Ciudad Pegaso ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1295}} || Avenida de América-Instituto Barajas ||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|151}} || ||
+|-
+| {{Parada CRTM|1293}} || Canillejas||{{Línea/EMT Madrid|101}} {{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|151}} {{Línea/EMT Madrid|200}} || {{FFCC|MM 5|M}} <small>[[Estación de Canillejas|Canillejas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1185}} || Glorieta de la Medusa ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|1291}} || Guadalajara ||{{Línea/EMT Madrid|105}} {{Línea/EMT Madrid|153}} || ||
+|-
+| {{Parada CRTM|3120}} || Isis || || ||
+|-
+| {{Parada CRTM|1287}} || Avenida de América-Conde Orgaz|| || || rowspan="3" |[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1285}} || Puente de CEA||{{Línea/EMT Madrid|200}}||
+|-
+| {{Parada CRTM|1283}} || Avenida de América-Parque Avenidas ||{{Línea/EMT Madrid|114}}||
+|-
+| {{Parada CRTM|4770}} || Avenida de América-Corazón de María ||{{Línea/EMT Madrid|114}} {{Línea/EMT Madrid|122}} || || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4247}} || AVENIDA DE AMÉRICA (intercambiador - dársena 14) || || {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Autobuses Avenida de América.svg|Mapa de la distribución de dársenas del intercambiador de [[estación de Avenida de América|Avenida de América]] con la distribución de cabeceras de las líneas de autobuses, entre las que aparece la línea '''115'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|115]]

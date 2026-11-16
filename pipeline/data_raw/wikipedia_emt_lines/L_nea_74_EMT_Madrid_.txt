@@ -1,0 +1,253 @@
+{{Ficha de transporte público/Bus
+|imagen = 74 en la Gran Vía (Madrid) agosto 2021 www.autobusesbcn.es.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]] y [[Salamanca (Madrid)|Salamanca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Paseo del Pintor Rosales|Pintor Rosales]]
+|fin = [[Estación de Parque de las Avenidas|Parque de las Avenidas]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,8 km (Ida)<br/>8,7 km (Vuelta)
+|paradas = 29 (Ida)<br/>31 (Vuelta)
+|primera_expedición = 06:30 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6074H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6074H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__74___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L74.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Fuencarral}}
+La línea '''74''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Paseo del Pintor Rosales]] con el [[Estación de Parque de las Avenidas|Parque de las Avenidas]].
+
+== Características ==
+[[Archivo:74_EMT_Madrid_2.jpg|thumb|Autobús de línea en la [[Plaza de Cibeles]], agosto de 2020. |275px]]
+[[Archivo:1031 EMT - Flickr - antoniovera1.jpg|thumb|Autobús circulando por Gran Vía hacia Pintor Rosales, marzo de 2017|275px]]
+La línea 74 es una línea pensada para unir sus cabeceras con el centro de la ciudad más que para unirlas entre sí, pues el tiempo de trayecto entre las mismas no baja de los 30 min en hora valle. Es una línea que comunica directamente el corazón del distrito de [[Salamanca (Madrid)|Salamanca]] (Velázquez, Serrano y Ortega y Gasset) con la [[Gran Vía (Madrid)|Gran Vía]] además de unir directamente con el centro el Parque de las Avenidas al igual que lo hace la [[Línea 53 (EMT Madrid)|línea 53]].
+
+La línea 74 se creó en febrero de 1974 con un recorrido inicial entre la [[Plaza de la Independencia]] y el Parque de las Avenidas, recorrido que se prolongó en mayo del mismo año a través de la [[calle de Alcalá]], la [[Gran Vía (Madrid)|Gran Vía]], la calle de Ferraz (ida) y el Paseo del Pintor Rosales (vuelta) hasta llegar al Paseo de Moret. De este modo absorbió el recorrido de la línea 1 raya roja (''Cartagena - Paseo de Moret'') que desapareció.
+
+Esta línea recorre en su totalidad la [[Gran Vía (Madrid)|Gran Vía]] y coincide en el tramo central de su recorrido con la línea 1 dado que su recorrido se basa en un antiguo ramal de ésta (desde la [[Calle de Ortega y Gasset|calle José Ortega y Gasset]] hasta la [[Plaza de España (Madrid)|Plaza de España]]).
+
+Hasta marzo de 2009, la línea se denominaba ''Paseo de Moret - Parque de las Avenidas'', teniendo su cabecera al final de la calle Ferraz, pero a partir de esta fecha deja de recorrer parte de la calle Ferraz y el Paseo de Moret para unificar su cabecera con la [[Línea 21 (EMT Madrid)|línea 21]], situada desde entonces en el Paseo del Pintor Rosales.
+
+El 24 de septiembre de 2021, la línea amplió su recorrido desde la avenida de Bruselas hasta llegar a la Plaza de Venecia, en donde gira a la izquierda para incorporarse a la avenida de la Guindalera y su continuación natural, la avenida Camilo José Cela, en donde establece su nueva cabecera, con el objetivo de acercar a los vecinos de Parque de las Avenidas y La Guindalera a su centro de salud de referencia.<ref>{{Cita web|url=https://ia601402.us.archive.org/16/items/20210924-ampliacion-linea-74/20210924-Ampliacion-Linea-74.pdf|título=Ampliación de línea 74|autor=EMT Madrid|fecha=24 de septiembre de 2021}}</ref>
+
+El 7 de marzo de 2022, con motivo del cierre del centro de operaciones de La Elipa, la línea fue trasladada al de Fuencarral.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 12-20 minutos
+|-
+| De 08:00 a 20:00 || cada 11-17 minutos
+|-
+| De 20:00 a 23:00 || cada 16-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 17-26 minutos
+|-
+| De 10:00 a 20:00 || cada 16-19 minutos
+|-
+|De 20:00 a 23:00
+|cada 18-28 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 19-30 minutos
+|-
+| De 10:00 a 22:00 || cada 19-22 minutos
+|-
+|De 22:00 a 23:00
+|cada 21-27 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Parque de las Avenidas ===
+[[Archivo:1016 EMT - Flickr - antoniovera1.jpg|miniaturadeimagen|275x275px|Autobús de línea en la [[Gran Vía]]]]
+La línea inicia su recorrido en el Paseo del Pintor Rosales, frente al final de la calle Romero Robledo, en un punto próximo a la cabecera de la [[Línea 21 (EMT Madrid)|línea 21]], y se dirige por este paseo hacia el este hasta el final del mismo, donde gira a la izquierda para subir por la calle Evaristo San Miguel, recorriéndola entera.
+
+Al final de la calle Evaristo San Miguel, la línea gira a la derecha para incorporarse a la [[Calle de la Princesa (Madrid)|calle de la Princesa]], que recorre hasta la [[Plaza de España (Madrid)|Plaza de España]]. A continuación recorre la [[Gran Vía (Madrid)|Gran Vía]] entera hasta salir a la [[calle de Alcalá]].
+
+Al tomar la [[calle de Alcalá]] atraviesa la [[Plaza de Cibeles]] y la Plaza de la Independencia para poco después girar por la calle Velázquez, penetrando en el corazón del distrito de [[Salamanca (Madrid)|Salamanca]].
+
+Recorre esta calle hasta la intersección con la calle José Ortega y Gasset, donde gira a la derecha para incorporarse a la misma recorriéndola hasta el final, donde desemboca en Francisco Silvela. En dicha intersección gira a la izquierda e inmediatamente se desvía a la derecha por la calle Cartagena, por la que circula hasta la intersección con la avenida de los Toreros, girando a la derecha para incorporarse a la misma.
+
+La línea baja por la avenida de los Toreros hasta casi el final, girando a la izquierda para tomar la calle Francisco Altimiras, que recorre entera así como su continuación, la calle Biarritz, al final de la cual desemboca en la avenida de Bruselas, por la que circula hasta la Plaza de Venecia, donde gira a la izquierda para incorporarse a la avenida de la Guindalera y su continuación natural, la avenida Camilo José Cela, en donde establece su cabecera junto al Centro de Salud Baviera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Parque de las Avenidas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|4234}} || PINTOR ROSALES || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4232}}|| Pintor Rosales ||{{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|62}}
+| ||
+|-
+| {{Parada CRTM|596}}|| Templo de Debod ||{{Línea/EMT Madrid|62}}
+| ||
+|-
+| {{Parada CRTM|2777}} || Evaristo San Miguel || 
+| ||
+|-
+| {{Parada CRTM|173}} || Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+|{{Parada CRTM|741}}
+|Plaza de España
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|C2}} {{Línea/EMT Madrid 0|001}}
+| rowspan="2" |{{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>
+| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|171}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid 0|001}}
+|-
+| {{Parada CRTM|169}}|| Santo Domingo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>||
+|-
+|{{Parada CRTM|723}}
+|Gran Vía-Callao
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|724}}|| Gran Vía-Montera || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+| {{Parada CRTM|5138}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}|| ||
+|-
+| {{Parada CRTM|164}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|002}}|| ||
+|-
+| {{Parada CRTM|70}}|| Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small><ref>El acceso está en la calle Alcalá próximo a la esquina con Paseo del Prado, a 100-200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|162}}|| Puerta de Alcalá-Retiro || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref name="retiro4">El acceso está en la calle Alcalá próximo esquina Claudio Coello, a 100-200 m de la parada</ref>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|423}}|| Velázquez-Villanueva || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|424}}|| Velázquez-Goya || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| {{FFCC|MM 4|M}} <small>[[Estación de Velázquez (Metro de Madrid)|Velázquez]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|425}}|| Velázquez-Ayala || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|426}}|| Velázquez-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}}|| ||
+|-
+| {{Parada CRTM|731}}|| Marqués de Salamanca || {{Línea/EMT Madrid|1}}|| {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|729}}|| Lista || {{Línea/EMT Madrid|1}}|| {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small>||
+|-
+| {{Parada CRTM|727}}|| Parque Eva Duarte || {{Línea/EMT Madrid|1}}|| ||
+|-
+| {{Parada CRTM|726}}|| Cartagena-Francisco Silvela || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|43}}|| ||
+|-
+| {{Parada CRTM|2778}}|| Avenida de los Toreros || || ||
+|-
+| {{Parada CRTM|688}}|| Avenida de los Toreros (C/ Francisco Altimiras) || {{Línea/EMT Madrid|53}}|| ||
+|-
+| {{Parada CRTM|689}}|| Biarritz || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}}|| ||
+|-
+| {{Parada CRTM|690}} || Bruselas || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small> ||
+|-
+| {{Parada CRTM|692}} || Plaza de Venecia || {{Línea/EMT Madrid|43}} || ||
+|-
+| {{Parada CRTM|2374}} || Avenida de la Guindalera || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|5025}} || PARQUE DE LAS AVENIDAS (Av. Camilo José Cela) || || ||
+|}
+
+=== Sentido Paseo del Pintor Rosales ===
+[[Archivo:74_EMT_Madrid.jpg|thumb|Autobús de línea en su cabecera del Parque de las Avenidas, junto a la Plaza Venecia, agosto de 2020|275px]]
+El recorrido de vuelta entre la avenida Camilo José Cela y el cruce de la avenida de Bruselas con la calle de Brescia es igual al de ida pero en sentido contrario. En dicha intersección la línea continúa por la avenida de Bruselas para después girar a la izquierda por la calle Luis Calvo, que recorre entera así como su continuación, la calle Colomer. Al final de la misma gira a la derecha para incorporarse a la avenida de los Toreros, que recorre hasta el final, donde gira a la izquierda para incorporarse a Francisco Silvela y de nuevo a la derecha hacia José Ortega y Gasset, adentrándose en el corazón del distrito de [[Salamanca (Madrid)|Salamanca]].
+
+Recorre esta calle hasta la intersección con la calle Serrano, donde gira a la izquierda para incorporarse a la misma recorriéndola hasta llegar a la [[Puerta de Alcalá]]. A partir de aquí el recorrido de vuelta de nuevo es igual al de ida pero en sentido contrario hasta llegar a la [[Plaza de España (Madrid)|Plaza de España]].
+
+En esta plaza toma la salida de la calle Ferraz, por la que circula hasta la intersección con la calle Lisboa, girando a la izquierda para circular por ésta hasta salir al Paseo del Pintor Rosales, donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Pintor Rosales'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5025}}|| PARQUE DE LAS AVENIDAS (Av. Camilo José Cela) || || ||
+|-
+| {{Parada CRTM|3685}}|| Avenida Guindalera-Camilo José Cela || {{Línea/EMT Madrid|43}}|| ||
+|-
+| {{Parada CRTM|693}}|| Plaza de Venecia || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}}|| ||
+|-
+| {{Parada CRTM|5264}}|| Bruselas || {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|53}} || {{FFCC|MM 7|M}} <small>[[Estación de Parque de las Avenidas|Parque de las Avenidas]]</small> ||
+|-
+| {{Parada CRTM|710}} || Luis Calvo || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|711}} || Avenida de los Toreros || {{Línea/EMT Madrid|53}} || ||
+|-
+| {{Parada CRTM|2779}} || Avenida de los Toreros (N.º 45) || || ||
+|-
+| {{Parada CRTM|725}}|| Centro Cultural Buenavista || {{Línea/EMT Madrid|1}} || ||
+|-
+| {{Parada CRTM|728}}|| Parque Eva Duarte || {{Línea/EMT Madrid|1}} || ||
+|-
+| {{Parada CRTM|730}}|| Lista || {{Línea/EMT Madrid|1}} || {{FFCC|MM 4|M}} <small>[[Estación de Lista|Lista]]</small>||
+|-
+| {{Parada CRTM|732}}|| Marqués de Salamanca || {{Línea/EMT Madrid|1}} || {{FFCC|MM 5|M}} {{FFCC|MM 9|M}} <small>[[Estación de Núñez de Balboa|Núñez de Balboa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|733}}|| Ortega y Gasset-Claudio Coello || {{Línea/EMT Madrid|1}} || ||
+|-
+| {{Parada CRTM|449}}|| Serrano-Ortega y Gasset || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||
+|-
+| {{Parada CRTM|451}}|| Metro Serrano || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || {{FFCC|MM 4|M}} <small>[[Estación de Serrano|Serrano]]</small>||
+|-
+| {{Parada CRTM|452}}|| Museo Arqueológico || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|19}} {{Línea/EMT Madrid|51}} || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|161}}|| Puerta de Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|146}}|| {{FFCC|MM 2|M}} <small>[[Estación de Retiro|Retiro]]</small><ref name="retiro4" />|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|69}}|| Cibeles || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|51}} {{Línea/EMT Madrid|52}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid EA}} {{Línea/EMT Madrid 0|001}}|| {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5135}}|| Círculo de Bellas Artes || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}
+|
+|
+|-
+| {{Parada CRTM|5137}}|| Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} 
+| ||
+|-
+| {{Parada CRTM|4094}}|| Gran Vía-Montera || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+| {{Parada CRTM|9}}|| Gran Vía-Callao || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} <small>[[Estación de Callao|Callao]]</small>||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|168}}
+|Santo Domingo
+|{{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Santo Domingo|Santo Domingo]]</small>
+|
+|-
+| {{Parada CRTM|170}}|| Gran Vía-Plaza de España || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|148}}|| rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|854}}|| Plaza de España || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}} {{Línea/EMT Madrid|C2}}
+|-
+|{{Parada CRTM|5522}}||Templo de Debod ||{{Línea/EMT Madrid|62}}||
+|
+|-
+| {{Parada CRTM|2753}}|| Ferraz-Quintana || {{Línea/EMT Madrid|62}}|| ||
+|-
+| {{Parada CRTM|2785}}|| Marqués de Urquijo-Teleférico || {{Línea/EMT Madrid|62}}|| ||
+|-
+| {{Parada CRTM|2786}}|| Ferraz-Romero Robledo || {{Línea/EMT Madrid|62}}|| ||
+|-
+| {{Parada CRTM|4235}}|| Lisboa || || ||
+|-
+| {{Parada CRTM|4234}} || PINTOR ROSALES || || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Velázquez Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Velázquez (Metro de Madrid)|Velázquez]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+Archivo:Serrano Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Serrano|Serrano]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+Archivo:Nuñez de Balboa Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Núñez de Balboa|Núñez de Balboa]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+Archivo:Lista Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Lista|Lista]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74''' (al este).
+Archivo:Ventas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ventas|Ventas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+Archivo:Parque de las Avenidas Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Parque de las Avenidas|Parque de las Avenidas]] con los recorridos de las líneas de autobuses, entre las que aparece el '''74'''.
+</gallery>
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|74]]

@@ -1,0 +1,146 @@
+{{Ficha de transporte público/Bus
+|color_fondo = #DF7626
+|imagen = Bus línea E1 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]], [[Retiro (Madrid)|Retiro]], [[Arganzuela]], [[Usera]] y [[Carabanchel]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Cibeles|Cibeles]]
+|fin = [[Estación de La Peseta|La Peseta]]
+|zonas_tarifarias = {{ZtM|A}}
+|paradas = 12 (Ida)<br/>15 (Vuelta)
+|primera_expedición = 06:00 (Ida); 05:25 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:15 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6401H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6401H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__401___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LE1.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=18 de enero de 2008|ampliación=7 de mayo de 2019|depósitos=C.O. Carabanchel}}
+La línea '''E1''' (a efectos de numeración interna, ''401'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Cibeles]] con la [[estación de La Peseta]].
+
+== Características ==
+[[Archivo:E1 en Estación de Atocha (Madrid) agosto 2021.jpg|alt=E1 en Estación de Atocha (Madrid) agosto 2021|miniaturadeimagen|278x278px|E1 en la estación de Atocha, agosto de 2021.]]
+La línea E1 es la primera línea exprés puesta en servicio por la [[Empresa Municipal de Transportes de Madrid|EMT]]. Fue puesta en servicio el 18 de enero de 2008 con el recorrido [[Estación de Atocha|Atocha]]-[[Estación de Plaza Elíptica|Plaza Elíptica]], tras el traslado de las cabeceras de líneas interurbanas de [[Estación de Atocha|Atocha]] y [[Estación de Embajadores|Embajadores]] a la nueva terminal subterránea de [[Estación de Plaza Elíptica|Plaza Elíptica]].<ref>{{Cita web|url=https://blog.emtmadrid.es/2020/12/03/lineas-expres/|título=Líneas Exprés {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2026-02-15|apellido=EMTMadrid|fecha=2020-12-03|idioma=es}}</ref>
+
+El 7 de mayo de 2019 la línea se amplió por sus dos extremos, hasta [[Plaza de Cibeles|Cibeles]] por el norte y hasta [[Estación de La Peseta|La Peseta]] por el sur.<ref name=ampliación>{{cita web|título=La línea E1 de EMT conectará Cibeles y La Peseta a partir del 7 de mayo|url=https://www.emtmadrid.es/Noticias/La-linea-E1-de-EMT-conectara-Cibeles-y-La-Peseta-a.aspx|fecha=3 de mayo de 2019|fechaacceso=8 de mayo de 2019|urlarchivo=https://web.archive.org/web/20190505183737/https://www.emtmadrid.es/Noticias/La-linea-E1-de-EMT-conectara-Cibeles-y-La-Peseta-a.aspx|fechaarchivo=5 de mayo de 2019}}</ref><ref name=Dossier>{{cita web|título=Dossier E1|url=https://archive.org/download/e1ampliacion2019/Dossier-E1.pdf|fechaacceso=4 de julio de 2019}}</ref> 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#DF7626;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 8-14 minutos
+|-
+| De 07:00 a 20:00 || cada 7-13 minutos
+|-
+| De 20:00 a 23:00 || cada 10-20 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 13-22 minutos
+|-
+| De 09:00 a 23:00 || cada 9-14 minutos
+|- align="center"
+| colspan="2" | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 12-22 minutos
+|-
+| De 10:00 a 23:00 || cada 8-13 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido La Peseta ===
+La línea inicia su recorrido en el [[Paseo del Prado]], en el lateral antes de llegar a Cibeles. Partiendo de ahí toma las calles de Alcalá, Alfonso XII y Antonio Maura, sin hacer parada en ellas, para rodear la Plaza de la Lealtad y llegar a la Plaza de Cánovas del Castillo, desde donde toma el Paseo del Prado hasta la Plaza del Emperador Carlos V, junto a la [[Estación del Arte]] de [[Metro de Madrid|metro]], donde tiene su segunda parada. Desde aquí se dirige por el Paseo de Santa María de la Cabeza, donde tiene una parada antes del túnel, que recorre en su totalidad hasta el Puente de Praga, que cruza para seguir por el Paseo de Santa María de la Cabeza, donde tiene otra parada, antes de llegar a [[Estación de Plaza Elíptica|Plaza Elíptica]]. Desde ahí, circula por la Vía Lusitana, con dos paradas cerca de las estaciones de [[Estación de Abrantes|Abrantes]] y [[Estación de Pan Bendito|Pan Bendito]] de la [[línea 11 (Metro de Madrid)|línea 11]] de metro.
+
+Continúa por la Vía Lusitana hasta la calle Thaler, por la que circula para incorporarse a la calle Calderilla, en la que tiene una parada frente al centro comercial Islazul. Continúa por la calle Real hasta la avenida de la Peseta, en la que tiene dos paradas antes de llegar a la cabecera, situada cerca de la estación de metro de [[Estación de La Peseta|La Peseta]].
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''La Peseta'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5727}} || CIBELES (Pº Prado, 1) || || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small>||
+|-
+| {{Parada CRTM|81}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}||{{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small> ||
+|-
+| {{Parada CRTM|1167}} || Reina Sofía || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Imagen:Madrid-MetroRENFE.svg|12px|enlace=]]
+|-
+| {{Parada CRTM|2538}} || Puente de Los Capuchinos || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|3929}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|3990}} || Vía Lusitana-Faro || {{Línea/EMT Madrid|116}} || {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|3994}} || Consejería Empleo y Mujer || {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|480}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small> ||
+|-
+|{{Parada CRTM|5938}}
+|Vía Lusitana-Halconero del Rey
+|
+|
+|
+|-
+| {{Parada CRTM|4187}} || Calderilla-Centro Comercial || {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|2964}} || La Peseta-Maravedí || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} || ||
+|-
+| {{Parada CRTM|649}} || La Peseta - Avenida Carabanchel Alto || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} || ||
+|-
+| {{Parada CRTM|2646}} || La Peseta || {{Línea/EMT Madrid|118}} || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|}
+
+=== Sentido Cibeles ===
+El recorrido es igual al de ida pero en sentido contrario, con la excepción de que, en lugar de tomar el túnel del Paseo de Santa María de la Cabeza, sigue por éste en superficie con una parada más en el paseo y otra en la Glorieta de Santa María de la Cabeza, donde toma la calle del Ferrocarril para llegar al Paseo de las Delicias, donde efectúa dos paradas antes de salir a la Plaza del Emperador Carlos V y reanudar su ruta hasta Cibeles.
+
+{| class="wikitable center"
+|+ style="background:#DF7626;color:white" | Sentido: '''Cibeles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2646}} || LA PESETA || || {{FFCC|MM 11|M}} <small>[[Estación de La Peseta|La Peseta]]</small> ||
+|-
+| {{Parada CRTM|562}} || Carabanchel Alto ||{{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} {{Línea/EMT Madrid|155}} || ||
+|-
+| {{Parada CRTM|4090}} || La Peseta-Maravedí || {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|118}} || ||
+|-
+| {{Parada CRTM|4188}} || Calderilla-Centro Comercial || {{Línea/EMT Madrid|118}} || ||
+|-
+|{{Parada CRTM|5939}}
+|Vía Lusitana-Halconero del Rey
+|
+|
+|
+|-
+| {{Parada CRTM|3995}} || Consejería Empleo y Mujer || {{Línea/EMT Madrid|116}} {{Línea/Interurbanos Madrid|480}} || {{FFCC|MM 11|M}} <small>[[Estación de Pan Bendito|Pan Bendito]]</small> ||
+|-
+| {{Parada CRTM|3991}} || Vía Lusitana-Faro || {{Línea/EMT Madrid|116}} || {{FFCC|MM 11|M}} <small>[[Estación de Abrantes|Abrantes]]</small> ||
+|-
+| {{Parada CRTM|3903}} || Intercambiador Plaza Elíptica || {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|247}} {{Línea/EMT Madrid|SE832}}|| {{FFCC|MM 6|M}} {{FFCC|MM 11|M}} <small>[[Estación de Plaza Elíptica|Plaza Elíptica]]</small> || [[Archivo:MadridMetro-EMT.svg|20px]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2539}} || Puente de Los Capuchinos || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|60}} || || 
+|-
+| {{Parada CRTM|2535}} || Santa María de la Cabeza-Puente Praga || {{Línea/EMT Madrid|55}} {{Línea/EMT Madrid|60}} || ||
+|-
+| {{Parada CRTM|1929}} || Santa María de la Cabeza || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|55}} || ||
+|-
+|{{Parada CRTM|4032}}
+|Metro Palos de la Frontera
+|
+|{{FFCC|MM 3|M}} <small>[[Estación de Palos de la Frontera|Palos de la Frontera]]</small>
+|
+|-
+|{{Parada CRTM|5360}}
+|Delicias-Atocha
+|{{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|86}} {{Línea/EMT Madrid|102}}
+|{{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>
+|[[Archivo:Madrid-MetroRENFE.svg|12px|enlace=]] [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|82}} || Prado-Atocha || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid 0|001}} {{Línea/EMT Madrid 0|C03}}||{{FFCC|MM 1|M}} <small>[[Estación del Arte]]</small>||
+|-
+| {{Parada CRTM|5727}} || CIBELES (Pº Prado, 1) || || {{FFCC|MM 2|M}} <small>[[Estación de Banco de España|Banco de España]]</small> ||
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas exprés de la EMT Madrid|E1]]

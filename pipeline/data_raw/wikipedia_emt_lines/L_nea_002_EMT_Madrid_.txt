@@ -1,0 +1,200 @@
+{{no confundir|la [[Línea 2 (EMT Madrid)|línea 2]]}}
+{{Ficha de transporte público/Bus
+|color_fondo=#00AECF
+|imagen = Bus línea 002 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Centro (Madrid)|Centro]]
+|inicio = [[Estación de Puerta de Toledo|Puerta de Toledo]]
+|fin = [[Estación de Argüelles|Argüelles]]
+|por = [[Estación de Sevilla (Metro de Madrid)|Sevilla]] y [[Universidad (Madrid)|Malasaña]]
+|sistema = [[Anexo:Líneas de la EMT Madrid|EMT Madrid]]
+|zonas_tarifarias = ''Gratuita''
+|operador = [[Empresa Municipal de Transportes de Madrid|EMT Madrid]]
+|autoridad = [[Consorcio Regional de Transportes de Madrid|CRTM]]
+|paradas = 22
+|longitud = 5,22 km (Ida)<br/>5,27 km (Vuelta)
+|primera_expedición = 08:00
+|última_expedición = 20:45 (Ida)<br/>21:00 (Vuelta)
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6362H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6362H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__362___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L002.kmz KMZ Rutas CRTM]|estado=En servicio|circula=Todos los días|depósitos=C.O. Carabanchel|flota=Rampini Wolta|inauguración=3 de marzo de 2020}}
+La línea '''<abbr title="léase «cero cero dos»">002</abbr>''' (a efectos de numeración interna, ''362'') de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] conecta entre sí [[Puerta de Toledo (Madrid)|Puerta de Toledo]] con [[Estación de Argüelles|Argüelles]], en un trayecto que atraviesa Madrid Central de norte a sur.
+
+== Características ==
+[[File:002_EMT_Madrid.jpg|thumb|Girando a la calle Alcalá, agosto de 2020 |275px]]
+Esta línea fue puesta en servicio el 3 de marzo de 2020. Forma parte de las denominadas "líneas Cero", por lo que opera solamente con autobuses eléctricos. El recorrido es gratuito en su integridad, aunque, al deber constar el viaje, será entregado en el mismo autobús un billete o se deberá pasar el abono por la validadora sin cobro alguno para que sirva como justificante de haber realizado el viaje.<ref>{{cita web|url=https://www.emtmadrid.es/Noticias/Manana-arranca-la-segunda-linea-cero-de-autobuses.aspx|título=Mañana arranca la segunda línea cero de autobuses entre Puerta de Toledo y Argüelles|fechaacceso=2 de marzo de 2020|fecha=2 de marzo de 2020|obra=EMT Madrid}}</ref>
+
+En realidad no es más que una ampliación de la [[línea M2 (EMT Madrid)|línea M2]], que hasta la inauguración de la 002 operaba entre Sevilla y Argüelles. La 002 hereda todo su recorrido ampliándolo por el sur hacia [[estación de Tirso de Molina|Tirso de Molina]] y Puerta de Toledo, y al igual que esta, opera con minibuses eléctricos de 6{{esd}}m, que permiten circular por las calles estrechas del centro de la ciudad.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#00AECF;color:white" |'''Ambos sentidos'''
+|- align="center"
+| colspan="2" |'''Lunes a viernes laborables'''
+|-
+|De 08:00 a 10:00
+| cada 11-20 minutos
+|-
+|De 10:00 a 19:00
+| cada 11-12 minutos
+|-
+|De 19:00 a 21:00
+| cada 16-24 minutos
+|- align="center"
+| colspan="2" |'''Sábados, domingos y festivos'''
+|-
+|De 08:00 a 12:00
+| cada 16-30 minutos
+|-
+|De 12:00 a 19:00
+| cada 16-18 minutos
+|-
+|De 19:00 a 21:00
+| cada 20-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Argüelles ===
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Argüelles'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías
+!Otros
+|-
+| {{Parada CRTM|80}} || Metro Puerta de Toledo || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small> 
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|548}} || Toledo-Humilladero || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} || ||
+|-
+| {{Parada CRTM|546}} || La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} ||  {{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]] 
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4058}} || Colegiata || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||
+|
+|-
+| {{Parada CRTM|51146}}|| Colegiata-Tirso de Molina || {{Línea/EMT Madrid|50}} {{Línea/EMT Madrid|65}} {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||{{FFCC|MM 1|M}} <small>[[Estación de Tirso de Molina|Tirso de Molina]]</small>
+|
+|-
+| {{Parada CRTM|4025}} || Benavente || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4039}} || Canalejas || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}||
+|
+|-
+| {{Parada CRTM|1049}} || Carrera de San Jerónimo-Cedaceros ||{{Línea/EMT Madrid|51}} {{Línea/EMT Madrid M|M1}}||
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2559}}|| Sevilla ||{{Línea/EMT Madrid|9}}
+|{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small>
+|
+|-
+| {{Parada CRTM|4108}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} || 
+|
+|-
+| {{Parada CRTM|4094}} || Gran Vía-Montera || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>
+|
+|-
+| {{Parada CRTM|4129}} || Valverde || || 
+|
+|-
+| {{Parada CRTM|4130}} || San Ildefonso || || 
+|
+|-
+| {{Parada CRTM|4131}} || Corredera || || 
+|
+|-
+| {{Parada CRTM|4132}} || Pez-Jesús del Valle || || 
+|
+|-
+| {{Parada CRTM|4133}} || Noviciado || || {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Noviciado|Noviciado]]</small> 
+|
+|-
+| {{Parada CRTM|4134}} || Reyes || || {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small> 
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4135}} || Comendadoras || || 
+|
+|-
+| {{Parada CRTM|4136}} || Conde Duque || || 
+|
+|-
+| {{Parada CRTM|1325}} || Alberto Aguilera-Galileo || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|C03}}|| 
+|
+|-
+| {{Parada CRTM|1221}} || Alberto Aguilera-Blasco de Garay || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid 0|C03}}|| 
+|
+|-
+| {{Parada CRTM|4137}} || Princesa-Centro Comercial || {{Línea/EMT Madrid 0|C03}}
+| 
+|
+|-
+| {{Parada CRTM|2111}}|| Argüelles (C/ Alberto Aguilera) || || {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+=== Sentido Puerta de Toledo ===
+{| class="wikitable center"
+|+ style="background:#00AECF;color:white" | Sentido: '''Puerta de Toledo'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2111}}|| Argüelles (C/ Alberto Aguilera) || || {{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small> ||[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4138}} || Santa Cruz Marcenado || || || 
+|-
+| {{Parada CRTM|4139}} || Conde Duque || || || 
+|-
+| {{Parada CRTM|4140}} || Centro Cultural Conde Duque || || || 
+|-
+| {{Parada CRTM|4141}} || Travesía Conde Duque || || || 
+|-
+| {{Parada CRTM|4142}} || Noviciado || || {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Noviciado|Noviciado]]</small> ||
+|-
+| {{Parada CRTM|4876}}|| La Palma-San Andrés || || || 
+|-
+| {{Parada CRTM|4144}} || San Ildefonso || || || 
+|-
+| {{Parada CRTM|4145}} || Barco || || || 
+|-
+| {{Parada CRTM|4096}} || Metro Gran Vía || || {{FFCC|MM 1|M}} {{FFCC|MM 5|M}} <small>[[Estación de Gran Vía|Gran Vía]]</small> {{FFCC|CM 3|S}} {{FFCC|CM 4|S}} <small>[[Estación de Sol|Sol]]</small>||
+|-
+| {{Parada CRTM|5138}} || Gran Vía-Pedro Zerolo || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}
+| ||
+|-
+| {{Parada CRTM|164}} || Gran Vía-Alcalá || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|146}} {{Línea/EMT Madrid 0|001}}||  || 
+|-
+| {{Parada CRTM|3689}}|| Sevilla ||{{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|53}} {{Línea/EMT Madrid|150}}||{{FFCC|MM 2|M}} <small>[[Estación de Sevilla (Metro de Madrid)|Sevilla]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|4040}} || Canalejas || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|51181}}|| San Sebastián-Atocha || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}|| ||
+|-
+| {{Parada CRTM|4042}} || Benavente || {{Línea/EMT Madrid M|M1}} {{Línea/EMT Madrid M|M3}}|| || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|5156}} || Toledo-Colegiata San Isidro || {{Línea/EMT Madrid M|M3}}
+|  ||
+|-
+| {{Parada CRTM|545}} || La Latina || {{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid M|M3}}||{{FFCC|MM 5|M}} <small>[[Estación de La Latina|La Latina]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+|{{Parada CRTM|547}}
+|Toledo-Humilladero
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}}
+|
+|
+|-
+|{{Parada CRTM|2589}}
+|Toledo-La Paloma
+|{{Línea/EMT Madrid|17}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|35}} {{Línea/EMT Madrid|60}}
+| rowspan="2" |{{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>
+|
+|-
+| {{Parada CRTM|80}}|| Metro Puerta de Toledo || ||[[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+File:Noviciado Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Noviciado|Noviciado]] con los recorridos de las líneas de autobuses, entre las que aparece la '''002'''.
+Archivo:Jacinto Benavente Autobuses.svg|Mapa de la Plaza de Jacinto Benavente con los recorridos de las líneas de autobuses, entre las que aparece la '''002'''.
+</gallery>
+
+== Referencias ==
+<references/>
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|0]]

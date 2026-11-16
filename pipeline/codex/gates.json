@@ -1,0 +1,142 @@
+{
+  "A": {
+    "name": "Evidence",
+    "plain": "collecting the raw public data and the published evidence everything else rests on",
+    "parallel": true,
+    "builders": [
+      {
+        "label": "src-madrid",
+        "task": "tasks/A1_src-madrid.md",
+        "outputs": [
+          "pipeline/data_raw/SOURCES.csv",
+          "pipeline/research/data_profile.md",
+          "pipeline/research/reference_day.md",
+          "pipeline/research/electricity_factor.md"
+        ]
+      },
+      {
+        "label": "research-depots",
+        "task": "tasks/A2_research-depots.md",
+        "outputs": [
+          "pipeline/research/depots.csv",
+          "pipeline/research/grid_nodes.csv",
+          "pipeline/research/depot_line_evidence.csv",
+          "pipeline/research/las_tablas.md",
+          "pipeline/research/depot_findings.md"
+        ]
+      },
+      {
+        "label": "research-fleet",
+        "task": "tasks/A3_research-fleet.md",
+        "outputs": [
+          "pipeline/research/emission_factors.csv",
+          "pipeline/research/fleet_published_totals.csv",
+          "pipeline/research/announced_plans.csv",
+          "pipeline/research/articulated_lines.csv",
+          "pipeline/research/ze_lines_2025.csv",
+          "pipeline/research/unit_costs.csv",
+          "pipeline/research/hydrogen_baseline.md",
+          "pipeline/research/fleet_findings.md"
+        ]
+      },
+      {
+        "label": "research-peers",
+        "task": "tasks/A4_research-peers.md",
+        "outputs": [
+          "pipeline/data_raw/SOURCES_peers.csv",
+          "pipeline/research/peer_feed_notes.md",
+          "pipeline/research/peers.csv",
+          "pipeline/research/peer_lessons.csv",
+          "pipeline/research/peer_findings.md"
+        ]
+      }
+    ],
+    "check": "tasks/A_check.md",
+    "repair": "tasks/A_repair.md",
+    "recheck": "tasks/A_recheck.md"
+  },
+  "B": {
+    "name": "Lines",
+    "plain": "turning the timetable, the supply file and the fleet file into a complete, checked line table",
+    "parallel": false,
+    "builders": [
+      {
+        "label": "nb1-lines",
+        "task": "tasks/B1_nb1-lines.md",
+        "outputs": [
+          "pipeline/notebooks/NB1_lines_fleet.ipynb",
+          "pipeline/handoff/lines_core.csv",
+          "pipeline/handoff/duties.csv",
+          "pipeline/handoff/duty_trips.csv",
+          "pipeline/handoff/route_shapes.geojson",
+          "pipeline/handoff/fleet_baseline.csv",
+          "pipeline/handoff/fleet_history.csv",
+          "pipeline/handoff/params.json"
+        ]
+      }
+    ],
+    "check": "tasks/B_check.md",
+    "repair": "tasks/B_repair.md",
+    "recheck": "tasks/B_recheck.md"
+  },
+  "C": {
+    "name": "Depots and roadmap",
+    "plain": "assigning lines to depots, sizing the power each depot needs, ordering the conversions and building both scenarios",
+    "parallel": false,
+    "builders": [
+      {
+        "label": "nb2-depots",
+        "task": "tasks/C1_nb2-depots.md",
+        "outputs": [
+          "pipeline/notebooks/NB2_depots_roadmap.ipynb",
+          "pipeline/handoff/depot_alloc.csv",
+          "pipeline/handoff/depots_model.csv",
+          "pipeline/handoff/las_tablas_whatif.csv"
+        ]
+      },
+      {
+        "label": "nb2-roadmap",
+        "task": "tasks/C2_nb2-roadmap.md",
+        "outputs": [
+          "pipeline/files/File_2.csv",
+          "pipeline/files/File_3.csv",
+          "pipeline/files/File_4.csv",
+          "pipeline/handoff/line_year_state.csv"
+        ]
+      }
+    ],
+    "check": "tasks/C_check.md",
+    "repair": "tasks/C_repair.md",
+    "recheck": "tasks/C_recheck.md"
+  },
+  "D": {
+    "name": "Benchmark and integration",
+    "plain": "comparing Madrid with four European capitals, cross-checking the four files and computing the day simulation tables",
+    "parallel": true,
+    "builders": [
+      {
+        "label": "nb3-benchmark",
+        "task": "tasks/D1_nb3-benchmark.md",
+        "outputs": [
+          "pipeline/notebooks/NB3_benchmark.ipynb",
+          "pipeline/files/File_1.csv",
+          "pipeline/handoff/peer_run_helsinki.csv"
+        ]
+      },
+      {
+        "label": "nb4-simulation",
+        "task": "tasks/D2_nb4-simulation.md",
+        "outputs": [
+          "pipeline/notebooks/NB4_integration_sim.ipynb",
+          "pipeline/handoff/sim/duty_battery.csv",
+          "pipeline/handoff/sim/depot_hourly_load.csv",
+          "pipeline/handoff/sim/duty_timeline.json",
+          "pipeline/handoff/sim/sim_summary.csv"
+        ]
+      }
+    ],
+    "check": "tasks/D_check.md",
+    "repair": "tasks/D_repair.md",
+    "recheck": "tasks/D_recheck.md"
+  }
+}

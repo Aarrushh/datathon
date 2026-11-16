@@ -1,0 +1,581 @@
+{{Ficha de transporte público/Bus|imagen=EMT Madrid 2103 - Línea 179.jpg|ciudad=[[Madrid]]|distritos=[[Tetuán (Madrid)|Tetuán]], [[Chamartín]] y [[Fuencarral-El Pardo]]|sistema=[[Anexo:líneas de la EMT Madrid|EMT Madrid]]|inicio=[[Estación de Plaza de Castilla|Plaza de Castilla]]|fin=[[El Pardo (Madrid)|El Pardo]]|zonas_tarifarias={{ZtM|A}}|longitud=16,18 km (Ida)<br>16,45 km (Vuelta)|paradas=31 (Ida)<br>30 (Vuelta)|operador=[[EMT Madrid]]|autoridad=[[CRTM]]|sitio_web=[https://www.crtm.es/datos_lineas/horarios/6179H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6179H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__179___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L179.kmz KMZ Rutas CRTM]|circula=Todos los días|estado=En servicio|inauguración=1 de diciembre de 2024|última_expedición=23:30 (Ida)<br/>22:40 (Vuelta)|primera_expedición=07:00 (Ida); 06:10 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)|nº_autobuses=4|depósitos=C.O. Sanchinarro}}La línea '''179''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla (Madrid)|plaza de Castilla]] con [[El Pardo (Madrid)|El Pardo]].
+
+== Características ==
+Esta línea fue puesta en servicio el 1 de diciembre de 2024. Procede de la antigua concesión '''VCM-600 Madrid - El Pardo''', prestada por la empresa Alacuber ''(perteneciente a [[Avanza Movilidad Integral]])''. Heredó el recorrido de la [[Línea 602 (Interurbanos Madrid)|línea interurbana 602]], ampliando su itinerario desde el [[Hospital Universitario La Paz|Hospital La Paz]] hasta la [[Plaza de Castilla (Madrid)|Plaza de Castilla]].<ref>{{Cita web|url=https://www.elpardo.net/2024/11/07/164-179-nuevas-lineas-autobuses-el-pardo/|título=164, 179 y N31, las nuevas líneas de autobuses de El Pardo - El Pardo|fechaacceso=2024-11-14|autor=elpardo.net|fecha=2024-11-07|idioma=es}}</ref>
+
+Esta línea ayuda a los vecinos de Mingorrubio y El Pardo a conectar con el [[El Pilar (Madrid)|barrio del Pilar]] de la capital, su hospital de referencia ([[Hospital Universitario La Paz|La Paz]]), las carreteras [[A-1]] y [[M-607]], y en última instancia el [[Estación de Plaza de Castilla|intercambiador de Plaza de Castilla]].
+
+Curiosamente, la parada de cabecera (''4855''), era la cabecera de algunas [[Anexo:Líneas de la EMT Madrid|líneas de la EMT]] en [[Estación de Plaza de Castilla|Plaza de Castilla]] antes de inaugurase el intercambiador en superficie el 10 de noviembre de 2009. Fue rehabilitada entre 10 y 18 de agosto de 2024 como cabecera de la [[Línea SE860 (EMT Madrid)|línea SE860]] por un corte parcial de la [[Línea 10 (Metro de Madrid)|línea 10 de Metro]]. Fue necesaria la colocación de un poste de parada tras el desmantelamiento de las anteriores marquesinas y estuvo en desuso hasta la inauguración de esta línea.
+
+== Horarios ==
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" |'''Todo el año'''
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Lunes a viernes laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Plaza de Castilla > El Pardo'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''El Pardo > Plaza de Castilla'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|
+|00<br>30<br>55
+|20<br>45
+|15<br>45
+|10<br>35
+|00<br>25<br>50
+|15<br>40
+|05<br>30
+|00<br>30
+|00<br>25<br>50
+|15<br>40
+|05<br>30
+|00<br>30
+|00<br>25<br>50
+|15<br>40
+|05<br>30
+|00<br>30
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|10<br>35
+|00<br>25<br>50
+|20<br>50
+|20<br>45
+|10<br>35
+|00<br>25<br>50
+|15<br>40
+|05<br>30
+|00<br>30
+|00<br>25<br>50
+|15<br>40
+|05<br>30
+|00<br>30
+|00<br>25<br>50
+|15<br>40
+|10<br>40
+|10<br>40
+|
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Sábados laborables'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Plaza de Castilla > El Pardo'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''El Pardo > Plaza de Castilla'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>35
+|10<br>40
+|15<br>50
+|20<br>50
+|20<br>50
+|20<br>50
+|20<br>50
+|20<br>55
+|30
+|00<br>30
+|00<br>30
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|10
+|00<br>40
+|15<br>45
+|15<br>45
+|15<br>45
+|15<br>45
+|20<br>50
+|25
+|00<br>30
+|05<br>35
+|05<br>35
+|05<br>35
+|05<br>35
+|10<br>40
+|10<br>40
+|10<br>40
+|10<br>40
+|
+|- align="center"
+| colspan="36" style="background-color:LightSkyBlue" |'''Domingos y festivos'''
+|- align="center"
+| colspan="18" style="background-color:#0079bc;color:white;border-right: solid 4px LightSkyBlue" |'''Plaza de Castilla > El Pardo'''
+| colspan="18" style="background-color:#0079bc;color:white" |'''El Pardo > Plaza de Castilla'''
+|- align="center"
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+| style="border-right: solid 4px LightSkyBlue" |'''23'''
+|'''06'''
+|'''07'''
+|'''08'''
+|'''09'''
+|'''10'''
+|'''11'''
+|'''12'''
+|'''13'''
+|'''14'''
+|'''15'''
+|'''16'''
+|'''17'''
+|'''18'''
+|'''19'''
+|'''20'''
+|'''21'''
+|'''22'''
+|'''23'''
+|- align="center" style="vertical-align:top"
+|
+|30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>30
+|00<br>35
+|10<br>40
+|15<br>50
+|20<br>50
+|20<br>50
+|20<br>50
+|20<br>50
+|20<br>55
+|30
+|00<br>30
+|00<br>30
+| style="border-right: solid 4px LightSkyBlue" |00<br>30
+|
+|00<br>40
+|15<br>45
+|15<br>45
+|15<br>45
+|15<br>45
+|20<br>50
+|25
+|00<br>30
+|05<br>35
+|05<br>35
+|05<br>35
+|05<br>35
+|10<br>40
+|10<br>40
+|10<br>40
+|10<br>40
+|
+|}
+
+== Recorrido y paradas ==
+=== Sentido El Pardo ===
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''El Pardo'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro
+|-
+|{{Parada CRTM|4855}}
+|Plaza de Castilla (junto a Monumento a José Calvo Sotelo)
+|
+| rowspan="2" |{{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|-
+|{{Parada CRTM|1486}}
+|Plaza de Castilla
+|{{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|SE704}}
+|-
+|{{Parada CRTM|1487}}
+|Castellana-José Vasconcelos
+|{{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}}
+|
+|-
+|{{Parada CRTM|3826}}
+|Castellana-Ravel
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}}
+|
+|-
+|{{Parada CRTM|1489}}
+|Cuatro Torres
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1602}}
+|Hospital La Paz
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|137}} {{Línea/Interurbanos Madrid|815}}
+|{{FFCC|MM 10|M}} [[Estación de Begoña|<small>Begoña</small>]]
+|-
+|{{Parada CRTM|4651}}
+|Monforte de Lemos-Polideportivo
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|1734}}
+|Monforte de Lemos-Puentecesures
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|1736}}
+|Monforte de Lemos-Parque Bomberos
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|93}}
+|La Vaguada
+|{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}}
+|{{FFCC|MM 9|M}} [[Estación de Barrio del Pilar|<small>Barrio del Pilar</small>]]
+|-
+|{{Parada CRTM|1367}}
+|Junta Municipal Fuencarral
+|{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|3287}}
+|Monforte de Lemos-Ganapanes
+|{{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}}
+|{{FFCC|MM 7|M}} [[Estación de Peñagrande|<small>Peñagrande</small>]]
+|-
+|{{Parada CRTM|1663}}
+|Glorieta Salvador Maella
+|{{Línea/EMT Madrid|127}}
+|
+|-
+|{{Parada CRTM|1355}}
+|Herrera Oria-Gómez de la Serna
+|{{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|5652}}
+|Herrera Oria-Islas Marquesas
+|{{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}}
+|
+|-
+|{{Parada CRTM|1353}}
+|Herrera Oria-Camino Fuencarral
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1350}}
+|Herrera Oria-Arroyofresno
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1348}}
+|Herrera Oria-Navaluenga
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|6315}}
+|Carretera del Pardo-Alberca
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6316}}
+|Carretera del Pardo-Tiro Pichón
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6317}}
+|Carretera del Pardo-Puente de Renfe
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6318}}
+|Carretera del Pardo-Acuartelamiento Marva
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6319}}
+|Avenida del Palacio-Regimiento Transmisiones
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|10887}}
+|Carretera del Pardo-Avenida de la Guardia
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6320}}
+|Paseo de El Pardo Nº5
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6321}}
+|Paseo de El Pardo Nº43
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6322}}
+|Paseo de El Pardo-Campaña
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6323}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6324}}
+|Carretera de Colmenar Viejo
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|51106}}
+|Carretera de Colmenar-Batallón
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|164}}
+|
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background-color:#0079BC;color:white" |Sentido: '''Plaza de Castilla'''
+!Código
+!Parada
+!Común con
+!Conexiones con Metro
+|-
+|{{Parada CRTM|6325}}
+|Carretera de Colmenar-Regimiento
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6326}}
+|Paseo de El Pardo-Campaña
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6327}}
+|Paseo de El Pardo Nº20
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6328}}
+|Paseo de El Pardo-Carboneros
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6329}}
+|Avenida de la Guardia-Soldado
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6330}}
+|Avenida de la Guardia-Brunete
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6331}}
+|Carretera del Pardo-Parque Central Ingenieros
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6332}}
+|Carretera del Pardo-Puente de Renfe
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6333}}
+|Carretera del Pardo-Tiro Pichón
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|6334}}
+|Carretera del Pardo - M-40
+|{{Línea/EMT Madrid|164}}
+|
+|-
+|{{Parada CRTM|5793}}
+|Escuela ESCP
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1347}}
+|Fuentemilanos
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1351}}
+|Herrera Oria-Gascones
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1352}}
+|Herrera Oria-Camino Fuencarral
+|{{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1354}}
+|Herrera Oria-Islas Marquesas
+|{{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}}
+|
+|-
+|{{Parada CRTM|1664}}
+|Glorieta Salvador Maella
+|{{Línea/EMT Madrid|127}}
+|
+|-
+|{{Parada CRTM|1786}}
+|Monforte de Lemos-Ganapanes
+|{{Línea/EMT Madrid|126}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|147}}
+|{{FFCC|MM 7|M}} [[Estación de Peñagrande|<small>Peñagrande</small>]]
+|-
+|{{Parada CRTM|1366}}
+|Junta Municipal Fuencarral
+|{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|1368}}
+|Monforte de Lemos-La Vaguada
+|{{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}}
+|{{FFCC|MM 9|M}} [[Estación de Barrio del Pilar|<small>Barrio del Pilar</small>]]
+|-
+|{{Parada CRTM|1737}}
+|Monforte de Lemos-Parque Bomberos
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|1735}}
+|Monforte de Lemos-Puentecesures
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|1733}}
+|Monforte de Lemos-Parque Norte
+|{{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|137}}
+|
+|-
+|{{Parada CRTM|5363}}
+|Hospital La Paz-Maternidad
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}}
+|
+|-
+|{{Parada CRTM|1640}}
+|Hospital La Paz
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}}
+|{{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small>
+|-
+|{{Parada CRTM|3932}}
+|Castellana-Cuatro Torres
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}}
+|
+|-
+|{{Parada CRTM|3933}}
+|Cuatro Torres
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}}
+|
+|-
+|{{Parada CRTM|1526}}
+|Castellana-Luis Esteban
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}}
+|
+|-
+|{{Parada CRTM|1527}}
+|Castellana-Matilde Landa
+|{{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|173}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}}
+|
+|-
+|{{Parada CRTM|3568}}
+|Plaza Castilla (Pº Castellana)
+|{{Línea/EMT Madrid|42}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|147}}
+| rowspan="2" |{{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>
+|-
+|{{Parada CRTM|4855}}
+|Plaza de Castilla (junto a Monumento a José Calvo Sotelo)
+|
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|179]]

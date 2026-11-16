@@ -1,0 +1,190 @@
+{{Ficha de transporte público/Bus
+|imagen = 2255_Línea_58_EMT.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Puente de Vallecas]] y [[Villa de Vallecas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Puente de Vallecas|Puente de Vallecas]]
+|fin = [[Santa Eugenia (Madrid)|Santa Eugenia]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 8,8 km (Ida)<br/>6,5 km (Vuelta)
+|paradas = 32 (Ida)<br/>22 (Vuelta)
+|primera_expedición = 06:20 (Ida); 05:55 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6058H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6058H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__58_A__ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L58.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|depósitos=C.O. Entrevías}}
+La línea '''58''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une el [[Puente de Vallecas]] con el barrio de [[Santa Eugenia (Madrid)|Santa Eugenia]].
+
+== Características ==
+Esta línea es la única que recorre entera en la actualidad la [[avenida de la Albufera]], y conecta el barrio de Santa Eugenia con el casco histórico de [[Vallecas]] y el corazón del distrito [[Puente de Vallecas]].
+
+En el pasado la línea 58 con raya roja unía el [[Puente de Vallecas]] con el Barrio Vilano, en [[Villa de Vallecas]]. En octubre de 1999 esta línea desapareció. El tramo entre el casco viejo de [[Villa de Vallecas]] y el Barrio Vilano pasó a realizarlo la [[Línea 54 (EMT Madrid)|línea 54]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 10-17 minutos
+|-
+| De 08:00 a 20:00 || cada 10-12 minutos
+|-
+|De 20:00 a 23:00
+|cada 10-18 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 10:00 || cada 15-35 minutos
+|-
+| De 10:00 a 20:00 || cada 13-16 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 09:00 || cada 17-32 minutos
+|-
+| De 09:00 a 20:00 || cada 15-19 minutos
+|-
+|De 20:00 a 23:00
+|cada 14-22 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de Santa Eugenia ===
+[[Archivo:58 en Puente de Vallecas (Madrid) agosto 2021.jpg|alt=58 en Puente de Vallecas (Madrid) agosto 2021|miniaturadeimagen|276x276px|Autobús de línea en Puente de Vallecas (Madrid), agosto de 2021.]]
+La línea inicia su recorrido en las dársenas situadas bajo la [[M-30]], en el intercambiador de [[Estación de Puente de Vallecas|Puente de Vallecas]], saliendo de las mismas para incorporarse a la avenida de la Albufera.
+
+Recorre esta avenida entera hasta franquear la autopista [[M-40]], entrando a la [[Villa de Vallecas]] tras pasar bajo la vía del tren para incorporarse a la calle Sierra de Guadalupe, que recorre entera hasta llegar a la Plaza de Juan de Malasaña, donde toma la calle Real de Arganda, que recorre hasta la intersección con la calle Enrique García Álvarez, por la que circula a continuación girando a la derecha. Recorre esta calle entera girando al final a la derecha por el Camino de Vasares, por el cual circula hasta el final entrando en el barrio de Santa Eugenia por la avenida de Santa Eugenia.
+
+Dentro del barrio de Santa Eugenia, la línea tiene un circuito neutralizado en el que recorre la avenida de Santa Eugenia, la avenida del Mediterráneo, la calle Fuentespina y de nuevo la avenida de Santa Eugenia, teniendo su cabecera frente al Nº 35 de esta vía.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Santa Eugenia'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|111}} || {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1001}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1003}}|| Nueva Numancia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small>||
+|-
+| {{Parada CRTM|1005}}|| Avenida de la Albufera-Sierra de Cadi || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1007}}|| Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small>||
+|-
+| {{Parada CRTM|1009}}|| Buenos Aires || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1011}}|| Instituto Tirso de Molina || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1013}}|| Alto del Arenal || {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1015}}|| Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1017}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small> ||
+|-
+| {{Parada CRTM|1019}}|| Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4680}}|| Polideportivo Palomeras || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1023}}|| Avenida de la Albufera-Cocherón Villa || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4682}}|| Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1027}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|130}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5163}}|| Sierra Guadalupe-San Jaime || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|4368}} || Villa Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1032}} || Real de Arganda || || || 
+|-
+| {{Parada CRTM|1034}} || Plaza Antonio María Segovia || || || 
+|-
+| {{Parada CRTM|1036}} || Enrique García Álvarez || || || 
+|-
+| {{Parada CRTM|4691}} || Enrique García Álvarez-Camino Vasares || || || 
+|-
+| {{Parada CRTM|1038}} || Avenida Santa Eugenia-Camino de Vasares || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|2619}} || Avenida Santa Eugenia 13 || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|1039}} || Santa Eugenia || {{Línea/EMT Madrid|63}} || {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Santa Eugenia|Santa Eugenia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1040}} || Mediterráneo-Puentelarra || || || 
+|-
+| {{Parada CRTM|1041}} || Mediterráneo-Virgen de las Viñas || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|4787}} || Fuentespina-Centro de Salud || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|1042}} || Fuentespina || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|1043}} || Avenida Santa Eugenia-Fuentespina || {{Línea/EMT Madrid|63}}|| || 
+|-
+| {{Parada CRTM|1044}} || Avenida Santa Eugenia-Virgen las Viñas || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|1045}} || Avenida Santa Eugenia-Puentelarra || {{Línea/EMT Madrid|63}} || || 
+|-
+| {{Parada CRTM|1046}} || SANTA EUGENIA (Av. Sta. Eugenia, 35) || || || 
+|}
+
+=== Sentido Puente de Vallecas ===
+[[Archivo:Bus línea 58 EMT Madrid.jpg|miniaturadeimagen|Autobús de línea en 2020]]El recorrido de vuelta es igual al de ida pero en sentido contrario salvo en el tramo de circuito neutralizado del barrio de Santa Eugenia y en el trayecto por el casco histórico de Vallecas, donde circula por las calles Real de Arganda y Jesús del Pino en vez de hacerlos por la calle de Sierra de Guadalupe, que es de sentido único.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Puente de Vallecas'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|1046}} || SANTA EUGENIA (Av. Sta. Eugenia, 35) || || || 
+|-
+| {{Parada CRTM|4692}} || Enrique García Álvarez-Camino Vasares || || || 
+|-
+| {{Parada CRTM|1037}} || Enrique García Álvarez || || || 
+|-
+| {{Parada CRTM|1035}} || Plaza Antonio María Segovia || || || 
+|-
+| {{Parada CRTM|1033}} || Real de Arganda || || || 
+|-
+| {{Parada CRTM|1031}} || Villa Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} || {{FFCC|MM 1|M}} <small>[[Estación de Villa de Vallecas|Villa de Vallecas]]</small> ||
+|-
+| {{Parada CRTM|4367}}|| Sierra Guadalupe || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Sierra de Guadalupe|Sierra de Guadalupe]]</small> {{FFCC|CM 2}} {{FFCC|CM 7}} {{FFCC|CM 8}} <small>[[Estación de Vallecas|Vallecas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4683}}|| Democracia-Arboleda || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|51176}}|| Avenida de la Albufera-Cocherón de la Villa || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|51189}}|| Polideportivo Palomeras || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1020}}|| Avenida de la Albufera-Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1018}}|| Metro Miguel Hernández || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Miguel Hernández|Miguel Hernández]]</small> ||
+|-
+| {{Parada CRTM|1016}}|| Avenida de la Albufera-Pablo Neruda || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|142}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1014}}|| Alto del Arenal || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || {{FFCC|MM 1|M}} <small>[[Estación de Alto del Arenal|Alto del Arenal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1012}}|| Instituto Tirso de Molina || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|143}} || || 
+|-
+| {{Parada CRTM|1010}} || Buenos Aires || {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Buenos Aires (Metro de Madrid)|Buenos Aires]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1008}}|| Portazgo-Estadio de Vallecas || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|103}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Portazgo|Portazgo]]</small>||
+|-
+| {{Parada CRTM|1006}}|| Avenida de la Albufera-Sierra de Cadi || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|136}} || || 
+|-
+| {{Parada CRTM|1004}}|| Nueva Numancia || {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|136}} || {{FFCC|MM 1|M}} <small>[[Estación de Nueva Numancia|Nueva Numancia]]</small>||
+|-
+| {{Parada CRTM|1002}}|| Junta Municipal Puente de Vallecas || {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|111}} {{Línea/EMT Madrid|136}} {{Línea/EMT Madrid|310}} || || 
+|-
+| {{Parada CRTM|3576}} || Puente de Vallecas || {{Línea/EMT Madrid|111}} || rowspan=2 | {{FFCC|MM 1|M}} <small>[[Estación de Puente de Vallecas|Puente de Vallecas]]</small> || rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1000}} || PUENTE DE VALLECAS || {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|111}} 
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|58]]

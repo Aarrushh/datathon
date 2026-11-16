@@ -1,0 +1,222 @@
+{{Ficha de transporte público/Bus
+|imagen = EMT Madrid 5546 - Línea C2.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamberí]], [[Moncloa-Aravaca]], [[Centro (Madrid)|Centro]], [[Arganzuela]], [[Retiro (Madrid)|Retiro]], [[Salamanca (Madrid)|Salamanca]] y [[Chamartín]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Cuatro Caminos|Cuatro Caminos]]<ref group="nota" name="iniciofin">Puesto que la línea es circular, no tiene inicio ni final propiamente dichos. Aun así, los autobuses empiezan y terminan en las paradas de Cuatro Caminos y Embajadores</ref>
+|fin = [[Glorieta de Embajadores|Embajadores]]<ref group="nota" name="iniciofin"/>
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 18,0 km
+|paradas = 59
+|primera_expedición = 05:25 (<abbr title="desde Cuatro Caminos">CC</abbr>); 06:00 (<abbr title="desde Embajadores">Emb.</abbr>) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:00 (<abbr title="desde Cuatro Caminos">CC</abbr>)<br/>23:30 (<abbr title="desde Embajadores">Emb.</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6069H1.pdf Horario CRTM] <br> [https://www.crtm.es/6__69___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LC2.kmz KMZ Rutas CRTM]
+|otro1 = Notas
+|otro_contenido1 = <references group="nota"/>
+|estado=En servicio|circula=Todos los días|inauguración=5 de octubre de 1970|depósitos=C.O. Fuencarral}}
+La línea '''C2''' (a efectos internos, línea ''69'') es una línea circular que une diversos puntos de Madrid en el sentido contrario al de las agujas del reloj. El otro sentido lo proporciona la [[Línea C1 (EMT Madrid)|línea C1]].
+
+== Características ==
+[[Archivo:C2 en Estación de Atocha (Madrid) agosto 2021.jpg|alt=C2 en Estación de Atocha (Madrid) agosto 2021|miniaturadeimagen|278x278px|C2 en la estación de Atocha, agosto de 2021.]]
+La línea comenzó a prestar servicio el 5 de octubre de 1970. Su recorrido malla la red, notablemente radial, lo que hizo a la línea la 5.ª más usada en 2019, con casi 7 millones de viajeros.<ref>{{cita web|url=https://www.emtmadrid.es/Ficheros/Ficheros-Portal-Transparencia-marzo-2020/Evolucion_Viajeros_Lineas-EMT_Enero_2014-Diciembre.aspx|título=Evolución Viajeros 2014-2019 (Red Completa)|fechaacceso=26 de diciembre de 2020|obra=EMT Madrid|formato=.xlsx}}</ref>
+
+Desde el 29 de noviembre de 2023, la [[Línea NC2 (EMT Madrid)|línea NC2]] hace un recorrido prácticamente idéntico durante las madrugadas, excepto por el tramo entre Mariano de Cavia y [[Estación de Manuel Becerra|Manuel Becerra]] (donde el nocturno se desvía por [[Estación de Conde de Casal|Conde de Casal]]), la supresión de aproximadamente la mitad de las paradas del recorrido, y el hecho que se establece la cabecera de regulación en [[Estación de Atocha|Atocha]] en vez de [[Estación de Embajadores|Embajadores]]. 
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Sentido único'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 5-10 minutos
+|-
+|De 07:00 a 20:00
+|cada 4-7 minutos
+|-
+|De 20:00 a 23:00 
+| cada 6-12 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 09:00 || cada 9-15 minutos
+|-
+|De 09:00 a 22:00
+|cada 7-11 minutos
+|-
+|De 22:00 a 23:00 
+| cada 11-12 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 10-20 minutos
+|-
+|De 10:00 a 22:00
+|cada 9-13 minutos
+|-
+|De 22:00 a 23:00 
+| cada 14-18 minutos
+|}
+
+== Recorrido y paradas ==
+'''NOTA 1:''' En las paradas marcadas en azul, puede ser necesario cambiarse al autobús de delante.
+
+'''NOTA 2:''' Debido a las obras de ampliación de la línea 11 de Metro, las paradas sombreadas en naranja sustituyen a aquellas sombreadas en rojo.
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | '''Circular 2'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|- bgcolor="lightblue"
+| {{Parada CRTM|1940}} ||CUATRO CAMINOS (C/ Raimundo Fdez. Villaverde, 1)|| || {{FFCC|MM 1|M}} {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Cuatro Caminos|Cuatro Caminos]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|1418}} ||Cruz Roja|| {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|1416}} || Ibáñez Ibero || {{Línea/EMT Madrid|45}} {{Línea/EMT Madrid|F}} || {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} <small>[[Estación de Guzmán el Bueno|Guzmán el Bueno]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2712}} ||Beatriz de Bobadilla|| || ||
+|-
+| {{Parada CRTM|2713}} ||Juan XXIII|| || ||
+|-
+| {{Parada CRTM|5141}} ||Vicente Aleixandre|| || {{FFCC|MM 6|M}} <small>[[Estación de Vicente Aleixandre|Vicente Aleixandre]]</small>||
+|-
+| {{Parada CRTM|2709}} ||Marqués de Comillas|| || ||
+|-
+| {{Parada CRTM|2707}} ||Isaac Peral-Julián Romea|| || ||
+|-
+| {{Parada CRTM|2705}} ||Hospital Clínico || || ||
+|-
+| {{Parada CRTM|4514}} ||Cristo Rey|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} || {{FFCC|MM 7|M}} <small>[[Estación de Islas Filipinas|Islas Filipinas]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|4022}}||Junta Municipal Moncloa|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|138}}|| ||
+|-
+| {{Parada CRTM|3687}}||Moncloa|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|138}}|| {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|737}}||Altamirano|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|735}}||Argüelles|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid 0|001}}
+|{{FFCC|MM 3|M}} {{FFCC|MM 4|M}} {{FFCC|MM 6|M}} <small>[[Estación de Argüelles|Argüelles]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|193}}||Princesa-Rey Francisco|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid 0|001}} || ||
+|-
+| {{Parada CRTM|173}}||Ventura Rodríguez || {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid 0|001}} || {{FFCC|MM 3|M}} <small>[[Estación de Ventura Rodríguez|Ventura Rodríguez]]</small>||
+|-
+| {{Parada CRTM|741}}||Plaza de España (C/ Princesa, 1)|| {{Línea/EMT Madrid|1}} {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|44}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid 0|001}}|| rowspan="2" | {{FFCC|MM 2|M}} {{FFCC|MM 3|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de España (Metro de Madrid)|Plaza de España]]</small>|| rowspan="2" |[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|854}}
+|Plaza de España (N.º 4)
+|{{Línea/EMT Madrid|3}} {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|74}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid|158}}
+|-
+| {{Parada CRTM|599}}||Jardines de Sabatini|| {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|601}}||Cuesta de San Vicente|| {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|75}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| ||
+|-
+| {{Parada CRTM|603}}||Príncipe Pío|| {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}|| rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 10|M}} {{FFCC|MM R|M}} {{FFCC|CM 7}} {{FFCC|CM 10}} <small>[[Estación de Príncipe Pío|Príncipe Pío]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|4070}}||Glorieta de San Vicente|| {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}} {{Línea/EMT Madrid|158}}
+|-
+| {{Parada CRTM|606}}||Ermita Virgen del Puerto|| {{Línea/EMT Madrid|25}} {{Línea/EMT Madrid|33}} {{Línea/EMT Madrid|39}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}} {{Línea/EMT Madrid|138}}|| ||
+|-
+| {{Parada CRTM|2367}}||Parque de Atenas|| {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}}|| ||
+|-
+| {{Parada CRTM|2366}}||Cuesta de la Vega || {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|62}}|| || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2364}}||Ronda de Segovia-Paseo Imperial|| || ||
+|-
+| {{Parada CRTM|2362}}||Ronda de Segovia|| || ||
+|-
+| {{Parada CRTM|2360}}||Puerta de Toledo || || {{FFCC|MM 5|M}} <small>[[Estación de Puerta de Toledo|Puerta de Toledo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2358}}||El Rastro|| {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|2356}}||Embajadores-Ronda de Toledo|| {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} {{Línea/EMT Madrid 0|C03}}|| ||
+|- bgcolor="lightblue"
+| {{Parada CRTM|5104}}||EMBAJADORES (Gta. Embajadores, 3)|| || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|- 
+| {{Parada CRTM|85}}||Teatro Circo Price|| {{Línea/EMT Madrid|27}} {{Línea/EMT Madrid|34}} {{Línea/EMT Madrid|36}} {{Línea/EMT Madrid|41}} {{Línea/EMT Madrid|119}} {{Línea/EMT Madrid 0|C03}}|| ||
+|-
+| {{Parada CRTM|4985}} ||Ronda de Atocha||{{Línea/EMT Madrid|34}} {{Línea/EMT Madrid 0|C03}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1401}} ||Estación de Atocha|| {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} || {{FFCC|MM 1|M}} {{FFCC|CMadrid|M}} <small>[[Estación de Atocha-Cercanías|Atocha]]</small>|| [[Archivo:Madrid-MetroRENFE.svg|20x20px|link=]] [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|- bgcolor=Salmon
+| {{Parada CRTM|2046}} ||Basílica de Atocha|| {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || ||
+|- bgcolor=Orange
+|{{Parada CRTM|1402}}
+|Basílica de Atocha
+|{{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|24}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} {{Línea/EMT Madrid|37}} {{Línea/EMT Madrid|54}} {{Línea/EMT Madrid|57}} {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|141}} 
+|
+|
+|-
+| {{Parada CRTM|2048}} ||Reina Cristina|| {{Línea/EMT Madrid|10}} {{Línea/EMT Madrid|14}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|32}} || ||
+|-
+| {{Parada CRTM|2210}} ||Mariano de Cavia || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|152}} || ||
+|-
+| {{Parada CRTM|2212}} ||Plaza Niño Jesús || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|152}} || ||
+|-
+| {{Parada CRTM|817}} ||Hospital Niño Jesús || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|152}} || ||
+|-
+| {{Parada CRTM|2214}} ||Narváez-Doce de Octubre|| {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} || ||
+|-
+| {{Parada CRTM|2157}} ||Narváez-Ibiza|| {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2155}} ||Narváez-O Donnell||{{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|61}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|215}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2703}} ||Jorge Juan-Felipe II|| || ||
+|-
+|{{Parada CRTM|51121}}
+|Jorge Juan-Máiquez
+|
+|
+|
+|-
+| {{Parada CRTM|2702}} ||Casa de la Moneda|| || ||
+|-
+| {{Parada CRTM|149}} ||Doctor Esquerdo-Goya || {{Línea/EMT Madrid|2}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|71}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || ||
+|-
+| {{Parada CRTM|1428}} ||Manuel Becerra|| {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|143}} {{Línea/EMT Madrid|156}} || {{FFCC|MM 2|M}} {{FFCC|MM 6|M}} <small>[[Estación de Manuel Becerra|Manuel Becerra]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|782}} || Parque Eva Duarte || {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|210}}|| ||
+|-
+| {{Parada CRTM|784}} ||Francisco Silvela-Juan Bravo|| {{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|56}} {{Línea/EMT Madrid|210}}|| rowspan="2" |{{FFCC|MM 4|M}} {{FFCC|MM 5|M}} {{FFCC|MM 6|M}} <small>[[Estación de Diego de León|Diego de León]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5296}} ||Diego de León || {{Línea/EMT Madrid|12}} || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+|{{Parada CRTM|788}}
+|Intercambiador de Avenida de América
+|{{Línea/EMT Madrid|12}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}}
+|{{FFCC|MM 4|M}} {{FFCC|MM 6|M}} {{FFCC|MM 7|M}} {{FFCC|MM 9|M}} <small>[[Estación de Avenida de América|Avenida de América]]</small>
+|[[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2701}} ||Francisco Silvela-Príncipe de Vergara || || ||
+|-
+| {{Parada CRTM|4677}} ||Glorieta López de Hoyos|| || ||
+|-
+| {{Parada CRTM|4999}}||Joaquín Costa-Velázquez  || || ||
+|-
+| {{Parada CRTM|5394}} ||Metro República Argentina|| || {{FFCC|MM 6|M}} <small>[[Estación de República Argentina|República Argentina]]</small>||
+|-
+| {{Parada CRTM|419}} ||República Argentina|| {{Línea/EMT Madrid|7}} || ||
+|-
+| {{Parada CRTM|422}} ||Nuevos Ministerios-Joaquín Costa|| {{Línea/EMT Madrid|7}} || rowspan="2" | {{FFCC|MM 6|M}} {{FFCC|MM 8|M}} {{FFCC|MM 10|M}} {{FFCC|CM 2}} {{FFCC|CM 3}} {{FFCC|CM 4}} {{FFCC|CM 7}} {{FFCC|CM 8}} {{FFCC|CM 10}} <small>[[Estación de Nuevos Ministerios|Nuevos Ministerios]]</small>||
+|-
+| {{Parada CRTM|2697}} ||Nuevos Ministerios || ||[[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|2694}} ||Fernández Villaverde-Aviador Zorita|| {{Línea/EMT Madrid|149}} || ||
+|-
+| {{Parada CRTM|5449}} ||Fernández Villaverde-Maudes|| {{Línea/EMT Madrid|149}} || ||
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''C2'''.
+Archivo:Guzmán el Bueno Autobuses.svg|Mapa zonal de la [[estación de Guzmán el Bueno]] con las líneas de autobuses que pasan por ella, entre las que se encuentra la línea '''C2'''.
+Archivo:Diego de León Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Diego de León|Diego de León]] con los recorridos de las líneas de autobuses, entre las que aparece el '''C2'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|C2]]

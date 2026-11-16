@@ -1,0 +1,361 @@
+year,opening_case,opening_year,variant,depot_name,site_active,n_lines_assigned,buses_assigned,night_energy_mwh,peak_mw_unmanaged,peak_mw_managed,connection_mw_main,readiness_main,delta_buses_vs_file3
+2026,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,base,2031,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,base,2031,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,base,2031,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,base,2031,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,base,2031,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,base,2031,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,base,2031,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,base,2031,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,base,2031,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,base,2031,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,base,2031,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,base,2031,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2030,base,2031,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2030,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2030,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,base,2031,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2030,base,2031,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2031,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2031,base,2031,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2031,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2031,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,base,2031,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2031,base,2031,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2032,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2032,base,2031,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2032,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2032,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,base,2031,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2032,base,2031,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2033,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2033,base,2031,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2033,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2033,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,base,2031,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2033,base,2031,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2034,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2034,base,2031,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2034,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2034,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,base,2031,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2034,base,2031,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2035,base,2031,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2035,base,2031,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2035,base,2031,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2035,base,2031,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,base,2031,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2035,base,2031,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2026,base,2031,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,base,2031,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,base,2031,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,base,2031,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,base,2031,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,base,2031,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,base,2031,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,base,2031,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,base,2031,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,base,2031,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,base,2031,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,base,2031,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,base,2031,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,base,2031,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,base,2031,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,base,2031,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,base,2031,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2030,base,2031,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2030,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2030,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,base,2031,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2030,base,2031,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2031,base,2031,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2031,base,2031,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2031,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2031,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,base,2031,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2031,base,2031,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2032,base,2031,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2032,base,2031,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2032,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2032,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,base,2031,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2032,base,2031,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2033,base,2031,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2033,base,2031,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2033,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2033,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,base,2031,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2033,base,2031,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2034,base,2031,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2034,base,2031,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2034,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2034,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,base,2031,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2034,base,2031,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2035,base,2031,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2035,base,2031,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2035,base,2031,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2035,base,2031,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,base,2031,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2035,base,2031,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2026,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,early,2030,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,early,2030,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,early,2030,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,early,2030,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,early,2030,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,early,2030,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,early,2030,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,early,2030,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,early,2030,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,early,2030,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,early,2030,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,early,2030,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2030,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2030,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2030,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2030,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2031,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2031,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2031,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2031,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2031,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2032,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2032,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2032,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2032,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2032,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2033,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2033,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2033,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2033,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2033,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2034,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2034,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2034,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2034,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2034,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2035,early,2030,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2035,early,2030,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2035,early,2030,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2035,early,2030,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,early,2030,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2035,early,2030,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2026,early,2030,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,early,2030,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,early,2030,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,early,2030,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,early,2030,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,early,2030,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,early,2030,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,early,2030,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,early,2030,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,early,2030,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,early,2030,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,early,2030,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,early,2030,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,early,2030,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,early,2030,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,early,2030,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2030,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2030,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2030,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2030,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2031,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2031,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2031,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2031,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2031,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2032,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2032,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2032,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2032,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2032,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2033,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2033,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2033,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2033,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2033,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2034,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2034,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2034,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2034,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2034,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2035,early,2030,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2035,early,2030,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2035,early,2030,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2035,early,2030,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,early,2030,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2035,early,2030,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2026,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2030,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2030,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2030,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2030,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2031,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2031,late,2032,a_sixth_site,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2031,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2031,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,late,2032,a_sixth_site,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2031,late,2032,a_sixth_site,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2032,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2032,late,2032,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2032,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2032,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,late,2032,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2032,late,2032,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2033,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2033,late,2032,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2033,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2033,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,late,2032,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2033,late,2032,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2034,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2034,late,2032,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2034,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2034,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,late,2032,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2034,late,2032,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2035,late,2032,a_sixth_site,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2035,late,2032,a_sixth_site,Fuencarral,True,54,510,113.435,51.0,18.006,7.75,Critical,0
+2035,late,2032,a_sixth_site,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2035,late,2032,a_sixth_site,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,late,2032,a_sixth_site,Sanchinarro,True,37,288,78.3,28.8,12.429,3.235,Critical,-9
+2035,late,2032,a_sixth_site,Las Tablas,True,3,9,2.099,0.9,0.333,,not_assessed,9
+2026,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2026,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2026,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2026,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2026,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2026,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2027,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2027,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2027,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2027,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2027,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2027,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2028,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2028,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2028,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2028,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2028,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2028,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2029,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2029,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2029,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2029,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2029,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2029,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2030,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2030,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2030,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2030,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2030,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2030,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2031,late,2032,b_replaces_fuencarral,Carabanchel,True,53,446,97.508,44.6,15.477,17.3,Ready,0
+2031,late,2032,b_replaces_fuencarral,Fuencarral,True,53,510,113.772,51.0,18.059,7.75,Critical,0
+2031,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.32,32.9,11.479,20.0,Ready,0
+2031,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2031,late,2032,b_replaces_fuencarral,Sanchinarro,True,41,297,80.062,29.7,12.708,3.235,Critical,0
+2031,late,2032,b_replaces_fuencarral,Las Tablas,False,0,0,0.0,0.0,0.0,,closed,0
+2032,late,2032,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2032,late,2032,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2032,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2032,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2032,late,2032,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2032,late,2032,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2033,late,2032,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2033,late,2032,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2033,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2033,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2033,late,2032,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2033,late,2032,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2034,late,2032,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2034,late,2032,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2034,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2034,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2034,late,2032,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2034,late,2032,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314
+2035,late,2032,b_replaces_fuencarral,Carabanchel,True,56,480,103.274,48.0,16.393,17.3,Ready,34
+2035,late,2032,b_replaces_fuencarral,Fuencarral,False,0,0,0.0,0.0,0.0,7.75,closed,-510
+2035,late,2032,b_replaces_fuencarral,La Elipa,True,37,329,72.262,32.9,11.47,20.0,Ready,0
+2035,late,2032,b_replaces_fuencarral,Entrevías,True,50,418,83.481,41.8,13.251,2.65,Critical,0
+2035,late,2032,b_replaces_fuencarral,Sanchinarro,True,53,459,112.928,45.9,17.925,3.235,Critical,162
+2035,late,2032,b_replaces_fuencarral,Las Tablas,True,38,314,75.197,31.4,11.936,,not_assessed,314

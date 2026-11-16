@@ -1,0 +1,219 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 83 EMT Madrid 03.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]] y [[Fuencarral-El Pardo]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[La Paz (Madrid)|Barrio de La Paz]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 11,9 km (Ida)<br/>12,8 km (Vuelta)
+|paradas = 29 (Ida)<br/>28 (Vuelta)
+|primera_expedición = 06:30 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6083H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6083H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__83___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L83.kmz KMZ Rutas CRTM]
+|estado=En servicio
+|circula=Todos los días
+|inauguración=1 de enero de 1975
+|ampliación=Abril de 1980|depósitos=C.O. Sanchinarro}}
+La línea '''83''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une [[estación de Moncloa|Moncloa]] con el [[La Paz (Madrid)|Barrio de La Paz]].
+
+== Historia ==
+La línea empezó circulando el 1 de enero de 1975 entre Moncloa y la Ciudad de los Periodistas, siendo ampliada en abril de 1980 hasta el [[Barrio del Pilar]] propiamente dicho y estableciendo su cabecera en el barrio de La Paz ([[Fuencarral-El Pardo]]).<ref>{{Cita web|url=https://blog.emtmadrid.es/2023/05/04/nuestra-linea-83-del-centro-al-norte-de-madrid/|título=Nuestra línea 83, del centro al norte de Madrid {{!}} El blog de EMT {{!}} Nos mueve Madrid|fechaacceso=2025-01-12|apellido=EMTMadrid|fecha=2023-05-04|idioma=es}}</ref>
+
+En el año 2014 la línea 83 suspendió su servicio en domingos y festivos, fruto de una decisión del [[Consorcio Regional de Transportes de Madrid|Consorcio de Transportes]] que afectó a 8 líneas de [[Empresa Municipal de Transportes de Madrid|EMT Madrid]].<ref>{{Cita web|url=https://ecomovilidad.net/madrid/ocho-lineas-de-emt-madrid-dejaran-de-prestar-servicio-en-domingos-y-festivos/|título=Ocho líneas de EMT Madrid dejarán de prestar servicio en domingos y festivos|fecha=9 de julio de 2014|publicación=ecomovilidad.net}}</ref> Esta decisión fue revertida en 2018, cuando todas las líneas recuperaron el servicio habitual.<ref>{{Cita noticia|agencia=Europa Press|título=EMT reactivará el servicio en domingos y festivos de nueve líneas suprimidas en 2014|url=http://www.europapress.es/madrid/noticia-emt-reactivara-servicio-domingos-festivos-nueve-lineas-suprimidas-2014-20180302164338.html|fecha=2 de marzo de 2018|fechaacceso=8 de agosto de 2018|periódico=europapress.es|ubicación=|página=|número=}}</ref>
+
+Desde el 5 de mayo de 2023 la línea pasa de denominarse ''Moncloa-Barrio del Pilar'' a ''Moncloa-Barrio de La Paz''.<ref>{{Cita web|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2023/05-Mayo/Linea-83-cambia-de-denominacion-05-05-2023.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - Línea 83 cambia de denominación 05-05-2023|fechaacceso=2023-05-03|sitioweb=www.emtmadrid.es}}</ref>
+
+== Características ==
+[[Archivo:83 en Moncloa (Madrid), agosto 2021.jpg|alt=83 en Moncloa (Madrid), agosto 2021|miniaturadeimagen|279x279px|83 en Moncloa (Madrid), agosto de 2021.]]
+A través de la parte inicial de la [[Autovía del Noroeste|A-6]], un tramo de la [[M-30]] y la Carretera de la Playa (Avda. Cardenal Herrera Oria), esta línea acerca el [[Barrio del Pilar]] a la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] y el [[Estación de Moncloa|intercambiador de Moncloa]].
+
+Esta línea comparte gran parte de su recorrido con la [[línea 133 (EMT Madrid)|línea 133]], complementándose en el tramo que discurre entre Moncloa y la calle Fermín Caballero.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+|De 06:00 a 07:00 || cada 10-13 minutos
+|-
+|De 07:00 a 20:00
+|cada 6-11 minutos
+|-
+|De 20:00 a 23:00
+|cada 10-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+|De 06:00 a 11:00<br/>De 20:00 a 23:00
+| cada 13-24 minutos
+|-
+|De 11:00 a 20:00 || cada 13-15 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+|De 07:00 a 11:00
+|cada 14-21 minutos
+|-
+|De 11:00 a 20:00
+|cada 13-16 minutos
+|-
+|De 20:00 a 23:00
+|cada 15-26 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de La Paz ===
+La línea inicia su recorrido en la calle Arcipreste de Hita, cerca del [[Estación de Moncloa|intercambiador de Moncloa]], circulando hasta el final de la misma, gira a la derecha por la calle Meléndez Valdés y de nuevo a la derecha por la [[Calle de la Princesa (Madrid)|calle de la Princesa]]. Pasa por delante del Cuartel General del Ejército del Aire y la Junta Municipal de Distrito de [[Moncloa-Aravaca]] y sigue de frente en dirección a la [[Autovía del Noroeste|A-6]].
+
+La línea circula por esta autovía parando junto a varios centros de la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] situados en los márgenes de la [[Autovía del Noroeste|A-6]] hasta que toma la salida 7 en dirección a la [[M-30]] y [[El Pardo (Madrid)|El Pardo]].
+
+A continuación, circula por la [[M-30]] hasta la salida de la avenida del Cardenal Herrera Oria, por la que se desvía para incorporarse a esta avenida, también conocida como ''Carretera de la Playa''. La línea recorre la avenida durante varios [[km]] hasta llegar a la intersección con la calle Isla de Arosa, donde gira a la derecha para circular por ella entrando en el [[El Pilar (Madrid)|Barrio del Pilar]].
+
+Dentro del Barrio del Pilar circula por las calles Isla de Arosa, Fermín Caballero, Avenida de Betanzos y avenida de Monforte de Lemos, abandonando esta última para girar a la izquierda por la calle Finisterre, ya situada en el barrio de La Paz.
+
+Dentro del barrio de La Paz, la línea circula por las calles Finisterre, Pedro Rico, Narcís Monturiol y Sangenjo, donde tiene su cabecera en el cruce con la calle Fermín Caballero.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Barrio de La Paz'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|6003}} || Moncloa (Ministerio del Aire) || || rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3688}}|| Moncloa || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} 
+|-
+| {{Parada CRTM|1330}}|| Cardenal Cisneros || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|160}} {{Línea/EMT Madrid|161}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}|| ||
+|-
+| {{Parada CRTM|1332}}|| Escuela Agronómica || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}|| || rowspan="4" |[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1334}}|| Palacio de la Moncloa || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1336}}|| Estadística-Geografía e Historia || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}}|| 
+|-
+| {{Parada CRTM|1338}}|| Veterinaria || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1340}}|| Carretera de El Pardo    || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1341}}|| Parque Deportivo Puerta de Hierro || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1343}}|| Instituto Llorente || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|5793}}|| Escuela ESCP || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+
+| {{Parada CRTM|1347}}|| Fuentemilanos || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1349}}|| Herrera Oria-Arroyofresno || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1351}}|| Herrera Oria-Gascones || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1352}}|| Herrera Oria-Camino Fuencarral || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1354}}|| Herrera Oria-Islas Marquesas || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|5456}}|| Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1356}}|| Herrera Oria-Isla de Arosa || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1358}}|| Isla de Arosa || {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1359}}|| Fermín Caballero-Betanzos || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1362}} || Betanzos-Avenida de la Ilustración || || ||
+|-
+| {{Parada CRTM|1364}} || Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1366}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1368}} || Monforte de Lemos-La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small> ||
+|-
+| {{Parada CRTM|1370}} || Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1372}} || Pedro Rico-Finisterre || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1373}} || Pedro Rico-Arzobispo Morcillo || {{Línea/EMT Madrid|132}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1374}} || Narcís Monturiol || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1376}} || Barrio de La Paz (C/ Sangenjo, 34) || {{Línea/EMT Madrid|67}} || ||
+|}
+
+=== Sentido Moncloa ===
+Partiendo de la cabecera en la intersección de la calle Sangenjo con la calle Fermín Caballero (barrio de [[La Paz (Madrid)|La Paz]], distrito [[Fuencarral-El Pardo]]), la línea se dirige por esta última hasta la intersección con la calle Patones, por la que baja hasta retomar la calle Sangenjo.
+
+A partir de aquí el recorrido de vuelta es igual al de la ida pero en sentido contrario con dos excepciones:
+* Circula por la calle Antonio López Aguado en lugar de la calle Pedro Rico.
+* Llegando a la cabecera en Moncloa entra a la misma por la calle Fernando El Católico en lugar de Meléndez Valdés.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|1376}} || Barrio de La Paz (C/ Sangenjo, 34) || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1377}} || Fermín Caballero-Sangenjo  || {{Línea/EMT Madrid|67}} || ||
+|-
+| {{Parada CRTM|1378}} || Patones-Sangenjo || || ||
+|-
+| {{Parada CRTM|1375}} || Narcís Monturiol || || ||
+|-
+| {{Parada CRTM|1379}} || López Aguado-Arzobispo Morcillo || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1380}} || López Aguado-Finisterre || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|1371}} || Monforte de Lemos-Finisterre || {{Línea/EMT Madrid|132}} || ||
+|-
+| {{Parada CRTM|93}} || La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| {{FFCC|MM 9|M}} <small>[[Estación de Barrio del Pilar|Barrio del Pilar]]</small>||
+|-
+| {{Parada CRTM|1367}} || Junta Municipal Fuencarral || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1365}} || Parque de La Vaguada || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|128}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|137}} || ||
+|-
+| {{Parada CRTM|1363}} || Betanzos-Avenida de la Ilustración || || ||
+|-
+| {{Parada CRTM|1360}} || Fermín Caballero-Betanzos || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|127}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1361}}|| Isla de Arosa || {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|133}} || ||
+|-
+| {{Parada CRTM|1357}}|| Herrera Oria-Isla de Arosa || {{Línea/EMT Madrid|49}} {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1355}}|| Herrera Oria-Gómez de la Serna || {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|5652}}|| Herrera Oria-Islas Marquesas|| {{Línea/EMT Madrid|64}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}}|| ||
+|-
+| {{Parada CRTM|1353}}|| Herrera Oria-Camino Fuencarral || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1350}}|| Herrera Oria-Arroyofresno || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1348}}|| Herrera Oria-Navaluenga || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|179}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1346}}|| Centro de Estudios Europe || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1344}}|| Instituto Llorente || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}} {{Línea/Interurbanos Madrid|815}} || ||
+|-
+| {{Parada CRTM|1342}}|| Parque Deportivo Puerta de Hierro || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}|| ||
+|-
+| {{Parada CRTM|23}}|| Estadística-Geografía e Historia || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}|| || rowspan="3" |[[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1335}}|| Palacio de la Moncloa || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1333}}|| Escuela Agronómica || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}}||
+|-
+| {{Parada CRTM|1331}}|| Avenida de la Memoria || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|164}} {{Línea/EMT Madrid|G}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|740}}|| Moncloa || {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|164}}|| rowspan="2" | {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| rowspan="2" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|6003}}|| Moncloa (Ministerio del Aire) ||
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página web oficial de la Empresa Municipal de Transportes de Madrid]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|83]]

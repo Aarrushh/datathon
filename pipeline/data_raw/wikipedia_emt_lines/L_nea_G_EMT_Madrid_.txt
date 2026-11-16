@@ -1,0 +1,124 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea G EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Moncloa-Aravaca]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Moncloa|Moncloa]]
+|fin = [[Ciudad universitaria de Madrid|Ciudad Universitaria]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,2 km (Ida)<br/>2,5 km (Vuelta)
+|paradas = 14 (Ida)<br/>8 (Vuelta)
+|circula = Lunes a viernes lectivos
+|primera_expedición = 07:30 (Ida)<br/>07:45 (Vuelta)
+|última_expedición = 22:05 (Ida)<br/>22:20 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6092H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6092H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__92___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_LG.kmz KMZ Rutas CRTM]
+|estado=En servicio|depósitos=C.O. Fuencarral}}
+La línea '''G''' (a efectos de numeración interna, ''92'') de la [[EMT Madrid|EMT]] de [[Madrid]] es una [[Líneas universitarias de la EMT Madrid|línea universitaria]] que recorre la [[Ciudad Universitaria de Madrid]] y la une con la [[estación de Moncloa]].
+
+== Características ==
+[[Archivo:Bus línea G EMT Madrid.jpg|thumb|Autobús en la línea, poco antes de ser desguazado]]
+Como todas las líneas universitarias, esta es una línea corta que vertebra la [[Ciudad Universitaria de Madrid|Ciudad Universitaria]] saliendo de [[Estación de Moncloa|Moncloa]] hacia la Avenida Complutense.
+
+La línea tiene recorridos diferentes en cada sentido. Así, cuando se dirige a la Facultad de Filosofía B, la línea rodea el Paraninfo, mientras que en dirección a Moncloa no pasa por el mismo, yendo directamente por la avenida Complutense hacia Moncloa. Este cambio de recorrido se aplicó en 2001, buscando mejorar el servicio de autobús en las facultades que se encuentran en el entorno del Paraninfo, pues anteriormente la línea no recorría el Paraninfo y sus recorridos eran iguales en ambos sentidos.
+
+Desde el 19 de diciembre de 2022, la línea traslada su cabecera al interior del [[Intercambiador de Moncloa]], junto a la línea [[Línea 46 (EMT Madrid)|46]], para dejar a las líneas [[Línea 160 (EMT Madrid)|160]], [[Línea 161 (EMT Madrid)|161]] y [[Línea 162 (EMT Madrid)|162]] espacio en la superficie para iniciar recorrido en la [[Plaza de la Moncloa]], dado que el modelo de autobuses utilizado en las mismas no puede acceder al intercambiador subterráneo.<ref>{{Cita web|url=https://www.emtmadrid.es/Bloques-EMT/EMT-BUS/Incidencias/2022/12-Diciembre/Intercambiador-Moncloa,-6-lineas-modifican-sus-iti.aspx|título=EMT Madrid. Empresa Municipal de Transportes de Madrid, S. A. - Intercambiador Moncloa, 6 líneas modifican sus itinerarios y paradas 19-12-2022|fechaacceso=2022-12-16|sitioweb=www.emtmadrid.es}}</ref>
+
+Al igual que todas las líneas universitarias salvo la [[Línea A (EMT Madrid)|A]], ésta no circula los sábados ni domingos ni festivos, tan sólo de lunes a viernes lectivos. Además, modifica sus horarios en puentes, junio, septiembre, Navidad y festividad de Santo Tomás de Aquino.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align="center"
+| colspan="2" | '''Lunes a viernes lectivos'''
+|-
+| De 07:00 a 11:00 || cada 3-7 minutos
+|-
+| De 11:00 a 21:00 || cada 5-7 minutos
+|-
+|De 21:00 a 22:00
+|cada 6-11 minutos
+|}
+== Recorrido y paradas ==
+=== Sentido Ciudad Universitaria ===
+En dirección a la Facultad de Filosofía B desde [[Estación de Moncloa|Moncloa]], la línea G toma directamente la [[Autovía del Noroeste|A-6]] hasta desviarse hacia la Glorieta del Cardenal Cisneros. En esta glorieta gira a la derecha por la avenida Complutense.
+
+La línea efectúa varias paradas a lo largo de la avenida, dando servicio a la escuela de Agrónomos, las facultades de Odontología, Medicina, Farmacia, Ciencias de la Información, Mátemáticas, Química y Física, las escuelas de [[E.T.S.I. Telecomunicación (Universidad Politécnica de Madrid)|Telecomunicaciones]] e [[Facultad de Informática (Universidad Complutense de Madrid)|Informática]] y las facultades de Derecho y Filosofía y Filología.
+
+En este recorrido rodea el Paraninfo de la Universidad Complutense de Madrid por completo, y al final gira a la derecha hacia la calle Profesor Aranguren para dar servicio a la escuela de [[Escuela de Ingenieros de Caminos, Canales y Puertos (Universidad Politécnica de Madrid)|Caminos, Canales y Puertos]] y finalmente a la facultad de [[Facultad de Geografía e Historia (Universidad Complutense de Madrid)|Geografía e Historia]], donde tiene su cabecera.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Ciudad Universitaria'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5597}}|| MONCLOA (Intercambiador - dársena 32) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1684}} || Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1686}} || Agrónomos || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1687}} || Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small> ||
+|-
+| {{Parada CRTM|1689}} || Avenida Complutense-Ciencias de la Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1691}} || Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1693}} || Paraninfo-Matemáticas || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|4285}} || Paraninfo-Telecomunicaciones || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|5370}} || Paraninfo-Informática || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|1696}} || Paraninfo-Derecho || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1694}} || Paraninfo-Filosofía || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|F}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|4287}} || Escuela de Caminos || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|4289}} || Filosofía B || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|4290}} || CIUDAD UNIVERSITARIA || {{Línea/EMT Madrid|F}} || ||
+|}
+
+=== Sentido Moncloa ===
+La línea, en sentido [[estación de Moncloa|Moncloa]], inicia su recorrido en la calle Profesor Aranguren junto a la Facultad de Geografía e Historia, y la recorre dando servicio también a la escuela de [[E.T.S.I. Caminos, Canales y Puertos (Universidad Politécnica de Madrid)|Caminos, Canales y Puertos]].
+
+Al acabar la calle Profesor Aranguren, gira a la derecha por la avenida Complutense, teniendo en ella 4 paradas y dando servicio a las facultades de Ciencias de la Información, Farmacia, Medicina y Odontología y la escuela de Agrónomos.
+
+Al acabar la avenida Complutense, tras girar en la plaza del Cardenal Cisneros a la izquierda, toma la [[Autovía del Noroeste|A-6]] hasta llegar al final de la autovía junto al Cuartel General del Ejército del Aire y el acceso al intercambiador subterráneo de Moncloa.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Moncloa'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|4290}} || CIUDAD UNIVERSITARIA || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|4288}} || Escuela de Caminos || {{Línea/EMT Madrid|F}} || ||
+|-
+| {{Parada CRTM|1692}} || Avenida Complutense-Jardín Botánico || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1690}} || Avenida Complutense-Ciencias de la Información || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|1688}} || Metro Ciudad Universitaria || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| {{FFCC|MM 6|M}} <small>[[Estación de Ciudad Universitaria|Ciudad Universitaria]]</small> ||
+|-
+| {{Parada CRTM|1685}} || Cardenal Cisneros || {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|U}} {{Línea/Largo Recorrido VAC|VAC-246}}|| ||
+|-
+| {{Parada CRTM|1331}} || Avenida de la Memoria || {{Línea/EMT Madrid|46}} {{Línea/EMT Madrid|82}} {{Línea/EMT Madrid|83}} {{Línea/EMT Madrid|132}} {{Línea/EMT Madrid|133}} {{Línea/EMT Madrid|162}} {{Línea/EMT Madrid|U}} || ||
+|-
+| {{Parada CRTM|5597}}|| MONCLOA (Intercambiador - dársena 32) || || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Moncloa|Moncloa]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Autobuses Moncloa.svg|Mapa de la distribución de dársenas del intercambiador de [[estación de Moncloa|Moncloa]] con la distribución de cabeceras de las líneas de autobuses, entre las que aparece la línea '''G'''.
+</gallery>
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas universitarias de la EMT Madrid|G]]

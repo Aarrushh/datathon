@@ -1,0 +1,246 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 78 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Arganzuela]] y [[Usera]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Glorieta de Embajadores|Embajadores]]
+|fin = [[San Fermín (Madrid)|San Fermín]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 10,0 km (Ida)<br/>10,3 km (Vuelta)
+|paradas = 37 (Ida)<br/>36 (Vuelta)
+|primera_expedición = 06:25 (Ida); 05:45 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:00 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6078H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6078H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__78___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L78.kmz KMZ Rutas CRTM]
+|circula=Todos los días|estado=En servicio|inauguración=7 de abril de 1974|depósitos=C.O. Entrevías}}
+La línea '''78''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Glorieta de Embajadores]] con el barrio de [[San Fermín (Madrid)|San Fermín]] ([[Usera]]).
+
+== Características ==
+[[File:EMT mejora el servicio en otras cinco líneas 01.jpg|thumb|Autobús, ya desguazado, en la Glorieta de Embajadores]]
+La línea se creó el 7 de abril de 1974 para sustituir un ramal de la periférica P-15 que iba desde Palos de La Frontera - Poblado Agrícola de Orcasitas.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2011/11/las-lineas-perifericas-de-autobuses-de.html|título=Las líneas periféricas de autobuses de Madrid (y II)|fechaacceso=6 de agosto de 2020}}</ref> La primera línea 78 que circuló en la red de la [[Empresa Municipal de Transportes de Madrid|EMT]] tenía el itinerario ''Gta. Embajadores - Poblado Agrícola de Orcasitas''. Esta línea comunicaba un punto cercano al centro de [[Madrid]] con los barrios de Almendrales, Pradolongo, Zofío y Orcasitas del actual distrito de [[Usera]]. Hasta entonces servía para vertebrar Usera y proporcionar una vía más de acceso en autobús al centro de la ciudad.
+
+Con el crecimiento de [[Orcasitas]] y la aparición al este del nuevo barrio de Orcasur, la línea amplió su recorrido hasta el mismo, y unos años después, en 1992 fue ampliada de nuevo hasta el barrio de [[San Fermín (Madrid)|San Fermín]]. De este modo, es hoy día la única línea que une entre sí los seis barrios que componen el distrito de [[Usera]] (de acuerdo con la división administrativa) en el orden siguiente según avanza su recorrido desde el centro de [[Madrid]]: Almendrales, Pradolongo, Zofío, Orcasitas, Orcasur y San Fermín.
+
+El 19 de febrero de 2005 la línea prolongó su recorrido para atender a los nuevos desarrollos situados en Camino de Perales, en sentido Bº San Fermín prolongó su recorrido desde C/ Estafeta por C/ San Mario, donde estableció su nueva cabecera en la confluencia con Camino de Perales y en sentido Glorieta de Embajadores partía desde su nueva cabecera y continuaba por C/ San Mario y C/ Estafeta a su ruta habitual.<ref>{{Cita web|url=http://www.emtmadrid.es/novelties/novelties.html?id=198|título=EMT - Empresa Municipal de Transportes de Madrid, S.A. - Detalle novedad|fechaacceso=7 de agosto de 2020|fecha=5 de marzo de 2005|sitioweb=web.archive.org|fechaarchivo=5 de marzo de 2005|urlarchivo=https://web.archive.org/web/20050305083953/http://www.emtmadrid.es/novelties/novelties.html?id=198|deadurl=}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 08:00 || cada 13-20 minutos
+|-
+| De 08:00 a 20:00 || cada 11-13 minutos
+|-
+|De 20:00 a 23:00
+|cada 13-17 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 22-28 minutos
+|-
+| De 08:00 a 22:00 || cada 19-23 minutos
+|-
+|De 22:00 a 23:00
+|cada 25-26 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00 || cada 29-32 minutos
+|-
+| De 10:00 a 23:00 || cada 19-29 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Barrio de San Fermín ===
+La línea inicia su recorrido en la Glorieta de Embajadores. Desde aquí sale por la calle de Embajadores en dirección sureste, por la que baja hasta pasar la Glorieta de Santa María de la Cabeza, poco después de la cual gira a la derecha por la calle de Jaime El Conquistador, que recorre entera.
+
+Al final de esta calle gira a la izquierda por el Paseo de la Chopera, en dirección a la Plaza de Legazpi, donde gira a la derecha para pasar sobre el [[río Manzanares]] por el Puente de Andalucía, hasta llegar a la Glorieta de Cádiz.
+
+En esta glorieta toma la salida hacia la calle Marcelo Usera, adentrándose en el distrito de [[Usera]]. Poco después de entrar por Marcelo Usera, la cual gira a la izquierda por la calle San Antonio de Padua, continuando al final de ésta por la calle Santuario hasta girar a la derecha por la calle del Cristo de la Victoria, que recorre hasta el final desembocando en la avenida de Rafaela Ybarra.
+
+Gira a la izquierda para incorporarse a la avenida y enseguida a la derecha por la calle Parque de la Paloma, rodeando el Polideportivo Municipal de Orcasitas al circular por esta calle, la calle Heno, la calle Avena y la calle de Ricardo Beltrán Rózpide, al final de la cual sale de nuevo a la avenida de Rafaela Ybarra girando a la derecha.
+
+A continuación la línea recorre esta avenida en dirección sur hasta entrar en el barrio de [[Orcasitas]], dentro del cual da servicio a la calle Unidad girando a la izquierda y al final de esta calle sigue de frente por la Gran Avenida, por la que sale del barrio de [[Orcasitas]] y entra en Orcasur por la calle Campotéjar.
+
+Dentro de Orcasur, da servicio a la [[estación de Orcasitas]], situada en la calle Campotéjar y después a la calle Fernando Ortiz, la Plaza del Pueblo, la avenida de Orcasur, la calle Dúrcal, la calle Moreja y la calle Salvador Martínez Lozano, saliendo del barrio por la calle Eduardo Barreiros en dirección norte.
+
+Circula por la calle Eduardo Barreiros hasta la intersección con la avenida de los Rosales, donde gira a la derecha para incorporarse a la misma, recorriéndola hasta la Glorieta de San Martín de la Vega, donde sale por la calle Antequera, ya dentro del barrio de San Fermín.
+
+En este barrio circula por las calles Antequera, Estafeta y San Mario, teniendo su cabecera en esta última al llegar a la intersección con el Camino de Perales.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''San Fermín'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|3126}} || EMBAJADORES || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|2818}} || Embajadores-Santa María de la Cabeza || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|1928}}|| Santa María de la Cabeza (C/ Embajadores, 114) || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|59}} {{Línea/EMT Madrid|85}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|1931}}|| Jaime El Conquistador-Embajadores || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|1933}}|| Jaime El Conquistador || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|1122}}|| Casa del Reloj || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|148}} || || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1124}}|| Legazpi-Matadero || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|148}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1935}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|47}} {{Línea/EMT Madrid|247}} || || 
+|-
+| {{Parada CRTM|1938}}|| San Antonio de Padua || {{Línea/EMT Madrid|6}} || || 
+|-
+| {{Parada CRTM|1939}}|| Santuario || {{Línea/EMT Madrid|6}} || || 
+|-
+| {{Parada CRTM|2817}} || Cristo de la Victoria-Santuario || || || 
+|-
+| {{Parada CRTM|4524}} || Cristo de la Victoria-Olvido || || || 
+|-
+| {{Parada CRTM|2820}} || Cristo de la Victoria-Ferroviarios || || || 
+|-
+| {{Parada CRTM|2822}} || Cristo de la Victoria-Jaspe || || || 
+|-
+| {{Parada CRTM|5087}} || Rafaela Ybarra-Pradolongo || || || 
+|-
+| {{Parada CRTM|4616}} || Parque de la Paloma || || || 
+|-
+| {{Parada CRTM|4618}} || Avena-Heno || || || 
+|-
+| {{Parada CRTM|4620}} || Avena-Beltrán y Rózpide || || || 
+|-
+| {{Parada CRTM|4622}} || Polideportivo Orcasitas || || ||
+|-
+| {{Parada CRTM|1955}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|1957}} || Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|2824}} || Unidad || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|4624}} || Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2828}} || Plaza de la Asociación || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2830}} || Campotéjar-Gran Avenida || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2832}} || Campotéjar-Fernando Ortiz || {{Línea/EMT Madrid|116}} || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small> ||
+|-
+| {{Parada CRTM|2838}} || Avenida Orcasur-Fernando Ortiz || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|5287}} || Orcasur-Pza. del Pueblo || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|4880}} || Moreja || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2836}} || Eduardo Barreiros-Salvador Martínez || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2802}} || Eduardo Barreiros-Avenida de los Rosales || {{Línea/EMT Madrid|76}} || || 
+|-
+| {{Parada CRTM|945}} || Glorieta San Martín de la Vega || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|944}} || Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|943}} || Estafeta-Navascués || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|940}} || Estafeta-Carabelos || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|938}} || San Mario || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|2267}} || SAN FERMÍN (C/ San Mario) || || || 
+|}
+
+=== Sentido Glorieta de Embajadores ===
+El recorrido de vuelta es igual al de ida pero en sentido contrario con dos excepciones:
+* Dentro de Orcasur, circula por la calle Graena en vez de por la calle Dúrcal.
+* Dentro de Almendrales, circula por la calle homónima en vez de por la calle de San Antonio de Padua.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Embajadores'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2267}} || SAN FERMÍN (C/ San Mario) || || || 
+|-
+| {{Parada CRTM|937}} || San Mario || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|939}} || Estafeta-Carabelos || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|941}} || Estafeta-Navascués || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|943}} || Estafeta-Avenida San Fermín || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || || 
+|-
+| {{Parada CRTM|2839}} || Glorieta San Martín de la Vega || {{Línea/EMT Madrid|23}} {{Línea/EMT Madrid|123}} || ||
+|-
+| {{Parada CRTM|2801}} || Eduardo Barreiros-Avenida de los Rosales || {{Línea/EMT Madrid|76}} || || 
+|-
+| {{Parada CRTM|2840}} || Moreja || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2841}} || Avenida Orcasur-Graena || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2835}} || Plaza del Pueblo || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2833}} || Campotéjar-Fernando Ortiz || {{Línea/EMT Madrid|116}} || {{FFCC|CM 5}} <small>[[Estación de Orcasitas|Orcasitas]]</small> ||
+|-
+| {{Parada CRTM|2831}} || Campotéjar-Nívar || {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2829}} || Plaza de la Asociación || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|4625}} || Gran Avenida-Camino Viejo Villaverde || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2825}} || Unidad || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} || || 
+|-
+| {{Parada CRTM|2842}} || Rafaela Ybarra-Cestona || {{Línea/EMT Madrid|81}} {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|131}} || || 
+|-
+| {{Parada CRTM|4814}} || Avenida de los Poblados-Rafaela Ybarra || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|81}} || || 
+|-
+| {{Parada CRTM|4623}} || Polideportivo Orcasitas || || || 
+|-
+| {{Parada CRTM|4621}} || Avena-Beltrán y Rózpide || || || 
+|-
+| {{Parada CRTM|4619}} || Avena-Heno || || || 
+|-
+| {{Parada CRTM|4617}} || Parque de la Paloma || || || 
+|-
+| {{Parada CRTM|5289}}|| Parque de la Paloma-Rafaela Ybarra || || || 
+|-
+| {{Parada CRTM|2823}} || Cristo de la Victoria-Jaspe || || || 
+|-
+| {{Parada CRTM|2821}} || Cristo de la Victoria-Ferroviarios || || || 
+|-
+| {{Parada CRTM|4525}} || Cristo de la Victoria-Olvido || || || 
+|-
+| {{Parada CRTM|2593}} || Cristo de la Victoria-Santuario || || || 
+|-
+| {{Parada CRTM|5358}}|| Santuario || {{Línea/EMT Madrid|6}} || || 
+|-
+| {{Parada CRTM|3912}}|| Glorieta de Cádiz || {{Línea/EMT Madrid|6}} || || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1125}}|| Legazpi-Matadero || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|148}} || {{FFCC|MM 3|M}} {{FFCC|MM 6|M}} <small>[[Estación de Legazpi|Legazpi]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1123}}|| Casa del Reloj || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|18}} {{Línea/EMT Madrid|148}} || || [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|-
+| {{Parada CRTM|1934}}|| Jaime El Conquistador || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|1932}}|| Jaime El Conquistador-Embajadores || {{Línea/EMT Madrid|6}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|3561}} || Santa María de la Cabeza || {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|2819}} || Embajadores-Santa María de la Cabeza || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} || ||
+|-
+| {{Parada CRTM|2592}} || Embajadores || {{Línea/EMT Madrid|60}} {{Línea/EMT Madrid|148}} || || 
+|-
+| {{Parada CRTM|3126}} || EMBAJADORES || {{Línea/EMT Madrid|116}} {{Línea/EMT Madrid|118}} || {{FFCC|MM 3|M}} {{FFCC|MM 5|M}} {{FFCC|CM 5}} <small>[[Estación de Embajadores|Embajadores]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|enlace=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Embajadores Autobuses.svg|Mapa zonal de la estación de metro de [[Estación de Embajadores|Embajadores]] con los recorridos de las líneas de autobuses, entre las que aparece el '''78'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|78]]

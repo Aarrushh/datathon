@@ -1,0 +1,224 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 70 EMT Madrid.jpg
+|mapa = Mapa línea 70 EMT Madrid.png
+|ciudad = [[Madrid]]
+|distritos = [[Chamartín]], [[Ciudad Lineal]] y [[San Blas-Canillejas]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Plaza de Castilla (Metro de Madrid)|Plaza de Castilla]]
+|fin = [[Estación de Alsacia|Alsacia]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 9,1 km (Ida)<br/>10,4 km (Vuelta)
+|paradas = 29 (Ida)<br/>37 (Vuelta)
+|primera_expedición = 05:30 (Ida); 05:35 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:00 (<abbr title="domingos y festivos">DF</abbr>)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6070H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6070H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__70___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L70.kmz KMZ Rutas CRTM]
+|última_expedición = 23:45 (Ida)<br/>23:30 (Vuelta)
+|circula=Todos los días|estado=En servicio|flota=Mercedes-Benz Citaro C2G GNC|depósitos=C.O. Fuencarral|inauguración=1 de junio de 1972}}
+La línea '''70''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[plaza de Castilla]] con la [[Estación de Alsacia|plaza de Alsacia]] ([[San Blas-Canillejas]]).
+
+== Características ==
+[[Archivo:70 en Ciudad Lineal (Madrid) agosto 2021.jpg|alt=70 en Ciudad Lineal (Madrid) agosto 2021|miniaturadeimagen|277x277px|70 en Ciudad Lineal, agosto de 2021.]]
+Esta línea hereda el trazado de una línea tranviaria 70 [[Plaza de Castilla]] - [[San Blas-Canillejas|San Blas]] hasta el 1 de junio de 1972, último día de este tranvía y de todos los de Madrid. Ese día se creó esta línea de autobús con un recorrido similar. Como línea de tranvía se llamó con el número 1,<ref>{{Cita web|url=http://hemeroteca.lavanguardia.com/preview/1964/04/26/pagina-4/33564663/pdf.html?search=fin%20linea%20emt%20madrid|título=Edición del sábado, 07 agosto 1965, página 4 - Hemeroteca - Lavanguardia.es|fechaacceso=31 de julio de 2020|sitioweb=hemeroteca.lavanguardia.com}}</ref> y posteriormente, el 15 de agosto de 1965 se renumeró como 70.<ref>{{Cita web|url=https://historias-matritenses.blogspot.com/2008/09/el-tranva-de-la-ciudad-lineal.html|título=Tranvía de la Ciudad Lineal|fechaacceso=6 de agosto de 2020}}</ref>
+
+Su recorrido abarca la casi totalidad de la [[calle de Arturo Soria]] (excepto el tramo de la misma que se amplió al construirse el barrio del [[Pinar de Chamartín]]). 
+
+Es la línea periférica con mayor frecuencia de paso los días laborables, dado que une entre sí zonas no comunicadas directamente por la red de [[Metro de Madrid]] y vertebra la [[Ciudad Lineal]].
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00 || cada 4-9 minutos
+|-
+| De 07:00 a 19:00 || cada 4-7 minutos
+|-
+|De 19:00 a 23:00
+|cada 6-15 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 08:00 || cada 12-22 minutos
+|-
+| De 08:00 a 22:00 || cada 12-14 minutos
+|-
+|De 22:00 a 23:00
+|cada 14-17 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 10:00<br>De 20:00 a 23:00
+| cada 13-18 minutos
+|-
+| De 10:00 a 20:00 || cada 13-14 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Alsacia ===
+La línea inicia su recorrido en la dársena 53 de la terminal de superficie del intercambiador de [[Estación de Plaza de Castilla|Plaza de Castilla]], desde la cual se incorpora a la misma [[Plaza de Castilla]] y toma la salida de la calle Mateo Inurria, calle que recorre entera hasta llegar a la calle Platerías, donde sigue por la calle Caídos de la División Azul, que recorre igualmente entera hasta llegar a la Cuesta del Sagrado Corazón, por la cual cruza sobre la [[M-30]] y entra en la [[Ciudad Lineal]] girando a la derecha para incorporarse a la [[calle de Arturo Soria]].
+
+A continuación, la línea recorre la [[calle de Arturo Soria]] hasta llegar al inicio de la misma, en la Plaza de la Ciudad Lineal, donde sigue de frente por la [[calle de los Hermanos García Noblejas]], que recorre hasta la Plaza de Alsacia, donde tiene su cabecera en el intercambiador del interior de dicha plaza.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Alsacia'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5603}} || PLAZA CASTILLA (intercambiador - dársena 53) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|30}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| ||
+|-
+| {{Parada CRTM|203}} || Mateo Inurria || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} || || 
+|-
+| {{Parada CRTM|205}} || Avenida del Recuerdo || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} || ||
+|-
+| {{Parada CRTM|207}}|| Duque de Pastrana || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|SE833}}|| {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|208}} || Nunciatura || {{Línea/EMT Madrid|107}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|210}} || Caídos División Azul || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|212}} || Arturo Soria-Añastro || {{Línea/EMT Madrid|7}} || ||
+|-
+| {{Parada CRTM|51053}}|| Arturo Soria-Ángel Gordillo || {{Línea/EMT Madrid|7}} || ||
+|-
+| {{Parada CRTM|218}} || Arturo Soria-López de Hoyos || {{Línea/EMT Madrid|9}} {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|72}} {{Línea/EMT Madrid|73}} || ||
+|-
+| {{Parada CRTM|220}} || Metro Arturo Soria || {{Línea/EMT Madrid|11}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>||
+|-
+| {{Parada CRTM|222}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|224}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|226}} || Hospital Universitario Vithas || {{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|228}} || Arturo Soria-Josefa Valcárcel || || ||
+|-
+| {{Parada CRTM|230}} || Arturo Soria-Juan Pérez de Zúñiga || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|232}} || Arturo Soria-Marqués de Pico Velasco || || ||
+|-
+| {{Parada CRTM|234}} || Arturo Soria-José del Hierro || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|236}} || Ciudad Lineal (C/ Arturo Soria, 5) || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|5458}} || Ciudad Lineal || {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|240}} || Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|242}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|244}} || Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|246}} || Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|4708}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|109}} || ||
+|-
+| {{Parada CRTM|250}} || Hermanos García Noblejas-Centro de Salud || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|253}} || Hermanos García Noblejas-Villaescusa ||{{Línea/EMT Madrid|167}}
+| ||
+|-
+| {{Parada CRTM|4230}} || Hermanos García Noblejas-Alsacia  || {{Línea/EMT Madrid|167}}|| ||
+|-
+| {{Parada CRTM|5747}} || ALSACIA (Área Intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+La línea inicia su recorrido en el área intermodal de la Plaza de Alsacia, saliendo de la misma hacia la calle Nicolás Salmerón, que recorre entera hasta la intersección con la calle de Francisco Largo Caballero. Gira a la derecha para circular por esta vía hasta incorporarse girando a la izquierda por la [[calle de los Hermanos García Noblejas]].
+
+A partir de aquí el recorrido de vuelta es igual al de ida pero en sentido contrario, exceptuando el paso por la Plaza del Duque de Pastrana y la calle Dolores Sánchez Carrascosa, en lugar de por la calle Platerías.
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5747}} || ALSACIA (Área Intermodal) || || {{FFCC|MM 2|M}} <small>[[Estación de Alsacia|Alsacia]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5324}} || Nicolás Salmerón-Alsacia || {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|256}} || Nicolás Salmerón-Paredes de Navas || {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|258}} || Nicolás Salmerón-Matamorosa || {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|260}} || Nicolas Salmerón-Crematorio || {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|262}} || Cementerio Civil || {{Línea/EMT Madrid|106}} || ||
+|-
+| {{Parada CRTM|264}} || Largo Caballero-Nicolas Salmerón || || ||
+|-
+| {{Parada CRTM|265}} || Largo Caballero-Villaescusa || || ||
+|-
+| {{Parada CRTM|5823}} || Largo Caballero-Centro Salud || || ||
+|-
+| {{Parada CRTM|251}} || Hermanos García Noblejas-Arcentales || || ||
+|-
+| {{Parada CRTM|248}} || Hermanos García Noblejas-Gandhi || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|247}} || Castillo de Arévalo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|245}} || Metro García Noblejas || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} || {{FFCC|MM 7|M}} <small>[[Estación de García Noblejas|García Noblejas]]</small> ||
+|-
+| {{Parada CRTM|243}} || Ascao-Julián Camarillo || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/Interurbanos Madrid|286}} {{Línea/Interurbanos Madrid|288}} {{Línea/Interurbanos Madrid|289}} || ||
+|-
+| {{Parada CRTM|241}} || Vital Aza-Albasanz || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|105}} || ||
+|-
+| {{Parada CRTM|239}} || Ciudad Lineal || {{Línea/EMT Madrid|4}} {{Línea/EMT Madrid|38}} {{Línea/EMT Madrid|48}} {{Línea/EMT Madrid|105}} || {{FFCC|MM 5|M}} <small>[[Estación de Ciudad Lineal|Ciudad Lineal]]</small> || [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|237}} || Ciudad Lineal (C/ Arturo Soria, 8) || {{Línea/EMT Madrid|48}} || ||
+|-
+| {{Parada CRTM|235}} || Arturo Soria-José del Hierro || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|233}} || Arturo Soria-Marqués de Pico Velasco || || ||
+|-
+| {{Parada CRTM|231}} || Arturo Soria-Juan Pérez de Zúñiga || {{Línea/EMT Madrid|21}} || ||
+|-
+| {{Parada CRTM|229}} || Arturo Soria-Josefa Valcárcel || {{Línea/EMT Madrid|21}} {{Línea/EMT Madrid|114}} || ||
+|-
+| {{Parada CRTM|227}} || Hospital Universitario Vithas || {{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|225}} || Arturo Soria-Conservatorio || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|122}}  || ||
+|-
+| {{Parada CRTM|4331}} || Jefatura Provincial Tráfico || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|223}} || Arturo Soria-Bueso Pineda || {{Línea/EMT Madrid|11}} {{Línea/EMT Madrid|122}} || ||
+|-
+| {{Parada CRTM|221}} || Metro Arturo Soria || {{Línea/EMT Madrid|11}} || {{FFCC|MM 4|M}} <small>[[Estación de Arturo Soria|Arturo Soria]]</small>||
+|-
+| {{Parada CRTM|219}} || Arturo Soria-López de Hoyos || {{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|217}} || Arturo Soria-Gran Vía de Hortaleza || {{Línea/EMT Madrid|7}} {{Línea/EMT Madrid|11}} || ||
+|-
+| {{Parada CRTM|216}} || Arturo Soria-Aleixandre || {{Línea/EMT Madrid|7}} || ||
+|-
+| {{Parada CRTM|213}} || Arturo Soria-Añastro || || ||
+|-
+| {{Parada CRTM|211}} || Caídos División Azul || {{Línea/EMT Madrid|29}} {{Línea/EMT Madrid|107}} || ||
+|-
+| {{Parada CRTM|209}} || Nunciatura || {{Línea/EMT Madrid|107}} || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|266}} || Duque de Pastrana || {{Línea/EMT Madrid|107}} || {{FFCC|MM 9|M}} <small>[[Estación de Duque de Pastrana|Duque de Pastrana]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|206}} || Avenida del Recuerdo || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|204}} || Mateo Inurria || {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || || 
+|-
+| {{Parada CRTM|31}} || Plaza Castilla || {{Línea/EMT Madrid|5}} {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|107}} {{Línea/EMT Madrid|129}} {{Línea/EMT Madrid|174}} || ||
+|-
+| {{Parada CRTM|5603}} || PLAZA CASTILLA (intercambiador - dársena 53) || || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Galería de imágenes ==
+<gallery>
+Archivo:Ciudad Lineal Autobuses.svg|Mapa zonal de la estación de metro de [[estación de Ciudad Lineal|Ciudad Lineal]] con los recorridos de las líneas de autobuses, entre las que aparece el '''70'''.
+Archivo:Barrio de Pueblo Nuevo Autobuses.svg|Mapa de los autobuses en el [[Pueblo Nuevo (Ciudad Lineal)|barrio de Pueblo Nuevo]], entre los que aparece el '''70'''.
+</gallery>
+
+== Referencias ==
+<references />
+== Enlaces externos ==
+* [https://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|70]]

@@ -1,0 +1,211 @@
+
+=== page 1 ===
+94970-2026 Page 1/5
+See the notice on TED website
+94970-2026 - Licitación
+España – Trabajos de instalación eléctrica – Ejecución de las obras para la puesta en servicio de 
+27 puntos de recarga eléctrica para autobuses articulados en el C.O. Carabanchel, de acuerdo 
+con la solución definida en el Proyecto de Ejecución incluido en el anexo I del Pliego de 
+Condiciones Técnicas (PCT)
+OJ S 28/2026 10/02/2026
+Anuncio de contrato o de concesión. Régimen normal
+Obras
+1. Comprador
+1.1.  Comprador
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Naturaleza jurídica del comprador: Empresa pública bajo el control de una autoridad local
+Actividad de la entidad adjudicadora: Servicios de ferrocarriles urbanos, tranvías, trolebuses o 
+autobuses
+2. Procedimiento
+2.1.  Procedimiento
+Título: Ejecución de las obras para la puesta en servicio de 27 puntos de recarga eléctrica 
+para autobuses articulados en el C.O. Carabanchel, de acuerdo con la solución definida en el 
+Proyecto de Ejecución incluido en el anexo I del Pliego de Condiciones Técnicas (PCT)
+Descripción: Ejecución de las obras para la puesta en servicio de 27 puntos de recarga 
+eléctrica para autobuses articulados en el C.O. Carabanchel, de acuerdo con la solución 
+definida en el Proyecto de Ejecución incluido en el anexo I del Pliego de Condiciones 
+Técnicas (PCT)
+Identificador del procedimiento: de17692f-4d28-4d69-aa09-213b6f6047f9
+Identificador interno: 25/120/1
+Tipo de procedimiento: Abierto
+El procedimiento está acelerado: no
+2.1.1.  Finalidad
+Naturaleza del contrato: Obras
+Clasificación principal (cpv): 45310000 Trabajos de instalación eléctrica
+Clasificación adicional (cpv): 45000000 Trabajos de construcción, 45213314 Trabajos de 
+construcción de cocheras de autobuses, 45223100 Montaje de estructuras metálicas, 
+45300000 Trabajos de instalación en edificios
+2.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+2.1.3.  Valor
+Valor estimado, IVA excluido: 9 534 507,01 EUR
+2.1.4.  Información general
+Base jurídica: 
+=== page 2 ===
+94970-2026 Page 2/5
+Directiva 2014/25/UE
+2.1.6.  Motivos de exclusión
+Fuentes de los motivos de exclusión: Anuncio
+Incumplimiento de obligaciones basadas en motivos de exclusión puramente nacionales: 
+Según pliego de condiciones
+5. Lote
+5.1.  Lote: LOT-0000
+Título: Ejecución de las obras para la puesta en servicio de 27 puntos de recarga eléctrica 
+para autobuses articulados en el C.O. Carabanchel, de acuerdo con la solución definida en el 
+Proyecto de Ejecución incluido en el anexo I del Pliego de Condiciones Técnicas (PCT)
+Descripción: Ejecución de las obras para la puesta en servicio de 27 puntos de recarga 
+eléctrica para autobuses articulados en el C.O. Carabanchel, de acuerdo con la solución 
+definida en el Proyecto de Ejecución incluido en el anexo I del Pliego de Condiciones 
+Técnicas (PCT)
+Identificador interno: 25/120/1
+5.1.1.  Finalidad
+Naturaleza del contrato: Obras
+Clasificación principal (cpv): 45310000 Trabajos de instalación eléctrica
+Clasificación adicional (cpv): 45000000 Trabajos de construcción, 45213314 Trabajos de 
+construcción de cocheras de autobuses, 45223100 Montaje de estructuras metálicas, 
+45300000 Trabajos de instalación en edificios
+5.1.2.  Lugar de ejecución
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+5.1.3.  Duración estimada
+Duración: 8 Meses
+5.1.4.  Renovación
+Número máximo de renovaciones: 0
+5.1.6.  Información general
+Participación reservada: 
+La participación no está reservada.
+Proyecto de contratación pública no financiado con fondos de la UE
+La contratación pública está cubierta por el Acuerdo sobre Contratación Pública (ACP): no
+5.1.9.  Criterios de selección
+Fuentes de los criterios de selección: Anuncio
+Criterio: Otros requisitos económicos o financieros
+Descripción del criterio de selección: Otros requisitos económicos o financieros.
+5.1.10.  Criterios de adjudicación
+Criterio: 
+Tipo: Calidad
+Descripción: Compromiso de elaboración simulaciones virtuales y maqueta 3D para 
+seguimiento de la obra.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+=== page 3 ===
+94970-2026 Page 3/5
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Compromiso para analizar la huella de carbono de la infraestructura realizada.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 6
+Criterio: 
+Tipo: Calidad
+Descripción: Compromiso para el desarrollo metodológico del seguimiento del proyecto y 
+control documental.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 5
+Criterio: 
+Tipo: Calidad
+Descripción: Mejoras en el plazo de garantía.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 9
+Criterio: 
+Tipo: Precio
+Descripción: Oferta Económica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 49
+Criterio: 
+Tipo: Calidad
+Descripción: Memoria Tecnica.
+Categoría del criterio de adjudicación de peso: Ponderación (puntos, exacto)
+Criterio de adjudicación: número: 25
+5.1.11.  Pliegos de contratación
+Dirección de los pliegos de contratación: https://contrataciondelestado.es/wps/poc?
+uri=deeplink:detalle_licitacion&idEvl=ddm7rkEq9aIUqXM96WStVA%3D%3D
+5.1.12.  Condiciones de la contratación pública
+Condiciones de presentación: 
+Presentación electrónica: Obligatoria
+Dirección para la presentación: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+detalle_licitacion&idEvl=ddm7rkEq9aIUqXM96WStVA%3D%3D
+Lenguas en las que pueden presentarse las ofertas o solicitudes de participación: español
+Catálogo electrónico: No autorizada
+Plazo de recepción de ofertas: 11/03/2026 23:59:00 (UTC+01:00) Hora de Europa Central, 
+hora de verano de Europa Occidental
+Duración durante la cual la oferta debe permanecer válida: 6 Meses
+Información sobre la apertura pública: 
+Fecha de apertura: 06/04/2026 10:30:00 (UTC+02:00) Hora de Europa Oriental, hora de 
+verano de Europa Central
+Lugar: Apertura Ofertas
+Condiciones del contrato: 
+La ejecución del contrato debe realizarse en el marco de programas de empleo protegido: No
+Condiciones relativas a la ejecución del contrato: Durante todo el periodo de ejecución el 
+adjudicatario deberá mantener la plantilla adscrita al mismo, sin que proceda suspensión o 
+=== page 4 ===
+94970-2026 Page 4/5
+extinción de los contratos de trabajo de la plantilla salvo las suspensiones o extinciones 
+consecuencia de la voluntad de la persona trabajadora o las que sean consecuencia de 
+despidos disciplinarios..
+Facturación electrónica: Obligatoria
+Se utilizarán pedidos electrónicos: no
+Se utilizará el pago electrónico: sí
+Forma jurídica que deba adoptar un grupo de licitadores que resulte adjudicatario de un 
+contrato: Se trata de una persona física o jurídica
+Estructura financiera: Cuenta con partida presupuestaria
+5.1.15.  Técnicas
+Acuerdo marco: 
+Ningún acuerdo marco
+Información sobre el sistema dinámico de adquisición: 
+Ningún sistema dinámico de adquisición
+5.1.16.  Información adicional, mediación y recurso
+Organización encargada de los procedimientos de recurso: Empresa Municipal de 
+Transportes de Madrid, S.A. - Tribunal Administrativo de Contratación Pública
+Información sobre los plazos de revisión: Será de aplicación el régimen de invalidez y 
+reclamaciones del Título VII, capítulo I y II del RDL 3/2020, artículos 114 a 122. Procederá 
+con carácter potestativo la interposición de la reclamación administrativa especial en materia 
+de contratación previa al contencioso-administrativo en los supuestos previstos en el artículo 
+44 de la LCSP.
+Organización que proporciona información adicional sobre el procedimiento de contratación: 
+Empresa Municipal de Transportes de Madrid, S.A. - Info Adicional
+8. Organizaciones
+8.1.  ORG-0001
+Denominación oficial: Empresa Municipal de Transportes de Madrid, S.A.
+Número de registro: 51011200144880
+Número de registro: A28046316
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Punto de contacto: Empresa Municipal de Transportes de Madrid, S.A.
+Correo electrónico: contratacion@emtmadrid.es
+Teléfono: +34 912093839
+Dirección de internet: http://www.emtmadrid.es
+Perfil de comprador: https://contrataciondelestado.es/wps/poc?uri=deeplink:
+perfilContratante&idBp=CLE9%2BrG4JuMQK2TEfXGy%2BA%3D%3D
+Otros puntos de contacto: 
+Denominación oficial: Tribunal Administrativo de Contratación Pública
+Localidad: Madrid
+Código postal: 28010
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Teléfono: 917206346
+=== page 5 ===
+94970-2026 Page 5/5
+Otros puntos de contacto: 
+Denominación oficial: Info Adicional
+Localidad: Madrid
+Código postal: 28007
+Subdivisión del país (NUTS): Madrid (ES300)
+País: España
+Funciones de esta organización: 
+Comprador
+Organización que proporciona información adicional sobre el procedimiento de contratación
+Organización encargada de los procedimientos de recurso
+Información del anuncio
+Identificador/versión del anuncio: afa32a09-bade-4484-90d6-b2004582def9  -  01
+Tipo de formulario: Licitación
+Tipo de anuncio: Anuncio de contrato o de concesión. Régimen normal
+Subtipo de anuncio: 17
+Fecha de envío del anuncio: 09/02/2026 14:27:45 (UTC+01:00) Hora de Europa Central, hora 
+de verano de Europa Occidental
+Lenguas en las que este anuncio está disponible oficialmente: español
+Número de publicación del anuncio: 94970-2026
+Número de la edición del DO S: 28/2026
+Fecha de publicación: 10/02/2026

@@ -1,0 +1,116 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 177 EMT Madrid 02.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Chamartín]] y [[Tetuán (Madrid)|Tetuán]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = Marqués de Viana
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 3,4 km (Ida)<br/>2,6 km (Vuelta)
+|paradas = 14 (Ida)<br/>11 (Vuelta)
+|primera_expedición = 06:20 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:05 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6177H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6177H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__177___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L177.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|flota=BredaMenariniBus Vivacity GNC|depósitos=C.O. Sanchinarro|inauguración=17 de mayo de 2012}}
+La línea '''177''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con Marqués de Viana, atravesando el distrito de [[Tetuán (Madrid)|Tetuán]].
+
+== Características ==
+[[Archivo:177 en Intercambiador de Plaza Castilla (Madrid) agosto 2021.jpg|alt=177 en Intercambiador de Plaza Castilla (Madrid) agosto 2021|miniaturadeimagen|280x280px|177 en el intercambiador de Plaza Castilla (Madrid), agosto de 2021.]]
+Esta línea, creada el 17 de mayo de 2012, comunica la Plaza de Castilla con la calle Marqués de Viana, situada en el distrito de [[Tetuán (Madrid)|Tetuán]], atendiendo así a una petición vecinal.<ref>{{Cita web|url=https://ecomovilidad.net/madrid/nueva-linea-177-para-el-barrio-de-la-ventilla/|título=Nueva línea 177 para el barrio de la Ventilla|fechaacceso=2026-02-05|apellido=Carrasco|nombre=Adrián Fernández|fecha=2012-05-16|sitioweb=ecomovilidad.net|idioma=es}}</ref>
+
+Dado que esta línea circula por calles estrechas, el material móvil empleado son midibuses de 8 metros de largo (en lugar de los usados en el resto de la red, de 12 m), del fabricante italiano BredaMenariniBus.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 10:00 || cada 9-15 minutos
+|-
+| De 10:00 a 20:00 || cada 15 minutos
+|-
+| De 20:00 a 23:00 || cada 15-22 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 23:00 || cada 22-25 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 23:00 || cada 22-30 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Marqués de Viana ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Marqués de Viana'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5606}} || PLAZA CASTILLA (intercambiador - dársena 50) || {{Línea/EMT Madrid|129}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5798}} || San Aquilino || || ||
+|-
+| {{Parada CRTM|5799}} || Plaza del Este || || ||
+|-
+| {{Parada CRTM|5800}} || Matilde Landa || || ||
+|-
+| {{Parada CRTM|5801}} || Plaza del Norte || || ||
+|-
+| {{Parada CRTM|5802}} || Nador || || ||
+|-
+| {{Parada CRTM|5803}} || Sorolla-Avenida de Asturias || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small> ||
+|-
+| {{Parada CRTM|5020}} || Avenida de Asturias-Pinos Baja || {{Línea/EMT Madrid|42}} || ||
+|-
+| {{Parada CRTM|5804}} || Paseo de la Dirección-Molina || || ||
+|-
+| {{Parada CRTM|5805}} || Paseo de la Dirección-Cantueso || || ||
+|-
+| {{Parada CRTM|5806}} || Plaza Calicanto || || ||
+|-
+| {{Parada CRTM|1537}} || Blanco Argibay-Pinos Baja || {{Línea/EMT Madrid|49}} || ||
+|-
+| {{Parada CRTM|5807}} || Robledo || || ||
+|-
+| {{Parada CRTM|3683}} || MARQUÉS DE VIANA || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|3683}} || MARQUÉS DE VIANA || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5808}} || Aligustre || || ||
+|-
+| {{Parada CRTM|5809}} || Pinos Baja-Blanco Argibay || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5810}} || Pinos Baja-Arroyo || || ||
+|-
+| {{Parada CRTM|5811}} || Pinos Baja-Molina || || ||
+|-
+| {{Parada CRTM|5812}} || Avenida de Asturias-Pinos Baja || || || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5813}} || Avenida de Asturias-Rosario Romero || || {{FFCC|MM 9|M}} <small>[[Estación de Ventilla|Ventilla]]</small>  || [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5814}} || Joaquín Dicenta || || ||
+|-
+| {{Parada CRTM|5815}} || Mártires de la Ventilla || || ||
+|-
+| {{Parada CRTM|5816}} || Mártires de la Ventilla-Castellana || || ||
+|-
+| {{Parada CRTM|5606}} || PLAZA CASTILLA (intercambiador - dársena 50) || {{Línea/EMT Madrid|129}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|177]]

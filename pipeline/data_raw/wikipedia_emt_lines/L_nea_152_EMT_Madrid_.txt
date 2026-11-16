@@ -1,0 +1,141 @@
+{{Ficha de transporte público/Bus
+|imagen = 8476 EMT - Flickr - antoniovera1.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Salamanca (Madrid)|Salamanca]], [[Arganzuela]] y [[Retiro (Madrid)|Retiro]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Goya (Metro de Madrid)|Felipe II]]
+|fin = [[Estación de Méndez Álvaro|Méndez Álvaro]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 4,4 km
+|paradas = 17 (Ida)<br/>16 (Vuelta)
+|primera_expedición = 06:20 (Ida); 06:00 (Vuelta) (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:30 (Ida)<br/>23:10 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]] 
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6152H1.pdf Horario Ida CRTM]<br>[https://www.crtm.es/datos_lineas/horarios/6152H2.pdf Horario Vuelta CRTM]<br>[https://www.crtm.es/6__152___ Información línea CRTM]<br>[https://www.crtm.es/datos_lineas/KML/M6_L152.kmz KMZ Rutas CRTM]
+|estado=En servicio|circula=Todos los días|inauguración=5 de octubre de 2002|depósitos=C.O. Entrevías}}
+La línea '''152''' de la [[EMT Madrid|EMT]] de [[Madrid]] une la Avenida de Felipe II con [[Estación de Méndez Álvaro|Méndez Álvaro]].
+
+== Características ==
+Fue puesta en servicio el 5 de octubre de 2002, y era la primera línea en utilizar el túnel localizado en la calle Comercio.<ref>{{Cita noticia|título=La línea 152 de autobuses unirá Méndez Álvaro y Alcalá-Felipe II|fecha=4 de octubre de 2002|fechaacceso=7 de marzo de 2021|periódico=El País|url=https://elpais.com/diario/2002/10/04/madrid/1033730663_850215.html}}</ref>
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079bc;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00<br />De 20:00 a 23:00 || cada 9-21 minutos
+|-
+| De 07:00 a 10:00 || cada 9-16 minutos
+|-
+|De 10:00 a 20:00
+|cada 9-10 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 11:00<br />De 20:00 a 23:00 || cada 13-25 minutos
+|-
+| De 11:00 a 20:00 || cada 13 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 11:00<br />De 20:00 a 23:00 || cada 16-24 minutos
+|-
+| De 11:00 a 20:00 || cada 17 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Méndez Álvaro ===
+Inicia su ruta en la avenida de Felipe II. Nada más arrancar, toma la calle Narváez para después girar a la calle Alcalá, que la recorre hasta el cruce de Príncipe de Vergara y Menéndez Pelayo. Recorre la avenida entera hasta llegar a la calle Comercio, que también recorre entera, hasta llegar a Méndez Álvaro. Gira a Méndez Álvaro, recorre la calle y da la vuelta en la glorieta de la M-30 hasta llegar a la cabecera. 
+
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Méndez Álvaro'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|5091}}|| FELIPE II || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|778}} || Metro Príncipe de Vergara || {{Línea/EMT Madrid|15}} {{Línea/EMT Madrid|146}} || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+| {{Parada CRTM|5230}} || O'Donnell-Retiro || || || 
+|-
+| {{Parada CRTM|195}} || Menéndez Pelayo-Menorca || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|814}} || Menéndez Pelayo-Sáinz de Baranda || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C1}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small> ||
+|-
+| {{Parada CRTM|816}} || Hospital Niño Jesús || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|2213}} || Plaza Niño Jesús || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|2211}} || Mariano de Cavia || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|C1}} || || 
+|-
+| {{Parada CRTM|5232}} || Mariano de Cavia (Av. Menéndez Pelayo, 18) || || || 
+|-
+| {{Parada CRTM|5234}} || Menéndez Pelayo-Granada || || || 
+|-
+| {{Parada CRTM|5160}} || Metro Menéndez Pelayo || {{Línea/EMT Madrid|102}} || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|3913}} || Amanecer en Méndez Álvaro || {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1967}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1969}} || Metro Méndez Álvaro || {{Línea/EMT Madrid|102}} || rowspan="4" | {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]]</small> || rowspan="4" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2917}} || Estación Sur || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|148}} 
+|-
+| {{Parada CRTM|2920}} || Méndez Álvaro-Estación Sur || {{Línea/EMT Madrid|102}} {{Línea/EMT Madrid|148}} 
+|-
+| {{Parada CRTM|2921}} || MÉNDEZ ÁLVARO-TERMINAL ||
+|}
+
+=== Sentido Felipe II ===
+El recorrido es dirección inversa, salvo al llegar a su cabecera, donde toma directamente la avenida de Felipe II desde Alcalá. 
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Felipe II'''
+! Código !! Parada !! Común con !! Conexiones con Metro y Cercanías !! Otros
+|-
+| {{Parada CRTM|2921}} || MÉNDEZ ÁLVARO-TERMINAL || || rowspan="3" | {{FFCC|MM 6|M}} {{FFCC|CM 5}} {{FFCC|CM 10}} <small>[[Estación de Méndez Álvaro|Méndez Álvaro]]</small> || rowspan="3" | [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|2918}} || Estación Sur || {{Línea/EMT Madrid|102}} 
+|-
+| {{Parada CRTM|1970}} || Metro Méndez Álvaro || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} 
+|-
+| {{Parada CRTM|1968}} || Méndez Álvaro-REPSOL || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|1971}} || Amanecer en Méndez Álvaro || {{Línea/EMT Madrid|8}} {{Línea/EMT Madrid|102}} || || 
+|-
+| {{Parada CRTM|5236}} || Metro Ménendez Pelayo || || {{FFCC|MM 1|M}} <small>[[Estación de Menéndez Pelayo|Menéndez Pelayo]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|-
+| {{Parada CRTM|5235}} || Menéndez Pelayo-Granada || || || 
+|-
+| {{Parada CRTM|5233}} || Mariano de Cavia (Av. Menéndez Pelayo, 93) || || || 
+|-
+| {{Parada CRTM|2210}} || Mariano de Cavia || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|2212}} || Plaza Niño Jesús || {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|817}} || Hospital Niño Jesús || {{Línea/EMT Madrid|20}} {{Línea/EMT Madrid|26}} {{Línea/EMT Madrid|63}} {{Línea/EMT Madrid|C2}} || || 
+|-
+| {{Parada CRTM|815}} || Menéndez Pelayo-Sainz de Baranda || {{Línea/EMT Madrid|20}} || {{FFCC|MM 9|M}} <small>[[Estación de Ibiza|Ibiza]]</small>||
+|-
+| {{Parada CRTM|194}} || Menéndez Pelayo-Menorca || {{Línea/EMT Madrid|20}} || || 
+|-
+| {{Parada CRTM|5231}} || O'Donnell-Retiro || || {{FFCC|MM 2|M}} {{FFCC|MM 9|M}} <small>[[Estación de Príncipe de Vergara|Príncipe de Vergara]]</small>||
+|-
+|{{Parada CRTM|753}}
+|Felipe II
+|{{Línea/EMT Madrid|43}} {{Línea/EMT Madrid|146}}
+|
+|
+|-
+| {{Parada CRTM|5091}}|| FELIPE II || || {{FFCC|MM 2|M}} {{FFCC|MM 4|M}} <small>[[Estación de Goya (Metro de Madrid)|Goya]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]]
+|}
+
+== Referencias ==
+<references />
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|152]]

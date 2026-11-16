@@ -1,0 +1,122 @@
+{{Ficha de transporte público/Bus
+|imagen = Bus línea 173 EMT Madrid.jpg
+|ciudad = [[Madrid]]
+|distritos = [[Tetuán (Madrid)|Tetuán]], [[Chamartín]], [[Fuencarral-El Pardo]] y [[Hortaleza]]
+|sistema = [[Anexo:líneas de la EMT Madrid|EMT Madrid]]
+|inicio = [[Estación de Plaza de Castilla|Plaza de Castilla]]
+|fin = [[Sanchinarro]]
+|zonas_tarifarias = {{ZtM|A}}
+|longitud = 6,4 km (Ida)<br/>6,6 km (Vuelta)
+|paradas = 14 (Ida)<br>13 (Vuelta)
+|primera_expedición = 06:00 (<abbr title="de lunes a sábado">L-S</abbr>)<br/>07:30 (Ida); 07:00 (Vuelta) (<abbr title="domingos y festivos">DF</abbr>)
+|última_expedición = 23:45 (Ida)<br/>23:25 (Vuelta)
+|operador = [[EMT Madrid]]
+|autoridad = [[CRTM]]
+|sitio_web = [https://www.crtm.es/datos_lineas/horarios/6173H1.pdf Horario Ida CRTM] <br> [https://www.crtm.es/datos_lineas/horarios/6173H2.pdf Horario Vuelta CRTM] <br> [https://www.crtm.es/6__173___ Información línea CRTM] <br> [https://www.crtm.es/datos_lineas/KML/M6_L173.kmz KMZ Rutas CRTM]
+|circula=Todos los días
+|estado=En servicio
+|depósitos=C.O. Sanchinarro}}
+La línea '''173''' de la [[Empresa Municipal de Transportes de Madrid|EMT]] de [[Madrid]] une la [[Plaza de Castilla]] con [[Sanchinarro]].
+
+== Características ==
+[[File:EMT - 8533 - Flickr - antoniovera1.jpg|thumb|Autobús de la línea en 2014]]
+La línea 173 fue creada en abril de 2004. Comunica Sanchinarro (aunque zonas diferentes que la 174) con la Plaza de Castilla.
+
+=== Frecuencias ===
+{| class="wikitable"
+|+ style="background-color:#0079BC;color:white" | '''Ambos sentidos'''
+|- align=center
+| colspan=2 | '''Lunes a viernes laborables'''
+|-
+| De 06:00 a 07:00<br/>De 22:00 a 23:00
+| cada 10-20 minutos
+|-
+| De 07:00 a 22:00 || cada 8-14 minutos
+|- align=center
+| colspan=2 | '''Sábados laborables'''
+|-
+| De 06:00 a 22:00 || cada 20-22 minutos
+|-
+| De 22:00 a 23:00 || cada 21-24 minutos
+|- align=center
+| colspan=2 | '''Domingos y festivos'''
+|-
+| De 07:00 a 08:00 || cada 20-25 minutos
+|-
+| De 08:00 a 23:00 || cada 21-23 minutos
+|}
+
+== Recorrido y paradas ==
+=== Sentido Sanchinarro ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Sanchinarro'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5612}}|| PLAZA CASTILLA (intercambiador - dársena 43) || {{Línea/EMT Madrid|174}} || {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|1487}}|| Castellana-José Vasconcelos || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|1488}}|| Castellana-Marqués Torrelaguna || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|2653}}|| Cuatro Torres || {{Línea/EMT Madrid|66}} {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|SE704}} || || 
+|-
+| {{Parada CRTM|3252}}|| Castellana-Hospital La Paz || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}}|| {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small>|| [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3253}}|| Castellana-Nudo Norte || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} || || 
+|-
+| {{Parada CRTM|3566}}|| Avenida de Burgos-Avenida de Manoteras || {{Línea/EMT Madrid|176}} {{Línea/Interurbanos Madrid|151}} {{Línea/Interurbanos Madrid|154C}}|| || 
+|-
+| {{Parada CRTM|3261}}|| Avenida de Burgos-Pi y Margall || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} || || [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|3603}} || Pi y Margall-Ana de Austria ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|3605}} || Pi y Margall-Isabel de Valois ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|5926}}|| Ana de Austria-Princesa de Éboli || {{Línea/EMT Madrid|BR1}}|| || 
+|-
+| {{Parada CRTM|5927}}|| Niceto Alcalá Zamora-Ana de Austria || {{Línea/EMT Madrid|170}} {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|5517}}|| Alcalá Zamora-María Tudor || || ||[[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]]
+|}
+
+=== Sentido Plaza de Castilla ===
+{| class="wikitable center"
+|+ style="background:#0079bc;color:white" | Sentido: '''Plaza de Castilla'''
+! Código !! Parada !! Común con !! Conexiones con Metro !! Otros
+|-
+| {{Parada CRTM|5518}}|| SANCHINARRO (Av. N. Alcalá Zamora, 93) || || || [[Archivo:MadridMetro-EMT.svg|vínculo=|20x20px]]
+|-
+| {{Parada CRTM|5426}}|| Ana de Austria-Alcalá Zamora || {{Línea/EMT Madrid|172}} {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|5925}}|| Ana de Austria-Príncipe Carlos || {{Línea/EMT Madrid|BR1}}|| ||
+|-
+| {{Parada CRTM|3606}} || Pi y Margall-Isabel de Valois ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|3604}} || Pi y Margall-Ana de Austria ||{{Línea/Interurbanos Madrid|158}}
+| || 
+|-
+| {{Parada CRTM|3602}}|| Avenida de Burgos 93 || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3264}}|| Avenida de Burgos 89 || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || 
+|-
+| {{Parada CRTM|3265}}|| Avenida de Burgos-Avenida de Manoteras || {{Línea/EMT Madrid|174}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|SE833}}|| || rowspan="2" | [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|-
+| {{Parada CRTM|5521}}|| Castellana-Hospital La Paz || {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} || {{FFCC|MM 10|M}} <small>[[Estación de Begoña|Begoña]]</small>
+|-
+| {{Parada CRTM|3933}}|| Cuatro Torres || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1526}}|| Castellana-Luis Esteban || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|1527}}|| Castellana-Matilde Landa || {{Línea/EMT Madrid|67}} {{Línea/EMT Madrid|124}} {{Línea/EMT Madrid|134}} {{Línea/EMT Madrid|135}} {{Línea/EMT Madrid|147}} {{Línea/EMT Madrid|175}} {{Línea/EMT Madrid|176}} {{Línea/EMT Madrid|178}} {{Línea/EMT Madrid|179}}|| || 
+|-
+| {{Parada CRTM|5612}}|| PLAZA CASTILLA (intercambiador - dársena 43) || {{Línea/EMT Madrid|174}}|| {{FFCC|MM 1|M}} {{FFCC|MM 9|M}} {{FFCC|MM 10|M}} <small>[[Estación de Plaza de Castilla|Plaza de Castilla]]</small>|| [[Archivo:MadridMetro-EMT.svg|20px|link=]] [[Archivo:MadridMetro-BusInterurbano.svg|20px|link=]]
+|}
+
+== Enlaces externos ==
+* [http://www.emtmadrid.es/ Página oficial EMT]
+
+{{Control de autoridades}}
+[[Categoría:Líneas de la EMT Madrid|173]]
