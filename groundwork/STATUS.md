@@ -7,7 +7,7 @@
 | Stack confirmed by user | yes |
 | Goal of this run | I want to understand the current codebase, re-organise to be more organised and in simpler, clearer structure, explain my vision, see my vision currently vs deliverables that are required according to the competition pdf and where my gaps are, neatly organise all the topics of exploration to look at it step by step. So looking at big picture then breaking the problems down sequentially to clearly scope out all aspects of the project. What are the main questions i should be exploring in each lens? how is the current set up different from my vision, how do I set up all the deliverables and exactly what is required in every single of them what is the general structure i should set up to make for exploration. How do I make everything connect, and how do I build and connect these models so as people are concurrently working on each aspect of exploration I already have the main idea of what each model or data exploration is trying to show (hypothesis for each) and how do I make the UI as close to my vision in terms of presentation (interview me on this)? |
 | Started | 2026-11-16 |
-| Phase | P1 |
+| Phase | P2 |
 
 ## Phase log
 
@@ -15,3 +15,4 @@
 | Phase | Gate passed | Date |
 |---|---|---|
 | P0 | yes | 2026-11-16 |
+| P1 | yes | 2026-11-16 |
