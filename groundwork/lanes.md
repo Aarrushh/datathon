@@ -47,7 +47,7 @@ Steps on `main` between waves (the plan can only change on `main`, so agents can
 - After wave 1 is merged: switch on the format stage in verification.md (`python pipeline/run/tool.py ruff format --check pipeline`).
 - After wave 3 is merged: switch on the imports stage (`python pipeline/run/tool.py lint-imports`).
 - The smoke stage needs no switch: it already runs every proof whose script exists and lists the ones not built yet. The final check (T-032) requires all of them.
-- After any merge that removes violations: run `python pipeline/checks/lint_all.py | python groundwork/tools/ratchet.py update --baseline groundwork/baseline.json` so the baseline shrinks.
+- After any merge that removes violations: run `python groundwork/tools/lint_all.py | python groundwork/tools/ratchet.py update --baseline groundwork/baseline.json` so the baseline shrinks.
 
 ## Confirmed by you
 - [x] I wrote or approved every task, and this is the order I want

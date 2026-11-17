@@ -9,16 +9,16 @@
 | Path | Purpose |
 |---|---|
 | `pyproject.toml` | Settings for ruff (rules R-02 and R-16) and the import contracts from architecture.md (rules R-06, R-08, R-10) |
-| `pipeline/checks/lint_all.py` | The lint stage: runs ruff and every rule check below. It reports violations per rule for the whole project, so moving or splitting a file never looks like a new violation. In `--file` mode it reports the edited file's violations of any rule that is over its baseline |
-| `pipeline/checks/lint_base.py` | Shared helpers for the rule checks: which files are read, and the message format |
-| `pipeline/checks/lint_literals.py` | Rule R-01: a brief value or CO2 factor typed as a number (300 and 240 only on a line about range or km) |
-| `pipeline/checks/lint_paths.py` | Rule R-03: a path to one person's computer or Drive |
-| `pipeline/checks/lint_register.py` | Rule R-04: writing the assumptions register outside the one merge script |
-| `pipeline/checks/lint_files.py` | Rule R-08: an evidence script touching one of the four files |
-| `pipeline/checks/lint_checks.py` | Rules R-10 and R-11: a check that writes project data, or never calls the `check` helper |
-| `pipeline/checks/lint_settings.py` | Rule R-13: anything in the settings folder other than the settings file and its loader |
-| `pipeline/checks/lint_builders.py` | Rule R-14: two builders naming the same notebook as their output |
-| `pipeline/checks/lint_comments.py` | Rule R-16: comments that excuse a problem |
+| `groundwork/tools/lint_all.py` | The lint stage: runs ruff and every rule check below. It reports violations per rule for the whole project, so moving or splitting a file never looks like a new violation. In `--file` mode it reports the edited file's violations of any rule that is over its baseline |
+| `groundwork/tools/lint_base.py` | Shared helpers for the rule checks: which files are read, and the message format |
+| `groundwork/tools/lint_literals.py` | Rule R-01: a brief value or CO2 factor typed as a number (300 and 240 only on a line about range or km) |
+| `groundwork/tools/lint_paths.py` | Rule R-03: a path to one person's computer or Drive |
+| `groundwork/tools/lint_register.py` | Rule R-04: writing the assumptions register outside the one merge script |
+| `groundwork/tools/lint_files.py` | Rule R-08: an evidence script touching one of the four files |
+| `groundwork/tools/lint_checks.py` | Rules R-10 and R-11: a check that writes project data, or never calls the `check` helper |
+| `groundwork/tools/lint_settings.py` | Rule R-13: anything in the settings folder other than the settings file and its loader |
+| `groundwork/tools/lint_builders.py` | Rule R-14: two builders naming the same notebook as their output |
+| `groundwork/tools/lint_comments.py` | Rule R-16: comments that excuse a problem |
 | `pipeline/checks/run_proofs.py` | The smoke stage: runs every automated proof in verification.md whose script exists, and lists the ones not built yet; `--require-all` fails if any is missing |
 | `pipeline/tests/test_lint_rules.py` | The tests stage today: 21 small tests that each rule check catches its violation and leaves allowed code alone |
 | `pipeline/run/verify.py` | The one command: a thin wrapper around `groundwork/tools/verify.py`, with the quick mode from decision D-010 |
@@ -42,17 +42,17 @@ Violation caught: yes, only after you planted a violation, saw it fail with the 
 -->
 | Rule | Where | Violation caught |
 |---|---|---|
-| R-01 | `pipeline/checks/lint_literals.py` | yes |
+| R-01 | `groundwork/tools/lint_literals.py` | yes |
 | R-02 | `pyproject.toml` | yes |
-| R-03 | `pipeline/checks/lint_paths.py` | yes |
-| R-04 | `pipeline/checks/lint_register.py` | yes |
+| R-03 | `groundwork/tools/lint_paths.py` | yes |
+| R-04 | `groundwork/tools/lint_register.py` | yes |
 | R-06 | `pyproject.toml` | yes |
-| R-08 | `pipeline/checks/lint_files.py` | yes |
-| R-10 | `pipeline/checks/lint_checks.py` | yes |
-| R-11 | `pipeline/checks/lint_checks.py` | yes |
-| R-13 | `pipeline/checks/lint_settings.py` | yes |
-| R-14 | `pipeline/checks/lint_builders.py` | yes |
-| R-16 | `pipeline/checks/lint_comments.py` | yes |
+| R-08 | `groundwork/tools/lint_files.py` | yes |
+| R-10 | `groundwork/tools/lint_checks.py` | yes |
+| R-11 | `groundwork/tools/lint_checks.py` | yes |
+| R-13 | `groundwork/tools/lint_settings.py` | yes |
+| R-14 | `groundwork/tools/lint_builders.py` | yes |
+| R-16 | `groundwork/tools/lint_comments.py` | yes |
 
 Notes on these rows:
 - **R-09 is not in this table** because it is now a reviewer rule (decision D-014). It can become a tool check once task T-002 has set up the GitHub repository and the four owners are named.

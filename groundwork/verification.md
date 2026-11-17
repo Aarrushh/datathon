@@ -42,7 +42,7 @@ lint, tests and smoke cannot be skipped.
 | Step | Stage | Command |
 |---|---|---|
 | 1 | format | skip: built by T-005 |
-| 2 | lint | `python pipeline/checks/lint_all.py` |
+| 2 | lint | `python groundwork/tools/lint_all.py` |
 | 3 | types | skip: the code is notebook builders and scripts without type annotations, and adding a type checker does not fit before the 26 November deadline |
 | 4 | imports | skip: built by T-014 |
 | 5 | tests | `python pipeline/run/tool.py pytest pipeline/tests -q` |
