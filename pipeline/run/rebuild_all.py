@@ -2,7 +2,8 @@
 
     python pipeline/run/rebuild_all.py                   run the steps in order
     python pipeline/run/rebuild_all.py --with-evidence   also run the evidence table builders
-    python pipeline/run/rebuild_all.py --notebooks       rebuild and run only the four notebooks
+    python pipeline/run/rebuild_all.py --from-builders   also run the notebook builders first
+    python pipeline/run/rebuild_all.py --notebooks       run only the four notebooks
     python pipeline/run/rebuild_all.py --list            print the steps without running them
 
 The steps, in order (decision D-027: only steps that exist today and need no internet):
@@ -10,7 +11,9 @@ The steps, in order (decision D-027: only steps that exist today and need no int
                    pipeline/evidence/data_raw/. A script that downloads is never run.
                    They run only with --with-evidence (decision D-028), because they
                    write over rows that were added to their tables by hand.
-    notebooks      the notebook builders, then the execution of each of the four notebooks.
+    notebooks      the execution of each of the four notebooks. The notebook builders run
+                   only with --from-builders (decision D-030, rule R-15), because a builder
+                   regenerates its notebook and overwrites the edits of its owner.
     checks         the stage checks that only read: the ones that open the internet and the
                    ones that write the assumptions register are left out.
     deliverables   the story page, the report and the pitch.
@@ -81,6 +84,20 @@ STEPS = [
     ("deliverables", "script", "pipeline/deliverables/report/build_report.py"),
     ("deliverables", "script", "pipeline/deliverables/pitch/build_deck.py"),
 ]
+
+
+def is_evidence(step: tuple[str, str, str]) -> bool:
+    return step[0] == "evidence"
+
+
+def is_builder(step: tuple[str, str, str]) -> bool:
+    """True for a notebook builder: a script that regenerates a notebook."""
+    return step[0] == "notebooks" and step[1] == "script"
+
+
+def skip_option(step: tuple[str, str, str]) -> str:
+    """The option that makes a step that is skipped by default run."""
+    return "--from-builders" if is_builder(step) else "--with-evidence"
 
 
 def project_python() -> str:
@@ -172,30 +189,39 @@ def main() -> int:
     parser.add_argument(
         "--notebooks",
         action="store_true",
-        help="rebuild and run only the four notebooks",
+        help="run only the four notebooks",
+    )
+    parser.add_argument(
+        "--from-builders",
+        action="store_true",
+        help="also run the notebook builders, which are skipped by default "
+        "because they regenerate the notebooks and overwrite the owners' edits",
     )
     args = parser.parse_args()
-    if args.notebooks:
-        steps, skipped = [s for s in STEPS if s[0] == "notebooks"], []
-    elif args.with_evidence:
-        steps, skipped = STEPS, []
-    else:
-        steps = [s for s in STEPS if s[0] != "evidence"]
-        skipped = [s for s in STEPS if s[0] == "evidence"]
+    in_scope = [s for s in STEPS if s[0] == "notebooks"] if args.notebooks else STEPS
+    skipped = [
+        s
+        for s in in_scope
+        if (is_evidence(s) and not args.with_evidence)
+        or (is_builder(s) and not args.from_builders)
+    ]
+    steps = [s for s in in_scope if s not in skipped]
     total = len(steps)
     if args.list:
-        for group, kind, target in skipped:
+        for step in skipped:
+            group, kind, target = step
             print(
                 f"skipped   {group:<12}  {describe(kind, target)}  "
-                "(skipped by default, runs only with --with-evidence)"
+                f"(skipped by default, runs only with {skip_option(step)})"
             )
         for number, (group, kind, target) in enumerate(steps, 1):
             print(f"{number:>2} of {total}  {group:<12}  {describe(kind, target)}")
         print(f"{total} steps listed, {len(skipped)} skipped by default, none run")
         return 0
-    for group, kind, target in skipped:
+    for step in skipped:
+        group, kind, target = step
         print(
-            f"SKIPPED  {group}: {describe(kind, target)} (runs only with --with-evidence)"
+            f"SKIPPED  {group}: {describe(kind, target)} (runs only with {skip_option(step)})"
         )
     started = time.time()
     for number, (group, kind, target) in enumerate(steps, 1):
