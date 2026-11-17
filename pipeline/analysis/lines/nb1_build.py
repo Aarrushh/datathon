@@ -3,13 +3,13 @@
 The original notebook in the project root is only read, never changed.
 Cells that still work are copied (some with small, asserted text replacements);
 new cells are added for the Gate B tasks (T1-T6, T10, M1-M7).
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb1_build.py
+Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/lines/nb1_build.py
 """
 
 from pathlib import Path
 import nbformat
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 SRC = ROOT / "EMT_lines_buses1.ipynb"
 DST = ROOT / "pipeline" / "notebooks" / "NB1_lines_fleet.ipynb"
 
@@ -86,21 +86,21 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF = BASE / "data_raw", BASE / "research", BASE / "handoff"
+RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff"
 HANDOFF.mkdir(parents=True, exist_ok=True)
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
 print("subfolders:", sorted(p.name for p in BASE.iterdir() if p.is_dir()))
 
 # ---- 0b. city and reference day ---------------------------------------------------------
 CITY, OPERATOR = "Madrid", "EMT Madrid"
-GTFS_DATE   = "20261118"     # Wed 18 Nov 2026: regular working Wednesday inside the feed validity (research/reference_day.md)
+GTFS_DATE   = "20261118"     # Wed 18 Nov 2026: regular working Wednesday inside the feed validity (evidence/tables/reference_day.md)
 SUPPLY_DATE = "2026-09-30"   # Wed 30 Sep 2026: latest published regular winter Wednesday of the supply data (P stand-in, documented)
 SUPPLY_DATE_RULE = ("latest date in the supply file with the same weekday as GTFS_DATE and, in EMT's operation calendar, "
                     "day type LA, season IV and no 'BBB' flag")
 BASELINE_DATE = "2025-12-31"           # fleet baseline used by File 1 and File 4
 HISTORY_YEARS = list(range(2020, 2026))  # year-ends for the zero-emission history (S0 pace)
 
-# ---- 0c. raw files: local copy under data_raw -> public URL used only if the copy is missing --
+# ---- 0c. raw files: local copy under evidence/data_raw -> public URL used only if the copy is missing --
 RAW_FILES = {
     "gtfs":      ("emt_gtfs/transitemt.zip", "https://servicios.emtmadrid.es:8443/gtfs/transitemt.zip"),
     "supply":    ("emt_supply/2026busoferta.zip", "https://datos.emtmadrid.es/dataset/03c64a21-3ee8-461a-9f9a-cb4c727a41be/resource/678433fc-174c-4575-a5f0-d16852994624/download/2026busoferta.zip"),
@@ -132,7 +132,7 @@ SERVICE_DAYS_PER_YEAR = 365                           # brief: 365 equivalent se
 
 # ---- 0e. CO2 factors ----------------------------------------------------------------------
 ELEC_TCO2_PER_MWH = None   # None = read the REE 2025 annual national factor (series 'tCO2 eq./MWh') from the REE file / API
-CNG_KGCO2_PER_KG  = None   # None = read the MITECO factor from research/emission_factors.csv (row marked 'recommended')
+CNG_KGCO2_PER_KG  = None   # None = read the MITECO factor from evidence/tables/emission_factors.csv (row marked 'recommended')
 CNG_FACTOR_ROW    = "cng_bus_ttw_co2e_per_kg (recommended for mandatory outputs)"
 
 # ---- 0f. published EMT figures used only for reconciliation (V) ------------------------------
@@ -188,7 +188,7 @@ print(f"{CITY} ({OPERATOR}) | timetable date {GTFS_DATE} | supply date {SUPPLY_D
 
 md(r"""
 ## 1. Get the data
-Each raw file is read from `BASE/data_raw` (the frozen copy downloaded at Gate A, listed with sha256 in `data_raw/SOURCES.csv`).
+Each raw file is read from `BASE/evidence/data_raw` (the frozen copy downloaded at Gate A, listed with sha256 in `evidence/data_raw/SOURCES.csv`).
 Only if that copy is missing is it downloaded from its public URL. The cell prints which path was used.
 Warning: the EMT feed rolls forward; a fresh download after 18 Nov 2026 will not contain the reference date.
 """)
@@ -250,7 +250,7 @@ md(O[7])
 code(O[8])
 
 md(r"""
-### 3b. Reference day: both dates and why (applies `research/reference_day.md`)
+### 3b. Reference day: both dates and why (applies `evidence/tables/reference_day.md`)
 No published date has both the timetable and the bus-supply data: the feed starts on 14 Nov 2026 and the supply file ends on 30 Sep 2026.
 The brief allows "the closest equivalent weekday" for `peak_buses` when the reference date is not yet published, if it is documented.
 This cell prints both dates, the EMT operation-calendar entries for them, and the checks from the Gate A research.
@@ -317,7 +317,7 @@ code(c12)
 md(r"""
 ## 6. CO2 factors
 **Electricity (mandatory):** the 2025 Spanish annual-average generation factor from Red Eléctrica (REE), series `tCO2 eq./MWh`, national boundary,
-production-based, held constant. Read from the frozen REE API response in `data_raw/ree/`; the API is called only if the file is missing.
+production-based, held constant. Read from the frozen REE API response in `evidence/data_raw/ree/`; the API is called only if the file is missing.
 **CNG (mandatory):** the latest MITECO factor for CNG buses, in kg CO2e per kg of gas, read from the Gate A evidence table.
 If the CNG factor is missing the notebook stops; it never assumes one.
 """)
@@ -483,7 +483,7 @@ print("\nbaseline by make and model (top 10):"); print(FB.head(10).round(1).to_s
 
 md(r"""
 ### 9b. Reconcile the baseline with EMT's published totals
-The published figures come from `research/fleet_published_totals.csv` (each with source and quote). Differences are printed with the reason
+The published figures come from `evidence/tables/fleet_published_totals.csv` (each with source and quote). Differences are printed with the reason
 recorded by the Gate A research.
 """)
 code(r"""
@@ -540,7 +540,7 @@ print(f"active fleet on {SUPPLY_DATE} (supply date): {len(stock(SUPPLY_DATE)):,}
 
 md(r"""
 ## 11. Zero-emission lines at the baseline
-Lines that EMT names as fully zero-emission on 31 Dec 2025 (`research/ze_lines_2025.csv`: 45 battery-electric lines from EMT/City press notes,
+Lines that EMT names as fully zero-emission on 31 Dec 2025 (`evidence/tables/ze_lines_2025.csv`: 45 battery-electric lines from EMT/City press notes,
 plus line 145 on hydrogen). Joined on the feed's `route_id`. Only these lines may later get electrification year 2025 in File 2.
 """)
 code(r"""
