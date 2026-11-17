@@ -355,7 +355,7 @@ md(r"""
   * **Managed:** the depot spreads its energy as evenly as the arrivals allow over the window: at each 15-minute step the depot
     load is the smallest flat rate that still delivers all remaining energy by 06:00, shared across the buses present, each capped
     at 100 kW. A bus that cannot be filled by 06:00 at 100 kW records the energy it misses.
-* **Assumptions (A)**, also in `gates/assumptions/nb4-simulation.csv`:
+* **Assumptions (A)**, also in `register/assumptions/nb4-simulation.csv`:
   * Empty runs to and from the depot at 20 km/h, to time the return.
   * A bus is charged to replace what it used, at most its usable battery. Energy beyond the battery (the shortfall) is not charged
     at night; it is the energy a terminal charger or a second bus would have to supply.
