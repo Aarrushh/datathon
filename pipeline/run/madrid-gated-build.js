@@ -1,7 +1,7 @@
 export const meta = {
   name: 'madrid-gated-build',
   description: 'Populate the Madrid bus workmap from sources to output files, one gate at a time, with a plain-language brief at each gate',
-  whenToUse: 'Run with args {gate: "A"|"B"|"C"|"D"}. Each gate builds its part under pipeline/, then an independent reviewer verifies it and writes pipeline/gates/GATE_X.md.',
+  whenToUse: 'Run with args {gate: "A"|"B"|"C"|"D"}. Each gate builds its part under pipeline/, then an independent reviewer verifies it and writes pipeline/checks/verdicts/GATE_X.md.',
   phases: [
     { title: 'Build', detail: 'specialist agents produce this gate\'s datasets, notebooks and files' },
     { title: 'Gate check', detail: 'an independent reviewer re-verifies the outputs and writes the gate brief' },
@@ -14,8 +14,8 @@ const gate = (args && args.gate) || 'A'
 const COMMON = `You are one specialist in a team building a datathon submission: a plan to electrify the bus network of EMT Madrid (IE Sustainability Datathon, set by Kearney). Work in C:/Users/User/Desktop/Datathon (Windows 11; the Bash tool is Git Bash).
 
 READ FIRST
-- .plans/madrid-transition-workmap-spec.md : the agreed design (five layers L0-L4, models M1-M20, four notebooks, the four mandatory files column by column, every decision the team lead made). Follow it.
-- tmp/pdfs/brief.txt : the official brief as extracted text. It is the final authority. Words are often separated by two spaces or by line breaks, so search with patterns like FILE\\s+2 , Fixed\\s+Parameters , Mandatory\\s+rules , and read the surrounding lines.
+- pipeline/run/docs/madrid-transition-workmap-spec.md : the agreed design (five layers L0-L4, models M1-M20, four notebooks, the four mandatory files column by column, every decision the team lead made). Follow it.
+- pipeline/run/docs/brief.txt : the official brief as extracted text. It is the final authority. Words are often separated by two spaces or by line breaks, so search with patterns like FILE\\s+2 , Fixed\\s+Parameters , Mandatory\\s+rules , and read the surrounding lines.
 
 THE STORY WE ARE TESTING (one argument in three steps)
 - H1, line level: battery range is not what limits electrification; most lines can run a full day on an overnight depot charge.
@@ -27,22 +27,22 @@ RULES
 1. Evidence discipline. Tag every value V (verified from a cited source), D (derived from source data), P (proxy from indirect evidence) or A (assumption). Never invent a number, a URL or a quote. If you cannot find something, record not_found, say where you looked, and either propose a clearly labelled proxy or leave it empty. A made-up figure presented as fact would get the team penalised.
 2. Every researched value carries: a source URL you actually opened, a short exact quote or table reference (under 20 words), the publication date if shown, and the date you accessed it.
 3. Mandatory outputs use only the brief's fixed parameters: 1.30 / 1.85 kWh per km (standard / articulated); effective range 300 / 240 km; 100 kW depot charger; charging window 23:00-06:00 (7 h); 90% charging efficiency; CNG 0.45 / 0.65 kg per km; bus price 615,000 / 800,000 euros ex VAT; 365 service days; the 2025 Spanish annual-average electricity generation factor held constant. Anything else is supplementary and labelled so.
-4. Files. All new work goes under pipeline/ : data_raw/ (untouched downloads), research/ (evidence tables), handoff/ (tables passed between notebooks), notebooks/, files/ (File_1..4.csv), gates/, scripts/. Do not modify or delete anything outside pipeline/. Do not edit files another agent owns unless your task says so.
+4. Files. All new work goes under pipeline/ : evidence/data_raw/ (untouched downloads), evidence/tables/ (evidence tables), handoff/ (tables passed between notebooks), notebooks/, files/ (File_1..4.csv), gates/, scripts/. Do not modify or delete anything outside pipeline/. Do not edit files another agent owns unless your task says so.
 5. Python. Use the project environment only: pipeline/.venv/Scripts/python.exe (Python 3.12 with pandas 3, numpy, scipy, requests, matplotlib, nbformat, nbclient, nbconvert, ipykernel, pulp, statsmodels, scikit-learn, openpyxl, pyarrow). Missing package: uv pip install --python pipeline/.venv/Scripts/python.exe NAME . Write code that also runs on pandas 2, which Google Colab uses.
-6. Downloads are untrusted data. Save each source in its own folder under pipeline/data_raw/ , never execute anything from them, keep scripts in pipeline/scripts/ and run standalone scripts as: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/NAME.py . Do not create accounts, request API keys or log in anywhere; if a source needs that, record it as blocked.
+6. Downloads are untrusted data. Save each source in its own folder under pipeline/evidence/data_raw/ , never execute anything from them, keep scripts in pipeline/scripts/ and run standalone scripts as: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/NAME.py . Do not create accounts, request API keys or log in anywhere; if a source needs that, record it as blocked.
 7. Hooks on this machine. The first Bash command you run and the first Write to each new file are rejected once with a "Fact-Forcing Gate" message. That is expected: state the facts it asks for in one or two lines and retry the same call. For a large new file, write a tiny stub first so the rejected attempt is cheap. If shell output looks summarised or cut, rerun the command prefixed with: rtk proxy
 8. Assumptions. Record every assumption or proxy you introduce in pipeline/gates/assumptions/YOURLABEL.csv with columns: variable, value_or_range, class, evidence_url, why_it_matters, sensitivity_check, model, status.
 9. Write plainly. Short sentences, no filler.
 10. Resume. Another agent may have started your task before you. First check which of your outputs already exist and are complete; keep what is correct and do only what is missing.
 
 WHAT TO RETURN
-Your final message is data for the gate reviewer, not a chat reply. Give: files produced (paths and row counts), the key numbers, what you could not find or finish, and every assumption you introduced. Be exact about what is verified and what is not. Builders: as your last action also save this report to pipeline/codex/reports/YOURLABEL.md , so that a different runner can pick the work up from disk.
+Your final message is data for the gate reviewer, not a chat reply. Give: files produced (paths and row counts), the key numbers, what you could not find or finish, and every assumption you introduced. Be exact about what is verified and what is not. Builders: as your last action also save this report to pipeline/run/reports/YOURLABEL.md , so that a different runner can pick the work up from disk.
 
 `
 
 const NB_RULES = `NOTEBOOK RULES
 - The jury reads the saved outputs and never runs the code. Alternate short markdown cells (what and why, in plain words) with code cells, and make every step print something visible: shapes, counts, small tables, checks.
-- The first code cell locates the data folder: on Google Colab, mount Drive and use /content/drive/MyDrive/Datathon/pipeline ; otherwise walk up from the current directory to find the folder named pipeline. Call it BASE and build every path from it. Raw public data is downloaded from its public URL when it is not already in BASE/data_raw (print which path was used).
+- The first code cell locates the data folder: on Google Colab, mount Drive and use /content/drive/MyDrive/Datathon/pipeline ; otherwise walk up from the current directory to find the folder named pipeline. Call it BASE and build every path from it. Raw public data is downloaded from its public URL when it is not already in BASE/evidence/data_raw (print which path was used).
 - No API keys and no personal paths in the notebook.
 - Each cell that loads a handoff table prints its path, shape and columns.
 - Build and edit notebooks with nbformat from a script in pipeline/scripts/ rather than hand-editing JSON.
@@ -56,13 +56,13 @@ const CHECK_COMMON = (g) => `YOU ARE THE GATE REVIEWER for gate ${g}. You did no
 
 How to review
 - Treat the builder reports at the end of this message as claims, not facts. Open the files. Recompute numbers yourself with your own short scripts named pipeline/scripts/check_${g}_*.py .
-- Where a value came from research, open the cited URL again and confirm the quote supports the value. Record every check in pipeline/gates/citation_audit_${g}.csv (file, row, value, url, result: confirmed / not_supported / unreachable, note).
+- Where a value came from research, open the cited URL again and confirm the quote supports the value. Record every check in pipeline/checks/verdicts/reports/citation_audit_${g}.csv (file, row, value, url, result: confirmed / not_supported / unreachable, note).
 - Do not repair the builders' work; report it. You may write only inside pipeline/gates/ and your pipeline/scripts/check_${g}_* files, unless your task names an exception.
-- Merge every file in pipeline/gates/assumptions/ into pipeline/gates/assumptions_register.csv : one row per assumption, a stable id such as AS-001 (keep ids already assigned), the gate where it was introduced, and status: open / tested-holds / tested-fails / needs-team-decision.
+- Merge every file in pipeline/gates/assumptions/ into pipeline/register/assumptions_register.csv : one row per assumption, a stable id such as AS-001 (keep ids already assigned), the gate where it was introduced, and status: open / tested-holds / tested-fails / needs-team-decision.
 
 A gate FAILS (pass = false) only for blocking problems: a mandatory output missing or malformed, a fixed parameter not respected, a cross-file check failing, a number presented as fact without support, or a notebook that did not execute. Everything else is a problem to list, not a failure. Put only the blocking ones in 'blocking'.
 
-Write the brief to pipeline/gates/GATE_${g}.md for the team lead, who is not a specialist. Under 450 words. Sections, in this order:
+Write the brief to pipeline/checks/verdicts/GATE_${g}.md for the team lead, who is not a specialist. Under 450 words. Sections, in this order:
 1. What we just did (at most five short bullets).
 2. The story so far: one or two sentences each for the line, depot and city steps, each saying supported, weakened or not yet tested, with the number that says so.
 3. Assumptions we have to test: a table with assumption, why it matters, how we will test it, status. The five to eight that matter most.
@@ -70,7 +70,7 @@ Write the brief to pipeline/gates/GATE_${g}.md for the team lead, who is not a s
 5. Verdict: GO or STOP, and what the next gate will do.
 Explain any technical term in plain words. No praise.
 
-Then return the structured verdict, and save the same verdict as JSON to pipeline/gates/GATE_${g}.verdict.json so that another runner can read this gate's state from disk. 'did', 'story' and 'assumptions' carry the same content as the brief. In 'stops' give the status of each workmap stop listed in your task: done (complete and verified by you), part (exists but incomplete or unverified), todo. In 'key_numbers' give the handful of figures the team lead should remember.
+Then return the structured verdict, and save the same verdict as JSON to pipeline/checks/verdicts/GATE_${g}.verdict.json so that another runner can read this gate's state from disk. 'did', 'story' and 'assumptions' carry the same content as the brief. In 'stops' give the status of each workmap stop listed in your task: done (complete and verified by you), part (exists but incomplete or unverified), todo. In 'key_numbers' give the handful of figures the team lead should remember.
 
 `
 
@@ -123,20 +123,20 @@ const GATES = {
         label: 'src-madrid',
         prompt: `YOUR TASK: label src-madrid. Collect the Madrid raw data (layer L0, stops S1-S5 and the electricity factor) and settle the reference day.
 
-Download into pipeline/data_raw/<source>/ :
+Download into pipeline/evidence/data_raw/<source>/ :
 1. EMT timetable feed (GTFS). The team's notebook uses https://servicios.emtmadrid.es:8443/gtfs/transitemt.zip ; landing page https://datos.emtmadrid.es/dataset/gtfs-de-emtmadrid .
 2. EMT daily bus supply by line and time band ("oferta de autobuses diaria"): all 2026 files, and late 2025 if separate. The EMT portal is CKAN, so https://datos.emtmadrid.es/api/3/action/package_search?q=... lists resources. Landing page https://datos.emtmadrid.es/dataset/oferta-de-autobuses-diaria .
 3. EMT operation calendar: https://datos.emtmadrid.es/dataset/calendario-de-operacion-de-lineas-de-autobuses-de-emtmadrid
 4. EMT lines and identifiers: https://datos.emtmadrid.es/dataset/lineas-emt
 5. EMT daily bus ridership: https://datos.emtmadrid.es/dataset/demanda-diaria-viajeros-autobus (2025 and 2026).
-6. Fleet history: copy vehicles.csv from the project root into pipeline/data_raw/fleet/ (copy, do not move) and record its portal page https://datos.emtmadrid.es/es/dataset/historico-de-flota-de-autobuses ; also save any data dictionary that explains the fuelType, typeCapacity and accesibility codes.
+6. Fleet history: copy vehicles.csv from the project root into pipeline/evidence/data_raw/fleet/ (copy, do not move) and record its portal page https://datos.emtmadrid.es/es/dataset/historico-de-flota-de-autobuses ; also save any data dictionary that explains the fuelType, typeCapacity and accesibility codes.
 7. Spanish electricity: 2025 annual national CO2 emissions and generation from Red Electrica's public API (apidatos.ree.es), enough to compute tCO2 per MWh for calendar year 2025. Save the raw JSON. State the boundary (national, generation-based) and the exact request URLs.
 
 Then write:
-- pipeline/data_raw/SOURCES.csv : source_id, name, landing_url, file_url, local_path, bytes, sha256, downloaded_utc, period_covered, licence_note, notes. One row per file.
-- pipeline/research/data_profile.md : for each dataset the columns, row count, date range, what one row means, and anything odd. For ridership say clearly whether it is per line, per day or per time band, and whether it counts boardings.
-- pipeline/research/reference_day.md : the brief requires a Tuesday or Wednesday that is a working day outside public and school holidays, with no strike or major disruption, inside the feed's validity. The team's current dataset used the timetable of Wed 18 Nov 2026 but bus supply of Wed 30 Sep 2026. List the candidate dates covered by BOTH the feed validity and the supply data, check them against the feed's calendar_dates and the Madrid 2026 public-holiday and school calendars, and recommend one date for both sources if one exists. If none exists, recommend the best pair and write the two-sentence justification the report needs.
-- pipeline/research/electricity_factor.md : the computed 2025 factor in tCO2/MWh and g/kWh, how it was computed, the request URLs, class V or D.
+- pipeline/evidence/data_raw/SOURCES.csv : source_id, name, landing_url, file_url, local_path, bytes, sha256, downloaded_utc, period_covered, licence_note, notes. One row per file.
+- pipeline/evidence/tables/data_profile.md : for each dataset the columns, row count, date range, what one row means, and anything odd. For ridership say clearly whether it is per line, per day or per time band, and whether it counts boardings.
+- pipeline/evidence/tables/reference_day.md : the brief requires a Tuesday or Wednesday that is a working day outside public and school holidays, with no strike or major disruption, inside the feed's validity. The team's current dataset used the timetable of Wed 18 Nov 2026 but bus supply of Wed 30 Sep 2026. List the candidate dates covered by BOTH the feed validity and the supply data, check them against the feed's calendar_dates and the Madrid 2026 public-holiday and school calendars, and recommend one date for both sources if one exists. If none exists, recommend the best pair and write the two-sentence justification the report needs.
+- pipeline/evidence/tables/electricity_factor.md : the computed 2025 factor in tCO2/MWh and g/kWh, how it was computed, the request URLs, class V or D.
 
 If a download fails, look on the landing page for the current link, then record the failure with the HTTP status. Do not silently substitute a different dataset.`,
       },
@@ -146,7 +146,7 @@ If a download fails, look on the landing page for the current link, then record 
 
 The five operating centres are Carabanchel, Fuencarral, La Elipa, Entrevias and Sanchinarro. Las Tablas is planned, not active in 2025. The brief gives the 2021 counts (buses / lines): Carabanchel 458 / 51, Fuencarral 486 / 41, La Elipa 314 / 36, Entrevias 399 / 42, Sanchinarro 438 / 49 (source: EMT Resumen Ejecutivo 2021, p. 26).
 
-Produce in pipeline/research/ :
+Produce in pipeline/evidence/tables/ :
 1. depots.csv , one row per depot (six rows, Las Tablas flagged planned): depot_name, status, address, latitude, longitude, geocode_method, buses_2021, lines_2021, chargers_reported, chargers_kind (plug, inverted pantograph, mixed), charger_kw_if_stated, chargers_as_of, chargers_url, chargers_quote, electric_buses_based, electric_buses_url, connection_mw_direct, connection_mw_kind (grid connection, installed charging power, transformer capacity, planned), connection_url, connection_quote, capacity_buses_if_published, notes.
    Addresses: EMT's own facilities page, or the 2025 recruitment syllabus the brief mentions. Geocode carefully and sanity-check that each point lands on the right site inside Madrid.
    Chargers and power: the EMT annual accounts communication (March 2026), EMT press notes, tender documents (perfil de contratante), Ayuntamiento de Madrid news. Record exactly what each figure is. A count of charging points is not a grid connection.
@@ -161,7 +161,7 @@ This evidence decides step H2 of the story, so separate strictly what is publish
         label: 'research-fleet',
         prompt: `YOUR TASK: label research-fleet. Build the evidence base for fleet, plans, costs and emission factors (stops S6, S7, S12, S13) plus two line-level lists. This is web research: search, open the pages, read the documents.
 
-Produce in pipeline/research/ :
+Produce in pipeline/evidence/tables/ :
 1. emission_factors.csv : factor, value, unit, boundary, year, source_url, quote, class. Needed: (a) the CNG / natural gas combustion CO2 factor from the latest suitable MITECO publication (factores de emision of the carbon footprint registry, or the national inventory), expressed per kg of CNG, tank-to-wheel, with any conversion shown (kWh per kg, density) and its source; (b) a cross-check of the 2025 Spanish annual-average electricity generation factor from Red Electrica.
 2. fleet_published_totals.csv : every published EMT fleet total near 31 Dec 2025: as_of_date, total_buses, electric, hydrogen, cng, other, source_name, source_url, quote. Include EMT 'Principales cifras' and the March 2026 annual accounts communication; the brief warns they differ.
 3. announced_plans.csv : tenders, contracted deliveries and announced fleet targets from 2024 onward: published_date, item, n_buses, technology, bus_size (12 m, 18 m, other), expected_delivery_year, value_eur, source_url, quote. Include the tender for 120 electric buses the brief mentions and any stated date for a fully electric or zero-emission fleet.
@@ -177,13 +177,13 @@ Produce in pipeline/research/ :
 
 The brief fixes the network perimeter per city: Helsinki = HSL bus network, whole HSL area; Berlin = BVG bus network; Brussels = STIB/MIVB bus network; Paris = former RATP bus network (lines operated by RATP on 31 Dec 2025, Paris and inner ring). Buses only: no tram, metro, rail or ferry, and no regional buses of other operators.
 
-A. Timetable feeds. For each city find the official GTFS (starting points: https://www.hsl.fi/en/opendata , https://unternehmen.vbb.de/digitale-services/datensaetze/ , https://data.belgianmobility.io/en/data.html?agency=stibmivb or the STIB open data portal, and the Ile-de-France Mobilites open data portal). Download each into pipeline/data_raw/peers/<city>/ and add a row to pipeline/data_raw/SOURCES_peers.csv (city, landing_url, file_url, local_path, bytes, sha256, downloaded_utc, feed_valid_from, feed_valid_to, licence_note, notes). If a feed needs registration or a key, record that and stop for that city. For each downloaded feed write in pipeline/research/peer_feed_notes.md : validity dates, how to filter to the mandated perimeter (which agency_id, route_type, route name pattern or operator field), whether shapes and shape_dist_traveled exist, the feed size, and two candidate reference dates (Tuesday or Wednesday, a working day outside local public and school holidays).
+A. Timetable feeds. For each city find the official GTFS (starting points: https://www.hsl.fi/en/opendata , https://unternehmen.vbb.de/digitale-services/datensaetze/ , https://data.belgianmobility.io/en/data.html?agency=stibmivb or the STIB open data portal, and the Ile-de-France Mobilites open data portal). Download each into pipeline/evidence/data_raw/peers/<city>/ and add a row to pipeline/evidence/data_raw/SOURCES_peers.csv (city, landing_url, file_url, local_path, bytes, sha256, downloaded_utc, feed_valid_from, feed_valid_to, licence_note, notes). If a feed needs registration or a key, record that and stop for that city. For each downloaded feed write in pipeline/evidence/tables/peer_feed_notes.md : validity dates, how to filter to the mandated perimeter (which agency_id, route_type, route name pattern or operator field), whether shapes and shape_dist_traveled exist, the feed size, and two candidate reference dates (Tuesday or Wednesday, a working day outside local public and school holidays).
 
-B. Fleet and policy facts. pipeline/research/peers.csv , one row per city and field: city, field, value, as_of, class, source_url, quote, notes. Fields: operator, fleet_total, ze_fleet (battery-electric plus hydrogen fuel-cell only), fleet_data_year, ze_target_year (only a commitment to 100% zero-tailpipe-emission buses; leave empty if the city only has a 'clean' target), charging_model (Depot, Opportunity or Mixed, by what is publicly documented in material use), grid_co2_g_kwh (national average electricity generation CO2 factor, 2025 or the latest complete year, with source). Stock date 31 Dec 2025 or the closest published. The fleet must refer to the same perimeter as the feed filter.
+B. Fleet and policy facts. pipeline/evidence/tables/peers.csv , one row per city and field: city, field, value, as_of, class, source_url, quote, notes. Fields: operator, fleet_total, ze_fleet (battery-electric plus hydrogen fuel-cell only), fleet_data_year, ze_target_year (only a commitment to 100% zero-tailpipe-emission buses; leave empty if the city only has a 'clean' target), charging_model (Depot, Opportunity or Mixed, by what is publicly documented in material use), grid_co2_g_kwh (national average electricity generation CO2 factor, 2025 or the latest complete year, with source). Stock date 31 Dec 2025 or the closest published. The fleet must refer to the same perimeter as the feed filter.
 
-C. Lessons. pipeline/research/peer_lessons.csv : city, lesson, what_happened, source_url, transferable_to_madrid_because, limits. Look for depot conversion sequencing, grid-connection delays, opportunity charging at termini, biomethane as a bridge, delivery delays. Three to five solid lessons per city, each with a source.
+C. Lessons. pipeline/evidence/tables/peer_lessons.csv : city, lesson, what_happened, source_url, transferable_to_madrid_because, limits. Look for depot conversion sequencing, grid-connection delays, opportunity charging at termini, biomethane as a bridge, delivery delays. Three to five solid lessons per city, each with a source.
 
-D. pipeline/research/peer_findings.md : half a page on data quality per city and which values are proxies.`,
+D. pipeline/evidence/tables/peer_findings.md : half a page on data quality per city and which values are proxies.`,
       },
     ],
     check: `GATE A, Evidence. Review the outputs of src-madrid, research-depots, research-fleet and research-peers.
@@ -210,7 +210,7 @@ Next gate: B, the line model (notebook NB1).`,
 
 Start from the team's existing notebook EMT_lines_buses1.ipynb in the project root (24 cells: settings, download, timetable cleaning, reference-day trips, distances, duties from block_id, electricity factor, line table, fleet summary, missing-data report, save). Read all of it, and its current output 'FINAL BUSSES DATASET.csv'. Copy it to pipeline/notebooks/NB1_lines_fleet.ipynb and extend the copy; the original stays untouched. Keep what works; do not rewrite for style.
 
-Inputs prepared at Gate A: pipeline/data_raw/ (see SOURCES.csv) and pipeline/research/ (reference_day.md, data_profile.md, electricity_factor.md, emission_factors.csv, articulated_lines.csv, ze_lines_2025.csv, fleet_published_totals.csv). Read pipeline/gates/GATE_A.md for known problems.
+Inputs prepared at Gate A: pipeline/evidence/data_raw/ (see SOURCES.csv) and pipeline/evidence/tables/ (reference_day.md, data_profile.md, electricity_factor.md, emission_factors.csv, articulated_lines.csv, ze_lines_2025.csv, fleet_published_totals.csv). Read pipeline/checks/verdicts/GATE_A.md for known problems.
 
 Required changes and additions
 1. Settings block (the first code cell after the title) holds every city-specific input and assumption, so the same code can run for another city: dates, fixed parameters, factors, file names. Save it as pipeline/handoff/params.json .
@@ -257,7 +257,7 @@ Next gate: C, depots and roadmap (notebook NB2, Files 2-4).`,
         label: 'nb2-depots',
         prompt: `YOUR TASK: label nb2-depots. Build the first half of notebook NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/notebooks/NB2_depots_roadmap.ipynb . A second agent appends the roadmap half after you, so finish with clean, named variables and saved tables.
 
-Inputs: pipeline/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/research/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/gates/GATE_A.md and GATE_B.md for known problems.
+Inputs: pipeline/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/evidence/tables/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/checks/verdicts/GATE_A.md and GATE_B.md for known problems.
 
 Standing choices until the team lead says otherwise (state each as an assumption needing a team decision, and show the alternative as a sensitivity):
 - Mandatory files keep all five established depots, as the brief lists them. The evidence that La Elipa is closed for works until about mid-2029 with its fleet running from Fuencarral is modelled as a labelled sensitivity (four active depots, La Elipa back from 2029), not in File 3.
@@ -281,7 +281,7 @@ Save to pipeline/handoff/ : depot_alloc.csv (line_id, depot_name, depot_alt_rule
         label: 'nb2-roadmap',
         prompt: `YOUR TASK: label nb2-roadmap. Append the second half of notebook pipeline/notebooks/NB2_depots_roadmap.ipynb (workmap stops T8, M11-M15) and write the three mandatory files File_2.csv, File_3.csv and File_4.csv to pipeline/files/ . Read the first half and reuse its variables and tables; do not rewrite it.
 
-Inputs: everything in pipeline/handoff/ , pipeline/research/ (announced_plans.csv, unit_costs.csv, fleet_published_totals.csv, hydrogen_baseline.md, fleet_findings.md, emission_factors.csv, ze_lines_2025.csv), and the gate briefs so far. Re-read the brief's sections on Objective 3, FILE 2, FILE 3, FILE 4 and the six mandatory rules before coding.
+Inputs: everything in pipeline/handoff/ , pipeline/evidence/tables/ (announced_plans.csv, unit_costs.csv, fleet_published_totals.csv, hydrogen_baseline.md, fleet_findings.md, emission_factors.csv, ze_lines_2025.csv), and the gate briefs so far. Re-read the brief's sections on Objective 3, FILE 2, FILE 3, FILE 4 and the six mandatory rules before coding.
 
 Build, each with a short plain explanation and printed results:
 1. Unit costs (T8) from unit_costs.csv with their classes; constant 2025 euros, ex VAT, undiscounted.
@@ -321,7 +321,7 @@ Next gate: D, benchmark and integration (NB3, NB4, File 1, simulation tables).`,
         label: 'nb3-benchmark',
         prompt: `YOUR TASK: label nb3-benchmark. Build notebook pipeline/notebooks/NB3_benchmark.ipynb (workmap stops T9, M17, M18) and write pipeline/files/File_1.csv .
 
-Inputs: pipeline/data_raw/peers/ and SOURCES_peers.csv, pipeline/research/ (peer_feed_notes.md, peers.csv, peer_lessons.csv, peer_findings.md, electricity_factor.md), pipeline/files/File_2.csv, pipeline/handoff/fleet_baseline.csv and params.json, and NB1 for the distance method.
+Inputs: pipeline/evidence/data_raw/peers/ and SOURCES_peers.csv, pipeline/evidence/tables/ (peer_feed_notes.md, peers.csv, peer_lessons.csv, peer_findings.md, electricity_factor.md), pipeline/files/File_2.csv, pipeline/handoff/fleet_baseline.csv and params.json, and NB1 for the distance method.
 
 Build:
 1. A timetable engine (M17): one function that takes a city settings block (feed path, reference date, perimeter filter, route types) and returns the bus lines active that day and their scheduled in-service km, using the same method as NB1 (active services from calendar and calendar_dates; distance from shape_dist_traveled when valid, otherwise from shape or stop geometry; no trip counted twice). The feeds are large: read stop_times in chunks and keep only what is needed. This reuse is the team's proof that the method generalises, so everything city-specific must live in the settings block, not in the code.

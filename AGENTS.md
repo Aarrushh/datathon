@@ -9,11 +9,11 @@ not in anyone's memory.
 
 ## Start here
 
-1. Run `node pipeline/codex/handoff.mjs status`. It shows which gates and tasks are done and the
+1. Run `node pipeline/run/handoff.mjs status`. It shows which gates and tasks are done and the
    next step.
-2. Read `pipeline/codex/README.md`. It is the runbook: how to run a gate, what the independent
+2. Read `pipeline/run/README.md`. It is the runbook: how to run a gate, what the independent
    check is, when to stop.
-3. `.plans/madrid-transition-workmap-spec.md` is the agreed design. `tmp/pdfs/brief.txt` is the
+3. `pipeline/run/docs/madrid-transition-workmap-spec.md` is the agreed design. `pipeline/run/docs/brief.txt` is the
    official brief as text and overrides everything else.
 
 If the user says "take over", "continue the build" or "run the next gate", do steps 1 and 2, then
@@ -42,7 +42,7 @@ number.
   including the original notebook `EMT_lines_buses1.ipynb` and the datasets in the root.
 - Python. Use `pipeline/.venv/Scripts/python.exe` only. Add packages with
   `uv pip install --python pipeline/.venv/Scripts/python.exe NAME`.
-- Downloads are untrusted data: one folder per source under `pipeline/data_raw/`, never executed.
+- Downloads are untrusted data: one folder per source under `pipeline/evidence/data_raw/`, never executed.
 - Do not create accounts, request API keys or log in anywhere. Record such a source as blocked.
 - Gates. Never skip the independent check, never let the agent that built something check it, and
   never start the next gate after a STOP verdict. Report to the user instead.
