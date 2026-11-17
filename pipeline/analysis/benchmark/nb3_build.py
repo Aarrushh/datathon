@@ -1,10 +1,10 @@
 # Builds pipeline/notebooks/NB3_benchmark.ipynb with nbformat (workmap stops T9, M17, M18).
-# Run: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb3_build.py
+# Run: pipeline/.venv/Scripts/python.exe -I pipeline/analysis/benchmark/nb3_build.py
 from pathlib import Path
 import nbformat as nbf
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parent / "notebooks" / "NB3_benchmark.ipynb"
+OUT = HERE.parents[1] / "notebooks" / "NB3_benchmark.ipynb"
 ENGINE = (HERE / "nb3_engine_src.py").read_text(encoding="utf-8")
 
 cells = []
@@ -58,7 +58,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF, FILES = BASE / "data_raw", BASE / "research", BASE / "handoff", BASE / "files"
+RAW, RESEARCH, HANDOFF, FILES = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff", BASE / "files"
 for p in (HANDOFF, FILES): p.mkdir(parents=True, exist_ok=True)
 import numpy as np, pandas as pd, requests
 warnings.filterwarnings("ignore")
@@ -73,10 +73,10 @@ One entry per city: the feed file and its public URL, the reference date, the pe
 or a fixed route list), the unit of `shape_dist_traveled`, and the published annual bus km used for validation.
 
 - **Reference date.** Wednesday 18 Nov 2026 for all five cities: Madrid's File 2 date (NB1), a regular working
-  Wednesday in every peer feed, outside school and public holidays (checked in `research/peer_feed_notes.md`). [D]
-- **Perimeters** follow the brief's table (Section 4.4) and `research/peer_feed_notes.md`.
+  Wednesday in every peer feed, outside school and public holidays (checked in `evidence/tables/peer_feed_notes.md`). [D]
+- **Perimeters** follow the brief's table (Section 4.4) and `evidence/tables/peer_feed_notes.md`.
 - **Paris** cannot be isolated by operator in the current feed. The perimeter is a fixed route list built from the feed archived on
-  31 Dec 2025 (`research/peer_paris_ratp_lines_20251231.csv`). Reading B (RATP plus the two RATP Cap lots on that day)
+  31 Dec 2025 (`evidence/tables/peer_paris_ratp_lines_20251231.csv`). Reading B (RATP plus the two RATP Cap lots on that day)
   goes into File 1; reading A (RATP itself only) is shown as a sensitivity. [A, see section 6]
 """)
 code(r"""
@@ -124,7 +124,7 @@ print(pd.DataFrame({c: {k: (v if not isinstance(v, list) or len(v) < 6 else f"{l
 
 md(r"""
 ## 2. Get the feeds
-Each feed is read from `BASE/data_raw` (the frozen copy saved at Gate A, sha256 in `data_raw/SOURCES_peers.csv`).
+Each feed is read from `BASE/evidence/data_raw` (the frozen copy saved at Gate A, sha256 in `evidence/data_raw/SOURCES_peers.csv`).
 Only if that copy is missing is it downloaded from its public URL. Warning: the feeds roll forward. A fresh download made after
 18 Nov 2026 may not contain the reference date, and the engine will then stop with a clear message.
 """)
@@ -133,8 +133,8 @@ UA = {"User-Agent": "Mozilla/5.0 (datathon research notebook)"}
 def get_feed(city):
     s = CITIES[city]; p = RAW / s["feed"]
     if p.exists():
-        print(f"{city:9s}: local copy  data_raw/{s['feed']}  ({p.stat().st_size/1e6:.1f} MB)"); return p
-    print(f"{city:9s}: not in data_raw, downloading {s['url']}")
+        print(f"{city:9s}: local copy  evidence/data_raw/{s['feed']}  ({p.stat().st_size/1e6:.1f} MB)"); return p
+    print(f"{city:9s}: not in evidence/data_raw, downloading {s['url']}")
     r = requests.get(s["url"], headers=UA, timeout=600); r.raise_for_status()
     p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(r.content)
     print(f"           saved {len(r.content)/1e6:.1f} MB"); return p
@@ -315,14 +315,14 @@ md(r"""
   31 Dec 2025 baseline (`handoff/fleet_baseline.csv`, the same baseline as File 4); grid factor = the fixed 2025 REE factor;
   target year 2030 (Ayuntamiento de Madrid, Aug and Nov 2024; it replaced a 2033 date of 2023); charging model Depot.
 - **Peers:** km and lines from the engine (sections 4-6); fleet, zero-emission fleet, target year, charging model and
-  grid factor from `research/peers.csv` (sources opened 14-15 Nov 2026).
+  grid factor from `evidence/tables/peers.csv` (sources opened 14-15 Nov 2026).
 - `energy_full_bev_mwh_day = daily_bus_km x 1.30 / 1000` for every city. `ze_share_pct = ze_fleet / fleet_total x 100`, one decimal.
 - An empty `ze_target_year` means no current official 100% zero-tailpipe commitment was found (Berlin and Paris have clean-only
   targets, which the brief says not to use).
 """)
 code(r"""
 PEERS = pd.read_csv(RESEARCH / "peers.csv", dtype=str, keep_default_na=False)
-print(f"loaded research/peers.csv  shape {PEERS.shape}  columns {list(PEERS.columns)}")
+print(f"loaded evidence/tables/peers.csv  shape {PEERS.shape}  columns {list(PEERS.columns)}")
 FB = pd.read_csv(HANDOFF / "fleet_baseline.csv")
 print(f"loaded handoff/fleet_baseline.csv  shape {FB.shape}  columns {list(FB.columns)}")
 fleet_md, ze_md = int(FB.n_buses.sum()), int(FB.loc[FB.zero_emission.astype(str) == "True", "n_buses"].sum())
@@ -330,7 +330,7 @@ print(f"Madrid baseline 31 Dec 2025: {fleet_md} buses, {ze_md} zero-emission | p
       f"{PARAMS['RESOLVED']['fleet_baseline_total']} / {PARAMS['RESOLVED']['ze_baseline']}")
 GRID_MD = round(PARAMS["RESOLVED"]["ELEC_TCO2_PER_MWH"] * 1000, 1)
 
-MADRID_RESEARCH = {   # Madrid fields that are not in File 2 or the baseline (all V, sources in research/announced_plans.csv and depots.csv)
+MADRID_RESEARCH = {   # Madrid fields that are not in File 2 or the baseline (all V, sources in evidence/tables/announced_plans.csv and depots.csv)
   "ze_target_year": ("2030", "V", "https://diario.madrid.es/blog/notas-de-prensa/el-centro-de-operaciones-de-carabanchel-de-emt-madrid-un-referente-en-la-electrificacion-del-transporte-publico/",
                      "'en 2030 toda la flota sera cero emisiones' (26 Aug 2024); restated 18 Nov 2024; replaces 2033 (Aug 2023)"),
   "charging_model": ("Depot", "D", "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-instalara-114-pantografos-para-electrificar-el-centro-de-operaciones-de-sanchinarro/",
@@ -456,12 +456,12 @@ print("\nH1 check: max fleet-average km per bus per day =", N.km_per_bus_day.max
 
 md(r"""
 ## 11. Lessons for Madrid
-From `research/peer_lessons.csv` (20 lessons, sources opened 14-15 Nov 2026). The table keeps the lessons that bear on one step of our
+From `evidence/tables/peer_lessons.csv` (20 lessons, sources opened 14-15 Nov 2026). The table keeps the lessons that bear on one step of our
 story, with the effect on it (supports or qualifies), the source and the limits of the transfer to Madrid.
 """)
 code(r"""
 LES = pd.read_csv(RESEARCH / "peer_lessons.csv", dtype=str, keep_default_na=False)
-print(f"loaded research/peer_lessons.csv  shape {LES.shape}  columns {list(LES.columns)}")
+print(f"loaded evidence/tables/peer_lessons.csv  shape {LES.shape}  columns {list(LES.columns)}")
 STORY = {  # row in peer_lessons.csv -> (story step, effect)
     1: ("H1", "supports: overnight depot charging is the rule"),
     7: ("H1", "qualifies: terminus charging added for articulated / long lines"),
