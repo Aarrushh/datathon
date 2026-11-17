@@ -56,7 +56,8 @@ md(outline)
 
 # The set-up cell (decisions D-031 and D-035): NB2b shares no memory with NB2a. Every block in it that is
 # marked "copied from NB2a" is copied from pipeline/analysis/depots/nb2_depots_build.py without a change.
-# The project folder, the brief values and the detour factor come from project_root and load_settings.
+# The brief values and the detour factor come from load_settings. The cell finds the project folder itself,
+# on a computer and on Google Colab, and imports only the settings (decision D-036).
 code(r'''
 # ======================================================================================================
 # NB2b SET-UP CELL. Run NB2a_depots.ipynb first.
@@ -72,18 +73,72 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import milp, LinearConstraint, Bounds
 
-# ---- the project folder and the settings (decision D-035: no typed path and no typed brief value) ----
-# Walk up from the current folder to the folder that holds pipeline/settings/, put it on the import path,
-# then use the shared project_root and load_settings.
-here = Path.cwd().resolve()
-found = next((c for c in [here, *here.parents] if (c / "pipeline" / "settings").is_dir()), None)
-assert found is not None, "no folder above the current folder holds 'pipeline/settings/'"
+# ---- the project folder and the settings (decisions D-035 and D-036: no typed path to one person's ----
+# ---- computer or Drive, and no typed brief value) ----
+# The project folder is, in this order:
+#   1. the folder named in the environment variable PIPELINE_PROJECT_ROOT, when that is set;
+#   2. on Google Colab: Drive is mounted, and the mounted Drive is searched for the one folder that holds
+#      pipeline/settings/;
+#   3. on a computer: the first folder, walking up from the current folder, that holds pipeline/settings/.
+# Only the settings are imported from the project, so no package is needed that Colab does not have.
+ROOT_VARIABLE = "PIPELINE_PROJECT_ROOT"
+DRIVE_MOUNT = "/content/drive"
+HOW_TO_NAME = (
+    "To name the project folder yourself, run this in a new cell above this one and then run this cell again: "
+    f"import os; os.environ['{ROOT_VARIABLE}'] = '<the folder that holds pipeline/>'"
+)
+
+
+def is_project(folder):
+    """True when the folder holds pipeline/settings/."""
+    return (Path(folder) / "pipeline" / "settings").is_dir()
+
+
+def search_drive(drive):
+    """Return the one folder under `drive` that holds pipeline/settings/; stop with a clear message otherwise."""
+    hits = []
+    for folder, subfolders, _files in os.walk(drive):
+        if is_project(folder):
+            hits.append(Path(folder))
+            subfolders[:] = []
+        else:
+            subfolders[:] = sorted(name for name in subfolders if not name.startswith("."))
+    if len(hits) == 1:
+        return hits[0]
+    if not hits:
+        raise RuntimeError(f"Project folder not found: no folder under {drive} holds 'pipeline/settings/'. {HOW_TO_NAME}")
+    raise RuntimeError(
+        f"More than one project folder found under {drive}: {', '.join(str(h) for h in hits)}. "
+        f"Name the one to use. {HOW_TO_NAME}"
+    )
+
+
+def colab_drive():
+    """Return Colab's Drive module when google.colab can be imported (the notebook runs on Colab), else None."""
+    try:
+        from google.colab import drive
+    except ImportError:
+        return None
+    return drive
+
+
+named = os.environ.get(ROOT_VARIABLE, "").strip()
+if named:
+    if not is_project(named):
+        raise RuntimeError(f"{ROOT_VARIABLE} is set to '{named}', but that folder does not hold 'pipeline/settings/'. {HOW_TO_NAME}")
+    found = Path(named)
+elif colab_drive() is not None:
+    colab_drive().mount(DRIVE_MOUNT)
+    found = search_drive(DRIVE_MOUNT)
+else:
+    here = Path.cwd().resolve()
+    found = next((c for c in [here, *here.parents] if is_project(c)), None)
+    assert found is not None, "no folder above the current folder holds 'pipeline/settings/'"
 if str(found) not in sys.path:
     sys.path.insert(0, str(found))
-from pipeline.common import project_root
 from pipeline.settings import load_settings
 
-BASE = project_root() / "pipeline"
+BASE = Path(found) / "pipeline"
 assert BASE.is_dir(), "folder 'pipeline' not found"
 SETTINGS = load_settings()
 RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "analysis" / "handoff"
