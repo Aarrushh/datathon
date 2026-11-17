@@ -4,7 +4,7 @@ Charts and tables are drawn from Files 1-4 and the handoff tables. Headline
 numbers quoted in the slide text are checked against the files first, so the
 build fails if a file changes and the text no longer matches.
 
-Run: pipeline/.venv/Scripts/python.exe -I pipeline/pitch/build_deck.py
+Run: pipeline/.venv/Scripts/python.exe -I pipeline/deliverables/pitch/build_deck.py
 """
 
 import base64
@@ -12,7 +12,7 @@ import csv
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PIPE = HERE.parent
+PIPE = HERE.parents[1]
 
 
 def read(path):

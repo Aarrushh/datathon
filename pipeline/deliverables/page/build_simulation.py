@@ -14,7 +14,7 @@ Inputs (all produced by the notebooks, checked at gates A to D):
 
 Nothing is computed here except unit conversions, map projection and counts of rows.
 
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/presentation/build_simulation.py
+Run:  pipeline/.venv/Scripts/python.exe -I pipeline/deliverables/page/build_simulation.py
 """
 
 import csv
@@ -24,7 +24,7 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 PIPE = ROOT / "pipeline"
 HAND = PIPE / "handoff"
 TEMPLATE = Path(__file__).with_name("template.html")
