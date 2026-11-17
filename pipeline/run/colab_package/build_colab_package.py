@@ -62,8 +62,8 @@ FOLDERS = [
     "register/assumptions",
 ]
 SINGLE_FILES = ["register/assumptions_register.csv"]
-# Project code a notebook imports (the NB2b set-up cell imports the settings and the shared helpers).
-CODE_FOLDERS = ["settings", "common"]
+# Project code a notebook imports (the NB2b set-up cell imports the settings).
+CODE_FOLDERS = ["settings"]
 # Where a file name written in a notebook may live, relative to the package's pipeline folder.
 SEARCH_DIRS = [
     "evidence/data_raw",

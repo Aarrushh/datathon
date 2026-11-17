@@ -26,7 +26,7 @@ The hypothesis NB2b answers: 2030 is a question of cost and timing.
 
 **The set-up cell holds copies of NB2a code.** A value the roadmap needs that is in no saved table is re-created in the set-up cell by code copied from NB2a; each block names the NB2a section it comes from. Such a value must be changed in NB2a and in your set-up cell together, so agree it with Person 2 first.
 
-**Known problem on hand-over day.** As it stands, the set-up cell does not mount Google Drive and stops at its first lines on Colab. This is written up for the user as question Q-015. Do not work around it yourself: ask the user whether it has been fixed before you start.
+**How NB2b finds the folder.** Unlike the other notebooks, the set-up cell mounts Drive and then searches your Drive for the one folder that holds `pipeline/settings/`. This can take a minute. It stops with a clear message if it finds no such folder or more than one, so keep only one copy of `Datathon` on your Drive. This cell was tested on a computer and with a stand-in for Colab, not on Colab itself: if it stops, tell the user what the message says.
 
 **Writes:** `analysis/files/File_2.csv`, `File_3.csv` and `File_4.csv`; and in `analysis/handoff/`: `line_year_state.csv`, `fleet_ledger_capex.csv`, `energy_by_year.csv`, `roadmap_sweeps.csv`, `roadmap_mc_bands.csv`, `ranking_comparison.csv`. You are the only writer of these.
 

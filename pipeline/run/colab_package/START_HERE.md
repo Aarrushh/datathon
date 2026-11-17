@@ -15,7 +15,7 @@ One page. Read all of it before you open a notebook. Then read `TEAM_OVERVIEW.md
 | `pipeline/evidence/data_raw/` | The saved public data the notebooks read |
 | `pipeline/evidence/tables/` | The evidence tables, with their sources |
 | `pipeline/register/` | The assumptions register, and each topic's assumptions files |
-| `pipeline/settings/`, `pipeline/common/` | Project code that NB2b loads: the settings and the shared helpers. Do not edit |
+| `pipeline/settings/` | Project code that NB2b loads: the settings. Do not edit |
 | `start_state/` | A copy of the notebooks, tables and files as they were on hand-over day. Never edit it |
 
 ## Who has which notebook
@@ -43,7 +43,7 @@ Do this before you change anything, so you know the notebook worked when you got
 3. The notebook must reach its last cell with no error. NB2b must be run after NB2a has run. NB3 reads large timetable feeds and takes the longest.
 4. If the unchanged notebook fails, stop and tell the user what the error cell says. Do not try to fix it first.
 
-Person 3: on hand-over day NB2b has a known problem on Colab, described in its first cell. Ask the user whether it has been fixed before you run it.
+Person 3: NB2b finds the folder in its own way. It searches your Drive for the one folder that holds `pipeline/settings/`, which can take a minute, and it stops if it finds more than one. Keep only one copy of `Datathon` on your Drive.
 
 ## While you work
 
