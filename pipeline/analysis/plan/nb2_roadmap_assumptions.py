@@ -1,13 +1,13 @@
-"""Write pipeline/gates/assumptions/nb2-roadmap.csv (assumptions and proxies introduced by the roadmap half of NB2).
-URLs are copied from the research tables, not typed. Run: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb2_roadmap_assumptions.py
+"""Write pipeline/register/assumptions/nb2-roadmap.csv (assumptions and proxies introduced by the roadmap half of NB2).
+URLs are copied from the research tables, not typed. Run: pipeline/.venv/Scripts/python.exe -I pipeline/analysis/plan/nb2_roadmap_assumptions.py
 """
 
 from pathlib import Path
 import csv
 import json
 
-ROOT = Path(__file__).resolve().parents[1]
-R = ROOT / "research"
+ROOT = Path(__file__).resolve().parents[2]
+R = ROOT / "evidence" / "tables"
 
 
 def url(table, col, startswith):
@@ -314,7 +314,7 @@ rows = [
         "used",
     ),
 ]
-out = ROOT / "gates" / "assumptions" / "nb2-roadmap.csv"
+out = ROOT / "register" / "assumptions" / "nb2-roadmap.csv"
 with open(out, "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(

@@ -1,7 +1,7 @@
 """Build pipeline/notebooks/NB2_depots_roadmap.ipynb, first half (depots: T7, M8, M9, M10, M16).
 
 A second agent appends the roadmap half (M11-M15, Files 2-4) after the last cell written here.
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb2_depots_build.py
+Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/depots/nb2_depots_build.py
 Then execute from pipeline/notebooks with nbconvert (see the report).
 """
 
@@ -9,9 +9,9 @@ from pathlib import Path
 import sys
 import nbformat
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 DST = ROOT / "pipeline" / "notebooks" / "NB2_depots_roadmap.ipynb"
-H2_TEXT_FILE = ROOT / "pipeline" / "scripts" / "nb2_depots_h2_text.md"
+H2_TEXT_FILE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_h2_text.md"
 
 cells = []
 
@@ -56,7 +56,7 @@ md(r"""
 ## 0. Setup
 The first cell finds the data folder (`BASE`). On Google Colab it mounts Drive and uses `MyDrive/Datathon/pipeline`
 (the shared team folder). Elsewhere it walks up from the current folder to the folder named `pipeline`.
-All inputs here are tables saved by NB1 (`handoff/`) and by the depot research (`research/`); no raw download is needed.
+All inputs here are tables saved by NB1 (`handoff/`) and by the depot research (`evidence/tables/`); no raw download is needed.
 """)
 
 code(r'''
@@ -77,7 +77,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF = BASE / "data_raw", BASE / "research", BASE / "handoff"
+RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff"
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
 print("pandas", pd.__version__, "| numpy", np.__version__)
 pd.set_option("display.width", 220)
@@ -110,12 +110,12 @@ CHARGER_KW, CHARGE_HOURS, GRID_EFF = P["CHARGER_KW"], P["CHARGE_HOURS"], P["GRID
 print("kWh/km:", KWH_PER_KM, "| range km:", RANGE_KM, "| usable kWh:", USABLE_KWH)
 print("charger kW:", CHARGER_KW, "| window h:", CHARGE_HOURS, P["CHARGE_WINDOW"], "| efficiency:", GRID_EFF)
 
-# ---- NB2 settings (our choices; see gates/assumptions/nb2-depots.csv) -------------------------
+# ---- NB2 settings (our choices; see register/assumptions/nb2-depots.csv) -------------------------
 DEPOT_ORDER  = ["Carabanchel", "Fuencarral", "La Elipa", "Entrevías", "Sanchinarro"]  # V brief: the five File 3 rows
 DETOUR       = 1.30   # A: road km per straight-line km for depot runs (tested 1.2-1.4)
 CAP_TOL      = 0.10   # A: a depot may take up to 10 % more than its 2021 share of line peak buses (tested 5 %, 20 %, no cap)
 SIMULTANEITY = 0.58   # D: 15.0 MW contracted for e-bus charging / (260 points x 100 kW), Carabanchel 2024 (range 0.45-0.60)
-LT_OPEN_BASE, LT_OPEN_SENS = 2031, (2030, 2032)   # A: Las Tablas opening, derived in research/las_tablas.md (no date published)
+LT_OPEN_BASE, LT_OPEN_SENS = 2031, (2030, 2032)   # A: Las Tablas opening, derived in evidence/tables/las_tablas.md (no date published)
 LT_CAPACITY_PHYSICAL = 620                          # V: "aforo de 620 autobuses" (diario.madrid.es, 28 Mar 2026)
 LA_ELIPA_BACK = 2029                                # D/A: works awarded 30 Sep 2026, 32 months -> about mid-2029
 print("settings: detour", DETOUR, "| cap tolerance", CAP_TOL, "| simultaneity", SIMULTANEITY,
@@ -281,7 +281,7 @@ print(flows.to_string(index=False))
 """)
 
 md(r"""
-**Comparison with evidenced line-depot pairings** (`research/depot_line_evidence.csv`). Three kinds of evidence:
+**Comparison with evidenced line-depot pairings** (`evidence/tables/depot_line_evidence.csv`). Three kinds of evidence:
 the depot code that EMT's open line file gives for the line's latest version (official, but the code-to-depot key is derived and some versions are old),
 Wikipedia infoboxes (secondary), and official press notes (few lines). Where a line has two pairings, a match with either counts.
 The open-data code still labels 36 day lines as La Elipa although their buses park at Fuencarral since 2022.
@@ -483,7 +483,7 @@ At Gate A the depot research found the contracted access power of every supply p
    pantograph points plus about 40 plug points obtained as a residual of EMT's network total (P). La Elipa uses its 318 planned pantographs.
 2. *Grid node*: today's contract plus the spare capacity at the nearest substation of the depot's own distributor (`grid_nodes.csv`,
    largest spare transformer of that substation). Spare capacity is indicative and non-binding.
-3. *Low / high range* and *announced by 2030* from the depot research (`research/depot_findings.md`).
+3. *Low / high range* and *announced by 2030* from the depot research (`evidence/tables/depot_findings.md`).
 
 Readiness (Rule 4): **Ready** if `peak_mw_managed <= connection`; **Upgrade** if it is at most 1.5 x connection; **Critical** above.
 """)
@@ -545,7 +545,7 @@ conn["gridnode_name"] = gn.nearest_node
 conn["gridnode_spare_mw"] = gn.spare_mw
 conn["connection_mw_gridnode"] = conn.connection_mw_estimate + gn.spare_mw
 
-# ---- alternative 3: low / high / announced-by-2030 (research/depot_findings.md, AS-022) ----
+# ---- alternative 3: low / high / announced-by-2030 (evidence/tables/depot_findings.md, AS-022) ----
 conn["connection_mw_low"] = pd.Series({"Carabanchel": 15.0, "Fuencarral": 7.3, "La Elipa": 0.0, "Entrevías": 2.2, "Sanchinarro": 3.2})
 conn["connection_mw_high"] = pd.Series({"Carabanchel": 20.0, "Fuencarral": 10.3, "La Elipa": 20.0, "Entrevías": 10.2, "Sanchinarro": 13.0})
 conn["connection_mw_announced_2030"] = pd.Series({"Carabanchel": 17.3, "Fuencarral": 7.75, "La Elipa": 20.0, "Entrevías": 2.65, "Sanchinarro": 8.0})
