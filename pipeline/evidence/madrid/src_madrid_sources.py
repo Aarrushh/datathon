@@ -1,7 +1,7 @@
-"""src-madrid: build pipeline/data_raw/SOURCES.csv, one row per raw file collected by this task.
+"""src-madrid: build pipeline/evidence/data_raw/SOURCES.csv, one row per raw file collected by this task.
 
 Run from the project root (after src_madrid_download.py):
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_sources.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_sources.py
 bytes and sha256 are recomputed from disk and compared with the download log.
 """
 
@@ -12,9 +12,9 @@ import json
 import os
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
 
 EMT = "https://datos.emtmadrid.es/dataset/"
 LAND = {
@@ -377,7 +377,7 @@ META = {
     ("emt_published_figures", "CS_TransporteUrbano_2026.pdf"): (
         "PUBa",
         "headline figures for 2025; PDF created 2026-03-23",
-        "Carta de Servicios de Transporte en Autobus Urbano 2026 (author: EMT): 2210 buses, 512,085,714 passengers, 101,903,622.714 km, 228 lines; byte-identical to pipeline/data_raw/madrid_carta_servicios/CS_TransporteUrbano_2026.pdf saved by another agent",
+        "Carta de Servicios de Transporte en Autobus Urbano 2026 (author: EMT): 2210 buses, 512,085,714 passengers, 101,903,622.714 km, 228 lines; byte-identical to pipeline/evidence/data_raw/madrid_carta_servicios/CS_TransporteUrbano_2026.pdf saved by another agent",
         None,
         None,
     ),
@@ -437,7 +437,7 @@ def main():
                     "name": NAME[folder],
                     "landing_url": land if land is not None else LAND[folder],
                     "file_url": url,
-                    "local_path": "pipeline/data_raw/%s/%s" % (folder, fn),
+                    "local_path": "pipeline/evidence/data_raw/%s/%s" % (folder, fn),
                     "bytes": size,
                     "sha256": sha,
                     "downloaded_utc": when,

@@ -1,16 +1,16 @@
 """research-depots: write the depot evidence tables from the saved sources.
 
 Usage (from the project root):
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/depots_build_tables.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/depots/depots_build_tables.py
 
-Writes, under pipeline/research/ :
+Writes, under pipeline/evidence/tables/ :
     depots.csv                one row per depot (five existing + Las Tablas planned)
     depot_supply_points.csv   EMT's own electricity supply points at each depot, contracted kW
     depot_line_evidence.csv   published line-to-depot pairings
-and pipeline/gates/assumptions/research-depots.csv .
+and pipeline/register/assumptions/research-depots.csv .
 
-Every value was read by a person from a file saved under pipeline/data_raw/depots_* (see
-pipeline/data_raw/depots_fetch_log.csv for URL and access time). Nothing here is computed from
+Every value was read by a person from a file saved under pipeline/evidence/data_raw/depots_* (see
+pipeline/evidence/data_raw/depots_fetch_log.csv for URL and access time). Nothing here is computed from
 a model. Evidence classes: V verified from the cited source, D derived from source data,
 P proxy, A assumption. Downloads are read as data only.
 """
@@ -21,10 +21,12 @@ import sys
 
 from openpyxl import load_workbook
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RES = os.path.join(ROOT, "pipeline", "research")
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
-GATE = os.path.join(ROOT, "pipeline", "gates", "assumptions")
+ROOT = os.path.dirname(
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+)
+RES = os.path.join(ROOT, "pipeline", "evidence", "tables")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
+GATE = os.path.join(ROOT, "pipeline", "register", "assumptions")
 ACCESSED = "2026-11-14"
 
 U = {

@@ -1,7 +1,7 @@
-"""src-madrid: write pipeline/gates/assumptions/src-madrid.csv (assumptions and proxies introduced by this task).
+"""src-madrid: write pipeline/register/assumptions/src-madrid.csv (assumptions and proxies introduced by this task).
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_assumptions.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_assumptions.py
 Classes: V verified, D derived, P proxy, A assumption.
 """
 
@@ -9,9 +9,9 @@ import csv
 import os
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-OUT = os.path.join(ROOT, "pipeline", "gates", "assumptions", "src-madrid.csv")
+OUT = os.path.join(ROOT, "pipeline", "register", "assumptions", "src-madrid.csv")
 COLS = [
     "variable",
     "value_or_range",

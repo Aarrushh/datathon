@@ -4,7 +4,7 @@ Usage:
     python -I depots_fetch.py URL OUT_DIR NAME
 
 Writes OUT_DIR/NAME.<ext> (raw bytes) and, for HTML, OUT_DIR/NAME.txt (visible text only).
-Appends one row to pipeline/data_raw/depots_fetch_log.csv.
+Appends one row to pipeline/evidence/data_raw/depots_fetch_log.csv.
 Nothing downloaded is ever executed.
 """
 

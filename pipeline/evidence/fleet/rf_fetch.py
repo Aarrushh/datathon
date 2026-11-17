@@ -4,7 +4,7 @@ Usage:
     python -I rf_fetch.py URL OUT_DIR NAME
 
 Writes OUT_DIR/NAME.<ext> (raw bytes, untouched) and OUT_DIR/NAME.txt (visible text for HTML,
-extracted text for PDF). Appends one row to pipeline/data_raw/rf_fetch_log.csv.
+extracted text for PDF). Appends one row to pipeline/evidence/data_raw/rf_fetch_log.csv.
 Nothing downloaded is ever executed. No login, no API key.
 """
 

@@ -1,13 +1,13 @@
 """research-fleet: final checks on the evidence tables.
 
 Usage (from the project root):
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/rf_validate.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/fleet/rf_validate.py
 
-Checks, per table in pipeline/research/:
+Checks, per table in pipeline/evidence/tables/:
 - the columns asked for in the task are present;
 - every row has a class tag (V, D, P, A or not_found);
 - every V or P row has a source URL and a quote or table reference; quotes are under 20 words;
-- every source URL was opened: it is in pipeline/data_raw/rf_fetch_log.csv with status 200, or is one of the
+- every source URL was opened: it is in pipeline/evidence/data_raw/rf_fetch_log.csv with status 200, or is one of the
   documented exceptions (Wikipedia pages read through action=raw, the EMT open-data API saved by another
   script, local files);
 - every raw_file named in a row exists.
@@ -22,9 +22,9 @@ import urllib.parse
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-R = os.path.join(ROOT, "pipeline", "research")
+R = os.path.join(ROOT, "pipeline", "evidence", "tables")
 
 REQUIRED = {
     "emission_factors.csv": [
@@ -88,7 +88,7 @@ REQUIRED = {
     "hydrogen_baseline_evidence.csv": ["fact", "value", "class", "source_url", "quote"],
 }
 ASSUMPTIONS = os.path.join(
-    ROOT, "pipeline", "gates", "assumptions", "research-fleet.csv"
+    ROOT, "pipeline", "register", "assumptions", "research-fleet.csv"
 )
 ASSUMPTION_COLS = [
     "variable",
@@ -108,7 +108,7 @@ def norm_url(u):
 
 opened = set()
 with open(
-    os.path.join(ROOT, "pipeline", "data_raw", "rf_fetch_log.csv"),
+    os.path.join(ROOT, "pipeline", "evidence", "data_raw", "rf_fetch_log.csv"),
     encoding="utf-8",
     newline="",
 ) as fh:
@@ -139,6 +139,7 @@ def url_ok(u):
             os.path.join(
                 ROOT,
                 "pipeline",
+                "evidence",
                 "data_raw",
                 "fleet",
                 "ckan_package_historico-de-flota-de-autobuses.json",

@@ -1,7 +1,7 @@
 """Extract text from a downloaded PDF and print pattern matches. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_pdf_text.py PDF_PATH OUT_TXT [PATTERN] [CONTEXT]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_pdf_text.py PDF_PATH OUT_TXT [PATTERN] [CONTEXT]
 
 The PDF is read as data only (pypdf text extraction, nothing is executed).
 """

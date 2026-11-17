@@ -1,7 +1,7 @@
 """Fetch a public web page and save its visible text. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_fetch_text.py URL OUT_TXT [PATTERN]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_fetch_text.py URL OUT_TXT [PATTERN]
 
 Only reads public pages (no login, no key). The page is treated as data.
 If PATTERN (a regular expression) is given, prints each match with 200

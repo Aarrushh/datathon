@@ -2,16 +2,16 @@
 Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_build_tables.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_build_tables.py
 
 Writes:
-    pipeline/data_raw/SOURCES_peers.csv
-    pipeline/research/peers.csv
-    pipeline/research/peer_lessons.csv
-    pipeline/gates/assumptions/research-peers.csv
+    pipeline/evidence/data_raw/SOURCES_peers.csv
+    pipeline/evidence/tables/peers.csv
+    pipeline/evidence/tables/peer_lessons.csv
+    pipeline/register/assumptions/research-peers.csv
 
 Every value below was read from a source opened on 2026-11-14 (log of fetches:
-pipeline/data_raw/peers/web_text/_fetch_log.csv). Classes: V verified from the cited source,
+pipeline/evidence/data_raw/peers/web_text/_fetch_log.csv). Classes: V verified from the cited source,
 D derived from source data, P proxy from indirect evidence, A assumption.
 Feed sizes and hashes are recomputed from the local files when this script runs.
 """
@@ -21,7 +21,7 @@ import hashlib
 import os
 
 ACC = "accessed 2026-11-14"
-RAW = "pipeline/data_raw/peers/"
+RAW = "pipeline/evidence/data_raw/peers/"
 
 # ---------------------------------------------------------------- source URLs
 U = {
@@ -166,7 +166,7 @@ def sources():
             "2026-01-29",
             "Same dataset and licence as the Paris feed; archived copy kept by transport.data.gouv.fr (resource 80921).",
             "Archive row saved next to the zip (tdg_resource_history_row.csv): downloaded by the archive on 2025-12-31T18:16:42Z. "
-            "Not used for km. Used by pipeline/scripts/peers_paris_perimeter.py.",
+            "Not used for km. Used by pipeline/evidence/peers/peers_paris_perimeter.py.",
         ],
         [
             "all (grid factor)",
@@ -197,7 +197,7 @@ def sources():
     for city, landing, furl, path, dl, vf, vt, lic, notes in spec:
         size, sha = sha_bytes(path)
         rows.append([city, landing, furl, path, size, sha, dl, vf, vt, lic, notes])
-    write("pipeline/data_raw/SOURCES_peers.csv", cols, rows)
+    write("pipeline/evidence/data_raw/SOURCES_peers.csv", cols, rows)
 
 
 # ---------------------------------------------------------------- peers.csv
@@ -557,7 +557,7 @@ def peers():
             "Ember 2025 (life-cycle basis): 41.2. " + ACC,
         ],
     ]
-    write("pipeline/research/peers.csv", cols, R)
+    write("pipeline/evidence/tables/peers.csv", cols, R)
 
 
 # ---------------------------------------------------------------- peer_lessons.csv
@@ -781,7 +781,7 @@ def lessons():
             "One maker and one battery batch. The AFP text counts 148 buses, the 2022 report 149.",
         ],
     ]
-    write("pipeline/research/peer_lessons.csv", cols, R)
+    write("pipeline/evidence/tables/peer_lessons.csv", cols, R)
 
 
 # ---------------------------------------------------------------- assumptions
@@ -801,7 +801,7 @@ def assumptions():
             "peer_reference_date",
             "Tuesday 2026-11-17 and Wednesday 2026-11-18 for all four cities",
             "D",
-            "pipeline/research/peer_refday_candidates.csv",
+            "pipeline/evidence/tables/peer_refday_candidates.csv",
             "File 1 reference_date and all timetable metrics. Same week as Madrid's 18 Nov 2026.",
             "Compare with 24 and 25 Nov: trip counts are identical or within 1.3% in every feed.",
             "M17",
@@ -927,7 +927,7 @@ def assumptions():
             "peer_km_method",
             "trip count x shape length; haversine where the feed has no shape_dist_traveled (Berlin, Paris)",
             "A",
-            "pipeline/research/peer_feed_stats.csv",
+            "pipeline/evidence/tables/peer_feed_stats.csv",
             "daily_bus_km for the peers. Assumes every trip runs its whole shape.",
             "Helsinki and Brussels: haversine against the feed's own distance differs by 0.2 to 0.4%. Compare with stop-to-stop distance in NB3.",
             "M17",
@@ -937,7 +937,7 @@ def assumptions():
             "peer_line_count_rule",
             "one line = one route_id with at least one trip on the day (Helsinki 390, Berlin 215, Brussels 52 or 53, Paris 302 or 303 B, 253 or 254 A)",
             "A",
-            "pipeline/research/peer_feed_stats.csv",
+            "pipeline/evidence/tables/peer_feed_stats.csv",
             "File 1 n_bus_lines. In Helsinki letter variants (22 and 22B) are separate route_ids; HSL itself reports 268 bus routes.",
             "Count Helsinki lines after removing the letter suffix and report both.",
             "M17",
@@ -954,7 +954,7 @@ def assumptions():
             "open",
         ],
     ]
-    write("pipeline/gates/assumptions/research-peers.csv", cols, R)
+    write("pipeline/register/assumptions/research-peers.csv", cols, R)
 
 
 if __name__ == "__main__":

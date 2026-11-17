@@ -1,19 +1,21 @@
 """src-madrid: compute the 2025 Spanish annual-average electricity generation CO2 factor from REE raw JSON.
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_elec_factor.py
-Reads pipeline/data_raw/ree/*.json (downloaded by src_madrid_download.py), writes
-pipeline/research/electricity_factor_facts.json and prints it. JSON is parsed as data only.
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_elec_factor.py
+Reads pipeline/evidence/data_raw/ree/*.json (downloaded by src_madrid_download.py), writes
+pipeline/evidence/tables/electricity_factor_facts.json and prints it. JSON is parsed as data only.
 """
 
 import json
 import os
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-REE = os.path.join(ROOT, "pipeline", "data_raw", "ree")
-OUT = os.path.join(ROOT, "pipeline", "research", "electricity_factor_facts.json")
+REE = os.path.join(ROOT, "pipeline", "evidence", "data_raw", "ree")
+OUT = os.path.join(
+    ROOT, "pipeline", "evidence", "tables", "electricity_factor_facts.json"
+)
 
 
 def load(name):

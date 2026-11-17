@@ -1,11 +1,11 @@
 """src-madrid: reference-day analysis. Read-only on data_raw.
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_refday.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_refday.py
 Writes
-    pipeline/research/reference_day_candidates.csv   one row per candidate Tuesday/Wednesday
-    pipeline/research/reference_day_line_check.csv   per line: GTFS km, supply peak on the proxy date
-    pipeline/research/reference_day_facts.json       numbers quoted in reference_day.md
+    pipeline/evidence/tables/reference_day_candidates.csv   one row per candidate Tuesday/Wednesday
+    pipeline/evidence/tables/reference_day_line_check.csv   per line: GTFS km, supply peak on the proxy date
+    pipeline/evidence/tables/reference_day_facts.json       numbers quoted in reference_day.md
 Downloads are untrusted data: parsed as CSV text only. Runs on pandas 2 and pandas 3.
 """
 
@@ -18,10 +18,10 @@ import zipfile
 import pandas as pd
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
-RES = os.path.join(ROOT, "pipeline", "research")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
+RES = os.path.join(ROOT, "pipeline", "evidence", "tables")
 TODAY = "2026-11-14"  # date of this analysis
 GTFS_REF = "2026-11-18"  # team's timetable date
 SUPPLY_REF = "2026-09-30"  # team's supply date

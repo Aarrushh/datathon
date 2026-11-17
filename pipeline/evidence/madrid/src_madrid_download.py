@@ -1,11 +1,11 @@
-"""src-madrid: download the Madrid raw data (layer L0) into pipeline/data_raw/<source>/.
+"""src-madrid: download the Madrid raw data (layer L0) into pipeline/evidence/data_raw/<source>/.
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_download.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_download.py
 
 What it does
 - Downloads each file listed in JOBS with requests (stream, no execution of content).
-- Writes pipeline/data_raw/_download_log.json with HTTP status, bytes, sha256 and UTC time.
+- Writes pipeline/evidence/data_raw/_download_log.json with HTTP status, bytes, sha256 and UTC time.
 - Never overwrites a file that already exists unless --force is given.
 Downloads are untrusted data. Nothing in them is executed.
 """
@@ -21,9 +21,9 @@ import sys
 import requests
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
 UA = {"User-Agent": "datathon-research-client/1.0"}
 
 CKAN = "https://datos.emtmadrid.es/api/3/action/package_show?id="

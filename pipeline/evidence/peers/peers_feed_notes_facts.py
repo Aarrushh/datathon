@@ -1,14 +1,14 @@
-"""Facts for pipeline/research/peer_feed_notes.md. Label: research-peers.
+"""Facts for pipeline/evidence/tables/peer_feed_notes.md. Label: research-peers.
 Prints, per feed: files and sizes, agencies, route_type counts, feed_info, calendar span,
 shape_dist_traveled presence and sample values in shapes.txt and stop_times.txt header.
-Usage: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_feed_notes_facts.py
+Usage: pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_feed_notes_facts.py
 """
 
 import csv, io, zipfile, os
 from collections import Counter
 
 csv.field_size_limit(10**9)
-B = "pipeline/data_raw/peers/"
+B = "pipeline/evidence/data_raw/peers/"
 F = {
     "helsinki": B + "helsinki/hsl.zip",
     "berlin": B + "berlin/vbb_gtfs.zip",
