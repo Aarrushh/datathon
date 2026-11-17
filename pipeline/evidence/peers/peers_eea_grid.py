@@ -2,7 +2,7 @@
 and print the latest values for the benchmark countries. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_eea_grid.py OUT_DIR
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_eea_grid.py OUT_DIR
 
 Tries the public EEA content API for the figure object (no login, no key), saves the raw
 JSON to OUT_DIR/eea_figure_country_level.json and, when a year-by-country table is found

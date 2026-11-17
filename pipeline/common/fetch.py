@@ -16,7 +16,7 @@ from pipeline.common.checksum import file_checksum
 from pipeline.common.paths import project_root
 
 # The fetch log, as folders and file name below the project folder. Named here and nowhere else.
-FETCH_LOG = ("pipeline", "data_raw", "fetch_log.csv")
+FETCH_LOG = ("pipeline", "evidence", "data_raw", "fetch_log.csv")
 LOG_COLUMNS = [
     "accessed_utc",
     "url",

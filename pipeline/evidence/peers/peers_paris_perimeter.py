@@ -1,7 +1,7 @@
 """Build the Paris perimeter list: bus lines operated by RATP on 31 Dec 2025. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_paris_perimeter.py SNAPSHOT_ZIP CURRENT_ZIP OUT_CSV
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_paris_perimeter.py SNAPSHOT_ZIP CURRENT_ZIP OUT_CSV
 
 SNAPSHOT_ZIP: the IDFM GTFS as archived by transport.data.gouv.fr on 2025-12-31.
 CURRENT_ZIP : the IDFM GTFS downloaded for the benchmark.

@@ -1,15 +1,15 @@
-"""research-fleet: build the evidence tables in pipeline/research/ from the saved raw sources.
+"""research-fleet: build the evidence tables in pipeline/evidence/tables/ from the saved raw sources.
 
 Usage (from the project root):
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/rf_build_tables.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/fleet/rf_build_tables.py
 
 What it does
 - Holds every researched row (value, URL, quote, date) in plain Python lists below.
 - Checks that every text quote is under 20 words and appears word for word in the saved raw file.
 - Reads the MITECO workbook and the REE API responses directly, so those numbers are not retyped.
 - Writes emission_factors.csv, fleet_published_totals.csv, announced_plans.csv, articulated_lines.csv,
-  ze_lines_2025.csv, unit_costs.csv, hydrogen_baseline_evidence.csv to pipeline/research/ and the
-  assumptions register to pipeline/gates/assumptions/research-fleet.csv.
+  ze_lines_2025.csv, unit_costs.csv, hydrogen_baseline_evidence.csv to pipeline/evidence/tables/ and the
+  assumptions register to pipeline/register/assumptions/research-fleet.csv.
 - Run rf_fleet_crosscheck.py first: it writes the register counts this script reads.
 Nothing in the raw files is executed. Class tags: V verified, D derived, P proxy, A assumption.
 """
@@ -26,10 +26,10 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="repla
 warnings.filterwarnings("ignore")
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = "pipeline/data_raw"
-OUT = os.path.join(ROOT, "pipeline", "research")
+RAW = "pipeline/evidence/data_raw"
+OUT = os.path.join(ROOT, "pipeline", "evidence", "tables")
 ACCESSED = "2026-11-14"
 DM = "https://diario.madrid.es/blog/notas-de-prensa/"
 
@@ -954,7 +954,7 @@ def build_fleet_totals():
             quote="count of vehicleId with dateIni <= 2025-12-31 < dateEnd, by fuelType (EL, H, GN)",
             published_date="",
             accessed_date=ACCESSED,
-            raw_file="vehicles.csv (same bytes as pipeline/data_raw/fleet/vehicles.csv)",
+            raw_file="vehicles.csv (same bytes as pipeline/evidence/data_raw/fleet/vehicles.csv)",
             notes="Cross-check only; NB1 owns the baseline. Articulated (typeCapacity 02): %s, all CNG. "
             "Zero-emission stock 31 Dec 2020: %s if the five plug-in CNG hybrids coded EL are counted, %s if not."
             % (
@@ -992,7 +992,7 @@ def build_fleet_totals():
                             quote="count of vehicleId with dateIni <= date < dateEnd, by fuelType (EL, H, GN)",
                             published_date="",
                             accessed_date=ACCESSED,
-                            raw_file="vehicles.csv (same bytes as pipeline/data_raw/fleet/vehicles.csv)",
+                            raw_file="vehicles.csv (same bytes as pipeline/evidence/data_raw/fleet/vehicles.csv)",
                             notes="Reconciliation row. " + snap_notes[r["as_of_date"]],
                             **{"class": "D"},
                         )
@@ -2355,7 +2355,7 @@ def build_hydrogen():
         source_url="https://datos.emtmadrid.es/api/3/action/package_show?id=historico-de-flota-de-autobuses",
         published_date="",
         accessed_date=ACCESSED,
-        raw_file="vehicles.csv (same bytes as pipeline/data_raw/fleet/vehicles.csv)",
+        raw_file="vehicles.csv (same bytes as pipeline/evidence/data_raw/fleet/vehicles.csv)",
     )
     D = [
         (
@@ -2495,7 +2495,7 @@ def build_assumptions(ef, hist, ze_peak):
             "D",
             "https://datos.emtmadrid.es/api/3/action/package_show?id=historico-de-flota-de-autobuses",
             "Explains why 'Principales cifras' (2,150) and the tender note (2,215) differ from the baseline; needed in the report.",
-            "Recount the register on each date (pipeline/research/fleet_register_snapshots.csv).",
+            "Recount the register on each date (pipeline/evidence/tables/fleet_register_snapshots.csv).",
             "M7, M12",
             "supported: the three totals are reproduced exactly from EMT's own register",
         ),
@@ -2574,7 +2574,7 @@ def build_assumptions(ef, hist, ze_peak):
             "Sets natural retirements in S0 and the number of CNG buses S1 retires early (brief asks the report to discuss it).",
             "Run 13 and 15 years. At 13 years the last CNG bus (entered 2023) leaves in 2036; at 15 years in 2038.",
             "M12, M14",
-            "derived from EMT's register (pipeline/research/fleet_cng_retirement_age.csv)",
+            "derived from EMT's register (pipeline/evidence/tables/fleet_cng_retirement_age.csv)",
         ),
         (
             "buses_per_charging_point",
@@ -2678,7 +2678,7 @@ def build_assumptions(ef, hist, ze_peak):
         "research-fleet.csv",
         cols,
         rows,
-        folder=os.path.join(ROOT, "pipeline", "gates", "assumptions"),
+        folder=os.path.join(ROOT, "pipeline", "register", "assumptions"),
     )
     return pace_a, pace_b, ze25
 

@@ -1,11 +1,11 @@
 """src-madrid: re-check the live portal against the saved snapshots (no data files are overwritten).
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_recheck.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_recheck.py
 For each EMT dataset it calls CKAN package_show and compares resource names, sizes and modification
 times with the snapshot saved by src_madrid_download.py. For the two feed URLs and the REE annual
 request it compares size / sha256 with the file on disk. Appends one record per run to
-pipeline/data_raw/_recheck_log.json. Responses are parsed as JSON text only.
+pipeline/evidence/data_raw/_recheck_log.json. Responses are parsed as JSON text only.
 """
 
 import datetime as dt
@@ -16,9 +16,9 @@ import os
 import requests
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
 UA = {"User-Agent": "datathon-research-client/1.0"}
 CKAN = "https://datos.emtmadrid.es/api/3/action/package_show?id="
 PKG = [

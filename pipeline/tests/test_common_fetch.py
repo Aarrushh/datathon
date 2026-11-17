@@ -61,7 +61,7 @@ def web(monkeypatch):
 
 def log_rows(project):
     with open(
-        project / "pipeline" / "data_raw" / "fetch_log.csv",
+        project / "pipeline" / "evidence" / "data_raw" / "fetch_log.csv",
         newline="",
         encoding="utf-8",
     ) as handle:
@@ -69,7 +69,7 @@ def log_rows(project):
 
 
 def test_fetch_saves_the_raw_copy_and_logs_one_line_with_its_checksum(project, web):
-    dest = project / "pipeline" / "data_raw" / "source" / "table.csv"
+    dest = project / "pipeline" / "evidence" / "data_raw" / "source" / "table.csv"
     row = fetch("https://example.org/table.csv", dest)
     assert dest.read_bytes() == BODY
     assert row["downloaded"] is True
@@ -89,7 +89,7 @@ def test_fetch_saves_the_raw_copy_and_logs_one_line_with_its_checksum(project, w
     assert rows[0]["final_url"] == "https://example.org/final.csv"
     assert rows[0]["http_status"] == "200"
     assert rows[0]["bytes"] == str(len(BODY))
-    assert rows[0]["saved_as"] == "pipeline/data_raw/source/table.csv"
+    assert rows[0]["saved_as"] == "pipeline/evidence/data_raw/source/table.csv"
     assert rows[0]["sha256"] == hashlib.sha256(BODY).hexdigest()
     assert rows[0]["accessed_utc"].endswith("Z")
 
@@ -102,7 +102,9 @@ def test_fetch_keeps_an_existing_raw_copy(project, web):
     assert row["downloaded"] is False
     assert row["sha256"] == hashlib.sha256(b"older copy").hexdigest()
     assert web["calls"] == []
-    assert not (project / "pipeline" / "data_raw" / "fetch_log.csv").exists()
+    assert not (
+        project / "pipeline" / "evidence" / "data_raw" / "fetch_log.csv"
+    ).exists()
 
 
 def test_fetch_replaces_an_existing_raw_copy_when_asked(project, web):

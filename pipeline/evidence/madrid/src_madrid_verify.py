@@ -1,10 +1,10 @@
 """src-madrid: independent re-check of the headline numbers quoted in the research notes.
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_verify.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_verify.py
 Uses only the standard library (csv, zipfile, json, math) so it does not share code paths with
-src_madrid_profile.py / src_madrid_refday.py (pandas). Read-only on pipeline/data_raw.
-Writes pipeline/research/src_madrid_verify.json and prints it.
+src_madrid_profile.py / src_madrid_refday.py (pandas). Read-only on pipeline/evidence/data_raw.
+Writes pipeline/evidence/tables/src_madrid_verify.json and prints it.
 Downloads are untrusted data: parsed as text only, nothing is executed.
 """
 
@@ -18,10 +18,10 @@ import zipfile
 from collections import defaultdict
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
-OUT = os.path.join(ROOT, "pipeline", "research", "src_madrid_verify.json")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
+OUT = os.path.join(ROOT, "pipeline", "evidence", "tables", "src_madrid_verify.json")
 GTFS_REF = "2026-11-18"
 SUPPLY_REF = "2026-09-30"
 WD = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]

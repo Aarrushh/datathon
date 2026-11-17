@@ -1,7 +1,7 @@
 """Feed usability check inside the mandated perimeter of each peer feed. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_perimeter_stats.py CITY DATE[,DATE...] OUT_CSV
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_perimeter_stats.py CITY DATE[,DATE...] OUT_CSV
 
 CITY: helsinki | berlin | brussels | paris_A | paris_B
 For each date it appends one row to OUT_CSV with: active routes, distinct route_short_name,
@@ -23,7 +23,7 @@ from collections import Counter, defaultdict
 
 csv.field_size_limit(10**9)
 DOW = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
-BASE = "pipeline/data_raw/peers/"
+BASE = "pipeline/evidence/data_raw/peers/"
 FEEDS = {
     "helsinki": BASE + "helsinki/hsl.zip",
     "berlin": BASE + "berlin/vbb_gtfs.zip",
@@ -31,7 +31,7 @@ FEEDS = {
     "paris_A": BASE + "paris/IDFM-gtfs.zip",
     "paris_B": BASE + "paris/IDFM-gtfs.zip",
 }
-PARIS_LIST = "pipeline/research/peer_paris_ratp_lines_20251231.csv"
+PARIS_LIST = "pipeline/evidence/tables/peer_paris_ratp_lines_20251231.csv"
 COLS = [
     "city",
     "date",

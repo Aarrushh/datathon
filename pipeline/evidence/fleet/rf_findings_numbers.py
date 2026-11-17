@@ -1,10 +1,10 @@
 """research-fleet: numbers quoted in fleet_findings.md and hydrogen_baseline.md.
 
 Usage (from the project root):
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/rf_findings_numbers.py
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/fleet/rf_findings_numbers.py
 
-Reads only tables already built by research-fleet in pipeline/research/ and the team line dataset.
-Writes pipeline/research/s0_pace_options.csv (zero-emission stock per year under four S0 options).
+Reads only tables already built by research-fleet in pipeline/evidence/tables/ and the team line dataset.
+Writes pipeline/evidence/tables/s0_pace_options.csv (zero-emission stock per year under four S0 options).
 Everything here is derived (class D) from the register counts, or an assumption (class A) where a pace is chosen.
 This is a proposal for NB2 (model M12), not the ledger itself.
 """
@@ -16,9 +16,9 @@ import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-R = os.path.join(ROOT, "pipeline", "research")
+R = os.path.join(ROOT, "pipeline", "evidence", "tables")
 
 
 def read(name):

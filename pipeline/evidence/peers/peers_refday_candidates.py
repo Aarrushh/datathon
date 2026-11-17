@@ -2,13 +2,13 @@
 Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_refday_candidates.py OUT_CSV
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_refday_candidates.py OUT_CSV
 
-Perimeter filters (documented in pipeline/research/peer_feed_notes.md):
+Perimeter filters (documented in pipeline/evidence/tables/peer_feed_notes.md):
     helsinki : every route with route_type 700-799 (HSL uses 701, 702, 704)
     berlin   : agency_id 796 (Berliner Verkehrsbetriebe) and route_type 700 or 3
     brussels : route_type 3 (single agency STIB/MIVB)
-    paris    : route_id listed in pipeline/research/peer_paris_ratp_lines_20251231.csv
+    paris    : route_id listed in pipeline/evidence/tables/peer_paris_ratp_lines_20251231.csv
                paris_A = rows with perimeter_variant A_epic_ratp (RATP itself on 31 Dec 2025)
                paris_B = A plus the two RATP Cap lots that started on 1 Nov 2025
 Zips are read as data only. stop_times is not read: km is M17 in NB3.
@@ -23,7 +23,7 @@ from collections import defaultdict
 
 csv.field_size_limit(10**9)
 DOW = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
-BASE = "pipeline/data_raw/peers/"
+BASE = "pipeline/evidence/data_raw/peers/"
 FEEDS = {
     "helsinki": BASE + "helsinki/hsl.zip",
     "berlin": BASE + "berlin/vbb_gtfs.zip",
@@ -31,7 +31,7 @@ FEEDS = {
     "paris_A": BASE + "paris/IDFM-gtfs.zip",
     "paris_B": BASE + "paris/IDFM-gtfs.zip",
 }
-PARIS_LIST = "pipeline/research/peer_paris_ratp_lines_20251231.csv"
+PARIS_LIST = "pipeline/evidence/tables/peer_paris_ratp_lines_20251231.csv"
 
 
 def rows(zf, name):

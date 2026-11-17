@@ -2,7 +2,7 @@
 Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_refday_scan.py CITY ZIP_PATH OUT_CSV [MAX_DAYS]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_refday_scan.py CITY ZIP_PATH OUT_CSV [MAX_DAYS]
 
 Output grain: city, date, weekday, agency_id, agency_name, route_type -> n_trips, n_routes.
 Used to pick a reference Tuesday/Wednesday and to document the perimeter filter.

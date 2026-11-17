@@ -1,7 +1,7 @@
 """Download one public file and print its size, sha256 and UTC time. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_download.py URL OUT_PATH
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_download.py URL OUT_PATH
 
 No login, no key. The download is saved as data and never executed.
 Prints one JSON line so the caller can copy the values into SOURCES_peers.csv.

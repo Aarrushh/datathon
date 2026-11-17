@@ -2,7 +2,7 @@
 Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_fetch_batch.py LIST_TSV LOG_CSV [CONTEXT]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_fetch_batch.py LIST_TSV LOG_CSV [CONTEXT]
 
 LIST_TSV: tab-separated, no header: out_path <TAB> url <TAB> regex (regex may be empty).
           out_path ending in .pdf is saved as binary and its text is written next to it

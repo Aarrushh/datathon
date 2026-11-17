@@ -1,8 +1,8 @@
 """Check public URLs without downloading the body. Label: research-peers.
 
 Usage:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_verify_urls.py head URL [URL ...]
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_verify_urls.py hrefs PAGE_URL REGEX
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_verify_urls.py head URL [URL ...]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/peers/peers_verify_urls.py hrefs PAGE_URL REGEX
 
 head  : opens each URL with a streamed GET, prints status, final URL, content-type,
         content-length and last-modified, then closes the connection.

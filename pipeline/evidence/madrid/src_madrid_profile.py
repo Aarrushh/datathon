@@ -1,9 +1,9 @@
 """src-madrid: profile the Madrid raw data (L0). Read-only on data_raw.
 
 Run from the project root:
-    pipeline/.venv/Scripts/python.exe -I pipeline/scripts/src_madrid_profile.py [section ...]
+    pipeline/.venv/Scripts/python.exe -I pipeline/evidence/madrid/src_madrid_profile.py [section ...]
 Sections: gtfs supply calendar lines ridership fleet   (default: all)
-Writes pipeline/research/data_profile_facts.json (merged across runs) and prints the facts.
+Writes pipeline/evidence/tables/data_profile_facts.json (merged across runs) and prints the facts.
 Downloads are untrusted data: files are parsed as CSV/JSON text only, nothing is executed.
 Code is written to run on pandas 2 and pandas 3.
 """
@@ -18,10 +18,10 @@ import numpy as np
 import pandas as pd
 
 ROOT = os.path.abspath(
-    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 )
-RAW = os.path.join(ROOT, "pipeline", "data_raw")
-OUT = os.path.join(ROOT, "pipeline", "research", "data_profile_facts.json")
+RAW = os.path.join(ROOT, "pipeline", "evidence", "data_raw")
+OUT = os.path.join(ROOT, "pipeline", "evidence", "tables", "data_profile_facts.json")
 FACTS = {}
 
 
@@ -279,10 +279,12 @@ def profile_supply():
     )
     day["dow"] = pd.to_datetime(day.date).dt.day_of_week
     day.to_csv(
-        os.path.join(ROOT, "pipeline", "research", "supply_daily_summary_2026.csv"),
+        os.path.join(
+            ROOT, "pipeline", "evidence", "tables", "supply_daily_summary_2026.csv"
+        ),
         index=False,
     )
-    F["daily_summary_file"] = "pipeline/research/supply_daily_summary_2026.csv"
+    F["daily_summary_file"] = "pipeline/evidence/tables/supply_daily_summary_2026.csv"
     F["daily_summary_rows"] = int(len(day))
     tw = day[day.dow.isin([1, 2]) & (day.TipoDiaMo == "LA")]
     F["tue_wed_LA_days_2026"] = int(len(tw))
@@ -410,9 +412,10 @@ def profile_lines():
     gt = FACTS_GTFS_ROUTES()
     dep["in_gtfs_tue_wed"] = dep.line.isin(gt)
     dep.to_csv(
-        os.path.join(ROOT, "pipeline", "research", "lines_depot_codes.csv"), index=False
+        os.path.join(ROOT, "pipeline", "evidence", "tables", "lines_depot_codes.csv"),
+        index=False,
     )
-    F["depot_table_file"] = "pipeline/research/lines_depot_codes.csv"
+    F["depot_table_file"] = "pipeline/evidence/tables/lines_depot_codes.csv"
     F["depot_table_rows"] = int(len(dep))
     F["lines_with_more_than_one_depo_code"] = dep[
         dep.depo_all.str.contains("|", regex=False)
@@ -564,7 +567,9 @@ def profile_ridership():
         .reset_index()
     )
     daily.to_csv(
-        os.path.join(ROOT, "pipeline", "research", "ridership_daily_summary_2026.csv"),
+        os.path.join(
+            ROOT, "pipeline", "evidence", "tables", "ridership_daily_summary_2026.csv"
+        ),
         index=False,
     )
     F["2026demdialineafranjaanual.csv"]["lines_last_day"] = int(
