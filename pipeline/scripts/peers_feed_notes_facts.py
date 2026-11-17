@@ -3,17 +3,24 @@ Prints, per feed: files and sizes, agencies, route_type counts, feed_info, calen
 shape_dist_traveled presence and sample values in shapes.txt and stop_times.txt header.
 Usage: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/peers_feed_notes_facts.py
 """
+
 import csv, io, zipfile, os
 from collections import Counter
 
 csv.field_size_limit(10**9)
 B = "pipeline/data_raw/peers/"
-F = {"helsinki": B + "helsinki/hsl.zip", "berlin": B + "berlin/vbb_gtfs.zip",
-     "brussels": B + "brussels/stib_gtfs.zip", "paris": B + "paris/IDFM-gtfs.zip"}
+F = {
+    "helsinki": B + "helsinki/hsl.zip",
+    "berlin": B + "berlin/vbb_gtfs.zip",
+    "brussels": B + "brussels/stib_gtfs.zip",
+    "paris": B + "paris/IDFM-gtfs.zip",
+}
 
 
 def rd(zf, n):
-    return csv.DictReader(io.TextIOWrapper(zf.open(n), encoding="utf-8-sig", newline=""))
+    return csv.DictReader(
+        io.TextIOWrapper(zf.open(n), encoding="utf-8-sig", newline="")
+    )
 
 
 for city, p in F.items():
@@ -22,14 +29,30 @@ for city, p in F.items():
     print("=====", city, os.path.getsize(p), "bytes")
     print("files:", [(i.filename, i.file_size) for i in zf.infolist()])
     ag = list(rd(zf, "agency.txt"))
-    print("agencies:", len(ag), [(a.get("agency_id"), a.get("agency_name")) for a in ag][:12])
+    print(
+        "agencies:",
+        len(ag),
+        [(a.get("agency_id"), a.get("agency_name")) for a in ag][:12],
+    )
     rt = Counter()
     for r in rd(zf, "routes.txt"):
         rt[(r.get("agency_id"), r.get("route_type"))] += 1
     if city in ("berlin", "paris"):
-        print("routes by (agency,type) for bus types, top:",
-              [(k, v) for k, v in rt.most_common() if k[1] in ("3", "700", "702", "704")][:8])
-        print("bvg-like agency:", [a for a in ag if "BVG" in a.get("agency_name", "") or "RATP" in a.get("agency_name", "")][:5])
+        print(
+            "routes by (agency,type) for bus types, top:",
+            [(k, v) for k, v in rt.most_common() if k[1] in ("3", "700", "702", "704")][
+                :8
+            ],
+        )
+        print(
+            "bvg-like agency:",
+            [
+                a
+                for a in ag
+                if "BVG" in a.get("agency_name", "")
+                or "RATP" in a.get("agency_name", "")
+            ][:5],
+        )
     else:
         print("routes by (agency,type):", rt.most_common(12))
     if "feed_info.txt" in names:

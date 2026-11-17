@@ -1,9 +1,10 @@
 """Run a tool that is installed in the project environment (pipeline/.venv), on any computer.
 
-    python pipeline/run/tool.py pytest pipeline/tests -q
-    python pipeline/run/tool.py ruff format --check pipeline
-    python pipeline/run/tool.py lint-imports
+python pipeline/run/tool.py pytest pipeline/tests -q
+python pipeline/run/tool.py ruff format --check pipeline
+python pipeline/run/tool.py lint-imports
 """
+
 import subprocess
 import sys
 from pathlib import Path

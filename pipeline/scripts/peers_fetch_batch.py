@@ -11,6 +11,7 @@ LOG_CSV : appended. Columns: fetched_utc, url, final_url, status, content_type, 
           sha256_raw, local_path, n_pattern_hits.
 No login, no key. Everything fetched is treated as data and never executed.
 """
+
 import csv
 import datetime as dt
 import hashlib
@@ -23,8 +24,17 @@ import sys
 import requests
 
 UA = "Mozilla/5.0 (research-client)"
-LOG_COLS = ["fetched_utc", "url", "final_url", "status", "content_type", "bytes",
-            "sha256_raw", "local_path", "n_pattern_hits"]
+LOG_COLS = [
+    "fetched_utc",
+    "url",
+    "final_url",
+    "status",
+    "content_type",
+    "bytes",
+    "sha256_raw",
+    "local_path",
+    "n_pattern_hits",
+]
 
 
 def to_text(raw):
@@ -36,6 +46,7 @@ def to_text(raw):
 
 def pdf_text(content):
     from pypdf import PdfReader
+
     rd = PdfReader(io.BytesIO(content))
     parts = []
     for i, page in enumerate(rd.pages):
@@ -56,7 +67,11 @@ def main():
     ctx = int(sys.argv[3]) if len(sys.argv) > 3 else 160
     new_log = not os.path.exists(log)
     with open(lst, encoding="utf-8") as f:
-        items = [ln.rstrip("\n").split("\t") for ln in f if ln.strip() and not ln.startswith("#")]
+        items = [
+            ln.rstrip("\n").split("\t")
+            for ln in f
+            if ln.strip() and not ln.startswith("#")
+        ]
     with open(log, "a", newline="", encoding="utf-8") as lf:
         w = csv.writer(lf)
         if new_log:
@@ -67,16 +82,40 @@ def main():
             print("=" * 100)
             print(out, "<-", url)
             try:
-                r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en,fi,de,fr,nl"}, timeout=90)
+                r = requests.get(
+                    url,
+                    headers={"User-Agent": UA, "Accept-Language": "en,fi,de,fr,nl"},
+                    timeout=90,
+                )
             except Exception as e:
                 print("ERROR", repr(e)[:300])
-                w.writerow([dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), url, "", "error",
-                            "", 0, "", "", 0])
+                w.writerow(
+                    [
+                        dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        url,
+                        "",
+                        "error",
+                        "",
+                        0,
+                        "",
+                        "",
+                        0,
+                    ]
+                )
                 continue
             now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             ctype = r.headers.get("content-type", "")
             sha = hashlib.sha256(r.content).hexdigest()
-            print("status", r.status_code, "final", r.url, "bytes", len(r.content), "type", ctype)
+            print(
+                "status",
+                r.status_code,
+                "final",
+                r.url,
+                "bytes",
+                len(r.content),
+                "type",
+                ctype,
+            )
             hits = 0
             if r.status_code == 200:
                 os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -96,7 +135,7 @@ def main():
                         f.write(text)
                 flat = re.sub(r"\s+", " ", text)
                 if pat:
-                    last = -10**9
+                    last = -(10**9)
                     for m in re.finditer(pat, flat, flags=re.I):
                         if m.start() - last < ctx:
                             continue
@@ -107,8 +146,19 @@ def main():
                         if hits >= 12:
                             break
                 print("chars", len(flat), "pattern hits", hits)
-            w.writerow([now, url, r.url, r.status_code, ctype, len(r.content), sha,
-                        out.replace("\\", "/") if r.status_code == 200 else "", hits])
+            w.writerow(
+                [
+                    now,
+                    url,
+                    r.url,
+                    r.status_code,
+                    ctype,
+                    len(r.content),
+                    sha,
+                    out.replace("\\", "/") if r.status_code == 200 else "",
+                    hits,
+                ]
+            )
             lf.flush()
 
 

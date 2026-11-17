@@ -6,6 +6,7 @@ Usage:
 For each depot it searches 700 m around a seed point (the map link on EMT's own facilities page)
 for features that look like a bus depot, and saves the raw answer. Prints centre and bounding box.
 """
+
 import json
 import os
 import sys
@@ -64,20 +65,51 @@ def main():
         print("==", depot, "| endpoint:", url)
         if data is None:
             continue
-        with open(os.path.join(out_dir, "overpass_site_%s.json" % depot.replace(" ", "_")), "w", encoding="utf-8") as f:
+        with open(
+            os.path.join(out_dir, "overpass_site_%s.json" % depot.replace(" ", "_")),
+            "w",
+            encoding="utf-8",
+        ) as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         for el in data.get("elements", []):
             t = el.get("tags", {})
             c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
             b = el.get("bounds", {})
-            keep = {k: v for k, v in t.items() if k in (
-                "name", "operator", "amenity", "landuse", "industrial", "building", "addr:street",
-                "addr:housenumber", "highway", "public_transport", "disused", "construction")}
-            print("   %s/%s | centre %.6f, %.6f | bbox %s | %s" % (
-                el["type"], el["id"], c.get("lat") or 0, c.get("lon") or 0,
-                ("%.5f,%.5f..%.5f,%.5f" % (b["minlat"], b["minlon"], b["maxlat"], b["maxlon"])) if b else "-",
-                keep,
-            ))
+            keep = {
+                k: v
+                for k, v in t.items()
+                if k
+                in (
+                    "name",
+                    "operator",
+                    "amenity",
+                    "landuse",
+                    "industrial",
+                    "building",
+                    "addr:street",
+                    "addr:housenumber",
+                    "highway",
+                    "public_transport",
+                    "disused",
+                    "construction",
+                )
+            }
+            print(
+                "   %s/%s | centre %.6f, %.6f | bbox %s | %s"
+                % (
+                    el["type"],
+                    el["id"],
+                    c.get("lat") or 0,
+                    c.get("lon") or 0,
+                    (
+                        "%.5f,%.5f..%.5f,%.5f"
+                        % (b["minlat"], b["minlon"], b["maxlat"], b["maxlon"])
+                    )
+                    if b
+                    else "-",
+                    keep,
+                )
+            )
         time.sleep(3)
 
 

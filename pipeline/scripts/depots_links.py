@@ -6,6 +6,7 @@ Usage:
 Prints each distinct href / action / src value, with the visible link text when there is one.
 If filter substrings are given, only links containing at least one of them are printed.
 """
+
 import sys
 from html.parser import HTMLParser
 

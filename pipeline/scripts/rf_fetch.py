@@ -7,6 +7,7 @@ Writes OUT_DIR/NAME.<ext> (raw bytes, untouched) and OUT_DIR/NAME.txt (visible t
 extracted text for PDF). Appends one row to pipeline/data_raw/rf_fetch_log.csv.
 Nothing downloaded is ever executed. No login, no API key.
 """
+
 import csv
 import datetime as dt
 import io
@@ -18,10 +19,27 @@ from html.parser import HTMLParser
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+)
 SKIP = {"script", "style", "noscript", "svg", "head"}
-BLOCK = {"p", "div", "br", "li", "tr", "h1", "h2", "h3", "h4", "h5", "td", "th", "article", "section"}
+BLOCK = {
+    "p",
+    "div",
+    "br",
+    "li",
+    "tr",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "td",
+    "th",
+    "article",
+    "section",
+}
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, "..", "data_raw", "rf_fetch_log.csv")
 
@@ -58,6 +76,7 @@ def html_to_text(html):
 
 def pdf_to_text(path):
     from pypdf import PdfReader
+
     out = []
     for n, page in enumerate(PdfReader(path).pages, start=1):
         try:
@@ -76,20 +95,51 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     tmp = os.path.join(tempfile.gettempdir(), "rf_fetch_%d.tmp" % os.getpid())
     if plain:
-        cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", "120", "-o", tmp,
-               "-H", "User-Agent: research-fetch/1.0 (student datathon; public documents only)",
-               "-H", "Accept-Language: es-ES,es;q=0.9,en;q=0.8",
-               "-w", "%{http_code}|%{content_type}|%{url_effective}", url]
+        cmd = [
+            "curl",
+            "-sS",
+            "-L",
+            "--compressed",
+            "--max-time",
+            "120",
+            "-o",
+            tmp,
+            "-H",
+            "User-Agent: research-fetch/1.0 (student datathon; public documents only)",
+            "-H",
+            "Accept-Language: es-ES,es;q=0.9,en;q=0.8",
+            "-w",
+            "%{http_code}|%{content_type}|%{url_effective}",
+            url,
+        ]
     else:
-        cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", "120", "-o", tmp,
-               "-H", "User-Agent: " + UA,
-               "-H", "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-               "-H", "Accept-Language: es-ES,es;q=0.9,en;q=0.8",
-               "-H", "Upgrade-Insecure-Requests: 1",
-               "-H", "Sec-Fetch-Dest: document",
-               "-H", "Sec-Fetch-Mode: navigate",
-               "-H", "Sec-Fetch-Site: none",
-               "-w", "%{http_code}|%{content_type}|%{url_effective}", url]
+        cmd = [
+            "curl",
+            "-sS",
+            "-L",
+            "--compressed",
+            "--max-time",
+            "120",
+            "-o",
+            tmp,
+            "-H",
+            "User-Agent: " + UA,
+            "-H",
+            "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "-H",
+            "Accept-Language: es-ES,es;q=0.9,en;q=0.8",
+            "-H",
+            "Upgrade-Insecure-Requests: 1",
+            "-H",
+            "Sec-Fetch-Dest: document",
+            "-H",
+            "Sec-Fetch-Mode: navigate",
+            "-H",
+            "Sec-Fetch-Site: none",
+            "-w",
+            "%{http_code}|%{content_type}|%{url_effective}",
+            url,
+        ]
     try:
         res = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
         status, ctype, final = (res.stdout.strip().split("|") + ["", "", ""])[:3]
@@ -131,7 +181,9 @@ def main():
             except Exception as exc:
                 txt = "pdf text extraction failed: %s" % exc
         if txt is not None:
-            with open(os.path.join(out_dir, name + ".txt"), "w", encoding="utf-8") as fh:
+            with open(
+                os.path.join(out_dir, name + ".txt"), "w", encoding="utf-8"
+            ) as fh:
                 fh.write(txt)
     if os.path.exists(tmp):
         os.remove(tmp)
@@ -139,9 +191,28 @@ def main():
     with open(LOG, "a", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh)
         if new:
-            w.writerow(["accessed_utc", "url", "final_url", "http_status", "content_type", "bytes", "saved_as"])
-        w.writerow([dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), url, final, status, ctype,
-                    len(body), saved.replace("\\", "/")])
+            w.writerow(
+                [
+                    "accessed_utc",
+                    "url",
+                    "final_url",
+                    "http_status",
+                    "content_type",
+                    "bytes",
+                    "saved_as",
+                ]
+            )
+        w.writerow(
+            [
+                dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                url,
+                final,
+                status,
+                ctype,
+                len(body),
+                saved.replace("\\", "/"),
+            ]
+        )
     print(status, ctype, len(body), saved)
 
 

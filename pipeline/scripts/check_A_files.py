@@ -1,4 +1,5 @@
 """Gate A check: raw downloads (size, sha256), GTFS contents, outputs exist with columns."""
+
 import csv, hashlib, os, sys, zipfile, io, json
 import pandas as pd
 
@@ -36,9 +37,16 @@ for src in ("SOURCES.csv", "SOURCES_peers.csv"):
         s = sha(p)
         ok_b = str(b) == str(r["bytes"]).split(".")[0]
         ok_s = s == str(r["sha256"]).strip().lower()
-        res.append((lp, "ok" if ok_b and ok_s else f"MISMATCH bytes={b} vs {r['bytes']} sha_ok={ok_s}"))
+        res.append(
+            (
+                lp,
+                "ok"
+                if ok_b and ok_s
+                else f"MISMATCH bytes={b} vs {r['bytes']} sha_ok={ok_s}",
+            )
+        )
     bad = [x for x in res if x[1] != "ok"]
-    print(f"{src}: {len(res)} rows, {len(res)-len(bad)} ok")
+    print(f"{src}: {len(res)} rows, {len(res) - len(bad)} ok")
     for x in bad:
         print("   ", x)
 
@@ -51,8 +59,19 @@ for z in ("transitemt.zip", "gtfs_emt.zip"):
         print(z, "files:", names)
         print("   missing standard:", [s for s in std if s not in names])
         cal = pd.read_csv(zf.open("calendar.txt"), dtype=str)
-        print("   calendar rows", len(cal), "start", cal.start_date.min(), "end", cal.end_date.max())
-        fi = pd.read_csv(zf.open("feed_info.txt"), dtype=str) if "feed_info.txt" in names else None
+        print(
+            "   calendar rows",
+            len(cal),
+            "start",
+            cal.start_date.min(),
+            "end",
+            cal.end_date.max(),
+        )
+        fi = (
+            pd.read_csv(zf.open("feed_info.txt"), dtype=str)
+            if "feed_info.txt" in names
+            else None
+        )
         if fi is not None:
             print("   feed_info:", fi.to_dict("records"))
 
@@ -80,12 +99,28 @@ for f, cols in need.items():
     df = pd.read_csv(p, dtype=str)
     miss = [c for c in cols.split(",") if c not in df.columns]
     print(f"{f}: rows={len(df)} missing_cols={miss}")
-for f in ["research/data_profile.md", "research/reference_day.md", "research/electricity_factor.md",
-          "research/las_tablas.md", "research/depot_findings.md", "research/hydrogen_baseline.md",
-          "research/fleet_findings.md", "research/peer_feed_notes.md", "research/peer_findings.md"]:
+for f in [
+    "research/data_profile.md",
+    "research/reference_day.md",
+    "research/electricity_factor.md",
+    "research/las_tablas.md",
+    "research/depot_findings.md",
+    "research/hydrogen_baseline.md",
+    "research/fleet_findings.md",
+    "research/peer_feed_notes.md",
+    "research/peer_findings.md",
+]:
     p = os.path.join(P, f)
-    print(f, "exists" if os.path.exists(p) else "MISSING", os.path.getsize(p) if os.path.exists(p) else "")
-cols = "variable,value_or_range,class,evidence_url,why_it_matters,sensitivity_check,model,status".split(",")
+    print(
+        f,
+        "exists" if os.path.exists(p) else "MISSING",
+        os.path.getsize(p) if os.path.exists(p) else "",
+    )
+cols = "variable,value_or_range,class,evidence_url,why_it_matters,sensitivity_check,model,status".split(
+    ","
+)
 for f in os.listdir(os.path.join(P, "gates", "assumptions")):
     df = pd.read_csv(os.path.join(P, "gates", "assumptions", f), dtype=str)
-    print("assumptions", f, len(df), "missing", [c for c in cols if c not in df.columns])
+    print(
+        "assumptions", f, len(df), "missing", [c for c in cols if c not in df.columns]
+    )

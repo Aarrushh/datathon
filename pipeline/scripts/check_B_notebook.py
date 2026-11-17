@@ -1,11 +1,20 @@
 """Gate B check: NB1 notebook structure, execution, errors, secrets, Colab first cell."""
+
 import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-nb = json.loads((ROOT / "pipeline/notebooks/NB1_lines_fleet.ipynb").read_text(encoding="utf-8"))
+nb = json.loads(
+    (ROOT / "pipeline/notebooks/NB1_lines_fleet.ipynb").read_text(encoding="utf-8")
+)
 cells = nb["cells"]
-print("cells", len(cells), "nbformat", nb.get("nbformat"), nb.get("metadata", {}).get("kernelspec"))
+print(
+    "cells",
+    len(cells),
+    "nbformat",
+    nb.get("nbformat"),
+    nb.get("metadata", {}).get("kernelspec"),
+)
 types = [c["cell_type"] for c in cells]
 print("markdown", types.count("markdown"), "code", types.count("code"))
 # alternation: longest run of consecutive code cells
@@ -54,4 +63,8 @@ print("=== first code cell ===")
 print("".join(first_code["source"]))
 print("=== first code output ===")
 for o in first_code.get("outputs", []):
-    print("".join(o.get("text", "")) if "text" in o else o.get("data", {}).get("text/plain", ""))
+    print(
+        "".join(o.get("text", ""))
+        if "text" in o
+        else o.get("data", {}).get("text/plain", "")
+    )

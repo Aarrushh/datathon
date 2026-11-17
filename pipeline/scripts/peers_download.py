@@ -6,6 +6,7 @@ Usage:
 No login, no key. The download is saved as data and never executed.
 Prints one JSON line so the caller can copy the values into SOURCES_peers.csv.
 """
+
 import datetime as dt
 import hashlib
 import json
@@ -38,7 +39,9 @@ def main():
             "local_path": out.replace("\\", "/"),
             "bytes": n,
             "sha256": h.hexdigest(),
-            "downloaded_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "downloaded_utc": dt.datetime.now(dt.timezone.utc).strftime(
+                "%Y-%m-%dT%H:%M:%SZ"
+            ),
         }
     print(json.dumps(info))
 

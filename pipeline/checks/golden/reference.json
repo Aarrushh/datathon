@@ -1,0 +1,3925 @@
+{
+ "groups": {
+  "files": {
+   "File_1.csv": {
+    "sha256": "94b86668890c70789429993a187fa1fbf102a25b14f4a94e060d06803516349c",
+    "bytes": 3564,
+    "key_numbers": {
+     "rows": 5,
+     "column_names": [
+      "city",
+      "operator",
+      "reference_date",
+      "n_bus_lines",
+      "daily_bus_km",
+      "fleet_total",
+      "ze_fleet",
+      "ze_share_pct",
+      "fleet_data_year",
+      "ze_target_year",
+      "charging_model",
+      "energy_full_bev_mwh_day",
+      "grid_co2_g_kwh",
+      "source_urls"
+     ],
+     "columns": {
+      "city": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "operator": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "reference_date": {
+       "kind": "text",
+       "filled": 5,
+       "different": 1
+      },
+      "n_bus_lines": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "1195",
+       "min": "53",
+       "max": "390"
+      },
+      "daily_bus_km": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "1540089.68",
+       "min": "96576.95",
+       "max": "523071.2"
+      },
+      "fleet_total": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "10608",
+       "min": "862",
+       "max": "4700"
+      },
+      "ze_fleet": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2532",
+       "min": "93",
+       "max": "1100"
+      },
+      "ze_share_pct": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "119.2",
+       "min": "10.8",
+       "max": "46"
+      },
+      "fleet_data_year": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "10125",
+       "min": "2025",
+       "max": "2025"
+      },
+      "ze_target_year": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "6100",
+       "min": "2030",
+       "max": "2035"
+      },
+      "charging_model": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "energy_full_bev_mwh_day": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2002.117",
+       "min": "125.55",
+       "max": "679.993"
+      },
+      "grid_co2_g_kwh": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "618.4",
+       "min": "24",
+       "max": "291"
+      },
+      "source_urls": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      }
+     }
+    }
+   },
+   "File_2.csv": {
+    "sha256": "528540e8e7faadca4d262a65130d1db8e6ffcb2e935b0b6786f300f1cad3673c",
+    "bytes": 17170,
+    "key_numbers": {
+     "rows": 234,
+     "column_names": [
+      "line_id",
+      "daily_km",
+      "peak_buses",
+      "km_per_bus_day",
+      "bus_type",
+      "energy_kwh_bus_day",
+      "charging_strategy",
+      "depot_name",
+      "priority_rank",
+      "electrification_year",
+      "co2_avoided_t_year"
+     ],
+     "columns": {
+      "line_id": {
+       "kind": "text",
+       "filled": 234,
+       "different": 234
+      },
+      "daily_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "338944.68",
+       "min": "41.208",
+       "max": "4351.425"
+      },
+      "peak_buses": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2000",
+       "min": "1",
+       "max": "29"
+      },
+      "km_per_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "39582.402",
+       "min": "41.208",
+       "max": "484.042"
+      },
+      "bus_type": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "energy_kwh_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "51901.522",
+       "min": "53.57",
+       "max": "629.255"
+      },
+      "charging_strategy": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 234,
+       "different": 5
+      },
+      "priority_rank": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "27495",
+       "min": "1",
+       "max": "234"
+      },
+      "electrification_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "474513",
+       "min": "2025",
+       "max": "2030"
+      },
+      "co2_avoided_t_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "137910.72",
+       "min": "16.509",
+       "max": "2193.327"
+      }
+     }
+    }
+   },
+   "File_3.csv": {
+    "sha256": "9fa0e7c3b5c74ba7e6b6e0a324ca89a14bc8196652a495582244aa521decc023",
+    "bytes": 612,
+    "key_numbers": {
+     "rows": 5,
+     "column_names": [
+      "depot_name",
+      "latitude",
+      "longitude",
+      "n_lines_assigned",
+      "buses_assigned",
+      "night_energy_mwh",
+      "peak_mw_unmanaged",
+      "peak_mw_managed",
+      "connection_mw_estimate",
+      "connection_evidence",
+      "readiness_status",
+      "conversion_year"
+     ],
+     "columns": {
+      "depot_name": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "latitude": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "202.129863",
+       "min": "40.37192",
+       "max": "40.483769"
+      },
+      "longitude": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "-18.378769",
+       "min": "-3.724516",
+       "max": "-3.64627"
+      },
+      "n_lines_assigned": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "234",
+       "min": "37",
+       "max": "53"
+      },
+      "buses_assigned": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2000",
+       "min": "297",
+       "max": "510"
+      },
+      "night_energy_mwh": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "447.143",
+       "min": "72.32",
+       "max": "113.772"
+      },
+      "peak_mw_unmanaged": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "200",
+       "min": "29.7",
+       "max": "51"
+      },
+      "peak_mw_managed": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "70.974",
+       "min": "11.479",
+       "max": "18.059"
+      },
+      "connection_mw_estimate": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "50.935",
+       "min": "2.65",
+       "max": "20"
+      },
+      "connection_evidence": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "readiness_status": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "conversion_year": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "10144",
+       "min": "2027",
+       "max": "2030"
+      }
+     }
+    }
+   },
+   "File_4.csv": {
+    "sha256": "6e3d4191d60015c93a7e67196fb5cb661aa7a8cb04b9506e4803cd094de52ff5",
+    "bytes": 1605,
+    "key_numbers": {
+     "rows": 20,
+     "column_names": [
+      "year",
+      "scenario",
+      "fleet_total",
+      "n_bev",
+      "n_h2",
+      "n_cng",
+      "ze_share_pct",
+      "electricity_mwh",
+      "cng_t",
+      "co2_t",
+      "co2_avoided_t",
+      "capex_meur"
+     ],
+     "columns": {
+      "year": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "40610",
+       "min": "2026",
+       "max": "2035"
+      },
+      "scenario": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "10",
+       "min": "0",
+       "max": "1"
+      },
+      "fleet_total": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "44200",
+       "min": "2210",
+       "max": "2210"
+      },
+      "n_bev": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "27107",
+       "min": "522",
+       "max": "2200"
+      },
+      "n_h2": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "200",
+       "min": "10",
+       "max": "10"
+      },
+      "n_cng": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "16893",
+       "min": "0",
+       "max": "1678"
+      },
+      "ze_share_pct": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "1235.6",
+       "min": "24.1",
+       "max": "100"
+      },
+      "electricity_mwh": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2263298.194",
+       "min": "40001.283",
+       "max": "180235.383"
+      },
+      "cng_t": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "418208.554",
+       "min": "0",
+       "max": "43729.888"
+      },
+      "co2_t": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "1410872.718",
+       "min": "19536.238",
+       "max": "126211.052"
+      },
+      "co2_avoided_t": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "1197339.309",
+       "min": "4199.549",
+       "max": "110874.364"
+      },
+      "capex_meur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2197.26",
+       "min": "0",
+       "max": "350.15"
+      }
+     }
+    }
+   }
+  },
+  "handoff": {
+   "depot_alloc.csv": {
+    "sha256": "ee5ba6ffa19aacbce807a99a9ceed052daab7e2eeb06f74d783cd6b3358819c0",
+    "bytes": 7647,
+    "key_numbers": {
+     "rows": 234,
+     "column_names": [
+      "line_id",
+      "depot_name",
+      "depot_alt_rule",
+      "deadhead_km_est"
+     ],
+     "columns": {
+      "line_id": {
+       "kind": "text",
+       "filled": 234,
+       "different": 234
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 234,
+       "different": 5
+      },
+      "depot_alt_rule": {
+       "kind": "text",
+       "filled": 234,
+       "different": 5
+      },
+      "deadhead_km_est": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "22429.516",
+       "min": "7.319",
+       "max": "405.744"
+      }
+     }
+    }
+   },
+   "depots_model.csv": {
+    "sha256": "47377672430491979829cd68373735601acd7baec70adefda00345f79186ae06",
+    "bytes": 3009,
+    "key_numbers": {
+     "rows": 5,
+     "column_names": [
+      "depot_name",
+      "latitude",
+      "longitude",
+      "n_lines_assigned",
+      "buses_assigned",
+      "night_energy_mwh",
+      "peak_mw_unmanaged",
+      "peak_mw_managed",
+      "connection_mw_estimate",
+      "connection_evidence",
+      "readiness_status",
+      "connection_basis",
+      "connection_tariff_period",
+      "connection_url",
+      "connection_mw_23h",
+      "readiness_23h",
+      "chargers_used",
+      "connection_mw_chargers",
+      "readiness_chargers",
+      "gridnode_name",
+      "gridnode_spare_mw",
+      "connection_mw_gridnode",
+      "readiness_gridnode",
+      "connection_mw_low",
+      "readiness_low",
+      "connection_mw_high",
+      "readiness_high",
+      "connection_mw_announced_2030",
+      "readiness_announced_2030",
+      "buses_assigned_nearest",
+      "peak_mw_managed_nearest",
+      "readiness_nearest",
+      "buses_assigned_four_sites",
+      "peak_mw_managed_four_sites",
+      "readiness_four_sites",
+      "night_energy_mwh_opp_adjusted",
+      "peak_mw_managed_opp_adjusted",
+      "readiness_opp_adjusted",
+      "reserve_buses_alloc",
+      "buses_2021"
+     ],
+     "columns": {
+      "depot_name": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "latitude": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "202.129863",
+       "min": "40.37192",
+       "max": "40.483769"
+      },
+      "longitude": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "-18.378769",
+       "min": "-3.724516",
+       "max": "-3.64627"
+      },
+      "n_lines_assigned": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "234",
+       "min": "37",
+       "max": "53"
+      },
+      "buses_assigned": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2000",
+       "min": "297",
+       "max": "510"
+      },
+      "night_energy_mwh": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "447.143",
+       "min": "72.32",
+       "max": "113.772"
+      },
+      "peak_mw_unmanaged": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "200",
+       "min": "29.7",
+       "max": "51"
+      },
+      "peak_mw_managed": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "70.974",
+       "min": "11.479",
+       "max": "18.059"
+      },
+      "connection_mw_estimate": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "50.935",
+       "min": "2.65",
+       "max": "20"
+      },
+      "connection_evidence": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "readiness_status": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "connection_basis": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "connection_tariff_period": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "connection_url": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "connection_mw_23h": {
+       "kind": "number",
+       "filled": 4,
+       "sum": "23.23773",
+       "min": "1.175",
+       "max": "15.9"
+      },
+      "readiness_23h": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "chargers_used": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "728",
+       "min": "10",
+       "max": "320"
+      },
+      "connection_mw_chargers": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "42.224",
+       "min": "0.58",
+       "max": "18.56"
+      },
+      "readiness_chargers": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "gridnode_name": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "gridnode_spare_mw": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "14.93",
+       "min": "0",
+       "max": "7.59"
+      },
+      "connection_mw_gridnode": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "65.865",
+       "min": "3.235",
+       "max": "22.12"
+      },
+      "readiness_gridnode": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "connection_mw_low": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "27.7",
+       "min": "0",
+       "max": "15"
+      },
+      "readiness_low": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "connection_mw_high": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "73.5",
+       "min": "10.2",
+       "max": "20"
+      },
+      "readiness_high": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "connection_mw_announced_2030": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "55.7",
+       "min": "2.65",
+       "max": "20"
+      },
+      "readiness_announced_2030": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "buses_assigned_nearest": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2000",
+       "min": "144",
+       "max": "737"
+      },
+      "peak_mw_managed_nearest": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "70.976",
+       "min": "6.099",
+       "max": "24.548"
+      },
+      "readiness_nearest": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "buses_assigned_four_sites": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2000",
+       "min": "0",
+       "max": "779"
+      },
+      "peak_mw_managed_four_sites": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "70.975",
+       "min": "0",
+       "max": "27.528"
+      },
+      "readiness_four_sites": {
+       "kind": "text",
+       "filled": 5,
+       "different": 3
+      },
+      "night_energy_mwh_opp_adjusted": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "443.813",
+       "min": "72.32",
+       "max": "113.472"
+      },
+      "peak_mw_managed_opp_adjusted": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "70.445",
+       "min": "11.479",
+       "max": "18.011"
+      },
+      "readiness_opp_adjusted": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "reserve_buses_alloc": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "210",
+       "min": "31",
+       "max": "54"
+      },
+      "buses_2021": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2095",
+       "min": "314",
+       "max": "486"
+      }
+     }
+    }
+   },
+   "duties.csv": {
+    "sha256": "d1a7751e8fde33fc6b8a2fe97a3a024dc56c85a2e61144b3b92bbdea1543c6c0",
+    "bytes": 150351,
+    "key_numbers": {
+     "rows": 2106,
+     "column_names": [
+      "duty_id",
+      "line_id",
+      "n_trips",
+      "start_sec",
+      "end_sec",
+      "km",
+      "start_lat",
+      "start_lon",
+      "end_lat",
+      "end_lon"
+     ],
+     "columns": {
+      "duty_id": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 2106
+      },
+      "line_id": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 234
+      },
+      "n_trips": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "38396",
+       "min": "2",
+       "max": "102"
+      },
+      "start_sec": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "60687900",
+       "min": "16200",
+       "max": "88500"
+      },
+      "end_sec": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "162365549",
+       "min": "31426",
+       "max": "110382"
+      },
+      "km": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "338944.68",
+       "min": "19.47",
+       "max": "592.788"
+      },
+      "start_lat": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "85130.78463",
+       "min": "40.3322",
+       "max": "40.53221"
+      },
+      "start_lon": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "-7750.74187",
+       "min": "-3.83657",
+       "max": "-3.54249"
+      },
+      "end_lat": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "85138.27396",
+       "min": "40.3322",
+       "max": "40.53221"
+      },
+      "end_lon": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "-7753.2774",
+       "min": "-3.83657",
+       "max": "-3.54249"
+      }
+     }
+    }
+   },
+   "duties_deadhead.csv": {
+    "sha256": "566cc1941a6fef01278b59ece988e66d3f09b3f51f8eb884bf1196192116f28f",
+    "bytes": 142591,
+    "key_numbers": {
+     "rows": 2106,
+     "column_names": [
+      "duty_id",
+      "line_id",
+      "depot_name",
+      "km",
+      "pullout_km",
+      "pullin_km",
+      "km_with_depot_runs",
+      "range_km",
+      "over_range_service_only",
+      "over_range_with_depot_runs"
+     ],
+     "columns": {
+      "duty_id": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 2106
+      },
+      "line_id": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 234
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 5
+      },
+      "km": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "338944.68",
+       "min": "19.47",
+       "max": "592.788"
+      },
+      "pullout_km": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "10659.464",
+       "min": "0.226",
+       "max": "16.977"
+      },
+      "pullin_km": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "10626.116",
+       "min": "0.226",
+       "max": "16.977"
+      },
+      "km_with_depot_runs": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "360230.018",
+       "min": "31.861",
+       "max": "606.107"
+      },
+      "range_km": {
+       "kind": "number",
+       "filled": 2106,
+       "sum": "627000",
+       "min": "240",
+       "max": "300"
+      },
+      "over_range_service_only": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 2
+      },
+      "over_range_with_depot_runs": {
+       "kind": "text",
+       "filled": 2106,
+       "different": 2
+      }
+     }
+    }
+   },
+   "duty_trips.csv": {
+    "sha256": "be5ccd46782a0a32241faf12cc17216b0e4be7ae0e9342062f7832667c5ead22",
+    "bytes": 1924658,
+    "key_numbers": {
+     "rows": 38396,
+     "column_names": [
+      "duty_id",
+      "trip_id",
+      "line_id",
+      "direction_id",
+      "shape_id",
+      "dep_sec",
+      "arr_sec",
+      "km"
+     ],
+     "columns": {
+      "duty_id": {
+       "kind": "text",
+       "filled": 38396,
+       "different": 2106
+      },
+      "trip_id": {
+       "kind": "text",
+       "filled": 38396,
+       "different": 38396
+      },
+      "line_id": {
+       "kind": "text",
+       "filled": 38396,
+       "different": 234
+      },
+      "direction_id": {
+       "kind": "number",
+       "filled": 38396,
+       "sum": "19198",
+       "min": "0",
+       "max": "1"
+      },
+      "shape_id": {
+       "kind": "text",
+       "filled": 38396,
+       "different": 468
+      },
+      "dep_sec": {
+       "kind": "number",
+       "filled": 38396,
+       "sum": "2006823600",
+       "min": "16200",
+       "max": "107400"
+      },
+      "arr_sec": {
+       "kind": "number",
+       "filled": 38396,
+       "sum": "2104709820",
+       "min": "17394",
+       "max": "110382"
+      },
+      "km": {
+       "kind": "number",
+       "filled": 38396,
+       "sum": "338944.68",
+       "min": "1.555",
+       "max": "24.705"
+      }
+     }
+    }
+   },
+   "energy_by_year.csv": {
+    "sha256": "c48ff1d18ebfc4604b2c40b60810a2d57d0c755b40e350a62eb22375d052b29e",
+    "bytes": 4609,
+    "key_numbers": {
+     "rows": 22,
+     "column_names": [
+      "year",
+      "km_total",
+      "km_ze",
+      "battery_mwh",
+      "cng_t",
+      "electricity_mwh",
+      "co2_t",
+      "co2_avoided_t",
+      "ze_km_share_pct",
+      "scenario",
+      "BEV_Art_Mkm",
+      "BEV_Sta_Mkm",
+      "CNG_Art_Mkm",
+      "CNG_Sta_Mkm",
+      "H2_Sta_Mkm"
+     ],
+     "columns": {
+      "year": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "44660",
+       "min": "2025",
+       "max": "2035"
+      },
+      "km_total": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "2721725780.39999978",
+       "min": "123714808.19999999",
+       "max": "123714808.19999999"
+      },
+      "km_ze": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1608441441.199999869",
+       "min": "24632639.295",
+       "max": "123714808.19999999"
+      },
+      "battery_mwh": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "2099022.617386750161",
+       "min": "31027.119883500003",
+       "max": "162211.84509175003"
+      },
+      "cng_t": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "509111.892157000041",
+       "min": "0",
+       "max": "45451.66896425"
+      },
+      "electricity_mwh": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "2332247.35265194466",
+       "min": "34474.57764833334",
+       "max": "180235.38343527782"
+      },
+      "co2_t": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1671693.91918039686",
+       "min": "19536.23756762517",
+       "max": "130410.60117122628"
+      },
+      "co2_avoided_t": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1197339.306586581417",
+       "min": "0",
+       "max": "110874.36360360112"
+      },
+      "ze_km_share_pct": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1300.120385426908041",
+       "min": "19.910825270955723",
+       "max": "100"
+      },
+      "scenario": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "11",
+       "min": "0",
+       "max": "1"
+      },
+      "BEV_Art_Mkm": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "54.4465276850000019",
+       "min": "0",
+       "max": "4.3234647850000005"
+      },
+      "BEV_Sta_Mkm": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1537.151185515000009",
+       "min": "23.867015295",
+       "max": "118.625719415"
+      },
+      "CNG_Art_Mkm": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "40.6696975850000015",
+       "min": "0",
+       "max": "4.3234647850000005"
+      },
+      "CNG_Sta_Mkm": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "1072.614641614999993",
+       "min": "0",
+       "max": "94.75870412"
+      },
+      "H2_Sta_Mkm": {
+       "kind": "number",
+       "filled": 22,
+       "sum": "16.843728",
+       "min": "0.765624",
+       "max": "0.765624"
+      }
+     }
+    }
+   },
+   "file1_field_evidence.csv": {
+    "sha256": "34f226a91cb49362cd98c93a291322464122a837f8a8ab9a4b68167a4c701678",
+    "bytes": 9201,
+    "key_numbers": {
+     "rows": 37,
+     "column_names": [
+      "city",
+      "field",
+      "value",
+      "class",
+      "source",
+      "note"
+     ],
+     "columns": {
+      "city": {
+       "kind": "text",
+       "filled": 37,
+       "different": 5
+      },
+      "field": {
+       "kind": "text",
+       "filled": 37,
+       "different": 9
+      },
+      "value": {
+       "kind": "text",
+       "filled": 35,
+       "different": 28
+      },
+      "class": {
+       "kind": "text",
+       "filled": 37,
+       "different": 3
+      },
+      "source": {
+       "kind": "text",
+       "filled": 37,
+       "different": 21
+      },
+      "note": {
+       "kind": "text",
+       "filled": 34,
+       "different": 32
+      }
+     }
+    }
+   },
+   "fleet_baseline.csv": {
+    "sha256": "703b68b0038224babeab26941b9f421895afd753dd99b80c920bde6f823c286a",
+    "bytes": 1053,
+    "key_numbers": {
+     "rows": 6,
+     "column_names": [
+      "as_of_date",
+      "technology",
+      "size",
+      "n_buses",
+      "mean_age_years",
+      "max_age_years",
+      "age_0_4",
+      "age_5_9",
+      "age_10_14",
+      "age_15_plus",
+      "zero_emission",
+      "class",
+      "source"
+     ],
+     "columns": {
+      "as_of_date": {
+       "kind": "text",
+       "filled": 6,
+       "different": 1
+      },
+      "technology": {
+       "kind": "text",
+       "filled": 6,
+       "different": 3
+      },
+      "size": {
+       "kind": "text",
+       "filled": 6,
+       "different": 3
+      },
+      "n_buses": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "2210",
+       "min": "10",
+       "max": "1650"
+      },
+      "mean_age_years": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "38.22",
+       "min": "0.88",
+       "max": "14.25"
+      },
+      "max_age_years": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "59.02",
+       "min": "0.91",
+       "max": "15.12"
+      },
+      "age_0_4": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "914",
+       "min": "0",
+       "max": "520"
+      },
+      "age_5_9": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1171",
+       "min": "0",
+       "max": "1049"
+      },
+      "age_10_14": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "117",
+       "min": "0",
+       "max": "73"
+      },
+      "age_15_plus": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "8",
+       "min": "0",
+       "max": "8"
+      },
+      "zero_emission": {
+       "kind": "text",
+       "filled": 6,
+       "different": 2
+      },
+      "class": {
+       "kind": "text",
+       "filled": 6,
+       "different": 1
+      },
+      "source": {
+       "kind": "text",
+       "filled": 6,
+       "different": 1
+      }
+     }
+    }
+   },
+   "fleet_history.csv": {
+    "sha256": "e258cefd0475dfe1d62ff4c209f0b8b2b6e68247e41aef895c8777ee5db6b36a",
+    "bytes": 455,
+    "key_numbers": {
+     "rows": 6,
+     "column_names": [
+      "year",
+      "as_of_date",
+      "fleet_total",
+      "n_bev",
+      "n_h2",
+      "n_cng",
+      "n_other",
+      "n_two_fuel_ids",
+      "n_articulated",
+      "ze_total",
+      "ze_share_pct",
+      "ze_net_added",
+      "class"
+     ],
+     "columns": {
+      "year": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "12135",
+       "min": "2020",
+       "max": "2025"
+      },
+      "as_of_date": {
+       "kind": "text",
+       "filled": 6,
+       "different": 6
+      },
+      "fleet_total": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "12708",
+       "min": "2066",
+       "max": "2210"
+      },
+      "n_bev": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1473",
+       "min": "76",
+       "max": "452"
+      },
+      "n_h2": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "10",
+       "min": "0",
+       "max": "10"
+      },
+      "n_cng": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "10485",
+       "min": "1569",
+       "max": "1910"
+      },
+      "n_other": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "740",
+       "min": "0",
+       "max": "421"
+      },
+      "n_two_fuel_ids": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "15",
+       "min": "0",
+       "max": "5"
+      },
+      "n_articulated": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "515",
+       "min": "85",
+       "max": "86"
+      },
+      "ze_total": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1483",
+       "min": "76",
+       "max": "462"
+      },
+      "ze_share_pct": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "69.25",
+       "min": "3.68",
+       "max": "20.9"
+      },
+      "ze_net_added": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "386",
+       "min": "49",
+       "max": "115"
+      },
+      "class": {
+       "kind": "text",
+       "filled": 6,
+       "different": 1
+      }
+     }
+    }
+   },
+   "fleet_ledger_capex.csv": {
+    "sha256": "927050d2aa5887cce1adf16ef880dab98999538e3e03f53983b157e3f40c306c",
+    "bytes": 3173,
+    "key_numbers": {
+     "rows": 20,
+     "column_names": [
+      "year",
+      "scenario",
+      "ze_added",
+      "bev_replaced",
+      "bev_bought",
+      "cng_retired",
+      "cng_due",
+      "cng_retired_early",
+      "early_value_eur",
+      "mean_age_retired",
+      "n_bev",
+      "n_h2",
+      "n_cng",
+      "fleet_total",
+      "buy_std",
+      "buy_art",
+      "bus_eur",
+      "chargers",
+      "charger_eur",
+      "works_eur",
+      "grid_eur",
+      "works_depots",
+      "grid_mw",
+      "capex_meur",
+      "n_depots_works"
+     ],
+     "columns": {
+      "year": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "40610",
+       "min": "2026",
+       "max": "2035"
+      },
+      "scenario": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "10",
+       "min": "0",
+       "max": "1"
+      },
+      "ze_added": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2976",
+       "min": "0",
+       "max": "485"
+      },
+      "bev_replaced": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "136",
+       "min": "0",
+       "max": "32"
+      },
+      "bev_bought": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "3112",
+       "min": "0",
+       "max": "485"
+      },
+      "cng_retired": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2976",
+       "min": "0",
+       "max": "485"
+      },
+      "cng_due": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "877",
+       "min": "0",
+       "max": "243"
+      },
+      "cng_retired_early": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2099",
+       "min": "0",
+       "max": "485"
+      },
+      "early_value_eur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "201825085.7333333375",
+       "min": "0",
+       "max": "65494580.800000004"
+      },
+      "mean_age_retired": {
+       "kind": "number",
+       "filled": 15,
+       "sum": "188.844453250443734",
+       "min": "7.886075949367089",
+       "max": "15.071428571428571"
+      },
+      "n_bev": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "27107",
+       "min": "522",
+       "max": "2200"
+      },
+      "n_h2": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "200",
+       "min": "10",
+       "max": "10"
+      },
+      "n_cng": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "16893",
+       "min": "0",
+       "max": "1678"
+      },
+      "fleet_total": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "44200",
+       "min": "2210",
+       "max": "2210"
+      },
+      "buy_std": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2940",
+       "min": "0",
+       "max": "474"
+      },
+      "buy_art": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "172",
+       "min": "0",
+       "max": "36"
+      },
+      "bus_eur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "1945700000",
+       "min": "0",
+       "max": "302345000"
+      },
+      "chargers": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2976",
+       "min": "0",
+       "max": "485"
+      },
+      "charger_eur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "116013408",
+       "min": "0",
+       "max": "18906755"
+      },
+      "works_eur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "128369927.3999999944",
+       "min": "0",
+       "max": "27543694.099999994"
+      },
+      "grid_eur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "7177236.19285714384",
+       "min": "0",
+       "max": "2044731.6107142856"
+      },
+      "works_depots": {
+       "kind": "text",
+       "filled": 12,
+       "different": 7
+      },
+      "grid_mw": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "47.8482412857142933",
+       "min": "0",
+       "max": "13.63154407142857"
+      },
+      "capex_meur": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "2197.260571592857054",
+       "min": "0",
+       "max": "350.15001981071424"
+      },
+      "n_depots_works": {
+       "kind": "number",
+       "filled": 20,
+       "sum": "16",
+       "min": "0",
+       "max": "2"
+      }
+     }
+    }
+   },
+   "las_tablas_whatif.csv": {
+    "sha256": "413b023701c161f46c71a30c3147e18476622ee443f6f581a0f210db1c78f72b",
+    "bytes": 32015,
+    "key_numbers": {
+     "rows": 360,
+     "column_names": [
+      "year",
+      "opening_case",
+      "opening_year",
+      "variant",
+      "depot_name",
+      "site_active",
+      "n_lines_assigned",
+      "buses_assigned",
+      "night_energy_mwh",
+      "peak_mw_unmanaged",
+      "peak_mw_managed",
+      "connection_mw_main",
+      "readiness_main",
+      "delta_buses_vs_file3"
+     ],
+     "columns": {
+      "year": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "730980",
+       "min": "2026",
+       "max": "2035"
+      },
+      "opening_case": {
+       "kind": "text",
+       "filled": 360,
+       "different": 3
+      },
+      "opening_year": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "731160",
+       "min": "2030",
+       "max": "2032"
+      },
+      "variant": {
+       "kind": "text",
+       "filled": 360,
+       "different": 2
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 360,
+       "different": 6
+      },
+      "site_active": {
+       "kind": "text",
+       "filled": 360,
+       "different": 2
+      },
+      "n_lines_assigned": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "14040",
+       "min": "0",
+       "max": "56"
+      },
+      "buses_assigned": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "120000",
+       "min": "0",
+       "max": "510"
+      },
+      "night_energy_mwh": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "26828.565",
+       "min": "0",
+       "max": "113.772"
+      },
+      "peak_mw_unmanaged": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "12000",
+       "min": "0",
+       "max": "51"
+      },
+      "peak_mw_managed": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "4258.47",
+       "min": "0",
+       "max": "18.059"
+      },
+      "connection_mw_main": {
+       "kind": "number",
+       "filled": 300,
+       "sum": "3056.1",
+       "min": "2.65",
+       "max": "20"
+      },
+      "readiness_main": {
+       "kind": "text",
+       "filled": 360,
+       "different": 4
+      },
+      "delta_buses_vs_file3": {
+       "kind": "number",
+       "filled": 360,
+       "sum": "0",
+       "min": "-510",
+       "max": "314"
+      }
+     }
+    }
+   },
+   "line_year_state.csv": {
+    "sha256": "160456cae7c94987fcfbd32ae46e4131c0f76a59b26d72f161b37c1109133597",
+    "bytes": 74783,
+    "key_numbers": {
+     "rows": 5148,
+     "column_names": [
+      "line_id",
+      "scenario",
+      "year",
+      "tech"
+     ],
+     "columns": {
+      "line_id": {
+       "kind": "text",
+       "filled": 5148,
+       "different": 234
+      },
+      "scenario": {
+       "kind": "number",
+       "filled": 5148,
+       "sum": "2574",
+       "min": "0",
+       "max": "1"
+      },
+      "year": {
+       "kind": "number",
+       "filled": 5148,
+       "sum": "10450440",
+       "min": "2025",
+       "max": "2035"
+      },
+      "tech": {
+       "kind": "text",
+       "filled": 5148,
+       "different": 3
+      }
+     }
+    }
+   },
+   "lines_core.csv": {
+    "sha256": "cde51f654459fb3bbc9b3bf5b4fd869a12b9deb203724e91b66100eb6fdefb0c",
+    "bytes": 67849,
+    "key_numbers": {
+     "rows": 234,
+     "column_names": [
+      "route_id",
+      "line_id",
+      "line_type",
+      "daily_km",
+      "peak_buses",
+      "peak_source",
+      "km_per_bus_day",
+      "bus_type",
+      "bus_type_evidence",
+      "energy_kwh_bus_day",
+      "charging_strategy",
+      "co2_avoided_t_year",
+      "daily_passengers",
+      "duty_km_mean",
+      "duty_km_max",
+      "n_duties",
+      "first_departure",
+      "last_arrival",
+      "terminal_a_lat",
+      "terminal_a_lon",
+      "terminal_b_lat",
+      "terminal_b_lon",
+      "ze_at_baseline",
+      "flags"
+     ],
+     "columns": {
+      "route_id": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "50098",
+       "min": "1",
+       "max": "898"
+      },
+      "line_id": {
+       "kind": "text",
+       "filled": 234,
+       "different": 234
+      },
+      "line_type": {
+       "kind": "text",
+       "filled": 234,
+       "different": 6
+      },
+      "daily_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "338944.68",
+       "min": "41.208",
+       "max": "4351.425"
+      },
+      "peak_buses": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2000",
+       "min": "1",
+       "max": "29"
+      },
+      "peak_source": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "km_per_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "39582.402",
+       "min": "41.208",
+       "max": "484.042"
+      },
+      "bus_type": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "bus_type_evidence": {
+       "kind": "text",
+       "filled": 234,
+       "different": 7
+      },
+      "energy_kwh_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "51901.522",
+       "min": "53.57",
+       "max": "629.255"
+      },
+      "charging_strategy": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "co2_avoided_t_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "137910.72",
+       "min": "16.509",
+       "max": "2193.327"
+      },
+      "daily_passengers": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "1804139",
+       "min": "23",
+       "max": "37343"
+      },
+      "duty_km_mean": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "37758.836",
+       "min": "41.208",
+       "max": "484.042"
+      },
+      "duty_km_max": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "46719.944",
+       "min": "41.208",
+       "max": "592.788"
+      },
+      "n_duties": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2106",
+       "min": "1",
+       "max": "27"
+      },
+      "first_departure": {
+       "kind": "text",
+       "filled": 234,
+       "different": 43
+      },
+      "last_arrival": {
+       "kind": "text",
+       "filled": 234,
+       "different": 78
+      },
+      "terminal_a_lat": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "9459.49385",
+       "min": "40.34173",
+       "max": "40.50142"
+      },
+      "terminal_a_lon": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "-863.39498",
+       "min": "-3.79794",
+       "max": "-3.58117"
+      },
+      "terminal_b_lat": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "9459.92628",
+       "min": "40.3322",
+       "max": "40.53221"
+      },
+      "terminal_b_lon": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "-860.55315",
+       "min": "-3.83657",
+       "max": "-3.54249"
+      },
+      "ze_at_baseline": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flags": {
+       "kind": "text",
+       "filled": 234,
+       "different": 9
+      }
+     }
+    }
+   },
+   "nb1_action_items.csv": {
+    "sha256": "b34d2711f08732e2a72cb03e93987821d14d895d0b8933e8aed5f9f4e52959eb",
+    "bytes": 1261,
+    "key_numbers": {
+     "rows": 5,
+     "column_names": [
+      "id",
+      "topic",
+      "finding",
+      "possible_explanations",
+      "proposed_action_needs_your_OK"
+     ],
+     "columns": {
+      "id": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "15",
+       "min": "1",
+       "max": "5"
+      },
+      "topic": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "finding": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "possible_explanations": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "proposed_action_needs_your_OK": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      }
+     }
+    }
+   },
+   "nb1_exceptions.csv": {
+    "sha256": "a6dda35713e84d5c025a3cfbb9856ee3b3eea2be6c61fe1754515a3c4a097eb8",
+    "bytes": 2926,
+    "key_numbers": {
+     "rows": 30,
+     "column_names": [
+      "table",
+      "key",
+      "issue",
+      "action"
+     ],
+     "columns": {
+      "table": {
+       "kind": "text",
+       "filled": 30,
+       "different": 8
+      },
+      "key": {
+       "kind": "text",
+       "filled": 30,
+       "different": 27
+      },
+      "issue": {
+       "kind": "text",
+       "filled": 30,
+       "different": 9
+      },
+      "action": {
+       "kind": "text",
+       "filled": 30,
+       "different": 6
+      }
+     }
+    }
+   },
+   "nb1_fleet_by_model.csv": {
+    "sha256": "81b412883f0f91e369aa7c0cb7802e6b51c63293c7aac78868ac8ed70cd15d2f",
+    "bytes": 922,
+    "key_numbers": {
+     "rows": 18,
+     "column_names": [
+      "trade",
+      "model",
+      "technology",
+      "size",
+      "units_end_2025",
+      "capacity",
+      "mean_age_years"
+     ],
+     "columns": {
+      "trade": {
+       "kind": "text",
+       "filled": 18,
+       "different": 10
+      },
+      "model": {
+       "kind": "text",
+       "filled": 18,
+       "different": 18
+      },
+      "technology": {
+       "kind": "text",
+       "filled": 18,
+       "different": 3
+      },
+      "size": {
+       "kind": "text",
+       "filled": 18,
+       "different": 3
+      },
+      "units_end_2025": {
+       "kind": "number",
+       "filled": 18,
+       "sum": "2210",
+       "min": "6",
+       "max": "717"
+      },
+      "capacity": {
+       "kind": "number",
+       "filled": 18,
+       "sum": "1328",
+       "min": "31",
+       "max": "122"
+      },
+      "mean_age_years": {
+       "kind": "number",
+       "filled": 18,
+       "sum": "107.39",
+       "min": "0.88",
+       "max": "14.41"
+      }
+     }
+    }
+   },
+   "nb1_lines_full.csv": {
+    "sha256": "1f5f5f52eddaa1a41638e82264be16ac11d100969ee1a4b3b2b63c758b530049",
+    "bytes": 178072,
+    "key_numbers": {
+     "rows": 234,
+     "column_names": [
+      "route_id",
+      "route_short_name",
+      "route_long_name",
+      "trips_day",
+      "daily_service_km",
+      "route_variants",
+      "route_length_km_dir0",
+      "route_length_km_dir1",
+      "duties_day",
+      "peak_buses_timetable",
+      "duty_km_mean",
+      "duty_km_max",
+      "duties_over_std12_range",
+      "duties_over_art18_range",
+      "peak_buses_official",
+      "supply_day_type",
+      "supply_bands",
+      "peak_official_sept_median",
+      "route_length_km_avg",
+      "first_departure",
+      "last_arrival",
+      "service_hours",
+      "line_type",
+      "grp_lin",
+      "peak_buses_used",
+      "peak_source",
+      "km_per_bus",
+      "peak_gap_pct",
+      "std12_range_margin_km",
+      "std12_depot_feasible",
+      "std12_battery_mwh_day",
+      "std12_grid_mwh_day",
+      "std12_managed_mw",
+      "std12_fleet_capex_eur",
+      "std12_bev_tco2_yr",
+      "std12_cng_tco2_yr",
+      "std12_avoided_tco2_yr",
+      "art18_range_margin_km",
+      "art18_depot_feasible",
+      "art18_battery_mwh_day",
+      "art18_grid_mwh_day",
+      "art18_managed_mw",
+      "art18_fleet_capex_eur",
+      "art18_bev_tco2_yr",
+      "art18_cng_tco2_yr",
+      "art18_avoided_tco2_yr",
+      "unmanaged_mw",
+      "strategy_std12",
+      "strategy_art18",
+      "flag_km_per_bus_outlier",
+      "flag_no_official_peak",
+      "flag_peak_gap",
+      "flag_duty_exceeds_std12_range",
+      "flag_direction_length_gap",
+      "bus_size_current",
+      "fully_electric_now",
+      "depot",
+      "daily_passengers",
+      "gtfs_date",
+      "supply_date",
+      "elec_factor_tag",
+      "pax_per_peak_bus",
+      "ze_at_baseline",
+      "ze_technology",
+      "bus_type",
+      "bus_type_evidence",
+      "trips_per_hour",
+      "layover_h",
+      "n_layovers",
+      "daily_km",
+      "peak_buses",
+      "km_per_bus_day",
+      "range_km",
+      "energy_kwh_bus_day",
+      "shortfall_kwh_bus",
+      "arrivals_per_bus",
+      "layover_h_per_bus",
+      "topup_min_per_arrival",
+      "charging_strategy",
+      "cng_t_year",
+      "bev_t_year",
+      "co2_avoided_t_year",
+      "terminal_a_lat",
+      "terminal_a_lon",
+      "terminal_b_lat",
+      "terminal_b_lon",
+      "duty_over_range",
+      "flags",
+      "speed_kmh",
+      "span_km",
+      "offpeak_km_per_bus"
+     ],
+     "columns": {
+      "route_id": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "50098",
+       "min": "1",
+       "max": "898"
+      },
+      "route_short_name": {
+       "kind": "text",
+       "filled": 234,
+       "different": 234
+      },
+      "route_long_name": {
+       "kind": "text",
+       "filled": 234,
+       "different": 224
+      },
+      "trips_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "38396",
+       "min": "6",
+       "max": "785"
+      },
+      "daily_service_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "338944.68",
+       "min": "41.208",
+       "max": "4351.425"
+      },
+      "route_variants": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "468",
+       "min": "2",
+       "max": "2"
+      },
+      "route_length_km_dir0": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2220.788",
+       "min": "1.839",
+       "max": "22.236"
+      },
+      "route_length_km_dir1": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2211.555",
+       "min": "1.555",
+       "max": "24.705"
+      },
+      "duties_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2106",
+       "min": "1",
+       "max": "27"
+      },
+      "peak_buses_timetable": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2101",
+       "min": "1",
+       "max": "27"
+      },
+      "duty_km_mean": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "37758.836",
+       "min": "41.208",
+       "max": "484.042"
+      },
+      "duty_km_max": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "46719.944",
+       "min": "41.208",
+       "max": "592.788"
+      },
+      "duties_over_std12_range": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "74",
+       "min": "0",
+       "max": "9"
+      },
+      "duties_over_art18_range": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "205",
+       "min": "0",
+       "max": "9"
+      },
+      "peak_buses_official": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "1998",
+       "min": "1",
+       "max": "29"
+      },
+      "supply_day_type": {
+       "kind": "text",
+       "filled": 232,
+       "different": 1
+      },
+      "supply_bands": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "4008",
+       "min": "7",
+       "max": "21"
+      },
+      "peak_official_sept_median": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "1984",
+       "min": "1",
+       "max": "29"
+      },
+      "route_length_km_avg": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2216.169",
+       "min": "1.84",
+       "max": "23.47"
+      },
+      "first_departure": {
+       "kind": "text",
+       "filled": 234,
+       "different": 43
+      },
+      "last_arrival": {
+       "kind": "text",
+       "filled": 234,
+       "different": 78
+      },
+      "service_hours": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "3783.03",
+       "min": "3.999",
+       "max": "20.216"
+      },
+      "line_type": {
+       "kind": "text",
+       "filled": 234,
+       "different": 6
+      },
+      "grp_lin": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "34287",
+       "min": "110",
+       "max": "420"
+      },
+      "peak_buses_used": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2000",
+       "min": "1",
+       "max": "29"
+      },
+      "peak_source": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "km_per_bus": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "39582.401",
+       "min": "41.208",
+       "max": "484.043"
+      },
+      "peak_gap_pct": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "1058.279",
+       "min": "-25",
+       "max": "25"
+      },
+      "std12_range_margin_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "30617.599",
+       "min": "-184.043",
+       "max": "258.792"
+      },
+      "std12_depot_feasible": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "std12_battery_mwh_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "440.629",
+       "min": "0.054",
+       "max": "5.657"
+      },
+      "std12_grid_mwh_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "489.594",
+       "min": "0.06",
+       "max": "6.285"
+      },
+      "std12_managed_mw": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "69.946",
+       "min": "0.009",
+       "max": "0.898"
+      },
+      "std12_fleet_capex_eur": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "1230000000",
+       "min": "615000",
+       "max": "17835000"
+      },
+      "std12_bev_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "19369.719",
+       "min": "2.355",
+       "max": "248.672"
+      },
+      "std12_cng_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "155156.927",
+       "min": "18.864",
+       "max": "1991.929"
+      },
+      "std12_avoided_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "135787.207",
+       "min": "16.509",
+       "max": "1743.257"
+      },
+      "art18_range_margin_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "16577.598",
+       "min": "-244.043",
+       "max": "198.792"
+      },
+      "art18_depot_feasible": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "art18_battery_mwh_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "627.051",
+       "min": "0.076",
+       "max": "8.05"
+      },
+      "art18_grid_mwh_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "696.722",
+       "min": "0.085",
+       "max": "8.945"
+      },
+      "art18_managed_mw": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "99.535",
+       "min": "0.012",
+       "max": "1.278"
+      },
+      "art18_fleet_capex_eur": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "1600000000",
+       "min": "800000",
+       "max": "23200000"
+      },
+      "art18_bev_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "27564.603",
+       "min": "3.351",
+       "max": "353.879"
+      },
+      "art18_cng_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "224115.562",
+       "min": "27.247",
+       "max": "2877.231"
+      },
+      "art18_avoided_tco2_yr": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "196550.957",
+       "min": "23.896",
+       "max": "2523.352"
+      },
+      "unmanaged_mw": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "200",
+       "min": "0.1",
+       "max": "2.9"
+      },
+      "strategy_std12": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "strategy_art18": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flag_km_per_bus_outlier": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flag_no_official_peak": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flag_peak_gap": {
+       "kind": "text",
+       "filled": 234,
+       "different": 1
+      },
+      "flag_duty_exceeds_std12_range": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flag_direction_length_gap": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "bus_size_current": {
+       "kind": "text",
+       "filled": 0,
+       "different": 0
+      },
+      "fully_electric_now": {
+       "kind": "text",
+       "filled": 0,
+       "different": 0
+      },
+      "depot": {
+       "kind": "text",
+       "filled": 0,
+       "different": 0
+      },
+      "daily_passengers": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "1804139",
+       "min": "23",
+       "max": "37343"
+      },
+      "gtfs_date": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "4741101612",
+       "min": "20261118",
+       "max": "20261118"
+      },
+      "supply_date": {
+       "kind": "text",
+       "filled": 234,
+       "different": 1
+      },
+      "elec_factor_tag": {
+       "kind": "text",
+       "filled": 234,
+       "different": 1
+      },
+      "pax_per_peak_bus": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "183767.7508",
+       "min": "11.5",
+       "max": "2341.7333"
+      },
+      "ze_at_baseline": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "ze_technology": {
+       "kind": "text",
+       "filled": 46,
+       "different": 2
+      },
+      "bus_type": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "bus_type_evidence": {
+       "kind": "text",
+       "filled": 234,
+       "different": 7
+      },
+      "trips_per_hour": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2219.3906",
+       "min": "0.4966",
+       "max": "38.8306"
+      },
+      "layover_h": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "0.7217",
+       "min": "0",
+       "max": "0.7217"
+      },
+      "n_layovers": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "1",
+       "min": "0",
+       "max": "1"
+      },
+      "daily_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "338944.68",
+       "min": "41.208",
+       "max": "4351.425"
+      },
+      "peak_buses": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "2000",
+       "min": "1",
+       "max": "29"
+      },
+      "km_per_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "39582.3992",
+       "min": "41.208",
+       "max": "484.0425"
+      },
+      "range_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "69900",
+       "min": "240",
+       "max": "300"
+      },
+      "energy_kwh_bus_day": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "51901.5199",
+       "min": "53.5704",
+       "max": "629.2552"
+      },
+      "shortfall_kwh_bus": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "545.5934",
+       "min": "0",
+       "max": "239.2552"
+      },
+      "arrivals_per_bus": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "4843.1689",
+       "min": "4.1333",
+       "max": "102"
+      },
+      "layover_h_per_bus": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "0.0451",
+       "min": "0",
+       "max": "0.0451"
+      },
+      "topup_min_per_arrival": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "4.3156",
+       "min": "0.1028",
+       "max": "1.933"
+      },
+      "charging_strategy": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "cng_t_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "157566.8263",
+       "min": "18.8636",
+       "max": "2500.9229"
+      },
+      "bev_t_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "19656.1088",
+       "min": "2.3549",
+       "max": "307.5956"
+      },
+      "co2_avoided_t_year": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "137910.7174",
+       "min": "16.5087",
+       "max": "2193.3274"
+      },
+      "terminal_a_lat": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "9459.4946",
+       "min": "40.3417",
+       "max": "40.5014"
+      },
+      "terminal_a_lon": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "-863.3948",
+       "min": "-3.7979",
+       "max": "-3.5812"
+      },
+      "terminal_b_lat": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "9459.926",
+       "min": "40.3322",
+       "max": "40.5322"
+      },
+      "terminal_b_lon": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "-860.5536",
+       "min": "-3.8366",
+       "max": "-3.5425"
+      },
+      "duty_over_range": {
+       "kind": "text",
+       "filled": 234,
+       "different": 2
+      },
+      "flags": {
+       "kind": "text",
+       "filled": 234,
+       "different": 9
+      },
+      "speed_kmh": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "3134.4473",
+       "min": "6.446",
+       "max": "38.5257"
+      },
+      "span_km": {
+       "kind": "number",
+       "filled": 234,
+       "sum": "49063.4578",
+       "min": "67.7227",
+       "max": "599.4417"
+      },
+      "offpeak_km_per_bus": {
+       "kind": "number",
+       "filled": 232,
+       "sum": "50326.63",
+       "min": "75.3425",
+       "max": "574.8005"
+      }
+     }
+    }
+   },
+   "nb3_benchmark_chart.png": {
+    "sha256": "17ac307c3795fb85fdd2b7bcc99510907c402381f53c5143b0df6aa2649c724a",
+    "bytes": 95947
+   },
+   "nb3_lessons.csv": {
+    "sha256": "2e6b7dcc9503807a667d39f3bc9c4b99fc433e4aaad1f594b2e326be2f704cf1",
+    "bytes": 4742,
+    "key_numbers": {
+     "rows": 14,
+     "column_names": [
+      "step",
+      "effect",
+      "city",
+      "lesson",
+      "source_url",
+      "limits"
+     ],
+     "columns": {
+      "step": {
+       "kind": "text",
+       "filled": 14,
+       "different": 3
+      },
+      "effect": {
+       "kind": "text",
+       "filled": 14,
+       "different": 14
+      },
+      "city": {
+       "kind": "text",
+       "filled": 14,
+       "different": 4
+      },
+      "lesson": {
+       "kind": "text",
+       "filled": 14,
+       "different": 14
+      },
+      "source_url": {
+       "kind": "text",
+       "filled": 14,
+       "different": 12
+      },
+      "limits": {
+       "kind": "text",
+       "filled": 14,
+       "different": 14
+      }
+     }
+    }
+   },
+   "params.json": {
+    "sha256": "892006c0407717760f9ac684c04fa2ee635d9c46b02b81c9f9c757e6638ebb04",
+    "bytes": 4800
+   },
+   "peer_run_helsinki.csv": {
+    "sha256": "e10b33171f5d1e36b7051f77e41baf8f3073b75988c8c7e8a7a55375bc04bcd1",
+    "bytes": 5450,
+    "key_numbers": {
+     "rows": 390,
+     "column_names": [
+      "line",
+      "trips",
+      "km"
+     ],
+     "columns": {
+      "line": {
+       "kind": "text",
+       "filled": 390,
+       "different": 390
+      },
+      "trips": {
+       "kind": "number",
+       "filled": 390,
+       "sum": "19286",
+       "min": "1",
+       "max": "255"
+      },
+      "km": {
+       "kind": "number",
+       "filled": 390,
+       "sum": "289726.97",
+       "min": "5.61",
+       "max": "6442.47"
+      }
+     }
+    }
+   },
+   "peer_run_lines.csv": {
+    "sha256": "18aedf0e9b7ed219f77f3878a689838c36cf8f07f7956d5f23021ec93bdae6e1",
+    "bytes": 59809,
+    "key_numbers": {
+     "rows": 1449,
+     "column_names": [
+      "city",
+      "line",
+      "route_ids",
+      "trips",
+      "km",
+      "first_dep_h",
+      "last_arr_h"
+     ],
+     "columns": {
+      "city": {
+       "kind": "text",
+       "filled": 1449,
+       "different": 6
+      },
+      "line": {
+       "kind": "text",
+       "filled": 1449,
+       "different": 791
+      },
+      "route_ids": {
+       "kind": "text",
+       "filled": 1449,
+       "different": 1195
+      },
+      "trips": {
+       "kind": "number",
+       "filled": 1449,
+       "sum": "195831",
+       "min": "1",
+       "max": "851"
+      },
+      "km": {
+       "kind": "number",
+       "filled": 1449,
+       "sum": "1989808.92",
+       "min": "5.61",
+       "max": "10312.15"
+      },
+      "first_dep_h": {
+       "kind": "number",
+       "filled": 1449,
+       "sum": "7882.55",
+       "min": "0",
+       "max": "25.28"
+      },
+      "last_arr_h": {
+       "kind": "number",
+       "filled": 1449,
+       "sum": "33527.75",
+       "min": "6.12",
+       "max": "30.72"
+      }
+     }
+    }
+   },
+   "peer_run_steps.csv": {
+    "sha256": "21418b05ae2e1fcbfc3208febd774419a43fea8844c765a52636285afed27ce6",
+    "bytes": 6457,
+    "key_numbers": {
+     "rows": 110,
+     "column_names": [
+      "city",
+      "step",
+      "value",
+      "note"
+     ],
+     "columns": {
+      "city": {
+       "kind": "text",
+       "filled": 110,
+       "different": 6
+      },
+      "step": {
+       "kind": "text",
+       "filled": 110,
+       "different": 23
+      },
+      "value": {
+       "kind": "text",
+       "filled": 110,
+       "different": 77
+      },
+      "note": {
+       "kind": "text",
+       "filled": 56,
+       "different": 37
+      }
+     }
+    }
+   },
+   "peer_run_summary.csv": {
+    "sha256": "e73f636cfb2f18f52df9df2bbb21bd76c6c2341f7770f453f2cd49ef35894d87",
+    "bytes": 1624,
+    "key_numbers": {
+     "rows": 6,
+     "column_names": [
+      "city",
+      "reference_date",
+      "n_bus_lines",
+      "route_ids",
+      "trips",
+      "daily_bus_km",
+      "km_source",
+      "km_per_trip",
+      "stop_geometry_km",
+      "annual_x365",
+      "annual_week_mix",
+      "published_annual",
+      "published_year",
+      "published_what",
+      "published_url",
+      "ratio_x365",
+      "ratio_week_mix"
+     ],
+     "columns": {
+      "city": {
+       "kind": "text",
+       "filled": 6,
+       "different": 6
+      },
+      "reference_date": {
+       "kind": "text",
+       "filled": 6,
+       "different": 1
+      },
+      "n_bus_lines": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1449",
+       "min": "53",
+       "max": "390"
+      },
+      "route_ids": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1449",
+       "min": "53",
+       "max": "390"
+      },
+      "trips": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "195831",
+       "min": "11153",
+       "max": "53000"
+      },
+      "daily_bus_km": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1989808.78",
+       "min": "96576.95",
+       "max": "523071.2"
+      },
+      "km_source": {
+       "kind": "text",
+       "filled": 6,
+       "different": 6
+      },
+      "km_per_trip": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "62.41",
+       "min": "8.66",
+       "max": "15.02"
+      },
+      "stop_geometry_km": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "1758018.7",
+       "min": "84379.7",
+       "max": "456153.3"
+      },
+      "annual_x365": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "562132733",
+       "min": "35250586",
+       "max": "190920989"
+      },
+      "annual_week_mix": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "510781472",
+       "min": "31923821",
+       "max": "174523357"
+      },
+      "published_annual": {
+       "kind": "number",
+       "filled": 4,
+       "sum": "313833758.714",
+       "min": "29230136",
+       "max": "101903622.714"
+      },
+      "published_year": {
+       "kind": "number",
+       "filled": 4,
+       "sum": "8100",
+       "min": "2025",
+       "max": "2025"
+      },
+      "published_what": {
+       "kind": "text",
+       "filled": 4,
+       "different": 4
+      },
+      "published_url": {
+       "kind": "text",
+       "filled": 4,
+       "different": 4
+      },
+      "ratio_x365": {
+       "kind": "number",
+       "filled": 4,
+       "sum": "4.744",
+       "min": "1.137",
+       "max": "1.214"
+      },
+      "ratio_week_mix": {
+       "kind": "number",
+       "filled": 4,
+       "sum": "4.299",
+       "min": "1.028",
+       "max": "1.096"
+      }
+     }
+    }
+   },
+   "ranking_comparison.csv": {
+    "sha256": "e39d7875db4247d0c31e7d89d215fd0ccca67786833af8dad1562d95ffb003d6",
+    "bytes": 992,
+    "key_numbers": {
+     "rows": 3,
+     "column_names": [
+      "ranking",
+      "order",
+      "s1_buses_by_year",
+      "std_buses_year",
+      "capex_2026_2028_meur",
+      "s1_capex_meur",
+      "max_depots_works_same_year",
+      "depot_years_with_works",
+      "s1_avoided_kt",
+      "avoided_2026_2028_kt",
+      "conversion_year"
+     ],
+     "columns": {
+      "ranking": {
+       "kind": "text",
+       "filled": 3,
+       "different": 3
+      },
+      "order": {
+       "kind": "text",
+       "filled": 3,
+       "different": 2
+      },
+      "s1_buses_by_year": {
+       "kind": "text",
+       "filled": 3,
+       "different": 3
+      },
+      "std_buses_year": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "928.41349130275867",
+       "min": "156.09561172563437",
+       "max": "413.4849936817538"
+      },
+      "capex_2026_2028_meur": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "797.81322208571415",
+       "min": "57.65349561309525",
+       "max": "599.4957548892856"
+      },
+      "s1_capex_meur": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "3819.9583415107142",
+       "min": "1273.1961138369045",
+       "max": "1273.381113836905"
+      },
+      "max_depots_works_same_year": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "7",
+       "min": "2",
+       "max": "3"
+      },
+      "depot_years_with_works": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "10",
+       "min": "2",
+       "max": "4"
+      },
+      "s1_avoided_kt": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "2343.3011366029411",
+       "min": "744.5103756207734",
+       "max": "842.955883457586"
+      },
+      "avoided_2026_2028_kt": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "128.405327061820343",
+       "min": "11.299307621326909",
+       "max": "92.72332282758039"
+      },
+      "conversion_year": {
+       "kind": "text",
+       "filled": 3,
+       "different": 3
+      }
+     }
+    }
+   },
+   "roadmap_mc_bands.csv": {
+    "sha256": "f8063ba7158ebeb98e703d9a5b879ff74ea20548141535b6fd41436531d12abd",
+    "bytes": 894,
+    "key_numbers": {
+     "rows": 13,
+     "column_names": [
+      "",
+      "managed MW low (p5)",
+      "managed MW central (p50)",
+      "managed MW high (p95)",
+      "low (p5)",
+      "central (p50)",
+      "high (p95)",
+      "share_Ready",
+      "share_Upgrade",
+      "share_Critical"
+     ],
+     "columns": {
+      "": {
+       "kind": "text",
+       "filled": 13,
+       "different": 8
+      },
+      "managed MW low (p5)": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "54.471407630204663",
+       "min": "6.05705935365928",
+       "max": "16.792694687232594"
+      },
+      "managed MW central (p50)": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "72.270187340056063",
+       "min": "12.039826082682485",
+       "max": "18.533316633915483"
+      },
+      "managed MW high (p95)": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "94.501783424677382",
+       "min": "14.452205111598715",
+       "max": "26.511487910371315"
+      },
+      "low (p5)": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "2703.1131355083177",
+       "min": "644.4860020049919",
+       "max": "1238.9223996171668"
+      },
+      "central (p50)": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "2914.5778641739114",
+       "min": "761.0711604925787",
+       "max": "1319.8875648500893"
+      },
+      "high (p95)": {
+       "kind": "number",
+       "filled": 3,
+       "sum": "3131.8261068966911",
+       "min": "846.0750394621151",
+       "max": "1405.3443234300137"
+      },
+      "share_Ready": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "1.408",
+       "min": "0",
+       "max": "0.831"
+      },
+      "share_Upgrade": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "0.919",
+       "min": "0",
+       "max": "0.37"
+      },
+      "share_Critical": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2.673",
+       "min": "0",
+       "max": "1"
+      }
+     }
+    }
+   },
+   "roadmap_sweeps.csv": {
+    "sha256": "efc2f80a77b705e668f440577ab350c9ffc6b9971e315c1101416d1f354e3029",
+    "bytes": 5828,
+    "key_numbers": {
+     "rows": 26,
+     "column_names": [
+      "sweep",
+      "value",
+      "labels",
+      "order",
+      "s1_buses",
+      "s1_capex_meur",
+      "s0_capex_meur",
+      "premium_eur_t",
+      "s1_avoided_kt",
+      "s0_ze_2030",
+      "max_depots_works",
+      "early_cng_s1"
+     ],
+     "columns": {
+      "sweep": {
+       "kind": "text",
+       "filled": 26,
+       "different": 7
+      },
+      "value": {
+       "kind": "text",
+       "filled": 26,
+       "different": 26
+      },
+      "labels": {
+       "kind": "text",
+       "filled": 26,
+       "different": 6
+      },
+      "order": {
+       "kind": "text",
+       "filled": 26,
+       "different": 5
+      },
+      "s1_buses": {
+       "kind": "text",
+       "filled": 26,
+       "different": 11
+      },
+      "s1_capex_meur": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "33381.8763929666637",
+       "min": "1197.0827938369046",
+       "max": "1405.2363938369047"
+      },
+      "s0_capex_meur": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "24060.176862995238",
+       "min": "535.6172484",
+       "max": "1394.6611138369046"
+      },
+      "premium_eur_t": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "19079.3137238079319843",
+       "min": "-3.5184412433852157",
+       "max": "1274.865679024242"
+      },
+      "s1_avoided_kt": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "21719.8229961507994",
+       "min": "736.627489460382",
+       "max": "900.5284351879864"
+      },
+      "s0_ze_2030": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "993.2579185520362",
+       "min": "37.51131221719457",
+       "max": "55.47511312217195"
+      },
+      "max_depots_works": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "54",
+       "min": "2",
+       "max": "3"
+      },
+      "early_cng_s1": {
+       "kind": "number",
+       "filled": 26,
+       "sum": "43583",
+       "min": "1623",
+       "max": "1748"
+      }
+     }
+    }
+   },
+   "route_shapes.geojson": {
+    "sha256": "444f0c40a19fe90bf68b1401f40fd064811ae5e515b501bb3bd39c4aaa2faee6",
+    "bytes": 750169
+   }
+  },
+  "day_replay": {
+   "chart_depot_night_load.png": {
+    "sha256": "685944f484b97516aba76d78da20a76778bbc9e80c50c7aefed5cfd5542a7541",
+    "bytes": 61908
+   },
+   "chart_flagged_duties_by_line.png": {
+    "sha256": "a942d30f5d63dc5a97440bb6e2f339b78197fd05e06b390589b342e2e4394c6a",
+    "bytes": 84599
+   },
+   "depot_hourly_load.csv": {
+    "sha256": "11222cbfab4922dfc3de4b34e1adad57600ab061090b41a84796c86cf45ad074",
+    "bytes": 352568,
+    "key_numbers": {
+     "rows": 8000,
+     "column_names": [
+      "scenario",
+      "year",
+      "depot_name",
+      "mode",
+      "time_step",
+      "mw",
+      "connection_mw_estimate"
+     ],
+     "columns": {
+      "scenario": {
+       "kind": "number",
+       "filled": 8000,
+       "sum": "4000",
+       "min": "0",
+       "max": "1"
+      },
+      "year": {
+       "kind": "number",
+       "filled": 8000,
+       "sum": "16244000",
+       "min": "2026",
+       "max": "2035"
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 8000,
+       "different": 5
+      },
+      "mode": {
+       "kind": "text",
+       "filled": 8000,
+       "different": 2
+      },
+      "time_step": {
+       "kind": "text",
+       "filled": 8000,
+       "different": 40
+      },
+      "mw": {
+       "kind": "number",
+       "filled": 8000,
+       "sum": "50464.583",
+       "min": "0",
+       "max": "42.2952"
+      },
+      "connection_mw_estimate": {
+       "kind": "number",
+       "filled": 8000,
+       "sum": "81496",
+       "min": "2.65",
+       "max": "20"
+      }
+     }
+    }
+   },
+   "duty_battery.csv": {
+    "sha256": "a957f9a89b5aeca6246c356fc805ea0137bd431b4be835aa70cd95211030c1a5",
+    "bytes": 2750733,
+    "key_numbers": {
+     "rows": 25852,
+     "column_names": [
+      "scenario",
+      "year",
+      "duty_id",
+      "line_id",
+      "depot_name",
+      "bus_type",
+      "km",
+      "energy_kwh",
+      "min_soc_kwh",
+      "shortfall_kwh",
+      "flag",
+      "depot_run_km",
+      "energy_total_kwh",
+      "usable_kwh",
+      "arrive_depot",
+      "in_window",
+      "unmet_managed_kwh"
+     ],
+     "columns": {
+      "scenario": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "16767",
+       "min": "0",
+       "max": "1"
+      },
+      "year": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "52516512",
+       "min": "2026",
+       "max": "2035"
+      },
+      "duty_id": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 2098
+      },
+      "line_id": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 233
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 5
+      },
+      "bus_type": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 2
+      },
+      "km": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "4229763.514",
+       "min": "19.47",
+       "max": "592.788"
+      },
+      "energy_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "5580735.588",
+       "min": "25.311",
+       "max": "770.624"
+      },
+      "min_soc_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "4202088.017",
+       "min": "-397.939",
+       "max": "377.581"
+      },
+      "shortfall_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "115084.137",
+       "min": "0",
+       "max": "397.939"
+      },
+      "flag": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 2
+      },
+      "depot_run_km": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "267113.484",
+       "min": "0.452",
+       "max": "29.164"
+      },
+      "energy_total_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "5933706.03",
+       "min": "41.419",
+       "max": "787.939"
+      },
+      "usable_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "10135794",
+       "min": "390",
+       "max": "444"
+      },
+      "arrive_depot": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 536
+      },
+      "in_window": {
+       "kind": "text",
+       "filled": 25852,
+       "different": 2
+      },
+      "unmet_managed_kwh": {
+       "kind": "number",
+       "filled": 25852,
+       "sum": "5200.044",
+       "min": "0",
+       "max": "171.983"
+      }
+     }
+    }
+   },
+   "duty_timeline.json": {
+    "sha256": "9e69c96e93f78c0cfb1885fadd661642c9ebbae8d622058c139d988b93410a7d",
+    "bytes": 1130942
+   },
+   "first_year_over_connection.csv": {
+    "sha256": "acd992d33543b7e286e853254830495d695b540160fea9597b1c98a5eb7ff577",
+    "bytes": 585,
+    "key_numbers": {
+     "rows": 10,
+     "column_names": [
+      "scenario",
+      "depot",
+      "first_year_over_unmanaged",
+      "peak_unmanaged_2030",
+      "first_year_over_managed",
+      "peak_managed_2030",
+      "first_year_over_committed_managed",
+      "connection_mw"
+     ],
+     "columns": {
+      "scenario": {
+       "kind": "text",
+       "filled": 10,
+       "different": 2
+      },
+      "depot": {
+       "kind": "text",
+       "filled": 10,
+       "different": 5
+      },
+      "first_year_over_unmanaged": {
+       "kind": "number",
+       "filled": 9,
+       "sum": "18250",
+       "min": "2026",
+       "max": "2033"
+      },
+      "peak_unmanaged_2030": {
+       "kind": "number",
+       "filled": 10,
+       "sum": "234.28",
+       "min": "0",
+       "max": "42.295"
+      },
+      "first_year_over_managed": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "12181",
+       "min": "2027",
+       "max": "2035"
+      },
+      "peak_managed_2030": {
+       "kind": "number",
+       "filled": 10,
+       "sum": "99.978",
+       "min": "0",
+       "max": "18.497"
+      },
+      "first_year_over_committed_managed": {
+       "kind": "number",
+       "filled": 6,
+       "sum": "12183",
+       "min": "2028",
+       "max": "2035"
+      },
+      "connection_mw": {
+       "kind": "number",
+       "filled": 10,
+       "sum": "101.87",
+       "min": "2.65",
+       "max": "20"
+      }
+     }
+    }
+   },
+   "m19_checks.csv": {
+    "sha256": "2cb7c6473ebcfb250d52a67c646c7e5472e31827b4cc74dda6b4359603381c32",
+    "bytes": 6383,
+    "key_numbers": {
+     "rows": 75,
+     "column_names": [
+      "check",
+      "status",
+      "value_a",
+      "value_b",
+      "note"
+     ],
+     "columns": {
+      "check": {
+       "kind": "text",
+       "filled": 75,
+       "different": 75
+      },
+      "status": {
+       "kind": "text",
+       "filled": 75,
+       "different": 1
+      },
+      "value_a": {
+       "kind": "text",
+       "filled": 75,
+       "different": 51
+      },
+      "value_b": {
+       "kind": "text",
+       "filled": 75,
+       "different": 46
+      },
+      "note": {
+       "kind": "text",
+       "filled": 37,
+       "different": 22
+      }
+     }
+    }
+   },
+   "sens_pullout_deadline_S1_2030.csv": {
+    "sha256": "c4c8d2443a2b8fae33210f856d4136a363100859742710af35476e17e4f9656d",
+    "bytes": 529,
+    "key_numbers": {
+     "rows": 5,
+     "column_names": [
+      "depot_name",
+      "buses_in_window",
+      "buses_leaving_before_0600",
+      "managed_mw_window_0600",
+      "managed_mw_own_pullout",
+      "connection_mw",
+      "unmet_mwh_0600",
+      "unmet_mwh_own_pullout",
+      "increase_pct",
+      "label_0600",
+      "label_own_pullout"
+     ],
+     "columns": {
+      "depot_name": {
+       "kind": "text",
+       "filled": 5,
+       "different": 5
+      },
+      "buses_in_window": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "2013",
+       "min": "292",
+       "max": "520"
+      },
+      "buses_leaving_before_0600": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "501",
+       "min": "60",
+       "max": "131"
+      },
+      "managed_mw_window_0600": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "71.728",
+       "min": "11.926",
+       "max": "18.497"
+      },
+      "managed_mw_own_pullout": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "71.728",
+       "min": "11.926",
+       "max": "18.497"
+      },
+      "connection_mw": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "50.935",
+       "min": "2.65",
+       "max": "20"
+      },
+      "unmet_mwh_0600": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "0.866",
+       "min": "0",
+       "max": "0.594"
+      },
+      "unmet_mwh_own_pullout": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "0.968",
+       "min": "0",
+       "max": "0.594"
+      },
+      "increase_pct": {
+       "kind": "number",
+       "filled": 5,
+       "sum": "0",
+       "min": "0",
+       "max": "0"
+      },
+      "label_0600": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      },
+      "label_own_pullout": {
+       "kind": "text",
+       "filled": 5,
+       "different": 2
+      }
+     }
+    }
+   },
+   "sim_summary.csv": {
+    "sha256": "72823527357e2d1903a73adb0d95d2c4fcfa5c9bf0a243f651193ef8df2af65e",
+    "bytes": 11174,
+    "key_numbers": {
+     "rows": 100,
+     "column_names": [
+      "scenario",
+      "year",
+      "depot_name",
+      "electric_duties",
+      "duties_short",
+      "peak_mw_unmanaged_sim",
+      "peak_mw_managed_sim",
+      "connection_mw_estimate",
+      "over_connection_unmanaged",
+      "over_connection_managed",
+      "battery_mwh_service",
+      "battery_mwh_window",
+      "grid_mwh_unmanaged",
+      "grid_mwh_managed",
+      "shortfall_mwh",
+      "outside_window_mwh",
+      "unmet_managed_mwh",
+      "unmanaged_after_0600_mwh",
+      "connection_mw_committed",
+      "over_committed_managed"
+     ],
+     "columns": {
+      "scenario": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "50",
+       "min": "0",
+       "max": "1"
+      },
+      "year": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "203050",
+       "min": "2026",
+       "max": "2035"
+      },
+      "depot_name": {
+       "kind": "text",
+       "filled": 100,
+       "different": 5
+      },
+      "electric_duties": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "25852",
+       "min": "0",
+       "max": "536"
+      },
+      "duties_short": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "1309",
+       "min": "0",
+       "max": "37"
+      },
+      "peak_mw_unmanaged_sim": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "2119.39",
+       "min": "0",
+       "max": "42.295"
+      },
+      "peak_mw_managed_sim": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "901.524",
+       "min": "0",
+       "max": "18.497"
+      },
+      "connection_mw_estimate": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "1018.7",
+       "min": "2.65",
+       "max": "20"
+      },
+      "over_connection_unmanaged": {
+       "kind": "text",
+       "filled": 100,
+       "different": 2
+      },
+      "over_connection_managed": {
+       "kind": "text",
+       "filled": 100,
+       "different": 2
+      },
+      "battery_mwh_service": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "5580.742",
+       "min": "0",
+       "max": "113.772"
+      },
+      "battery_mwh_window": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "5679.593",
+       "min": "0",
+       "max": "116.532"
+      },
+      "grid_mwh_unmanaged": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "6310.673",
+       "min": "0",
+       "max": "129.481"
+      },
+      "grid_mwh_managed": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "6305.471",
+       "min": "0",
+       "max": "129.481"
+      },
+      "shortfall_mwh": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "115.087",
+       "min": "0",
+       "max": "4.117"
+      },
+      "outside_window_mwh": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "139.027",
+       "min": "0",
+       "max": "3.591"
+      },
+      "unmet_managed_mwh": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "5.196",
+       "min": "0",
+       "max": "0.594"
+      },
+      "unmanaged_after_0600_mwh": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "4.644",
+       "min": "0",
+       "max": "0.531"
+      },
+      "connection_mw_committed": {
+       "kind": "number",
+       "filled": 100,
+       "sum": "984.71",
+       "min": "0.04",
+       "max": "20"
+      },
+      "over_committed_managed": {
+       "kind": "text",
+       "filled": 100,
+       "different": 2
+      }
+     }
+    }
+   }
+  }
+ }
+}

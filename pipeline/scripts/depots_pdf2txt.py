@@ -5,6 +5,7 @@ Usage:
 
 Writes FILE.txt next to each PDF, with a form feed and a '=== page N ===' marker between pages.
 """
+
 import sys
 
 from pypdf import PdfReader

@@ -10,6 +10,7 @@ OUT_CSV   : one row per line with the infobox fields and every sentence mentioni
 Wikipedia is crowd-sourced. Everything extracted here is class P (proxy) evidence, never V.
 Only text is parsed; nothing downloaded is executed.
 """
+
 import csv
 import io
 import json
@@ -23,7 +24,9 @@ import requests
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
 API = "https://es.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "bus-research-script/1.0 (educational data project; python-requests)"}
+HEADERS = {
+    "User-Agent": "bus-research-script/1.0 (educational data project; python-requests)"
+}
 
 
 def read_lines(path):
@@ -78,7 +81,7 @@ def main():
     titles = sorted(set(title_of.values()))
     pages, redirects, normalized = {}, {}, {}
     for i in range(0, len(titles), 40):
-        data = fetch(titles[i:i + 40])
+        data = fetch(titles[i : i + 40])
         q = data.get("query", {})
         for n in q.get("normalized", []):
             normalized[n["from"]] = n["to"]
@@ -88,7 +91,10 @@ def main():
             if p.get("missing"):
                 continue
             rev = p["revisions"][0]
-            pages[p["title"]] = {"timestamp": rev["timestamp"], "text": rev["slots"]["main"]["content"]}
+            pages[p["title"]] = {
+                "timestamp": rev["timestamp"],
+                "text": rev["slots"]["main"]["content"],
+            }
         time.sleep(1.0)
     index = {}
     for title, p in pages.items():
@@ -97,7 +103,12 @@ def main():
             fh.write(p["text"])
         index[title] = {"file": fn, "last_edit": p["timestamp"]}
     with open(os.path.join(raw_dir, "index.json"), "w", encoding="utf-8") as fh:
-        json.dump({"api": API, "pages": index, "redirects": redirects}, fh, ensure_ascii=False, indent=1)
+        json.dump(
+            {"api": API, "pages": index, "redirects": redirects},
+            fh,
+            ensure_ascii=False,
+            indent=1,
+        )
 
     out = []
     for route_id, short in lines:
@@ -105,17 +116,32 @@ def main():
         t = normalized.get(t, t)
         final = redirects.get(t, t)
         p = pages.get(final)
-        row = {"route_id": route_id, "line_id": short, "wiki_title": final if p else "", "redirected": int(final != title_of[short] and p is not None),
-               "last_edit": "", "depot_field": "", "fleet_field": "", "articulated_sentences": "", "has_articulated": 0,
-               "url": ""}
+        row = {
+            "route_id": route_id,
+            "line_id": short,
+            "wiki_title": final if p else "",
+            "redirected": int(final != title_of[short] and p is not None),
+            "last_edit": "",
+            "depot_field": "",
+            "fleet_field": "",
+            "articulated_sentences": "",
+            "has_articulated": 0,
+            "url": "",
+        }
         if p:
             txt = p["text"]
             row["last_edit"] = p["timestamp"][:10]
             row["url"] = "https://es.wikipedia.org/wiki/" + final.replace(" ", "_")
             row["depot_field"] = infobox_field(txt, ["dep[oó]sitos?", "cocheras?"])
-            row["fleet_field"] = infobox_field(txt, ["flota", "veh[ií]culos", "material"])
+            row["fleet_field"] = infobox_field(
+                txt, ["flota", "veh[ií]culos", "material"]
+            )
             body = clean(txt)
-            sents = [s.strip() for s in re.split(r"(?<=[.;])\s+", body) if re.search(r"articulad", s, re.I)]
+            sents = [
+                s.strip()
+                for s in re.split(r"(?<=[.;])\s+", body)
+                if re.search(r"articulad", s, re.I)
+            ]
             row["articulated_sentences"] = " || ".join(s[:260] for s in sents[:4])
             row["has_articulated"] = int(bool(sents))
         out.append(row)
@@ -124,8 +150,16 @@ def main():
         w.writeheader()
         w.writerows(out)
     found = sum(1 for r in out if r["wiki_title"])
-    print("lines:", len(out), "pages found:", found, "redirected:", sum(r["redirected"] for r in out),
-          "with 'articulad':", sum(r["has_articulated"] for r in out))
+    print(
+        "lines:",
+        len(out),
+        "pages found:",
+        found,
+        "redirected:",
+        sum(r["redirected"] for r in out),
+        "with 'articulad':",
+        sum(r["has_articulated"] for r in out),
+    )
 
 
 if __name__ == "__main__":

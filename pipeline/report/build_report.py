@@ -5,6 +5,7 @@ list (Annex L) from the gate-checked files, and writes Markdown and HTML.
 
 Run: pipeline/.venv/Scripts/python.exe -I pipeline/report/build_report.py
 """
+
 import csv
 from pathlib import Path
 from urllib.parse import urlparse
@@ -44,7 +45,9 @@ with open(FILE1, encoding="utf-8", newline="") as f:
 counts = {}
 for r in reg:
     counts[r["status"]] = counts.get(r["status"], 0) + 1
-summary = ", ".join(f"{n} {s}" for s, n in sorted(counts.items(), key=lambda kv: -kv[1]))
+summary = ", ".join(
+    f"{n} {s}" for s, n in sorted(counts.items(), key=lambda kv: -kv[1])
+)
 
 lines = [
     f"{len(reg)} assumptions: {summary}. Full file with evidence links and reviewer notes: "
@@ -70,7 +73,10 @@ for r in reg:
 by_host = {}
 for u, used in seen.items():
     by_host.setdefault(urlparse(u).netloc.replace("www.", ""), []).append((u, used))
-src = ["Every link cited in File 1 or in the register, grouped by publisher. Access dates are in the register.", ""]
+src = [
+    "Every link cited in File 1 or in the register, grouped by publisher. Access dates are in the register.",
+    "",
+]
 for host in sorted(by_host):
     src.append(f"**{host}**")
     src.append("")
@@ -120,4 +126,6 @@ doc = (
 (HERE / "Analytical_Report_draft.html").write_text(doc, encoding="utf-8")
 
 main_body = body.split('<div class="pagebreak">')[0].split("</div>", 1)[1]
-print(f"register rows: {len(reg)} | sources: {len(seen)} | main body words: {len(main_body.split())}")
+print(
+    f"register rows: {len(reg)} | sources: {len(seen)} | main body words: {len(main_body.split())}"
+)

@@ -1,4 +1,5 @@
 """Gate D: check NB3 and NB4 executed cleanly; scan outputs for FAIL / SKIPPED."""
+
 import json, re, sys
 from pathlib import Path
 import pandas as pd
@@ -9,8 +10,15 @@ for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
     cells = d["cells"]
     code = [c for c in cells if c["cell_type"] == "code"]
     counts = [c.get("execution_count") for c in code]
-    err = sum(1 for c in code for o in c.get("outputs", []) if o.get("output_type") == "error")
-    stderr = [o for c in code for o in c.get("outputs", []) if o.get("output_type") == "stream" and o.get("name") == "stderr"]
+    err = sum(
+        1 for c in code for o in c.get("outputs", []) if o.get("output_type") == "error"
+    )
+    stderr = [
+        o
+        for c in code
+        for o in c.get("outputs", [])
+        if o.get("output_type") == "stream" and o.get("name") == "stderr"
+    ]
     text = ""
     for c in code:
         for o in c.get("outputs", []):
@@ -21,7 +29,9 @@ for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
     fails = [l for l in text.splitlines() if re.search(r"\bFAIL\b|SKIPPED", l)]
     passes = len(re.findall(r"\bPASS\b", text))
     seq = counts == list(range(1, len(code) + 1))
-    print(f"{nb}: cells={len(cells)} code={len(code)} seq_exec={seq} none_exec={counts.count(None)} errors={err} stderr={len(stderr)} PASS_tokens={passes} FAIL/SKIPPED lines={len(fails)}")
+    print(
+        f"{nb}: cells={len(cells)} code={len(code)} seq_exec={seq} none_exec={counts.count(None)} errors={err} stderr={len(stderr)} PASS_tokens={passes} FAIL/SKIPPED lines={len(fails)}"
+    )
     for l in fails[:20]:
         print("   ", l[:200])
     for s in stderr[:3]:

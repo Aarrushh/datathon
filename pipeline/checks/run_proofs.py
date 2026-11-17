@@ -6,31 +6,29 @@ A proof whose script is not built yet is listed and does not fail the run, unles
 
     python pipeline/checks/run_proofs.py
     python pipeline/checks/run_proofs.py --require-all
+    python pipeline/checks/run_proofs.py --quick
+
+--quick runs only the proofs for the folders that changed (decisions D-010 and D-023):
+    changed   every file that differs from the newest "evidence:" commit on this branch, committed
+              or not; when the branch has no such commit, every file that differs from the planning
+              branch.
+    selected  a proof is selected when a changed file is in the folder of a layer that one of the
+              proof's features passes through (the Covers column of the Proofs table, then the
+              Feature homes and Layers tables of groundwork/architecture.md).
+    unknown   a changed file that is in no layer folder selects every proof.
 """
+
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-
-
-def proofs() -> list[tuple[str, str]]:
-    """(proof ID, command) for every automated proof, in table order."""
-    text = (ROOT / "groundwork" / "verification.md").read_text(encoding="utf-8")
-    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
-    rows, in_section = [], False
-    for line in text.splitlines():
-        if line.startswith("## "):
-            in_section = line[3:].strip().lower() == "proofs"
-            continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if in_section and len(cells) >= 6 and re.fullmatch(r"V-\d+", cells[0]) and cells[5].lower() == "yes":
-            rows.append((cells[0], cells[4].strip("`").strip()))
-    return rows
+EVIDENCE_COMMIT = "^evidence:"
 
 
 def missing_script(command: str) -> str | None:
@@ -41,20 +39,203 @@ def missing_script(command: str) -> str | None:
     return None
 
 
+def table_rows(document: str, section: str) -> list[list[str]]:
+    """The cells of every table row under one '## ' heading of a plan document."""
+    text = (ROOT / "groundwork" / document).read_text(encoding="utf-8")
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    rows, in_section = [], False
+    for line in text.splitlines():
+        if line.startswith("## "):
+            in_section = line[3:].strip().lower() == section
+            continue
+        if in_section and line.strip().startswith("|"):
+            rows.append([c.strip() for c in line.strip().strip("|").split("|")])
+    return rows
+
+
+def proof_rows() -> list[tuple[str, str, set[str]]]:
+    """(proof ID, command, features covered) for every automated proof, in table order."""
+    rows = []
+    for cells in table_rows("verification.md", "proofs"):
+        if (
+            len(cells) >= 6
+            and re.fullmatch(r"V-\d+", cells[0])
+            and cells[5].lower() == "yes"
+        ):
+            features = set(re.findall(r"F-\d+", cells[1]))
+            rows.append((cells[0], cells[4].strip("`").strip(), features))
+    return rows
+
+
+def proofs() -> list[tuple[str, str]]:
+    """(proof ID, command) for every automated proof, in table order."""
+    return [(proof, command) for proof, command, _ in proof_rows()]
+
+
+def layer_folders() -> dict[str, str]:
+    """Layer ID to its folder, ending in '/', from the Layers table."""
+    folders = {}
+    for cells in table_rows("architecture.md", "layers"):
+        if len(cells) >= 3 and re.fullmatch(r"L-\d+", cells[0]):
+            folders[cells[0]] = cells[2].strip("`").strip().rstrip("/") + "/"
+    return folders
+
+
+def feature_layers() -> dict[str, set[str]]:
+    """Feature ID to the layers it passes through, from the Feature homes table."""
+    homes = {}
+    for cells in table_rows("architecture.md", "feature homes"):
+        if len(cells) >= 2 and re.fullmatch(r"F-\d+", cells[0]):
+            homes[cells[0]] = set(re.findall(r"L-\d+", cells[1]))
+    return homes
+
+
+def layer_of(path: str, folders: dict[str, str]) -> str | None:
+    """The layer whose folder holds the file, if any."""
+    path = path.replace("\\", "/")
+    for layer, folder in folders.items():
+        if path.startswith(folder):
+            return layer
+    return None
+
+
+def select(changed: list[str]) -> tuple[set[str], list[str], list[str]]:
+    """(selected proof IDs, changed layers, changed files that are in no layer folder)."""
+    folders = layer_folders()
+    layers, unknown = set(), []
+    for path in changed:
+        layer = layer_of(path, folders)
+        if layer is None:
+            unknown.append(path)
+        else:
+            layers.add(layer)
+    rows = proof_rows()
+    if unknown:
+        return {proof for proof, _, _ in rows}, sorted(layers), unknown
+    homes = feature_layers()
+    selected = {
+        proof
+        for proof, _, features in rows
+        if any(homes.get(feature, set()) & layers for feature in features)
+    }
+    return selected, sorted(layers), unknown
+
+
+def git(*args: str) -> str | None:
+    """The output of one git command, or None when it fails."""
+    try:
+        r = subprocess.run(
+            ["git", *args],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+    except FileNotFoundError:
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def planning_branch() -> str | None:
+    try:
+        text = (ROOT / "groundwork" / "env.json").read_text(encoding="utf-8")
+        value = json.loads(text).get("planning_branch")
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return None
+    return value if isinstance(value, str) and value.strip() else None
+
+
+def changed_since() -> tuple[str, str] | None:
+    """(commit, what it is) that 'changed' is measured against, or None when it cannot be found."""
+    planning = planning_branch()
+    if planning is None:
+        return None
+    newest = git(
+        "log", "-1", "--format=%H", f"--grep={EVIDENCE_COMMIT}", f"{planning}..HEAD"
+    )
+    if newest is None:
+        return None
+    if newest.strip():
+        subject = (git("log", "-1", "--format=%s", newest.strip()) or "").strip()
+        return newest.strip(), f"the newest evidence commit on this branch ({subject})"
+    base = git("merge-base", planning, "HEAD")
+    if base is None or not base.strip():
+        return None
+    return base.strip(), f"the planning branch '{planning}'"
+
+
+def changed_files(commit: str) -> list[str] | None:
+    """Every file that differs from the commit, committed or not, and every new file."""
+    differing = git("diff", "--name-only", "--no-renames", "-z", commit)
+    new = git("ls-files", "--others", "--exclude-standard", "-z")
+    if differing is None or new is None:
+        return None
+    return sorted({path for path in (differing + new).split("\0") if path})
+
+
+def quick_selection() -> set[str] | None:
+    """The proofs quick mode runs, with one printed line saying why. None means every proof."""
+    since = changed_since()
+    changed = changed_files(since[0]) if since else None
+    if changed is None:
+        print(
+            "quick mode: the changed files cannot be read from git, so every proof runs"
+        )
+        return None
+    selected, layers, unknown = select(changed)
+    print(f"quick mode: {len(changed)} file(s) changed since {since[1]}")
+    if unknown:
+        shown = ", ".join(unknown[:3]) + (" ..." if len(unknown) > 3 else "")
+        print(
+            f"quick mode: {len(unknown)} changed file(s) are in no layer folder ({shown}), so every proof runs"
+        )
+    else:
+        print(
+            f"quick mode: changed layers: {', '.join(layers) or 'none'} | proofs selected: {', '.join(sorted(selected)) or 'none'}"
+        )
+    return selected
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Run the automated proofs from groundwork/verification.md.")
-    parser.add_argument("--require-all", action="store_true", help="fail if any proof's script is not built yet")
+    parser = argparse.ArgumentParser(
+        description="Run the automated proofs from groundwork/verification.md."
+    )
+    parser.add_argument(
+        "--require-all",
+        action="store_true",
+        help="fail if any proof's script is not built yet",
+    )
+    parser.add_argument(
+        "--quick",
+        action="store_true",
+        help="run only the proofs for the folders that changed",
+    )
     args = parser.parse_args()
+    selected = quick_selection() if args.quick else None
     failed, not_built, results = [], [], {}
     for proof, command in proofs():
+        if selected is not None and proof not in selected:
+            continue
         absent = missing_script(command)
         if absent:
             not_built.append(proof)
             print(f"NOT BUILT  {proof}  {command}  (no {absent} yet)")
             continue
         if command not in results:
-            r = subprocess.run(command, shell=True, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
-            results[command] = (r.returncode, ((r.stdout or "") + (r.stderr or "")).strip().splitlines()[-15:])
+            r = subprocess.run(
+                command,
+                shell=True,
+                cwd=ROOT,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+            )
+            results[command] = (
+                r.returncode,
+                ((r.stdout or "") + (r.stderr or "")).strip().splitlines()[-15:],
+            )
         code, tail = results[command]
         print(f"{'PASS' if code == 0 else 'FAIL'}  {proof}  {command}")
         if code != 0:
@@ -62,7 +243,9 @@ def main() -> int:
             for line in tail:
                 print("      " + line)
     print()
-    print(f"proofs run: {len(results)} command(s) | failed: {len(failed)} | not built yet: {len(not_built)} ({', '.join(not_built) or 'none'})")
+    print(
+        f"proofs run: {len(results)} command(s) | failed: {len(failed)} | not built yet: {len(not_built)} ({', '.join(not_built) or 'none'})"
+    )
     if failed or (args.require_all and not_built):
         return 1
     return 0

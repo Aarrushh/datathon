@@ -8,8 +8,15 @@ OUT = HERE.parent / "notebooks" / "NB3_benchmark.ipynb"
 ENGINE = (HERE / "nb3_engine_src.py").read_text(encoding="utf-8")
 
 cells = []
-def md(s): cells.append(nbf.v4.new_markdown_cell(s.strip("\n")))
-def code(s): cells.append(nbf.v4.new_code_cell(s.strip("\n")))
+
+
+def md(s):
+    cells.append(nbf.v4.new_markdown_cell(s.strip("\n")))
+
+
+def code(s):
+    cells.append(nbf.v4.new_code_cell(s.strip("\n")))
+
 
 md(r"""
 # NB3 Benchmark: Madrid against Helsinki, Berlin, Brussels and Paris
@@ -149,10 +156,13 @@ One function, `timetable_engine(cfg)`, does what NB1 did for Madrid:
 
 It prints every filter step and count. Nothing in the code names a city.
 """)
-code(ENGINE + r"""
+code(
+    ENGINE
+    + r"""
 
 print("engine loaded: timetable_engine(cfg), week_km(res, dates)")
-""")
+"""
+)
 
 md(r"""
 ## 4. Helsinki in full
@@ -517,7 +527,11 @@ print("empty by design:", chk.loc[chk.ze_target_year.isna(), "city"].tolist(), "
 
 nb = nbf.v4.new_notebook()
 nb.cells = cells
-nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
+nb.metadata["kernelspec"] = {
+    "name": "python3",
+    "display_name": "Python 3",
+    "language": "python",
+}
 nb.metadata["language_info"] = {"name": "python"}
 OUT.parent.mkdir(parents=True, exist_ok=True)
 nbf.write(nb, OUT)

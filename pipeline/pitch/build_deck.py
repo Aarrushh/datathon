@@ -6,6 +6,7 @@ build fails if a file changes and the text no longer matches.
 
 Run: pipeline/.venv/Scripts/python.exe -I pipeline/pitch/build_deck.py
 """
+
 import base64
 import csv
 from pathlib import Path
@@ -33,10 +34,19 @@ peak_buses = sum(int(float(r["peak_buses"])) for r in f2)
 daily_km = sum(float(r["daily_km"]) for r in f2)
 unmanaged = sum(float(r["peak_mw_unmanaged"]) for r in f3)
 managed = sum(float(r["peak_mw_managed"]) for r in f3)
-TODAY_MW = {"Carabanchel": 17.3, "Fuencarral": 7.75, "La Elipa": 0.04, "Entrevías": 2.65, "Sanchinarro": 3.235}
+TODAY_MW = {
+    "Carabanchel": 17.3,
+    "Fuencarral": 7.75,
+    "La Elipa": 0.04,
+    "Entrevías": 2.65,
+    "Sanchinarro": 3.235,
+}
 contracted = sum(TODAY_MW.values())  # La Elipa has 0.04 MW today; its 20 MW is planned
 capex = {s: sum(float(r["capex_meur"]) for r in f4 if r["scenario"] == s) for s in "01"}
-avoided = {s: sum(float(r["co2_avoided_t"]) for r in f4 if r["scenario"] == s) / 1000 for s in "01"}
+avoided = {
+    s: sum(float(r["co2_avoided_t"]) for r in f4 if r["scenario"] == s) / 1000
+    for s in "01"
+}
 s1 = [r for r in led if r["scenario"] == "1"]
 s1_buy = [int(float(r["ze_added"])) for r in s1 if int(r["year"]) <= 2030]
 parts = {
@@ -51,11 +61,23 @@ short = sum(int(float(r["duties_short"])) for r in sim30)
 
 # ---------- the slide text quotes these; stop if the files disagree ----------
 checks = [
-    (n_lines, 234), (n_depot, 228), (peak_buses, 2000), (round(daily_km, -3), 339000),
-    (round(unmanaged), 200), (round(managed), 71), (round(contracted), 31),
-    (round(capex["0"]), 924), (round(capex["1"]), 1273), (round(avoided["0"]), 354), (round(avoided["1"]), 843),
-    (s1_buy, [159, 158, 485, 472, 474]), (duties, 2098), (short, 93),
-    (round(100 * parts["Buses"] / capex["1"]), 89), (round(parts["Depot works"]), 69), (round(parts["Grid"], 1), 3.8),
+    (n_lines, 234),
+    (n_depot, 228),
+    (peak_buses, 2000),
+    (round(daily_km, -3), 339000),
+    (round(unmanaged), 200),
+    (round(managed), 71),
+    (round(contracted), 31),
+    (round(capex["0"]), 924),
+    (round(capex["1"]), 1273),
+    (round(avoided["0"]), 354),
+    (round(avoided["1"]), 843),
+    (s1_buy, [159, 158, 485, 472, 474]),
+    (duties, 2098),
+    (short, 93),
+    (round(100 * parts["Buses"] / capex["1"]), 89),
+    (round(parts["Depot works"]), 69),
+    (round(parts["Grid"], 1), 3.8),
 ]
 bad = [c for c in checks if c[0] != c[1]]
 if bad:
@@ -91,7 +113,10 @@ for d in order:
     ratio = need / conn
     status = r["readiness_status"]
     mark = "✓" if status == "Ready" else "!"
-    conn_txt = f"{(conn if abs(conn - round(conn, 2)) < 1e-9 else round(conn, 1)):g}" + (" <small>planned</small>" if d == "La Elipa" else "")
+    conn_txt = (
+        f"{(conn if abs(conn - round(conn, 2)) < 1e-9 else round(conn, 1)):g}"
+        + (" <small>planned</small>" if d == "La Elipa" else "")
+    )
     rows += (
         f"<tr><td>{d}</td><td class='n'>{need:.1f}</td><td class='n'>{conn_txt}</td>"
         f"<td class='n'>{ratio:.1f}×</td>"
@@ -104,42 +129,63 @@ ymax = 550
 ys = lambda v: H - B - (H - B - T) * v / ymax
 bw, gap = 66, 24
 PR = L + 22 + 5 * bw + 4 * gap + 10  # right edge of the plot; labels sit beyond it
-svg = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-       f'aria-label="Buses bought per year in S1: {", ".join(map(str, s1_buy))}; EMT best year 382">']
+svg = [
+    f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
+    f'aria-label="Buses bought per year in S1: {", ".join(map(str, s1_buy))}; EMT best year 382">'
+]
 for v in (0, 100, 200, 300, 400, 500):
-    svg.append(f'<line x1="{L}" x2="{PR}" y1="{ys(v):.1f}" y2="{ys(v):.1f}" class="grid"/>'
-               f'<text x="{L - 8}" y="{ys(v) + 4:.1f}" class="tick" text-anchor="end">{v}</text>')
+    svg.append(
+        f'<line x1="{L}" x2="{PR}" y1="{ys(v):.1f}" y2="{ys(v):.1f}" class="grid"/>'
+        f'<text x="{L - 8}" y="{ys(v) + 4:.1f}" class="tick" text-anchor="end">{v}</text>'
+    )
 for i, v in enumerate(s1_buy):
     x = L + 22 + i * (bw + gap)
     over = v > 382
-    svg.append(f'<path d="M{x},{ys(0):.1f} V{ys(v) + 4:.1f} q0,-4 4,-4 H{x + bw - 4} q4,0 4,4 V{ys(0):.1f} Z" '
-               f'class="{"bar over" if over else "bar"}"/>'
-               f'<text x="{x + bw / 2}" y="{ys(v) - 8:.1f}" class="val" text-anchor="middle">{v}</text>'
-               f'<text x="{x + bw / 2}" y="{H - B + 20}" class="tick" text-anchor="middle">{2026 + i}</text>')
-svg.append(f'<line x1="{L}" x2="{PR}" y1="{ys(382):.1f}" y2="{ys(382):.1f}" class="ref"/>'
-           f'<text x="{PR + 8}" y="{ys(382) - 3:.1f}" class="reflab">EMT best</text>'
-           f'<text x="{PR + 8}" y="{ys(382) + 15:.1f}" class="reflab">year: 382</text>'
-           f'<line x1="{L}" x2="{PR}" y1="{ys(77):.1f}" y2="{ys(77):.1f}" class="ref2"/>'
-           f'<text x="{PR + 8}" y="{ys(77) - 3:.1f}" class="reflab">2021-2025</text>'
-           f'<text x="{PR + 8}" y="{ys(77) + 15:.1f}" class="reflab">pace: 77</text></svg>')
+    svg.append(
+        f'<path d="M{x},{ys(0):.1f} V{ys(v) + 4:.1f} q0,-4 4,-4 H{x + bw - 4} q4,0 4,4 V{ys(0):.1f} Z" '
+        f'class="{"bar over" if over else "bar"}"/>'
+        f'<text x="{x + bw / 2}" y="{ys(v) - 8:.1f}" class="val" text-anchor="middle">{v}</text>'
+        f'<text x="{x + bw / 2}" y="{H - B + 20}" class="tick" text-anchor="middle">{2026 + i}</text>'
+    )
+svg.append(
+    f'<line x1="{L}" x2="{PR}" y1="{ys(382):.1f}" y2="{ys(382):.1f}" class="ref"/>'
+    f'<text x="{PR + 8}" y="{ys(382) - 3:.1f}" class="reflab">EMT best</text>'
+    f'<text x="{PR + 8}" y="{ys(382) + 15:.1f}" class="reflab">year: 382</text>'
+    f'<line x1="{L}" x2="{PR}" y1="{ys(77):.1f}" y2="{ys(77):.1f}" class="ref2"/>'
+    f'<text x="{PR + 8}" y="{ys(77) - 3:.1f}" class="reflab">2021-2025</text>'
+    f'<text x="{PR + 8}" y="{ys(77) + 15:.1f}" class="reflab">pace: 77</text></svg>'
+)
 chart4 = "".join(svg)
 
 peers = "".join(
     f"<tr><td>{r['city']}</td><td class='n'>{float(r['ze_share_pct']):.1f}%</td>"
-    f"<td class='n'>{r['ze_target_year'] or 'none'}</td></tr>" for r in f1
+    f"<td class='n'>{r['ze_target_year'] or 'none'}</td></tr>"
+    for r in f1
 )
 
 # ---------- slide 5: cost ----------
-cost_bars = (
-    hbar("S0 trend", capex["0"], 1400, "c0", f"<b>{capex['0']:,.0f} M€</b> · avoids {avoided['0']:,.0f} kt CO2")
-    + hbar("S1 by 2030", capex["1"], 1400, "c1", f"<b>{capex['1']:,.0f} M€</b> · avoids {avoided['1']:,.0f} kt CO2")
+cost_bars = hbar(
+    "S0 trend",
+    capex["0"],
+    1400,
+    "c0",
+    f"<b>{capex['0']:,.0f} M€</b> · avoids {avoided['0']:,.0f} kt CO2",
+) + hbar(
+    "S1 by 2030",
+    capex["1"],
+    1400,
+    "c1",
+    f"<b>{capex['1']:,.0f} M€</b> · avoids {avoided['1']:,.0f} kt CO2",
 )
 tot = sum(parts.values())
 split = "".join(
-    f'<div class="seg s{i}" style="width:{max(100 * v / tot, 0.6):.2f}%"></div>' for i, v in enumerate(parts.values())
+    f'<div class="seg s{i}" style="width:{max(100 * v / tot, 0.6):.2f}%"></div>'
+    for i, v in enumerate(parts.values())
 )
 split_leg = "".join(
-    f'<span><i class="s{i}"></i>{k} {v:,.0f} M€</span>' if v >= 10 else f'<span><i class="s{i}"></i>{k} {v:.1f} M€</span>'
+    f'<span><i class="s{i}"></i>{k} {v:,.0f} M€</span>'
+    if v >= 10
+    else f'<span><i class="s{i}"></i>{k} {v:.1f} M€</span>'
     for i, (k, v) in enumerate(parts.items())
 )
 
@@ -147,7 +193,9 @@ MAP = dict(x=16, y=90, w=1054, h=628)
 
 slides = [
     dict(
-        time="0:00-0:35", kicker="The answer", cls="title",
+        time="0:00-0:35",
+        kicker="The answer",
+        cls="title",
         body=f"""
 <h1>100% zero-emission by <em>2032</em>,<br>with managed charging from day one</h1>
 <p class="lede">Madrid asked whether its buses can be fully zero-emission by 2030. Technically, yes. Credibly, 2032.</p>
@@ -156,12 +204,16 @@ slides = [
   <div class="tile"><b>71 MW <small>vs 31 MW</small></b><span>needed at the depots with managed charging, against contracted power today</span></div>
   <div class="tile"><b>382 <small>a year</small></b><span>EMT's best delivery year; 2030 would need about 480</span></div>
 </div>""",
-        notes=["Madrid asked whether its buses can be fully zero-emission by 2030. Technically yes. Credibly, 2032.",
-               "The batteries are not the problem. The depots' electrical connections are.",
-               "Three numbers explain it; we take them in turn."],
+        notes=[
+            "Madrid asked whether its buses can be fully zero-emission by 2030. Technically yes. Credibly, 2032.",
+            "The batteries are not the problem. The depots' electrical connections are.",
+            "Three numbers explain it; we take them in turn.",
+        ],
     ),
     dict(
-        time="0:35-1:25", kicker="1 · Lines", cls="",
+        time="0:35-1:25",
+        kicker="1 · Lines",
+        cls="",
         body=f"""
 <h2>Battery range is not the limit</h2>
 <div class="cols">
@@ -173,14 +225,18 @@ slides = [
     <div class="stat warn"><b>93</b><span>duties run short: 1.6% of the day's energy, on about 30 lines. A top-up or a vehicle swap, not a barrier.</span></div>
   </div>
 </div>""",
-        notes=["We rebuilt one real day from EMT's timetable: 234 lines, 339,000 km, 2,000 buses at peak.",
-               "228 of 234 lines run the whole day on one overnight charge with the brief's buses.",
-               "Averages can hide long days, so we followed every bus: 2,106 duties. In the 2030 plan 2,005 of 2,098 electric duties finish with battery left. 93 run short, 1.6% of the day's energy.",
-               "That is a scheduling fix on about 30 lines. It does not block the plan.",
-               "If asked: the six lines over range are labelled Opportunity on a 360 kW terminal charger, our assumption, not a brief value."],
+        notes=[
+            "We rebuilt one real day from EMT's timetable: 234 lines, 339,000 km, 2,000 buses at peak.",
+            "228 of 234 lines run the whole day on one overnight charge with the brief's buses.",
+            "Averages can hide long days, so we followed every bus: 2,106 duties. In the 2030 plan 2,005 of 2,098 electric duties finish with battery left. 93 run short, 1.6% of the day's energy.",
+            "That is a scheduling fix on about 30 lines. It does not block the plan.",
+            "If asked: the six lines over range are labelled Opportunity on a 360 kW terminal charger, our assumption, not a brief value.",
+        ],
     ),
     dict(
-        time="1:25-2:35", kicker="2 · Depots · live demo", cls="",
+        time="1:25-2:35",
+        kicker="2 · Depots · live demo",
+        cls="",
         body=f"""
 <h2>Depot power is the limit</h2>
 <div class="cols c46">
@@ -199,14 +255,18 @@ slides = [
     <p class="note">Fuencarral stays Critical under all seven connection hypotheses and in all 1,000 random draws.</p>
   </div>
 </div>""",
-        notes=["Switch to the live page: night, S1, 2030. Toggle All at once, then Managed.",
-               "If 2,000 buses plug in when they come home, the five depots draw 200 MW. EMT has about 31 MW contracted today.",
-               "Spread the same energy across the night and the need falls to 71 MW.",
-               "That makes Carabanchel and La Elipa ready. It is not enough for the other three: Entrevías needs five times its connection.",
-               "If asked: the connection is contracted power from EMT's February 2025 electricity tender, a billing limit, not cable capacity. La Elipa's 20 MW is planned, not in service."],
+        notes=[
+            "Switch to the live page: night, S1, 2030. Toggle All at once, then Managed.",
+            "If 2,000 buses plug in when they come home, the five depots draw 200 MW. EMT has about 31 MW contracted today.",
+            "Spread the same energy across the night and the need falls to 71 MW.",
+            "That makes Carabanchel and La Elipa ready. It is not enough for the other three: Entrevías needs five times its connection.",
+            "If asked: the connection is contracted power from EMT's February 2025 electricity tender, a billing limit, not cable capacity. La Elipa's 20 MW is planned, not in service.",
+        ],
     ),
     dict(
-        time="2:35-3:30", kicker="3 · City", cls="",
+        time="2:35-3:30",
+        kicker="3 · City",
+        cls="",
         body=f"""
 <h2>Why 2032 and not 2030</h2>
 <div class="cols c64">
@@ -218,14 +278,18 @@ slides = [
     <p class="note">Berlin's 2030 legal target slipped to 2035. Berlin and Paris now have clean-fleet goals, not zero-tailpipe ones.</p>
   </div>
 </div>""",
-        notes=["Depot power lets only about 160 buses a year convert in 2026 and 2027. So 2030 needs about 480 a year for three years running.",
-               "EMT's best year ever was 382. Its recent pace is 77.",
-               "At 382 a year from 2028 the last gas bus leaves in 2032. At 300 a year it is 2033.",
-               "No peer city with a zero-emission target aims before 2035. Berlin's 2030 target slipped to 2035.",
-               "If asked: Madrid's own stated target is 2030 (2024 statements; a 2023 statement said 2033)."],
+        notes=[
+            "Depot power lets only about 160 buses a year convert in 2026 and 2027. So 2030 needs about 480 a year for three years running.",
+            "EMT's best year ever was 382. Its recent pace is 77.",
+            "At 382 a year from 2028 the last gas bus leaves in 2032. At 300 a year it is 2033.",
+            "No peer city with a zero-emission target aims before 2035. Berlin's 2030 target slipped to 2035.",
+            "If asked: Madrid's own stated target is 2030 (2024 statements; a 2023 statement said 2033).",
+        ],
     ),
     dict(
-        time="3:30-4:20", kicker="Cost and assumptions", cls="",
+        time="3:30-4:20",
+        kicker="Cost and assumptions",
+        cls="",
         body=f"""
 <h2>What it costs, and what could change our mind</h2>
 <div class="cols">
@@ -247,14 +311,18 @@ slides = [
     <div class="range"><span>Price of acceleration, per extra tonne of CO2</span><b>about 0 € to 1,275 €</b><span>for bus lives of 12 to 18 years. We report the range, not one number.</span></div>
   </div>
 </div>""",
-        notes=["Accelerating costs 349 M€ more over ten years and avoids 489 kt more CO2.",
-               "Buses are 89% of the bill. Making every depot ready is 69 M€ of works and under 4 M€ of grid reinforcement at our reference price.",
-               "Three assumptions carry the date: grid works by 2028, 382 electric buses a year, and the top-ups for short duties.",
-               "We do not quote a single price per tonne. It runs from about zero to 1,275 € depending on bus life.",
-               "If asked: 134 M€ of depot works EMT has already committed is outside both totals. The x365 rule overstates absolute km and CO2 by about a fifth; the scenario comparison is unaffected."],
+        notes=[
+            "Accelerating costs 349 M€ more over ten years and avoids 489 kt more CO2.",
+            "Buses are 89% of the bill. Making every depot ready is 69 M€ of works and under 4 M€ of grid reinforcement at our reference price.",
+            "Three assumptions carry the date: grid works by 2028, 382 electric buses a year, and the top-ups for short duties.",
+            "We do not quote a single price per tonne. It runs from about zero to 1,275 € depending on bus life.",
+            "If asked: 134 M€ of depot works EMT has already committed is outside both totals. The x365 rule overstates absolute km and CO2 by about a fifth; the scenario comparison is unaffected.",
+        ],
     ),
     dict(
-        time="4:20-5:00", kicker="The roadmap", cls="",
+        time="4:20-5:00",
+        kicker="The roadmap",
+        cls="",
         body="""
 <h2>What EMT does on Monday</h2>
 <div class="tl">
@@ -269,13 +337,17 @@ slides = [
   <div><b>Managed charging from the first bus</b><span>Carabanchel can start today.</span></div>
   <div><b>One depot at a time</b><span>As Brussels does, so each site is finished before the next starts.</span></div>
 </div>""",
-        notes=["Order the kilowatts before the buses. Helsinki reports grid lead times of six months to five years.",
-               "Install managed charging at every depot from the first electric bus. Carabanchel can start today.",
-               "Convert depot by depot, as Brussels does.",
-               "2032, three conditions, and one request to the grid operator this year."],
+        notes=[
+            "Order the kilowatts before the buses. Helsinki reports grid lead times of six months to five years.",
+            "Install managed charging at every depot from the first electric bus. Carabanchel can start today.",
+            "Convert depot by depot, as Brussels does.",
+            "2032, three conditions, and one request to the grid operator this year.",
+        ],
     ),
     dict(
-        time="backup", kicker="Backup · if the live page is slow", cls="",
+        time="backup",
+        kicker="Backup · if the live page is slow",
+        cls="",
         body=f"""
 <h2>Half past midnight, 2030: all at once, then managed</h2>
 <div class="cols">
@@ -291,7 +363,7 @@ for i, s in enumerate(slides, 1):
     notes = "".join(f"<li>{n}</li>" for n in s["notes"])
     sections += (
         f'<section class="slide {s["cls"]}" data-n="{i}"><div class="kick">{s["kicker"]}</div>{s["body"]}'
-        f'<footer><span>EMT Madrid · every line, every depot, every kilowatt</span><span>{s["time"]} · {i} / {len(slides)}</span></footer>'
+        f"<footer><span>EMT Madrid · every line, every depot, every kilowatt</span><span>{s['time']} · {i} / {len(slides)}</span></footer>"
         f'<aside class="notes"><b>Say</b><ul>{notes}</ul></aside></section>'
     )
 
@@ -399,4 +471,6 @@ doc = (
 )
 out = HERE / "pitch_deck.html"
 out.write_text(doc, encoding="utf-8")
-print(f"{len(slides)} slides, {len(checks)} number checks passed, {out.stat().st_size / 1e6:.2f} MB -> {out}")
+print(
+    f"{len(slides)} slides, {len(checks)} number checks passed, {out.stat().st_size / 1e6:.2f} MB -> {out}"
+)

@@ -1,24 +1,32 @@
 """Gate D: independent recompute of the Helsinki perimeter and line km on 2026-11-18.
 Reads the frozen HSL feed (data only, nothing executed from it)."""
+
 import zipfile, io
 from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 Z = ROOT / "data_raw/peers/helsinki/hsl.zip"
-DATE = "20261118"; WD = "wednesday"
+DATE = "20261118"
+WD = "wednesday"
 zf = zipfile.ZipFile(Z)
 names = zf.namelist()
 print("files:", names)
+
 
 def rd(n, **kw):
     with zf.open(n) as f:
         return pd.read_csv(f, dtype=str, **kw)
 
-agency = rd("agency.txt"); print("agencies:", agency[["agency_id", "agency_name"]].values.tolist()[:10])
+
+agency = rd("agency.txt")
+print("agencies:", agency[["agency_id", "agency_name"]].values.tolist()[:10])
 routes = rd("routes.txt")
 routes["route_type"] = routes.route_type.astype(int)
-print("route_type counts (all routes):", routes.route_type.value_counts().sort_index().to_dict())
+print(
+    "route_type counts (all routes):",
+    routes.route_type.value_counts().sort_index().to_dict(),
+)
 cal = rd("calendar.txt") if "calendar.txt" in names else pd.DataFrame()
 cd = rd("calendar_dates.txt") if "calendar_dates.txt" in names else pd.DataFrame()
 act = set()
@@ -30,27 +38,61 @@ if len(cd):
     act |= set(d.loc[d.exception_type == "1", "service_id"])
     act -= set(d.loc[d.exception_type == "2", "service_id"])
 trips = rd("trips.txt")
-trips = trips[trips.service_id.isin(act)].merge(routes[["route_id", "route_short_name", "route_type"]], on="route_id")
-print("active trips by route_type:", trips.route_type.value_counts().sort_index().to_dict())
-bus = trips[(trips.route_type >= 700) & (trips.route_type < 800) | (trips.route_type == 3)]
-print("bus trips:", len(bus), "distinct route_short_name:", bus.route_short_name.nunique(),
-      "frequencies.txt present:", "frequencies.txt" in names)
+trips = trips[trips.service_id.isin(act)].merge(
+    routes[["route_id", "route_short_name", "route_type"]], on="route_id"
+)
+print(
+    "active trips by route_type:",
+    trips.route_type.value_counts().sort_index().to_dict(),
+)
+bus = trips[
+    (trips.route_type >= 700) & (trips.route_type < 800) | (trips.route_type == 3)
+]
+print(
+    "bus trips:",
+    len(bus),
+    "distinct route_short_name:",
+    bus.route_short_name.nunique(),
+    "frequencies.txt present:",
+    "frequencies.txt" in names,
+)
 ids = set(bus.trip_id)
 parts = []
 with zf.open("stop_times.txt") as f:
-    for ch in pd.read_csv(f, dtype={"trip_id": str}, usecols=["trip_id", "shape_dist_traveled"], chunksize=3_000_000):
+    for ch in pd.read_csv(
+        f,
+        dtype={"trip_id": str},
+        usecols=["trip_id", "shape_dist_traveled"],
+        chunksize=3_000_000,
+    ):
         ch = ch[ch.trip_id.isin(ids)]
         parts.append(ch.groupby("trip_id").shape_dist_traveled.agg(["min", "max"]))
 st = pd.concat(parts).groupby(level=0).agg({"min": "min", "max": "max"})
 st["km"] = st["max"] - st["min"]
 bus = bus.merge(st[["km"]], left_on="trip_id", right_index=True, how="left")
-print("trips without km:", bus.km.isna().sum(), " dup trip_id:", bus.trip_id.duplicated().sum())
-mine = bus.groupby("route_short_name").agg(trips=("trip_id", "size"), km=("km", "sum")).reset_index()
+print(
+    "trips without km:",
+    bus.km.isna().sum(),
+    " dup trip_id:",
+    bus.trip_id.duplicated().sum(),
+)
+mine = (
+    bus.groupby("route_short_name")
+    .agg(trips=("trip_id", "size"), km=("km", "sum"))
+    .reset_index()
+)
 print(f"MY TOTAL: lines {len(mine)} trips {mine.trips.sum()} km {mine.km.sum():,.2f}")
 theirs = pd.read_csv(ROOT / "handoff/peer_run_helsinki.csv", dtype={0: str})
 print("their columns:", list(theirs.columns))
 lc = theirs.columns[0]
-cmp_ = mine.merge(theirs, left_on="route_short_name", right_on=lc, how="outer", suffixes=("_me", "_nb3"), indicator=True)
+cmp_ = mine.merge(
+    theirs,
+    left_on="route_short_name",
+    right_on=lc,
+    how="outer",
+    suffixes=("_me", "_nb3"),
+    indicator=True,
+)
 print(cmp_._merge.value_counts().to_dict())
 kmcol = [c for c in theirs.columns if "km" in c][0]
 trc = [c for c in theirs.columns if "trip" in c][0]

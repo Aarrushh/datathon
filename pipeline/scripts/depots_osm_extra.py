@@ -10,6 +10,7 @@ Usage:
    is present near each depot, never as capacity evidence.
 Raw answers are saved in OUT_DIR. Nothing downloaded is executed.
 """
+
 import json
 import math
 import os
@@ -74,7 +75,10 @@ def ask(query):
 
 def km(lat1, lon1, lat2, lon2):
     p1, p2 = math.radians(lat1), math.radians(lat2)
-    a = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(math.radians(lon2 - lon1) / 2) ** 2
+    a = (
+        math.sin((p2 - p1) / 2) ** 2
+        + math.cos(p1) * math.cos(p2) * math.sin(math.radians(lon2 - lon1) / 2) ** 2
+    )
     return 2 * 6371.0088 * math.asin(math.sqrt(a))
 
 
@@ -82,7 +86,10 @@ def centre(el):
     c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
     b = el.get("bounds") or {}
     if b and not c.get("lat"):
-        c = {"lat": (b["minlat"] + b["maxlat"]) / 2, "lon": (b["minlon"] + b["maxlon"]) / 2}
+        c = {
+            "lat": (b["minlat"] + b["maxlat"]) / 2,
+            "lon": (b["minlon"] + b["maxlon"]) / 2,
+        }
     return c, b
 
 
@@ -96,7 +103,11 @@ def main():
         print("== site", depot, "| endpoint:", url)
         if data is None:
             continue
-        with open(os.path.join(out_dir, "overpass_site2_%s.json" % depot), "w", encoding="utf-8") as f:
+        with open(
+            os.path.join(out_dir, "overpass_site2_%s.json" % depot),
+            "w",
+            encoding="utf-8",
+        ) as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         for el in data.get("elements", []):
             t = el.get("tags", {})
@@ -106,19 +117,52 @@ def main():
             size = ""
             if b:
                 h = (b["maxlat"] - b["minlat"]) * 111320.0
-                w = (b["maxlon"] - b["minlon"]) * 111320.0 * math.cos(math.radians(b["minlat"]))
+                w = (
+                    (b["maxlon"] - b["minlon"])
+                    * 111320.0
+                    * math.cos(math.radians(b["minlat"]))
+                )
                 size = "%dx%d m" % (round(w), round(h))
-            keep = {k: v for k, v in t.items() if k in (
-                "name", "operator", "amenity", "landuse", "industrial", "building", "ref", "highway",
-                "military", "construction", "description")}
-            print("   %s/%s | %.6f, %.6f | %s | %s" % (el["type"], el["id"], c.get("lat") or 0, c.get("lon") or 0, size, keep))
+            keep = {
+                k: v
+                for k, v in t.items()
+                if k
+                in (
+                    "name",
+                    "operator",
+                    "amenity",
+                    "landuse",
+                    "industrial",
+                    "building",
+                    "ref",
+                    "highway",
+                    "military",
+                    "construction",
+                    "description",
+                )
+            }
+            print(
+                "   %s/%s | %.6f, %.6f | %s | %s"
+                % (
+                    el["type"],
+                    el["id"],
+                    c.get("lat") or 0,
+                    c.get("lon") or 0,
+                    size,
+                    keep,
+                )
+            )
         time.sleep(3)
     for depot, (lat, lon) in DEPOTS.items():
         data, url = ask(POWER.format(lat=lat, lon=lon))
         print("== substations within 4 km of", depot, "| endpoint:", url)
         if data is None:
             continue
-        with open(os.path.join(out_dir, "overpass_power_%s.json" % depot), "w", encoding="utf-8") as f:
+        with open(
+            os.path.join(out_dir, "overpass_power_%s.json" % depot),
+            "w",
+            encoding="utf-8",
+        ) as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         rows = []
         for el in data.get("elements", []):
@@ -131,9 +175,20 @@ def main():
             rows.append((km(lat, lon, c["lat"], c["lon"]), el, t, c))
         rows.sort(key=lambda x: x[0])
         for d, el, t, c in rows[:25]:
-            print("   %.2f km | %s/%s | %.6f, %.6f | name=%s | operator=%s | voltage=%s | substation=%s" % (
-                d, el["type"], el["id"], c["lat"], c["lon"], t.get("name"), t.get("operator"),
-                t.get("voltage"), t.get("substation")))
+            print(
+                "   %.2f km | %s/%s | %.6f, %.6f | name=%s | operator=%s | voltage=%s | substation=%s"
+                % (
+                    d,
+                    el["type"],
+                    el["id"],
+                    c["lat"],
+                    c["lon"],
+                    t.get("name"),
+                    t.get("operator"),
+                    t.get("voltage"),
+                    t.get("substation"),
+                )
+            )
         time.sleep(3)
 
 
