@@ -43,5 +43,11 @@ The user's words:
 
 So the order is: set-up (wave 1), move the code (wave 2), move the outputs, prove nothing changed and write each owner's outline into their notebook (wave 3), all done by agents; then the four topics side by side, each person working from the outline in their notebook (wave 4), close the register and freeze the data (wave 5), the page, report and pitch on frozen data (wave 6), final checks (wave 7).
 
+Steps on `main` between waves (the plan can only change on `main`, so agents cannot do these):
+- After wave 1 is merged: switch on the format stage in verification.md (`python pipeline/run/tool.py ruff format --check pipeline`).
+- After wave 3 is merged: switch on the imports stage (`python pipeline/run/tool.py lint-imports`).
+- The smoke stage needs no switch: it already runs every proof whose script exists and lists the ones not built yet. The final check (T-032) requires all of them.
+- After any merge that removes violations: run `python pipeline/checks/lint_all.py | python groundwork/tools/ratchet.py update --baseline groundwork/baseline.json` so the baseline shrinks.
+
 ## Confirmed by you
 - [x] I wrote or approved every task, and this is the order I want

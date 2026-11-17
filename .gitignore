@@ -1,2 +1,8 @@
 # Installed Python packages; reinstall with uv (see AGENTS.md)
 pipeline/.venv/
+
+# Caches written by the check tools (added by Groundwork in P10)
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.import_linter_cache/

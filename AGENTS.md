@@ -1,5 +1,7 @@
 # Madrid bus transition: instructions for coding agents
 
+> **Update, 2026-11-17.** The plan, the target folder structure and the rules for this project are now in `CLAUDE.md` and `groundwork/`. Where this file and those disagree, `CLAUDE.md` and `groundwork/` win.
+
 This folder is a datathon project (IE Sustainability Datathon, set by Kearney): a plan to electrify
 the bus network of EMT Madrid. The work is built gate by gate by teams of agents. You may be taking
 over from another agent, possibly a different product, so the state of the build lives on disk and

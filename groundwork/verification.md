@@ -14,7 +14,7 @@ Automated:  yes | no. Every feature needs at least one "yes".
 | ID | Covers | Proof type | What it proves | Command | Automated |
 |---|---|---|---|---|---|
 | V-01 | F-01 | data-contract | Every raw download exists, is not empty and matches its saved checksum; every evidence table has its expected columns, and every row has a source and an evidence tag | `python pipeline/checks/check_evidence.py` | yes |
-| V-02 | F-01 | unit-test | Each shared helper (distance, checksum, PDF and HTML to text, reading and writing tables) returns the expected result on a fixed input | `pytest pipeline/tests` | yes |
+| V-02 | F-01 | unit-test | Each shared helper (distance, checksum, PDF and HTML to text, reading and writing tables) returns the expected result on a fixed input | `python pipeline/run/tool.py pytest pipeline/tests -q` | yes |
 | V-03 | F-02, F-03, F-04, F-05, F-06 | smoke-run | Each of the four notebooks is rebuilt and runs from top to bottom with no error cell and every output saved | `python pipeline/run/rebuild_all.py --notebooks` | yes |
 | V-04 | F-07, SC-01 | data-contract | File_1 to File_4 have the exact names, columns, value types, format and row counts the brief sets | `python pipeline/checks/check_files.py` | yes |
 | V-05 | F-02, F-03, F-04, F-06, SC-03 | golden-output | An independent recomputation of line km, energy, depot power and the cross-file identities matches the four files within a stated tolerance; 4 of 4 stage verdicts pass and 0 checks fail | `python pipeline/checks/check_stages.py` | yes |
@@ -41,11 +41,11 @@ lint, tests and smoke cannot be skipped.
 -->
 | Step | Stage | Command |
 |---|---|---|
-| 1 | format | `ruff format --check pipeline` |
+| 1 | format | skip: built by T-005 |
 | 2 | lint | `python pipeline/checks/lint_all.py` |
 | 3 | types | skip: the code is notebook builders and scripts without type annotations, and adding a type checker does not fit before the 26 November deadline |
-| 4 | imports | `lint-imports` |
-| 5 | tests | `pytest pipeline/tests` |
+| 4 | imports | skip: built by T-014 |
+| 5 | tests | `python pipeline/run/tool.py pytest pipeline/tests -q` |
 | 6 | smoke | `python pipeline/checks/run_proofs.py` |
 
 ## The one command
