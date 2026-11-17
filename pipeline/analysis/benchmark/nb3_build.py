@@ -1,10 +1,10 @@
 # Builds pipeline/notebooks/NB3_benchmark.ipynb with nbformat (workmap stops T9, M17, M18).
-# Run: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb3_build.py
+# Run: pipeline/.venv/Scripts/python.exe -I pipeline/analysis/benchmark/nb3_build.py
 from pathlib import Path
 import nbformat as nbf
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parent / "notebooks" / "NB3_benchmark.ipynb"
+OUT = HERE.parents[1] / "notebooks" / "NB3_benchmark.ipynb"
 ENGINE = (HERE / "nb3_engine_src.py").read_text(encoding="utf-8")
 
 cells = []

@@ -1,6 +1,6 @@
 """Build pipeline/notebooks/NB4_integration_sim.ipynb (M19 cross-file checks, M20 day simulation).
 
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb4_build.py
+Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/integration/nb4_build.py
 Then from pipeline/notebooks:
   ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB4_integration_sim.ipynb --ExecutePreprocessor.timeout=3600
 The closing paragraph (section 5) is read from pipeline/scripts/nb4_text.md when that file exists.
@@ -10,7 +10,7 @@ The interactive HTML is built elsewhere; this notebook only produces the checked
 from pathlib import Path
 import nbformat
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 DST = ROOT / "pipeline" / "notebooks" / "NB4_integration_sim.ipynb"
 TEXT = ROOT / "pipeline" / "scripts" / "nb4_text.md"
 
