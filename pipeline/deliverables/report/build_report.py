@@ -3,7 +3,7 @@
 Reads report_body.md, fills the assumptions register (Annex J) and the source
 list (Annex L) from the gate-checked files, and writes Markdown and HTML.
 
-Run: pipeline/.venv/Scripts/python.exe -I pipeline/report/build_report.py
+Run: pipeline/.venv/Scripts/python.exe -I pipeline/deliverables/report/build_report.py
 """
 
 import csv
@@ -13,7 +13,7 @@ from urllib.parse import urlparse
 import markdown
 
 HERE = Path(__file__).resolve().parent
-PIPE = HERE.parent
+PIPE = HERE.parents[1]
 REGISTER = PIPE / "gates" / "assumptions_register.csv"
 FILE1 = PIPE / "files" / "File_1.csv"
 
