@@ -82,7 +82,7 @@ mine = (
     .reset_index()
 )
 print(f"MY TOTAL: lines {len(mine)} trips {mine.trips.sum()} km {mine.km.sum():,.2f}")
-theirs = pd.read_csv(ROOT / "handoff/peer_run_helsinki.csv", dtype={0: str})
+theirs = pd.read_csv(ROOT / "analysis/handoff/peer_run_helsinki.csv", dtype={0: str})
 print("their columns:", list(theirs.columns))
 lc = theirs.columns[0]
 cmp_ = mine.merge(

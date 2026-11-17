@@ -1,4 +1,4 @@
-"""Gate D: independent checks of the NB4 simulation tables in handoff/sim against File 2 / File 3."""
+"""Gate D: independent checks of the NB4 simulation tables in analysis/handoff/sim against File 2 / File 3."""
 
 import json
 from pathlib import Path
@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 R = Path(__file__).resolve().parents[1]
-S = R / "handoff/sim"
+S = R / "analysis/handoff/sim"
 res = []
 
 
@@ -15,8 +15,8 @@ def chk(name, ok, detail=""):
     print(f"{'PASS' if ok else 'FAIL'}  {name}  {detail}")
 
 
-f2 = pd.read_csv(R / "files/File_2.csv")
-f3 = pd.read_csv(R / "files/File_3.csv")
+f2 = pd.read_csv(R / "analysis/files/File_2.csv")
+f3 = pd.read_csv(R / "analysis/files/File_3.csv")
 db = pd.read_csv(S / "duty_battery.csv", dtype={"line_id": str})
 hl = pd.read_csv(S / "depot_hourly_load.csv")
 sm = pd.read_csv(S / "sim_summary.csv")

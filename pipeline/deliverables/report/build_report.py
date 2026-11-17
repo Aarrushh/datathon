@@ -14,8 +14,8 @@ import markdown
 
 HERE = Path(__file__).resolve().parent
 PIPE = HERE.parents[1]
-REGISTER = PIPE / "gates" / "assumptions_register.csv"
-FILE1 = PIPE / "files" / "File_1.csv"
+REGISTER = PIPE / "register" / "assumptions_register.csv"
+FILE1 = PIPE / "analysis" / "files" / "File_1.csv"
 
 
 def cell(text, limit=None):
@@ -51,7 +51,7 @@ summary = ", ".join(
 
 lines = [
     f"{len(reg)} assumptions: {summary}. Full file with evidence links and reviewer notes: "
-    "`pipeline/gates/assumptions_register.csv`.",
+    "`pipeline/register/assumptions_register.csv`.",
     "",
     "| Id | Variable | Value or range | Tag | Sensitivity check | Status |",
     "|---|---|---|---|---|---|",

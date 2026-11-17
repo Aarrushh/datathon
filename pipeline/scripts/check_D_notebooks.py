@@ -6,7 +6,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
-    d = json.loads((ROOT / "notebooks" / nb).read_text(encoding="utf-8"))
+    d = json.loads((ROOT / "analysis" / "notebooks" / nb).read_text(encoding="utf-8"))
     cells = d["cells"]
     code = [c for c in cells if c["cell_type"] == "code"]
     counts = [c.get("execution_count") for c in code]
@@ -37,7 +37,7 @@ for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
     for s in stderr[:3]:
         print("   stderr:", "".join(s["text"])[:200])
 
-m = pd.read_csv(ROOT / "handoff/sim/m19_checks.csv")
+m = pd.read_csv(ROOT / "analysis/handoff/sim/m19_checks.csv")
 print("m19_checks cols:", list(m.columns), "rows", len(m))
 col = [c for c in m.columns if c.lower() in ("result", "status", "outcome")]
 if col:

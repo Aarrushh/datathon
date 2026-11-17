@@ -1,4 +1,4 @@
-"""Build pipeline/notebooks/NB1_lines_fleet.ipynb from the team notebook EMT_lines_buses1.ipynb.
+"""Build pipeline/analysis/notebooks/NB1_lines_fleet.ipynb from the team notebook EMT_lines_buses1.ipynb.
 
 The original notebook in the project root is only read, never changed.
 Cells that still work are copied (some with small, asserted text replacements);
@@ -11,7 +11,8 @@ import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
 SRC = ROOT / "EMT_lines_buses1.ipynb"
-DST = ROOT / "pipeline" / "notebooks" / "NB1_lines_fleet.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB1_lines_fleet.ipynb"
+OUTLINE = ROOT / "pipeline" / "analysis" / "lines" / "nb1_owner_outline.md"
 
 orig = nbformat.read(SRC, as_version=4)
 O = [c.source for c in orig.cells]
@@ -34,6 +35,9 @@ def patched(src, *pairs):
         src = src.replace(old, new)
     return src
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell, removed before submission.
+md(OUTLINE.read_text(encoding="utf-8"))
 
 # ---------------------------------------------------------------------------------
 md(r"""
@@ -60,7 +64,7 @@ Also: fleet on 31 Dec 2025 by technology, size and age (T5); zero-emission stock
 
 Evidence tags used throughout: **V** verified source, **D** derived from source data, **P** proxy, **A** assumption.
 
-**Outputs** (folder `pipeline/handoff/`): `lines_core.csv`, `duties.csv`, `duty_trips.csv`, `route_shapes.geojson`, `fleet_baseline.csv`, `fleet_history.csv`, `params.json`,
+**Outputs** (folder `pipeline/analysis/handoff/`): `lines_core.csv`, `duties.csv`, `duty_trips.csv`, `route_shapes.geojson`, `fleet_baseline.csv`, `fleet_history.csv`, `params.json`,
 plus the full working table `nb1_lines_full.csv`, `nb1_exceptions.csv`, `nb1_action_items.csv`, `nb1_fleet_by_model.csv`.
 """)
 
@@ -68,7 +72,7 @@ md(r"""
 ## 0. Settings: every city-specific input and assumption lives here
 The first code cell finds the data folder (`BASE`): on Google Colab it mounts Drive and uses `MyDrive/Datathon/pipeline`; elsewhere it walks up
 from the current folder to the folder named `pipeline`. Everything else is a setting. To run the same code for another city, change this cell only.
-The cell saves the settings to `handoff/params.json`.
+The cell saves the settings to `analysis/handoff/params.json`.
 """)
 
 code(r"""
@@ -86,7 +90,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff"
+RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "analysis" / "handoff"
 HANDOFF.mkdir(parents=True, exist_ok=True)
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
 print("subfolders:", sorted(p.name for p in BASE.iterdir() if p.is_dir()))
@@ -182,7 +186,7 @@ PARAMS = {k: v for k, v in dict(
     NO_SUPPLY_PEAK_PROXY=NO_SUPPLY_PEAK_PROXY, ARTICULATED_RULE=ARTICULATED_RULE, OPPORTUNITY_RULE=OPPORTUNITY_RULE).items()}
 with open(HANDOFF / "params.json", "w", encoding="utf-8") as fh:
     json.dump(PARAMS, fh, indent=1, ensure_ascii=False)
-print("settings saved -> handoff/params.json |", len(PARAMS), "entries")
+print("settings saved -> analysis/handoff/params.json |", len(PARAMS), "entries")
 print(f"{CITY} ({OPERATOR}) | timetable date {GTFS_DATE} | supply date {SUPPLY_DATE} | fleet baseline {BASELINE_DATE}")
 """)
 
@@ -470,7 +474,7 @@ FBL = FBL[FBL.n_buses > 0].round({"mean_age_years": 2, "max_age_years": 2}).rese
 print(f"FLEET BASELINE {BASELINE_DATE}: {len(s25):,} buses | zero-emission {int(FBL.loc[FBL.zero_emission,'n_buses'].sum())} "
       f"({FBL.loc[FBL.zero_emission,'n_buses'].sum()/len(s25):.1%})")
 print(pd.crosstab(s25.technology, s25["size"], margins=True, margins_name="total").to_string())
-print("\nbaseline table (handoff/fleet_baseline.csv):")
+print("\nbaseline table (analysis/handoff/fleet_baseline.csv):")
 print(FBL.drop(columns=["source"]).to_string(index=False))
 print("\nage profile by technology (buses):")
 print(pd.crosstab(s25.technology, s25.age_band, margins=True, margins_name="total").to_string())
@@ -979,10 +983,10 @@ out = {
 }
 for fn, df in out.items():
     df.to_csv(HANDOFF / fn, index=False, encoding="utf-8")
-    print(f"saved handoff/{fn:24s} {df.shape}")
+    print(f"saved analysis/handoff/{fn:24s} {df.shape}")
 with open(HANDOFF / "route_shapes.geojson", "w", encoding="utf-8") as fh:
     json.dump(GJ, fh, separators=(",", ":"))
-print(f"saved handoff/route_shapes.geojson     {(HANDOFF/'route_shapes.geojson').stat().st_size/1e6:.2f} MB, {len(feats)} features")
+print(f"saved analysis/handoff/route_shapes.geojson     {(HANDOFF/'route_shapes.geojson').stat().st_size/1e6:.2f} MB, {len(feats)} features")
 
 # resolved values appended to params.json so NB2-NB4 use exactly the same numbers
 PARAMS["RESOLVED"] = {"ELEC_TCO2_PER_MWH": ELEC_FACTOR, "ELEC_TAG": ELEC_TAG, "CNG_KGCO2_PER_KG": CNG_KGCO2_PER_KG, "CNG_TAG": CNG_TAG,
@@ -1002,15 +1006,15 @@ code(r"""
 for fn in ["lines_core.csv", "duties.csv", "duty_trips.csv", "fleet_baseline.csv", "fleet_history.csv"]:
     p = HANDOFF / fn
     df = pd.read_csv(p, dtype={"route_id": str, "duty_id": str, "trip_id": str, "shape_id": str, "direction_id": str})
-    print("=" * 100); print(f"handoff/{fn} | shape {df.shape}")
+    print("=" * 100); print(f"analysis/handoff/{fn} | shape {df.shape}")
     print("columns and dtypes:", ", ".join(f"{c}:{t}" for c, t in df.dtypes.astype(str).items()))
     print(df.head(10).to_string())
     mv = df.isna().sum(); print("missing values per column:", mv[mv > 0].to_dict() or "none")
 gj = json.load(open(HANDOFF / "route_shapes.geojson", encoding="utf-8"))
-print("=" * 100); print(f"handoff/route_shapes.geojson | {len(gj['features'])} features | {(HANDOFF/'route_shapes.geojson').stat().st_size/1e6:.2f} MB")
+print("=" * 100); print(f"analysis/handoff/route_shapes.geojson | {len(gj['features'])} features | {(HANDOFF/'route_shapes.geojson').stat().st_size/1e6:.2f} MB")
 print(pd.DataFrame([f["properties"] for f in gj["features"]]).head(10).to_string())
 pj = json.load(open(HANDOFF / "params.json", encoding="utf-8"))
-print("=" * 100); print("handoff/params.json keys:", list(pj))
+print("=" * 100); print("analysis/handoff/params.json keys:", list(pj))
 """)
 
 md(r"""

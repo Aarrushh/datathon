@@ -17,7 +17,9 @@ def url(table, col, startswith):
     return rows[0]["source_url"]
 
 
-P = json.loads((ROOT / "handoff" / "params.json").read_text(encoding="utf-8"))
+P = json.loads(
+    (ROOT / "analysis" / "handoff" / "params.json").read_text(encoding="utf-8")
+)
 U_CHARTER = P["PUBLISHED"]["url"]
 U_FLEET = P["RAW_FILES"]["fleet"][1]
 U_SANCH = url("announced_plans.csv", "item", "Depot capacity: 114 inverted-pantograph")

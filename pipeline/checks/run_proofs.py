@@ -7,6 +7,11 @@ A proof whose script is not built yet is listed and does not fail the run, unles
     python pipeline/checks/run_proofs.py
     python pipeline/checks/run_proofs.py --require-all
     python pipeline/checks/run_proofs.py --quick
+    python pipeline/checks/run_proofs.py --slow
+
+A proof whose command runs rebuild_all takes many minutes and rewrites tracked files, so it is listed
+as SLOW (not run) and is not counted as passed, unless --slow is given (decision D-028).
+--require-all implies --slow.
 
 --quick runs only the proofs for the folders that changed (decisions D-010 and D-023):
     changed   every file that differs from the newest "evidence:" commit on this branch, committed
@@ -29,6 +34,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 EVIDENCE_COMMIT = "^evidence:"
+SLOW_SCRIPT = "rebuild_all.py"
 
 
 def missing_script(command: str) -> str | None:
@@ -37,6 +43,14 @@ def missing_script(command: str) -> str | None:
         if token.endswith(".py") and not (ROOT / token).is_file():
             return token
     return None
+
+
+def is_slow(command: str) -> bool:
+    """True when the command runs rebuild_all."""
+    return any(
+        token.replace("\\", "/").split("/")[-1] == SLOW_SCRIPT
+        for token in command.split()
+    )
 
 
 def table_rows(document: str, section: str) -> list[list[str]]:
@@ -211,9 +225,15 @@ def main() -> int:
         action="store_true",
         help="run only the proofs for the folders that changed",
     )
+    parser.add_argument(
+        "--slow",
+        action="store_true",
+        help="also run the proofs that run rebuild_all",
+    )
     args = parser.parse_args()
+    run_slow = args.slow or args.require_all
     selected = quick_selection() if args.quick else None
-    failed, not_built, results = [], [], {}
+    failed, not_built, slow, results = [], [], [], {}
     for proof, command in proofs():
         if selected is not None and proof not in selected:
             continue
@@ -221,6 +241,10 @@ def main() -> int:
         if absent:
             not_built.append(proof)
             print(f"NOT BUILT  {proof}  {command}  (no {absent} yet)")
+            continue
+        if is_slow(command) and not run_slow:
+            slow.append(proof)
+            print(f"SLOW (not run)  {proof}  {command}  (run it with --slow)")
             continue
         if command not in results:
             r = subprocess.run(
@@ -245,6 +269,7 @@ def main() -> int:
     print()
     print(
         f"proofs run: {len(results)} command(s) | failed: {len(failed)} | not built yet: {len(not_built)} ({', '.join(not_built) or 'none'})"
+        f" | slow, not run: {len(slow)} ({', '.join(slow) or 'none'})"
     )
     if failed or (args.require_all and not_built):
         return 1

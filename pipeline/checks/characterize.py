@@ -1,9 +1,9 @@
 """Record what the code produces today, and compare any later run with it (task T-001).
 
 The reference copy covers three groups of results:
-    files        the four Files, pipeline/files/File_1.csv to File_4.csv
-    handoff      the handoff tables, every file directly in pipeline/handoff/
-    day_replay   the day-replay tables, every file in pipeline/handoff/sim/
+    files        the four Files, pipeline/analysis/files/File_1.csv to File_4.csv
+    handoff      the handoff tables, every file directly in pipeline/analysis/handoff/
+    day_replay   the day-replay tables, every file in pipeline/analysis/handoff/sim/
 
 For every file it holds a checksum and the size. For every CSV table it also holds the key numbers:
 the number of rows, the column names in order, and per column either the sum, smallest and largest
@@ -36,11 +36,11 @@ ROOT = Path(__file__).resolve().parents[2]
 REFERENCE = Path(__file__).resolve().parent / "golden" / "reference.json"
 GROUPS = {
     "files": (
-        "pipeline/files",
+        "pipeline/analysis/files",
         ["File_1.csv", "File_2.csv", "File_3.csv", "File_4.csv"],
     ),
-    "handoff": ("pipeline/handoff", None),
-    "day_replay": ("pipeline/handoff/sim", None),
+    "handoff": ("pipeline/analysis/handoff", None),
+    "day_replay": ("pipeline/analysis/handoff/sim", None),
 }
 TEXT_SUFFIXES = {".csv", ".json", ".geojson"}
 NUMBER = re.compile(r"[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?")

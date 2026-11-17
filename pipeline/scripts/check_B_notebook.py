@@ -5,7 +5,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 nb = json.loads(
-    (ROOT / "pipeline/notebooks/NB1_lines_fleet.ipynb").read_text(encoding="utf-8")
+    (ROOT / "pipeline/analysis/notebooks/NB1_lines_fleet.ipynb").read_text(
+        encoding="utf-8"
+    )
 )
 cells = nb["cells"]
 print(

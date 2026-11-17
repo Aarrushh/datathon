@@ -7,10 +7,10 @@ import pandas as pd
 import numpy as np
 
 P = Path(__file__).resolve().parents[1]
-f2 = pd.read_csv(P / "files/File_2.csv", dtype={"line_id": str})
-f3 = pd.read_csv(P / "files/File_3.csv")
-f4 = pd.read_csv(P / "files/File_4.csv")
-params = json.loads((P / "handoff/params.json").read_text(encoding="utf-8"))
+f2 = pd.read_csv(P / "analysis/files/File_2.csv", dtype={"line_id": str})
+f3 = pd.read_csv(P / "analysis/files/File_3.csv")
+f4 = pd.read_csv(P / "analysis/files/File_4.csv")
+params = json.loads((P / "analysis/handoff/params.json").read_text(encoding="utf-8"))
 EF = params["RESOLVED"]["ELEC_TCO2_PER_MWH"]
 CF = params["RESOLVED"]["CNG_KGCO2_PER_KG"]
 issues = []
@@ -234,7 +234,7 @@ chk(
     float((f4.co2_t - co2c).abs().max()),
 )
 # counterfactual: fleet & km same, ZE share of fleet and km held at 2025. Km total & mix from energy_by_year
-eby = pd.read_csv(P / "handoff/energy_by_year.csv")
+eby = pd.read_csv(P / "analysis/handoff/energy_by_year.csv")
 b25 = eby[(eby.year == 2025)].iloc[0]
 print(
     "2025 baseline row:",
@@ -249,7 +249,7 @@ chk(
     float((f4.co2_avoided_t - (cf - f4.co2_t)).abs().max()),
 )
 # independent counterfactual from File 2 (all lines BEV at 2025 share = ze_at_baseline lines)
-lc = pd.read_csv(P / "handoff/lines_core.csv", dtype={"line_id": str})
+lc = pd.read_csv(P / "analysis/handoff/lines_core.csv", dtype={"line_id": str})
 j = f2.merge(lc[["line_id", "ze_at_baseline"]], on="line_id", how="left")
 km = j.daily_km * 365
 kw = j.bus_type.map({"Standard": 1.30, "Articulated": 1.85})
@@ -298,7 +298,7 @@ print(
     "energy per BEV per yr S1 2030 MWh:",
     round(float(s1[s1.year == 2030].electricity_mwh.iloc[0]) / 2200, 1),
 )
-led = pd.read_csv(P / "handoff/fleet_ledger_capex.csv")
+led = pd.read_csv(P / "analysis/handoff/fleet_ledger_capex.csv")
 for sc in (0, 1):
     L = led[led.scenario == sc]
     print(

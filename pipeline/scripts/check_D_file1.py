@@ -29,10 +29,10 @@ COLS = [
     "grid_co2_g_kwh",
     "source_urls",
 ]
-raw = list(csv.reader(open(R / "files/File_1.csv", encoding="utf-8")))
+raw = list(csv.reader(open(R / "analysis/files/File_1.csv", encoding="utf-8")))
 chk("header exact order", raw[0] == COLS, raw[0])
 chk("5 data rows", len(raw) == 6, len(raw) - 1)
-f1 = pd.read_csv(R / "files/File_1.csv", dtype=str, keep_default_na=False)
+f1 = pd.read_csv(R / "analysis/files/File_1.csv", dtype=str, keep_default_na=False)
 chk(
     "cities allowed",
     set(f1.city)
@@ -91,7 +91,7 @@ chk(
     list(f1.ze_share_pct),
 )
 m = n[n.city == "Madrid"].iloc[0]
-f2 = pd.read_csv(R / "files/File_2.csv")
+f2 = pd.read_csv(R / "analysis/files/File_2.csv")
 chk(
     "Madrid km = sum File 2",
     abs(m.daily_bus_km - f2.daily_km.sum()) < 0.01,
@@ -102,7 +102,7 @@ chk(
     int(m.n_bus_lines) == len(f2) == f2.line_id.nunique(),
     f"{m.n_bus_lines} vs {len(f2)}",
 )
-P = json.load(open(R / "handoff/params.json"))
+P = json.load(open(R / "analysis/handoff/params.json"))
 rd = pd.to_datetime(P["GTFS_DATE"]).strftime("%Y-%m-%d")
 chk(
     "Madrid reference_date = File 2 date",
@@ -110,13 +110,13 @@ chk(
     rd,
 )
 chk("all peers same reference_date", f1.reference_date.nunique() == 1)
-b = pd.read_csv(R / "handoff/fleet_baseline.csv")
+b = pd.read_csv(R / "analysis/handoff/fleet_baseline.csv")
 chk("Madrid fleet = baseline", int(m.fleet_total) == b.n_buses.sum(), b.n_buses.sum())
 chk(
     "Madrid ZE = baseline ZE",
     int(m.ze_fleet) == b.loc[b.zero_emission.astype(str) == "True", "n_buses"].sum(),
 )
-f4 = pd.read_csv(R / "files/File_4.csv")
+f4 = pd.read_csv(R / "analysis/files/File_4.csv")
 print("File 4 columns:", list(f4.columns))
 f4_2026 = f4[(f4.year == f4.year.min())]
 print(f4_2026.to_string())
