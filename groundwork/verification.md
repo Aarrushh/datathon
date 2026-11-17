@@ -44,7 +44,7 @@ lint, tests and smoke cannot be skipped.
 | 1 | format | `python pipeline/run/tool.py ruff format --check pipeline` |
 | 2 | lint | `python groundwork/tools/lint_all.py` |
 | 3 | types | skip: the code is notebook builders and scripts without type annotations, and adding a type checker does not fit before the 26 November deadline |
-| 4 | imports | skip: built by T-014 |
+| 4 | imports | `python pipeline/run/tool.py lint-imports` |
 | 5 | tests | `python pipeline/run/tool.py pytest pipeline/tests -q` |
 | 6 | smoke | `python pipeline/checks/run_proofs.py` |
 
