@@ -2,7 +2,7 @@
 
 The first half is built by nb2_depots_build.py. This script keeps every cell up to and including the
 "hand-over check" cell, drops anything after it, and appends the roadmap cells. Safe to re-run.
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb2_roadmap_build.py
+Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/plan/nb2_roadmap_build.py
 Then from pipeline/notebooks:
   ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2_depots_roadmap.ipynb --ExecutePreprocessor.timeout=3600
 """
@@ -10,10 +10,10 @@ Then from pipeline/notebooks:
 from pathlib import Path
 import nbformat
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 DST = ROOT / "pipeline" / "notebooks" / "NB2_depots_roadmap.ipynb"
 TEXT = (
-    ROOT / "pipeline" / "scripts" / "nb2_roadmap_text.md"
+    ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_text.md"
 )  # reading paragraphs written after a first run
 
 nb = nbformat.read(DST, as_version=4)
@@ -75,7 +75,7 @@ the brief; they are sourced (classes below). Everything in section 16 is **suppl
 md(r"""
 ## 11. Unit costs (T8)
 All costs are in euros, treated as **constant 2025 euros, ex VAT, undiscounted**, as the brief asks for `capex_meur`.
-Bus prices are the brief's fixed values. The other unit costs come from `research/unit_costs.csv`, where every row carries its URL and quote.
+Bus prices are the brief's fixed values. The other unit costs come from `evidence/tables/unit_costs.csv`, where every row carries its URL and quote.
 Older figures (2021-2024) are used without escalation and some sources do not state VAT; both are flagged as assumptions.
 
 * **Charger:** one 100 kW charging position per added electric bus (the brief's rule). Central cost = Carabanchel phase-3 equipment per position (D).
@@ -367,7 +367,7 @@ md(r"""
 
 **Rules used in both scenarios**
 * Fleet total constant at 2,210 (no sourced fleet-size plan; see section 12). Every new zero-emission bus replaces one CNG bus.
-* CNG buses retire **oldest first**, by entry year (`research/fleet_age_profile_2025.csv`). Service life **15 years** (A; EMT's 2026 retirements had a median age of 14.9).
+* CNG buses retire **oldest first**, by entry year (`evidence/tables/fleet_age_profile_2025.csv`). Service life **15 years** (A; EMT's 2026 retirements had a median age of 14.9).
 * Battery-electric buses that reach 15 years are replaced like for like (2033-2035: the 2018-2020 cohorts), in both scenarios.
 * The 10 hydrogen buses stay to 2035 (they entered in 2025). No new hydrogen bus is bought (no tender, budget or second phase found).
 * No CNG bus is bought: EMT's stated policy since August 2023 is electric or hydrogen only (V). So S0 needs no CNG price.
