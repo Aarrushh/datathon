@@ -15,6 +15,9 @@ DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
 TEXT = (
     ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_text.md"
 )  # reading paragraphs written after a first run
+OUTLINE = ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_owner_outline.md"
+OUTLINE_MARK = "## OWNER TO-DO OUTLINE (remove before submission)"
+ROADMAP_PART = "### Roadmap part"
 
 nb = nbformat.read(DST, as_version=4)
 cut = [
@@ -25,6 +28,17 @@ cut = [
 assert len(cut) == 1, "hand-over cell not found"
 nb.cells = nb.cells[: cut[0] + 1]
 n_first = len(nb.cells)
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell holds the depot part, written by
+# nb2_depots_build.py. The roadmap part is put after it, replacing an earlier copy, so a re-run adds nothing twice.
+top = nb.cells[0]
+assert top.cell_type == "markdown" and top.source.startswith(OUTLINE_MARK), (
+    "the first cell is not the owner's to-do outline"
+)
+roadmap_part = OUTLINE.read_text(encoding="utf-8").strip("\n")
+assert roadmap_part.startswith(ROADMAP_PART), "the roadmap part has lost its heading"
+depot_part = top.source.split("\n" + ROADMAP_PART, 1)[0].rstrip("\n")
+top.source = depot_part + "\n\n" + roadmap_part
 
 texts = {}
 if TEXT.exists():

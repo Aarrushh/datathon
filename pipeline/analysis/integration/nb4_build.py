@@ -13,6 +13,7 @@ import nbformat
 ROOT = Path(__file__).resolve().parents[3]
 DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB4_integration_sim.ipynb"
 TEXT = ROOT / "pipeline" / "scripts" / "nb4_text.md"
+OUTLINE = ROOT / "pipeline" / "analysis" / "integration" / "nb4_owner_outline.md"
 
 cells = []
 
@@ -24,6 +25,9 @@ def md(s):
 def code(s):
     cells.append(nbformat.v4.new_code_cell(s.strip("\n")))
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell, removed before submission.
+md(OUTLINE.read_text(encoding="utf-8"))
 
 # =====================================================================================
 md(r"""

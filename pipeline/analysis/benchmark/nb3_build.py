@@ -6,6 +6,7 @@ import nbformat as nbf
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / "analysis" / "notebooks" / "NB3_benchmark.ipynb"
 ENGINE = (HERE / "nb3_engine_src.py").read_text(encoding="utf-8")
+OUTLINE = HERE / "nb3_owner_outline.md"
 
 cells = []
 
@@ -17,6 +18,9 @@ def md(s):
 def code(s):
     cells.append(nbf.v4.new_code_cell(s.strip("\n")))
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell, removed before submission.
+md(OUTLINE.read_text(encoding="utf-8"))
 
 md(r"""
 # NB3 Benchmark: Madrid against Helsinki, Berlin, Brussels and Paris

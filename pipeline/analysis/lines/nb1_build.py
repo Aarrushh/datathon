@@ -12,6 +12,7 @@ import nbformat
 ROOT = Path(__file__).resolve().parents[3]
 SRC = ROOT / "EMT_lines_buses1.ipynb"
 DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB1_lines_fleet.ipynb"
+OUTLINE = ROOT / "pipeline" / "analysis" / "lines" / "nb1_owner_outline.md"
 
 orig = nbformat.read(SRC, as_version=4)
 O = [c.source for c in orig.cells]
@@ -34,6 +35,9 @@ def patched(src, *pairs):
         src = src.replace(old, new)
     return src
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell, removed before submission.
+md(OUTLINE.read_text(encoding="utf-8"))
 
 # ---------------------------------------------------------------------------------
 md(r"""

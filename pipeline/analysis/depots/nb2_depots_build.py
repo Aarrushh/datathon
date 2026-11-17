@@ -12,6 +12,7 @@ import nbformat
 ROOT = Path(__file__).resolve().parents[3]
 DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
 H2_TEXT_FILE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_h2_text.md"
+OUTLINE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_owner_outline.md"
 
 cells = []
 
@@ -23,6 +24,10 @@ def md(s):
 def code(s):
     cells.append(nbformat.v4.new_code_cell(s.strip("\n")))
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell. This builder writes the
+# depot part and nb2_roadmap_build.py adds the roadmap part to the same cell. It is removed before submission.
+md(OUTLINE.read_text(encoding="utf-8"))
 
 # =====================================================================================
 md(r"""
