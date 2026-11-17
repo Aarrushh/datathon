@@ -19,6 +19,6 @@ This rule narrows tasks T-006 to T-012. Where it and a task's Goal disagree, thi
 - Touching a file another lane owns, even for a one-line path fix. Name it in your report instead.
 
 ## Fixed names other lanes rely on
-- Register: `pipeline/register/assumptions_register.csv`. Stage records and verdicts: `pipeline/checks/verdicts/`, file names unchanged. Files a check writes: `pipeline/checks/verdicts/reports/`, file names unchanged. Stage check scripts: `pipeline/checks/stage/`.
+- Register: `pipeline/register/assumptions_register.csv`. Stage records and verdicts: `pipeline/checks/verdicts/`, file names unchanged. Files a check writes: `pipeline/checks/verdicts/reports/`, file names unchanged. The 27 stage check scripts stay in `pipeline/scripts/` in wave 2 (decision D-025); T-025 moves them.
 - Raw downloads: `pipeline/evidence/data_raw/`. Evidence tables: the target the mapping gives for `pipeline/research/`.
 - The fetch log: `pipeline/evidence/data_raw/fetch_log.csv` (T-006 changes that one path in `pipeline/common/fetch.py` and its test).
