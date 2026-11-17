@@ -1,0 +1,7 @@
+# Owner of each topic folder (target structure in groundwork/architecture.md, layer L-04).
+# Decision D-018: the user owns every topic folder.
+
+/pipeline/analysis/lines/      @Aarrushh
+/pipeline/analysis/depots/     @Aarrushh
+/pipeline/analysis/plan/       @Aarrushh
+/pipeline/analysis/benchmark/  @Aarrushh

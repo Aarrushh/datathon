@@ -1,0 +1,20 @@
+# Packages for the Madrid bus transition project (Python 3.12).
+# Exact versions, copied from pipeline/.venv (decision D-019).
+# Install: uv pip install --python pipeline/.venv/Scripts/python.exe -r requirements.txt
+
+# Packages the scripts and notebooks import directly
+markdown==3.11.3
+matplotlib==3.11.2
+nbformat==5.11.1
+numpy==2.5.4
+openpyxl==3.1.5
+pandas==3.1.1
+pypdf==7.1.0
+requests==2.34.2
+scipy==1.18.1
+statsmodels==0.15.0
+
+# Check tools
+import-linter==2.16
+pytest==9.2.0
+ruff==0.17.5
