@@ -17,14 +17,14 @@ Codex can run the next gate.
 **See where things stand**
 
 ```bash
-node pipeline/codex/handoff.mjs status
+node pipeline/run/handoff.mjs status
 ```
 
 **Option 1: one command.** Runs the next gate with Codex agents: builders, then the independent
 check, then one repair pass if the check fails.
 
 ```bash
-node pipeline/codex/handoff.mjs run next
+node pipeline/run/handoff.mjs run next
 ```
 
 Add `--dry-run` to see what it would start. It uses the Codex engine bundled with the desktop app
@@ -35,44 +35,44 @@ call, since it lets the agents run any command on this machine.
 
 **Option 2: in the Codex app.** Open this folder as the project and send:
 
-> Read AGENTS.md and pipeline/codex/README.md, then continue the gated build from where it stands.
+> Read AGENTS.md and pipeline/run/README.md, then continue the gated build from where it stands.
 
-**Option 3: by hand.** One Codex thread per task file in `pipeline/codex/tasks/`, in the order
-`status` shows. Tell each thread: "Do the task in pipeline/codex/tasks/NAME.md".
+**Option 3: by hand.** One Codex thread per task file in `pipeline/run/tasks/`, in the order
+`status` shows. Tell each thread: "Do the task in pipeline/run/tasks/NAME.md".
 
 **If Claude stopped in the middle of a gate.** `status` shows the gate as running, with the time
 of the last file change. Once nothing has changed for a while, take over:
 
 ```bash
-node pipeline/codex/handoff.mjs run A --takeover
+node pipeline/run/handoff.mjs run A --takeover
 ```
 
 Finished tasks are skipped; unfinished ones resume from the files already on disk.
 
 **Going back to Claude.** Nothing to do. Claude reads the same verdict files and runs the next
-gate from `pipeline/workflow/madrid-gated-build.js`.
+gate from `pipeline/run/madrid-gated-build.js`.
 
 **What has been verified.** The command that starts a Codex agent, and the verdict format, were
 smoke-tested on this machine. A full gate has not yet been run under Codex.
 
 ## For the Codex agent acting as orchestrator
 
-1. Run `node pipeline/codex/handoff.mjs status`. If a gate is marked as running, stop and tell the
+1. Run `node pipeline/run/handoff.mjs status`. If a gate is marked as running, stop and tell the
    user; do not start work next to another runner. Otherwise note the next gate.
-2. Prefer `node pipeline/codex/handoff.mjs run next`. It starts each task as its own Codex agent
+2. Prefer `node pipeline/run/handoff.mjs run next`. It starts each task as its own Codex agent
    and enforces the order. Run it in the background; a gate takes a long time.
 3. If you cannot run that command, do the same by hand, in this order:
-   1. Mark the gate: `node pipeline/codex/handoff.mjs lock codex <gate>`.
+   1. Mark the gate: `node pipeline/run/handoff.mjs lock codex <gate>`.
    2. For each builder task of the gate that `status` shows as not done, give the full text of its
-      task file in `pipeline/codex/tasks/` to a sub-agent. Gates A and D may run their builders in
+      task file in `pipeline/run/tasks/` to a sub-agent. Gates A and D may run their builders in
       parallel; gates B and C must run them one after the other. Without sub-agents, do the tasks
       yourself one at a time.
    3. Give `<gate>_check.md` to a fresh agent that built none of this gate. It writes
-      `pipeline/gates/GATE_<gate>.md` and `pipeline/gates/GATE_<gate>.verdict.json`.
+      `pipeline/checks/verdicts/GATE_<gate>.md` and `pipeline/checks/verdicts/GATE_<gate>.verdict.json`.
    4. If the verdict has `pass: false` and a non-empty `blocking` list: copy the verdict to
       `GATE_<gate>.verdict.prev.json`, give `<gate>_repair.md` to an agent, then
       `<gate>_recheck.md` to another fresh agent. One repair pass only.
-   5. Remove the mark: `node pipeline/codex/handoff.mjs unlock`.
+   5. Remove the mark: `node pipeline/run/handoff.mjs unlock`.
 4. Tell the user what the brief says: what was done, the three steps of the story with their
    numbers, the assumptions to test, the problems, and GO or STOP.
 5. On GO, continue with the next gate. On STOP, stop and wait for the user.
@@ -89,5 +89,5 @@ smoke-tested on this machine. A full gate has not yet been run under Codex.
 | `logs/` | Output of each Codex agent started by `run` |
 
 The task files are generated. To change a prompt, edit
-`pipeline/workflow/madrid-gated-build.js` and run `node pipeline/codex/handoff.mjs build`, so the
+`pipeline/run/madrid-gated-build.js` and run `node pipeline/run/handoff.mjs build`, so the
 Claude and Codex versions never drift apart.

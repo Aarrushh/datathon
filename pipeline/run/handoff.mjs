@@ -2,17 +2,17 @@
 // Codex handoff for the Madrid gated build. The state of the build lives on disk, so either
 // Claude or Codex can run the next gate.
 //
-//   node pipeline/codex/handoff.mjs status                 what is done on disk, what comes next
-//   node pipeline/codex/handoff.mjs run <A|B|C|D|next>     run one gate with Codex agents
+//   node pipeline/run/handoff.mjs status                 what is done on disk, what comes next
+//   node pipeline/run/handoff.mjs run <A|B|C|D|next>     run one gate with Codex agents
 //        --dry-run            print the commands, start nothing
 //        --force              run even if the gate has a GO verdict or the previous gate has none
 //        --takeover           ignore a lock left by a runner that stopped mid-gate
 //        --sandbox <mode>     read-only | workspace-write (default) | danger-full-access
 //        --codex <path>       path to the codex executable
-//   node pipeline/codex/handoff.mjs build                  regenerate the task files from the workflow script
-//   node pipeline/codex/handoff.mjs lock <runner> <gate>   mark a gate as running (used by the Claude side)
-//   node pipeline/codex/handoff.mjs unlock
-//   node pipeline/codex/handoff.mjs import-result <file>   save a finished Claude gate's reports and verdict
+//   node pipeline/run/handoff.mjs build                  regenerate the task files from the workflow script
+//   node pipeline/run/handoff.mjs lock <runner> <gate>   mark a gate as running (used by the Claude side)
+//   node pipeline/run/handoff.mjs unlock
+//   node pipeline/run/handoff.mjs import-result <file>   save a finished Claude gate's reports and verdict
 
 import fs from 'node:fs'
 import os from 'node:os'
@@ -24,22 +24,22 @@ const HERE = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(HERE, '..', '..')
 const P = (...a) => path.join(ROOT, ...a)
 const rel = (p) => path.relative(ROOT, p).split(path.sep).join('/')
-const WORKFLOW = P('pipeline', 'workflow', 'madrid-gated-build.js')
+const WORKFLOW = P('pipeline', 'run', 'madrid-gated-build.js')
 const TASKS = path.join(HERE, 'tasks')
 const REPORTS = path.join(HERE, 'reports')
 const LOGS = path.join(HERE, 'logs')
 const GATES_JSON = path.join(HERE, 'gates.json')
 const SCHEMA = path.join(HERE, 'verdict.schema.json')
-const GATES_DIR = P('pipeline', 'gates')
+const GATES_DIR = P('pipeline', 'checks', 'verdicts')
 const LOCK = path.join(GATES_DIR, 'RUNNING.json')
 const ORDER = ['A', 'B', 'C', 'D']
 
 // What each builder must leave on disk. Used only to show progress and to skip finished tasks.
 const OUTPUTS = {
-  'src-madrid': ['pipeline/data_raw/SOURCES.csv', 'pipeline/research/data_profile.md', 'pipeline/research/reference_day.md', 'pipeline/research/electricity_factor.md'],
-  'research-depots': ['pipeline/research/depots.csv', 'pipeline/research/grid_nodes.csv', 'pipeline/research/depot_line_evidence.csv', 'pipeline/research/las_tablas.md', 'pipeline/research/depot_findings.md'],
-  'research-fleet': ['pipeline/research/emission_factors.csv', 'pipeline/research/fleet_published_totals.csv', 'pipeline/research/announced_plans.csv', 'pipeline/research/articulated_lines.csv', 'pipeline/research/ze_lines_2025.csv', 'pipeline/research/unit_costs.csv', 'pipeline/research/hydrogen_baseline.md', 'pipeline/research/fleet_findings.md'],
-  'research-peers': ['pipeline/data_raw/SOURCES_peers.csv', 'pipeline/research/peer_feed_notes.md', 'pipeline/research/peers.csv', 'pipeline/research/peer_lessons.csv', 'pipeline/research/peer_findings.md'],
+  'src-madrid': ['pipeline/evidence/data_raw/SOURCES.csv', 'pipeline/evidence/tables/data_profile.md', 'pipeline/evidence/tables/reference_day.md', 'pipeline/evidence/tables/electricity_factor.md'],
+  'research-depots': ['pipeline/evidence/tables/depots.csv', 'pipeline/evidence/tables/grid_nodes.csv', 'pipeline/evidence/tables/depot_line_evidence.csv', 'pipeline/evidence/tables/las_tablas.md', 'pipeline/evidence/tables/depot_findings.md'],
+  'research-fleet': ['pipeline/evidence/tables/emission_factors.csv', 'pipeline/evidence/tables/fleet_published_totals.csv', 'pipeline/evidence/tables/announced_plans.csv', 'pipeline/evidence/tables/articulated_lines.csv', 'pipeline/evidence/tables/ze_lines_2025.csv', 'pipeline/evidence/tables/unit_costs.csv', 'pipeline/evidence/tables/hydrogen_baseline.md', 'pipeline/evidence/tables/fleet_findings.md'],
+  'research-peers': ['pipeline/evidence/data_raw/SOURCES_peers.csv', 'pipeline/evidence/tables/peer_feed_notes.md', 'pipeline/evidence/tables/peers.csv', 'pipeline/evidence/tables/peer_lessons.csv', 'pipeline/evidence/tables/peer_findings.md'],
   'nb1-lines': ['pipeline/notebooks/NB1_lines_fleet.ipynb', 'pipeline/handoff/lines_core.csv', 'pipeline/handoff/duties.csv', 'pipeline/handoff/duty_trips.csv', 'pipeline/handoff/route_shapes.geojson', 'pipeline/handoff/fleet_baseline.csv', 'pipeline/handoff/fleet_history.csv', 'pipeline/handoff/params.json'],
   'nb2-depots': ['pipeline/notebooks/NB2_depots_roadmap.ipynb', 'pipeline/handoff/depot_alloc.csv', 'pipeline/handoff/depots_model.csv', 'pipeline/handoff/las_tablas_whatif.csv'],
   'nb2-roadmap': ['pipeline/files/File_2.csv', 'pipeline/files/File_3.csv', 'pipeline/files/File_4.csv', 'pipeline/handoff/line_year_state.csv'],
@@ -57,7 +57,7 @@ const ago = (ms) => {
 }
 function loadGates() {
   const g = readJson(GATES_JSON)
-  if (!g) die('No task files yet. Run first: node pipeline/codex/handoff.mjs build')
+  if (!g) die('No task files yet. Run first: node pipeline/run/handoff.mjs build')
   return g
 }
 
@@ -93,7 +93,7 @@ function build() {
   for (const d of [TASKS, REPORTS, LOGS]) fs.mkdirSync(d, { recursive: true })
   for (const f of fs.readdirSync(TASKS)) if (f.endsWith('.md')) fs.unlinkSync(path.join(TASKS, f))
   const head = (title) =>
-    '<!-- Generated by "node pipeline/codex/handoff.mjs build" from pipeline/workflow/madrid-gated-build.js. Edit the workflow, then rebuild. -->\n# ' + title + '\n\n'
+    '<!-- Generated by "node pipeline/run/handoff.mjs build" from pipeline/run/madrid-gated-build.js. Edit the workflow, then rebuild. -->\n# ' + title + '\n\n'
   const common = toCodex(W.COMMON)
   const gates = {}
   let n = 0
@@ -107,10 +107,10 @@ function build() {
       outputs: OUTPUTS[b.label] || [],
     }))
     const reportsNote =
-      'BUILDER REPORTS (claims to verify)\nRead ' + builders.map((b) => 'pipeline/codex/reports/' + b.label + '.md').join(' , ') +
+      'BUILDER REPORTS (claims to verify)\nRead ' + builders.map((b) => 'pipeline/run/reports/' + b.label + '.md').join(' , ') +
       " . If a report file is missing, treat that builder's outputs as unverified and inspect them on disk."
     const finish =
-      '\n\nFINISHING\nSave the verdict as JSON to pipeline/gates/GATE_' + g + '.verdict.json following the schema in pipeline/codex/verdict.schema.json ' +
+      '\n\nFINISHING\nSave the verdict as JSON to pipeline/checks/verdicts/GATE_' + g + '.verdict.json following the schema in pipeline/run/verdict.schema.json ' +
       '(every field present; use an empty list or an empty string where you have nothing). Your final message must be that same JSON object and nothing else.\n'
     const checkBody = common + W.CHECK_COMMON(g) + G.check + '\n\n'
     gates[g] = {
@@ -122,15 +122,15 @@ function build() {
       repair: put(
         g + '_repair.md',
         head('Gate ' + g + ' (' + G.name + '), repair pass') + pre +
-          'YOUR TASK: label gate-' + g + '-repair. The gate reviewer found blocking problems in the work of this gate. Read pipeline/gates/GATE_' + g +
+          'YOUR TASK: label gate-' + g + '-repair. The gate reviewer found blocking problems in the work of this gate. Read pipeline/checks/verdicts/GATE_' + g +
           '.verdict.json . Fix exactly the items listed under "blocking" in the files that own them, nothing else; fix an item under "problems" only if it is trivial and safe. ' +
           'Re-execute any notebook you change and confirm each fix with a printed check. If a problem cannot be fixed without inventing data, do not fix it: say so.\n\n' +
-          'Report what you changed, file by file, and anything you could not fix. Save that report to pipeline/codex/reports/gate-' + g + '-repair.md as your last action.\n'
+          'Report what you changed, file by file, and anything you could not fix. Save that report to pipeline/run/reports/gate-' + g + '-repair.md as your last action.\n'
       ),
       recheck: put(
         g + '_recheck.md',
         head('Gate ' + g + ' (' + G.name + '), re-check after repair') + checkBody +
-          'THIS IS A RE-CHECK after one repair pass. The earlier verdict is saved at pipeline/gates/GATE_' + g + '.verdict.prev.json and the repair report at pipeline/codex/reports/gate-' + g +
+          'THIS IS A RE-CHECK after one repair pass. The earlier verdict is saved at pipeline/checks/verdicts/GATE_' + g + '.verdict.prev.json and the repair report at pipeline/run/reports/gate-' + g +
           '-repair.md . Verify each earlier blocking problem is really fixed, check that nothing else broke, and overwrite the brief and the verdict.\n\n' + reportsNote + finish
       ),
     }
@@ -162,7 +162,7 @@ function nextGate() {
   return null
 }
 function newestChange() {
-  const skip = new Set(['.venv', 'logs', 'tasks', 'workflow', 'RUNNING.json', 'gates.json', 'verdict.schema.json', 'handoff.mjs', 'README.md'])
+  const skip = new Set(['.venv', 'logs', 'tasks', 'madrid-gated-build.js', 'RUNNING.json', 'gates.json', 'verdict.schema.json', 'handoff.mjs', 'README.md'])
   let newest = 0
   const walk = (dir, depth) => {
     let ents
@@ -193,19 +193,19 @@ function status() {
       const s = builderState(b)
       console.log('  [' + (s.done ? 'x' : ' ') + '] ' + b.label.padEnd(18) + 'outputs ' + s.have + '/' + s.total + '   report ' + (s.report ? 'yes' : 'no'))
     }
-    console.log('  [' + (v ? 'x' : ' ') + '] ' + 'independent check'.padEnd(18) + 'brief ' + (exists(path.join(GATES_DIR, 'GATE_' + g + '.md')) ? 'pipeline/gates/GATE_' + g + '.md' : 'not written'))
+    console.log('  [' + (v ? 'x' : ' ') + '] ' + 'independent check'.padEnd(18) + 'brief ' + (exists(path.join(GATES_DIR, 'GATE_' + g + '.md')) ? 'pipeline/checks/verdicts/GATE_' + g + '.md' : 'not written'))
   }
   const g = nextGate()
   console.log('')
   if (lock) {
     console.log('Next: wait for gate ' + lock.gate + ' to finish. If nothing has changed for a long time, the runner has stopped; take over with:')
-    console.log('  node pipeline/codex/handoff.mjs run ' + lock.gate + ' --takeover')
+    console.log('  node pipeline/run/handoff.mjs run ' + lock.gate + ' --takeover')
   } else if (!g) {
     console.log('Next: all four gates have a GO verdict. Layers L0 to L3 are populated; what remains is the HTML, the report and the pitch.')
   } else {
     const v = verdictOf(g)
-    if (v && !v.pass) console.log('Gate ' + g + ' has a STOP verdict. Read pipeline/gates/GATE_' + g + '.md and decide before running it again.')
-    console.log('Next: node pipeline/codex/handoff.mjs run ' + g)
+    if (v && !v.pass) console.log('Gate ' + g + ' has a STOP verdict. Read pipeline/checks/verdicts/GATE_' + g + '.md and decide before running it again.')
+    console.log('Next: node pipeline/run/handoff.mjs run ' + g)
   }
 }
 
@@ -251,7 +251,7 @@ function printVerdict(g, v) {
   }
   for (const a of v.assumptions || []) console.log('  assumption to test: ' + a.assumption + ' [' + a.status + ']')
   for (const b of v.blocking || []) console.log('  BLOCKING: ' + b)
-  console.log('  full brief: pipeline/gates/GATE_' + g + '.md')
+  console.log('  full brief: pipeline/checks/verdicts/GATE_' + g + '.md')
 }
 async function run(which, o) {
   const gates = loadGates()
@@ -350,5 +350,5 @@ else if (cmd === 'run') {
   if (!argv[1]) die('usage: handoff.mjs import-result <json file>')
   importResult(argv[1])
 } else {
-  console.log('usage: node pipeline/codex/handoff.mjs <status | run <A|B|C|D|next> [--dry-run] [--force] [--takeover] | build>')
+  console.log('usage: node pipeline/run/handoff.mjs <status | run <A|B|C|D|next> [--dry-run] [--force] [--takeover] | build>')
 }

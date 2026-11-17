@@ -8,46 +8,46 @@
         "label": "src-madrid",
         "task": "tasks/A1_src-madrid.md",
         "outputs": [
-          "pipeline/data_raw/SOURCES.csv",
-          "pipeline/research/data_profile.md",
-          "pipeline/research/reference_day.md",
-          "pipeline/research/electricity_factor.md"
+          "pipeline/evidence/data_raw/SOURCES.csv",
+          "pipeline/evidence/tables/data_profile.md",
+          "pipeline/evidence/tables/reference_day.md",
+          "pipeline/evidence/tables/electricity_factor.md"
         ]
       },
       {
         "label": "research-depots",
         "task": "tasks/A2_research-depots.md",
         "outputs": [
-          "pipeline/research/depots.csv",
-          "pipeline/research/grid_nodes.csv",
-          "pipeline/research/depot_line_evidence.csv",
-          "pipeline/research/las_tablas.md",
-          "pipeline/research/depot_findings.md"
+          "pipeline/evidence/tables/depots.csv",
+          "pipeline/evidence/tables/grid_nodes.csv",
+          "pipeline/evidence/tables/depot_line_evidence.csv",
+          "pipeline/evidence/tables/las_tablas.md",
+          "pipeline/evidence/tables/depot_findings.md"
         ]
       },
       {
         "label": "research-fleet",
         "task": "tasks/A3_research-fleet.md",
         "outputs": [
-          "pipeline/research/emission_factors.csv",
-          "pipeline/research/fleet_published_totals.csv",
-          "pipeline/research/announced_plans.csv",
-          "pipeline/research/articulated_lines.csv",
-          "pipeline/research/ze_lines_2025.csv",
-          "pipeline/research/unit_costs.csv",
-          "pipeline/research/hydrogen_baseline.md",
-          "pipeline/research/fleet_findings.md"
+          "pipeline/evidence/tables/emission_factors.csv",
+          "pipeline/evidence/tables/fleet_published_totals.csv",
+          "pipeline/evidence/tables/announced_plans.csv",
+          "pipeline/evidence/tables/articulated_lines.csv",
+          "pipeline/evidence/tables/ze_lines_2025.csv",
+          "pipeline/evidence/tables/unit_costs.csv",
+          "pipeline/evidence/tables/hydrogen_baseline.md",
+          "pipeline/evidence/tables/fleet_findings.md"
         ]
       },
       {
         "label": "research-peers",
         "task": "tasks/A4_research-peers.md",
         "outputs": [
-          "pipeline/data_raw/SOURCES_peers.csv",
-          "pipeline/research/peer_feed_notes.md",
-          "pipeline/research/peers.csv",
-          "pipeline/research/peer_lessons.csv",
-          "pipeline/research/peer_findings.md"
+          "pipeline/evidence/data_raw/SOURCES_peers.csv",
+          "pipeline/evidence/tables/peer_feed_notes.md",
+          "pipeline/evidence/tables/peers.csv",
+          "pipeline/evidence/tables/peer_lessons.csv",
+          "pipeline/evidence/tables/peer_findings.md"
         ]
       }
     ],
