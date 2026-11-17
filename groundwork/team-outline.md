@@ -108,5 +108,5 @@ Nobody is assigned to these. Each one is in the confirmed plan.
 The 16 rules are in `rules.md`. The ones that matter most day to day:
 - Do not type a brief value or a CO2 factor as a number; read it from the settings (R-01).
 - Do not edit another person's topic folder; agree a change to the table that passes between you (R-09).
-- Do not edit a finished notebook by hand; edit its builder and rebuild (R-15).
+- Edit your notebook directly. Do not run its builder script: it regenerates the notebook and overwrites your work (R-15, decision D-030).
 - Do not leave "temporary", "hack" or "fix later" comments (R-16).
