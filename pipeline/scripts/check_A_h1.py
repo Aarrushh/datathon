@@ -4,7 +4,9 @@ import os, zipfile
 import pandas as pd
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-zf = zipfile.ZipFile(os.path.join(P, "data_raw", "emt_gtfs", "transitemt.zip"))
+zf = zipfile.ZipFile(
+    os.path.join(P, "evidence", "data_raw", "emt_gtfs", "transitemt.zip")
+)
 trips = pd.read_csv(zf.open("trips.txt"), dtype=str)
 sh = pd.read_csv(
     zf.open("shapes.txt"),
@@ -16,7 +18,7 @@ t = trips[trips.service_id.isin(["LA", "LJ"])].copy()
 t["km"] = t.shape_id.map(L)
 km = t.groupby("route_id").km.sum()
 with zipfile.ZipFile(
-    os.path.join(P, "data_raw", "emt_supply", "2026busoferta.zip")
+    os.path.join(P, "evidence", "data_raw", "emt_supply", "2026busoferta.zip")
 ) as z:
     s = pd.read_csv(z.open(z.namelist()[0]), sep=";", dtype={"Linea": str})
 s = s[s.FechaSer.str[:10] == "2026-09-30"]

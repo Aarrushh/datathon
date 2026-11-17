@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2] / "pipeline"
-z = zipfile.ZipFile(ROOT / "data_raw/emt_gtfs/transitemt.zip")
+z = zipfile.ZipFile(ROOT / "evidence/data_raw/emt_gtfs/transitemt.zip")
 rd = lambda n, **k: pd.read_csv(z.open(n), dtype=str, **k)
 DATE = "20261118"
 cal, cd, trips = rd("calendar.txt"), rd("calendar_dates.txt"), rd("trips.txt")

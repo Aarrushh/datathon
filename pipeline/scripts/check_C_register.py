@@ -1,11 +1,11 @@
-"""Gate C: merge every gates/assumptions/*.csv into gates/assumptions_register.csv.
+"""Gate C: merge every register/assumptions/*.csv into register/assumptions_register.csv.
 Keeps existing ids and statuses; appends new rows (gate C) with reviewer status."""
 
 from pathlib import Path
 import pandas as pd
 
 P = Path(__file__).resolve().parents[1]
-REG = P / "gates/assumptions_register.csv"
+REG = P / "register/assumptions_register.csv"
 reg = pd.read_csv(REG, dtype=str)
 cols = list(reg.columns)
 
@@ -129,7 +129,7 @@ ST = {
 have = set(zip(reg["owner"], reg["variable"]))
 n = int(reg["id"].str[3:].astype(int).max())
 new = []
-for f in sorted((P / "gates/assumptions").glob("*.csv")):
+for f in sorted((P / "register/assumptions").glob("*.csv")):
     owner = f.stem
     a = pd.read_csv(f, dtype=str)
     for i, r in a.iterrows():

@@ -6,7 +6,10 @@ from pathlib import Path
 import pandas as pd
 
 P = Path(__file__).resolve().parents[1]
-f = P / "data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx"
+f = (
+    P
+    / "evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx"
+)
 xl = pd.read_excel(f, sheet_name=None, header=None, engine="openpyxl")
 pat = re.compile(
     r"carabanchel|fuencarral|entrev|sanchinarro|elipa|tablas|buses el", re.I

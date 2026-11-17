@@ -46,4 +46,4 @@ Depot analyst, team lead signs off:
 - AS-087 / AS-110 Opportunity-charging rule and labels.
 - AS-092 Plug-in hybrids not counted as zero-emission.
 
-Research, still open: AS-120 grid works by 2028; AS-143 delivery rate; AS-048 Helsinki fleet; AS-159 no top-up for short duties; AS-164 one bus per duty. 91 lower-weight items stay open in pipeline/gates/assumptions_register.csv.
+Research, still open: AS-120 grid works by 2028; AS-143 delivery rate; AS-048 Helsinki fleet; AS-159 no top-up for short duties; AS-164 one bus per duty. 91 lower-weight items stay open in pipeline/register/assumptions_register.csv.

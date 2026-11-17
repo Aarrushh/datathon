@@ -2,7 +2,9 @@ import os, openpyxl
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 wb = openpyxl.load_workbook(
-    os.path.join(P, "data_raw", "miteco", "calculadora_hc_tcm30-485617.xlsx"),
+    os.path.join(
+        P, "evidence", "data_raw", "miteco", "calculadora_hc_tcm30-485617.xlsx"
+    ),
     read_only=True,
     data_only=True,
 )

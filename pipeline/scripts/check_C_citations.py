@@ -1,6 +1,6 @@
 """Gate C: re-open cited URLs live and search for the quoted phrases.
 Pages are held in memory only (untrusted data); nothing is saved or executed.
-Writes pipeline/gates/_citation_live_C.json."""
+Writes pipeline/checks/verdicts/reports/_citation_live_C.json."""
 
 import html, json, re, unicodedata, datetime
 from pathlib import Path
@@ -104,6 +104,6 @@ for key, url, phrases in CHECKS:
     for p, c in r.get("ctx", {}).items():
         print("   ", p, "::", c[:200])
     res.append(r)
-(P / "gates/_citation_live_C.json").write_text(
+(P / "checks/verdicts/reports/_citation_live_C.json").write_text(
     json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8"
 )

@@ -4,7 +4,7 @@ import json, os
 import openpyxl
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-REE = os.path.join(P, "data_raw", "ree")
+REE = os.path.join(P, "evidence", "data_raw", "ree")
 
 
 def items(fn):
@@ -67,7 +67,7 @@ for scope in ("nacional", "peninsular"):
         )
 
 for xl in ("calculadora_hc_tcm30-485617.xlsx", "rf_calculadora_hc.xlsx"):
-    p = os.path.join(P, "data_raw", "miteco", xl)
+    p = os.path.join(P, "evidence", "data_raw", "miteco", xl)
     wb = openpyxl.load_workbook(p, read_only=True, data_only=True)
     sh = [s for s in wb.sheetnames if s.startswith("10")]
     print(xl, "sheets match:", sh)

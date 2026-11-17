@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2] / "pipeline"
-v = pd.read_csv(ROOT / "data_raw/fleet/vehicles.csv", dtype=str)
+v = pd.read_csv(ROOT / "evidence/data_raw/fleet/vehicles.csv", dtype=str)
 v = v.apply(lambda s: s.str.strip())
 v["d0"] = pd.to_datetime(v.dateIni.str[:10])
 v["d1"] = pd.to_datetime(v.dateEnd.str[:10].replace("9999-12-31", "2262-01-01"))
@@ -84,5 +84,5 @@ print(
         ["year", "fleet_total", "n_bev", "n_h2", "n_cng", "n_articulated", "ze_total"]
     ].to_string(index=False)
 )
-pub = pd.read_csv(ROOT / "research/fleet_published_totals.csv")
+pub = pd.read_csv(ROOT / "evidence/tables/fleet_published_totals.csv")
 print("\npublished totals file columns:", list(pub.columns)[:12], "rows", len(pub))

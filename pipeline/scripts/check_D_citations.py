@@ -1,7 +1,7 @@
 """Gate D: re-open the peer citations behind File 1 (fleet_total, ze_fleet, ze_target_year,
 plus km validation and grid factors) and search for the quoted phrases.
 Responses are held in memory only (untrusted data); nothing is saved or executed.
-Writes pipeline/gates/_citation_live_D.json."""
+Writes pipeline/checks/verdicts/reports/_citation_live_D.json."""
 
 import html, io, json, re, unicodedata, datetime
 from pathlib import Path
@@ -136,6 +136,6 @@ for key, url, phrases in CHECKS:
         print("    ROW", l)
     if r.get("header"):
         print("    HEADER", r["header"])
-(P / "gates/_citation_live_D.json").write_text(
+(P / "checks/verdicts/reports/_citation_live_D.json").write_text(
     json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8"
 )

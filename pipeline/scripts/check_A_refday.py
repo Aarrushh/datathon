@@ -5,7 +5,7 @@ import os, zipfile, datetime as dt
 import pandas as pd
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-RAW = os.path.join(P, "data_raw")
+RAW = os.path.join(P, "evidence", "data_raw")
 zp = os.path.join(RAW, "emt_gtfs", "transitemt.zip")
 zf = zipfile.ZipFile(zp)
 rd = lambda n: pd.read_csv(zf.open(n), dtype=str)

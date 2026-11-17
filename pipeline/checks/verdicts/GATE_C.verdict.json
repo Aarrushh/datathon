@@ -64,12 +64,12 @@
     {"name": "S0 zero-emission share", "value": "37.5% in 2030, 76.5% in 2035"}
   ],
   "next": "GO. Gate D: NB3 benchmark and File 1, NB4 cross-file checks, day simulation, HTML and simulation tables; run the notebooks on pandas 2; team to decide the open items (La Elipa label, committed capex, renewal floor, depot order, fleet 2,210).",
-  "brief_path": "pipeline/gates/GATE_C.md",
+  "brief_path": "pipeline/checks/verdicts/GATE_C.md",
   "files": {
-    "brief": "pipeline/gates/GATE_C.md",
-    "citation_audit": "pipeline/gates/citation_audit_C.csv (21 rows)",
-    "register": "pipeline/gates/assumptions_register.csv (143 rows)",
+    "brief": "pipeline/checks/verdicts/GATE_C.md",
+    "citation_audit": "pipeline/checks/verdicts/reports/citation_audit_C.csv (21 rows)",
+    "register": "pipeline/register/assumptions_register.csv (143 rows)",
     "scripts": ["pipeline/scripts/check_C_files.py", "pipeline/scripts/check_C_notebook.py", "pipeline/scripts/check_C_annex.py", "pipeline/scripts/check_C_citations.py", "pipeline/scripts/check_C_register.py"],
-    "live_log": "pipeline/gates/_citation_live_C.json"
+    "live_log": "pipeline/checks/verdicts/reports/_citation_live_C.json"
   }
 }

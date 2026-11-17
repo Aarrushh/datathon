@@ -1,11 +1,11 @@
-"""Gate D: merge new gates/assumptions/*.csv rows into gates/assumptions_register.csv.
+"""Gate D: merge new register/assumptions/*.csv rows into register/assumptions_register.csv.
 Keeps existing ids; appends new rows as gate D; updates status of earlier rows that gate D tested."""
 
 from pathlib import Path
 import pandas as pd
 
 P = Path(__file__).resolve().parents[1]
-REG = P / "gates/assumptions_register.csv"
+REG = P / "register/assumptions_register.csv"
 reg = pd.read_csv(REG, dtype=str)
 cols = list(reg.columns)
 
@@ -111,7 +111,7 @@ for (o, v), (st, note) in UPD.items():
         ).str.strip(" |")
 n = int(reg["id"].str[3:].astype(int).max())
 new = []
-for f in sorted((P / "gates/assumptions").glob("*.csv")):
+for f in sorted((P / "register/assumptions").glob("*.csv")):
     owner = f.stem
     a = pd.read_csv(f, dtype=str)
     for i, r in a.iterrows():

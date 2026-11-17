@@ -63,5 +63,5 @@
   {"name": "Emission factors", "value": "electricity 0.108393 t/MWh (REE 2025); CNG 2.787 kg CO2e/kg (MITECO 2025)"}
  ],
  "next": "GO. Gate C: NB2 builds depot allocation, depot energy/power and readiness, priority ranking and years, fleet ledger, Files 2-4; it must add depot runs to duties, decide the Opportunity rule and the S0 pace.",
- "brief_path": "pipeline/gates/GATE_B.md"
+ "brief_path": "pipeline/checks/verdicts/GATE_B.md"
 }

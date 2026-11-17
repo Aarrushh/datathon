@@ -63,5 +63,5 @@
     {"name": "S1 replacement pace", "value": "350 buses/year vs 76 historic"}
   ],
   "next": "Gate B: build the line model in NB1 (km and peak buses per line from the .zip supply file, bus size, duty-level range check, energy, strategy and CO2 avoided per line, fleet baseline and history).",
-  "brief_path": "pipeline/gates/GATE_A.md"
+  "brief_path": "pipeline/checks/verdicts/GATE_A.md"
 }
