@@ -38,7 +38,7 @@ NOTEBOOK RULES
 - A notebook that writes a mandatory file ends with cells that read the file back from disk and print column names, dtypes, row count and head(10), followed by the consistency checks named in your task, each printed as PASS or FAIL with the two numbers compared.
 - CSV outputs: UTF-8, comma separated, decimal point, header row, exact column names and order from the brief.
 
-YOUR TASK: label nb2-depots. Build the first half of notebook NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb . A second agent appends the roadmap half after you, so finish with clean, named variables and saved tables.
+YOUR TASK: label nb2-depots. Build notebook NB2a, the depot notebook of NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/analysis/notebooks/NB2a_depots.ipynb . A second agent builds the roadmap notebook NB2b after you, and it reads the tables you save, so finish with clean, saved tables.
 
 Inputs: pipeline/analysis/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/evidence/tables/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/checks/verdicts/GATE_A.md and GATE_B.md for known problems.
 

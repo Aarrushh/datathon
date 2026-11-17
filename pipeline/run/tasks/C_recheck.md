@@ -48,7 +48,7 @@ Explain any technical term in plain words. No praise.
 
 Then return the structured verdict, and save the same verdict as JSON to pipeline/checks/verdicts/GATE_C.verdict.json so that another runner can read this gate's state from disk. 'did', 'story' and 'assumptions' carry the same content as the brief. In 'stops' give the status of each workmap stop listed in your task: done (complete and verified by you), part (exists but incomplete or unverified), todo. In 'key_numbers' give the handful of figures the team lead should remember.
 
-GATE C, Depots and roadmap. Review pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb and pipeline/analysis/files/File_2.csv, File_3.csv, File_4.csv.
+GATE C, Depots and roadmap. Review pipeline/analysis/notebooks/NB2a_depots.ipynb , pipeline/analysis/notebooks/NB2b_roadmap.ipynb and pipeline/analysis/files/File_2.csv, File_3.csv, File_4.csv.
 Check at least, with your own code reading the saved files:
 - Schema: exact column names, order, types and allowed category values from the brief; File 4 has exactly 20 rows; File 3 has the five active depots (Las Tablas only if substantiated); no empty mandatory cell.
 - Rule 3: recompute File 3 n_lines_assigned, buses_assigned, night_energy_mwh, peak_mw_unmanaged, peak_mw_managed and conversion_year from File 2. Recompute the Rule 2 and Rule 4 labels. priority_rank unique and consistent with the years.

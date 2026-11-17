@@ -1,6 +1,6 @@
-"""Tests of check_notebook_outline (task T-033, decision D-029).
+"""Tests of check_notebook_outline (task T-033, decisions D-029 and D-031).
 
-Each case plants four small notebooks in an empty folder and runs the check on them.
+Each case plants five small notebooks in an empty folder and runs the check on them.
 """
 
 import json
@@ -12,7 +12,8 @@ from pipeline.checks import check_notebook_outline as outline
 MARK = "## OWNER TO-DO OUTLINE (remove before submission)"
 BODY = {
     "NB1_lines_fleet.ipynb": "Person 1",
-    "NB2_depots_roadmap.ipynb": "### Depot part\nPerson 2\n\n### Roadmap part\nPerson 3",
+    "NB2a_depots.ipynb": "### Depot part\nPerson 2",
+    "NB2b_roadmap.ipynb": "### Roadmap part\nPerson 3",
     "NB3_benchmark.ipynb": "Person 4",
     "NB4_integration_sim.ipynb": "Not decided yet",
 }
@@ -34,7 +35,7 @@ def code(text):
 
 @pytest.fixture
 def notebooks(tmp_path, monkeypatch):
-    """Four notebooks, each with the outline cell on top; returns a function that rewrites one."""
+    """Five notebooks, each with the outline cell on top; returns a function that rewrites one."""
     monkeypatch.setattr(outline, "NOTEBOOKS", tmp_path)
 
     def write(name, cells):
@@ -93,13 +94,24 @@ def test_fails_when_the_outline_is_there_twice(notebooks, monkeypatch, capsys):
     assert "FAIL  NB1_lines_fleet.ipynb has the outline once" in out
 
 
-def test_fails_when_nb2_lacks_the_roadmap_part(notebooks, monkeypatch, capsys):
-    notebooks(
-        "NB2_depots_roadmap.ipynb", [markdown(f"{MARK}\n\n### Depot part\nPerson 2")]
-    )
+def test_fails_when_nb2b_lacks_the_roadmap_part(notebooks, monkeypatch, capsys):
+    notebooks("NB2b_roadmap.ipynb", [markdown(f"{MARK}\n\n### Depot part\nPerson 2")])
     code_, out = run(monkeypatch, capsys)
     assert code_ == 1
-    assert "'### Roadmap part'" in out
+    assert "FAIL  NB2b_roadmap.ipynb outline holds '### Roadmap part'" in out
+
+
+def test_fails_when_nb2a_lacks_the_depot_part(notebooks, monkeypatch, capsys):
+    notebooks("NB2a_depots.ipynb", [markdown(f"{MARK}\n\n### Roadmap part\nPerson 3")])
+    code_, out = run(monkeypatch, capsys)
+    assert code_ == 1
+    assert "FAIL  NB2a_depots.ipynb outline holds '### Depot part'" in out
+
+
+def test_the_old_single_nb2_is_not_checked(notebooks, monkeypatch, capsys):
+    _, out = run(monkeypatch, capsys)
+    assert "NB2_depots_roadmap.ipynb" not in out
+    assert len(outline.EXPECTED) == 5
 
 
 def test_fails_when_nb4_names_an_owner(notebooks, monkeypatch, capsys):
@@ -121,7 +133,7 @@ def test_absent_mode_fails_while_the_outline_is_still_there(
 ):
     code_, out = run(monkeypatch, capsys, "--absent")
     assert code_ == 1
-    assert out.count("FAIL") == 4
+    assert out.count("FAIL") == 5
 
 
 def test_absent_mode_fails_when_one_notebook_keeps_the_outline_lower_down(

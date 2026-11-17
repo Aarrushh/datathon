@@ -1,17 +1,19 @@
-"""Append the roadmap half (T8, M11-M15, Files 2-4) to pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb.
+"""Build pipeline/analysis/notebooks/NB2b_roadmap.ipynb (roadmap: T8, M11-M15, Files 2-4).
 
-The first half is built by nb2_depots_build.py. This script keeps every cell up to and including the
-"hand-over check" cell, drops anything after it, and appends the roadmap cells. Safe to re-run.
+The depots are their own notebook, NB2a_depots.ipynb, written by pipeline/analysis/depots/nb2_depots_build.py
+(decision D-031). NB2b runs on its own after NB2a: its set-up cell loads what the roadmap cells need from
+the handoff tables NB2a saves, and re-creates by code copied from NB2a what is in no saved table.
+The two notebooks never import from each other.
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/plan/nb2_roadmap_build.py
-Then from pipeline/analysis/notebooks:
-  ../../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2_depots_roadmap.ipynb --ExecutePreprocessor.timeout=3600
+Then from pipeline/analysis/notebooks, after NB2a_depots.ipynb has been executed:
+  ../../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2b_roadmap.ipynb --ExecutePreprocessor.timeout=3600
 """
 
 from pathlib import Path
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
-DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2b_roadmap.ipynb"
 TEXT = (
     ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_text.md"
 )  # reading paragraphs written after a first run
@@ -19,26 +21,7 @@ OUTLINE = ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_owner_outline.m
 OUTLINE_MARK = "## OWNER TO-DO OUTLINE (remove before submission)"
 ROADMAP_PART = "### Roadmap part"
 
-nb = nbformat.read(DST, as_version=4)
-cut = [
-    i
-    for i, c in enumerate(nb.cells)
-    if c.cell_type == "code" and c.source.startswith('print("hand-over check:")')
-]
-assert len(cut) == 1, "hand-over cell not found"
-nb.cells = nb.cells[: cut[0] + 1]
-n_first = len(nb.cells)
-
-# The owner's to-do outline (task T-033, decision D-029): the first cell holds the depot part, written by
-# nb2_depots_build.py. The roadmap part is put after it, replacing an earlier copy, so a re-run adds nothing twice.
-top = nb.cells[0]
-assert top.cell_type == "markdown" and top.source.startswith(OUTLINE_MARK), (
-    "the first cell is not the owner's to-do outline"
-)
-roadmap_part = OUTLINE.read_text(encoding="utf-8").strip("\n")
-assert roadmap_part.startswith(ROADMAP_PART), "the roadmap part has lost its heading"
-depot_part = top.source.split("\n" + ROADMAP_PART, 1)[0].rstrip("\n")
-top.source = depot_part + "\n\n" + roadmap_part
+nb = nbformat.v4.new_notebook()
 
 texts = {}
 if TEXT.exists():
@@ -63,6 +46,181 @@ def code(s):
 def md_text(key, fallback):
     md(texts.get(key, fallback))
 
+
+# The owner's to-do outline (task T-033, decision D-029): the first cell. It holds the roadmap part; the
+# depot part is the first cell of NB2a (decision D-031). It is removed before submission.
+outline = OUTLINE.read_text(encoding="utf-8")
+assert outline.startswith(OUTLINE_MARK), "the outline has lost its first line"
+assert ROADMAP_PART in outline, "the roadmap part has lost its heading"
+md(outline)
+
+# The set-up cell (decisions D-031 and D-035): NB2b shares no memory with NB2a. Every block in it that is
+# marked "copied from NB2a" is copied from pipeline/analysis/depots/nb2_depots_build.py without a change.
+# The project folder, the brief values and the detour factor come from project_root and load_settings.
+code(r'''
+# ======================================================================================================
+# NB2b SET-UP CELL. Run NB2a_depots.ipynb first.
+# NB2b shares no memory with NB2a. This cell loads what the roadmap cells below need from the handoff
+# tables NB2a saves (analysis/handoff/depot_alloc.csv and depots_model.csv) and from the tables NB1 saves.
+# A value that is in no saved table is re-created here by code copied from NB2a, without a change; each
+# block names the NB2a section it is copied from. Change such a value in NB2a and here together.
+# The brief values and the detour factor are read from the settings, not typed (decision D-035).
+# ======================================================================================================
+import os, sys, json, math
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from scipy.optimize import milp, LinearConstraint, Bounds
+
+# ---- the project folder and the settings (decision D-035: no typed path and no typed brief value) ----
+# Walk up from the current folder to the folder that holds pipeline/settings/, put it on the import path,
+# then use the shared project_root and load_settings.
+here = Path.cwd().resolve()
+found = next((c for c in [here, *here.parents] if (c / "pipeline" / "settings").is_dir()), None)
+assert found is not None, "no folder above the current folder holds 'pipeline/settings/'"
+if str(found) not in sys.path:
+    sys.path.insert(0, str(found))
+from pipeline.common import project_root
+from pipeline.settings import load_settings
+
+BASE = project_root() / "pipeline"
+assert BASE.is_dir(), "folder 'pipeline' not found"
+SETTINGS = load_settings()
+RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "analysis" / "handoff"
+print("BASE found ->", BASE.name, "| settings loaded:", len(SETTINGS), "entries")
+print("pandas", pd.__version__, "| numpy", np.__version__)
+pd.set_option("display.width", 220)
+pd.set_option("display.max_columns", 40)
+pd.set_option("display.max_colwidth", 60)
+
+
+def load(path, **kw):
+    """Read a CSV, print where it came from, its shape and its columns."""
+    df = pd.read_csv(path, **kw)
+    print(f"loaded {path.relative_to(BASE).as_posix()}  shape={df.shape}")
+    print("  columns:", list(df.columns))
+    return df
+
+
+# ---- as NB2a section 0.1, with the brief values and the detour factor read from the settings ----
+# P (analysis/handoff/params.json, written by NB1) is still loaded: it holds the resolved factors and totals.
+P = json.loads((HANDOFF / "params.json").read_text(encoding="utf-8"))
+print("loaded analysis/handoff/params.json  keys:", len(P))
+BT = {v["bus_type"]: v for v in SETTINGS["BUS_TYPES"].values()}
+KWH_PER_KM = {k: v["kwh_per_km"] for k, v in BT.items()}            # V brief
+RANGE_KM   = {k: v["range_km"] for k, v in BT.items()}              # V brief
+CHARGER_KW, CHARGE_HOURS, GRID_EFF = SETTINGS["CHARGER_KW"], SETTINGS["CHARGE_HOURS"], SETTINGS["GRID_EFF"]   # V brief
+assert BT == {v["bus_type"]: v for v in P["BUS_TYPES"].values()}, "settings and params.json differ on the bus types"
+assert (CHARGER_KW, CHARGE_HOURS, GRID_EFF) == (P["CHARGER_KW"], P["CHARGE_HOURS"], P["GRID_EFF"]), "settings and params.json differ"
+DEPOT_ORDER  = ["Carabanchel", "Fuencarral", "La Elipa", "Entrevías", "Sanchinarro"]  # V brief: the five File 3 rows
+DETOUR       = SETTINGS["DEPOT_RUN_DETOUR"]   # A: road km per straight-line km for depot runs (the value NB2a uses)
+CAP_TOL      = 0.10   # A: a depot may take up to 10 % more than its 2021 share of line peak buses (tested 5 %, 20 %, no cap)
+LA_ELIPA_BACK = 2029                                # D/A: works awarded 30 Sep 2026, 32 months -> about mid-2029
+
+# ---- the tables NB1 and the depot research save (read as in NB2a section 0.2) ----
+lines = load(HANDOFF / "lines_core.csv", dtype={"line_id": str, "route_id": str})
+fleet_base = load(HANDOFF / "fleet_baseline.csv")
+dep_raw = load(RESEARCH / "depots.csv")
+
+# ---- the tables NB2a saves ----
+depot_alloc = load(HANDOFF / "depot_alloc.csv", dtype={"line_id": str})
+depots_model = load(HANDOFF / "depots_model.csv")
+assert list(depot_alloc.line_id) == list(lines.line_id), "depot_alloc.csv and lines_core.csv do not hold the same lines in the same order"
+assert list(depots_model.depot_name) == DEPOT_ORDER, "depots_model.csv does not hold the five File 3 depots in order"
+lines["depot_name"] = depot_alloc.depot_name.values
+lines["depot_alt_rule"] = depot_alloc.depot_alt_rule.values
+
+# ---- copied from NB2a section 1: the depot register ----
+reg = dep_raw[dep_raw.depot_name.isin(DEPOT_ORDER)].set_index("depot_name").loc[DEPOT_ORDER].reset_index()
+reg = reg[["depot_name", "status", "latitude", "longitude", "buses_2021", "lines_2021"]].copy()
+reg["buses_2021"] = reg.buses_2021.astype(int)
+reg["lines_2021"] = reg.lines_2021.astype(int)
+reg["share_2021"] = reg.buses_2021 / reg.buses_2021.sum()
+reg["status"] = reg.status.str.slice(0, 70)
+
+
+# ---- copied from NB2a section 2: the allocation model and the total of line peak buses ----
+def haversine_km(lat1, lon1, lat2, lon2):
+    lat1, lon1, lat2, lon2 = map(np.radians, (lat1, lon1, lat2, lon2))
+    a = np.sin((lat2 - lat1) / 2) ** 2 + np.cos(lat1) * np.cos(lat2) * np.sin((lon2 - lon1) / 2) ** 2
+    return 2 * 6371.0088 * np.arcsin(np.sqrt(a))
+
+
+def per_bus_empty_km(L, sites, detour=DETOUR):
+    """Matrix lines x sites: daily empty km of one bus (one pull-out + one pull-in, average of the two terminals)."""
+    dA = haversine_km(L.terminal_a_lat.values[:, None], L.terminal_a_lon.values[:, None],
+                      sites.latitude.values[None, :], sites.longitude.values[None, :])
+    dB = haversine_km(L.terminal_b_lat.values[:, None], L.terminal_b_lon.values[:, None],
+                      sites.latitude.values[None, :], sites.longitude.values[None, :])
+    return (dA + dB) * detour
+
+
+def assign(cost, peak, cap):
+    """Exact assignment: minimise sum(cost * x), each line to one site, sum(peak) per site <= cap. Returns site index per line."""
+    n, m = cost.shape
+    A_one = np.zeros((n, n * m))
+    for i in range(n):
+        A_one[i, i * m:(i + 1) * m] = 1
+    cons = [LinearConstraint(A_one, 1, 1)]
+    finite = np.isfinite(cap)
+    if finite.any():
+        A_cap = np.zeros((m, n * m))
+        for j in range(m):
+            A_cap[j, j::m] = peak
+        cons.append(LinearConstraint(A_cap[finite], -np.inf, cap[finite]))
+    res = milp(cost.ravel(), constraints=cons, integrality=np.ones(n * m), bounds=Bounds(0, 1),
+               options={"time_limit": 300})
+    assert res.success, res.message
+    x = res.x.reshape(n, m).round().astype(int)
+    assert (x.sum(1) == 1).all()
+    return x.argmax(1), res
+
+
+PEAK = lines.peak_buses.values.astype(float)
+TOTAL_PEAK = PEAK.sum()
+
+# ---- copied from NB2a section 4: the physical fleet ----
+fleet_total = int(fleet_base.n_buses.sum())
+
+
+# ---- copied from NB2a section 6: the readiness rule and the names of the connection hypotheses ----
+def readiness(need, conn):
+    if pd.isna(conn):
+        return "not_assessed"
+    if need <= conn:
+        return "Ready"
+    if need <= 1.5 * conn:
+        return "Upgrade"
+    return "Critical"
+
+
+HYP = {"main (contract P6)": "connection_mw_estimate", "23-24 h period": "connection_mw_23h",
+       "chargers x 0.58": "connection_mw_chargers", "contract + grid node": "connection_mw_gridnode",
+       "low": "connection_mw_low", "high": "connection_mw_high", "announced 2030": "connection_mw_announced_2030"}
+
+# ---- copied from NB2a section 7.1: the four-depot allocation (column depot_four_sites, in no saved table) ----
+four = [d for d in DEPOT_ORDER if d != "La Elipa"]
+reg4 = reg.set_index("depot_name").loc[four].reset_index()
+sh4 = reg4.buses_2021.values.astype(float)
+sh4[four.index("Fuencarral")] += reg.set_index("depot_name").loc["La Elipa", "buses_2021"]
+sh4 = sh4 / sh4.sum()
+KM4 = per_bus_empty_km(lines, reg4)
+j4, r4 = assign(KM4 * PEAK[:, None], PEAK, sh4 * TOTAL_PEAK * (1 + CAP_TOL))
+lines["depot_four_sites"] = np.array(four)[j4]
+
+# ---- copied from NB2a section 9: the File 3 columns that NB2a fills ----
+FILE3_COLS = ["depot_name", "latitude", "longitude", "n_lines_assigned", "buses_assigned", "night_energy_mwh",
+              "peak_mw_unmanaged", "peak_mw_managed", "connection_mw_estimate", "connection_evidence", "readiness_status"]
+
+print()
+print("set-up check:")
+for n in ["lines", "depots_model", "depot_alloc", "reg"]:
+    print(f"  {n:18s} shape={globals()[n].shape}")
+print("  DEPOT_ORDER =", DEPOT_ORDER)
+print("  total peak buses:", int(TOTAL_PEAK), "| fleet total:", fleet_total, "| La Elipa back:", LA_ELIPA_BACK)
+print("  four-depot allocation (peak buses):",
+      lines.groupby("depot_four_sites").peak_buses.sum().reindex(four).astype(int).to_dict())
+''')
 
 # =====================================================================================
 md(r"""
@@ -1038,7 +1196,12 @@ md_text(
 """,
 )
 
+nb.metadata["kernelspec"] = {
+    "name": "python3",
+    "display_name": "Python 3",
+    "language": "python",
+}
+nb.metadata["language_info"] = {"name": "python"}
+DST.parent.mkdir(parents=True, exist_ok=True)
 nbformat.write(nb, DST)
-print(
-    f"written {DST} | first-half cells kept: {n_first} | total cells: {len(nb.cells)}"
-)
+print("written", DST, "cells:", len(nb.cells))
