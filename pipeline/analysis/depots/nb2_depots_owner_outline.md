@@ -1,6 +1,6 @@
 ## OWNER TO-DO OUTLINE (remove before submission)
 
-This cell tells the two owners of this notebook what they have to work out. It has a depot part and a roadmap part. It is copied from `groundwork/team-outline.md` and the task files `groundwork/tasks/T-017.md` to `T-021.md`. The depot part is added by the builder `pipeline/analysis/depots/nb2_depots_build.py` from `nb2_depots_owner_outline.md`; the roadmap part is added by `pipeline/analysis/plan/nb2_roadmap_build.py` from `nb2_roadmap_owner_outline.md`. The jury reads the notebooks as they are, so this cell has to be gone before submission.
+This cell tells the owner of this notebook what they have to work out. It holds the depot part; the roadmap part is the first cell of `NB2b_roadmap.ipynb`. It is copied from `groundwork/team-outline.md` and the task files `groundwork/tasks/T-017.md` to `T-019.md`. NB2 is two notebooks, each edited directly by its owner: `NB2a_depots.ipynb` (Person 2) and `NB2b_roadmap.ipynb` (Person 3). NB2b reads the tables NB2a saves. This cell was first written by the builder `pipeline/analysis/depots/nb2_depots_build.py` from `nb2_depots_owner_outline.md`. The jury reads the notebooks as they are, so this cell has to be gone before submission.
 
 The order the topics depend on each other: Lines first, then Depots, then The plan. Benchmark runs beside them. Each topic hands the next one a table, so the columns of that table have to be agreed before both people start.
 
@@ -15,7 +15,7 @@ The 16 rules are in `groundwork/rules.md`. The ones that matter most day to day:
 
 | Owner | Topic | Notebook part | File | Folder |
 |---|---|---|---|---|
-| Person 2: *name needed* | Depots | NB2, depot part | File_3 (and the depot column of File_2) | `pipeline/analysis/depots/` |
+| Person 2: *name needed* | Depots | NB2a | File_3 (and the depot column of File_2) | `pipeline/analysis/depots/` |
 
 **Already exists:** each line's depot, each depot's night power need against its grid connection, and the Ready, Upgrade or Critical label (F-03).
 
@@ -48,5 +48,5 @@ The 16 rules are in `groundwork/rules.md`. The ones that matter most day to day:
 - **Out of scope:** writing the register directly; editing another topic's folder.
 
 #### Also in the team outline for this topic
-- **Notebook fixes from the audit.** NB2 is written by two builders today (A-15): the depot part has to become its own builder.
+- **Notebook fixes from the audit.** NB2 was one notebook written by two builders (A-15). It is now two notebooks, each edited directly by its owner: NB2a (yours) and NB2b (Person 3). NB2b reads the tables NB2a saves.
 - **Sign-off** for the depot part: depot power is the real bottleneck (SC-04).

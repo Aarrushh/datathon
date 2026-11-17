@@ -18,6 +18,7 @@ NAMES = {
     "CHARGE_WINDOW",
     "GRID_EFF",
     "SERVICE_DAYS_PER_YEAR",
+    "DEPOT_RUN_DETOUR",
     "ELEC_TCO2_PER_MWH",
     "CNG_KGCO2_PER_KG",
     "CNG_FACTOR_ROW",
@@ -61,6 +62,12 @@ def test_both_bus_types_have_every_brief_value():
     for bus in bus_types.values():
         assert set(bus) == BUS_VALUES
         assert all(bus[name] > 0 for name in BUS_VALUES - {"bus_type", "name"})
+
+
+def test_the_depot_run_detour_is_a_number_inside_its_tested_range():
+    detour = load_settings()["DEPOT_RUN_DETOUR"]
+    assert isinstance(detour, float)
+    assert 1.2 <= detour <= 1.4
 
 
 def test_both_co2_factors_are_numbers():

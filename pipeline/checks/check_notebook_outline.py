@@ -1,4 +1,4 @@
-"""Check the owner's to-do outline in the four notebooks (task T-033, decision D-029).
+"""Check the owner's to-do outline in the five notebooks (task T-033, decisions D-029 and D-031).
 
 The outline is one markdown cell at the very top of each notebook. Its first line is
     ## OWNER TO-DO OUTLINE (remove before submission)
@@ -23,7 +23,8 @@ MARK = "## OWNER TO-DO OUTLINE (remove before submission)"
 # Per notebook: the text the outline cell must hold besides its first line.
 EXPECTED = {
     "NB1_lines_fleet.ipynb": [],
-    "NB2_depots_roadmap.ipynb": ["### Depot part", "### Roadmap part"],
+    "NB2a_depots.ipynb": ["### Depot part"],
+    "NB2b_roadmap.ipynb": ["### Roadmap part"],
     "NB3_benchmark.ipynb": [],
     "NB4_integration_sim.ipynb": ["Not decided yet"],
 }
@@ -92,7 +93,7 @@ def check_absent(name: str, cells: list[tuple[str, str]]) -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Check the owner's to-do outline cell in the four notebooks."
+        description="Check the owner's to-do outline cell in the five notebooks."
     )
     parser.add_argument(
         "--absent",

@@ -88,7 +88,7 @@
         "label": "nb2-depots",
         "task": "tasks/C1_nb2-depots.md",
         "outputs": [
-          "pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb",
+          "pipeline/analysis/notebooks/NB2a_depots.ipynb",
           "pipeline/analysis/handoff/depot_alloc.csv",
           "pipeline/analysis/handoff/depots_model.csv",
           "pipeline/analysis/handoff/las_tablas_whatif.csv"
@@ -98,6 +98,7 @@
         "label": "nb2-roadmap",
         "task": "tasks/C2_nb2-roadmap.md",
         "outputs": [
+          "pipeline/analysis/notebooks/NB2b_roadmap.ipynb",
           "pipeline/analysis/files/File_2.csv",
           "pipeline/analysis/files/File_3.csv",
           "pipeline/analysis/files/File_4.csv",

@@ -1,6 +1,7 @@
-"""Build pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb, first half (depots: T7, M8, M9, M10, M16).
+"""Build pipeline/analysis/notebooks/NB2a_depots.ipynb (depots: T7, M8, M9, M10, M16).
 
-A second agent appends the roadmap half (M11-M15, Files 2-4) after the last cell written here.
+The roadmap (M11-M15, Files 2-4) is its own notebook, NB2b_roadmap.ipynb, written by
+pipeline/analysis/plan/nb2_roadmap_build.py (decision D-031). NB2b reads the tables this notebook saves.
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/depots/nb2_depots_build.py
 Then execute from pipeline/analysis/notebooks with nbconvert (see the report).
 """
@@ -10,7 +11,7 @@ import sys
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
-DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2a_depots.ipynb"
 H2_TEXT_FILE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_h2_text.md"
 OUTLINE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_owner_outline.md"
 
@@ -25,8 +26,8 @@ def code(s):
     cells.append(nbformat.v4.new_code_cell(s.strip("\n")))
 
 
-# The owner's to-do outline (task T-033, decision D-029): the first cell. This builder writes the
-# depot part and nb2_roadmap_build.py adds the roadmap part to the same cell. It is removed before submission.
+# The owner's to-do outline (task T-033, decision D-029): the first cell. It holds the depot part; the
+# roadmap part is the first cell of NB2b (decision D-031). It is removed before submission.
 md(OUTLINE.read_text(encoding="utf-8"))
 
 # =====================================================================================

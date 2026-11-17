@@ -3,7 +3,7 @@
     python pipeline/run/rebuild_all.py                   run the steps in order
     python pipeline/run/rebuild_all.py --with-evidence   also run the evidence table builders
     python pipeline/run/rebuild_all.py --from-builders   also run the notebook builders first
-    python pipeline/run/rebuild_all.py --notebooks       run only the four notebooks
+    python pipeline/run/rebuild_all.py --notebooks       run only the five notebooks
     python pipeline/run/rebuild_all.py --list            print the steps without running them
 
 The steps, in order (decision D-027: only steps that exist today and need no internet):
@@ -11,7 +11,8 @@ The steps, in order (decision D-027: only steps that exist today and need no int
                    pipeline/evidence/data_raw/. A script that downloads is never run.
                    They run only with --with-evidence (decision D-028), because they
                    write over rows that were added to their tables by hand.
-    notebooks      the execution of each of the four notebooks. The notebook builders run
+    notebooks      the execution of each of the five notebooks (decision D-031: NB2 is NB2a
+                   and NB2b, and NB2b reads the tables NB2a saves). The notebook builders run
                    only with --from-builders (decision D-030, rule R-15), because a builder
                    regenerates its notebook and overwrites the edits of its owner.
     checks         the stage checks that only read: the ones that open the internet and the
@@ -56,8 +57,9 @@ STEPS = [
     ("notebooks", "script", "pipeline/analysis/lines/nb1_build.py"),
     ("notebooks", "notebook", "NB1_lines_fleet.ipynb"),
     ("notebooks", "script", "pipeline/analysis/depots/nb2_depots_build.py"),
+    ("notebooks", "notebook", "NB2a_depots.ipynb"),
     ("notebooks", "script", "pipeline/analysis/plan/nb2_roadmap_build.py"),
-    ("notebooks", "notebook", "NB2_depots_roadmap.ipynb"),
+    ("notebooks", "notebook", "NB2b_roadmap.ipynb"),
     ("notebooks", "script", "pipeline/analysis/benchmark/nb3_build.py"),
     ("notebooks", "notebook", "NB3_benchmark.ipynb"),
     ("notebooks", "script", "pipeline/analysis/integration/nb4_build.py"),
@@ -189,7 +191,7 @@ def main() -> int:
     parser.add_argument(
         "--notebooks",
         action="store_true",
-        help="run only the four notebooks",
+        help="run only the five notebooks",
     )
     parser.add_argument(
         "--from-builders",

@@ -24,9 +24,31 @@ def line_of(lines, step):
     return found[0]
 
 
-def test_there_are_five_builders_and_four_notebooks():
+def test_there_are_five_builders_and_five_notebooks():
     assert len(BUILDERS) == 5
-    assert len(EXECUTES) == 4
+    assert len(EXECUTES) == 5
+    assert [s[2] for s in EXECUTES] == [
+        "NB1_lines_fleet.ipynb",
+        "NB2a_depots.ipynb",
+        "NB2b_roadmap.ipynb",
+        "NB3_benchmark.ipynb",
+        "NB4_integration_sim.ipynb",
+    ]
+
+
+def test_nb2a_is_executed_before_nb2b_and_each_builder_before_its_notebook(
+    monkeypatch, capsys
+):
+    _, lines = listing(monkeypatch, capsys, "--from-builders")
+    order = [
+        ("notebooks", "script", "pipeline/analysis/depots/nb2_depots_build.py"),
+        ("notebooks", "notebook", "NB2a_depots.ipynb"),
+        ("notebooks", "script", "pipeline/analysis/plan/nb2_roadmap_build.py"),
+        ("notebooks", "notebook", "NB2b_roadmap.ipynb"),
+    ]
+    at = [lines.index(line_of(lines, step)) for step in order]
+    assert at == sorted(at)
+    assert at[-1] - at[0] == 3
 
 
 def test_builders_are_skipped_by_default(monkeypatch, capsys):

@@ -92,6 +92,10 @@ CHARGE_WINDOW = ("23:00", "06:00")
 GRID_EFF = 0.90  # brief: 90 %
 SERVICE_DAYS_PER_YEAR = 365  # brief: 365 equivalent service days
 
+# ---- depot runs ----------------------------------------------------------------------------
+# Road km per straight-line km for the runs between a depot and a line end (assumption, tested 1.2 to 1.4).
+DEPOT_RUN_DETOUR = 1.30
+
 # ---- CO2 factors ---------------------------------------------------------------------------
 # Electricity: REE 2025 annual national factor (series 'tCO2 eq./MWh'), at full precision (decision D-022).
 ELEC_TCO2_PER_MWH = 0.10839290929042573
@@ -168,6 +172,7 @@ _SETTINGS = {
     "CHARGE_WINDOW": CHARGE_WINDOW,
     "GRID_EFF": GRID_EFF,
     "SERVICE_DAYS_PER_YEAR": SERVICE_DAYS_PER_YEAR,
+    "DEPOT_RUN_DETOUR": DEPOT_RUN_DETOUR,
     "ELEC_TCO2_PER_MWH": ELEC_TCO2_PER_MWH,
     "CNG_KGCO2_PER_KG": CNG_KGCO2_PER_KG,
     "CNG_FACTOR_ROW": CNG_FACTOR_ROW,

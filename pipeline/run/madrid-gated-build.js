@@ -255,7 +255,7 @@ Next gate: C, depots and roadmap (notebook NB2, Files 2-4).`,
     builders: [
       {
         label: 'nb2-depots',
-        prompt: `YOUR TASK: label nb2-depots. Build the first half of notebook NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb . A second agent appends the roadmap half after you, so finish with clean, named variables and saved tables.
+        prompt: `YOUR TASK: label nb2-depots. Build notebook NB2a, the depot notebook of NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/analysis/notebooks/NB2a_depots.ipynb . A second agent builds the roadmap notebook NB2b after you, and it reads the tables you save, so finish with clean, saved tables.
 
 Inputs: pipeline/analysis/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/evidence/tables/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/checks/verdicts/GATE_A.md and GATE_B.md for known problems.
 
@@ -279,7 +279,7 @@ Save to pipeline/analysis/handoff/ : depot_alloc.csv (line_id, depot_name, depot
       },
       {
         label: 'nb2-roadmap',
-        prompt: `YOUR TASK: label nb2-roadmap. Append the second half of notebook pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb (workmap stops T8, M11-M15) and write the three mandatory files File_2.csv, File_3.csv and File_4.csv to pipeline/analysis/files/ . Read the first half and reuse its variables and tables; do not rewrite it.
+        prompt: `YOUR TASK: label nb2-roadmap. Build notebook NB2b, the roadmap notebook of NB2 'Depots and roadmap': create pipeline/analysis/notebooks/NB2b_roadmap.ipynb (workmap stops T8, M11-M15) and write the three mandatory files File_2.csv, File_3.csv and File_4.csv to pipeline/analysis/files/ . Read the depot notebook pipeline/analysis/notebooks/NB2a_depots.ipynb and load the tables it saves in a set-up cell; do not rewrite it and do not import from it.
 
 Inputs: everything in pipeline/analysis/handoff/ , pipeline/evidence/tables/ (announced_plans.csv, unit_costs.csv, fleet_published_totals.csv, hydrogen_baseline.md, fleet_findings.md, emission_factors.csv, ze_lines_2025.csv), and the gate briefs so far. Re-read the brief's sections on Objective 3, FILE 2, FILE 3, FILE 4 and the six mandatory rules before coding.
 
@@ -294,10 +294,10 @@ Build, each with a short plain explanation and printed results:
 7. Write pipeline/analysis/files/File_2.csv (line_id, daily_km, peak_buses, km_per_bus_day, bus_type, energy_kwh_bus_day, charging_strategy, depot_name, priority_rank, electrification_year, co2_avoided_t_year), File_3.csv (depot_name, latitude, longitude, n_lines_assigned, buses_assigned, night_energy_mwh, peak_mw_unmanaged, peak_mw_managed, connection_mw_estimate, connection_evidence, readiness_status, conversion_year) and File_4.csv (year, scenario, fleet_total, n_bev, n_h2, n_cng, ze_share_pct, electricity_mwh, cng_t, co2_t, co2_avoided_t, capex_meur; exactly 20 rows, scenario 0 and 1). Exact names, order and types; ze_share_pct to one decimal.
 8. Final cells: read the three files back from disk; print columns, dtypes, row counts and head(10); then PASS or FAIL for: File 3 n_lines_assigned, buses_assigned, night_energy_mwh and conversion_year reproduced from File 2; every File 2 depot_name present in File 3; priority_rank unique and consistent with electrification_year; n_bev + n_h2 + n_cng = fleet_total and ze_share_pct = 100 x (n_bev + n_h2) / fleet_total in every row; S1 share 100 and n_cng 0 for 2030-2035; and print the 31 Dec 2025 baseline.
 9. One paragraph each: does H3 hold, and what is the recommended path with its conditions.
-Execute the whole notebook from the top so both halves run together.`,
+Execute NB2a and then NB2b, each from the top, so the two notebooks run in order.`,
       },
     ],
-    check: `GATE C, Depots and roadmap. Review pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb and pipeline/analysis/files/File_2.csv, File_3.csv, File_4.csv.
+    check: `GATE C, Depots and roadmap. Review pipeline/analysis/notebooks/NB2a_depots.ipynb , pipeline/analysis/notebooks/NB2b_roadmap.ipynb and pipeline/analysis/files/File_2.csv, File_3.csv, File_4.csv.
 Check at least, with your own code reading the saved files:
 - Schema: exact column names, order, types and allowed category values from the brief; File 4 has exactly 20 rows; File 3 has the five active depots (Las Tablas only if substantiated); no empty mandatory cell.
 - Rule 3: recompute File 3 n_lines_assigned, buses_assigned, night_energy_mwh, peak_mw_unmanaged, peak_mw_managed and conversion_year from File 2. Recompute the Rule 2 and Rule 4 labels. priority_rank unique and consistent with the years.

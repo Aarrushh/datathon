@@ -97,8 +97,8 @@ These were decided by the user. Work inside them; do not reopen them.
 | Owner | Topic | Notebook | File |
 |---|---|---|---|
 | Person 1 | Lines | NB1 | File_2 (all columns except depot, rank and year) |
-| Person 2 | Depots | NB2, depot part | File_3 (and the depot column of File_2) |
-| Person 3 | The plan | NB2, roadmap part | File_4 (and the rank and year columns of File_2) |
+| Person 2 | Depots | NB2a | File_3 (and the depot column of File_2) |
+| Person 3 | The plan | NB2b | File_4 (and the rank and year columns of File_2) |
 | Person 4 | Benchmark | NB3 | File_1 |
 | Not decided yet | Cross-checks and day replay | NB4 | None of its own: it checks that the four files agree |
 | The user | Set-up first, then the story page | - | - |
@@ -135,7 +135,7 @@ Limits on these tasks: do not change a route or the timetable; do not add a thir
 - If the re-cut needs extra buses, that conflicts with the assumption that the fleet stays at 2,210. If some duties still cannot finish the day after the re-cut, end-of-route top-ups cover them, which the brief allows.
 - Person 4's second-city run uses your lines step on another city. The Madrid timetable feed is read today in both NB1 and NB3.
 
-## 5. NB2, depot part
+## 5. NB2a: depots
 
 **What it is for.** It gives each line's depot, each depot's night power need against its grid connection, and a Ready, Upgrade or Critical label. The hypothesis it answers: depot power is the real bottleneck.
 
@@ -158,13 +158,13 @@ Limits on these tasks: do not invent a number, a missing value is a labelled ass
 
 **Where your work overlaps with or feeds another person's.**
 
-- NB2 is one notebook shared with Person 3. Today it is written by two builders, and the second cuts the first one's output and appends, so two people cannot work on NB2 at the same time until the depot part becomes its own builder.
+- NB2 is two notebooks, each edited directly by its owner: NB2a is yours and NB2b is Person 3's. NB2b reads the tables NB2a saves.
 - You read Person 1's lines table and hand your depot table on to Person 3.
 - The depot works test depends on which depots are under works in which year, and that comes from Person 3's conversion order. Two depots finish in the same year (2030), which is exactly the limit of 2.
 - The depot works test re-runs the day replay in NB4, with buses at their temporary depot. Person 1's duty re-cut re-runs the same replay.
 - Person 4's recipe has to name every city-specific input your depot step uses.
 
-## 6. NB2, roadmap part
+## 6. NB2b: roadmap
 
 **What it is for.** It gives the order and year each line converts, scenarios S0 and S1 side by side, investment per year, CO2 avoided, the two cost checks and the value of gas buses retired early. The hypothesis it answers: 2030 is a question of cost and timing.
 
@@ -186,7 +186,7 @@ Limits on these tasks: do not change the conversion order to make a check pass; 
 
 **Where your work overlaps with or feeds another person's.**
 
-- NB2 is one notebook shared with Person 2. The roadmap part has to become its own builder so both of you can work at the same time.
+- NB2 is two notebooks, each edited directly by its owner: NB2a is Person 2's and NB2b is yours. NB2b reads the tables NB2a saves.
 - You are last in the chain: you read Person 1's lines table and Person 2's depot table.
 - Your conversion order decides which depots are under works in which year, which is what Person 2's depot works test checks.
 - Person 1's duty re-cut may need extra buses, which conflicts with the assumption that the fleet stays at 2,210.
@@ -250,7 +250,7 @@ After wave 4, the day replay and the cross-file checks are run again with the du
 | Overlap | Who | What it means |
 |---|---|---|
 | File_2 is filled by three people | Person 1, Person 2, Person 3 | Person 1: all columns except depot, rank and year. Person 2: the depot column. Person 3: the rank and year columns |
-| NB2 is one notebook with two parts | Person 2, Person 3 | It is written by two builders today; each part has to become its own builder |
+| NB2 is two notebooks | Person 2, Person 3 | NB2a (Person 2) and NB2b (Person 3), each edited directly by its owner. NB2b reads the tables NB2a saves |
 | The chain Lines, Depots, The plan | Person 1, Person 2, Person 3 | Each topic hands the next one a table. Agree the columns of that table before both people start |
 | The day replay in NB4 | Person 1, Person 2, the NB4 owner | The duty re-cut and the depot works test both re-run it |
 | Depots under works per year | Person 2, Person 3 | The conversion order sets the years; the depot works test checks them. Two depots finish in 2030, the limit |

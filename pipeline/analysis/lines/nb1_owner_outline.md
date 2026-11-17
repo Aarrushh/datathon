@@ -1,6 +1,6 @@
 ## OWNER TO-DO OUTLINE (remove before submission)
 
-This cell tells the owner of this notebook what they have to work out. It is copied from `groundwork/team-outline.md` and the task files `groundwork/tasks/T-015.md` and `T-016.md`. It is added by the builder `pipeline/analysis/lines/nb1_build.py` from `nb1_owner_outline.md` in the same folder. The jury reads the notebooks as they are, so this cell has to be gone before submission.
+This cell tells the owner of this notebook what they have to work out. It is copied from `groundwork/team-outline.md` and the task files `groundwork/tasks/T-015.md` and `T-016.md`. It was first written by the builder `pipeline/analysis/lines/nb1_build.py` from `nb1_owner_outline.md` in the same folder; the notebook is now edited directly by its owner. The jury reads the notebooks as they are, so this cell has to be gone before submission.
 
 | Owner | Topic | Notebook part | File | Folder |
 |---|---|---|---|---|
