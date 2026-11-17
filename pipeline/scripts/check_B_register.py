@@ -1,10 +1,10 @@
-"""Gate B: merge every file in gates/assumptions/ into gates/assumptions_register.csv.
+"""Gate B: merge every file in register/assumptions/ into register/assumptions_register.csv.
 Keeps ids already assigned; new rows get the next AS-nnn id, gate B, and a reviewer status."""
 
 from pathlib import Path
 import pandas as pd
 
-G = Path(__file__).resolve().parents[2] / "pipeline/gates"
+G = Path(__file__).resolve().parents[2] / "pipeline/register"
 reg = pd.read_csv(G / "assumptions_register.csv", dtype=str)
 REVIEW = {  # variable -> (status, gate note) for rows introduced at Gate B (nb1-lines)
     "supply_date_for_peak_buses": (

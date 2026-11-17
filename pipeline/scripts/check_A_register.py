@@ -4,7 +4,7 @@ import json, os
 import pandas as pd
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-G = os.path.join(P, "gates")
+G = os.path.join(P, "register")
 
 # ---------- assumptions register ----------
 reg_path = os.path.join(G, "assumptions_register.csv")
@@ -75,7 +75,12 @@ reg.to_csv(reg_path, index=False, encoding="utf-8")
 print("register rows", len(reg), reg.status.value_counts().to_dict())
 
 # ---------- citation audit ----------
-live = json.load(open(os.path.join(G, "_citation_live_A.json"), encoding="utf-8"))
+live = json.load(
+    open(
+        os.path.join(P, "checks", "verdicts", "reports", "_citation_live_A.json"),
+        encoding="utf-8",
+    )
+)
 BROWSER = {  # re-opened in a real browser on 2026-11-15 (scripted fetch got HTTP 403)
     "arranca-la-nueva-estacion": (
         "confirmed",
@@ -270,5 +275,9 @@ extra = [
 for f, r, v, u, res, n in extra:
     out.append(dict(file=f, row=r, value=v, url=u, result=res, note=n))
 au = pd.DataFrame(out)[["file", "row", "value", "url", "result", "note"]]
-au.to_csv(os.path.join(G, "citation_audit_A.csv"), index=False, encoding="utf-8")
+au.to_csv(
+    os.path.join(P, "checks", "verdicts", "reports", "citation_audit_A.csv"),
+    index=False,
+    encoding="utf-8",
+)
 print("audit rows", len(au), au.result.value_counts().to_dict())

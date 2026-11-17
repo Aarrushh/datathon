@@ -1,5 +1,5 @@
 """Gate B check: recompute line coverage, daily_km, peak_buses, formulas and Rule 2 from raw files.
-Independent code (does not import the builder). Reads only pipeline/data_raw and pipeline/handoff."""
+Independent code (does not import the builder). Reads only pipeline/evidence/data_raw and pipeline/handoff."""
 
 import io, json, zipfile
 from pathlib import Path
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2] / "pipeline"
-RAW, HO = ROOT / "data_raw", ROOT / "handoff"
+RAW, HO = ROOT / "evidence/data_raw", ROOT / "handoff"
 DATE, SUPPLY = "20261118", "2026-09-30"
 z = zipfile.ZipFile(RAW / "emt_gtfs/transitemt.zip")
 rd = lambda n, **k: pd.read_csv(z.open(n), dtype=str, **k)
@@ -221,7 +221,7 @@ cols = [
 T = C.loc[list(pick.values()), cols].copy()
 T.insert(0, "why", list(pick.keys()))
 print("\n=== ten lines ===\n", T.round(2).to_string())
-T.to_csv(ROOT / "gates/check_B_ten_lines.csv")
+T.to_csv(ROOT / "checks/verdicts/reports/check_B_ten_lines.csv")
 
 # --- formulas ---
 P = json.loads((HO / "params.json").read_text(encoding="utf-8"))
@@ -304,4 +304,4 @@ print(
     "ze_at_baseline counts:", core.ze_at_baseline.value_counts(dropna=False).to_dict()
 )
 print("line_type counts:", core.line_type.value_counts().to_dict())
-C.to_csv(ROOT / "gates/check_B_lines_recompute.csv")
+C.to_csv(ROOT / "checks/verdicts/reports/check_B_lines_recompute.csv")

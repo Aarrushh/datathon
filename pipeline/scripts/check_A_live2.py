@@ -19,7 +19,7 @@ def hav(a, b, c, d):
     return 2 * r * math.asin(math.sqrt(x))
 
 
-d = pd.read_csv(os.path.join(P, "research", "depots.csv"), dtype=str)
+d = pd.read_csv(os.path.join(P, "evidence", "tables", "depots.csv"), dtype=str)
 osm = {
     "Carabanchel": "R1519753",
     "Fuencarral": "W31719863",
@@ -84,7 +84,11 @@ t = " ".join(
     p.extract_text() or ""
     for p in PdfReader(
         os.path.join(
-            P, "data_raw", "madrid_carta_servicios", "CS_TransporteUrbano_2026.pdf"
+            P,
+            "evidence",
+            "data_raw",
+            "madrid_carta_servicios",
+            "CS_TransporteUrbano_2026.pdf",
         )
     ).pages
 )

@@ -6,7 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-Z = ROOT / "data_raw/peers/helsinki/hsl.zip"
+Z = ROOT / "evidence/data_raw/peers/helsinki/hsl.zip"
 DATE = "20261118"
 WD = "wednesday"
 zf = zipfile.ZipFile(Z)
@@ -102,4 +102,4 @@ print("max abs trip gap per line:", cmp_.dtrips.abs().max())
 print("max abs km gap per line:", cmp_.dkm.abs().max())
 sample = cmp_.sample(10, random_state=4)
 print(sample.to_string())
-cmp_.to_csv(ROOT / "gates/check_D_helsinki_lines.csv", index=False)
+cmp_.to_csv(ROOT / "checks/verdicts/reports/check_D_helsinki_lines.csv", index=False)

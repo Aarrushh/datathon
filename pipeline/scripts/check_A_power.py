@@ -4,6 +4,7 @@ P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 wb = openpyxl.load_workbook(
     os.path.join(
         P,
+        "evidence",
         "data_raw",
         "depots_tenders",
         "place_24_141_2_anexo_potencias_contratadas.xlsx",

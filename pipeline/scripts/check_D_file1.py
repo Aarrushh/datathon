@@ -124,8 +124,8 @@ print(
     "params electricity keys:",
     {k: v for k, v in P.items() if "ELEC" in k or "GRID" in k or "REE" in k},
 )
-ef = pd.read_csv(R / "research/emission_factors.csv")
+ef = pd.read_csv(R / "evidence/tables/emission_factors.csv")
 print(ef.iloc[:, :6].to_string()[:3000])
 pd.DataFrame(res, columns=["check", "result", "detail"]).to_csv(
-    R / "gates/check_D_file1.csv", index=False
+    R / "checks/verdicts/reports/check_D_file1.csv", index=False
 )

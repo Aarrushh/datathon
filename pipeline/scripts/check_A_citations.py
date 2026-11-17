@@ -1,13 +1,13 @@
 """Gate A check: re-open cited URLs live and test that the value/quote appears.
 Pages are read into memory only (nothing saved). Output: printed results as CSV-ish lines,
-plus pipeline/gates/_citation_live_A.json for the auditor to merge."""
+plus pipeline/checks/verdicts/reports/_citation_live_A.json for the auditor to merge."""
 
 import html, io, json, os, re, sys, unicodedata
 import pandas as pd
 import requests
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-R = os.path.join(P, "research")
+R = os.path.join(P, "evidence", "tables")
 UA = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
     "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
@@ -176,7 +176,11 @@ for f, row, vcol, ucol, needles in CHECKS:
 
 json.dump(
     out,
-    open(os.path.join(P, "gates", "_citation_live_A.json"), "w", encoding="utf-8"),
+    open(
+        os.path.join(P, "checks", "verdicts", "reports", "_citation_live_A.json"),
+        "w",
+        encoding="utf-8",
+    ),
     ensure_ascii=False,
     indent=1,
 )

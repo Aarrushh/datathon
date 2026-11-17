@@ -1,5 +1,5 @@
 """Gate B citation re-check: open each cited URL again (in memory, nothing saved) and look for the quoted value.
-Writes pipeline/gates/citation_audit_B.csv."""
+Writes pipeline/checks/verdicts/reports/citation_audit_B.csv."""
 
 import csv, html, io, json, re, sys, unicodedata
 from datetime import date
@@ -167,10 +167,10 @@ CHECKS = [
 ]
 
 LOCAL = {  # frozen copies saved at Gate A, used only when the live site refuses the request
-    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-aprueba-sus-cuentas-anuales-que-arrojan-resultado-positivo-en-2025/": "data_raw/fleet_press/cuentas_2025.txt",
-    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-licita-el-suministro-de-120-nuevos-autobuses-electricos-para-2026-y-2027/": "data_raw/fleet_press/licita_120.txt",
-    "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-incorporara-a-la-flota-de-emt-madrid-120-nuevos-autobuses-electricos-de-los-que-30-seran-articulados-por-primera-vez/": "data_raw/fleet_press/incorpora_120.txt",
-    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-alcanza-las-40-lineas-completamente-operadas-con-autobuses-cero-emisiones/": "data_raw/fleet_press/lineas_40.txt",
+    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-aprueba-sus-cuentas-anuales-que-arrojan-resultado-positivo-en-2025/": "evidence/data_raw/fleet_press/cuentas_2025.txt",
+    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-licita-el-suministro-de-120-nuevos-autobuses-electricos-para-2026-y-2027/": "evidence/data_raw/fleet_press/licita_120.txt",
+    "https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-incorporara-a-la-flota-de-emt-madrid-120-nuevos-autobuses-electricos-de-los-que-30-seran-articulados-por-primera-vez/": "evidence/data_raw/fleet_press/incorpora_120.txt",
+    "https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-alcanza-las-40-lineas-completamente-operadas-con-autobuses-cero-emisiones/": "evidence/data_raw/fleet_press/lineas_40.txt",
 }
 rows = []
 for f, row, val, url, needles, kind in CHECKS:
@@ -242,7 +242,7 @@ for f, row, val, url, needles, kind in CHECKS:
         }
     )
 
-out = ROOT / "gates/citation_audit_B.csv"
+out = ROOT / "checks/verdicts/reports/citation_audit_B.csv"
 with open(out, "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0]))
     w.writeheader()

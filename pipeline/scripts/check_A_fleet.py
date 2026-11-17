@@ -4,7 +4,9 @@ import os
 import pandas as pd
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-v = pd.read_csv(os.path.join(P, "data_raw", "fleet", "vehicles.csv"), dtype=str)
+v = pd.read_csv(
+    os.path.join(P, "evidence", "data_raw", "fleet", "vehicles.csv"), dtype=str
+)
 for c in ("dateIni", "dateEnd"):
     v[c] = pd.to_datetime(v[c].str[:10], errors="coerce")
 d = pd.Timestamp("2025-12-31")

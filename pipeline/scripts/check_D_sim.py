@@ -226,5 +226,5 @@ print("timeline duties:", nd, "trips:", nt)
 for f in sorted(S.iterdir()):
     print(f"  {f.name}: {f.stat().st_size / 1e6:.2f} MB")
 pd.DataFrame(res, columns=["check", "result", "detail"]).to_csv(
-    R / "gates/check_D_sim.csv", index=False
+    R / "checks/verdicts/reports/check_D_sim.csv", index=False
 )

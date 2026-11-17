@@ -57,13 +57,13 @@
     {"name": "Helsinki recompute", "value": "390 lines, 289,726.94 km, exact match"}
   ],
   "next": "GO. Next gate: HTML simulation (L4), analytical report and pitch. Team lead decides the Paris perimeter (AS-145) and Madrid target year (AS-150) before the report; disclose grid-factor and Helsinki-fleet caveats; run notebooks on pandas 2.",
-  "brief_path": "pipeline/gates/GATE_D.md",
+  "brief_path": "pipeline/checks/verdicts/GATE_D.md",
   "files": {
-    "brief": "pipeline/gates/GATE_D.md",
-    "story": "pipeline/gates/STORY.md",
-    "citation_audit": "pipeline/gates/citation_audit_D.csv (23 rows)",
-    "register": "pipeline/gates/assumptions_register.csv (167 rows)",
-    "check_outputs": ["pipeline/gates/check_D_file1.csv", "pipeline/gates/check_D_sim.csv", "pipeline/gates/check_D_helsinki_lines.csv", "pipeline/gates/_citation_live_D.json"],
+    "brief": "pipeline/checks/verdicts/GATE_D.md",
+    "story": "pipeline/checks/verdicts/STORY.md",
+    "citation_audit": "pipeline/checks/verdicts/reports/citation_audit_D.csv (23 rows)",
+    "register": "pipeline/register/assumptions_register.csv (167 rows)",
+    "check_outputs": ["pipeline/checks/verdicts/reports/check_D_file1.csv", "pipeline/checks/verdicts/reports/check_D_sim.csv", "pipeline/checks/verdicts/reports/check_D_helsinki_lines.csv", "pipeline/checks/verdicts/reports/_citation_live_D.json"],
     "scripts": ["pipeline/scripts/check_D_notebooks.py", "pipeline/scripts/check_D_file1.py", "pipeline/scripts/check_D_helsinki.py", "pipeline/scripts/check_D_sim.py", "pipeline/scripts/check_D_citations.py", "pipeline/scripts/check_D_register.py"]
   }
 }
