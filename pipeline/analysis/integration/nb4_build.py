@@ -1,8 +1,8 @@
-"""Build pipeline/notebooks/NB4_integration_sim.ipynb (M19 cross-file checks, M20 day simulation).
+"""Build pipeline/analysis/notebooks/NB4_integration_sim.ipynb (M19 cross-file checks, M20 day simulation).
 
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/integration/nb4_build.py
-Then from pipeline/notebooks:
-  ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB4_integration_sim.ipynb --ExecutePreprocessor.timeout=3600
+Then from pipeline/analysis/notebooks:
+  ../../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB4_integration_sim.ipynb --ExecutePreprocessor.timeout=3600
 The closing paragraph (section 5) is read from pipeline/scripts/nb4_text.md when that file exists.
 The interactive HTML is built elsewhere; this notebook only produces the checked simulation tables.
 """
@@ -11,7 +11,7 @@ from pathlib import Path
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
-DST = ROOT / "pipeline" / "notebooks" / "NB4_integration_sim.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB4_integration_sim.ipynb"
 TEXT = ROOT / "pipeline" / "scripts" / "nb4_text.md"
 
 cells = []
@@ -49,7 +49,7 @@ How it serves our argument:
 
 Evidence tags: **V** verified source, **D** derived from source data, **P** proxy, **A** assumption.
 
-**Saved tables** (folder `pipeline/handoff/sim/`): `duty_battery.csv`, `depot_hourly_load.csv`, `sim_summary.csv`,
+**Saved tables** (folder `pipeline/analysis/handoff/sim/`): `duty_battery.csv`, `depot_hourly_load.csv`, `sim_summary.csv`,
 `duty_timeline.json`, and two charts (`chart_depot_night_load.png`, `chart_flagged_duties_by_line.png`).
 """)
 
@@ -57,7 +57,7 @@ md(r"""
 ## 0. Setup
 The first cell finds the data folder (`BASE`). On Google Colab it mounts Drive and uses `MyDrive/Datathon/pipeline`.
 Elsewhere it walks up from the current folder to the folder named `pipeline`. Every input is a table saved by NB1-NB3
-(`files/` and `handoff/`); no raw download is needed here.
+(`analysis/files/` and `analysis/handoff/`); no raw download is needed here.
 """)
 
 code(r"""
@@ -79,7 +79,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-FILES, HANDOFF = BASE / "files", BASE / "handoff"
+FILES, HANDOFF = BASE / "analysis" / "files", BASE / "analysis" / "handoff"
 SIM = HANDOFF / "sim"
 SIM.mkdir(parents=True, exist_ok=True)
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
@@ -863,7 +863,7 @@ simulation tables back and print columns, dtypes, row count and the first 10 row
 code(r"""
 for n in ["duty_battery.csv", "depot_hourly_load.csv", "sim_summary.csv"]:
     df = pd.read_csv(SIM / n, dtype={"line_id": str} if n == "duty_battery.csv" else None)
-    show(f"handoff/sim/{n}", df)
+    show(f"analysis/handoff/sim/{n}", df)
 tl = json.loads((SIM / "duty_timeline.json").read_text(encoding="utf-8"))
 print("duty_timeline.json:", len(tl["duties"]), "duties | meta keys", list(tl["meta"]), "| first record:")
 print(json.dumps(tl["duties"][0])[:400])

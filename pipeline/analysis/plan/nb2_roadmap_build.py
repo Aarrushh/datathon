@@ -1,17 +1,17 @@
-"""Append the roadmap half (T8, M11-M15, Files 2-4) to pipeline/notebooks/NB2_depots_roadmap.ipynb.
+"""Append the roadmap half (T8, M11-M15, Files 2-4) to pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb.
 
 The first half is built by nb2_depots_build.py. This script keeps every cell up to and including the
 "hand-over check" cell, drops anything after it, and appends the roadmap cells. Safe to re-run.
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/plan/nb2_roadmap_build.py
-Then from pipeline/notebooks:
-  ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2_depots_roadmap.ipynb --ExecutePreprocessor.timeout=3600
+Then from pipeline/analysis/notebooks:
+  ../../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2_depots_roadmap.ipynb --ExecutePreprocessor.timeout=3600
 """
 
 from pathlib import Path
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
-DST = ROOT / "pipeline" / "notebooks" / "NB2_depots_roadmap.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
 TEXT = (
     ROOT / "pipeline" / "analysis" / "plan" / "nb2_roadmap_text.md"
 )  # reading paragraphs written after a first run
@@ -500,7 +500,7 @@ late = X0[~X0.is_base].assign(s0_year=lambda d: d.line_id.map(s0_first))
 print("\nS0: non-baseline lines converted by 2035:", int(late.s0_year.notna().sum()), "of", len(late),
       "| depots reached:", late.dropna(subset=["s0_year"]).groupby("depot").s0_year.min().astype(int).to_dict())
 lys.to_csv(HANDOFF / "line_year_state.csv", index=False, encoding="utf-8")
-print("saved handoff/line_year_state.csv shape", lys.shape, "columns", list(lys.columns))
+print("saved analysis/handoff/line_year_state.csv shape", lys.shape, "columns", list(lys.columns))
 ''')
 
 # ---------------- 14. M13 ----------------
@@ -869,7 +869,7 @@ md(r"""
 """)
 
 code(r"""
-FILES = BASE / "files"
+FILES = BASE / "analysis" / "files"
 FILES.mkdir(exist_ok=True)
 F2_COLS = ["line_id", "daily_km", "peak_buses", "km_per_bus_day", "bus_type", "energy_kwh_bus_day", "charging_strategy",
            "depot_name", "priority_rank", "electrification_year", "co2_avoided_t_year"]
@@ -901,7 +901,7 @@ f4 = pd.DataFrame(rows)[F4_COLS]
 
 for name, df in [("File_2.csv", f2), ("File_3.csv", f3), ("File_4.csv", f4)]:
     df.to_csv(FILES / name, index=False, encoding="utf-8")
-    print(f"saved files/{name} shape={df.shape}")
+    print(f"saved analysis/files/{name} shape={df.shape}")
 
 # supplementary tables for NB4 and the report
 ledger_out = pd.concat([led0.merge(cx0.reset_index(), on="year"), led1.merge(cx1.reset_index(), on="year")], ignore_index=True)
@@ -924,7 +924,7 @@ F2 = pd.read_csv(FILES / "File_2.csv", dtype={"line_id": str})
 F3 = pd.read_csv(FILES / "File_3.csv")
 F4 = pd.read_csv(FILES / "File_4.csv")
 for name, df, cols in [("File_2.csv", F2, F2_COLS), ("File_3.csv", F3, F3_COLS), ("File_4.csv", F4, F4_COLS)]:
-    print(f"== files/{name}: {len(df)} rows | columns match the brief: {list(df.columns) == cols}")
+    print(f"== analysis/files/{name}: {len(df)} rows | columns match the brief: {list(df.columns) == cols}")
     print(df.dtypes.to_string())
     print(df.head(10).to_string(index=False))
     print()

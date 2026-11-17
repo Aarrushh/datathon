@@ -1,5 +1,5 @@
 """Gate B check: recompute line coverage, daily_km, peak_buses, formulas and Rule 2 from raw files.
-Independent code (does not import the builder). Reads only pipeline/evidence/data_raw and pipeline/handoff."""
+Independent code (does not import the builder). Reads only pipeline/evidence/data_raw and pipeline/analysis/handoff."""
 
 import io, json, zipfile
 from pathlib import Path
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2] / "pipeline"
-RAW, HO = ROOT / "evidence/data_raw", ROOT / "handoff"
+RAW, HO = ROOT / "evidence/data_raw", ROOT / "analysis" / "handoff"
 DATE, SUPPLY = "20261118", "2026-09-30"
 z = zipfile.ZipFile(RAW / "emt_gtfs/transitemt.zip")
 rd = lambda n, **k: pd.read_csv(z.open(n), dtype=str, **k)

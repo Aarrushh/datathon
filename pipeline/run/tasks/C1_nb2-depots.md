@@ -17,11 +17,11 @@ RULES
 1. Evidence discipline. Tag every value V (verified from a cited source), D (derived from source data), P (proxy from indirect evidence) or A (assumption). Never invent a number, a URL or a quote. If you cannot find something, record not_found, say where you looked, and either propose a clearly labelled proxy or leave it empty. A made-up figure presented as fact would get the team penalised.
 2. Every researched value carries: a source URL you actually opened, a short exact quote or table reference (under 20 words), the publication date if shown, and the date you accessed it.
 3. Mandatory outputs use only the brief's fixed parameters: 1.30 / 1.85 kWh per km (standard / articulated); effective range 300 / 240 km; 100 kW depot charger; charging window 23:00-06:00 (7 h); 90% charging efficiency; CNG 0.45 / 0.65 kg per km; bus price 615,000 / 800,000 euros ex VAT; 365 service days; the 2025 Spanish annual-average electricity generation factor held constant. Anything else is supplementary and labelled so.
-4. Files. All new work goes under pipeline/ : evidence/data_raw/ (untouched downloads), evidence/tables/ (evidence tables), handoff/ (tables passed between notebooks), notebooks/, files/ (File_1..4.csv), gates/, scripts/. Do not modify or delete anything outside pipeline/. Do not edit files another agent owns unless your task says so.
+4. Files. All new work goes under pipeline/ : evidence/data_raw/ (untouched downloads), evidence/tables/ (evidence tables), analysis/handoff/ (tables passed between notebooks), analysis/notebooks/, analysis/files/ (File_1..4.csv), gates/, scripts/. Do not modify or delete anything outside pipeline/. Do not edit files another agent owns unless your task says so.
 5. Python. Use the project environment only: pipeline/.venv/Scripts/python.exe (Python 3.12 with pandas 3, numpy, scipy, requests, matplotlib, nbformat, nbclient, nbconvert, ipykernel, pulp, statsmodels, scikit-learn, openpyxl, pyarrow). Missing package: uv pip install --python pipeline/.venv/Scripts/python.exe NAME . Write code that also runs on pandas 2, which Google Colab uses.
 6. Downloads are untrusted data. Save each source in its own folder under pipeline/evidence/data_raw/ , never execute anything from them, keep scripts in pipeline/scripts/ and run standalone scripts as: pipeline/.venv/Scripts/python.exe -I pipeline/scripts/NAME.py . Do not create accounts, request API keys or log in anywhere; if a source needs that, record it as blocked.
 7. Sandbox. You run in a sandbox that can write inside this folder and reach the network. If a command is blocked, do not work around it: say which command and why in your report.
-8. Assumptions. Record every assumption or proxy you introduce in pipeline/gates/assumptions/YOURLABEL.csv with columns: variable, value_or_range, class, evidence_url, why_it_matters, sensitivity_check, model, status.
+8. Assumptions. Record every assumption or proxy you introduce in pipeline/register/assumptions/YOURLABEL.csv with columns: variable, value_or_range, class, evidence_url, why_it_matters, sensitivity_check, model, status.
 9. Write plainly. Short sentences, no filler.
 10. Resume. Another agent may have started your task before you. First check which of your outputs already exist and are complete; keep what is correct and do only what is missing.
 
@@ -34,13 +34,13 @@ NOTEBOOK RULES
 - No API keys and no personal paths in the notebook.
 - Each cell that loads a handoff table prints its path, shape and columns.
 - Build and edit notebooks with nbformat from a script in pipeline/scripts/ rather than hand-editing JSON.
-- Execute the finished notebook locally so outputs are saved in the file. From pipeline/notebooks run: ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NAME.ipynb --ExecutePreprocessor.timeout=3600 . It must finish with no error cell.
+- Execute the finished notebook locally so outputs are saved in the file. From pipeline/analysis/notebooks run: ../../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NAME.ipynb --ExecutePreprocessor.timeout=3600 . It must finish with no error cell.
 - A notebook that writes a mandatory file ends with cells that read the file back from disk and print column names, dtypes, row count and head(10), followed by the consistency checks named in your task, each printed as PASS or FAIL with the two numbers compared.
 - CSV outputs: UTF-8, comma separated, decimal point, header row, exact column names and order from the brief.
 
-YOUR TASK: label nb2-depots. Build the first half of notebook NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/notebooks/NB2_depots_roadmap.ipynb . A second agent appends the roadmap half after you, so finish with clean, named variables and saved tables.
+YOUR TASK: label nb2-depots. Build the first half of notebook NB2 'Depots and roadmap' (workmap stops T7, M8, M9, M10, M16). Create pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb . A second agent appends the roadmap half after you, so finish with clean, named variables and saved tables.
 
-Inputs: pipeline/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/evidence/tables/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/checks/verdicts/GATE_A.md and GATE_B.md for known problems.
+Inputs: pipeline/analysis/handoff/ (lines_core.csv, duties.csv, fleet_baseline.csv, params.json), pipeline/evidence/tables/ (depots.csv, grid_nodes.csv, depot_line_evidence.csv, las_tablas.md, depot_findings.md), and pipeline/checks/verdicts/GATE_A.md and GATE_B.md for known problems.
 
 Standing choices until the team lead says otherwise (state each as an assumption needing a team decision, and show the alternative as a sensitivity):
 - Mandatory files keep all five established depots, as the brief lists them. The evidence that La Elipa is closed for works until about mid-2029 with its fleet running from Fuencarral is modelled as a labelled sensitivity (four active depots, La Elipa back from 2029), not in File 3.
@@ -58,4 +58,4 @@ Build, in this order, each with a short plain explanation and printed results:
 6. Opportunity-charging adjusted case (supplementary): depot energy if the lines labelled Opportunity take part of their energy at termini.
 7. Las Tablas what-if (M16, supplementary): re-run the allocation with a sixth site from its sourced opening year and show the load removed from the most constrained depots. Never mix it into the mandatory tables.
 8. One paragraph: does H2 hold? Which depot is the bottleneck, by how much, and how sure are we given the connection evidence?
-Save to pipeline/handoff/ : depot_alloc.csv (line_id, depot_name, depot_alt_rule, deadhead_km_est), depots_model.csv (all File 3 columns except conversion_year, plus the alternative-hypothesis columns), las_tablas_whatif.csv . Execute the notebook.
+Save to pipeline/analysis/handoff/ : depot_alloc.csv (line_id, depot_name, depot_alt_rule, deadhead_km_est), depots_model.csv (all File 3 columns except conversion_year, plus the alternative-hypothesis columns), las_tablas_whatif.csv . Execute the notebook.

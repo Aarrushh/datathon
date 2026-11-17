@@ -5,7 +5,7 @@ from pathlib import Path
 import nbformat
 
 P = Path(__file__).resolve().parents[1]
-nb = nbformat.read(P / "notebooks/NB2_depots_roadmap.ipynb", as_version=4)
+nb = nbformat.read(P / "analysis/notebooks/NB2_depots_roadmap.ipynb", as_version=4)
 code = [c for c in nb.cells if c.cell_type == "code"]
 md = [c for c in nb.cells if c.cell_type == "markdown"]
 err = [

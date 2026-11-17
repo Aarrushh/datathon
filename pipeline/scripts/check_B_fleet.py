@@ -71,8 +71,8 @@ for y in range(2020, 2026):
         "| CNG-only",
         int(ids.apply(lambda f: f == {"GN"}).sum()),
     )
-fb = pd.read_csv(ROOT / "handoff/fleet_baseline.csv")
-fh = pd.read_csv(ROOT / "handoff/fleet_history.csv")
+fb = pd.read_csv(ROOT / "analysis/handoff/fleet_baseline.csv")
+fh = pd.read_csv(ROOT / "analysis/handoff/fleet_history.csv")
 print(
     "\nhandoff baseline total",
     fb.n_buses.sum(),

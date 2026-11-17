@@ -1,8 +1,8 @@
-"""Build pipeline/notebooks/NB2_depots_roadmap.ipynb, first half (depots: T7, M8, M9, M10, M16).
+"""Build pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb, first half (depots: T7, M8, M9, M10, M16).
 
 A second agent appends the roadmap half (M11-M15, Files 2-4) after the last cell written here.
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/analysis/depots/nb2_depots_build.py
-Then execute from pipeline/notebooks with nbconvert (see the report).
+Then execute from pipeline/analysis/notebooks with nbconvert (see the report).
 """
 
 from pathlib import Path
@@ -10,7 +10,7 @@ import sys
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[3]
-DST = ROOT / "pipeline" / "notebooks" / "NB2_depots_roadmap.ipynb"
+DST = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2_depots_roadmap.ipynb"
 H2_TEXT_FILE = ROOT / "pipeline" / "analysis" / "depots" / "nb2_depots_h2_text.md"
 
 cells = []
@@ -49,14 +49,14 @@ charging window 23:00-06:00 (7 h); 90 % charging efficiency.
 
 Evidence tags: **V** verified source, **D** derived from source data, **P** proxy, **A** assumption.
 
-**Saved tables** (folder `pipeline/handoff/`): `depot_alloc.csv`, `depots_model.csv`, `las_tablas_whatif.csv`, `duties_deadhead.csv`.
+**Saved tables** (folder `pipeline/analysis/handoff/`): `depot_alloc.csv`, `depots_model.csv`, `las_tablas_whatif.csv`, `duties_deadhead.csv`.
 """)
 
 md(r"""
 ## 0. Setup
 The first cell finds the data folder (`BASE`). On Google Colab it mounts Drive and uses `MyDrive/Datathon/pipeline`
 (the shared team folder). Elsewhere it walks up from the current folder to the folder named `pipeline`.
-All inputs here are tables saved by NB1 (`handoff/`) and by the depot research (`evidence/tables/`); no raw download is needed.
+All inputs here are tables saved by NB1 (`analysis/handoff/`) and by the depot research (`evidence/tables/`); no raw download is needed.
 """)
 
 code(r'''
@@ -77,7 +77,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff"
+RAW, RESEARCH, HANDOFF = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "analysis" / "handoff"
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
 print("pandas", pd.__version__, "| numpy", np.__version__)
 pd.set_option("display.width", 220)
@@ -95,13 +95,13 @@ def load(path, **kw):
 
 md(r"""
 ### 0.1 Fixed parameters and NB2 settings
-Brief parameters come from `handoff/params.json`, written by NB1, so both notebooks use the same numbers.
+Brief parameters come from `analysis/handoff/params.json`, written by NB1, so both notebooks use the same numbers.
 The settings below them are **our** modelling choices for this notebook. Each is an assumption, tagged and tested later.
 """)
 
 code(r"""
 P = json.loads((HANDOFF / "params.json").read_text(encoding="utf-8"))
-print("loaded handoff/params.json  keys:", len(P))
+print("loaded analysis/handoff/params.json  keys:", len(P))
 BT = {v["bus_type"]: v for v in P["BUS_TYPES"].values()}
 KWH_PER_KM = {k: v["kwh_per_km"] for k, v in BT.items()}            # V brief: 1.30 / 1.85
 RANGE_KM   = {k: v["range_km"] for k, v in BT.items()}              # V brief: 300 / 240
@@ -799,7 +799,7 @@ OUT = {"depot_alloc.csv": depot_alloc, "depots_model.csv": depots_model,
        "las_tablas_whatif.csv": las_tablas_whatif, "duties_deadhead.csv": duties_deadhead}
 for name, df in OUT.items():
     df.to_csv(HANDOFF / name, index=False, encoding="utf-8")
-    print(f"saved handoff/{name}  shape={df.shape}")
+    print(f"saved analysis/handoff/{name}  shape={df.shape}")
 """)
 
 md(r"""
@@ -812,7 +812,7 @@ back = {}
 for name in OUT:
     b = pd.read_csv(HANDOFF / name, dtype={"line_id": str})
     back[name] = b
-    print(f"== handoff/{name}: {len(b)} rows")
+    print(f"== analysis/handoff/{name}: {len(b)} rows")
     print(b.dtypes.to_string())
     print(b.head(10).to_string(index=False))
     print()
@@ -886,7 +886,7 @@ md(r"""
 Variables ready in memory: `lines` (lines_core plus `depot_name`, `depot_alt_rule`, `deadhead_km_est`, `night_kwh`),
 `reg` (depot register), `DEPOT_ORDER`, `depots_model` (File 3 columns except `conversion_year`, plus sensitivities), `conn` (connection hypotheses),
 `ep` (energy and power per depot), `readiness()` (Rule 4), `las_tablas_whatif`, `duties_deadhead`, `fleet_total`, `recon` (reserve spread).
-The same tables are saved in `handoff/`. The roadmap half adds `conversion_year` (max electrification year of each depot's lines) and writes File 3.
+The same tables are saved in `analysis/handoff/`. The roadmap half adds `conversion_year` (max electrification year of each depot's lines) and writes File 3.
 """)
 
 code(r"""

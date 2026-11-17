@@ -1,10 +1,10 @@
-# Builds pipeline/notebooks/NB3_benchmark.ipynb with nbformat (workmap stops T9, M17, M18).
+# Builds pipeline/analysis/notebooks/NB3_benchmark.ipynb with nbformat (workmap stops T9, M17, M18).
 # Run: pipeline/.venv/Scripts/python.exe -I pipeline/analysis/benchmark/nb3_build.py
 from pathlib import Path
 import nbformat as nbf
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parents[1] / "notebooks" / "NB3_benchmark.ipynb"
+OUT = HERE.parents[1] / "analysis" / "notebooks" / "NB3_benchmark.ipynb"
 ENGINE = (HERE / "nb3_engine_src.py").read_text(encoding="utf-8")
 
 cells = []
@@ -35,8 +35,8 @@ md(r"""
 **Evidence tags.** V verified from a cited source, D derived from source data, P proxy, A assumption.
 Mandatory values use only the brief's fixed parameters (1.30 kWh/km for `energy_full_bev_mwh_day`).
 
-**Outputs.** `files/File_1.csv` (mandatory), `handoff/peer_run_helsinki.csv`, `handoff/peer_run_lines.csv`,
-`handoff/peer_run_summary.csv`, `handoff/file1_field_evidence.csv`, `handoff/nb3_benchmark_chart.png` (supplementary).
+**Outputs.** `analysis/files/File_1.csv` (mandatory), `analysis/handoff/peer_run_helsinki.csv`, `analysis/handoff/peer_run_lines.csv`,
+`analysis/handoff/peer_run_summary.csv`, `analysis/handoff/file1_field_evidence.csv`, `analysis/handoff/nb3_benchmark_chart.png` (supplementary).
 """)
 
 md(r"""
@@ -58,7 +58,7 @@ else:
     if BASE is None:
         BASE = next((c / "pipeline" for c in [here, *here.parents] if (c / "pipeline").is_dir()), None)
 assert BASE is not None and BASE.is_dir(), "folder 'pipeline' not found"
-RAW, RESEARCH, HANDOFF, FILES = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "handoff", BASE / "files"
+RAW, RESEARCH, HANDOFF, FILES = BASE / "evidence" / "data_raw", BASE / "evidence" / "tables", BASE / "analysis" / "handoff", BASE / "analysis" / "files"
 for p in (HANDOFF, FILES): p.mkdir(parents=True, exist_ok=True)
 import numpy as np, pandas as pd, requests
 warnings.filterwarnings("ignore")
@@ -180,7 +180,7 @@ RES["Helsinki"] = timetable_engine(cfg_for("Helsinki"))
 hel = RES["Helsinki"]["lines"]
 out = hel[["line", "trips", "km"]].sort_values("km", ascending=False)
 out.to_csv(HANDOFF / "peer_run_helsinki.csv", index=False)
-print(f"\nsaved handoff/peer_run_helsinki.csv  shape {out.shape}  columns {list(out.columns)}")
+print(f"\nsaved analysis/handoff/peer_run_helsinki.csv  shape {out.shape}  columns {list(out.columns)}")
 print(out.head(10).to_string(index=False))
 print("\nroute types active:", RES["Helsinki"]["trips"].route_type.value_counts().to_dict())
 """)
@@ -274,7 +274,7 @@ code(r"""
 RES["Madrid"] = timetable_engine(cfg_for("Madrid")); print()
 VAL["Madrid"] = validate("Madrid", RES["Madrid"])
 F2 = pd.read_csv(FILES / "File_2.csv", dtype={"line_id": str})
-print(f"\nloaded files/File_2.csv  shape {F2.shape}  columns {list(F2.columns)}")
+print(f"\nloaded analysis/files/File_2.csv  shape {F2.shape}  columns {list(F2.columns)}")
 eng = RES["Madrid"]["lines"].set_index("line").km
 cmp = pd.DataFrame({"engine_km": eng, "file2_km": F2.set_index("line_id").daily_km}).fillna(0)
 cmp["diff"] = (cmp.engine_km - cmp.file2_km).round(2)
@@ -304,7 +304,7 @@ LINES = pd.concat([r["lines"].assign(city=c) for c, r in RES.items()], ignore_in
 LINES[["city", "line", "route_ids", "trips", "km", "first_dep_h", "last_arr_h"]].to_csv(HANDOFF / "peer_run_lines.csv", index=False)
 STEPS = pd.concat([r["steps"] for r in RES.values()], ignore_index=True)
 STEPS.to_csv(HANDOFF / "peer_run_steps.csv", index=False)
-print(f"saved handoff/peer_run_summary.csv {SUM.shape}, handoff/peer_run_lines.csv {LINES.shape}, handoff/peer_run_steps.csv {STEPS.shape}")
+print(f"saved analysis/handoff/peer_run_summary.csv {SUM.shape}, analysis/handoff/peer_run_lines.csv {LINES.shape}, analysis/handoff/peer_run_steps.csv {STEPS.shape}")
 print(SUM[["city", "n_bus_lines", "trips", "daily_bus_km", "km_per_trip", "annual_x365", "annual_week_mix",
            "published_annual", "ratio_week_mix"]].to_string(index=False))
 """)
@@ -312,7 +312,7 @@ print(SUM[["city", "n_bus_lines", "trips", "daily_bus_km", "km_per_trip", "annua
 md(r"""
 ## 9. File 1 (M18)
 - **Madrid:** `reference_date`, `n_bus_lines`, `daily_bus_km` from File 2 (NB1); `fleet_total` and `ze_fleet` from the
-  31 Dec 2025 baseline (`handoff/fleet_baseline.csv`, the same baseline as File 4); grid factor = the fixed 2025 REE factor;
+  31 Dec 2025 baseline (`analysis/handoff/fleet_baseline.csv`, the same baseline as File 4); grid factor = the fixed 2025 REE factor;
   target year 2030 (Ayuntamiento de Madrid, Aug and Nov 2024; it replaced a 2033 date of 2023); charging model Depot.
 - **Peers:** km and lines from the engine (sections 4-6); fleet, zero-emission fleet, target year, charging model and
   grid factor from `evidence/tables/peers.csv` (sources opened 14-15 Nov 2026).
@@ -324,7 +324,7 @@ code(r"""
 PEERS = pd.read_csv(RESEARCH / "peers.csv", dtype=str, keep_default_na=False)
 print(f"loaded evidence/tables/peers.csv  shape {PEERS.shape}  columns {list(PEERS.columns)}")
 FB = pd.read_csv(HANDOFF / "fleet_baseline.csv")
-print(f"loaded handoff/fleet_baseline.csv  shape {FB.shape}  columns {list(FB.columns)}")
+print(f"loaded analysis/handoff/fleet_baseline.csv  shape {FB.shape}  columns {list(FB.columns)}")
 fleet_md, ze_md = int(FB.n_buses.sum()), int(FB.loc[FB.zero_emission.astype(str) == "True", "n_buses"].sum())
 print(f"Madrid baseline 31 Dec 2025: {fleet_md} buses, {ze_md} zero-emission | params.json: "
       f"{PARAMS['RESOLVED']['fleet_baseline_total']} / {PARAMS['RESOLVED']['ze_baseline']}")
@@ -382,7 +382,7 @@ F1 = F1[COLS]
 F1.to_csv(FILES / "File_1.csv", index=False, encoding="utf-8")
 EV = pd.DataFrame(EVID).rename(columns={"class_": "class"})
 EV.to_csv(HANDOFF / "file1_field_evidence.csv", index=False)
-print(f"\nsaved files/File_1.csv {F1.shape} and handoff/file1_field_evidence.csv {EV.shape}")
+print(f"\nsaved analysis/files/File_1.csv {F1.shape} and analysis/handoff/file1_field_evidence.csv {EV.shape}")
 print(F1.drop(columns=["source_urls"]).to_string(index=False))
 print("\nevidence class per city and field:")
 print(EV.pivot_table(index="city", columns="field", values="class", aggfunc="first").fillna("").to_string())
@@ -434,7 +434,7 @@ ax[2].set_title("Full-electric battery kWh per bus per day (1.30 kWh/km)"); ax[2
 for i, v in enumerate(N.kwh_per_bus_day): ax[2].text(i, v + 8, f"{v:.0f}", ha="center", fontsize=9)
 fig.suptitle(f"Benchmark on {pd.Timestamp(REF_DATE):%d %b %Y} (supplementary; fleet average, not duty level)", fontsize=11)
 fig.tight_layout(); fig.savefig(HANDOFF / "nb3_benchmark_chart.png", dpi=150)
-print("saved handoff/nb3_benchmark_chart.png"); plt.show()
+print("saved analysis/handoff/nb3_benchmark_chart.png"); plt.show()
 """)
 
 md(r"""
@@ -487,7 +487,7 @@ with pd.option_context("display.max_colwidth", 90):
 print("\nsources and limits:")
 for _, r in L.iterrows():
     print(f"- [{r.step}] {r.city}: {r.source_url.split(';')[0]}\n    limits: {r.limits[:200]}")
-print(f"\nsaved handoff/nb3_lessons.csv {L.shape}")
+print(f"\nsaved analysis/handoff/nb3_lessons.csv {L.shape}")
 """)
 
 md(r"""

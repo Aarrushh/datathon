@@ -64,14 +64,14 @@
         "label": "nb1-lines",
         "task": "tasks/B1_nb1-lines.md",
         "outputs": [
-          "pipeline/notebooks/NB1_lines_fleet.ipynb",
-          "pipeline/handoff/lines_core.csv",
-          "pipeline/handoff/duties.csv",
-          "pipeline/handoff/duty_trips.csv",
-          "pipeline/handoff/route_shapes.geojson",
-          "pipeline/handoff/fleet_baseline.csv",
-          "pipeline/handoff/fleet_history.csv",
-          "pipeline/handoff/params.json"
+          "pipeline/analysis/notebooks/NB1_lines_fleet.ipynb",
+          "pipeline/analysis/handoff/lines_core.csv",
+          "pipeline/analysis/handoff/duties.csv",
+          "pipeline/analysis/handoff/duty_trips.csv",
+          "pipeline/analysis/handoff/route_shapes.geojson",
+          "pipeline/analysis/handoff/fleet_baseline.csv",
+          "pipeline/analysis/handoff/fleet_history.csv",
+          "pipeline/analysis/handoff/params.json"
         ]
       }
     ],
@@ -88,20 +88,20 @@
         "label": "nb2-depots",
         "task": "tasks/C1_nb2-depots.md",
         "outputs": [
-          "pipeline/notebooks/NB2_depots_roadmap.ipynb",
-          "pipeline/handoff/depot_alloc.csv",
-          "pipeline/handoff/depots_model.csv",
-          "pipeline/handoff/las_tablas_whatif.csv"
+          "pipeline/analysis/notebooks/NB2_depots_roadmap.ipynb",
+          "pipeline/analysis/handoff/depot_alloc.csv",
+          "pipeline/analysis/handoff/depots_model.csv",
+          "pipeline/analysis/handoff/las_tablas_whatif.csv"
         ]
       },
       {
         "label": "nb2-roadmap",
         "task": "tasks/C2_nb2-roadmap.md",
         "outputs": [
-          "pipeline/files/File_2.csv",
-          "pipeline/files/File_3.csv",
-          "pipeline/files/File_4.csv",
-          "pipeline/handoff/line_year_state.csv"
+          "pipeline/analysis/files/File_2.csv",
+          "pipeline/analysis/files/File_3.csv",
+          "pipeline/analysis/files/File_4.csv",
+          "pipeline/analysis/handoff/line_year_state.csv"
         ]
       }
     ],
@@ -118,20 +118,20 @@
         "label": "nb3-benchmark",
         "task": "tasks/D1_nb3-benchmark.md",
         "outputs": [
-          "pipeline/notebooks/NB3_benchmark.ipynb",
-          "pipeline/files/File_1.csv",
-          "pipeline/handoff/peer_run_helsinki.csv"
+          "pipeline/analysis/notebooks/NB3_benchmark.ipynb",
+          "pipeline/analysis/files/File_1.csv",
+          "pipeline/analysis/handoff/peer_run_helsinki.csv"
         ]
       },
       {
         "label": "nb4-simulation",
         "task": "tasks/D2_nb4-simulation.md",
         "outputs": [
-          "pipeline/notebooks/NB4_integration_sim.ipynb",
-          "pipeline/handoff/sim/duty_battery.csv",
-          "pipeline/handoff/sim/depot_hourly_load.csv",
-          "pipeline/handoff/sim/duty_timeline.json",
-          "pipeline/handoff/sim/sim_summary.csv"
+          "pipeline/analysis/notebooks/NB4_integration_sim.ipynb",
+          "pipeline/analysis/handoff/sim/duty_battery.csv",
+          "pipeline/analysis/handoff/sim/depot_hourly_load.csv",
+          "pipeline/analysis/handoff/sim/duty_timeline.json",
+          "pipeline/analysis/handoff/sim/sim_summary.csv"
         ]
       }
     ],

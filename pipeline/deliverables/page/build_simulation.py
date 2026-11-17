@@ -1,16 +1,16 @@
 """Build the simulation page from the gate-checked outputs: one self-contained HTML, data embedded.
 
 Inputs (all produced by the notebooks, checked at gates A to D):
-  pipeline/files/File_1.csv .. File_4.csv        the four mandatory files, shown as they are
-  pipeline/handoff/route_shapes.geojson          route shapes (EMT timetable feed)
-  pipeline/handoff/line_year_state.csv           technology of each line per scenario and year
-  pipeline/handoff/lines_core.csv, nb1_lines_full.csv   line names, types, evidence notes
-  pipeline/handoff/sim/duty_timeline.json        every vehicle duty of the reference weekday (NB4, M20)
-  pipeline/handoff/sim/duty_battery.csv          which duties run short of battery
-  pipeline/handoff/sim/depot_hourly_load.csv     depot night load per scenario, year and charging mode
-  pipeline/handoff/las_tablas_whatif.csv         what-if: a depot at Las Tablas
-  pipeline/handoff/file1_field_evidence.csv      evidence class of each benchmark value
-  pipeline/gates/assumptions_register.csv        counts only
+  pipeline/analysis/files/File_1.csv .. File_4.csv        the four mandatory files, shown as they are
+  pipeline/analysis/handoff/route_shapes.geojson          route shapes (EMT timetable feed)
+  pipeline/analysis/handoff/line_year_state.csv           technology of each line per scenario and year
+  pipeline/analysis/handoff/lines_core.csv, nb1_lines_full.csv   line names, types, evidence notes
+  pipeline/analysis/handoff/sim/duty_timeline.json        every vehicle duty of the reference weekday (NB4, M20)
+  pipeline/analysis/handoff/sim/duty_battery.csv          which duties run short of battery
+  pipeline/analysis/handoff/sim/depot_hourly_load.csv     depot night load per scenario, year and charging mode
+  pipeline/analysis/handoff/las_tablas_whatif.csv         what-if: a depot at Las Tablas
+  pipeline/analysis/handoff/file1_field_evidence.csv      evidence class of each benchmark value
+  pipeline/register/assumptions_register.csv        counts only
 
 Nothing is computed here except unit conversions, map projection and counts of rows.
 
@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 PIPE = ROOT / "pipeline"
-HAND = PIPE / "handoff"
+HAND = PIPE / "analysis" / "handoff"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
 
@@ -99,10 +99,10 @@ def simplify(pts, tol):
 
 
 # ------------------------------------------------------------------ the four files, as delivered
-file1 = read(PIPE / "files" / "File_1.csv")
-file2 = read(PIPE / "files" / "File_2.csv")
-file3 = read(PIPE / "files" / "File_3.csv")
-file4 = read(PIPE / "files" / "File_4.csv")
+file1 = read(PIPE / "analysis" / "files" / "File_1.csv")
+file2 = read(PIPE / "analysis" / "files" / "File_2.csv")
+file3 = read(PIPE / "analysis" / "files" / "File_3.csv")
+file4 = read(PIPE / "analysis" / "files" / "File_4.csv")
 for r in file2:
     r["line_id"] = str(r["line_id"])
 params = json.load(open(HAND / "params.json", encoding="utf-8"))
@@ -232,7 +232,7 @@ conn = {
 # ------------------------------------------------------------------ counts for the story and the evidence section
 battery = read_text(HAND / "sim" / "duty_battery.csv")
 s1_2030 = [r for r in battery if r["scenario"] == "1" and r["year"] == "2030"]
-register = read_text(PIPE / "gates" / "assumptions_register.csv")
+register = read_text(PIPE / "register" / "assumptions_register.csv")
 madrid = file1[0]
 base_h2 = file4[0]["n_h2"]
 ze_base = madrid["ze_fleet"]

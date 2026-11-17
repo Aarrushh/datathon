@@ -58,7 +58,7 @@ print(
     round(B.km.max(), 1),
 )
 core = pd.read_csv(
-    ROOT / "handoff/lines_core.csv", dtype={"route_id": str, "line_id": str}
+    ROOT / "analysis/handoff/lines_core.csv", dtype={"route_id": str, "line_id": str}
 ).set_index("route_id")
 B["line_id"] = B.route_id.map(core.line_id)
 B["bus_type"] = B.route_id.map(core.bus_type)
@@ -94,7 +94,7 @@ print(
     pass_avg_fail_duty,
 )
 # compare with handoff duties.csv
-du = pd.read_csv(ROOT / "handoff/duties.csv", dtype={"line_id": str})
+du = pd.read_csv(ROOT / "analysis/handoff/duties.csv", dtype={"line_id": str})
 print(
     "handoff duties rows",
     len(du),

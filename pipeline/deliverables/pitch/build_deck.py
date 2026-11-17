@@ -20,12 +20,12 @@ def read(path):
         return list(csv.DictReader(f))
 
 
-f1 = read(PIPE / "files" / "File_1.csv")
-f2 = read(PIPE / "files" / "File_2.csv")
-f3 = read(PIPE / "files" / "File_3.csv")
-f4 = read(PIPE / "files" / "File_4.csv")
-led = read(PIPE / "handoff" / "fleet_ledger_capex.csv")
-sim = read(PIPE / "handoff" / "sim" / "sim_summary.csv")
+f1 = read(PIPE / "analysis" / "files" / "File_1.csv")
+f2 = read(PIPE / "analysis" / "files" / "File_2.csv")
+f3 = read(PIPE / "analysis" / "files" / "File_3.csv")
+f4 = read(PIPE / "analysis" / "files" / "File_4.csv")
+led = read(PIPE / "analysis" / "handoff" / "fleet_ledger_capex.csv")
+sim = read(PIPE / "analysis" / "handoff" / "sim" / "sim_summary.csv")
 
 # ---------- numbers ----------
 n_lines = len(f2)
