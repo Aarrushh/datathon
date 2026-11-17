@@ -1,6 +1,6 @@
 # Team overview
 
-This page is for the four teammates. You work only on the four notebooks (NB1 to NB4) and the four files (File_1 to File_4). You do not work in the GitHub repository. Read the first three sections, then the section for your notebook, then the overlap section at the end.
+This page is for the four teammates. You work only on the four notebooks (NB1 to NB4) and the four files (File_1 to File_4). You do not work in the GitHub repository: you work in Google Colab, in one shared Google Drive folder called `Datathon` (decisions D-032 and D-034). Read `START_HERE.md` in that folder first. Then read the first three sections of this page, the section for your notebook, and the overlap section at the end. The first cell of your notebook is your complete to-do list.
 
 Everything here is copied from the plan the user decided. Where the plan has not decided something, this page says "not decided yet" and does not guess. The numbers under "already done" are the state on 16 and 17 November 2026.
 
@@ -88,7 +88,7 @@ These were decided by the user. Work inside them; do not reopen them.
 **Still not decided.**
 
 1. The four names (Person 1 to Person 4).
-2. An owner for NB4, the assumptions register, the checks, the brief requirements checklist, the report, the pitch and the new-person test.
+2. An owner for the assumptions register, the checks, the brief requirements checklist, the report, the pitch and the new-person test.
 3. The date the data is frozen, after which only the page, report and pitch change.
 4. Where the solar exploration is shown: notebook, report, or both.
 
@@ -100,7 +100,7 @@ These were decided by the user. Work inside them; do not reopen them.
 | Person 2 | Depots | NB2a | File_3 (and the depot column of File_2) |
 | Person 3 | The plan | NB2b | File_4 (and the rank and year columns of File_2) |
 | Person 4 | Benchmark | NB3 | File_1 |
-| Not decided yet | Cross-checks and day replay | NB4 | None of its own: it checks that the four files agree |
+| The user or an agent (D-033) | Cross-checks and day replay | NB4 | None of its own: it checks that the four files agree |
 | The user | Set-up first, then the story page | - | - |
 
 The topics depend on each other in this order: Lines first, then Depots, then The plan. Benchmark runs beside them. Each topic hands the next one a table, so the columns of that table have to be agreed before both people start.
@@ -223,7 +223,7 @@ Limits on these tasks: do not run the depot, roadmap or cost steps on the other 
 
 **What it is for.** It checks that the four files agree, and it replays one weekday bus by bus: battery use and depot load.
 
-**Who it is for.** Not decided yet. The plan assigns NB4 to none of Person 1 to 4; it is listed as "needs an owner".
+**Who it is for.** The user or an agent, working in the repository (decision D-033). NB4 is in the shared folder for reading only: the teammates do not edit it and do not run it, because running it rewrites the replay tables.
 
 **What is already done.** The cross-checks and the day replay exist. Two known limits: unmanaged charging can run past 06:00 into the next morning; and a bus that runs short keeps running in the replay and its shortfall is recorded, with no fix applied.
 
@@ -252,7 +252,7 @@ After wave 4, the day replay and the cross-file checks are run again with the du
 | File_2 is filled by three people | Person 1, Person 2, Person 3 | Person 1: all columns except depot, rank and year. Person 2: the depot column. Person 3: the rank and year columns |
 | NB2 is two notebooks | Person 2, Person 3 | NB2a (Person 2) and NB2b (Person 3), each edited directly by its owner. NB2b reads the tables NB2a saves |
 | The chain Lines, Depots, The plan | Person 1, Person 2, Person 3 | Each topic hands the next one a table. Agree the columns of that table before both people start |
-| The day replay in NB4 | Person 1, Person 2, the NB4 owner | The duty re-cut and the depot works test both re-run it |
+| The day replay in NB4 | Person 1, Person 2, the user or an agent (NB4) | The duty re-cut and the depot works test both re-run it |
 | Depots under works per year | Person 2, Person 3 | The conversion order sets the years; the depot works test checks them. Two depots finish in 2030, the limit |
 | Extra buses from the duty re-cut | Person 1, Person 3 | Conflicts with the assumption that the fleet stays at 2,210 |
 | The second-city run | Person 4, Person 1 | It runs the lines step on another city |
@@ -265,5 +265,9 @@ After wave 4, the day replay and the cross-file checks are run again with the du
 - Do not type a brief value or a CO2 factor as a number; read it from the settings.
 - Do not edit another person's topic; agree a change to the table that passes between you.
 - Edit your notebook directly. Do not run its builder script: it regenerates the notebook and overwrites your work (R-15, decision D-030).
+- Everyone works in one shared Drive folder (decision D-034). You are the only editor of your own notebook and the only writer of the tables and files it saves. You may read the other notebooks; do not edit them.
+- When your notebook saves a table that changed, tell the next person in the chain Lines, Depots, The plan, because their results change the next time they run.
+- The folder `start_state` holds a copy of the notebooks, tables and files as they were on hand-over day. Never edit it. If something is overwritten by mistake, copy it back from there and tell the user.
+- Finished work stays in the shared folder. Tell the user which task is finished; the user or an agent brings it into the repository and runs the checks.
 - Do not leave "temporary", "hack" or "fix later" comments.
 - The to-do outline at the top of each notebook is for its owner only. It is removed before submission, because the jury reads the notebooks as they are.

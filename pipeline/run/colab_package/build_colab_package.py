@@ -62,6 +62,8 @@ FOLDERS = [
     "register/assumptions",
 ]
 SINGLE_FILES = ["register/assumptions_register.csv"]
+# Project code a notebook imports (the NB2b set-up cell imports the settings and the shared helpers).
+CODE_FOLDERS = ["settings", "common"]
 # Where a file name written in a notebook may live, relative to the package's pipeline folder.
 SEARCH_DIRS = [
     "evidence/data_raw",
@@ -203,6 +205,12 @@ def build() -> int:
         )
     for rel in SINGLE_FILES:
         copy_file(PIPELINE / rel, pkg / rel)
+    for rel in CODE_FOLDERS:
+        shutil.copytree(
+            PIPELINE / rel, pkg / rel, ignore=shutil.ignore_patterns("__pycache__")
+        )
+    if (PIPELINE / "__init__.py").is_file():
+        copy_file(PIPELINE / "__init__.py", pkg / "__init__.py")
 
     built = [
         build_notebook(name, md, pkg / "analysis" / "notebooks")

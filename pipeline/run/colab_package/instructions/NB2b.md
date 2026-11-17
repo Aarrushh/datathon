@@ -22,7 +22,11 @@ The hypothesis NB2b answers: 2030 is a question of cost and timing.
 | 17. Write Files 2, 3 and 4 | Writes the three files and five supplementary tables, then reads the files back |
 | 18. Does H3 hold? | The reading of the hypothesis and the recommended path |
 
-**Reads:** from `analysis/handoff/`: `params.json`, `lines_core.csv`, `fleet_history.csv` (NB1), and the depot tables `depot_alloc.csv`, `depots_model.csv`, `duties_deadhead.csv`, `las_tablas_whatif.csv` (NB2a). From `evidence/tables/`: `unit_costs.csv`, `fleet_age_profile_2025.csv`.
+**Reads:** from `analysis/handoff/`: `params.json`, `lines_core.csv`, `fleet_baseline.csv`, `fleet_history.csv` (NB1), and the depot tables `depot_alloc.csv` and `depots_model.csv` (NB2a). From `evidence/tables/`: `depots.csv`, `unit_costs.csv`, `fleet_age_profile_2025.csv`. The set-up cell also loads the project settings from `pipeline/settings/`.
+
+**The set-up cell holds copies of NB2a code.** A value the roadmap needs that is in no saved table is re-created in the set-up cell by code copied from NB2a; each block names the NB2a section it comes from. Such a value must be changed in NB2a and in your set-up cell together, so agree it with Person 2 first.
+
+**Known problem on hand-over day.** As it stands, the set-up cell does not mount Google Drive and stops at its first lines on Colab. This is written up for the user as question Q-015. Do not work around it yourself: ask the user whether it has been fixed before you start.
 
 **Writes:** `analysis/files/File_2.csv`, `File_3.csv` and `File_4.csv`; and in `analysis/handoff/`: `line_year_state.csv`, `fleet_ledger_capex.csv`, `energy_by_year.csv`, `roadmap_sweeps.csv`, `roadmap_mc_bands.csv`, `ranking_comparison.csv`. You are the only writer of these.
 

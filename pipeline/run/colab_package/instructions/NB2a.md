@@ -102,7 +102,8 @@ One named person confirms that the depot part answers its hypothesis: depot powe
 
 ### 7. Other people who depend on you
 
-- Person 3 (NB2b) reads `depot_alloc.csv`, `depots_model.csv`, `duties_deadhead.csv` and `las_tablas_whatif.csv`. Do not rename or remove a column of these tables without agreeing it with Person 3.
+- Person 3 (NB2b) reads `depot_alloc.csv` and `depots_model.csv`. Do not rename or remove a column of these tables without agreeing it with Person 3.
+- The set-up cell of NB2b also holds copies of some NB2a code (settings from section 0.1, the depot register, the connection hypotheses, the four-depot allocation of section 7 and the File_3 column list of section 9). If you change one of these in NB2a, Person 3 has to make the same change in NB2b's set-up cell, so tell Person 3 before you do.
 - Person 1 reads `duties_deadhead.csv` for the duty re-cut.
 - NB4 (the user) reads `depot_alloc.csv`, `depots_model.csv`, `duties_deadhead.csv` and `las_tablas_whatif.csv`.
 - Person 4's recipe has to name every city-specific input your depot step uses. Tell Person 4 when you add an input.
