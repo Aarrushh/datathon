@@ -20,7 +20,7 @@ Tasks: task IDs in the order they run, comma-separated. Wave: 1, 2, 3 ...
 | LN-6 | Move: checks and register (agents) | T-010 | 2 |
 | LN-7 | Move: deliverables (agents) | T-011 | 2 |
 | LN-8 | Move: run (agents) | T-012 | 2 |
-| LN-9 | Move the outputs, rebuild and write the owners' outlines (agents) | T-013, T-014, T-033, T-034, T-035, T-036, T-037 | 3 |
+| LN-9 | Move the outputs, rebuild and write the owners' outlines (agents) | T-013, T-014, T-033, T-034, T-035, T-036, T-037, T-038 | 3 |
 | LN-10 | Lines (Person 1) | T-015, T-016 | 4 |
 | LN-11 | Depots (Person 2) | T-017, T-018, T-019 | 4 |
 | LN-12 | The plan (Person 3) | T-020, T-021 | 4 |
