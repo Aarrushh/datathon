@@ -6,3 +6,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .import_linter_cache/
+
+# The Colab hand-over package: copies of tracked files, built by
+# pipeline/run/colab_package/build_colab_package.py (decision D-032)
+/colab_package/
