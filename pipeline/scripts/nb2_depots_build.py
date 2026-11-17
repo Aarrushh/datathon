@@ -4,6 +4,7 @@ A second agent appends the roadmap half (M11-M15, Files 2-4) after the last cell
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb2_depots_build.py
 Then execute from pipeline/notebooks with nbconvert (see the report).
 """
+
 from pathlib import Path
 import sys
 import nbformat
@@ -98,7 +99,7 @@ Brief parameters come from `handoff/params.json`, written by NB1, so both notebo
 The settings below them are **our** modelling choices for this notebook. Each is an assumption, tagged and tested later.
 """)
 
-code(r'''
+code(r"""
 P = json.loads((HANDOFF / "params.json").read_text(encoding="utf-8"))
 print("loaded handoff/params.json  keys:", len(P))
 BT = {v["bus_type"]: v for v in P["BUS_TYPES"].values()}
@@ -119,14 +120,14 @@ LT_CAPACITY_PHYSICAL = 620                          # V: "aforo de 620 autobuses
 LA_ELIPA_BACK = 2029                                # D/A: works awarded 30 Sep 2026, 32 months -> about mid-2029
 print("settings: detour", DETOUR, "| cap tolerance", CAP_TOL, "| simultaneity", SIMULTANEITY,
       "| Las Tablas opening", LT_OPEN_BASE, LT_OPEN_SENS, "| La Elipa back", LA_ELIPA_BACK)
-''')
+""")
 
 md(r"""
 ### 0.2 Inputs
 Lines and duties come from NB1. The depot tables come from the depot research (sources inside each file).
 """)
 
-code(r'''
+code(r"""
 lines = load(HANDOFF / "lines_core.csv", dtype={"line_id": str, "route_id": str})
 duties = load(HANDOFF / "duties.csv", dtype={"line_id": str, "duty_id": str})
 fleet_base = load(HANDOFF / "fleet_baseline.csv")
@@ -140,7 +141,7 @@ print("lines:", len(lines), "| sum of peak_buses:", int(lines.peak_buses.sum()),
 print("charging_strategy:", lines.charging_strategy.value_counts().to_dict())
 print("bus_type:", lines.bus_type.value_counts().to_dict())
 assert lines.line_id.is_unique and set(duties.line_id) <= set(lines.line_id)
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -152,7 +153,7 @@ Coordinates are centres of the OpenStreetMap site polygons that match EMT's publ
 The 2021 bus and line counts are the ones the brief quotes (EMT Resumen Ejecutivo 2021).
 """)
 
-code(r'''
+code(r"""
 reg = dep_raw[dep_raw.depot_name.isin(DEPOT_ORDER)].set_index("depot_name").loc[DEPOT_ORDER].reset_index()
 reg = reg[["depot_name", "status", "latitude", "longitude", "buses_2021", "lines_2021"]].copy()
 reg["buses_2021"] = reg.buses_2021.astype(int)
@@ -162,7 +163,7 @@ reg["status"] = reg.status.str.slice(0, 70)
 print(reg.to_string(index=False, float_format=lambda v: f"{v:.4f}"))
 print("\n2021 totals: buses", reg.buses_2021.sum(), "| lines", reg.lines_2021.sum())
 assert len(reg) == 5 and reg[["latitude", "longitude"]].notna().all().all()
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -244,7 +245,7 @@ md(r"""
 **Load of each depot against its cap.** Main rule against the alternative, and both against the 2021 shares the brief quotes.
 """)
 
-code(r'''
+code(r"""
 def depot_load(col):
     g = lines.groupby(col).agg(n_lines=("line_id", "size"), buses=("peak_buses", "sum"))
     return g.reindex(DEPOT_ORDER).fillna(0).astype(int)
@@ -265,19 +266,19 @@ print("\ntotal buses main / nearest:", load_main.buses.sum(), "/", load_alt.buse
 mad = lambda s: np.abs(s - reg.share_2021.values * 100).mean()
 print(f"mean gap to 2021 bus shares (percentage points): main {mad(cmp['share_main_%'].values):.1f} | nearest {mad(cmp['share_nearest_%'].values):.1f}")
 assert (load_main.buses.values <= CAP + 1e-6).all()
-''')
+""")
 
 md(r"""
 **What changes between the two rules.** Lines and buses that sit at a different depot under the nearest rule.
 """)
 
-code(r'''
+code(r"""
 moved = lines[lines.depot_name != lines.depot_alt_rule]
 print(f"lines that change depot: {len(moved)} of {len(lines)} | peak buses that change depot: {int(moved.peak_buses.sum())} of {int(TOTAL_PEAK)}")
 flows = moved.groupby(["depot_name", "depot_alt_rule"]).agg(lines=("line_id", "size"), buses=("peak_buses", "sum")).reset_index()
 flows.columns = ["main depot", "nearest depot", "lines", "buses"]
 print(flows.to_string(index=False))
-''')
+""")
 
 md(r"""
 **Comparison with evidenced line-depot pairings** (`research/depot_line_evidence.csv`). Three kinds of evidence:
@@ -286,7 +287,7 @@ Wikipedia infoboxes (secondary), and official press notes (few lines). Where a l
 The open-data code still labels 36 day lines as La Elipa although their buses park at Fuencarral since 2022.
 """)
 
-code(r'''
+code(r"""
 ev = evid[evid.line_id.isin(lines.line_id)].copy()
 ev["kind"] = np.where(ev.reliability.str.startswith("official (EMT open data"), "open_data_code",
               np.where(ev.reliability.eq("secondary"), "wikipedia", "press_note"))
@@ -313,13 +314,13 @@ print(f"\nlines with an open-data depot code: {idx.sum()} | their empty km/day: 
       f"nearest {lines.deadhead_km_alt[idx].sum():,.0f}, EMT code depot {ev_km:,.0f}")
 code_load = pd.Series(jj).map(dict(enumerate(DEPOT_ORDER))).to_frame("d").assign(b=PEAK[idx]).groupby("d").b.sum().reindex(DEPOT_ORDER)
 print("peak buses by EMT code depot:", code_load.astype(int).to_dict())
-''')
+""")
 
 md(r"""
 **Per-line allocation table** (all 234 lines). `km/bus` is the daily empty running of one bus under the main rule.
 """)
 
-code(r'''
+code(r"""
 show = lines[["line_id", "line_type", "peak_buses", "depot_name", "empty_km_per_bus", "deadhead_km_est", "depot_alt_rule"]].copy()
 code_map = ev[ev.kind == "open_data_code"].groupby("line_id").depot_name.first()
 wiki_map = ev[ev.kind == "wikipedia"].groupby("line_id").depot_name.first()
@@ -328,13 +329,13 @@ show["wikipedia_depot"] = show.line_id.map(wiki_map).fillna("-")
 show.columns = ["line", "type", "peak", "depot (main)", "km/bus", "line empty km", "nearest", "EMT code", "Wikipedia"]
 with pd.option_context("display.max_rows", 300):
     print(show.to_string(index=False, float_format=lambda v: f"{v:.1f}"))
-''')
+""")
 
 md(r"""
 **Allocation sensitivity.** The cap tolerance changes which lines move; the detour factor does not (it scales all options equally).
 """)
 
-code(r'''
+code(r"""
 rows = []
 for tol in [0.05, 0.10, 0.20, np.inf]:
     cap = reg.share_2021.values * TOTAL_PEAK * (1 + tol) if np.isfinite(tol) else np.full(5, np.inf)
@@ -346,7 +347,7 @@ print(sens.to_string(index=False))
 for f in [1.2, 1.4]:
     jf, rf = assign(per_bus_empty_km(lines, reg, f) * PEAK[:, None], PEAK, CAP)
     print(f"detour {f}: empty km/day {rf.fun:,.0f}; lines with a different depot from the main run: {(jf != j_main).sum()}")
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -358,7 +359,7 @@ This is the block-level test of H1 with empty running included. Gate B found 74 
 and 33 lines with at least one duty over range when each duty adds a flat 20 km.
 """)
 
-code(r'''
+code(r"""
 def duty_check(dep_col):
     d = duties.merge(lines[["line_id", "bus_type", "charging_strategy", dep_col]], on="line_id", how="left")
     site = reg.set_index("depot_name").loc[d[dep_col]]
@@ -393,7 +394,7 @@ print(f"\nlines with at least one duty over range after depot runs: {len(by_line
       f"(of which labelled Depot in NB1: {(by_line.charging_strategy == 'Depot').sum()})")
 print(by_line.head(40).to_string(index=False, float_format=lambda v: f"{v:.1f}"))
 print("\nduties over range with depot runs, by depot:", dd[dd.over_range_with_depot_runs].depot_name.value_counts().reindex(DEPOT_ORDER).fillna(0).astype(int).to_dict())
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -406,7 +407,7 @@ Why: reserve buses cover maintenance, breakdowns and peaks of the buses a depot 
 EMT publishes no reserve by depot, so this is an assumption (A).
 """)
 
-code(r'''
+code(r"""
 fleet_total = int(fleet_base.n_buses.sum())
 reserve = fleet_total - int(TOTAL_PEAK)
 print(f"physical fleet on 31 Dec 2025 (NB1 baseline): {fleet_total} | sum of line peak buses: {int(TOTAL_PEAK)} | reserve: {reserve}")
@@ -426,7 +427,7 @@ print(recon.to_string())
 print("\ncheck: reserve spread sums to", int(recon.reserve_alloc.sum()), "| physical total", int(recon.physical_est.sum()), "=", fleet_total)
 print("Reading: the 2021 counts total", reg.buses_2021.sum(), "buses. Where physical_est exceeds the 2021 count, the depot would need")
 print("more parking than it used in 2021. La Elipa's buses park at Fuencarral today (section 7.1).")
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -438,7 +439,7 @@ Exactly as the brief defines them, for all assigned lines whatever their chargin
 * `peak_mw_managed` = `night_energy_mwh / (7 x 0.90)` (average grid power over the 7-hour window)
 """)
 
-code(r'''
+code(r"""
 lines["night_kwh"] = lines.peak_buses * lines.energy_kwh_bus_day
 
 
@@ -460,7 +461,7 @@ print(f"managed / unmanaged = {tot.peak_mw_managed / tot.peak_mw_unmanaged:.2f}:
       f"{(1 - tot.peak_mw_managed / tot.peak_mw_unmanaged):.0%}")
 print("night lines (their buses run inside the 23:00-06:00 window):",
       lines[lines.line_type == "night"].groupby("depot_name").peak_buses.sum().reindex(DEPOT_ORDER).fillna(0).astype(int).to_dict())
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -487,7 +488,7 @@ At Gate A the depot research found the contracted access power of every supply p
 Readiness (Rule 4): **Ready** if `peak_mw_managed <= connection`; **Upgrade** if it is at most 1.5 x connection; **Critical** above.
 """)
 
-code(r'''
+code(r"""
 def readiness(need, conn):
     if pd.isna(conn):
         return "not_assessed"
@@ -555,13 +556,13 @@ print(conn[["connection_mw_estimate", "connection_evidence", "connection_mw_23h"
             "connection_mw_gridnode", "connection_mw_low", "connection_mw_high", "connection_mw_announced_2030"]].to_string(float_format=lambda v: f"{v:.2f}"))
 for d in DEPOT_ORDER:
     print(f"  {d}: {conn.loc[d, 'connection_basis']} | chargers: {chargers_note[d]}")
-''')
+""")
 
 md(r"""
 **Readiness under each hypothesis.** The main label goes to File 3. The other columns are the sensitivity Rule 4 requires.
 """)
 
-code(r'''
+code(r"""
 dm = ep.join(conn)
 HYP = {"main (contract P6)": "connection_mw_estimate", "23-24 h period": "connection_mw_23h",
        "chargers x 0.58": "connection_mw_chargers", "contract + grid node": "connection_mw_gridnode",
@@ -589,7 +590,7 @@ dm["readiness_nearest"] = [readiness(n, c) for n, c in zip(dm.peak_mw_managed_ne
 print("\nunder the nearest-depot allocation (main connection):",
       {d: f"{dm.loc[d, 'readiness_nearest']} ({dm.loc[d, 'peak_mw_managed_nearest']:.1f} MW)" for d in DEPOT_ORDER})
 print("shortfall managed need - connection (MW), main:", (dm.peak_mw_managed - dm.connection_mw_estimate).round(2).to_dict())
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -600,7 +601,7 @@ Fuencarral's cap takes La Elipa's 2021 share. This is the picture for 2026-2028;
 allocation of File 3 applies again.
 """)
 
-code(r'''
+code(r"""
 four = [d for d in DEPOT_ORDER if d != "La Elipa"]
 reg4 = reg.set_index("depot_name").loc[four].reset_index()
 sh4 = reg4.buses_2021.values.astype(float)
@@ -617,7 +618,7 @@ print(f"four-site empty km/day: {r4.fun:,.0f} (five sites: {res_main.fun:,.0f})"
 print(ep4.to_string(float_format=lambda v: f"{v:.2f}"))
 print(f"\nFuencarral with La Elipa's lines: {ep4.loc['Fuencarral', 'peak_mw_managed']:.1f} MW managed against "
       f"{ep4.loc['Fuencarral', 'connection_mw_estimate']:.2f} MW contracted = {ep4.loc['Fuencarral', 'peak_mw_managed'] / ep4.loc['Fuencarral', 'connection_mw_estimate']:.1f} x")
-''')
+""")
 
 md(r"""
 ### 7.2 Opportunity-charging adjusted case
@@ -626,7 +627,7 @@ Here their buses take only one full battery from the depot (390 kWh standard, 44
 File 3 itself keeps all energy at the depot, as the brief requires.
 """)
 
-code(r'''
+code(r"""
 opp = lines.charging_strategy.eq("Opportunity")
 lines["night_kwh_opp_adj"] = np.where(opp, lines.peak_buses * np.minimum(lines.energy_kwh_bus_day, lines.bus_type.map(USABLE_KWH)), lines.night_kwh)
 lines["termini_kwh"] = lines.night_kwh - lines.night_kwh_opp_adj
@@ -640,13 +641,13 @@ oa["change_mwh"] = oa.night_energy_mwh_opp_adjusted - oa.night_energy_mwh
 print()
 print(oa.to_string(float_format=lambda v: f"{v:.3f}"))
 print(f"\nenergy moved to termini: {lines.termini_kwh.sum() / 1000:.2f} MWh a night = {lines.termini_kwh.sum() / lines.night_kwh.sum():.2%} of the network")
-''')
+""")
 
 md(r"""
 ### 7.3 What changes if the six lines were Not_feasible
 """)
 
-code(r'''
+code(r"""
 o = lines[opp]
 print(f"lines: {len(o)} ({', '.join(o.line_id)}) | peak buses: {int(o.peak_buses.sum())} = {o.peak_buses.sum() / TOTAL_PEAK:.1%} of the network")
 print(f"their night energy: {o.night_kwh.sum() / 1000:.2f} MWh = {o.night_kwh.sum() / lines.night_kwh.sum():.1%}; by depot:",
@@ -657,7 +658,7 @@ print(f"File 2: charging_strategy flips for these {len(o)} lines; Depot lines st
 print(f"  and lines without an electric solution on the brief's buses rise from 0 to {len(o)}. For H1 this is {len(o)} of {len(lines)} lines "
       f"({o.peak_buses.sum() / TOTAL_PEAK:.1%} of buses): the claim 'range is not the limit' still holds for {1 - o.peak_buses.sum() / TOTAL_PEAK:.1%} of buses.")
 print("Roadmap half: these lines would need an extra bus per duty, a mid-day depot return, or a later year; their electrification year must say so.")
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -672,7 +673,7 @@ Two variants from the opening year:
 * **b. replaces Fuencarral**: Fuencarral closes, Las Tablas takes its role.
 """)
 
-code(r'''
+code(r"""
 lt = dep_raw.set_index("depot_name").loc["Las Tablas"]
 lt_site = pd.DataFrame({"depot_name": ["Las Tablas"], "latitude": [float(lt.latitude)], "longitude": [float(lt.longitude)]})
 LT_CAP = math.floor(LT_CAPACITY_PHYSICAL * TOTAL_PEAK / fleet_total)
@@ -714,7 +715,7 @@ for v in variants:
     print(f"{v}: buses removed from {top}: {(-e.delta_buses_vs_file3.reindex(top)).to_dict()}; "
           f"MW removed: {(-e.delta_mw_managed_vs_file3.reindex(top)).round(2).to_dict()}; "
           f"Las Tablas need {e.loc['Las Tablas', 'peak_mw_managed']:.1f} MW managed / {e.loc['Las Tablas', 'peak_mw_unmanaged']:.1f} MW unmanaged")
-''')
+""")
 
 md(r"""
 **Reading.** Las Tablas sits at the northern edge of the network, so as an extra site (variant a) it is the cheapest depot for only
@@ -727,7 +728,7 @@ md(r"""
 The what-if table has one row per depot, year (2026-2035), opening-year case and variant. Before the opening year every depot carries its File 3 load.
 """)
 
-code(r'''
+code(r"""
 rows = []
 base_e = ep.copy().reindex(six)
 base_e.loc["Las Tablas", ["n_lines_assigned", "buses_assigned"]] = 0
@@ -752,7 +753,7 @@ las_tablas_whatif = pd.DataFrame(rows)
 print("las_tablas_whatif:", las_tablas_whatif.shape)
 print(las_tablas_whatif[(las_tablas_whatif.opening_case == "base") & (las_tablas_whatif.year.isin([2030, 2031]))]
       .to_string(index=False))
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -763,7 +764,7 @@ md(r"""
 * `duties_deadhead.csv`: one row per duty with its depot runs (for the day simulation, M20).
 """)
 
-code(r'''
+code(r"""
 FILE3_COLS = ["depot_name", "latitude", "longitude", "n_lines_assigned", "buses_assigned", "night_energy_mwh",
               "peak_mw_unmanaged", "peak_mw_managed", "connection_mw_estimate", "connection_evidence", "readiness_status"]
 depot_alloc = lines[["line_id", "depot_name", "depot_alt_rule", "deadhead_km_est"]].copy()
@@ -799,14 +800,14 @@ OUT = {"depot_alloc.csv": depot_alloc, "depots_model.csv": depots_model,
 for name, df in OUT.items():
     df.to_csv(HANDOFF / name, index=False, encoding="utf-8")
     print(f"saved handoff/{name}  shape={df.shape}")
-''')
+""")
 
 md(r"""
 ### 9.1 Read back and checks
 Each table is read back from disk. The checks compare the saved numbers with the brief's definitions.
 """)
 
-code(r'''
+code(r"""
 back = {}
 for name in OUT:
     b = pd.read_csv(HANDOFF / name, dtype={"line_id": str})
@@ -815,9 +816,9 @@ for name in OUT:
     print(b.dtypes.to_string())
     print(b.head(10).to_string(index=False))
     print()
-''')
+""")
 
-code(r'''
+code(r"""
 A, M = back["depot_alloc.csv"], back["depots_model.csv"]
 def check(name, a, b, ok):
     print(f"{'PASS' if ok else 'FAIL'}  {name}: {a} vs {b}")
@@ -850,7 +851,7 @@ ok.append(check("Las Tablas kept out of depots_model", "Las Tablas" in set(M.dep
 ok.append(check("deadhead_km_est total = solver objective", round(A.deadhead_km_est.sum(), 1), round(res_main.fun, 1), abs(A.deadhead_km_est.sum() - res_main.fun) < 1))
 print(f"\n{sum(ok)} of {len(ok)} checks PASS")
 assert all(ok)
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -858,7 +859,7 @@ md(r"""
 The numbers below are recomputed from the saved tables, then read in plain words.
 """)
 
-code(r'''
+code(r"""
 v = depots_model.set_index("depot_name")
 v["ratio"] = v.peak_mw_managed / v.connection_mw_estimate
 v["shortfall_mw"] = v.peak_mw_managed - v.connection_mw_estimate
@@ -871,9 +872,13 @@ print("labels main:", v.readiness_status.to_dict())
 print("labels if every bus charged at once (unmanaged vs main connection):",
       {d: readiness(v.loc[d, 'peak_mw_unmanaged'], v.loc[d, 'connection_mw_estimate']) for d in v.index})
 print(f"share of duties that fit the range with depot runs: {fit_share:.1%}")
-''')
+""")
 
-H2 = H2_TEXT_FILE.read_text(encoding="utf-8") if H2_TEXT_FILE.exists() else "*(H2 reading: filled after the first run.)*"
+H2 = (
+    H2_TEXT_FILE.read_text(encoding="utf-8")
+    if H2_TEXT_FILE.exists()
+    else "*(H2 reading: filled after the first run.)*"
+)
 md(H2)
 
 md(r"""
@@ -884,16 +889,20 @@ Variables ready in memory: `lines` (lines_core plus `depot_name`, `depot_alt_rul
 The same tables are saved in `handoff/`. The roadmap half adds `conversion_year` (max electrification year of each depot's lines) and writes File 3.
 """)
 
-code(r'''
+code(r"""
 print("hand-over check:")
 for n in ["lines", "reg", "depots_model", "conn", "ep", "las_tablas_whatif", "duties_deadhead", "recon"]:
     print(f"  {n:18s} shape={globals()[n].shape}")
 print("  DEPOT_ORDER =", DEPOT_ORDER)
-''')
+""")
 
 nb = nbformat.v4.new_notebook()
 nb.cells = cells
-nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
+nb.metadata["kernelspec"] = {
+    "name": "python3",
+    "display_name": "Python 3",
+    "language": "python",
+}
 nb.metadata["language_info"] = {"name": "python"}
 DST.parent.mkdir(parents=True, exist_ok=True)
 nbformat.write(nb, DST)

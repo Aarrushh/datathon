@@ -8,6 +8,7 @@ Output grain: city, date, weekday, agency_id, agency_name, route_type -> n_trips
 Used to pick a reference Tuesday/Wednesday and to document the perimeter filter.
 The zip is read as data only. stop_times is not read (no km here: that is M17 in NB3).
 """
+
 import csv
 import datetime as dt
 import io
@@ -87,13 +88,34 @@ def main():
                 trips[key] += n
                 routes[key].add(rid)
         for key in sorted(trips):
-            rows.append([city, day.isoformat(), DOW[day.weekday()], key[0], agency.get(key[0], ""), key[1],
-                         trips[key], len(routes[key])])
+            rows.append(
+                [
+                    city,
+                    day.isoformat(),
+                    DOW[day.weekday()],
+                    key[0],
+                    agency.get(key[0], ""),
+                    key[1],
+                    trips[key],
+                    len(routes[key]),
+                ]
+            )
         day += dt.timedelta(days=1)
 
     with open(out_csv, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["city", "date", "weekday", "agency_id", "agency_name", "route_type", "n_trips", "n_routes"])
+        w.writerow(
+            [
+                "city",
+                "date",
+                "weekday",
+                "agency_id",
+                "agency_name",
+                "route_type",
+                "n_trips",
+                "n_routes",
+            ]
+        )
         w.writerows(rows)
     print(city, "dates", lo, "to", end, "(feed end", hi, ") rows", len(rows))
 

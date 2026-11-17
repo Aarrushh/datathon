@@ -1,4 +1,5 @@
 """Shared helpers (layer L-02): one copy of each helper, for any city."""
+
 from pipeline.common.checksum import file_checksum
 from pipeline.common.distance import distance_km
 from pipeline.common.fetch import fetch

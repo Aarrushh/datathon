@@ -13,6 +13,7 @@ Perimeter filters (documented in pipeline/research/peer_feed_notes.md):
                paris_B = A plus the two RATP Cap lots that started on 1 Nov 2025
 Zips are read as data only. stop_times is not read: km is M17 in NB3.
 """
+
 import csv
 import datetime as dt
 import io
@@ -61,14 +62,20 @@ def main():
     with open(PARIS_LIST, encoding="utf-8") as f:
         plist = list(csv.DictReader(f))
     paris_ids = {
-        "paris_A": {r["route_id"] for r in plist if r["perimeter_variant"] == "A_epic_ratp"},
+        "paris_A": {
+            r["route_id"] for r in plist if r["perimeter_variant"] == "A_epic_ratp"
+        },
         "paris_B": {r["route_id"] for r in plist},
     }
     out = []
     for city, path in FEEDS.items():
         zf = zipfile.ZipFile(path)
         names = set(zf.namelist())
-        keep = {r["route_id"] for r in rows(zf, "routes.txt") if in_perimeter(city, r, paris_ids)}
+        keep = {
+            r["route_id"]
+            for r in rows(zf, "routes.txt")
+            if in_perimeter(city, r, paris_ids)
+        }
         svc = defaultdict(lambda: defaultdict(int))
         for r in rows(zf, "trips.txt"):
             if r["route_id"] in keep:
@@ -100,12 +107,38 @@ def main():
                 for rid, n in svc.get(sid, {}).items():
                     n_trips += n
                     lines.add(rid)
-            out.append([city, day.isoformat(), DOW[day.weekday()], len(keep), len(lines), n_trips])
+            out.append(
+                [
+                    city,
+                    day.isoformat(),
+                    DOW[day.weekday()],
+                    len(keep),
+                    len(lines),
+                    n_trips,
+                ]
+            )
             day += dt.timedelta(days=1)
-        print(city, "routes in perimeter (all dates):", len(keep), "| feed dates", lo, "to", hi)
+        print(
+            city,
+            "routes in perimeter (all dates):",
+            len(keep),
+            "| feed dates",
+            lo,
+            "to",
+            hi,
+        )
     with open(out_csv, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["city", "date", "weekday", "perimeter_routes_in_feed", "n_lines_active", "n_trips"])
+        w.writerow(
+            [
+                "city",
+                "date",
+                "weekday",
+                "perimeter_routes_in_feed",
+                "n_lines_active",
+                "n_trips",
+            ]
+        )
         w.writerows(out)
     for r in out:
         if r[2] in ("tuesday", "wednesday", "thursday") and r[1] <= "2026-12-10":

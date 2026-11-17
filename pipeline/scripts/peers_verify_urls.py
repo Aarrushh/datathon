@@ -9,6 +9,7 @@ head  : opens each URL with a streamed GET, prints status, final URL, content-ty
 hrefs : downloads one HTML page and prints every href / src / quoted URL that matches REGEX.
 No login, no key. Nothing downloaded is executed.
 """
+
 import datetime as dt
 import json
 import re
@@ -22,16 +23,24 @@ UA = "Mozilla/5.0 (research-client)"
 def head(urls):
     for u in urls:
         try:
-            with requests.get(u, headers={"User-Agent": UA}, stream=True, timeout=60) as r:
-                print(json.dumps({
-                    "url": u,
-                    "status": r.status_code,
-                    "final_url": r.url,
-                    "content_type": r.headers.get("content-type"),
-                    "content_length": r.headers.get("content-length"),
-                    "last_modified": r.headers.get("last-modified"),
-                    "checked_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                }))
+            with requests.get(
+                u, headers={"User-Agent": UA}, stream=True, timeout=60
+            ) as r:
+                print(
+                    json.dumps(
+                        {
+                            "url": u,
+                            "status": r.status_code,
+                            "final_url": r.url,
+                            "content_type": r.headers.get("content-type"),
+                            "content_length": r.headers.get("content-length"),
+                            "last_modified": r.headers.get("last-modified"),
+                            "checked_utc": dt.datetime.now(dt.timezone.utc).strftime(
+                                "%Y-%m-%dT%H:%M:%SZ"
+                            ),
+                        }
+                    )
+                )
         except Exception as e:  # report and continue
             print(json.dumps({"url": u, "error": repr(e)[:300]}))
 

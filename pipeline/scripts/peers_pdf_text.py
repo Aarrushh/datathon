@@ -5,6 +5,7 @@ Usage:
 
 The PDF is read as data only (pypdf text extraction, nothing is executed).
 """
+
 import re
 import sys
 
@@ -33,7 +34,7 @@ def main():
     flat = re.sub(r"\s+", " ", text)
     print("pages", len(rd.pages), "chars", len(flat))
     if pat:
-        last = -10**9
+        last = -(10**9)
         for m in re.finditer(pat, flat, flags=re.I):
             if m.start() - last < ctx:
                 continue

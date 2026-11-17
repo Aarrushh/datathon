@@ -2,6 +2,7 @@
 
 The one place that talks to public websites and open-data APIs. A download is data; nothing in it is run.
 """
+
 import csv
 import datetime as dt
 import os
@@ -16,7 +17,16 @@ from pipeline.common.paths import project_root
 
 # The fetch log, as folders and file name below the project folder. Named here and nowhere else.
 FETCH_LOG = ("pipeline", "data_raw", "fetch_log.csv")
-LOG_COLUMNS = ["accessed_utc", "url", "final_url", "http_status", "content_type", "bytes", "saved_as", "sha256"]
+LOG_COLUMNS = [
+    "accessed_utc",
+    "url",
+    "final_url",
+    "http_status",
+    "content_type",
+    "bytes",
+    "saved_as",
+    "sha256",
+]
 
 HEADERS = {
     "User-Agent": (
@@ -48,23 +58,41 @@ def _shown(path):
 
 def _get_with_requests(url, headers, timeout):
     try:
-        response = requests.get(url, headers=headers, timeout=timeout, allow_redirects=True)
+        response = requests.get(
+            url, headers=headers, timeout=timeout, allow_redirects=True
+        )
     except Exception as exc:
         return -1, b"", "error: %s" % type(exc).__name__, url
-    return response.status_code, response.content, response.headers.get("Content-Type", ""), response.url
+    return (
+        response.status_code,
+        response.content,
+        response.headers.get("Content-Type", ""),
+        response.url,
+    )
 
 
 def _get_with_curl(url, headers, timeout):
     """Some public sites refuse the Python client and accept curl with the same headers."""
     handle, scratch = tempfile.mkstemp(prefix="fetch_", suffix=".part")
     os.close(handle)
-    command = ["curl", "-sS", "-L", "--compressed", "--max-time", str(int(timeout)), "-o", scratch]
+    command = [
+        "curl",
+        "-sS",
+        "-L",
+        "--compressed",
+        "--max-time",
+        str(int(timeout)),
+        "-o",
+        scratch,
+    ]
     command += ["-w", "%{http_code}|%{content_type}|%{url_effective}"]
     for name, value in headers.items():
         command += ["-H", "%s: %s" % (name, value)]
     command.append(url)
     try:
-        done = subprocess.run(command, capture_output=True, text=True, timeout=timeout + 30)
+        done = subprocess.run(
+            command, capture_output=True, text=True, timeout=timeout + 30
+        )
         code, content_type, final_url = (done.stdout.strip().split("|") + ["", ""])[:3]
         if not code.isdigit():
             return -1, b"", "curl error: no status", url
@@ -109,7 +137,10 @@ def fetch(url, dest, replace=False, headers=None, timeout=60):
             "sha256": file_checksum(dest),
             "downloaded": False,
         }
-        print("fetch: kept the existing raw copy %s (%d bytes)" % (row["saved_as"], row["bytes"]))
+        print(
+            "fetch: kept the existing raw copy %s (%d bytes)"
+            % (row["saved_as"], row["bytes"])
+        )
         return row
 
     headers = dict(HEADERS if headers is None else headers)
@@ -118,7 +149,11 @@ def fetch(url, dest, replace=False, headers=None, timeout=60):
         first = (status, content_type)
         status, body, content_type, final_url = _get_with_curl(url, headers, timeout)
         if status != 200:
-            content_type = "%s (python client: %s %s)" % (content_type, first[0], first[1])
+            content_type = "%s (python client: %s %s)" % (
+                content_type,
+                first[0],
+                first[1],
+            )
 
     row = {
         "accessed_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -140,6 +175,12 @@ def fetch(url, dest, replace=False, headers=None, timeout=60):
         row["downloaded"] = True
     _log(row)
     if status != 200:
-        raise RuntimeError("fetch: could not download %s (status %s, %s). Nothing was saved." % (url, status, content_type))
-    print("fetch: saved %s (%d bytes, sha256 %s) from %s" % (row["saved_as"], row["bytes"], row["sha256"], url))
+        raise RuntimeError(
+            "fetch: could not download %s (status %s, %s). Nothing was saved."
+            % (url, status, content_type)
+        )
+    print(
+        "fetch: saved %s (%d bytes, sha256 %s) from %s"
+        % (row["saved_as"], row["bytes"], row["sha256"], url)
+    )
     return row

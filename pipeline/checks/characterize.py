@@ -19,6 +19,7 @@ on different computers. Pictures are checksummed byte for byte.
 --compare exits with an error when anything differs, when a file is missing or new, or when the
 reference copy is absent or empty. It never writes anything.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -34,7 +35,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 REFERENCE = Path(__file__).resolve().parent / "golden" / "reference.json"
 GROUPS = {
-    "files": ("pipeline/files", ["File_1.csv", "File_2.csv", "File_3.csv", "File_4.csv"]),
+    "files": (
+        "pipeline/files",
+        ["File_1.csv", "File_2.csv", "File_3.csv", "File_4.csv"],
+    ),
     "handoff": ("pipeline/handoff", None),
     "day_replay": ("pipeline/handoff/sim", None),
 }
@@ -138,13 +142,17 @@ def differences(reference: dict, today: dict) -> list[str]:
                 a, b = flatten(was[name]), flatten(now[name])
                 for key in sorted(set(a) | set(b)):
                     if a.get(key) != b.get(key):
-                        out.append(f"{label}: {key} was {a.get(key)!r}, is now {b.get(key)!r}")
+                        out.append(
+                            f"{label}: {key} was {a.get(key)!r}, is now {b.get(key)!r}"
+                        )
     return out
 
 
 def record() -> int:
     if REFERENCE.exists():
-        print(f"FAIL  a reference copy already exists at {REFERENCE.relative_to(ROOT).as_posix()}; it is not replaced")
+        print(
+            f"FAIL  a reference copy already exists at {REFERENCE.relative_to(ROOT).as_posix()}; it is not replaced"
+        )
         return 1
     today, problems = snapshot()
     if problems:
@@ -155,7 +163,9 @@ def record() -> int:
     text = json.dumps({"groups": today}, indent=1, ensure_ascii=False) + "\n"
     with open(REFERENCE, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(text)
-    print(f"recorded {sum(len(g) for g in today.values())} files in {REFERENCE.relative_to(ROOT).as_posix()}")
+    print(
+        f"recorded {sum(len(g) for g in today.values())} files in {REFERENCE.relative_to(ROOT).as_posix()}"
+    )
     return 0
 
 
@@ -176,15 +186,23 @@ def compare() -> int:
     compared = sum(len(g) for g in reference.values())
     for line in found:
         print("FAIL  " + line)
-    print(f"compared {compared} files with the reference copy | differences: {len(found)}")
+    print(
+        f"compared {compared} files with the reference copy | differences: {len(found)}"
+    )
     return 1 if found else 0
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Record today's results, or compare a later run with the record.")
+    parser = argparse.ArgumentParser(
+        description="Record today's results, or compare a later run with the record."
+    )
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--record", action="store_true", help="save the reference copy")
-    mode.add_argument("--compare", action="store_true", help="compare today's results with the reference copy")
+    mode.add_argument(
+        "--compare",
+        action="store_true",
+        help="compare today's results with the reference copy",
+    )
     args = parser.parse_args()
     return record() if args.record else compare()
 

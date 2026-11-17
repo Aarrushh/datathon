@@ -1,4 +1,5 @@
 """Tests of fetch and project_root. No test goes to the internet: the web client and curl are replaced."""
+
 import csv
 import hashlib
 import sys
@@ -59,7 +60,11 @@ def web(monkeypatch):
 
 
 def log_rows(project):
-    with open(project / "pipeline" / "data_raw" / "fetch_log.csv", newline="", encoding="utf-8") as handle:
+    with open(
+        project / "pipeline" / "data_raw" / "fetch_log.csv",
+        newline="",
+        encoding="utf-8",
+    ) as handle:
         return list(csv.DictReader(handle))
 
 
@@ -70,7 +75,16 @@ def test_fetch_saves_the_raw_copy_and_logs_one_line_with_its_checksum(project, w
     assert row["downloaded"] is True
     rows = log_rows(project)
     assert len(rows) == 1
-    assert list(rows[0]) == ["accessed_utc", "url", "final_url", "http_status", "content_type", "bytes", "saved_as", "sha256"]
+    assert list(rows[0]) == [
+        "accessed_utc",
+        "url",
+        "final_url",
+        "http_status",
+        "content_type",
+        "bytes",
+        "saved_as",
+        "sha256",
+    ]
     assert rows[0]["url"] == "https://example.org/table.csv"
     assert rows[0]["final_url"] == "https://example.org/final.csv"
     assert rows[0]["http_status"] == "200"
@@ -150,14 +164,18 @@ def make_project(folder):
     return folder
 
 
-def test_project_root_on_colab_uses_the_environment_variable_first(colab, tmp_path, monkeypatch):
+def test_project_root_on_colab_uses_the_environment_variable_first(
+    colab, tmp_path, monkeypatch
+):
     make_project(colab / "MyDrive" / "on_drive")
     named = make_project(tmp_path / "named")
     monkeypatch.setenv(paths_module.ROOT_VARIABLE, str(named))
     assert project_root() == named
 
 
-def test_project_root_on_colab_rejects_a_named_folder_that_is_not_the_project(colab, tmp_path, monkeypatch):
+def test_project_root_on_colab_rejects_a_named_folder_that_is_not_the_project(
+    colab, tmp_path, monkeypatch
+):
     monkeypatch.setenv(paths_module.ROOT_VARIABLE, str(tmp_path))
     with pytest.raises(RuntimeError, match=paths_module.ROOT_VARIABLE):
         project_root()

@@ -2,6 +2,7 @@
 
 The one place that knows about Google Colab and Google Drive folders, so no script holds a personal path.
 """
+
 import os
 import sys
 from pathlib import Path
@@ -23,13 +24,16 @@ def _root_from_this_file():
     for folder in here.parents:
         if (folder / "pipeline").is_dir():
             return folder
-    raise RuntimeError("Project folder not found: no folder above %s holds 'pipeline/'." % here)
+    raise RuntimeError(
+        "Project folder not found: no folder above %s holds 'pipeline/'." % here
+    )
 
 
 def _root_on_colab():
     how_to_set = (
         "Set it in the first cell of the notebook, for example: "
-        "import os; os.environ['%s'] = '<the folder that holds pipeline/>'" % ROOT_VARIABLE
+        "import os; os.environ['%s'] = '<the folder that holds pipeline/>'"
+        % ROOT_VARIABLE
     )
     named = os.environ.get(ROOT_VARIABLE, "").strip()
     if named:
@@ -42,7 +46,8 @@ def _root_on_colab():
     if not os.path.isdir(DRIVE_MOUNT):
         raise RuntimeError(
             "Project folder not found: %s is not set and Google Drive is not mounted at %s. "
-            "Mount Drive, or name the folder. %s" % (ROOT_VARIABLE, DRIVE_MOUNT, how_to_set)
+            "Mount Drive, or name the folder. %s"
+            % (ROOT_VARIABLE, DRIVE_MOUNT, how_to_set)
         )
     found = []
     for folder, subfolders, _files in os.walk(DRIVE_MOUNT):
@@ -50,12 +55,15 @@ def _root_on_colab():
             found.append(Path(folder))
             subfolders[:] = []
         else:
-            subfolders[:] = sorted(name for name in subfolders if not name.startswith("."))
+            subfolders[:] = sorted(
+                name for name in subfolders if not name.startswith(".")
+            )
     if len(found) == 1:
         return found[0]
     if not found:
         raise RuntimeError(
-            "Project folder not found: no folder under %s holds 'pipeline/settings/'. %s" % (DRIVE_MOUNT, how_to_set)
+            "Project folder not found: no folder under %s holds 'pipeline/settings/'. %s"
+            % (DRIVE_MOUNT, how_to_set)
         )
     raise RuntimeError(
         "More than one project folder found under %s: %s. Name the one to use. %s"

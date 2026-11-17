@@ -6,15 +6,22 @@ Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb2_roadmap_build.py
 Then from pipeline/notebooks:
   ../.venv/Scripts/python.exe -m nbconvert --to notebook --execute --inplace NB2_depots_roadmap.ipynb --ExecutePreprocessor.timeout=3600
 """
+
 from pathlib import Path
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[2]
 DST = ROOT / "pipeline" / "notebooks" / "NB2_depots_roadmap.ipynb"
-TEXT = ROOT / "pipeline" / "scripts" / "nb2_roadmap_text.md"   # reading paragraphs written after a first run
+TEXT = (
+    ROOT / "pipeline" / "scripts" / "nb2_roadmap_text.md"
+)  # reading paragraphs written after a first run
 
 nb = nbformat.read(DST, as_version=4)
-cut = [i for i, c in enumerate(nb.cells) if c.cell_type == "code" and c.source.startswith('print("hand-over check:")')]
+cut = [
+    i
+    for i, c in enumerate(nb.cells)
+    if c.cell_type == "code" and c.source.startswith('print("hand-over check:")')
+]
 assert len(cut) == 1, "hand-over cell not found"
 nb.cells = nb.cells[: cut[0] + 1]
 n_first = len(nb.cells)
@@ -78,7 +85,7 @@ Older figures (2021-2024) are used without escalation and some sources do not st
   A cross-check from EMT's own Sanchinarro and Carabanchel contracts gives about 128,000 EUR per MW (D).
 """)
 
-code(r'''
+code(r"""
 uc = load(RESEARCH / "unit_costs.csv")
 
 def uc_row(prefix):
@@ -122,7 +129,7 @@ GRID_EUR_MW = T8.eur.grid_per_mw                               # P
 CNG_BUS_EUR = T8.eur.cng_bus                                   # D (2021 award, 2021 euros)
 print(f"\nbus prices (brief): {PRICE} | CNG kg/km (brief): {CNG_KG_KM}")
 print(f"central: charger {CHARGER_EUR:,.0f} EUR/position | works {WORKS_EUR:,.0f} EUR/position | grid {GRID_EUR_MW:,.0f} EUR/MW | CNG bus {CNG_BUS_EUR:,.0f} EUR")
-''')
+""")
 
 # ---------------- 12. M11 ----------------
 md(r"""
@@ -261,7 +268,7 @@ print("\ndepot order (depot-led):", " > ".join(order0))
 print(show.to_string(float_format=lambda v: f"{v:,.2f}"))
 ''')
 
-code(r'''
+code(r"""
 X0 = rank_lines(X0, dep0, order0, CFG0)
 print("ranked lines:", len(X0), "| baseline zero-emission lines (ranks 1-%d):" % X0.is_base.sum(), int(X0.is_base.sum()),
       "| of which hydrogen:", list(X0.loc[X0.base_tech == "H2", "line_id"]))
@@ -271,7 +278,7 @@ print(first[["priority_rank", "line_id", "depot", "bus_type", "peak_buses", "co2
       .to_string(index=False, float_format=lambda v: f"{v:,.1f}"))
 print("\nCO2 per M EUR of capex, by depot (t CO2 a year per M EUR):")
 print(X0[~X0.is_base].groupby("depot").co2_per_meur.describe()[["count", "min", "50%", "max"]].loc[order0].round(1).to_string())
-''')
+""")
 
 md(r"""
 **Years.** Ranks are fixed first; years then cut the ranked list into five consecutive blocks (2026, ..., 2030), so a better rank never
@@ -377,7 +384,7 @@ Adjusted pace (argued from `announced_plans.csv`):
 buses those lines need, scaled so that all 1,748 CNG buses are gone by 31 Dec 2030.
 """)
 
-code(r'''
+code(r"""
 age = load(RESEARCH / "fleet_age_profile_2025.csv")
 hist = load(HANDOFF / "fleet_history.csv")
 CNG_COH = dict(zip(age.entry_year, age.cng))
@@ -462,7 +469,7 @@ for name, L in [("S0 UNADJUSTED (77.2 a year, no renewal floor) - shown, not use
     print(L[cols + ["ze_share_pct"]].to_string(index=False, float_format=lambda v: f"{v:.1f}"))
 print("\nS1 check: CNG retired each year >= CNG due by age ->",
       "PASS" if (led1.cng_retired >= led1.cng_due.where(led1.n_cng.shift(fill_value=CNG0) > 0, 0)).all() else "FAIL (some due buses stay)")
-''')
+""")
 
 code(r'''
 def line_states(X, scn, led=None):
@@ -510,7 +517,7 @@ with the line's bus size. So the Standard / Articulated km mix is the File 2 `bu
   and of km held at 31 Dec 2025, same factors. Fleet and km are constant here, so the counterfactual is the 2025 line state priced each year.
 """)
 
-code(r'''
+code(r"""
 def energy_table(st, X):
     m = st.merge(X[["line_id", "daily_km", "bus_type", "kwh_km"]], on="line_id", how="left")
     m["km"] = m.daily_km * DAYS
@@ -539,14 +546,14 @@ for s, E, K in [(0, en0, km0), (1, en1, km1)]:
     print(K.round(2).to_string())
     print(E[["km_total", "ze_km_share_pct", "battery_mwh", "electricity_mwh", "cng_t", "co2_t", "co2_avoided_t"]]
           .to_string(float_format=lambda v: f"{v:,.1f}"))
-''')
+""")
 
 md(r"""
 **S0: line states against a plain fleet-share split.** The brief accepts allocating S0 km in proportion to fleet shares.
 We use line states (the same rank order, a line converting once the electric stock covers its buses). The comparison below shows how much the choice matters.
 """)
 
-code(r'''
+code(r"""
 tot_km = en0.km_total.loc[2025]
 art_km_share = (X0.daily_km * (X0.bus_type == "Articulated")).sum() / X0.daily_km.sum()
 fs = []
@@ -564,7 +571,7 @@ fs = pd.DataFrame(fs)
 fs["diff_pct"] = 100 * (fs.co2_line_states / fs.co2_fleet_split - 1)
 print(f"articulated share of km (File 2 mix): {art_km_share:.2%}")
 print(fs.to_string(index=False, float_format=lambda v: f"{v:,.1f}"))
-''')
+""")
 
 # ---------------- 15. M14 ----------------
 md(r"""
@@ -582,7 +589,7 @@ happen in both scenarios; they are printed below but kept out of `capex_meur` ex
 Terminal chargers for the six Opportunity lines are not priced (no sourced unit cost for 360 kW terminal chargers; open).
 """)
 
-code(r'''
+code(r"""
 def capex_table(scn, led, st, X, dep, cfg, hyp):
     Xi = X.set_index("line_id")
     tech = st.pivot(index="line_id", columns="year", values="tech")
@@ -639,7 +646,7 @@ for s, C in [(0, cx0), (1, cx1)]:
 committed = {"La Elipa new depot (award 30 Sep 2026)": 112.119303, "Sanchinarro 114 pantographs (award Mar 2026)": 12.58141359,
              "Carabanchel 27 articulated points (tender estimate)": 9.53450701}
 print("\ncommitted projects in both scenarios, not in capex_meur (M EUR):", committed)
-''')
+""")
 
 md(r"""
 **Cost of acceleration.** The premium is the extra cumulative capex of S1 over S0 (2026-2035) divided by the extra cumulative CO2 avoided.
@@ -647,7 +654,7 @@ Part of the premium is timing: S1 buys in 2026-2030 buses that S0 would buy afte
 is their straight-line residual value at the 2021 award price (291,346 EUR, D; 2021 euros, A).
 """)
 
-code(r'''
+code(r"""
 def summarize(led0, led1, cx0, cx1, en0, en1, X, label=""):
     c0, c1 = cx0.capex_meur.sum(), cx1.capex_meur.sum()
     a0, a1 = en0.co2_avoided_t.loc[YEARS].sum(), en1.co2_avoided_t.loc[YEARS].sum()
@@ -671,7 +678,7 @@ print(f"CNG buses retired before 15 years: S0 {SUM0['early_cng_s0']} (residual {
       f"S1 {SUM0['early_cng_s1']} (residual {SUM0['early_value_s1_meur']:.1f} M EUR)")
 early = led1[led1.cng_retired_early > 0][["year", "cng_retired", "cng_retired_early", "mean_age_retired", "early_value_eur"]]
 print(early.assign(early_value_meur=early.early_value_eur / 1e6).drop(columns="early_value_eur").to_string(index=False, float_format=lambda v: f"{v:.1f}"))
-''')
+""")
 
 md(r"""
 **Earliest credible year for 100 %.** Three limits, each from evidence:
@@ -681,7 +688,7 @@ md(r"""
 3. **Money.** S1 needs roughly the yearly capex below, against the 47.7 M EUR EMT budgeted for buses in 2026 (V).
 """)
 
-code(r'''
+code(r"""
 entries = (age.cng + age.electric + age.hydrogen).set_axis(age.entry_year)
 max_rate, max_year = int(entries.max()), int(entries.idxmax())
 print("buses entering the fleet per year (register cohorts still in the fleet):", entries.to_dict())
@@ -701,7 +708,7 @@ no_early = max(e for e, v in CNG_COH.items() if v > 0) + SERVICE_LIFE
 print(f"without early retirement the last CNG bus (entered {no_early - SERVICE_LIFE}) leaves in {no_early}")
 EARLIEST = int(er.loc[0, "year_100pct"])
 print(f"\nearliest credible year (deliveries at EMT's best year from 2028, depots reinforced by 2028, La Elipa 2029): {EARLIEST}")
-''')
+""")
 
 # ---------------- 16. M15 ----------------
 md(r"""
@@ -715,7 +722,7 @@ md(r"""
 * Also, because they set the timing: reinforcement year (2028, 2029, 2030) and service life (12, 15, 18 years).
 """)
 
-code(r'''
+code(r"""
 import time
 
 def run(cfg, fixed=None):
@@ -766,7 +773,7 @@ for grp, val, ch in SWEEPS:
 sweep = pd.DataFrame(rows)
 with pd.option_context("display.max_colwidth", 80, "display.width", 250):
     print(sweep.to_string(index=False, float_format=lambda v: f"{v:,.1f}"))
-''')
+""")
 
 md(r"""
 **1,000 random draws** over the uncertain proxies, holding the main plan's ranks and years fixed (bands for the recommended plan).
@@ -784,7 +791,7 @@ Distributions (all supplementary; classes in the assumptions register):
 | Grid EUR per MW | triangular(58,537, 150,000, 300,000) | P / A |
 """)
 
-code(r'''
+code(r"""
 rng = np.random.default_rng(20261115)
 N_DRAWS = 1000
 FIXED = X0[["line_id", "priority_rank", "electrification_year"]]
@@ -821,7 +828,7 @@ lab_freq = LAB.apply(lambda s: s.value_counts(normalize=True)).fillna(0).reindex
 print("\nreadiness label frequency over the draws (File 3 main label in brackets):")
 print(lab_freq.rename(columns={d: f"{d} [{DM.readiness_status[d]}]" for d in DEPOT_ORDER}).to_string(float_format=lambda v: f"{v:.0%}"))
 mc_out = pd.concat([bands.T, lab_freq.T.add_prefix("share_")], axis=0)
-''')
+""")
 
 md(r"""
 **Depot-led against city-wide ranking.** The city-wide order sorts all lines by CO2 avoided per euro and ignores depots.
@@ -829,7 +836,7 @@ Both use the same year rule and depot timeline. We compare the bus profile, cape
 A third variant, "depot static", orders depots by the File 3 label only (Ready first, so La Elipa second), without timing.
 """)
 
-code(r'''
+code(r"""
 cmp_rows = []
 for rk in ["depot", "city", "depot_static"]:
     m, o = run({**CFG0, "ranking": rk})
@@ -844,11 +851,14 @@ for rk in ["depot", "city", "depot_static"]:
 rank_cmp = pd.DataFrame(cmp_rows)
 with pd.option_context("display.max_colwidth", 120, "display.width", 250):
     print(rank_cmp.T.to_string())
-''')
-
-md_text("m15_reading", r"""
-**Reading of the stress tests.** (Filled after the first run.)
 """)
+
+md_text(
+    "m15_reading",
+    r"""
+**Reading of the stress tests.** (Filled after the first run.)
+""",
+)
 
 # ---------------- 17. Files ----------------
 md(r"""
@@ -858,7 +868,7 @@ md(r"""
 * **File 4**: 20 rows, 2026-2035 x scenario 0 and 1. Fleet at year end; energy, emissions and capex for the whole year.
 """)
 
-code(r'''
+code(r"""
 FILES = BASE / "files"
 FILES.mkdir(exist_ok=True)
 F2_COLS = ["line_id", "daily_km", "peak_buses", "km_per_bus_day", "bus_type", "energy_kwh_bus_day", "charging_strategy",
@@ -903,13 +913,13 @@ mc_out.to_csv(HANDOFF / "roadmap_mc_bands.csv", encoding="utf-8")
 rank_cmp.astype(str).to_csv(HANDOFF / "ranking_comparison.csv", index=False, encoding="utf-8")
 for n in ["fleet_ledger_capex.csv", "energy_by_year.csv", "roadmap_sweeps.csv", "roadmap_mc_bands.csv", "ranking_comparison.csv"]:
     print("saved handoff/" + n, pd.read_csv(HANDOFF / n).shape)
-''')
+""")
 
 md(r"""
 ### 17.1 Read the three files back from disk
 """)
 
-code(r'''
+code(r"""
 F2 = pd.read_csv(FILES / "File_2.csv", dtype={"line_id": str})
 F3 = pd.read_csv(FILES / "File_3.csv")
 F4 = pd.read_csv(FILES / "File_4.csv")
@@ -918,9 +928,9 @@ for name, df, cols in [("File_2.csv", F2, F2_COLS), ("File_3.csv", F3, F3_COLS),
     print(df.dtypes.to_string())
     print(df.head(10).to_string(index=False))
     print()
-''')
+""")
 
-code(r'''
+code(r"""
 res = []
 def chk(name, a, b, ok):
     print(f"{'PASS' if ok else 'FAIL'}  {name}: {a} vs {b}")
@@ -974,7 +984,7 @@ print("\n31 Dec 2025 baseline (start of both scenarios, = File 1 Madrid fleet_to
 print(f"  fleet_total {int(b25.fleet_total)} | n_bev {int(b25.n_bev)} | n_h2 {int(b25.n_h2)} | n_cng {int(b25.n_cng)} | ze_fleet {ZE0} | "
       f"ze_share_pct {100 * ZE0 / b25.fleet_total:.1f}")
 assert all(res)
-''')
+""")
 
 # ---------------- 18. H3 ----------------
 md(r"""
@@ -982,7 +992,7 @@ md(r"""
 The key numbers, recomputed from the saved files.
 """)
 
-code(r'''
+code(r"""
 f4i = F4.set_index(["scenario", "year"])
 print("ze_share_pct by year:")
 print(F4.pivot(index="year", columns="scenario", values="ze_share_pct").to_string())
@@ -996,17 +1006,25 @@ print(f"S1 buses a year 2026-2030: {led1.set_index('year').ze_added.loc[S1_YEARS
       f"({led1.set_index('year').ze_added.loc[S1_YEARS].mean() / S0_PACE_UNADJ:.1f} times)")
 print(f"earliest credible year: {EARLIEST} | S0 reaches {SUM0['ze_2030_s0']:.1f}% in 2030 and {SUM0['ze_2035_s0']:.1f}% in 2035")
 print(f"value of CNG buses retired early: S1 {SUM0['early_value_s1_meur']:.1f} M EUR ({SUM0['early_cng_s1']} buses) vs S0 {SUM0['early_value_s0_meur']:.1f} M EUR")
-''')
+""")
 
-md_text("h3_reading", r"""
+md_text(
+    "h3_reading",
+    r"""
 ### H3 reading
 (Filled after the first run.)
-""")
+""",
+)
 
-md_text("recommendation", r"""
+md_text(
+    "recommendation",
+    r"""
 ### Recommended path
 (Filled after the first run.)
-""")
+""",
+)
 
 nbformat.write(nb, DST)
-print(f"written {DST} | first-half cells kept: {n_first} | total cells: {len(nb.cells)}")
+print(
+    f"written {DST} | first-half cells kept: {n_first} | total cells: {len(nb.cells)}"
+)

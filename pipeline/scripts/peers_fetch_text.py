@@ -7,6 +7,7 @@ Only reads public pages (no login, no key). The page is treated as data.
 If PATTERN (a regular expression) is given, prints each match with 200
 characters of context on both sides, so quotes can be checked exactly.
 """
+
 import html
 import re
 import sys
@@ -30,7 +31,9 @@ def main():
         pass
     url, out = sys.argv[1], sys.argv[2]
     pat = sys.argv[3] if len(sys.argv) > 3 else None
-    r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en,fi,de,fr,nl"}, timeout=60)
+    r = requests.get(
+        url, headers={"User-Agent": UA, "Accept-Language": "en,fi,de,fr,nl"}, timeout=60
+    )
     print("status", r.status_code, "final_url", r.url, "bytes", len(r.content))
     ctype = r.headers.get("content-type", "")
     if "pdf" in ctype or url.lower().endswith(".pdf"):

@@ -1,5 +1,6 @@
 """Gate C: read EMT tender 24/141/2 contracted-power annex (untrusted xlsx, read as data only)
 and print rows for depot supply points."""
+
 import re, sys
 from pathlib import Path
 import pandas as pd
@@ -7,7 +8,9 @@ import pandas as pd
 P = Path(__file__).resolve().parents[1]
 f = P / "data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx"
 xl = pd.read_excel(f, sheet_name=None, header=None, engine="openpyxl")
-pat = re.compile(r"carabanchel|fuencarral|entrev|sanchinarro|elipa|tablas|buses el", re.I)
+pat = re.compile(
+    r"carabanchel|fuencarral|entrev|sanchinarro|elipa|tablas|buses el", re.I
+)
 for name, df in xl.items():
     print("== sheet", name, df.shape)
     hdr = None

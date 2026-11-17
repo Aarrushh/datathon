@@ -1,10 +1,26 @@
 """The single copy of the PDF-to-text and HTML-to-text helpers. Documents are read as data; nothing in them is run."""
+
 from html.parser import HTMLParser
 
 from pypdf import PdfReader
 
 SKIP = {"script", "style", "noscript", "svg", "head"}
-BLOCK = {"p", "div", "br", "li", "tr", "h1", "h2", "h3", "h4", "h5", "td", "th", "article", "section"}
+BLOCK = {
+    "p",
+    "div",
+    "br",
+    "li",
+    "tr",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "td",
+    "th",
+    "article",
+    "section",
+}
 
 
 class _TextOnly(HTMLParser):

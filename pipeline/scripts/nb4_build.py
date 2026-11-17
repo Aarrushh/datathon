@@ -6,6 +6,7 @@ Then from pipeline/notebooks:
 The closing paragraph (section 5) is read from pipeline/scripts/nb4_text.md when that file exists.
 The interactive HTML is built elsewhere; this notebook only produces the checked simulation tables.
 """
+
 from pathlib import Path
 import nbformat
 
@@ -59,7 +60,7 @@ Elsewhere it walks up from the current folder to the folder named `pipeline`. Ev
 (`files/` and `handoff/`); no raw download is needed here.
 """)
 
-code(r'''
+code(r"""
 import os, sys, json, math
 from pathlib import Path
 import numpy as np
@@ -84,7 +85,7 @@ SIM.mkdir(parents=True, exist_ok=True)
 print("BASE found:", "Google Drive" if ON_COLAB else "local folder", "->", BASE.name)
 print("pandas", pd.__version__, "| numpy", np.__version__, "| matplotlib", matplotlib.__version__)
 print("mandatory files present:", sorted(p.name for p in FILES.glob("File_*.csv")))
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -94,7 +95,7 @@ Each file is read from disk with `line_id` kept as text (line ids such as `E1` o
 For each file we print column names, dtypes, row count and the first 10 rows.
 """)
 
-code(r'''
+code(r"""
 def show(name, df):
     print(f"=== {name}: {df.shape[0]} rows x {df.shape[1]} columns")
     print(pd.DataFrame({"column": df.columns, "dtype": [str(t) for t in df.dtypes]}).to_string(index=False))
@@ -112,7 +113,7 @@ if F1 is None:
     print("File_1.csv not found yet -> its checks print SKIPPED (the benchmark notebook writes it).")
 else:
     show("File_1.csv", F1)
-''')
+""")
 
 md(r"""
 ### 1.2 Column names and order against the brief
@@ -162,7 +163,7 @@ reproducible from File 2 under the standard formula; every File 2 depot appears 
 `electrification_year`; and the Madrid row of File 1 matches File 2 and the 31 Dec 2025 baseline used for File 4.
 """)
 
-code(r'''
+code(r"""
 params = json.loads((HANDOFF / "params.json").read_text(encoding="utf-8"))
 REF_DATE = pd.to_datetime(params["GTFS_DATE"], format="%Y%m%d").strftime("%Y-%m-%d")
 fb = pd.read_csv(HANDOFF / "fleet_baseline.csv")
@@ -206,9 +207,9 @@ check("File 2 electrification_year within 2025-2030", F2.electrification_year.be
       f"{F2.electrification_year.min()}-{F2.electrification_year.max()}", "2025-2030")
 check("File 3 conversion_year within 2025-2030", F3.conversion_year.between(2025, 2030).all(),
       f"{F3.conversion_year.min()}-{F3.conversion_year.max()}", "2025-2030")
-''')
+""")
 
-code(r'''
+code(r"""
 # Madrid row of File 1 (benchmark notebook). Each check prints SKIPPED while File_1.csv does not exist.
 F1_CHECKS = ["Madrid daily_bus_km = sum(File 2 daily_km)", "Madrid n_bus_lines = count(File 2 rows)",
              "Madrid fleet_total = 31 Dec 2025 baseline", "Madrid ze_fleet = 31 Dec 2025 baseline",
@@ -241,14 +242,14 @@ else:
         filled = F1.source_urls.fillna("").astype(str).str.strip().ne("").sum()
         check(F1_CHECKS[8], filled == len(F1), filled, len(F1))
         check(F1_CHECKS[9], len(F1) >= 4, len(F1), 4)
-''')
+""")
 
 md(r"""
 ### 1.4 File 2 and File 3 formulas (brief Section 5.2 and Rules 2 and 4)
 These are not cross-file checks, but a file that breaks its own formula is "internally inconsistent", which the brief penalises.
 """)
 
-code(r'''
+code(r"""
 KWH = {"Standard": 1.30, "Articulated": 1.85}          # V brief, fixed
 RANGE = {"Standard": 300, "Articulated": 240}          # V brief, fixed
 kpb = F2.daily_km / F2.peak_buses
@@ -279,7 +280,7 @@ check("File 3 connection_evidence is Evidenced or Estimated", F3.connection_evid
       F3.connection_evidence.isin(["Evidenced", "Estimated"]).sum(), len(F3))
 check("File 3 has the five brief depots", set(F3.depot_name) == {"Carabanchel", "Fuencarral", "La Elipa", "Entrevías", "Sanchinarro"},
       len(F3), 5)
-''')
+""")
 
 md(r"""
 ### 1.5 File 4 identities
@@ -291,7 +292,7 @@ md(r"""
 * In S1 2030, File 4 electricity equals File 3 night energy x 365 / 0.90, minus the hydrogen line, which is not battery-electric.
 """)
 
-code(r'''
+code(r"""
 EF_ELEC = params["RESOLVED"]["ELEC_TCO2_PER_MWH"]       # V: REE 2025 annual, t CO2e per MWh
 EF_CNG = params["RESOLVED"]["CNG_KGCO2_PER_KG"] / 1000  # V: MITECO 2025, t CO2e per kg CNG
 keys = sorted(zip(F4.year, F4.scenario))
@@ -323,9 +324,9 @@ e30 = float(F4.loc[(F4.scenario == 1) & (F4.year == 2030), "electricity_mwh"].il
 e3 = (F3.night_energy_mwh.sum() - h2_mwh) * 365 / 0.90
 check("S1 2030 electricity_mwh = (File 3 night MWh - hydrogen line) x 365 / 0.90", abs(e30 - e3) <= 5, e30, round(e3, 3),
       f"hydrogen line 145 = {h2_mwh:.3f} MWh a day; tolerance 5 MWh a year (File 3 rounding)")
-''')
+""")
 
-code(r'''
+code(r"""
 CHK = pd.DataFrame(RESULTS)
 print(CHK.status.value_counts().to_string())
 print()
@@ -335,7 +336,7 @@ if len(fails):
     print(fails.to_string(index=False))
 CHK.to_csv(SIM / "m19_checks.csv", index=False)
 print("saved", (SIM / "m19_checks.csv").relative_to(BASE), CHK.shape)
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -364,7 +365,7 @@ md(r"""
     (Sanchinarro 8 MW from 2027; La Elipa 0.04 MW until its new 20 MW depot opens in 2029; NB2), without our reinforcement.
 """)
 
-code(r'''
+code(r"""
 def load(name, **kw):
     p = HANDOFF / name
     df = pd.read_csv(p, **kw)
@@ -383,9 +384,9 @@ shapes = json.loads(shapes_path.read_text(encoding="utf-8"))
 print(f"{shapes_path.relative_to(BASE)}: {len(shapes['features'])} line shapes; properties {list(shapes['features'][0]['properties'])}")
 print("params.json fixed values:", {k: params[k] for k in ["CHARGER_KW", "CHARGE_HOURS", "CHARGE_WINDOW", "GRID_EFF", "SERVICE_DAYS_PER_YEAR"]})
 print("Las Tablas what-if (M16) is passed to the HTML unchanged; it is not simulated here.")
-''')
+""")
 
-code(r'''
+code(r"""
 # Fixed brief parameters (V, brief Section 4.5) read from params.json, plus the simulation's own assumptions (A).
 BT = {v["bus_type"]: v for v in params["BUS_TYPES"].values()}
 KWH_KM = {k: v["kwh_per_km"] for k, v in BT.items()}
@@ -401,7 +402,7 @@ STEP_LABEL = [f"{((T0 + k * DT) // 3600) % 24:02d}:{((T0 + k * DT) % 3600) // 60
 DEADHEAD_KMH = 20.0                                              # A: empty-run speed to and from the depot
 print("usable battery kWh:", USABLE, "| charger", CHARGER_KW, "kW | efficiency", EFF)
 print("time grid:", NSTEP, "steps of", DT // 60, "min from", STEP_LABEL[0], "to", STEP_LABEL[-1], "| window steps", NWIN)
-''')
+""")
 
 md(r"""
 ### 2.2 One row per duty: energy, lowest battery level, shortfall, return time
@@ -409,7 +410,7 @@ Battery use does not depend on the year: a line keeps its File 2 bus type and de
 then select the electric duties of each scenario and year.
 """)
 
-code(r'''
+code(r"""
 f2i = F2.set_index("line_id")
 D = duties.merge(dead[["duty_id", "pullout_km", "pullin_km"]], on="duty_id", how="left", validate="1:1")
 D["depot_name"] = D.line_id.map(f2i.depot_name)
@@ -440,13 +441,13 @@ check("duties short on service km = NB2 over_range_service_only",
 print("duties returning after 06:00 (charge outside the window):", int((~D.in_window).sum()), "on lines",
       ", ".join(sorted(D.loc[~D.in_window, "line_id"].unique(), key=lambda s: (len(s), s))))
 print("duties whose next-day pull-out is before 06:00 (window really shorter):", int((D.leave_sec < 6 * 3600).sum()))
-''')
+""")
 
 md(r"""
 ### 2.3 Which duties are electric in each scenario and year
 """)
 
-code(r'''
+code(r"""
 YEARS = list(range(2026, 2036))
 SCEN = [0, 1]
 bev = lys[lys.tech == "BEV"][["line_id", "scenario", "year"]]
@@ -457,7 +458,7 @@ cnt["S0 lines"] = E[E.scenario == 0].groupby("year").line_id.nunique()
 cnt["S1 lines"] = E[E.scenario == 1].groupby("year").line_id.nunique()
 print("electric duties and lines by year (total duties", len(D), ", lines", D.line_id.nunique(), ")")
 print(cnt.fillna(0).astype(int).to_string())
-''')
+""")
 
 md(r"""
 ### 2.4 Charging through the night
@@ -597,7 +598,7 @@ print(S.shape)
 print(S[S.year.isin([2026, 2028, 2030, 2035])].to_string(index=False))
 ''')
 
-code(r'''
+code(r"""
 L = pd.DataFrame(loads).melt(id_vars=["scenario", "year", "depot_name", "time_step"], value_vars=["mw_unmanaged", "mw_managed"],
                              var_name="mode", value_name="mw")
 L["mode"] = L["mode"].str.replace("mw_", "", regex=False)
@@ -621,7 +622,7 @@ for n, df in [("duty_battery.csv", DB), ("depot_hourly_load.csv", L), ("sim_summ
     print(f"saved {(SIM / n).relative_to(BASE)}: {df.shape}")
 check("depot_hourly_load has 2 scenarios x 10 years x 5 depots x 2 modes x all steps", len(L) == 2 * 10 * 5 * 2 * NSTEP, len(L), 2 * 10 * 5 * 2 * NSTEP)
 check("sim_summary has 2 x 10 x 5 rows", len(S) == 100, len(S), 100)
-''')
+""")
 
 md(r"""
 ### 2.6 Duty timeline for the map (`duty_timeline.json`)
@@ -631,7 +632,7 @@ at the end of the trip. The map moves the dot along the shape between departure 
 the year; the map shows them only for lines that are `BEV` in `line_year_state.csv` for the chosen scenario and year.
 """)
 
-code(r'''
+code(r"""
 shape_ids = [f["properties"]["shape_id"] for f in shapes["features"]]
 sidx = {s: i for i, s in enumerate(shape_ids)}
 T = trips.sort_values(["duty_id", "dep_sec"]).copy()
@@ -663,7 +664,7 @@ mb = p.stat().st_size / 1e6
 print(f"saved {p.relative_to(BASE)}: {len(recs)} duties, {sum(len(r['tr']) for r in recs)} trips, {mb:.2f} MB")
 check("duty_timeline.json under 15 MB", mb < 15, round(mb, 2), 15)
 check("duty_timeline.json has every duty", len(recs) == len(D), len(recs), len(D))
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -677,7 +678,7 @@ battery energy of the duties should then equal File 3 `night_energy_mwh` to roun
 unmanaged peak counts duties charging at once, which need not equal peak buses.
 """)
 
-code(r'''
+code(r"""
 s_all, l_all, _ = run_case(D)
 A = pd.DataFrame(s_all).set_index("depot_name")
 A["duties"] = D.groupby("depot_name").size()
@@ -707,9 +708,9 @@ check("window energy = service + depot runs - shortfall - outside window (all de
 gap = (V.sim_managed_mw / V.file3_managed_mw - 1) * 100
 print("\nmanaged peak, simulation vs File 3 (%):", gap.round(1).to_dict())
 print("window energy vs File 3 night energy (%):", ((V.sim_window_mwh / V.file3_night_mwh - 1) * 100).round(1).to_dict())
-''')
+""")
 
-code(r'''
+code(r"""
 # Same comparison in S1 2030, the first year S1 is fully zero-emission (line 145 is hydrogen, so it is not charged).
 s30 = S[(S.scenario == 1) & (S.year == 2030)].set_index("depot_name")
 h2_dep = F2.set_index("line_id").loc["145", "depot_name"]
@@ -722,7 +723,7 @@ print(f"\nhydrogen line 145 sits at {h2_dep}: its File 3 energy is {h2_mwh:.3f} 
 check(f"S1 2030 {h2_dep} gap = minus the hydrogen line", abs(c.loc[h2_dep, "gap_mwh"] + h2_mwh) <= 0.01, c.loc[h2_dep, "gap_mwh"], round(-h2_mwh, 3))
 others = c.drop(index=h2_dep).gap_mwh.abs().max()
 check("S1 2030 other depots: simulated service MWh = File 3", others <= 0.01, others, 0, "largest gap, MWh")
-''')
+""")
 
 md(r"""
 **Sensitivity (supplementary): buses that leave before 06:00.** In the main case every bus may charge until 06:00, as the
@@ -730,7 +731,7 @@ brief's window says. But many duties pull out before 06:00 the next morning. Her
 pull-out (the same duty the next day), still capped at 100 kW. S1 2030, every line electric except the hydrogen line.
 """)
 
-code(r'''
+code(r"""
 rows = []
 b = D[D.duty_id.isin(E.loc[(E.scenario == 1) & (E.year == 2030), "duty_id"])]
 for dep in F3.depot_name:
@@ -748,7 +749,7 @@ SENS["label_own_pullout"] = [lab(a / c) for a, c in zip(SENS.managed_mw_own_pull
 print(SENS.to_string(index=False))
 SENS.to_csv(SIM / "sens_pullout_deadline_S1_2030.csv", index=False)
 print("saved", (SIM / "sens_pullout_deadline_S1_2030.csv").relative_to(BASE), SENS.shape)
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -758,7 +759,7 @@ md(r"""
 2. The number of **flagged duties by line** in S1 2030 (every line electric except the hydrogen line).
 """)
 
-code(r'''
+code(r"""
 s30 = S[(S.scenario == 1) & (S.year == 2030)].copy()
 s30["ratio_managed"] = s30.peak_mw_managed_sim / s30.connection_mw_estimate
 worst = s30.sort_values("ratio_managed", ascending=False).iloc[0]
@@ -781,9 +782,9 @@ fig.tight_layout()
 fig.savefig(SIM / "chart_depot_night_load.png", dpi=150)
 plt.show()
 print("saved", (SIM / "chart_depot_night_load.png").relative_to(BASE))
-''')
+""")
 
-code(r'''
+code(r"""
 b30 = DB[(DB.scenario == 1) & (DB.year == 2030)]
 fl = b30[b30.flag == "short"].groupby(["line_id", "bus_type"]).agg(duties_short=("duty_id", "size"), shortfall_kwh=("shortfall_kwh", "sum")).reset_index()
 fl["duties"] = fl.line_id.map(b30.groupby("line_id").size())
@@ -804,7 +805,7 @@ fig.tight_layout()
 fig.savefig(SIM / "chart_flagged_duties_by_line.png", dpi=150)
 plt.show()
 print("saved", (SIM / "chart_flagged_duties_by_line.png").relative_to(BASE))
-''')
+""")
 
 # =====================================================================================
 md(r"""
@@ -812,7 +813,7 @@ md(r"""
 The numbers below are computed from the tables above; the paragraph that follows reads them.
 """)
 
-code(r'''
+code(r"""
 tot, short = len(b30), int((b30.flag == "short").sum())
 print(f"H1: S1 2030, {short} of {tot} electric duties ({short / tot:.1%}) run short with depot runs; "
       f"{int(D[D.duty_id.isin(b30.duty_id)].short_service_only.sum())} on service km alone.")
@@ -845,7 +846,7 @@ print("H2: first year each depot's simulated peak exceeds its File 3 connection 
 print(FY.to_string(index=False))
 FY.to_csv(SIM / "first_year_over_connection.csv", index=False)
 print("saved", (SIM / "first_year_over_connection.csv").relative_to(BASE), FY.shape)
-''')
+""")
 
 if TEXT.exists():
     md(TEXT.read_text(encoding="utf-8"))
@@ -859,27 +860,29 @@ The mandatory files are not written here (NB2 and NB3 write them; section 1 read
 simulation tables back and print columns, dtypes, row count and the first 10 rows, then the final check count.
 """)
 
-code(r'''
+code(r"""
 for n in ["duty_battery.csv", "depot_hourly_load.csv", "sim_summary.csv"]:
     df = pd.read_csv(SIM / n, dtype={"line_id": str} if n == "duty_battery.csv" else None)
     show(f"handoff/sim/{n}", df)
 tl = json.loads((SIM / "duty_timeline.json").read_text(encoding="utf-8"))
 print("duty_timeline.json:", len(tl["duties"]), "duties | meta keys", list(tl["meta"]), "| first record:")
 print(json.dumps(tl["duties"][0])[:400])
-''')
+""")
 
-code(r'''
+code(r"""
 CHK = pd.DataFrame(RESULTS)
 CHK.to_csv(SIM / "m19_checks.csv", index=False)
 print("all checks in this notebook (M19 + M20):")
 print(CHK.status.value_counts().to_string())
 print("FAIL:", int((CHK.status == "FAIL").sum()), "| SKIPPED:", int((CHK.status == "SKIPPED").sum()))
-''')
+""")
 
 nb = nbformat.v4.new_notebook()
 nb["cells"] = cells
-nb["metadata"] = {"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
-                  "language_info": {"name": "python"}}
+nb["metadata"] = {
+    "kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
+    "language_info": {"name": "python"},
+}
 DST.parent.mkdir(parents=True, exist_ok=True)
 nbformat.write(nb, str(DST))
 print("wrote", DST, len(cells), "cells")

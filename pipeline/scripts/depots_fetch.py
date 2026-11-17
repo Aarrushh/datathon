@@ -7,6 +7,7 @@ Writes OUT_DIR/NAME.<ext> (raw bytes) and, for HTML, OUT_DIR/NAME.txt (visible t
 Appends one row to pipeline/data_raw/depots_fetch_log.csv.
 Nothing downloaded is ever executed.
 """
+
 import csv
 import datetime as dt
 import os
@@ -29,7 +30,22 @@ HEADERS = {
 }
 
 SKIP = {"script", "style", "noscript", "svg", "head"}
-BLOCK = {"p", "div", "br", "li", "tr", "h1", "h2", "h3", "h4", "h5", "td", "th", "article", "section"}
+BLOCK = {
+    "p",
+    "div",
+    "br",
+    "li",
+    "tr",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "td",
+    "th",
+    "article",
+    "section",
+}
 
 
 class TextOnly(HTMLParser):
@@ -67,21 +83,39 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     try:
         r = requests.get(url, headers=HEADERS, timeout=60, allow_redirects=True)
-        status, body, ctype, final = r.status_code, r.content, r.headers.get("Content-Type", ""), r.url
+        status, body, ctype, final = (
+            r.status_code,
+            r.content,
+            r.headers.get("Content-Type", ""),
+            r.url,
+        )
     except Exception as e:  # network failure is recorded, not hidden
         status, body, ctype, final = -1, b"", "error: %s" % type(e).__name__, url
     if status != 200:
         # Some municipal sites refuse the Python TLS client. curl with the same headers is accepted.
         import subprocess
         import tempfile
+
         tmp = os.path.join(tempfile.gettempdir(), "depots_fetch_%d.tmp" % os.getpid())
-        cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", "90", "-o", tmp,
-               "-w", "%{http_code}|%{content_type}|%{url_effective}"]
+        cmd = [
+            "curl",
+            "-sS",
+            "-L",
+            "--compressed",
+            "--max-time",
+            "90",
+            "-o",
+            tmp,
+            "-w",
+            "%{http_code}|%{content_type}|%{url_effective}",
+        ]
         for k, v in HEADERS.items():
             cmd += ["-H", "%s: %s" % (k, v)]
         cmd.append(url)
         try:
-            out = subprocess.run(cmd, capture_output=True, text=True, timeout=120).stdout.strip()
+            out = subprocess.run(
+                cmd, capture_output=True, text=True, timeout=120
+            ).stdout.strip()
             code, ctype2, final2 = (out.split("|") + ["", ""])[:3]
             if code.isdigit():
                 status, ctype, final = int(code), ctype2, final2
@@ -117,16 +151,35 @@ def main():
                 text = ""
             with open(os.path.join(out_dir, name + ".txt"), "w", encoding="utf-8") as f:
                 f.write(text)
-    log = os.path.join(os.path.dirname(os.path.abspath(out_dir.rstrip("/\\"))), "depots_fetch_log.csv")
+    log = os.path.join(
+        os.path.dirname(os.path.abspath(out_dir.rstrip("/\\"))), "depots_fetch_log.csv"
+    )
     new = not os.path.exists(log)
     with open(log, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
-            w.writerow(["accessed_utc", "url", "final_url", "http_status", "content_type", "bytes", "saved_as"])
-        w.writerow([
-            dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), url, final, status, ctype,
-            len(body), raw_path if status == 200 else "",
-        ])
+            w.writerow(
+                [
+                    "accessed_utc",
+                    "url",
+                    "final_url",
+                    "http_status",
+                    "content_type",
+                    "bytes",
+                    "saved_as",
+                ]
+            )
+        w.writerow(
+            [
+                dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                url,
+                final,
+                status,
+                ctype,
+                len(body),
+                raw_path if status == 200 else "",
+            ]
+        )
     print(status, len(body), ctype, raw_path if status == 200 else "NOT SAVED")
 
 

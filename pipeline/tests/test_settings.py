@@ -1,4 +1,5 @@
 """Tests of load_settings: the one set of settings, the same for every caller."""
+
 from pipeline.settings import load_settings
 
 NAMES = {
@@ -30,7 +31,14 @@ NAMES = {
     "ARTICULATED_RULE",
     "OPPORTUNITY_RULE",
 }
-BUS_VALUES = {"bus_type", "name", "kwh_per_km", "range_km", "price_eur", "cng_kg_per_km"}
+BUS_VALUES = {
+    "bus_type",
+    "name",
+    "kwh_per_km",
+    "range_km",
+    "price_eur",
+    "cng_kg_per_km",
+}
 
 
 def test_settings_hold_exactly_the_agreed_names():
@@ -46,7 +54,10 @@ def test_calculated_totals_are_not_settings():
 
 def test_both_bus_types_have_every_brief_value():
     bus_types = load_settings()["BUS_TYPES"]
-    assert {bus["bus_type"] for bus in bus_types.values()} == {"Standard", "Articulated"}
+    assert {bus["bus_type"] for bus in bus_types.values()} == {
+        "Standard",
+        "Articulated",
+    }
     for bus in bus_types.values():
         assert set(bus) == BUS_VALUES
         assert all(bus[name] > 0 for name in BUS_VALUES - {"bus_type", "name"})
@@ -54,8 +65,14 @@ def test_both_bus_types_have_every_brief_value():
 
 def test_both_co2_factors_are_numbers():
     settings = load_settings()
-    assert isinstance(settings["ELEC_TCO2_PER_MWH"], float) and settings["ELEC_TCO2_PER_MWH"] > 0
-    assert isinstance(settings["CNG_KGCO2_PER_KG"], float) and settings["CNG_KGCO2_PER_KG"] > 0
+    assert (
+        isinstance(settings["ELEC_TCO2_PER_MWH"], float)
+        and settings["ELEC_TCO2_PER_MWH"] > 0
+    )
+    assert (
+        isinstance(settings["CNG_KGCO2_PER_KG"], float)
+        and settings["CNG_KGCO2_PER_KG"] > 0
+    )
 
 
 def test_every_raw_file_has_a_saved_copy_and_a_public_address():

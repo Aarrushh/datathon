@@ -4,23 +4,36 @@ Every script and notebook calls load_settings(); there is no other source of set
 To run the same code for another city, change this file only.
 Nothing here reads data or calculates a result (groundwork/rules.md, R-13).
 """
+
 import copy
 
 # ---- city and reference day ----------------------------------------------------------------
 CITY = "Madrid"
 OPERATOR = "EMT Madrid"
-GTFS_DATE = "20261118"  # Wed 18 Nov 2026: regular working Wednesday inside the feed validity
+GTFS_DATE = (
+    "20261118"  # Wed 18 Nov 2026: regular working Wednesday inside the feed validity
+)
 SUPPLY_DATE = "2026-09-30"  # Wed 30 Sep 2026: latest published regular winter Wednesday of the supply data
 SUPPLY_DATE_RULE = (
     "latest date in the supply file with the same weekday as GTFS_DATE and, in EMT's operation calendar, "
     "day type LA, season IV and no 'BBB' flag"
 )
 BASELINE_DATE = "2025-12-31"  # fleet baseline used by File 1 and File 4
-HISTORY_YEARS = [2020, 2021, 2022, 2023, 2024, 2025]  # year-ends for the zero-emission history
+HISTORY_YEARS = [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+]  # year-ends for the zero-emission history
 
 # ---- raw files: (saved copy under the raw-data folder, public URL it came from) ------------
 RAW_FILES = {
-    "gtfs": ("emt_gtfs/transitemt.zip", "https://servicios.emtmadrid.es:8443/gtfs/transitemt.zip"),
+    "gtfs": (
+        "emt_gtfs/transitemt.zip",
+        "https://servicios.emtmadrid.es:8443/gtfs/transitemt.zip",
+    ),
     "supply": (
         "emt_supply/2026busoferta.zip",
         "https://datos.emtmadrid.es/dataset/03c64a21-3ee8-461a-9f9a-cb4c727a41be/resource/678433fc-174c-4575-a5f0-d16852994624/download/2026busoferta.zip",
@@ -98,13 +111,21 @@ PUBLISHED = {
 
 # ---- cleaning thresholds -------------------------------------------------------------------
 MADRID_BBOX = (40.25, 40.60, -3.95, -3.45)  # lat_min, lat_max, lon_min, lon_max
-DIST_MISMATCH_PCT = 5  # flag shapes where GTFS distance and real geometry differ by more than 5 %
-PEAK_GAP_PCT = 30  # flag lines where timetable peak and official peak differ by more than 30 %
+DIST_MISMATCH_PCT = (
+    5  # flag shapes where GTFS distance and real geometry differ by more than 5 %
+)
+PEAK_GAP_PCT = (
+    30  # flag lines where timetable peak and official peak differ by more than 30 %
+)
 TEMPORARY_LINE_GROUPS = ["171"]  # grpLin of the short-lived services in linesemt.csv
 
 # ---- brief rule: keep every active line ----------------------------------------------------
-EXCLUDE_NO_OFFICIAL_PEAK = False  # keep lines without a supply record and proxy their peak buses
-NO_SUPPLY_PEAK_PROXY = "timetable peak from GTFS blocks (most blocks in service at the same moment)"
+EXCLUDE_NO_OFFICIAL_PEAK = (
+    False  # keep lines without a supply record and proxy their peak buses
+)
+NO_SUPPLY_PEAK_PROXY = (
+    "timetable peak from GTFS blocks (most blocks in service at the same moment)"
+)
 
 # ---- rules for the bus type and the charging strategy --------------------------------------
 ARTICULATED_RULE = {

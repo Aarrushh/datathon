@@ -9,6 +9,7 @@ JSON to OUT_DIR/eea_figure_country_level.json and, when a year-by-country table 
 inside it, prints the rows for Finland, Germany, Belgium, France and Spain.
 The JSON is treated as data only.
 """
+
 import datetime as dt
 import hashlib
 import json
@@ -49,11 +50,17 @@ def main():
     data = None
     for url in (BASE + "/++api++" + PATH, BASE + "/api/SITE" + PATH, BASE + PATH):
         try:
-            r = requests.get(url, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=90)
+            r = requests.get(
+                url,
+                headers={"User-Agent": UA, "Accept": "application/json"},
+                timeout=90,
+            )
         except Exception as e:
             tried.append((url, repr(e)[:120]))
             continue
-        tried.append((url, r.status_code, r.headers.get("content-type"), len(r.content)))
+        tried.append(
+            (url, r.status_code, r.headers.get("content-type"), len(r.content))
+        )
         if r.status_code == 200 and "json" in (r.headers.get("content-type") or ""):
             data = r.json()
             raw = r.content
@@ -67,15 +74,31 @@ def main():
     out = os.path.join(out_dir, "eea_figure_country_level.json")
     with open(out, "wb") as f:
         f.write(raw)
-    print("saved", out, len(raw), hashlib.sha256(raw).hexdigest(),
-          dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "from", used)
+    print(
+        "saved",
+        out,
+        len(raw),
+        hashlib.sha256(raw).hexdigest(),
+        dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "from",
+        used,
+    )
     for k in ("title", "effective", "modified", "created", "description"):
         print(k, "=", str(data.get(k))[:300])
     for path, tab in walk(data):
         if "Countries" in tab and isinstance(tab["Countries"], list):
             names = tab["Countries"]
             years = sorted(k for k in tab if k.isdigit())
-            print("table at", path, "| countries", len(names), "| years", years[0], "to", years[-1])
+            print(
+                "table at",
+                path,
+                "| countries",
+                len(names),
+                "| years",
+                years[0],
+                "to",
+                years[-1],
+            )
             for c in WANT:
                 if c in names or ("<b>%s</b>" % c) in names:
                     i = names.index(c) if c in names else names.index("<b>%s</b>" % c)

@@ -6,6 +6,7 @@ Usage:
 Saves every raw response in OUT_DIR. Prints candidates so a person can pick the right one.
 No account or key is used. One request per second, generic User-Agent.
 """
+
 import json
 import os
 import sys
@@ -13,7 +14,10 @@ import time
 
 import requests
 
-UA = {"User-Agent": "depot-geocode-research/1.0 (academic use)", "Accept-Language": "es"}
+UA = {
+    "User-Agent": "depot-geocode-research/1.0 (academic use)",
+    "Accept-Language": "es",
+}
 
 QUERIES = {
     "Carabanchel": [
@@ -69,42 +73,78 @@ def main():
             try:
                 r = requests.get(
                     "https://nominatim.openstreetmap.org/search",
-                    params={"q": q, "format": "jsonv2", "addressdetails": 1, "limit": 5, "countrycodes": "es"},
-                    headers=UA, timeout=60,
+                    params={
+                        "q": q,
+                        "format": "jsonv2",
+                        "addressdetails": 1,
+                        "limit": 5,
+                        "countrycodes": "es",
+                    },
+                    headers=UA,
+                    timeout=60,
                 )
                 data = r.json() if r.status_code == 200 else []
             except Exception as e:
                 print(depot, "| query failed:", type(e).__name__)
                 data = []
-            name = "nominatim_%s_%d.json" % (depot.replace(" ", "_").replace("í", "i"), k)
+            name = "nominatim_%s_%d.json" % (
+                depot.replace(" ", "_").replace("í", "i"),
+                k,
+            )
             with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
-                json.dump({"query": q, "results": data}, f, ensure_ascii=False, indent=1)
+                json.dump(
+                    {"query": q, "results": data}, f, ensure_ascii=False, indent=1
+                )
             print("==", depot, "|", q)
             for d in data:
                 a = d.get("address", {})
-                print("   %.6f, %.6f | %s/%s | %s | cp %s | %s | %s" % (
-                    float(d["lat"]), float(d["lon"]), d.get("category"), d.get("type"),
-                    d.get("display_name", "")[:110], a.get("postcode"), a.get("quarter") or a.get("suburb"),
-                    a.get("city_district") or a.get("city"),
-                ))
+                print(
+                    "   %.6f, %.6f | %s/%s | %s | cp %s | %s | %s"
+                    % (
+                        float(d["lat"]),
+                        float(d["lon"]),
+                        d.get("category"),
+                        d.get("type"),
+                        d.get("display_name", "")[:110],
+                        a.get("postcode"),
+                        a.get("quarter") or a.get("suburb"),
+                        a.get("city_district") or a.get("city"),
+                    )
+                )
             time.sleep(1.2)
-    for url in ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"):
+    for url in (
+        "https://overpass-api.de/api/interpreter",
+        "https://overpass.kumi.systems/api/interpreter",
+    ):
         try:
             r = requests.post(url, data={"data": OVERPASS}, headers=UA, timeout=120)
             if r.status_code != 200:
                 print("overpass", url, r.status_code)
                 continue
             data = r.json()
-            with open(os.path.join(out_dir, "overpass_bus_depots_madrid.json"), "w", encoding="utf-8") as f:
+            with open(
+                os.path.join(out_dir, "overpass_bus_depots_madrid.json"),
+                "w",
+                encoding="utf-8",
+            ) as f:
                 json.dump(data, f, ensure_ascii=False, indent=1)
             print("== Overpass elements:", len(data.get("elements", [])))
             for el in data.get("elements", []):
                 c = el.get("center") or {"lat": el.get("lat"), "lon": el.get("lon")}
                 t = el.get("tags", {})
-                print("   %s/%s | %.6f, %.6f | name=%s | operator=%s | landuse=%s amenity=%s" % (
-                    el["type"], el["id"], c["lat"], c["lon"], t.get("name"), t.get("operator"),
-                    t.get("landuse"), t.get("amenity"),
-                ))
+                print(
+                    "   %s/%s | %.6f, %.6f | name=%s | operator=%s | landuse=%s amenity=%s"
+                    % (
+                        el["type"],
+                        el["id"],
+                        c["lat"],
+                        c["lon"],
+                        t.get("name"),
+                        t.get("operator"),
+                        t.get("landuse"),
+                        t.get("amenity"),
+                    )
+                )
             break
         except Exception as e:
             print("overpass failed", url, type(e).__name__)

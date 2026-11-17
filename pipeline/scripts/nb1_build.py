@@ -5,6 +5,7 @@ Cells that still work are copied (some with small, asserted text replacements);
 new cells are added for the Gate B tasks (T1-T6, T10, M1-M7).
 Run:  pipeline/.venv/Scripts/python.exe -I pipeline/scripts/nb1_build.py
 """
+
 from pathlib import Path
 import nbformat
 
@@ -70,7 +71,7 @@ from the current folder to the folder named `pipeline`. Everything else is a set
 The cell saves the settings to `handoff/params.json`.
 """)
 
-code(r'''
+code(r"""
 # ---- 0a. locate the data folder ----------------------------------------------------
 import os, sys, json
 from pathlib import Path
@@ -183,7 +184,7 @@ with open(HANDOFF / "params.json", "w", encoding="utf-8") as fh:
     json.dump(PARAMS, fh, indent=1, ensure_ascii=False)
 print("settings saved -> handoff/params.json |", len(PARAMS), "entries")
 print(f"{CITY} ({OPERATOR}) | timetable date {GTFS_DATE} | supply date {SUPPLY_DATE} | fleet baseline {BASELINE_DATE}")
-''')
+""")
 
 md(r"""
 ## 1. Get the data
@@ -192,7 +193,7 @@ Only if that copy is missing is it downloaded from its public URL. The cell prin
 Warning: the EMT feed rolls forward; a fresh download after 18 Nov 2026 will not contain the reference date.
 """)
 
-code(r'''
+code(r"""
 import zipfile, io, warnings, requests
 import numpy as np, pandas as pd
 warnings.filterwarnings("ignore")
@@ -238,7 +239,7 @@ def read_csv(src, **kw):
 z = zipfile.ZipFile(paths["gtfs"])
 g = {n.split("/")[-1][:-4]: read_csv(z.open(n), encoding="utf-8-sig") for n in z.namelist() if n.endswith(".txt")}
 for n, df in g.items(): print(f"GTFS {n:15s} {len(df):>10,} rows  {list(df.columns)}")
-''')
+""")
 
 # 2. cleaning (kept as is)
 md(O[5])
@@ -274,31 +275,41 @@ Justification (research/reference_day.md, Gate A):
 
 # 4. distances (kept)
 md(O[9])
-code(patched(O[10], ('day.loc[m, "shape_id"].map(shape_geo_km);', 'day.loc[m, "shape_id"].map(shape_geo_km).astype(float);  # astype: pandas 3 fix')))
+code(
+    patched(
+        O[10],
+        (
+            'day.loc[m, "shape_id"].map(shape_geo_km);',
+            'day.loc[m, "shape_id"].map(shape_geo_km).astype(float);  # astype: pandas 3 fix',
+        ),
+    )
+)
 
 # 5. duties and supply
 md(O[11])
 c12 = patched(
     O[12],
     ('sp = paths["supply"]\n', 'sp = str(paths["supply"])\n'),
-    ('if SUPPLY_DATE == "auto":\n'
-     '    gd = pd.Timestamp(GTFS_DATE).strftime("%Y-%m-%d")\n'
-     '    if gd in set(sup.FechaSer):\n'
-     '        SUPPLY_DATE = gd\n'
-     '    else:\n'
-     '        dts = pd.to_datetime(pd.Series(sup.FechaSer.unique()))\n'
-     '        ok = dts[(dts.dt.dayofweek == pd.Timestamp(GTFS_DATE).dayofweek) & ~dts.dt.month.isin([7, 8])]\n'
-     '        SUPPLY_DATE = ok.max().strftime("%Y-%m-%d")\n'
-     '    print("SUPPLY_DATE ->", SUPPLY_DATE, "(same day as GTFS)" if SUPPLY_DATE == gd else "(GTFS date not covered by supply file)")\n',
-     '# check the chosen SUPPLY_DATE against the rule in Settings (EMT calendar test added at Gate A)\n'
-     'gd = pd.Timestamp(GTFS_DATE).strftime("%Y-%m-%d")\n'
-     'if gd in set(sup.FechaSer):\n'
-     '    print("supply file covers the timetable date itself:", gd, "-> consider SUPPLY_DATE = GTFS date")\n'
-     'cand = [d for d in sorted(sup.FechaSer.unique()) if pd.Timestamp(d).dayofweek == pd.Timestamp(GTFS_DATE).dayofweek\n'
-     '        and d in calE.index and calE.loc[d, "TipoDiaEs"] == "LA" and calE.loc[d, "TemporadaTG"] == "IV" and calE.loc[d, "Clima"] != "BBB"]\n'
-     'print("dates passing the rule (last 4):", cand[-4:])\n'
-     'print("rule picks", cand[-1], "| setting", SUPPLY_DATE, "->", "PASS" if cand[-1] == SUPPLY_DATE else "CHECK: rule and setting differ")\n'
-     'if cand[-1] != SUPPLY_DATE: log("supply", SUPPLY_DATE, f"rule picks {cand[-1]}", "kept the setting; review")\n'),
+    (
+        'if SUPPLY_DATE == "auto":\n'
+        '    gd = pd.Timestamp(GTFS_DATE).strftime("%Y-%m-%d")\n'
+        "    if gd in set(sup.FechaSer):\n"
+        "        SUPPLY_DATE = gd\n"
+        "    else:\n"
+        "        dts = pd.to_datetime(pd.Series(sup.FechaSer.unique()))\n"
+        "        ok = dts[(dts.dt.dayofweek == pd.Timestamp(GTFS_DATE).dayofweek) & ~dts.dt.month.isin([7, 8])]\n"
+        '        SUPPLY_DATE = ok.max().strftime("%Y-%m-%d")\n'
+        '    print("SUPPLY_DATE ->", SUPPLY_DATE, "(same day as GTFS)" if SUPPLY_DATE == gd else "(GTFS date not covered by supply file)")\n',
+        "# check the chosen SUPPLY_DATE against the rule in Settings (EMT calendar test added at Gate A)\n"
+        'gd = pd.Timestamp(GTFS_DATE).strftime("%Y-%m-%d")\n'
+        "if gd in set(sup.FechaSer):\n"
+        '    print("supply file covers the timetable date itself:", gd, "-> consider SUPPLY_DATE = GTFS date")\n'
+        "cand = [d for d in sorted(sup.FechaSer.unique()) if pd.Timestamp(d).dayofweek == pd.Timestamp(GTFS_DATE).dayofweek\n"
+        '        and d in calE.index and calE.loc[d, "TipoDiaEs"] == "LA" and calE.loc[d, "TemporadaTG"] == "IV" and calE.loc[d, "Clima"] != "BBB"]\n'
+        'print("dates passing the rule (last 4):", cand[-4:])\n'
+        'print("rule picks", cand[-1], "| setting", SUPPLY_DATE, "->", "PASS" if cand[-1] == SUPPLY_DATE else "CHECK: rule and setting differ")\n'
+        'if cand[-1] != SUPPLY_DATE: log("supply", SUPPLY_DATE, f"rule picks {cand[-1]}", "kept the setting; review")\n',
+    ),
 )
 code(c12)
 
@@ -310,7 +321,7 @@ production-based, held constant. Read from the frozen REE API response in `data_
 **CNG (mandatory):** the latest MITECO factor for CNG buses, in kg CO2e per kg of gas, read from the Gate A evidence table.
 If the CNG factor is missing the notebook stops; it never assumes one.
 """)
-code(r'''
+code(r"""
 ELEC_FACTOR, ELEC_TAG = ELEC_TCO2_PER_MWH, "V (set manually)"
 if ELEC_FACTOR is None:
     try:
@@ -347,7 +358,7 @@ for k, b in BUS_TYPES.items():
           f"BEV {b['kwh_per_km']} kWh/km / {GRID_EFF} x {ELEC_FACTOR:.5f} = {b['kwh_per_km']/GRID_EFF*ELEC_FACTOR:.4f} kg CO2e/km")
 print("\nother factors in the evidence table (not used in mandatory outputs):")
 print(ef[["factor", "value", "unit", "class"]].iloc[1:6].to_string(index=False))
-''')
+""")
 
 # 7. line table
 md(r"""
@@ -359,25 +370,31 @@ The two bus-type columns (`std12_*`, `art18_*`) are kept from the team notebook 
 """)
 c16 = patched(
     O[16],
-    ('L["line_type"] = np.select([n.str.match(r"^N\\d|^NC\\d"), n.isin(list("AFGHU")), n == "203",\n'
-     '                            n.str.match(r"^SE|^SC|^S\\d")], ["night", "university", "airport", "special"], "day")\n',
-     'L["line_type"] = np.select([n.str.match(r"^N\\d|^NC\\d"), n.isin(list("AFGHU")), n == "203",\n'
-     '                            n.str.match(r"^SE|^SC|^S\\d")], ["night", "university", "airport", "special"], "day")\n'
-     '# EMT line group (grpLin) from the lines file: group 171 = temporary services (P)\n'
-     'lf = read_csv(paths["lines"]).sort_values("dateIni").drop_duplicates("line", keep="last").set_index("line")\n'
-     'L["grp_lin"] = L.index.map(lf.grpLin)\n'
-     'L.loc[L.grp_lin.isin(TEMPORARY_LINE_GROUPS), "line_type"] = "temporary"\n'
-     'print("line types:", L.line_type.value_counts().to_dict(), "| lines without an EMT group:", int(L.grp_lin.isna().sum()))\n'),
-    ('f"V official supply {SUPPLY_DATE}", f"D GTFS blocks {GTFS_DATE}")',
-     'f"V official supply, max over hour bands {SUPPLY_DATE}", f"P timetable peak from GTFS blocks {GTFS_DATE} (no supply record)")'),
-    ('    print(f"excluded {len(drop)} lines without official peak: {drop.route_short_name.tolist()}")\n',
-     '    print(f"excluded {len(drop)} lines without official peak: {drop.route_short_name.tolist()}")\n'
-     'else:\n'
-     '    keep = L[L.flag_no_official_peak]\n'
-     '    for rid, r in keep.iterrows():\n'
-     '        log("lines", f"{rid} ({r.route_short_name})", f"no supply record on {SUPPLY_DATE}", "KEPT; peak_buses = timetable peak (P)")\n'
-     '    print(f"lines kept without a supply record ({len(keep)}), peak_buses from the timetable peak (P):")\n'
-     '    print(keep[["route_short_name", "route_long_name", "trips_day", "daily_service_km", "peak_buses_timetable"]].to_string())\n'),
+    (
+        'L["line_type"] = np.select([n.str.match(r"^N\\d|^NC\\d"), n.isin(list("AFGHU")), n == "203",\n'
+        '                            n.str.match(r"^SE|^SC|^S\\d")], ["night", "university", "airport", "special"], "day")\n',
+        'L["line_type"] = np.select([n.str.match(r"^N\\d|^NC\\d"), n.isin(list("AFGHU")), n == "203",\n'
+        '                            n.str.match(r"^SE|^SC|^S\\d")], ["night", "university", "airport", "special"], "day")\n'
+        "# EMT line group (grpLin) from the lines file: group 171 = temporary services (P)\n"
+        'lf = read_csv(paths["lines"]).sort_values("dateIni").drop_duplicates("line", keep="last").set_index("line")\n'
+        'L["grp_lin"] = L.index.map(lf.grpLin)\n'
+        'L.loc[L.grp_lin.isin(TEMPORARY_LINE_GROUPS), "line_type"] = "temporary"\n'
+        'print("line types:", L.line_type.value_counts().to_dict(), "| lines without an EMT group:", int(L.grp_lin.isna().sum()))\n',
+    ),
+    (
+        'f"V official supply {SUPPLY_DATE}", f"D GTFS blocks {GTFS_DATE}")',
+        'f"V official supply, max over hour bands {SUPPLY_DATE}", f"P timetable peak from GTFS blocks {GTFS_DATE} (no supply record)")',
+    ),
+    (
+        '    print(f"excluded {len(drop)} lines without official peak: {drop.route_short_name.tolist()}")\n',
+        '    print(f"excluded {len(drop)} lines without official peak: {drop.route_short_name.tolist()}")\n'
+        "else:\n"
+        "    keep = L[L.flag_no_official_peak]\n"
+        "    for rid, r in keep.iterrows():\n"
+        '        log("lines", f"{rid} ({r.route_short_name})", f"no supply record on {SUPPLY_DATE}", "KEPT; peak_buses = timetable peak (P)")\n'
+        '    print(f"lines kept without a supply record ({len(keep)}), peak_buses from the timetable peak (P):")\n'
+        '    print(keep[["route_short_name", "route_long_name", "trips_day", "daily_service_km", "peak_buses_timetable"]].to_string())\n',
+    ),
 )
 code(c16)
 
@@ -388,7 +405,7 @@ The EMT ridership file gives passengers **per line, per day and per hour band** 
 is supported directly. We use the same date as the supply data (`SUPPLY_DATE`), because the reference date itself is not yet published.
 These are boardings per line (a transfer counts once on each line). Class **D**. Lines missing from the file keep an empty value.
 """)
-code(r'''
+code(r"""
 rid = pd.read_csv(paths["ridership"], sep=";", dtype={"Fecha": str, "Linea": str, "Franja": str})
 rid.columns = rid.columns.str.strip()
 rid["Linea"] = rid.Linea.str.strip()
@@ -406,7 +423,7 @@ for rid_, r in L[~cov].iterrows(): log("ridership", f"{rid_} ({r.route_short_nam
 L["pax_per_peak_bus"] = L.daily_passengers / L.peak_buses_used
 print("\nbusiest lines by passengers per peak bus (all line types):")
 print(L.sort_values("pax_per_peak_bus", ascending=False)[["route_short_name", "line_type", "daily_passengers", "peak_buses_used", "pax_per_peak_bus"]].head(10).round(0).to_string())
-''')
+""")
 
 md(r"""
 ## 9. Fleet baseline on 31 Dec 2025 (T5)
@@ -415,7 +432,7 @@ Technology and size are decoded with the portal's data dictionary (fuelType EL, 
 codes at the same time (the five plug-in CNG hybrids of 2012, coded both EL and GN until 2023) counts as `other`, not zero-emission.
 Age = years from the vehicle's first entry in the register (same id, make and model) to the baseline date. File 1 and File 4 both use this table.
 """)
-code(r'''
+code(r"""
 v = read_csv(paths["fleet"])
 raw = len(v)
 v = v.drop_duplicates(); log("vehicles", "-", f"{raw-len(v)} exact duplicate rows", "dropped")
@@ -462,14 +479,14 @@ print(pd.crosstab(pd.to_datetime(s25.entry).dt.year, s25.technology).T.to_string
 FB = (s25.reset_index().groupby(["trade", "model", "technology", "size"]).agg(units_end_2025=("vehicleId", "size"),
       capacity=("capacity", "median"), mean_age_years=("age_years", "mean")).reset_index().sort_values("units_end_2025", ascending=False))
 print("\nbaseline by make and model (top 10):"); print(FB.head(10).round(1).to_string(index=False))
-''')
+""")
 
 md(r"""
 ### 9b. Reconcile the baseline with EMT's published totals
 The published figures come from `research/fleet_published_totals.csv` (each with source and quote). Differences are printed with the reason
 recorded by the Gate A research.
 """)
-code(r'''
+code(r"""
 pub = pd.read_csv(RESEARCH / RESEARCH_FILES["fleet_published"], dtype=str)
 ours = {"total_buses": len(s25), "electric": int((s25.technology == "battery-electric").sum()),
         "hydrogen": int((s25.technology == "hydrogen").sum()), "cng": int((s25.technology == "CNG").sum())}
@@ -487,14 +504,14 @@ for _, r in pub[pub.as_of_date == BASELINE_DATE].iterrows():
     print(f" - {r.source_name[:55]}: {str(r.notes)[:260]}")
 print("\nreading: the register count (2,210) equals the Carta de Servicios figure exactly; the accounts note counts buses owned (+29);"
       " the web page's 2,150 is the count after 60 CNG retirements in Jan-Mar 2026.")
-''')
+""")
 
 md(r"""
 ## 10. Fleet history 2020-2025 and the unadjusted S0 pace (T6)
 Zero-emission stock = battery-electric + hydrogen buses active at each year-end, same rule as the baseline.
 Unadjusted S0 pace = (ZE stock end-2025 - ZE stock end-2020) / 5. The adjusted pace is built in NB2.
 """)
-code(r'''
+code(r"""
 hist = []
 for y in HISTORY_YEARS:
     s = stock(f"{y}-12-31")
@@ -519,14 +536,14 @@ print(f"alternative if the {hyb20} plug-in CNG hybrids (coded EL and GN) were co
 print(f"for comparison, the team notebook rule (one row per vehicleId+dateIni) gave 76.2; research/s0_pace_options.csv uses 76")
 print(f"active fleet on {SUPPLY_DATE} (supply date): {len(stock(SUPPLY_DATE)):,} buses, "
       f"articulated {int((stock(SUPPLY_DATE)['size']=='articulated').sum())}")
-''')
+""")
 
 md(r"""
 ## 11. Zero-emission lines at the baseline
 Lines that EMT names as fully zero-emission on 31 Dec 2025 (`research/ze_lines_2025.csv`: 45 battery-electric lines from EMT/City press notes,
 plus line 145 on hydrogen). Joined on the feed's `route_id`. Only these lines may later get electrification year 2025 in File 2.
 """)
-code(r'''
+code(r"""
 zl = pd.read_csv(RESEARCH / RESEARCH_FILES["ze_lines"], dtype=str)
 zl["route_id"] = zl.route_id.str.strip()
 L["ze_at_baseline"] = L.index.isin(zl.route_id)
@@ -534,7 +551,7 @@ L["ze_technology"] = L.index.map(zl.set_index("route_id").technology)
 print(f"ZE lines in the research table: {len(zl)} | matched to reference-day lines: {int(L.ze_at_baseline.sum())}")
 print("not matched:", zl.loc[~zl.route_id.isin(L.index), ["line_id", "route_id"]].values.tolist())
 print("class counts in the table:", zl["class"].value_counts().to_dict(), "| technology:", zl.technology.value_counts().to_dict())
-''')
+""")
 
 md(r"""
 ## 12. Bus size per line (M4)
@@ -547,7 +564,7 @@ then given to the busiest day lines (passengers per peak bus), tagged **P**, unt
   temporary Metro L6 replacement and the fleet-level row.
 - **Never articulated by proxy:** zero-emission lines (no articulated electric bus existed on 31 Dec 2025), night, university, airport and temporary lines.
 """)
-code(r'''
+code(r"""
 art = pd.read_csv(RESEARCH / RESEARCH_FILES["articulated_lines"], dtype=str).fillna("")
 assert L.route_short_name.is_unique, "public line codes must be unique"
 code2route = L.reset_index().set_index("route_short_name").route_id
@@ -593,7 +610,7 @@ print(f"\nCHECK implied articulated peak buses <= articulated stock: {art_peak} 
 print(f"CHECK implied articulated peak buses <= in-service cap:    {art_peak} <= {art_cap} -> {'PASS' if art_peak <= art_cap else 'FAIL'}")
 print("bus_type counts:", L.bus_type.value_counts().to_dict(), "| evidence class:", L.bus_type_evidence.str[0].value_counts().to_dict())
 print(L.loc[L.bus_type == "Articulated", ["route_short_name", "peak_buses_used", "daily_passengers", "bus_type_evidence"]].to_string())
-''')
+""")
 
 md(r"""
 ## 13. Vehicle duties as tables (M3) and terminal layovers
@@ -602,7 +619,7 @@ Each `block_id` is one bus's working day in the timetable (2,106 blocks on the r
 Duty km is passenger-service km only: the feed has no empty trips to and from the depot.
 Layover = the gap between the arrival of one trip and the departure of the next trip in the same duty (used by the Opportunity rule).
 """)
-code(r'''
+code(r"""
 okt = day[~bad_t].copy()
 okt["line_id"] = okt.route_id.map(routes.route_short_name)
 i0 = std.groupby("trip_id").seq.idxmin(); i1 = std.groupby("trip_id").seq.idxmax()
@@ -636,7 +653,7 @@ lay = okt.groupby("route_id").agg(layover_h=("usable_min", lambda x: x.sum() / 6
 L = L.join(lay)
 print(f"gaps between trips: {okt.gap_min.notna().sum():,} | usable ({o['layover_min_minutes']}-{o['layover_max_minutes']} min): {int(use.sum()):,} "
       f"| median usable gap {okt.loc[use, 'gap_min'].median():.1f} min")
-''')
+""")
 
 md(r"""
 ## 14. Energy and charging strategy (M5), exactly per the brief
@@ -699,7 +716,7 @@ md(r"""
 `co2_avoided_t_year = daily_km x 365 x (CNG kg/km x CNG factor) / 1000 - daily_km x 365 x (kWh/km / 0.90 x electricity factor) / 1000`,
 with the consumption of the line's `bus_type`, for every line whatever its charging strategy.
 """)
-code(r'''
+code(r"""
 cng = L.bus_type.map(lambda t: BUS_TYPES[TYPE_KEY[t]]["cng_kg_per_km"])
 L["cng_t_year"] = L.daily_km * SERVICE_DAYS_PER_YEAR * cng * CNG_KGCO2_PER_KG / 1000
 L["bev_t_year"] = L.daily_km * SERVICE_DAYS_PER_YEAR * kwh / GRID_EFF * ELEC_FACTOR / 1000      # t/MWh = kg/kWh
@@ -710,14 +727,14 @@ print(f"avoided per line: min {L.co2_avoided_t_year.min():.1f}, median {L.co2_av
 print(f"CHECK every line has a positive value: {'PASS' if (L.co2_avoided_t_year > 0).all() else 'FAIL'} ({int((L.co2_avoided_t_year > 0).sum())} of {len(L)})")
 print(f"avoided on lines already zero-emission at baseline: {L.loc[L.ze_at_baseline, 'co2_avoided_t_year'].sum():,.0f} t/yr (brief: computed for all lines)")
 print(L.sort_values("co2_avoided_t_year", ascending=False)[["route_short_name", "bus_type", "daily_km", "co2_avoided_t_year"]].head(8).round(1).to_string())
-''')
+""")
 
 md(r"""
 ## 16. Terminals and flags
 Terminal A and B = the most frequent first and last stop of the line's main trips (direction 0 if it exists). Used by NB2 for the depot allocation.
 `flags` lists, per line, every warning raised in this notebook (separated by `;`).
 """)
-code(r'''
+code(r"""
 okt["dir_rank"] = okt.direction_id.map(lambda d: 0 if d == "0" else 1)
 md0 = okt[okt.dir_rank == okt.groupby("route_id").dir_rank.transform("min")]
 ta = md0.groupby("route_id").first_stop.agg(lambda x: x.value_counts().index[0])
@@ -735,13 +752,13 @@ FLAGS = {"no_official_peak": L.flag_no_official_peak, "peak_gap_gt30pct": L.flag
 F = pd.DataFrame(FLAGS).fillna(False).astype(bool)
 L["flags"] = F.apply(lambda r: ";".join(F.columns[r.values]) or "none", axis=1)
 print("flag counts:", F.sum().to_dict())
-''')
+""")
 
 md(r"""
 ## 17. Checks and tests (M7)
 ### 17a. Reconcile with EMT's published figures
 """)
-code(r'''
+code(r"""
 yr_km = L.daily_km.sum() * SERVICE_DAYS_PER_YEAR
 print(f"daily km x 365 = {L.daily_km.sum():,.1f} x 365 = {yr_km:,.0f} km | EMT 2025 published {PUBLISHED['annual_km_2025']:,.0f} km "
       f"-> ratio {yr_km/PUBLISHED['annual_km_2025']:.3f}  [{PUBLISHED['source']}]")
@@ -764,7 +781,7 @@ print(f"fleet: baseline {len(s25):,} vs published {PUBLISHED['fleet_2025_12_31']
 print(f"sum of line peak buses {L.peak_buses.sum():,} vs baseline fleet {len(s25):,}: {L.peak_buses.sum()/len(s25):.1%} in service at line peaks; "
       f"implied reserve {1 - L.peak_buses.sum()/len(s25):.1%}  -> {'PASS (peak sum below fleet)' if L.peak_buses.sum() < len(s25) else 'FAIL'}")
 print(f"timetable duties {len(DU):,} vs sum of official peaks {int(L.peak_buses_official.sum()):,}")
-''')
+""")
 
 md(r"""
 ### 17b. Vehicle-block sensitivity (brief Rule 2)
@@ -774,7 +791,7 @@ md(r"""
    (`span hours x daily_km / in-service bus-hours`). Deliberately extreme.
 3. **Off-peak buses**: `daily_km / average buses over the line's operating hour bands` on the supply date.
 """)
-code(r'''
+code(r"""
 busy_h = okt.assign(h=(okt.end - okt.start) / 3600).groupby("route_id").h.sum()
 L["speed_kmh"] = L.daily_km / L.index.map(busy_h)
 L["span_km"] = L.service_hours * L.speed_kmh
@@ -795,7 +812,7 @@ print(f"lines whose every duty is within range: {int((~L.duty_over_range).sum())
 print("\nlines with at least one duty over range (block view):")
 print(L[L.duty_over_range][["route_short_name", "line_type", "bus_type", "km_per_bus_day", "duty_km_max", "range_km",
       "duties_over_std12_range", "duties_over_art18_range", "charging_strategy"]].sort_values("duty_km_max", ascending=False).round(1).to_string())
-''')
+""")
 
 md(r"""
 ### 17c. What explains range risk? A simple statistical test
@@ -803,7 +820,7 @@ Outcome: the line has at least one duty longer than its bus's range (block view)
 night line, articulated bus. Rank tests (Mann-Whitney) for the two numbers, Fisher's exact test for the two yes/no features,
 then one small logistic regression with all four (standardised numbers, so the odds ratios compare a one-standard-deviation change).
 """)
-code(r'''
+code(r"""
 from scipy import stats
 y = L.duty_over_range
 X = pd.DataFrame({"route_length_km": L.route_length_km_avg, "service_hours": L.service_hours,
@@ -846,7 +863,7 @@ if LR is not None and "service_hours" in LR.index:
 sent += (f"; no night line ({T.at_risk['night_line']}, p = {T.p_value['night_line']:.3f}) and no articulated line "
          f"({T.at_risk['articulated']}, p = {T.p_value['articulated']:.2f}) is at risk.")
 print("\nIN ONE SENTENCE:", sent)
-''')
+""")
 
 md(r"""
 ### 17d. Does H1 hold? (battery range is not what limits electrification)
@@ -872,7 +889,7 @@ and the articulated result rests on only {len(art_over)} lines, {int(L.bus_type_
 md(r"""
 ## 18. Missing data: what is missing, why it might be missing, and what you need to decide
 """)
-code(r'''
+code(r"""
 g_lines, s_lines = set(L.index), set(sup.Linea)
 no_off = L[L.flag_no_official_peak]
 if len(no_off):
@@ -903,14 +920,14 @@ ask("Line categories", f"{L.line_type.value_counts().to_dict()} vs EMT 2025: 191
     "Naming rules and EMT line groups differ from EMT's own grouping; group 171 holds temporary services", "Confirm grouping for the report.")
 A = pd.DataFrame(actions); A.index += 1
 A
-''')
+""")
 
 md(r"""
 ## 19. Route shapes for the map (T10)
 One simplified LineString per line and direction: the shape used by most trips in that direction on the reference date.
 Simplified with the Douglas-Peucker method at about 5 m tolerance; coordinates rounded to 5 decimals (about 1 m).
 """)
-code(r'''
+code(r"""
 def rdp(p, eps):
     keep = np.zeros(len(p), bool); keep[[0, -1]] = True; todo = [(0, len(p) - 1)]
     while todo:
@@ -936,12 +953,12 @@ for _, r in main.sort_values(["route_id", "direction_id"]).iterrows():
                   "geometry": {"type": "LineString", "coordinates": np.round(q, 5).tolist()}})
 GJ = {"type": "FeatureCollection", "name": f"{CITY} route shapes {GTFS_DATE}", "features": feats}
 print(f"features: {len(feats)} (lines {len({f['properties']['route_id'] for f in feats})}) | points {n_in:,} -> {n_out:,}")
-''')
+""")
 
 md(r"""
 ## 20. Save the handoff tables
 """)
-code(r'''
+code(r"""
 CORE_COLS = ["route_id", "line_id", "line_type", "daily_km", "peak_buses", "peak_source", "km_per_bus_day", "bus_type", "bus_type_evidence",
              "energy_kwh_bus_day", "charging_strategy", "co2_avoided_t_year", "daily_passengers", "duty_km_mean", "duty_km_max", "n_duties",
              "first_departure", "last_arrival", "terminal_a_lat", "terminal_a_lon", "terminal_b_lat", "terminal_b_lon", "ze_at_baseline", "flags"]
@@ -975,13 +992,13 @@ PARAMS["RESOLVED"] = {"ELEC_TCO2_PER_MWH": ELEC_FACTOR, "ELEC_TAG": ELEC_TAG, "C
 with open(HANDOFF / "params.json", "w", encoding="utf-8") as fh:
     json.dump(PARAMS, fh, indent=1, ensure_ascii=False)
 print("params.json updated with the resolved factors and totals:", PARAMS["RESOLVED"])
-''')
+""")
 
 md(r"""
 ## 21. Read every handoff table back from disk
 What NB2-NB4 will load: columns, types, row count, first 10 rows and missing values per column.
 """)
-code(r'''
+code(r"""
 for fn in ["lines_core.csv", "duties.csv", "duty_trips.csv", "fleet_baseline.csv", "fleet_history.csv"]:
     p = HANDOFF / fn
     df = pd.read_csv(p, dtype={"route_id": str, "duty_id": str, "trip_id": str, "shape_id": str, "direction_id": str})
@@ -994,12 +1011,12 @@ print("=" * 100); print(f"handoff/route_shapes.geojson | {len(gj['features'])} f
 print(pd.DataFrame([f["properties"] for f in gj["features"]]).head(10).to_string())
 pj = json.load(open(HANDOFF / "params.json", encoding="utf-8"))
 print("=" * 100); print("handoff/params.json keys:", list(pj))
-''')
+""")
 
 md(r"""
 ### 21b. Consistency checks on the saved tables
 """)
-code(r'''
+code(r"""
 core = pd.read_csv(HANDOFF / "lines_core.csv", dtype={"route_id": str})
 du = pd.read_csv(HANDOFF / "duties.csv", dtype={"duty_id": str}); dtr = pd.read_csv(HANDOFF / "duty_trips.csv", dtype={"duty_id": str})
 fb = pd.read_csv(HANDOFF / "fleet_baseline.csv"); fh = pd.read_csv(HANDOFF / "fleet_history.csv")
@@ -1030,12 +1047,14 @@ check("articulated peak buses <= articulated stock", int(core.loc[core.bus_type 
       int(fb.loc[fb["size"] == "articulated", "n_buses"].sum()),
       core.loc[core.bus_type == "Articulated", "peak_buses"].sum() <= fb.loc[fb["size"] == "articulated", "n_buses"].sum())
 check("route_shapes.geojson under 5 MB", f"{(HANDOFF/'route_shapes.geojson').stat().st_size/1e6:.2f} MB", "5 MB", (HANDOFF/'route_shapes.geojson').stat().st_size < 5e6)
-''')
+""")
 
 nb = nbformat.v4.new_notebook()
 nb.cells = cells
-nb.metadata = {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
-               "language_info": {"name": "python"}}
+nb.metadata = {
+    "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+    "language_info": {"name": "python"},
+}
 DST.parent.mkdir(parents=True, exist_ok=True)
 nbformat.write(nb, DST)
 print("written", DST.relative_to(ROOT), "cells:", len(cells))
