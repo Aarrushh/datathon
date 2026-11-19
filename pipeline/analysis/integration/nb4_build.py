@@ -1053,6 +1053,10 @@ print("largest rise of the managed peak by depot, MW:", rise.round(3).to_dict())
 HOLDS["charge_cap_usable_battery"] = verdict("charge_cap_usable_battery")
 print("The rule only acts on duties that run short. When no duty runs short (the aim of the duty re-cut), the shortfall is zero, "
       "the variant and the main case are the same replay, and this test prints HOLDS.")
+if not HOLDS["charge_cap_usable_battery"]:
+    print("STATUS: this assumption stays 'tested-fails'. The replay, the rule and the pass rule of this test are not changed here. "
+          "The same test is run again, unchanged, when the day replay runs on the re-cut duties (task T-027, after the duty re-cut "
+          "of task T-015). If it still does not hold there, it goes back to this topic as a new question.")
 """)
 
 code(r"""
