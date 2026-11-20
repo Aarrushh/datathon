@@ -7,21 +7,17 @@ Inputs:
     the saved EMT timetable feed (settings RAW_FILES["gtfs"]) on the reference date (GTFS_DATE)
     pipeline/analysis/files/File_3.csv   the depots
 Table looked for in pipeline/analysis/handoff/ (name pattern):
-    WORKS   depot_works_levels.csv   saved by NB2a (task T-017): the depot works test for every
-            scenario, level of places lost and year. The plan is judged on the rows whose column
-            is_plan is True (decision D-042: the main scenario at the plan level of phased works),
-            one row per year 2026 to 2035, with the columns (NB2a's names)
+    WORKS   *depot_works*.csv   one row per year 2026 to 2035 (task T-017), with the columns
             year, depots_under_works (the depot names, separated by ;, empty when none),
-            buses_total, buses_usable, buses_displaced, buses_placed,
-            trips_total, trips_covered, extra_empty_km_year, cost_per_empty_km_eur,
-            extra_empty_km_cost_eur
+            buses_total, buses_usable, displaced_buses, displaced_placed,
+            trips_timetabled, trips_covered, extra_empty_km, eur_per_km, extra_empty_km_cost_eur
 
 What it checks, worked out here for every year:
     the depots under works are File_3 depots, and at most MAX_DEPOTS_UNDER_WORKS of them
     buses_usable / buses_total is at least MIN_USABLE_PCT %
-    buses_placed equals buses_displaced (100 % placed)
-    trips_total equals the trips the feed runs on the reference date, and trips_covered equals it
-    extra_empty_km_cost_eur = extra_empty_km_year x cost_per_empty_km_eur (within EUR_ROUNDING), and is given
+    displaced_placed equals displaced_buses (100 % placed)
+    trips_timetabled equals the trips the feed runs on the reference date, and trips_covered equals it
+    extra_empty_km_cost_eur = extra_empty_km x eur_per_km (within EUR_ROUNDING), and is given
 
 The script only reads.
 """
@@ -43,8 +39,7 @@ SETTINGS = load_settings()
 RAW = ROOT / "pipeline" / "evidence" / "data_raw"
 FILE_3 = ROOT / "pipeline" / "analysis" / "files" / "File_3.csv"
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"
-WORKS = ("depot_works_levels.csv",)
-PLAN_COLUMN = "is_plan"
+WORKS = ("*depot_works*.csv",)
 YEARS = [str(y) for y in range(2026, 2036)]
 MAX_DEPOTS_UNDER_WORKS = 2  # SC-17
 MIN_USABLE_PCT = 95.0  # SC-15
@@ -54,14 +49,13 @@ COLUMNS = [
     "depots_under_works",
     "buses_total",
     "buses_usable",
-    "buses_displaced",
-    "buses_placed",
-    "trips_total",
+    "displaced_buses",
+    "displaced_placed",
+    "trips_timetabled",
     "trips_covered",
-    "extra_empty_km_year",
-    "cost_per_empty_km_eur",
+    "extra_empty_km",
+    "eur_per_km",
     "extra_empty_km_cost_eur",
-    PLAN_COLUMN,
 ]
 
 
@@ -81,15 +75,14 @@ def main() -> None:
     depots = {r["depot_name"] for r in read_rows(need(FILE_3, "File_3"))}
     feed = need(RAW / SETTINGS["RAW_FILES"]["gtfs"][0], "the saved EMT timetable feed")
     timetabled = len(day_trips(feed, SETTINGS["GTFS_DATE"]))
-    table = read_rows(need_match(HANDOFF, WORKS, "the depot works table (task T-017)"))
-    missing = [c for c in COLUMNS if table and c not in table[0]]
+    rows = read_rows(need_match(HANDOFF, WORKS, "the depot works table (task T-017)"))
+    missing = [c for c in COLUMNS if rows and c not in rows[0]]
     if not check(
         "the depot works table has its columns",
-        table and not missing,
+        rows and not missing,
         f"missing {missing}",
     ):
         finish()
-    rows = [r for r in table if r[PLAN_COLUMN].strip() == "True"]
     by_year = {r["year"].strip(): r for r in rows}
     absent = [y for y in YEARS if y not in by_year]
     check(
@@ -119,27 +112,27 @@ def main() -> None:
             f"{r['buses_usable']} of {r['buses_total']}"
             + (f" = {share:.1f} %" if share is not None else ""),
         )
-        moved, placed = num(r["buses_displaced"]), num(r["buses_placed"])
+        moved, placed = num(r["displaced_buses"]), num(r["displaced_placed"])
         check(
             f"{year}: 100 % of displaced buses placed",
             moved is not None and placed is not None and placed == moved,
-            f"{r['buses_placed']} of {r['buses_displaced']}",
+            f"{r['displaced_placed']} of {r['displaced_buses']}",
         )
-        planned, covered = num(r["trips_total"]), num(r["trips_covered"])
+        planned, covered = num(r["trips_timetabled"]), num(r["trips_covered"])
         check(
             f"{year}: 100 % of timetabled trips covered",
             planned == timetabled and covered == timetabled,
-            f"{r['trips_covered']} of {r['trips_total']} in the table; the feed runs {timetabled}",
+            f"{r['trips_covered']} of {r['trips_timetabled']} in the table; the feed runs {timetabled}",
         )
         km, rate, cost = (
-            num(r["extra_empty_km_year"]),
-            num(r["cost_per_empty_km_eur"]),
+            num(r["extra_empty_km"]),
+            num(r["eur_per_km"]),
             num(r["extra_empty_km_cost_eur"]),
         )
         check(
             f"{year}: a euro cost for the extra empty km, = km x euro per km",
             None not in (km, rate, cost) and abs(km * rate - cost) <= EUR_ROUNDING,
-            f"{r['extra_empty_km_year']} km x {r['cost_per_empty_km_eur']} = {r['extra_empty_km_cost_eur']} euro",
+            f"{r['extra_empty_km']} km x {r['eur_per_km']} = {r['extra_empty_km_cost_eur']} euro",
         )
     finish()
 

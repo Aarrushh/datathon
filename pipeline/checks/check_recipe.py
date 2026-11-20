@@ -4,12 +4,11 @@ read from the settings.
     python pipeline/checks/check_recipe.py
 
 Table looked for in pipeline/analysis/handoff/ (name pattern):
-    RECIPE   recipe.csv     saved by NB3 (task T-022): one row per input a city must supply, with
-             the columns (NB3's names)
-             input             the settings name (as in pipeline/settings/settings.py), or the name
-                               of another input
-             city_must_supply  yes or no: yes when another city must supply its own value
-             what_it_is        what the input is, in words
+    RECIPE   *recipe*.csv   one row per input a city must supply (task T-022), with the columns
+             input          the settings name (as in pipeline/settings/settings.py), or the name of
+                            another input
+             city_specific  yes or no: yes when another city must supply its own value
+             meaning        what the input is, in words
 
 Which settings the depot and cost steps read is worked out here, from the text of their code and
 notebooks (STEP_SOURCES): every settings name that appears in them. The recipe must list each of
@@ -32,9 +31,7 @@ from pipeline.checks.check import check, finish, need, need_match
 from pipeline.settings import load_settings
 
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"
-RECIPE = ("recipe.csv",)
-CITY_SPECIFIC = "city_must_supply"
-MEANING = "what_it_is"
+RECIPE = ("*recipe*.csv",)
 ANALYSIS = ROOT / "pipeline" / "analysis"
 STEP_SOURCES = {
     "depot step": [ANALYSIS / "depots", ANALYSIS / "notebooks" / "NB2a_depots.ipynb"],
@@ -76,10 +73,10 @@ def main() -> None:
     table = need_match(HANDOFF, RECIPE, "the recipe (task T-022)")
     with open(table, encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
-    columns = ["input", CITY_SPECIFIC, MEANING]
+    columns = ["input", "city_specific", "meaning"]
     missing = [c for c in columns if rows and c not in rows[0]]
     if not check(
-        f"the recipe has the columns {', '.join(columns)}",
+        "the recipe has the columns input, city_specific, meaning",
         rows and not missing,
         f"missing {missing}",
     ):
@@ -96,14 +93,16 @@ def main() -> None:
     unanswered = [
         n
         for n, r in listed.items()
-        if (r[CITY_SPECIFIC] or "").strip().lower() not in ANSWERS
+        if (r["city_specific"] or "").strip().lower() not in ANSWERS
     ]
     check(
-        f"every recipe row says yes or no to {CITY_SPECIFIC}",
+        "every recipe row says yes or no to city_specific",
         not unanswered,
         f"not answered: {unanswered[:8]}",
     )
-    unexplained = [n for n, r in listed.items() if len((r[MEANING] or "").strip()) < 5]
+    unexplained = [
+        n for n, r in listed.items() if len((r["meaning"] or "").strip()) < 5
+    ]
     check(
         "every recipe row says what the input is",
         not unexplained,
@@ -112,7 +111,7 @@ def main() -> None:
     city = [
         n
         for n, r in listed.items()
-        if (r[CITY_SPECIFIC] or "").strip().lower() == "yes"
+        if (r["city_specific"] or "").strip().lower() == "yes"
     ]
     check(
         "the recipe names at least one city-specific input",
