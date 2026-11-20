@@ -75,8 +75,8 @@
  ],
  "GRID_EFF": 0.9,
  "SERVICE_DAYS_PER_YEAR": 365,
- "ELEC_TCO2_PER_MWH": null,
- "CNG_KGCO2_PER_KG": null,
+ "ELEC_TCO2_PER_MWH": 0.10839290929042573,
+ "CNG_KGCO2_PER_KG": 2.787,
  "CNG_FACTOR_ROW": "cng_bus_ttw_co2e_per_kg (recommended for mandatory outputs)",
  "PUBLISHED": {
   "annual_km_2025": 101903622.714,
