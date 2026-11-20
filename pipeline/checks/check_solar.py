@@ -5,17 +5,20 @@ night charging need and the share covered, each with a source or an evidence tag
 
 Inputs:
     pipeline/analysis/files/File_3.csv   the depots and their night_energy_mwh
-Table looked for in pipeline/analysis/handoff/ (name pattern):
-    SOLAR   *solar*.csv   one row per depot (task T-018), with the columns
-            depot_name, solar_day_mwh, night_need_mwh, share_covered_pct
+Table looked for in pipeline/analysis/handoff/:
+    SOLAR   solar_study.csv   saved by NB2a (task T-018): one row per depot, with the columns
+            (NB2a's names) depot_name, daytime_solar_energy_mwh (the solar energy of one day),
+            night_charging_need_mwh (the night need), share_covered (the share covered, 0 to 1,
+            read here as a percentage)
             and, for each of the three values, either its own <value>_source or <value>_tag
-            column, or the row's source or evidence_tag column
+            column, or the row's source or evidence_tag column; <value> is daytime_solar_energy,
+            night_charging_need and share_covered
 
 What it checks, worked out here:
     every File_3 depot has exactly one row
-    night_need_mwh is the depot's File_3 night_energy_mwh, as battery energy, or that divided by
+    night_charging_need_mwh is the depot's File_3 night_energy_mwh, as battery energy, or that divided by
     the grid efficiency (settings GRID_EFF), as grid energy (within MWH_ROUNDING)
-    share_covered_pct = 100 x solar_day_mwh / night_need_mwh, capped at 100 or not
+    share covered (%) = 100 x daytime_solar_energy_mwh / night_charging_need_mwh, capped at 100 or not
     (within PCT_ROUNDING)
     every value has a source or an evidence tag (V, D, P or A)
 
@@ -37,8 +40,19 @@ from pipeline.settings import load_settings
 SETTINGS = load_settings()
 FILE_3 = ROOT / "pipeline" / "analysis" / "files" / "File_3.csv"
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"
-SOLAR = ("*solar*.csv",)
-VALUES = ["solar_day_mwh", "night_need_mwh", "share_covered_pct"]
+SOLAR = ("solar_study.csv",)
+SOLAR_DAY, NIGHT_NEED, SHARE = (
+    "daytime_solar_energy_mwh",
+    "night_charging_need_mwh",
+    "share_covered",
+)
+VALUES = [SOLAR_DAY, NIGHT_NEED, SHARE]
+# the name of each value's own source or tag column, before _source or _tag
+SOURCE_OF = {
+    SOLAR_DAY: "daytime_solar_energy",
+    NIGHT_NEED: "night_charging_need",
+    SHARE: "share_covered",
+}
 TAGS = {"V", "D", "P", "A"}
 MWH_ROUNDING = 0.01
 PCT_ROUNDING = 0.1
@@ -59,8 +73,8 @@ def num(text: str) -> float | None:
 
 def backed(row: dict, value: str) -> bool:
     """True when the value has a source or an evidence tag V, D, P or A."""
-    sources = [row.get(f"{value}_source"), row.get("source")]
-    tags = [row.get(f"{value}_tag"), row.get("evidence_tag")]
+    sources = [row.get(f"{SOURCE_OF[value]}_source"), row.get("source")]
+    tags = [row.get(f"{SOURCE_OF[value]}_tag"), row.get("evidence_tag")]
     return any((s or "").strip() for s in sources) or any(
         (t or "").strip() in TAGS for t in tags
     )
@@ -83,13 +97,16 @@ def main() -> None:
     for r in rows:
         depot = r["depot_name"].strip()
         solar, needed, share = (num(r[v]) for v in VALUES)
+        share = (
+            None if share is None else FULL_PCT * share
+        )  # the table gives a share, 0 to 1
         battery = num(f3.get(depot, {}).get("night_energy_mwh"))
         options = [] if battery is None else [battery, battery / SETTINGS["GRID_EFF"]]
         check(
             f"{depot}: the night charging need is the File_3 night energy",
             needed is not None
             and any(abs(needed - o) <= MWH_ROUNDING for o in options),
-            f"table {r['night_need_mwh']}, File_3 {battery}",
+            f"table {r[NIGHT_NEED]}, File_3 {battery}",
         )
         ratio = None if solar is None or not needed else FULL_PCT * solar / needed
         check(
@@ -98,7 +115,7 @@ def main() -> None:
             and ratio is not None
             and min(abs(share - ratio), abs(share - min(ratio, FULL_PCT)))
             <= PCT_ROUNDING,
-            f"table {r['share_covered_pct']} %, recomputed {ratio if ratio is None else round(ratio, 1)} %",
+            f"table {share if share is None else round(share, 1)} %, recomputed {ratio if ratio is None else round(ratio, 1)} %",
         )
         bare = [v for v in VALUES if not backed(r, v)]
         check(

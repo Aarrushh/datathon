@@ -3,22 +3,22 @@ scenario,year,depot_name,site_status,under_works,places,places_lost_share,places
 1,2026,Fuencarral,open,False,840,0.0,0,840,779,0,0,0,0,779,0.0
 1,2026,La Elipa,closed_for_rebuild,False,0,0.0,0,0,0,0,0,0,0,0,0.0
 1,2026,Entrevías,open,False,418,0.0,0,418,418,0,0,0,0,418,0.0
-1,2026,Sanchinarro,open,True,459,0.26,119,340,324,0,0,0,0,324,0.0
-1,2027,Carabanchel,open,False,480,0.0,0,480,479,0,0,1,0,480,0.0
-1,2027,Fuencarral,open,True,840,0.26,218,622,779,17,21,0,136,622,1.9
+1,2026,Sanchinarro,open,True,459,0.15,69,390,324,0,0,0,0,324,0.0
+1,2027,Carabanchel,open,False,480,0.0,0,480,479,0,0,0,0,479,0.0
+1,2027,Fuencarral,open,True,840,0.15,126,714,779,5,66,0,0,713,-112.8
 1,2027,La Elipa,closed_for_rebuild,False,0,0.0,0,0,0,0,0,0,0,0,0.0
 1,2027,Entrevías,open,False,418,0.0,0,418,418,0,0,0,0,418,0.0
-1,2027,Sanchinarro,open,True,459,0.26,119,340,324,1,0,20,4,340,0.0
+1,2027,Sanchinarro,open,True,459,0.15,69,390,324,0,0,66,0,390,0.0
 1,2028,Carabanchel,open,False,480,0.0,0,480,479,0,0,1,0,480,0.0
-1,2028,Fuencarral,open,True,840,0.26,218,622,779,18,135,0,22,622,-227.7
+1,2028,Fuencarral,open,True,840,0.15,126,714,779,8,94,24,0,709,-153.3
 1,2028,La Elipa,closed_for_rebuild,False,0,0.0,0,0,0,0,0,0,0,0,0.0
-1,2028,Entrevías,open,True,418,0.26,109,309,418,11,1,0,108,309,10.3
-1,2028,Sanchinarro,open,False,459,0.0,0,459,324,0,0,135,0,459,0.0
-1,2029,Carabanchel,open,False,480,0.0,0,480,446,0,0,34,0,480,0.0
+1,2028,Entrevías,open,True,418,0.15,63,355,418,14,63,0,0,355,592.8
+1,2028,Sanchinarro,open,False,459,0.0,0,459,324,0,0,132,0,456,0.0
+1,2029,Carabanchel,open,False,480,0.0,0,480,446,0,0,32,0,478,0.0
 1,2029,Fuencarral,open,False,510,0.0,0,510,510,0,0,0,0,510,0.0
 1,2029,La Elipa,open,False,287,0.0,0,287,329,0,0,0,0,329,0.0
-1,2029,Entrevías,open,True,418,0.26,109,309,418,16,109,0,0,309,754.6
-1,2029,Sanchinarro,open,False,459,0.0,0,459,297,0,0,75,0,372,0.0
+1,2029,Entrevías,open,True,418,0.15,63,355,418,7,63,0,0,355,198.9
+1,2029,Sanchinarro,open,False,459,0.0,0,459,297,0,0,31,0,328,0.0
 1,2030,Carabanchel,open,False,480,0.0,0,480,446,0,0,0,0,446,0.0
 1,2030,Fuencarral,open,False,510,0.0,0,510,510,0,0,0,0,510,0.0
 1,2030,La Elipa,open,False,287,0.0,0,287,329,0,0,0,0,329,0.0
