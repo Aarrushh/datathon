@@ -26,7 +26,8 @@ OUTCOMES = {"holds", "fixed and retested", "bounded"}
 ALWAYS = re.compile(
     r"(?<![\w.])(1\.30|1\.85|615[_,]?000|800[_,]?000|2\.787|0\.1084)(?![\w.])"
 )
-RANGE = re.compile(r"(?<![\w.])(300|240)(?![\w.])")
+RANGES = sorted({str(bus["range_km"]) for bus in load_settings()["BUS_TYPES"].values()})
+RANGE = re.compile(r"(?<![\w.])(" + "|".join(RANGES) + r")(?![\w.])")
 RANGE_CONTEXT = re.compile(r"range|km", re.I)
 DOWNLOAD_MODULES = {"requests", "urllib", "httpx", "wget", "aiohttp", "gdown"}
 SEARCH_NAMES = {"ROOT_VARIABLE", "DRIVE_MOUNT", "HOW_TO_NAME"}
