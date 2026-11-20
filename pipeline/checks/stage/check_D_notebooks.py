@@ -11,6 +11,24 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def reports_failure(line: str) -> bool:
+    """True when the line reports a failed or skipped check.
+
+    A line that says there are none ("No FAIL rows.", "FAIL: 0 | SKIPPED: 0") is not one.
+    """
+    if not re.search(r"\bFAIL\b|SKIPPED", line):
+        return False
+    if re.match(r"\s*No (FAIL|SKIPPED)\b", line):
+        return False
+    counts = re.findall(r"\b(?:FAIL|SKIPPED)\s*[:=]\s*(\d+)", line)
+    rest = re.sub(r"\b(?:FAIL|SKIPPED)\s*[:=]\s*\d+", "", line)
+    if counts and not re.search(r"\bFAIL\b|SKIPPED", rest):
+        return any(int(n) > 0 for n in counts)
+    return True
+
+
 for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
     d = json.loads(
         need(ROOT / "analysis" / "notebooks" / nb).read_text(encoding="utf-8")
@@ -34,7 +52,7 @@ for nb in ["NB3_benchmark.ipynb", "NB4_integration_sim.ipynb"]:
                 text += "".join(o["text"])
             elif "data" in o and "text/plain" in o["data"]:
                 text += "".join(o["data"]["text/plain"])
-    fails = [l for l in text.splitlines() if re.search(r"\bFAIL\b|SKIPPED", l)]
+    fails = [l for l in text.splitlines() if reports_failure(l)]
     passes = len(re.findall(r"\bPASS\b", text))
     seq = counts == list(range(1, len(code) + 1))
     print(
