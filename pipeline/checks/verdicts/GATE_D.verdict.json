@@ -64,6 +64,6 @@
     "citation_audit": "pipeline/checks/verdicts/reports/citation_audit_D.csv (23 rows)",
     "register": "pipeline/register/assumptions_register.csv (167 rows)",
     "check_outputs": ["pipeline/checks/verdicts/reports/check_D_file1.csv", "pipeline/checks/verdicts/reports/check_D_sim.csv", "pipeline/checks/verdicts/reports/check_D_helsinki_lines.csv", "pipeline/checks/verdicts/reports/_citation_live_D.json"],
-    "scripts": ["pipeline/scripts/check_D_notebooks.py", "pipeline/scripts/check_D_file1.py", "pipeline/scripts/check_D_helsinki.py", "pipeline/scripts/check_D_sim.py", "pipeline/scripts/check_D_citations.py", "pipeline/scripts/check_D_register.py"]
+    "scripts": ["pipeline/checks/stage/check_D_notebooks.py", "pipeline/checks/stage/check_D_file1.py", "pipeline/checks/stage/check_D_helsinki.py", "pipeline/checks/stage/check_D_sim.py", "pipeline/checks/stage/check_D_citations.py", "pipeline/checks/stage/check_D_register.py"]
   }
 }

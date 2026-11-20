@@ -1,0 +1,5 @@
+notebook,files,hypothesis,signed_by,signed_on
+NB1,NB1_lines_fleet.ipynb,H1: battery range is not what limits electrification,,
+NB2,NB2a_depots.ipynb;NB2b_roadmap.ipynb,"H2: the real bottleneck is electrical power at the depots, and whether charging is managed decides if a depot is Ready or Critical. H3: 100 % zero-emission by 2030 is a question of cost and timing, not technology",,
+NB3,NB3_benchmark.ipynb,"The network view of H1, H2 and H3 in other cities: the same timetable method runs on Helsinki, Berlin, Brussels and Paris and builds File_1",,
+NB4,NB4_integration_sim.ipynb,"H1 and H2 in the day replay: how many duties run short of battery on a night charge and on which lines, and which depots exceed their grid connection, in which charging mode and from which year; and the four files agree",,

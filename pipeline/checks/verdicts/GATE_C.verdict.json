@@ -3,7 +3,7 @@
   "reviewed": "2026-11-15",
   "pass": true,
   "did": [
-    "Re-read File_2, File_3 and File_4 from disk; 58 own checks (schema, Rule 2, Rule 3 recompute, Rule 4 labels, rank/year, File 4 identities, ledger and capex reconciliation, counterfactual) all pass (pipeline/scripts/check_C_files.py).",
+    "Re-read File_2, File_3 and File_4 from disk; 58 own checks (schema, Rule 2, Rule 3 recompute, Rule 4 labels, rank/year, File 4 identities, ledger and capex reconciliation, counterfactual) all pass (pipeline/checks/stage/check_C_files.py).",
     "Confirmed NB2 executed: 89 cells, 43 code cells, sequential execution counts, no error or stderr output (check_C_notebook.py).",
     "Re-opened 19 sources (browser for diario.madrid.es, which returns 403 to scripts); all confirmed. Depot P6 contracted power matches the EMT tender 24/141/2 annex row by row (check_C_annex.py, citation_audit_C.csv).",
     "Merged 47 new assumptions into assumptions_register.csv as AS-097 to AS-143 (gate C)."
@@ -69,7 +69,7 @@
     "brief": "pipeline/checks/verdicts/GATE_C.md",
     "citation_audit": "pipeline/checks/verdicts/reports/citation_audit_C.csv (21 rows)",
     "register": "pipeline/register/assumptions_register.csv (143 rows)",
-    "scripts": ["pipeline/scripts/check_C_files.py", "pipeline/scripts/check_C_notebook.py", "pipeline/scripts/check_C_annex.py", "pipeline/scripts/check_C_citations.py", "pipeline/scripts/check_C_register.py"],
+    "scripts": ["pipeline/checks/stage/check_C_files.py", "pipeline/checks/stage/check_C_notebook.py", "pipeline/checks/stage/check_C_annex.py", "pipeline/checks/stage/check_C_citations.py", "pipeline/checks/stage/check_C_register.py"],
     "live_log": "pipeline/checks/verdicts/reports/_citation_live_C.json"
   }
 }
