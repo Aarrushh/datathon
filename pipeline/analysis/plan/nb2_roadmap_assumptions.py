@@ -51,7 +51,7 @@ rows = [
         "A",
         U_CHARTER,
         "Sets how many buses S1 must buy and the identity n_bev+n_h2+n_cng",
-        "Reserve sweep: fleet 2,100-2,400 gives S1 capex 1,197-1,405 M EUR",
+        "Reserve sweep: fleet 2,100-2,400 gives S1 capex 1,262-1,470 M EUR",
         "M12",
         "open: team may adopt 2,150 (EMT page Jul 2026)",
     ),
@@ -67,13 +67,17 @@ rows = [
     ),
     (
         "service life of CNG and BEV buses",
-        "15 years; sweep 12 and 18",
-        "A",
+        "13 years (range 12 to 15): yearly median leaving age of the 388 CNG buses that left EMT's register in 2022-2026, "
+        "weighted by buses, 12.52 years, rounded; replaces 15 years (A)",
+        "D",
         U_FLEET,
         "Retirements, S0 renewal floor, early-retirement value, acceleration premium",
-        "Premium -3.5 EUR/t (12 y), 715 (15 y), 1,275 (18 y): conclusion flips",
-        "M12, M14",
-        "tested; flips the premium",
+        "Retest at 12, 13, 14, 15 years (and 18, outside the register range): at every life from 12 to 15 no tested conversion order "
+        "is cheaper than the chosen one and S1 costs less per tonne than S0 (1,510-1,653 against 2,463-2,650 EUR/t). "
+        "Premium -3.3 EUR/t (12 y), 198.0 (13 y), 624.2 (14 y), 714.6 (15 y): it still changes sign at 12 years",
+        "M12, M14, M15",
+        "tested in NB2b section 16, saved in analysis/handoff/roadmap_bus_life_retest.csv: value replaced by the register value; "
+        "the two cost checks hold at every life the register supports; the premium is reported as a range (-3.3 to 714.6 EUR/t), not as one number",
     ),
     (
         "Critical depots reinforced and usable from",
@@ -141,16 +145,16 @@ rows = [
         "A",
         U_FLEET,
         "S0 fleet, CO2 and capex",
-        "Unadjusted path printed (2030: 38.4% vs 37.5%)",
+        "Unadjusted path printed (2030: 38.4% vs 39.0%)",
         "M12",
         "used",
     ),
     (
         "S0 renewal floor",
-        "buy at least as many electric buses as CNG buses reaching 15 years",
+        "from 2028, buy at least as many electric buses as CNG buses reaching the bus life (13 years)",
         "A",
         U_NOCNG,
-        "Binds 2033-2035 (243, 231, 233 buses); S0 reaches 76.5% in 2035 instead of 55.8%",
+        "Binds 2030-2035 (109, 365, 231, 233, 104, 304 buses); S0 reaches 94.9% in 2035 instead of 55.8%",
         "Without floor: 55.8% in 2035",
         "M12",
         "used; argue in report",
@@ -197,10 +201,10 @@ rows = [
     ),
     (
         "electric buses replaced at 15 years",
-        "like for like, priced as standard (17, 19, 32 buses in 2033-2035)",
+        "now at the bus life found for CNG buses, 13 years: like for like, priced as standard (17, 19, 32, 56, 50 buses in 2031-2035)",
         "A",
         U_FLEET,
-        "Same in both scenarios; adds 41.8 M EUR to each",
+        "Same in both scenarios; adds 107.0 M EUR to each",
         "-",
         "M12, M14",
         "used",
@@ -211,7 +215,7 @@ rows = [
         "D",
         U_CHG + " ; " + U_CHGLO + " ; " + U_CHGHI,
         "One position per added electric bus",
-        "S1 capex 1,251-1,351 M EUR",
+        "S1 capex 1,316-1,416 M EUR",
         "M14",
         "tested",
     ),
@@ -257,11 +261,11 @@ rows = [
     ),
     (
         "CNG residual value",
-        "straight line over 15 years at 291,346 EUR (2021 award, 2021 euros)",
+        "straight line over the bus life (13 years) at 291,346 EUR (2021 award, 2021 euros)",
         "D",
         U_CNGBUS,
-        "Value of early-retired CNG buses: S1 183.9 M EUR, S0 18.0 M EUR",
-        "-",
+        "Value of early-retired CNG buses: S1 137.7 M EUR (1,623 buses), S0 4.9 M EUR (165 buses)",
+        "Over bus lives of 12 to 15 years: S1 109.7 to 183.9 M EUR, S0 1.3 to 18.0 M EUR",
         "M14",
         "used",
     ),
@@ -314,6 +318,18 @@ rows = [
         "300/yr: 2033; 250/yr: 2034",
         "M14",
         "used",
+    ),
+    (
+        "nb2-roadmap renewal floor first year",
+        "2028, the first year with no order; in 2026 and 2027 S0 deliveries stay at the ordered 70 and 65, "
+        "and a CNG bus past the bus life stays in service until a new bus arrives",
+        "A",
+        U_B26 + " ; " + U_B27,
+        "Keeps the two ordered years (V) as they are when the bus life is 13 years: 55 CNG buses past 13 years stay through 2026, none after 2027",
+        "With a bus life of 15 years the floor never binds in 2026-2027 (67 and 39 buses due against 70 and 65 ordered), "
+        "so the roadmap gives the same numbers as before the change (premium 714.6 EUR/t)",
+        "M12",
+        "tested in NB2b section 16 (the 15-year row of analysis/handoff/roadmap_bus_life_retest.csv reproduces the earlier result)",
     ),
 ]
 out = ROOT / "register" / "assumptions" / "nb2-roadmap.csv"
