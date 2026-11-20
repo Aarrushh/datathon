@@ -26,6 +26,9 @@ why_it_matters, sensitivity_check, model, status). The register keeps one row pe
                      - a variable that is new and says none of these counts as "decided" (or
                        "team-decided") when the topic file says so, and as "open" otherwise.
 
+An entry that the register holds as failing and the merge would no longer count as failing is
+printed on its own line ("LEAVES A REVIEWED FAILURE"), so the change cannot pass unreported.
+
 A register row whose owner and variable are in no topic file is kept as it is. A repeated or empty
 variable in one topic file stops the merge. Running the merge twice on the same files changes nothing.
 """
@@ -201,6 +204,13 @@ def merge() -> tuple[list[dict], list[str]]:
             )
     changes += [
         f"{e['id']} added ({e['owner']}/{e['variable']}): {e['status']}" for e in added
+    ]
+    changes += [
+        f"{new['id']} LEAVES A REVIEWED FAILURE ({new['owner']}/{new['variable']}): "
+        f"{old.get('status')!r} -> {new['status']!r}; name the test or decision behind it in the report"
+        for old, new in zip(register, rows)
+        if kind_of(old.get("status") or "") == "failing"
+        and kind_of(new.get("status") or "") != "failing"
     ]
     ids = [r["id"] for r in rows]
     if len(set(ids)) != len(ids):
