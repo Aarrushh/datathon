@@ -49,9 +49,14 @@ def typed_brief_values(text):
     settings = load_settings()
     buses = settings["BUS_TYPES"].values()
     always = [f"{bus['kwh_per_km']:.2f}" for bus in buses]
-    always += [f"{settings['CNG_KGCO2_PER_KG']}", f"{settings['ELEC_TCO2_PER_MWH']:.4f}"]
+    always += [
+        f"{settings['CNG_KGCO2_PER_KG']}",
+        f"{settings['ELEC_TCO2_PER_MWH']:.4f}",
+    ]
     prices = [bus["price_eur"] for bus in buses]
-    always += [form for price in prices for form in (str(price), f"{price:,}", f"{price:_}")]
+    always += [
+        form for price in prices for form in (str(price), f"{price:,}", f"{price:_}")
+    ]
     ranges = [str(bus["range_km"]) for bus in buses]
     hits = []
     for line in text.splitlines():
@@ -105,7 +110,9 @@ def test_no_cell_of_the_notebook_types_a_brief_value():
 
 
 def test_the_brief_values_are_read_from_the_settings():
-    code = "\n".join(source(cell) for cell in own_cells() if cell["cell_type"] == "code")
+    code = "\n".join(
+        source(cell) for cell in own_cells() if cell["cell_type"] == "code"
+    )
     assert "SETTINGS = load_settings()" in code
     for name in (
         "BUS_TYPES",
