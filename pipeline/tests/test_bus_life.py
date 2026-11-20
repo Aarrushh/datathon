@@ -28,7 +28,11 @@ NOTEBOOK = ROOT / "pipeline" / "analysis" / "notebooks" / "NB2b_roadmap.ipynb"
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"
 FILES = ROOT / "pipeline" / "analysis" / "files"
 REGISTER = (
-    ROOT / "pipeline" / "evidence" / "data_raw" / load_settings()["RAW_FILES"]["fleet"][0]
+    ROOT
+    / "pipeline"
+    / "evidence"
+    / "data_raw"
+    / load_settings()["RAW_FILES"]["fleet"][0]
 )
 LEAVING_AGES = (
     ROOT / "pipeline" / "evidence" / "tables" / "fleet_cng_retirement_age.csv"
@@ -43,7 +47,9 @@ ROUNDING_OF_EVIDENCE_TABLE = 0.05
 
 def table(path: Path) -> list[dict[str, str]]:
     with open(path, encoding="utf-8-sig", newline="") as handle:
-        lines = [line for line in handle if line.strip()]   # the register copy starts with an empty line
+        lines = [
+            line for line in handle if line.strip()
+        ]  # the register copy starts with an empty line
         return list(csv.DictReader(lines))
 
 
@@ -67,7 +73,10 @@ def cng_buses_that_left(two_fuel: str = "evidence") -> list[dict[str, float]]:
     still_in: set[str] = set()
     for row in table(REGISTER):
         bus = (row["vehicleId"] or "").strip()
-        start_text, end_text = (row["dateIni"] or "").strip(), (row["dateEnd"] or "").strip()
+        start_text, end_text = (
+            (row["dateIni"] or "").strip(),
+            (row["dateEnd"] or "").strip(),
+        )
         if not bus or not start_text:
             continue
         start = datetime.strptime(start_text, DATE_FORMAT)
@@ -86,7 +95,9 @@ def cng_buses_that_left(two_fuel: str = "evidence") -> list[dict[str, float]]:
         stop = datetime.strptime(end_text, DATE_FORMAT)
         if bus not in end or stop > end[bus]:
             end[bus] = stop
-    evidence_fuel = fuel_as_the_evidence_table_counts_it() if two_fuel == "evidence" else {}
+    evidence_fuel = (
+        fuel_as_the_evidence_table_counts_it() if two_fuel == "evidence" else {}
+    )
     buses = []
     for bus, stop in end.items():
         if two_fuel == "evidence":
@@ -308,4 +319,8 @@ def test_the_assumptions_file_carries_the_new_value_and_the_retest():
 
 def test_the_life_does_not_depend_on_how_the_two_fuel_buses_are_counted():
     """The life is a whole-year count, so the few buses listed under two fuels must not move it."""
-    assert life_from_register("cng") == life_from_register("evidence") == life_from_register("not_cng")
+    assert (
+        life_from_register("cng")
+        == life_from_register("evidence")
+        == life_from_register("not_cng")
+    )
