@@ -1,0 +1,138 @@
+"""Proof V-15: a script opens the HTML file and saves a picture of the opening outline and title,
+each of the four topic introductions, the view of how the topics connect, the simulation in 2026
+and in 2035 by day and by night, and the brief's four required views.
+
+    python pipeline/checks/shoot_page.py
+
+File looked for in pipeline/output/ (name patterns): PAGE   *story*.html, Madrid_*.html
+    the story page (task T-028); the first in name order.
+
+What the page must offer (the contract this check reads):
+    an element with each id in PARTS: the opening outline and title, the four topics, how the
+    topics connect, the simulation, and the four views (i) to (iv);
+    the simulation shows the year and hour given in the address, as #simulation&year=YYYY&hour=HH.
+
+What it does: for each picture in SHOTS it opens the page at that address in a headless Chrome or
+Edge (installed on the computer; nothing is installed), and saves a picture of the window in
+pipeline/checks/verdicts/reports/shots/ (this check's own report). A picture passes when it was
+saved and is not one flat colour.
+"""
+
+from __future__ import annotations
+
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+from pipeline.checks.check import check, finish, need_match
+
+OUTPUT = ROOT / "pipeline" / "output"
+PAGE = ("*story*.html", "Madrid_*.html")
+SHOTS_DIR = ROOT / "pipeline" / "checks" / "verdicts" / "reports" / "shots"
+PARTS = [
+    "opening",
+    "topic-lines",
+    "topic-depots",
+    "topic-plan",
+    "topic-benchmark",
+    "connections",
+    "simulation",
+    "view-i",
+    "view-ii",
+    "view-iii",
+    "view-iv",
+]
+DAY_HOUR, NIGHT_HOUR = 12, 2
+SIM_YEARS = (2026, 2035)
+SHOTS = {
+    **{part: part for part in PARTS if part != "simulation"},
+    **{
+        f"simulation-{year}-{name}": f"simulation&year={year}&hour={hour:02d}"
+        for year in SIM_YEARS
+        for name, hour in (("day", DAY_HOUR), ("night", NIGHT_HOUR))
+    },
+}
+WINDOW = "1440,900"
+WAIT_MS = 8000
+SHOT_TIMEOUT_S = 120
+BROWSERS = [
+    "chrome",
+    "msedge",
+    "chromium",
+    "google-chrome",
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    "/usr/bin/chromium-browser",
+]
+
+
+def browser() -> str | None:
+    for name in BROWSERS:
+        found = shutil.which(name) or (name if Path(name).is_file() else None)
+        if found:
+            return found
+    return None
+
+
+def not_flat(picture: Path) -> bool:
+    """True when the picture has more than one colour."""
+    import pymupdf
+
+    pix = pymupdf.Pixmap(str(picture))
+    data = pix.samples
+    return len(set(data[i : i + pix.n] for i in range(0, len(data), pix.n * 97))) > 1
+
+
+def main() -> None:
+    page = need_match(OUTPUT, PAGE, "the story page (task T-028)")
+    html = page.read_text(encoding="utf-8", errors="replace")
+    absent = [p for p in PARTS if f'id="{p}"' not in html and f"id='{p}'" not in html]
+    check(
+        "the page marks every part to picture",
+        not absent,
+        f"no element with id: {absent}" if absent else "11 parts",
+    )
+    exe = browser()
+    if not check(
+        "a headless Chrome or Edge is on this computer",
+        exe,
+        exe or f"none of {BROWSERS[:4]}",
+    ):
+        finish()
+    SHOTS_DIR.mkdir(parents=True, exist_ok=True)  # the check's own report folder
+    for name, anchor in SHOTS.items():
+        picture = SHOTS_DIR / f"{name}.png"  # the check's own report
+        picture.unlink(missing_ok=True)  # an old report picture never counts
+        url = page.resolve().as_uri() + "#" + anchor
+        try:
+            subprocess.run(
+                [
+                    exe,
+                    "--headless=new",
+                    "--disable-gpu",
+                    "--hide-scrollbars",
+                    f"--window-size={WINDOW}",
+                    f"--virtual-time-budget={WAIT_MS}",
+                    f"--screenshot={picture}",
+                    url,
+                ],
+                capture_output=True,
+                timeout=SHOT_TIMEOUT_S,
+            )
+        except subprocess.TimeoutExpired:
+            pass
+        saved = picture.is_file() and picture.stat().st_size > 0
+        check(
+            f"picture saved: {name}",
+            saved and not_flat(picture),
+            picture.relative_to(ROOT).as_posix() if saved else "no picture",
+        )
+    finish()
+
+
+if __name__ == "__main__":
+    main()

@@ -247,8 +247,11 @@ def main() -> int:
             print(f"SLOW (not run)  {proof}  {command}  (run it with --slow)")
             continue
         if command not in results:
+            to_run = command
+            if command.startswith("python "):
+                to_run = f'"{sys.executable}" ' + command[len("python ") :]
             r = subprocess.run(
-                command,
+                to_run,
                 shell=True,
                 cwd=ROOT,
                 capture_output=True,
