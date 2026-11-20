@@ -1,5 +1,6 @@
 """Tests for task T-022: the second-city run that NB3 saves, the recipe, and the script that reads the city's inputs."""
 
+import ast
 import importlib.util
 import json
 import re
@@ -34,6 +35,65 @@ def recipe():
 def code_of(notebook):
     cells = json.loads((NOTEBOOKS / notebook).read_text(encoding="utf-8"))["cells"]
     return "\n".join("".join(c["source"]) for c in cells if c["cell_type"] == "code")
+
+
+def code_cells_of(notebook):
+    cells = json.loads((NOTEBOOKS / notebook).read_text(encoding="utf-8"))["cells"]
+    return ["".join(c["source"]) for c in cells if c["cell_type"] == "code"]
+
+
+def typed_names():
+    """Each name the recipe gives for a value typed in the notebooks, with the steps of its row."""
+    table = recipe()
+    rows = table[table.kind == "value typed in the notebook"]
+    return {
+        name.strip(): set(row.used_by_step.split(";"))
+        for row in rows.itertuples()
+        for name in row.input.split(",")
+    }
+
+
+def typed_in_full(node):
+    """True when a value is written out in full: a literal, or list(range(...)) of numbers."""
+    try:
+        ast.literal_eval(node)
+        return True
+    except (ValueError, SyntaxError, TypeError):
+        pass
+    if (
+        isinstance(node, ast.Call)
+        and getattr(node.func, "id", "") == "list"
+        and len(node.args) == 1
+    ):
+        node = node.args[0]
+    return (
+        isinstance(node, ast.Call)
+        and getattr(node.func, "id", "") == "range"
+        and all(isinstance(arg, ast.Constant) for arg in node.args)
+    )
+
+
+def names_of(target):
+    """The names an assignment gives its value: x = ..., (x, y) = ..., table["x"] = ..."""
+    if isinstance(target, ast.Name):
+        return [target.id]
+    if isinstance(target, (ast.Tuple, ast.List)):
+        return [name for element in target.elts for name in names_of(element)]
+    if (
+        isinstance(target, ast.Subscript)
+        and isinstance(target.slice, ast.Constant)
+        and isinstance(target.slice.value, str)
+    ):
+        return [target.slice.value]
+    return []
+
+
+def is_number(node):
+    return (
+        isinstance(node, ast.Constant)
+        and isinstance(node.value, (int, float))
+        and not isinstance(node.value, bool)
+    )
 
 
 def inputs_module():
@@ -91,6 +151,89 @@ def test_recipe_names_every_evidence_table_the_depot_and_cost_steps_load():
             )
             assert step in table.loc[row, "used_by_step"].split(";")
             assert table.loc[row, "city_must_supply"] == "yes"
+
+
+def test_recipe_names_every_upper_case_value_typed_in_the_depot_and_cost_steps():
+    named = typed_names()
+    for notebook, step in STEP_OF.items():
+        found = []
+        for source in code_cells_of(notebook):
+            for node in ast.parse(source).body:
+                if isinstance(node, ast.Assign) and typed_in_full(node.value):
+                    found += [
+                        name
+                        for target in node.targets
+                        for name in names_of(target)
+                        if name.isupper() and len(name) > 1
+                    ]
+        assert found, f"no upper-case typed value found in {notebook}"
+        for name in sorted(set(found)):
+            assert step in named.get(name, set()), (
+                f"{notebook} types a value for {name}, which the recipe does not give to the {step} step"
+            )
+
+
+def test_recipe_names_every_number_typed_next_to_a_depot_name():
+    named = typed_names()
+    depots = list(
+        pd.read_csv(PIPELINE / "evidence" / "tables" / "depots.csv")
+        .depot_name.dropna()
+        .unique()
+    )
+    assert depots
+    hits = 0
+    for notebook, step in STEP_OF.items():
+        for source in code_cells_of(notebook):
+            for node in ast.walk(ast.parse(source)):
+                if not isinstance(node, ast.Assign):
+                    continue
+                inside = list(ast.walk(node.value))
+                has_depot = any(
+                    isinstance(n, ast.Constant)
+                    and isinstance(n.value, str)
+                    and any(depot in n.value for depot in depots)
+                    for n in inside
+                )
+                if not (has_depot and any(is_number(n) for n in inside)):
+                    continue
+                hits += 1
+                names = [name for target in node.targets for name in names_of(target)]
+                assert names, f"{notebook}: {ast.unparse(node)[:80]}"
+                for name in names:
+                    assert step in named.get(name, set()), (
+                        f"{notebook} types numbers by depot in {name}, which the recipe does not give to the {step} step"
+                    )
+    assert hits > 0
+
+
+def test_recipe_typed_names_are_in_the_code_of_their_steps():
+    named = typed_names()
+    assert named
+    notebook_of = {step: notebook for notebook, step in STEP_OF.items()}
+    code = {step: code_of(notebook) for step, notebook in notebook_of.items()}
+    for name, steps in named.items():
+        assert steps <= set(code), f"{name}: steps {steps}"
+        for step in steps:
+            assert re.search(rf"\b{re.escape(name)}\b", code[step]), (
+                f"the recipe names {name} for the {step} step, but {notebook_of[step]} has no such name"
+            )
+
+
+def test_recipe_names_the_values_the_review_found_missing():
+    named = typed_names()
+    expected = {
+        "chargers": "depot",
+        "connection_mw_low": "depot",
+        "connection_mw_high": "depot",
+        "connection_mw_announced_2030": "depot",
+        "CAP_TOL": "depot",
+        "committed": "cost",
+        "need_after_2027": "cost",
+        "rate_per_year_from_2028": "cost",
+    }
+    for name, step in expected.items():
+        assert step in named.get(name, set()), name
+    assert "cost" in named["CAP_TOL"]
 
 
 def test_recipe_tables_exist_for_madrid():

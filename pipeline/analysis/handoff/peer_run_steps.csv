@@ -16,7 +16,7 @@ Helsinki,bus lines with >=1 trip (distinct public codes),390,390 route_ids
 Helsinki,trips counted,"19,286",
 Helsinki,scheduled in-service km,"289,726.9",
 Helsinki,cross-check: same trips with stop-to-stop geometry km,"259,519.0",ratio 1.116
-Helsinki,run time (s),13,
+Helsinki,run time (s),89,
 Berlin,routes in feed,1287,
 Berlin,routes with a bus route_type,1066,types ['700']
 Berlin,routes of the perimeter operator,223,agency_id in ['796']
@@ -35,7 +35,7 @@ Berlin,bus lines with >=1 trip (distinct public codes),215,215 route_ids
 Berlin,trips counted,"29,207",
 Berlin,scheduled in-service km,"291,769.9",
 Berlin,cross-check: same trips with stop-to-stop geometry km,"270,394.1",ratio 1.079
-Berlin,run time (s),10,
+Berlin,run time (s),67,
 Brussels,routes in feed,87,
 Brussels,routes with a bus route_type,65,types ['3']
 Brussels,perimeter trips in feed (all days),"36,623",0 repeated trip_id dropped
@@ -53,7 +53,7 @@ Brussels,bus lines with >=1 trip (distinct public codes),53,53 route_ids
 Brussels,trips counted,"11,153",
 Brussels,scheduled in-service km,"96,576.9",
 Brussels,cross-check: same trips with stop-to-stop geometry km,"84,379.7",ratio 1.145
-Brussels,run time (s),2,
+Brussels,run time (s),13,
 Paris,routes in feed,2028,
 Paris,routes with a bus route_type,1969,types ['3']
 Paris,routes in the fixed perimeter list,303,6 listed route_ids not in this feed
@@ -71,7 +71,7 @@ Paris,bus lines with >=1 trip (distinct public codes),303,303 route_ids
 Paris,trips counted,"53,000",
 Paris,scheduled in-service km,"523,071.2",
 Paris,cross-check: same trips with stop-to-stop geometry km,"456,153.3",ratio 1.147
-Paris,run time (s),14,
+Paris,run time (s),92,
 Paris_A,routes in feed,2028,
 Paris_A,routes with a bus route_type,1969,types ['3']
 Paris_A,routes in the fixed perimeter list,254,6 listed route_ids not in this feed
@@ -89,7 +89,7 @@ Paris_A,bus lines with >=1 trip (distinct public codes),254,254 route_ids
 Paris_A,trips counted,"44,789",
 Paris_A,scheduled in-service km,"449,719.1",
 Paris_A,cross-check: same trips with stop-to-stop geometry km,"390,677.5",ratio 1.151
-Paris_A,run time (s),13,
+Paris_A,run time (s),87,
 Madrid,routes in feed,239,
 Madrid,routes with a bus route_type,239,types ['3']
 Madrid,perimeter trips in feed (all days),"86,635",0 repeated trip_id dropped
@@ -108,4 +108,4 @@ Madrid,bus lines with >=1 trip (distinct public codes),234,234 route_ids
 Madrid,trips counted,"38,396",
 Madrid,scheduled in-service km,"338,944.7",
 Madrid,cross-check: same trips with stop-to-stop geometry km,"296,895.1",ratio 1.142
-Madrid,run time (s),6,
+Madrid,run time (s),40,
