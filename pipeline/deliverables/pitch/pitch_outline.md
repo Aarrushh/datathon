@@ -1,116 +1,107 @@
-# Pitch outline: five minutes, six slides
+# Pitch outline: five minutes
 
-The brief asks the pitch to do three things: state the recommended path and its critical conditions, show which assumptions matter, and turn the analysis into investment and implementation choices. Each slide below is marked with the one it serves.
+> Written by `build_deck.py` from the same values as the slides. Do not edit by hand: change the builder and run it again, so the outline, the deck and the files never disagree.
 
-Every number is from Files 1-4, the day simulation or the gate reviews, and matches the report draft. The team decisions were settled on 15 November 2026 and are recorded in the register.
+The brief asks the pitch to do three things: state the recommended path and its critical conditions, show which assumptions matter, and turn the analysis into investment and implementation choices. Each slide is marked with the one it serves.
 
-Spoken length: about 650 words in total at a steady pace.
+Every number is read from Files 1-4, the analysis tables or `frozen_results.csv`.
 
 | # | Time | Slide | Serves |
 |---|---|---|---|
 | 1 | 0:00-0:35 | The answer | Path |
-| 2 | 0:35-1:25 | Range is not the limit | Evidence |
-| 3 | 1:25-2:35 | Depot power is the limit (live demo) | Evidence, investment |
-| 4 | 2:35-3:30 | Why 2032 and not 2030 | Path, conditions |
-| 5 | 3:30-4:20 | What it costs and what could change our mind | Assumptions, investment |
-| 6 | 4:20-5:00 | What EMT does on Monday | Implementation |
+| 2 | 0:35-1:20 | Range is not the limit | Evidence, conditions |
+| 3 | 1:20-2:20 | Depot power is the limit | Evidence, conditions, investment |
+| 4 | 2:20-3:05 | Why 2032 and not 2030 | Path, conditions |
+| 5 | 3:05-3:45 | Rebuild the depots in phases | Conditions, implementation |
+| 6 | 3:45-4:25 | What it costs, and what could change our mind | Assumptions, investment |
+| 7 | 4:25-5:00 | What EMT does on Monday | Investment, implementation |
 
 ---
 
-## Slide 1. The answer (35 s)
+## Slide 1. The answer (0:00-0:35)
 
-**On screen:** one sentence, "100% zero-emission by 2032, with managed charging from day one", and three small figures: 228 of 234 lines, 71 MW against 31 MW, 382 buses a year.
+**On screen:** One sentence, 100% zero-emission by 2032 with managed charging from day one, and three figures: 2032 at 382 buses a year; 71 MW of managed depot need with 3 of 5 depots Critical; 1,654 against 2,475 EUR per tonne of CO2.
 
 **Say:**
 - Madrid asked whether its buses can be fully zero-emission by 2030. Technically yes. Credibly, 2032.
-- The batteries are not the problem. The depots' electrical connections are.
+- The batteries are not the problem. The depots' grid connections and the delivery pace are.
 - Three numbers explain it; we take them in turn.
 
-## Slide 2. Range is not the limit (50 s)
+## Slide 2. Range is not the limit (0:35-1:20)
 
-**On screen:** the map of lines from the interactive page, daytime, with buses moving. 228 lines in one colour, the six Opportunity lines in another.
-
-**Say:**
-- We rebuilt one real day, Wednesday 18 November 2026, from EMT's timetable: 234 lines, 339,000 km, 2,000 buses at peak.
-- 228 of 234 lines run the whole day on one overnight charge with the brief's buses.
-- Averages can hide long days, so we followed every bus: 2,106 duties. In the 2030 plan, 2,005 of 2,098 electric duties finish with battery left. 93 run short, 1.6% of the day's energy.
-- That is a scheduling fix on about 30 lines: a top-up or a vehicle swap. It does not block the plan.
-
-**If asked:** the six lines over range are labelled Opportunity on a 360 kW terminal charger, which is our assumption and not a brief value.
-## Slide 3. Depot power is the limit (70 s, live demo)
-
-**On screen:** the interactive page at night, S1 2030. Toggle "All at once" then "Managed". Then the depot table:
-
-| Depot | Managed need (MW) | Connection (MW) | Status |
-|---|---|---|---|
-| Carabanchel | 15.5 | 17.3 | Ready |
-| La Elipa | 11.5 | 20.0 (planned) | Ready |
-| Fuencarral | 18.1 | 7.75 | Critical |
-| Sanchinarro | 12.7 | 3.2 | Critical |
-| Entrevías | 13.3 | 2.65 | Critical |
+**On screen:** The map of lines from the interactive page, daytime. Beside it: 234 lines, 338,945 km a day, 2,210 buses; 93 of 2,098 duties short before the re-cut, 0 after, with 17 reserve buses (D-038).
 
 **Say:**
-- If 2,000 buses plug in when they come home, the five depots draw 200 MW. EMT has about 31 MW contracted today.
-- Spread the same energy across the night and the need falls to 71 MW. That software decision is worth 129 MW.
-- It makes Carabanchel and La Elipa ready. It is not enough for the other three: Entrevías needs five times its connection.
-- Fuencarral stays Critical under all seven ways we estimated its connection, and in all 1,000 random draws.
+- We rebuilt one real weekday from EMT's timetable: 234 lines, 338,945 km, 2,210 buses in the fleet.
+- Every line except 200, 203, 112, 88, 164, 179 runs the day on one overnight depot charge with the brief's buses.
+- Averages hide long days, so we followed every bus. As timetabled, 93 of 2,098 electric duties in 2030 run short.
+- Re-cut, they need 17 more buses. We take them from the buses already in the fleet without a timetabled duty, so the fleet stays at 2,210. Then none run short at their home depot.
+- One gap is left: in 2029, 2 duties of line 130 parked at Carabanchel during works miss by 0.70 kWh each. We report it, we do not hide it.
+- If asked: the lines 200, 203, 112, 88, 164, 179 are labelled Opportunity, an end-of-route charger; our assumption, not a brief value.
 
-**If asked:** the connection is contracted power from EMT's February 2025 electricity tender, a billing limit and not cable capacity. La Elipa's 20 MW is planned, not in service.
-## Slide 4. Why 2032 and not 2030 (55 s)
+## Slide 3. Depot power is the limit (1:20-2:20)
 
-**On screen:** bar chart of buses bought per year, S1 (159, 158, 485, 472, 474), with a horizontal line at 382 labelled "EMT's best year (2018)". Beside it, the peer target years: Helsinki 2035, Brussels 2035, Berlin and Paris none.
-
-**Say:**
-- Depot power lets only about 160 buses a year convert in 2026 and 2027. So 2030 needs about 480 a year for three years running.
-- EMT's best year ever was 382. Its recent pace is 77.
-- At 382 a year from 2028 the last gas bus leaves in 2032. At 300 a year it is 2033.
-- No peer city with a zero-emission target aims before 2035. Berlin's 2030 target slipped to 2035.
-
-**If asked:** Madrid's own stated target is 2030 (2024 statements; a 2023 statement said 2033).
-## Slide 5. What it costs and what could change our mind (50 s)
-
-**On screen:** left, two bars: S0 924 M EUR, S1 1,273 M EUR (2026-2035), with CO2 avoided 354 kt and 843 kt. Right, a short list titled "This recommendation depends on".
+**On screen:** The interactive page at night, S1 2030: toggle All at once, then Managed. Then the depot table (conversion year, need all at once and managed, connection, status, share Critical in the random draws, first year over the connection).
 
 **Say:**
-- Accelerating costs 349 M EUR more over ten years and avoids 489 kt more CO2.
-- Buses are 89% of the bill. Making every depot ready is 69 M EUR of works and under 4 M EUR of grid reinforcement at our reference price. The cheap part is the part on the critical path.
-- Three assumptions carry the date: the grid works at Fuencarral and Entrevías finish by 2028, for which we found no published plan; EMT can take 382 electric buses a year; and the top-ups for short duties, which we have not priced.
-- We do not quote a single price per tonne. It runs from about zero to 1,275 EUR depending on whether buses last 12 or 18 years.
+- Switch to the live page: night, S1, 2030. Toggle All at once, then Managed.
+- If every bus plugs in when it comes home, Fuencarral alone draws 51.0 MW. Spread across the night, 18.1 MW. Its connection is 7.75 MW.
+- Managed charging is a software decision. It makes Carabanchel and La Elipa ready.
+- Fuencarral is Critical in 100% of the random draws and under every connection reading we tested.
+- The last column is the deadline for each grid request: Sanchinarro is over its connection from 2027.
+- If asked: the connection is contracted power from EMT's February 2025 electricity tender, a billing limit and not cable capacity. La Elipa's connection is the planned substation of its rebuild.
 
-**If asked:** 134 M EUR of depot works EMT has already committed is outside both totals. The ×365 rule overstates absolute km and CO2 by about a fifth; the comparison between scenarios is unaffected.
+## Slide 4. Why 2032 and not 2030 (2:20-3:05)
 
-## Slide 6. What EMT does on Monday (40 s)
-
-**On screen:** a five-row timeline.
-
-| When | Action |
-|---|---|
-| Now | Request grid reinforcement at Fuencarral and Entrevías. This sets the date. |
-| 2027 | Tender about 380 electric buses a year for 2028 onward. |
-| 2027 | Sanchinarro's 8 MW in service; request the rest (it needs 12.7 MW). |
-| Mid-2029 | La Elipa reopens all-electric with 20 MW. |
-| 2032 | Last CNG bus leaves service. |
+**On screen:** Bar chart of electric buses S1 buys each year (158, 170, 483, 468, 469) with a line at 382, EMT's best year; the year of 100% at each delivery rate; the peer cities' target years.
 
 **Say:**
-- Order the kilowatts before the buses. Helsinki reports grid lead times of six months to five years.
-- Install managed charging at every depot from the first electric bus. Carabanchel can start today.
-- Convert depot by depot, as Brussels does, so each site is finished before the next starts.
-- 2032, three conditions, and one request to the grid operator this year.
+- Depot power lets only 158 and 170 buses convert in 2026 and 2027. So 2030 needs 483, 468 and 469 in the three years after.
+- EMT's best year ever was 382.
+- At 382 a year the last gas bus leaves in 2032. At 300 a year it is 2033.
+- The peer cities' own target years are on the right.
 
----
+## Slide 5. Rebuild the depots in phases (3:05-3:45)
 
-## Likely questions
+**On screen:** Table: the same works years with at most 15% of a depot's places lost at a time against 26% in one go: buses usable, displaced buses placed, trips covered, buses without a place.
 
-- **Why not just say 2030 is feasible?** Because S1 as built needs 1.3 times EMT's best delivery year for three years and grid works with no published plan.
-- **How sure is the 2032?** It moves to 2033 at 300 buses a year, and the 2030 purchases pile up if reinforcement slips to 2029.
-- **Is the Opportunity label allowed?** The brief lets the team choose the rule; under the strict reading six lines (30 buses) are Not_feasible and the depot results do not change.
-- **Why is La Elipa Ready when it is closed?** Its status rests on the planned 20 MW substation in the rebuild awarded on 30 September 2026. With today's 0.04 MW it is Critical.
-- **What about Las Tablas?** A planned sixth depot with no published opening year or connection. We show it as a what-if only.
-- **How comparable are the peers?** Same code, same date, operator perimeters as the brief sets. Helsinki's and Paris's fleets are proxies and Paris's km could not be validated.
+**Say:**
+- Converting a depot means works, and works take parking places. Lose 26% of a depot's places at once and in 2027, 140 buses have nowhere to park.
+- Phase the works so a depot never loses more than 15% at a time, and every bus is placed and every trip runs, in every year.
+- The price is 1.46 M€ of extra empty km over ten years.
+
+## Slide 6. What it costs, and what could change our mind (3:45-4:25)
+
+**On screen:** Left, the cost checks: ten-year spend of both scenarios, cost per tonne, no cheaper conversion order, gas buses retired early, the reserve buses and the works km. Right, what the recommendation depends on.
+
+**Say:**
+- Over ten years the plan spends 1,394 M€, today's pace 1,395 M€: the same money, spent earlier.
+- It avoids 843 thousand tonnes of CO2 against 564 thousand, so each tonne costs 1,654 € against 2,475 €.
+- The price of going early is retiring gas buses before their time: 110.3 M€.
+- What could change our mind: bus life. If buses last 18 years, each extra tonne costs 1,262 €. We report the range, not one number.
+- If asked: the day is multiplied by 365; that overstates Madrid's published annual km by a factor of 1.21. The comparison between scenarios is unaffected.
+
+## Slide 7. What EMT does on Monday (4:25-5:00)
+
+**On screen:** The investment by year: depots under works, grid reinforcement, buses, and the money for buses, chargers, works and grid; then three principles.
+
+**Say:**
+- Order the kilowatts before the buses: request reinforcement at the Critical depots this year. This sets the date.
+- Tender about 382 electric buses a year from 2028.
+- Install managed charging at every depot from the first electric bus.
+- Convert depot by depot, works phased: 2032, three conditions, and one request to the grid operator this year.
+
+## Slide 8. Backup: all at once, then managed (backup)
+
+**On screen:** Two captures of the page at night: all at once, then managed.
+
+**Say:**
+- Use only if the live demo on slide 3 fails.
 
 ## To prepare
 
 - The slides are `pitch_deck.html`, built by `build_deck.py` from the files. Arrow keys move; N shows the speaker notes.
-- Slide 3 runs on `pipeline/output/Madrid_Simulation.html`. Open it before the pitch with S1, 2030, night selected, and have a static capture ready in case the page is slow.
-- Rehearse to time: slides 3 and 5 are the ones that overrun.
-- The team decisions are settled; if one is reopened, rebuild the files, then the deck.
+- Slide 3 runs on `pipeline/output/Madrid_Simulation.html`. Open it before the pitch with S1, 2030, night selected; the backup slide has static captures.
+- The captures in `img/` were taken from an earlier build of the page; take them again once the page is final.
+- Rehearse to time: slides 3 and 6 are the ones that overrun.
+- If the analysis changes, run the notebooks, then `build_deck.py`: the deck and this outline follow.
