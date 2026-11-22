@@ -145,6 +145,16 @@ phased_same_years = works_levels[
     & works_levels["year"].isin(unphased["year"])
 ]
 unphased_level = unphased["places_lost_share"].iloc[0]
+# Sites out of service with La Elipa's rebuild counted (depot_works_summary.csv, plan rows).
+most_sites = plan_rows["n_sites_under_works_with_la_elipa"].max()
+most_sites_years = [
+    int(y)
+    for y in plan_rows.index
+    if plan_rows.loc[y, "n_sites_under_works_with_la_elipa"] == most_sites
+]
+elipa_years = [
+    int(y) for y in plan_rows.index if plan_rows.loc[y, "la_elipa_closed_for_rebuild"]
+]
 
 life_used = one(life[life["used"]], "the bus life used")
 life_15 = one(life[life["life_years"] == 15], "bus life 15 years")
@@ -304,7 +314,8 @@ slides = [
             f"One sentence, 100% zero-emission by {credible_year} with managed charging from day one, "
             f"and three figures: {credible_year} at {best_rate} buses a year; {n0(num('managed peak, all depots'))} MW "
             f"of managed depot need with {n0(num('depots rated Critical'))} of {n0(num('depots'))} depots Critical; "
-            f"{n0(life_used['s1_eur_per_t'])} against {n0(life_used['s0_eur_per_t'])} EUR per tonne of CO2."
+            f"{n0(life_used['s1_eur_per_t'])} against {n0(life_used['s0_eur_per_t'])} EUR per tonne of CO2 on the costed "
+            f"2030 path (S1) against today's pace (S0); the {credible_year} path is not costed."
         ),
         body=f"""
 <h1>100% zero-emission by <em>{credible_year}</em>,<br>with managed charging from day one</h1>
@@ -313,12 +324,13 @@ slides = [
 <div class="tiles">
   <div class="tile"><b>{credible_year}</b><span>last gas bus at {best_rate} electric buses a year, EMT's best year. No tested rate reaches 2030</span></div>
   <div class="tile"><b>{n0(num("managed peak, all depots"))} MW</b><span>depot need with managed charging; {n0(num("depots rated Critical"))} of {n0(num("depots"))} depots cannot take it today</span></div>
-  <div class="tile"><b>{n0(life_used["s1_eur_per_t"])} <small>vs {n0(life_used["s0_eur_per_t"])} €/t</small></b><span>CO2 cost per tonne, plan against today's pace, for the same ten-year spend</span></div>
+  <div class="tile"><b>{n0(life_used["s1_eur_per_t"])} <small>vs {n0(life_used["s0_eur_per_t"])} €/t</small></b><span>CO2 cost per tonne on the 2030 path (S1) against today's pace (S0). The {credible_year} path is not costed yet</span></div>
 </div>""",
         notes=[
             f"Madrid asked whether its buses can be fully zero-emission by 2030. Technically yes. Credibly, {credible_year}.",
             "The batteries are not the problem. The depots' grid connections and the delivery pace are.",
             "Three numbers explain it; we take them in turn.",
+            f"The costs we show are for the 2030 path (S1), the one the tables cost. The {credible_year} path is not costed yet.",
         ],
     ),
     dict(
@@ -339,8 +351,8 @@ slides = [
   <div>{img("day.png", out_w=560, **MAP)}<p class="cap">One timetabled weekday. Each dot is one bus on its duty.</p></div>
   <div class="stack">
     <div class="stat"><b>{madrid["n_bus_lines"]}</b><span>lines, {n0(madrid["daily_bus_km"])} km a day, {n0(madrid["fleet_total"])} buses, rebuilt from EMT's timetable</span></div>
-    <div class="stat"><b>{n0(recut_2030["duties_short_timetable"])} <small>of {n0(recut_2030["electric_duties_timetable"])}</small></b><span>electric duties in the {recut_2030["year"]} plan run short as timetabled. Every line but the Opportunity lines charges overnight at its depot</span></div>
-    <div class="stat good"><b>{n0(num("S1 2030 duties short after the re-cut (home depot)"))} <small>of {n0(recut_2030["electric_duties_recut"])}</small></b><span>short after re-cutting the duties, with {n0(num("extra buses for the re-cut (D-038)"))} reserve buses already in the fleet ({meur(num("price of the extra buses"))}, in the plan's investment)</span></div>
+    <div class="stat"><b>{n0(recut_2030["duties_short_timetable"])} <small>of {n0(recut_2030["electric_duties_timetable"])}</small></b><span>electric duties in {recut_2030["year"]} on the 2030 path (S1) run short as timetabled. Every line but the Opportunity lines charges overnight at its depot</span></div>
+    <div class="stat good"><b>{n0(num("S1 2030 duties short after the re-cut (home depot)"))} <small>of {n0(recut_2030["electric_duties_recut"])}</small></b><span>short after re-cutting the duties, with {n0(num("extra buses for the re-cut (D-038)"))} reserve buses already in the fleet ({meur(num("price of the extra buses"))}, in the investment of the 2030 path, S1)</span></div>
     <div class="stat warn"><b>{n0(num("replay: S1 duties short, most in one year"))}</b><span>duties short in {short_one["year"] if short_one is not None else "no year"}, while line {short_one["line_id"] if short_one is not None else ""} parks at {short_one["depot_name"] if short_one is not None else ""} during works: {n2(short_one["shortfall_kwh"]) if short_one is not None else ""} kWh each. Still open</span></div>
   </div>
 </div>""",
@@ -427,13 +439,14 @@ slides = [
   <tbody>{works_rows}</tbody>
 </table>
 <div class="three" style="margin-top:22px">
-  <div><b>At most {n0(num("depot works: most depots under works in one year"))} depots at a time</b><span>Works follow the conversion order, one or two sites a year.</span></div>
+  <div><b>Up to {n0(most_sites)} sites at once</b><span>At most {n0(num("depot works: most depots under works in one year"))} depots converting at a time, plus La Elipa closed for its rebuild ({elipa_years[0]}-{elipa_years[-1]}): {n0(most_sites)} sites in {" and ".join(map(str, most_sites_years))}.</span></div>
   <div><b>{share(plan_level)} of places at a time</b><span>Every displaced bus finds a place in another depot, every trip still runs.</span></div>
   <div><b>{meur(num("depot works: cost of the extra empty km 2026-2035"), 2)}</b><span>extra empty km while buses park away from home, 2026-2035.</span></div>
 </div>""",
         notes=[
             f"Converting a depot means works, and works take parking places. Lose {share(unphased_level)} of a depot's places at once and in {unphased['year'].min()}, {unphased.sort_values('year')['buses_unplaced'].iloc[0]} buses have nowhere to park.",
             f"Phase the works so a depot never loses more than {share(plan_level)} at a time, and every bus is placed and every trip runs, in every year.",
+            f"At the busiest, {n0(most_sites)} sites are out of service at once in {' and '.join(map(str, most_sites_years))}: up to {n0(num('depot works: most depots under works in one year'))} depots converting, and La Elipa closed for its rebuild.",
             f"The price is {meur(num('depot works: cost of the extra empty km 2026-2035'), 2)} of extra empty km over ten years.",
         ],
     ),
@@ -444,27 +457,28 @@ slides = [
         serves="Assumptions, investment",
         cls="",
         screen=(
-            "Left, the cost checks: ten-year spend of both scenarios, cost per tonne, no cheaper conversion order, "
-            "gas buses retired early, the reserve buses and the works km. Right, what the recommendation depends on."
+            "Left, the cost checks on the 2030 path (S1) against today's pace (S0): ten-year spend, cost per tonne, "
+            f"no cheaper conversion order, gas buses retired early, the reserve buses and the works km; the {credible_year} "
+            "path is not costed. Right, what the recommendation depends on."
         ),
         body=f"""
 <h2>What it costs, and what could change our mind</h2>
 <div class="cols">
   <div>
-    <p class="sub">The cost checks, 2026-2035</p>
+    <p class="sub">The cost checks, 2026-2035: the 2030 path (S1) against today's pace (S0). The {credible_year} path is not costed yet</p>
     <ul class="checks">
-      {check_row(None, f"<b>Ten-year spend:</b> {n0(num('S1 capex 2026-2035'))} M€ for the plan, {n0(num('S0 capex 2026-2035'))} M€ at today's pace")}
+      {check_row(None, f"<b>Ten-year spend:</b> {n0(num('S1 capex 2026-2035'))} M€ on the 2030 path, {n0(num('S0 capex 2026-2035'))} M€ at today's pace")}
       {check_row(None, f"<b>CO2 avoided:</b> {thousand(num('S1 CO2 avoided 2026-2035'))} t against {thousand(num('S0 CO2 avoided 2026-2035'))} t")}
       {check_row(bool(life_used["s1_eur_per_t"] < life_used["s0_eur_per_t"]), f"<b>Cheaper per tonne:</b> {n0(life_used['s1_eur_per_t'])} €/t against {n0(life_used['s0_eur_per_t'])} €/t")}
       {check_row(bool(life_used["orders_cheaper"] == 0), "<b>No tested conversion order is cheaper</b>")}
-      {check_row(None, f"<b>Gas buses retired early:</b> worth {n1(life_used['early_value_s1_meur'])} M€ in the plan, {n1(life_used['early_value_s0_meur'])} M€ at today's pace")}
+      {check_row(None, f"<b>Gas buses retired early:</b> worth {n1(life_used['early_value_s1_meur'])} M€ on the 2030 path, {n1(life_used['early_value_s0_meur'])} M€ at today's pace")}
       {check_row(None, f"<b>Priced in:</b> {n0(num('extra buses for the re-cut (D-038)'))} reserve buses, {meur(num('price of the extra buses'))}; works km, {meur(num('depot works: cost of the extra empty km 2026-2035'), 2)}")}
     </ul>
   </div>
   <div>
     <p class="sub">The {credible_year} date depends on</p>
     <ol class="dep">
-      <li><b>Grid works at the Critical depots by {reinf.index[0]}.</b> If they slip a year, most purchases pile up into {plan_years[-2]} and {plan_years[-1]}, and the CO2 avoided falls to {thousand(late_avoided * 1e3)} t.</li>
+      <li><b>Grid works at the Critical depots by {reinf.index[0]}.</b> On the 2030 path, if they slip a year, most purchases pile up into {plan_years[-2]} and {plan_years[-1]}, and the CO2 avoided falls to {thousand(late_avoided * 1e3)} t.</li>
       <li><b>{best_rate} electric buses a year.</b> EMT's best delivery year. At {sorted(year_at_rate)[-2]} a year the date is {year_at_rate[sorted(year_at_rate)[-2]]}.</li>
       <li><b>Bus life.</b> Still failing its test in the assumptions register (AS-119). At {life_15["life_years"]} years today's pace costs {n0(life_15["s0_capex_meur"])} M€ against {n0(life_15["s1_capex_meur"])} M€.</li>
     </ol>
@@ -472,9 +486,10 @@ slides = [
   </div>
 </div>""",
         notes=[
-            f"Over ten years the plan spends {n0(num('S1 capex 2026-2035'))} M€, today's pace {n0(num('S0 capex 2026-2035'))} M€: the same money, spent earlier.",
+            f"These costs are for the 2030 path (S1), the path the tables cost; the {credible_year} path at {best_rate} a year is not costed yet.",
+            f"Over ten years the 2030 path spends {n0(num('S1 capex 2026-2035'))} M€, today's pace {n0(num('S0 capex 2026-2035'))} M€: the same money, spent earlier.",
             f"It avoids {thousand(num('S1 CO2 avoided 2026-2035'))} tonnes of CO2 against {thousand(num('S0 CO2 avoided 2026-2035'))}, so each tonne costs {n0(life_used['s1_eur_per_t'])} € against {n0(life_used['s0_eur_per_t'])} €.",
-            f"The price of going early is retiring gas buses before their time: {n1(life_used['early_value_s1_meur'])} M€.",
+            f"The price of going early on the 2030 path is retiring gas buses before their time: {n1(life_used['early_value_s1_meur'])} M€.",
             f"What could change our mind: bus life. If buses last {life_18['life_years']} years, each extra tonne costs {n0(life_18['premium_eur_per_t'])} €. We report the range, not one number.",
             f"If asked: the day is multiplied by 365; that overstates Madrid's published annual km by a factor of {n2(x365)}. The comparison between scenarios is unaffected.",
         ],
@@ -486,11 +501,13 @@ slides = [
         serves="Investment, implementation",
         cls="",
         screen=(
-            "The investment by year: depots under works, grid reinforcement, buses, and the money for buses, "
-            "chargers, works and grid; then three principles."
+            "The investment by year as costed, on the 2030 path (S1): depots under works, grid reinforcement, buses, "
+            f"and the money for buses, chargers, works and grid. It is the cost basis, not the purchase plan: the "
+            f"{credible_year} path at {best_rate} a year is not costed yet. Then three principles."
         ),
         body=f"""
 <h2>What EMT does on Monday</h2>
+<p class="sub">Investment by year as costed, on the 2030 path (S1). The {credible_year} path at {best_rate} buses a year is not costed yet: this is the cost basis, not the purchase plan.</p>
 <table class="t inv">
   <thead><tr><th>Year</th><th>Depots under works</th><th class="n">Grid added (MW)</th><th class="n">Buses</th>
   <th class="n">Buses €</th><th class="n">Chargers €</th><th class="n">Works €</th><th class="n">Grid €</th><th class="n">Total</th></tr></thead>
@@ -499,11 +516,11 @@ slides = [
 <div class="three" style="margin-top:22px">
   <div><b>Kilowatts before buses</b><span>Request the grid now. Sanchinarro gets {sanch_committed:g} MW; it needs {n1(sanch_need)}.</span></div>
   <div><b>Managed charging from the first bus</b><span>Carabanchel can start today.</span></div>
-  <div><b>One depot at a time</b><span>Works phased, at most {share(plan_level)} of places lost at once.</span></div>
+  <div><b>Works in phases</b><span>At most {share(plan_level)} of a depot's places lost at once.</span></div>
 </div>""",
         notes=[
             "Order the kilowatts before the buses: request reinforcement at the Critical depots this year. This sets the date.",
-            f"Tender about {best_rate} electric buses a year from {reinf.index[0]}.",
+            f"Tender about {best_rate} electric buses a year from {reinf.index[0]}. The table is the 2030 path (S1) as costed; the {credible_year} path at {best_rate} a year is not costed yet, so its yearly bill is still to come.",
             "Install managed charging at every depot from the first electric bus.",
             f"Convert depot by depot, works phased: {credible_year}, three conditions, and one request to the grid operator this year.",
         ],

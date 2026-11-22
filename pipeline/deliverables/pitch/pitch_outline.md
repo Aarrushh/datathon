@@ -20,12 +20,13 @@ Every number is read from Files 1-4, the analysis tables or `frozen_results.csv`
 
 ## Slide 1. The answer (0:00-0:35)
 
-**On screen:** One sentence, 100% zero-emission by 2032 with managed charging from day one, and three figures: 2032 at 382 buses a year; 71 MW of managed depot need with 3 of 5 depots Critical; 1,654 against 2,475 EUR per tonne of CO2.
+**On screen:** One sentence, 100% zero-emission by 2032 with managed charging from day one, and three figures: 2032 at 382 buses a year; 71 MW of managed depot need with 3 of 5 depots Critical; 1,654 against 2,475 EUR per tonne of CO2 on the costed 2030 path (S1) against today's pace (S0); the 2032 path is not costed.
 
 **Say:**
 - Madrid asked whether its buses can be fully zero-emission by 2030. Technically yes. Credibly, 2032.
 - The batteries are not the problem. The depots' grid connections and the delivery pace are.
 - Three numbers explain it; we take them in turn.
+- The costs we show are for the 2030 path (S1), the one the tables cost. The 2032 path is not costed yet.
 
 ## Slide 2. Range is not the limit (0:35-1:20)
 
@@ -68,26 +69,28 @@ Every number is read from Files 1-4, the analysis tables or `frozen_results.csv`
 **Say:**
 - Converting a depot means works, and works take parking places. Lose 26% of a depot's places at once and in 2027, 140 buses have nowhere to park.
 - Phase the works so a depot never loses more than 15% at a time, and every bus is placed and every trip runs, in every year.
+- At the busiest, 3 sites are out of service at once in 2027 and 2028: up to 2 depots converting, and La Elipa closed for its rebuild.
 - The price is 1.46 M€ of extra empty km over ten years.
 
 ## Slide 6. What it costs, and what could change our mind (3:45-4:25)
 
-**On screen:** Left, the cost checks: ten-year spend of both scenarios, cost per tonne, no cheaper conversion order, gas buses retired early, the reserve buses and the works km. Right, what the recommendation depends on.
+**On screen:** Left, the cost checks on the 2030 path (S1) against today's pace (S0): ten-year spend, cost per tonne, no cheaper conversion order, gas buses retired early, the reserve buses and the works km; the 2032 path is not costed. Right, what the recommendation depends on.
 
 **Say:**
-- Over ten years the plan spends 1,394 M€, today's pace 1,395 M€: the same money, spent earlier.
+- These costs are for the 2030 path (S1), the path the tables cost; the 2032 path at 382 a year is not costed yet.
+- Over ten years the 2030 path spends 1,394 M€, today's pace 1,395 M€: the same money, spent earlier.
 - It avoids 843 thousand tonnes of CO2 against 564 thousand, so each tonne costs 1,654 € against 2,475 €.
-- The price of going early is retiring gas buses before their time: 110.3 M€.
+- The price of going early on the 2030 path is retiring gas buses before their time: 110.3 M€.
 - What could change our mind: bus life. If buses last 18 years, each extra tonne costs 1,262 €. We report the range, not one number.
 - If asked: the day is multiplied by 365; that overstates Madrid's published annual km by a factor of 1.21. The comparison between scenarios is unaffected.
 
 ## Slide 7. What EMT does on Monday (4:25-5:00)
 
-**On screen:** The investment by year: depots under works, grid reinforcement, buses, and the money for buses, chargers, works and grid; then three principles.
+**On screen:** The investment by year as costed, on the 2030 path (S1): depots under works, grid reinforcement, buses, and the money for buses, chargers, works and grid. It is the cost basis, not the purchase plan: the 2032 path at 382 a year is not costed yet. Then three principles.
 
 **Say:**
 - Order the kilowatts before the buses: request reinforcement at the Critical depots this year. This sets the date.
-- Tender about 382 electric buses a year from 2028.
+- Tender about 382 electric buses a year from 2028. The table is the 2030 path (S1) as costed; the 2032 path at 382 a year is not costed yet, so its yearly bill is still to come.
 - Install managed charging at every depot from the first electric bus.
 - Convert depot by depot, works phased: 2032, three conditions, and one request to the grid operator this year.
 
