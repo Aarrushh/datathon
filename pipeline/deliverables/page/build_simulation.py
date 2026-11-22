@@ -1,75 +1,63 @@
-"""Build the simulation page from the gate-checked outputs: one self-contained HTML, data embedded.
+"""Build the story page (F-15): one self-contained HTML file with every value embedded.
 
-Inputs (all produced by the notebooks, checked at gates A to D):
-  pipeline/analysis/files/File_1.csv .. File_4.csv        the four mandatory files, shown as they are
-  pipeline/analysis/handoff/route_shapes.geojson          route shapes (EMT timetable feed)
-  pipeline/analysis/handoff/line_year_state.csv           technology of each line per scenario and year
-  pipeline/analysis/handoff/lines_core.csv, nb1_lines_full.csv   line names, types, evidence notes
-  pipeline/analysis/handoff/sim/duty_timeline.json        every vehicle duty of the reference weekday (NB4, M20)
-  pipeline/analysis/handoff/sim/duty_battery.csv          which duties run short of battery
-  pipeline/analysis/handoff/sim/depot_hourly_load.csv     depot night load per scenario, year and charging mode
-  pipeline/analysis/handoff/las_tablas_whatif.csv         what-if: a depot at Las Tablas
-  pipeline/analysis/handoff/file1_field_evidence.csv      evidence class of each benchmark value
-  pipeline/register/assumptions_register.csv        counts only
+The page opens on the outline of the city and the title, introduces the four topics (lines, depots,
+the plan, benchmark) with "how we got it" (the notebook) and "what we found" (the file), shows how
+the topics connect, then runs the city from 2026 to 2035, day and night, and ends on the brief's
+four required views (i) to (iv) and the four files as tables.
 
-Nothing is computed here except unit conversions, map projection and counts of rows.
+Every number on the page is read here from a table and only formatted (R-05):
+  pipeline/analysis/files/File_1.csv .. File_4.csv      the four files
+  pipeline/analysis/handoff/frozen_results.csv          the headline results of the data freeze
+  pipeline/analysis/handoff/*.csv, sim/*                the analysis tables named below
+  pipeline/settings                                     the brief's fixed values (R-01)
+Nothing is summed, counted or divided for display. The only arithmetic is the map projection and
+the simplification of the route shapes, which are layout, not results.
 
-Run:  pipeline/.venv/Scripts/python.exe -I pipeline/deliverables/page/build_simulation.py
+The text of the page is in template.html. A placeholder {{name}} in it is filled with the value
+named `name` in TEXT below, formatted; the build stops if a placeholder has no value.
+
+Run:  pipeline/.venv/Scripts/python.exe pipeline/deliverables/page/build_simulation.py
 """
 
-import csv
 import datetime
+import html
 import json
 import math
-from collections import Counter, defaultdict
+import re
+import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from pipeline.common import read_table
+from pipeline.settings import load_settings
+
 PIPE = ROOT / "pipeline"
+FILES = PIPE / "analysis" / "files"
 HAND = PIPE / "analysis" / "handoff"
+SIMDIR = HAND / "sim"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
 
+SETTINGS = load_settings()
+STD, ART = SETTINGS["BUS_TYPES"]["std12"], SETTINGS["BUS_TYPES"]["art18"]
+
+# Map projection: metres east and north of a point in the centre of the city.
 LAT0, LON0 = 40.42, -3.70
 KX, KY = math.cos(math.radians(LAT0)) * 111_320, 110_540
-YEARS = list(range(2026, 2036))
+SIMPLIFY_M = 12
+TECH_CODE = {"CNG": "C", "BEV": "E", "H2": "H"}
 
 
 def proj(lat, lon):
     return ((lon - LON0) * KX, (lat - LAT0) * KY)
 
 
-def typed(v):
-    if v is None or v == "":
-        return None
-    for cast in (int, float):
-        try:
-            return cast(v)
-        except ValueError:
-            pass
-    return v
-
-
-def read(path):
-    with open(path, encoding="utf-8-sig", newline="") as f:
-        return [
-            {k: (v if k == "line_id" else typed(v)) for k, v in r.items()}
-            for r in csv.DictReader(f)
-        ]
-
-
-def read_text(path):
-    with open(path, encoding="utf-8-sig", newline="") as f:
-        return list(csv.DictReader(f))
-
-
-def hours(text):
-    h, m = str(text).split(":")[:2]
-    return int(h) + int(m) / 60
-
-
 def simplify(pts, tol):
-    """Douglas-Peucker on projected metres."""
+    """Douglas-Peucker on projected metres (layout only)."""
     if len(pts) < 3:
         return pts
     keep = [False] * len(pts)
@@ -98,79 +86,175 @@ def simplify(pts, tol):
     return [p for p, k in zip(pts, keep) if k]
 
 
+def records(frame):
+    """Rows as plain dictionaries; a missing value becomes None."""
+    frame = frame.astype(object).where(frame.notna(), None)
+    return frame.to_dict("records")
+
+
+def table(path, **options):
+    return records(read_table(path, **options))
+
+
+def fmt(value, decimals=0):
+    """A value as shown: thousands separators, the given decimals."""
+    return f"{float(value):,.{decimals}f}"
+
+
+def pct(share):
+    """A share stored as a fraction (0.15), shown in percent (15)."""
+    return fmt(float(share) * 100, 0)
+
+
+def hours(text):
+    h, m = str(text).split(":")[:2]
+    return int(h) + int(m) / 60
+
+
 # ------------------------------------------------------------------ the four files, as delivered
-file1 = read(PIPE / "analysis" / "files" / "File_1.csv")
-file2 = read(PIPE / "analysis" / "files" / "File_2.csv")
-file3 = read(PIPE / "analysis" / "files" / "File_3.csv")
-file4 = read(PIPE / "analysis" / "files" / "File_4.csv")
-for r in file2:
-    r["line_id"] = str(r["line_id"])
-params = json.load(open(HAND / "params.json", encoding="utf-8"))
-std, art = params["BUS_TYPES"]["std12"], params["BUS_TYPES"]["art18"]
+file1 = table(FILES / "File_1.csv")
+file2 = table(FILES / "File_2.csv", dtype={"line_id": str})
+file3 = table(FILES / "File_3.csv")
+file4 = table(FILES / "File_4.csv")
+madrid = next(r for r in file1 if r["city"] == SETTINGS["CITY"])
+peers = [r for r in file1 if r["city"] != SETTINGS["CITY"]]
 
-# evidence class of each benchmark value (file1_field_evidence.csv: city, field, class)
-proxy_fields = defaultdict(set)
-for r in read_text(HAND / "file1_field_evidence.csv"):
-    if r["class"].strip().startswith("P"):
-        for f in r["field"].split("/"):
-            proxy_fields[r["city"]].add(f.strip())
-for r in file1:
-    r["_proxy"] = sorted(proxy_fields.get(r["city"], []))
 
-# ------------------------------------------------------------------ lines: names, types, evidence notes
-core = {str(r["line_id"]): r for r in read_text(HAND / "lines_core.csv")}
+def f4(scenario, year):
+    return next(r for r in file4 if r["scenario"] == scenario and r["year"] == year)
+
+
+YEARS = sorted({r["year"] for r in file4})
+
+# ------------------------------------------------------------------ the frozen headline results (T-027)
+frozen_rows = table(HAND / "frozen_results.csv")
+frozen = {r["name"]: r["value"] for r in frozen_rows}
+
+
+def fz(name):
+    return frozen[name]
+
+
+# ------------------------------------------------------------------ analysis tables read for the story
+proxy_fields = defaultdict(list)
+for r in table(HAND / "file1_field_evidence.csv"):
+    if str(r["class"]).strip().startswith("P"):
+        for one in str(r["field"]).split("/"):
+            proxy_fields[r["city"]].append(one.strip())
+
+depots_model = {r["depot_name"]: r for r in table(HAND / "depots_model.csv")}
+ranking = {r["ranking"]: r for r in table(HAND / "ranking_comparison.csv")}
+recut = {
+    f"{r['scenario']}-{r['year']}": {
+        k: r[k]
+        for k in (
+            "electric_duties_timetable",
+            "duties_short_timetable",
+            "electric_duties_recut",
+            "duties_short_recut",
+            "extra_buses",
+        )
+    }
+    for r in table(HAND / "duty_recut_by_year.csv")
+}
+works_cols = (
+    "depots_under_works",
+    "buses_displaced",
+    "buses_placed",
+    "buses_usable_pct",
+    "trips_covered_pct",
+    "lines_moved",
+    "duties_moved",
+)
+works_all = table(HAND / "depot_works_levels.csv")
+works_plan = [
+    r for r in works_all if r["is_plan"] is True or str(r["is_plan"]) == "True"
+]
+works = {
+    f"{r['scenario']}-{r['year']}": {k: r[k] for k in works_cols} for r in works_plan
+}
+unphased = [
+    r
+    for r in works_all
+    if r["scenario"] == 1
+    and str(r["level_role"]).startswith("not phased")
+    and str(r["all_targets_met"]) != "True"
+]
+sim_summary = defaultdict(dict)
+for r in table(SIMDIR / "sim_summary.csv"):
+    sim_summary[f"{r['scenario']}-{r['year']}"][r["depot_name"]] = {
+        "duties": r["electric_duties"],
+        "short": r["duties_short"],
+        "peak_m": r["peak_mw_managed_sim"],
+        "peak_u": r["peak_mw_unmanaged_sim"],
+        "over_m": str(r["over_connection_managed"]) == "True",
+    }
+opportunity = sorted(
+    (r["line_id"] for r in file2 if r["charging_strategy"] == "Opportunity"),
+    key=lambda v: (len(v), v),
+)
+
+# ------------------------------------------------------------------ lines: names, times, technology by year
+core = {
+    str(r["line_id"]): r for r in table(HAND / "lines_core.csv", dtype={"line_id": str})
+}
 names = {
     str(r["route_short_name"]): r["route_long_name"]
-    for r in read_text(HAND / "nb1_lines_full.csv")
+    for r in table(HAND / "nb1_lines_full.csv", dtype={"route_short_name": str})
+}
+state = defaultdict(dict)
+for r in table(HAND / "line_year_state.csv", dtype={"line_id": str}):
+    state[str(r["scenario"])].setdefault(r["line_id"], {})[r["year"]] = TECH_CODE[
+        r["tech"]
+    ]
+tech = {
+    scen: {lid: "".join(ys.get(y, "C") for y in YEARS) for lid, ys in by_line.items()}
+    for scen, by_line in state.items()
 }
 
-state = defaultdict(dict)  # (scenario, line) -> {year: tech}
-for r in read_text(HAND / "line_year_state.csv"):
-    state[(int(r["scenario"]), r["line_id"])][int(r["year"])] = r["tech"]
-
-
-def first_ze_year(scen, lid):
-    ys = [y for y, t in state[(scen, lid)].items() if t != "CNG"]
-    return min(ys) if ys else None
-
-
-h2_lines = sorted({lid for (scen, lid), ys in state.items() if "H2" in ys.values()})
-
-# ------------------------------------------------------------------ shapes and duties (NB4 day simulation)
-timeline = json.load(open(HAND / "sim" / "duty_timeline.json", encoding="utf-8"))
-geo = json.load(open(HAND / "route_shapes.geojson", encoding="utf-8"))
+# ------------------------------------------------------------------ shapes and duties (NB4 day replay on the re-cut duties)
+timeline = json.loads((SIMDIR / "duty_timeline.json").read_text(encoding="utf-8"))
+geo = json.loads((HAND / "route_shapes.geojson").read_text(encoding="utf-8"))
 by_shape = {f["properties"]["shape_id"]: f for f in geo["features"]}
 shapes, line_shapes = [], defaultdict(list)
 for i, sid in enumerate(timeline["meta"]["shapes"]):
     f = by_shape[sid]
-    pts = simplify([proj(lat, lon) for lon, lat in f["geometry"]["coordinates"]], 12)
+    pts = simplify(
+        [proj(lat, lon) for lon, lat in f["geometry"]["coordinates"]], SIMPLIFY_M
+    )
     shapes.append([int(round(v)) for p in pts for v in p])
     line_shapes[str(f["properties"]["line_id"])].append(i)
 
-short = {
-    r["duty_id"]
-    for r in read_text(HAND / "sim" / "duty_battery.csv")
-    if r["flag"] == "short"
-}
+depot_names = [d["name"] for d in timeline["meta"]["depots"]]
 usable = timeline["meta"]["usable_kwh"]
-duties, per_line = [], defaultdict(lambda: [0, 0])
+duty_index = {}
+duties = []
 for d in timeline["duties"]:
-    lid = str(d["l"])
-    per_line[lid][0] += 1
-    per_line[lid][1] += d["id"] in short
+    duty_index[d["id"]] = len(duties)
     duties.append(
         {
-            "l": lid,
+            "l": str(d["l"]),
             "d": d["d"],
             "u": usable["Articulated" if d["b"] == "A" else "Standard"],
-            "s": 1 if d["id"] in short else 0,
             "po": d["po"],
             "pi": d["pi"],
             "e": d["soc_end"],
             "tr": [v for t in d["tr"] for v in (t[0], t[1], t[2], round(t[3]))],
         }
     )
-depot_names = [d["name"] for d in timeline["meta"]["depots"]]
+
+# which duties run short in each scenario and year, and which lines start from another depot during works
+short, moved = defaultdict(list), defaultdict(dict)
+battery = read_table(
+    SIMDIR / "duty_battery.csv",
+    usecols=["scenario", "year", "duty_id", "flag"],
+)
+for r in battery[battery["flag"] == "short"].itertuples():
+    short[f"{r.scenario}-{r.year}"].append(duty_index[r.duty_id])
+for r in table(HAND / "depot_works_moves.csv", dtype={"line_id": str}):
+    moved[f"{r['scenario']}-{r['year']}"][r["line_id"]] = depot_names.index(
+        r["temporary_depot"]
+    )
 
 sim_lines = {}
 for r in file2:
@@ -182,139 +266,129 @@ for r in file2:
         "f": round(hours(c["first_departure"]), 3),
         "l": round(hours(c["last_arrival"]), 3),
         "sh": line_shapes.get(lid, []),
-        "nd": per_line[lid][0],
-        "ns": per_line[lid][1],
-        "pk": c["peak_source"].strip()[:1],
-        "bt": c["bus_type_evidence"].strip()[:1],
     }
 
-# ------------------------------------------------------------------ depot night load, 23:00 to 08:45 in 15-minute steps
-steps = [23 + i * 0.25 for i in range(40)]
-step_at = {}
-for i, t in enumerate(steps):
-    h = t % 24
-    step_at[f"{int(h):02d}:{int(round((h % 1) * 60)):02d}"] = i
+# ------------------------------------------------------------------ depot night load, in the table's 15-minute steps
+load_rows = read_table(SIMDIR / "depot_hourly_load.csv", dtype=str)
+steps = list(dict.fromkeys(load_rows["time_step"]))
+step_at = {s: i for i, s in enumerate(steps)}
 depot_load = defaultdict(
-    lambda: defaultdict(lambda: defaultdict(lambda: {"u": [0.0] * 40, "m": [0.0] * 40}))
+    lambda: defaultdict(
+        lambda: defaultdict(lambda: {"u": [0.0] * len(steps), "m": [0.0] * len(steps)})
+    )
 )
-for r in read_text(HAND / "sim" / "depot_hourly_load.csv"):
-    depot_load[r["scenario"]][r["year"]][r["depot_name"]][
-        "u" if r["mode"] == "unmanaged" else "m"
-    ][step_at[r["time_step"]]] = round(float(r["mw"]), 2)
+for r in load_rows.itertuples():
+    depot_load[r.scenario][r.year][r.depot_name]["u" if r.mode == "unmanaged" else "m"][
+        step_at[r.time_step]
+    ] = round(float(r.mw), 2)
 
-# ------------------------------------------------------------------ what-if: a depot at Las Tablas (base opening case)
-whatif = {}
-for r in read(HAND / "las_tablas_whatif.csv"):
-    if r["opening_case"] == "base" and r["year"] == 2035:
-        whatif.setdefault(
-            r["variant"], {"opening_year": r["opening_year"], "rows": []}
-        )["rows"].append(
-            {
-                "depot_name": r["depot_name"],
-                "active": str(r["site_active"]) == "True",
-                "buses_assigned": r["buses_assigned"],
-                "peak_mw_managed": r["peak_mw_managed"],
-                "connection_mw": r["connection_mw_main"],
-                "readiness": r["readiness_main"],
-                "delta_buses": r["delta_buses_vs_file3"],
-            }
-        )
+# ------------------------------------------------------------------ the text of the page: every value read above, formatted
+s1_2030, s0_2030 = f4(1, 2030), f4(0, 2030)
+ref = str(SETTINGS["GTFS_DATE"])
+ref_date = datetime.date(int(ref[:4]), int(ref[4:6]), int(ref[6:])).strftime("%d %B %Y")
+supply_date = datetime.date.fromisoformat(SETTINGS["SUPPLY_DATE"]).strftime("%d %B %Y")
+critical = [d["depot_name"] for d in file3 if d["readiness_status"] == "Critical"]
+first_depot = min(file3, key=lambda d: d["conversion_year"])
+unphased_years = ", ".join(
+    f"{r['year']} ({fmt(r['buses_usable_pct'], 1)} % of buses usable, {fmt(r['trips_covered_pct'], 1)} % of trips covered)"
+    for r in unphased
+)
+target_list = "; ".join(
+    f"{r['city']} {int(r['ze_target_year'])}"
+    if r["ze_target_year"] is not None
+    else f"{r['city']} no dated target"
+    for r in file1
+)
+peer_share_list = ", ".join(f"{r['city']} {fmt(r['ze_share_pct'], 1)} %" for r in peers)
 
-# what each depot's connection estimate rests on (NB2): contracted power is verified, a planned substation is an assumption
-conn = {
-    r["depot_name"]: {
-        "basis": r["connection_basis"],
-        "tag": "A" if r["connection_basis"].lower().startswith("planned") else "V",
-    }
-    for r in read_text(HAND / "depots_model.csv")
+TEXT = {
+    "ref_date": ref_date,
+    "supply_date": supply_date,
+    "kwh_std": fmt(STD["kwh_per_km"], 2),
+    "kwh_art": fmt(ART["kwh_per_km"], 2),
+    "range_std": fmt(STD["range_km"]),
+    "range_art": fmt(ART["range_km"]),
+    "price_std": fmt(STD["price_eur"]),
+    "price_art": fmt(ART["price_eur"]),
+    "charger_kw": fmt(SETTINGS["CHARGER_KW"]),
+    "window": f"{SETTINGS['CHARGE_WINDOW'][0]} to {SETTINGS['CHARGE_WINDOW'][1]}",
+    "eff_pct": pct(SETTINGS["GRID_EFF"]),
+    # lines
+    "n_lines": fmt(madrid["n_bus_lines"]),
+    "daily_km": fmt(madrid["daily_bus_km"], 2),
+    "fleet_total": fmt(madrid["fleet_total"]),
+    "ze_fleet": fmt(madrid["ze_fleet"]),
+    "ze_share": fmt(madrid["ze_share_pct"], 1),
+    "energy_day": fmt(madrid["energy_full_bev_mwh_day"], 1),
+    "short_before": fmt(fz("S1 2030 duties short before the re-cut")),
+    "short_after": fmt(fz("S1 2030 duties short after the re-cut (home depot)")),
+    "duties_2030": fmt(fz("replay: duties in S1 2030")),
+    "extra_buses": fmt(fz("extra buses for the re-cut (D-038)")),
+    "extra_price": fmt(fz("price of the extra buses")),
+    "opportunity": ", ".join(opportunity),
+    # depots
+    "n_depots": fmt(fz("depots")),
+    "night_energy": fmt(fz("night energy, all depots"), 1),
+    "managed_peak": fmt(fz("managed peak, all depots"), 1),
+    "n_critical": fmt(fz("depots rated Critical")),
+    "critical_list": ", ".join(critical),
+    "works_level": pct(fz("depot works plan level (D-042)")),
+    "works_max": fmt(fz("depot works: most depots under works in one year")),
+    "works_usable": fmt(fz("depot works: lowest share of buses usable")),
+    "works_placed": fmt(fz("depot works: lowest share of displaced buses placed")),
+    "works_trips": fmt(fz("depot works: lowest share of trips covered")),
+    "works_cost": fmt(fz("depot works: cost of the extra empty km 2026-2035")),
+    "unphased_level": pct(unphased[0]["places_lost_share"]) if unphased else "",
+    "unphased_years": unphased_years,
+    # the plan
+    "order": str(ranking["depot"]["order"]),
+    "first_depot": first_depot["depot_name"],
+    "first_depot_year": str(first_depot["conversion_year"]),
+    "s1_2030_share": fmt(s1_2030["ze_share_pct"], 1),
+    "s0_2030_share": fmt(s0_2030["ze_share_pct"], 1),
+    "s1_full_year": str(int(fz("S1 first year at 100 % zero-emission"))),
+    "s0_full_year": str(int(fz("S0 first year at 100 % zero-emission"))),
+    "s1_capex": fmt(fz("S1 capex 2026-2035"), 1),
+    "s0_capex": fmt(fz("S0 capex 2026-2035"), 1),
+    "s1_avoided": fmt(fz("S1 CO2 avoided 2026-2035")),
+    "s0_avoided": fmt(fz("S0 CO2 avoided 2026-2035")),
+    "s1_co2_2030": fmt(fz("S1 CO2 2030")),
+    "s0_co2_2030": fmt(fz("S0 CO2 2030")),
+    # benchmark
+    "peer_shares": peer_share_list,
+    "targets": target_list,
+    "grid_co2": fmt(madrid["grid_co2_g_kwh"], 1),
+    # the replay
+    "replay_years_ok": fmt(
+        fz("replay: S1 years with 0 duties short (re-cut, depot works)")
+    ),
+    "replay_short_max": fmt(fz("replay: S1 duties short, most in one year")),
+    "replay_shortfall": fmt(fz("replay: S1 shortfall, all years"), 1),
+    "replay_over_2030": fmt(
+        fz("replay: S1 2030 depots over their connection, managed charging")
+    ),
+    "replay_peak_2030": fmt(fz("replay: S1 2030 managed peak, all depots"), 1),
+    "m19_pass": fmt(fz("NB4 cross-checks that pass")),
+    "built": datetime.datetime.now().strftime("%d %B %Y, %H:%M"),
 }
-
-# ------------------------------------------------------------------ counts for the story and the evidence section
-battery = read_text(HAND / "sim" / "duty_battery.csv")
-s1_2030 = [r for r in battery if r["scenario"] == "1" and r["year"] == "2030"]
-register = read_text(PIPE / "register" / "assumptions_register.csv")
-madrid = file1[0]
-base_h2 = file4[0]["n_h2"]
-ze_base = madrid["ze_fleet"]
-baseline = {
-    "total": madrid["fleet_total"],
-    "bev": ze_base - base_h2,
-    "h2": base_h2,
-    "cng": madrid["fleet_total"] - ze_base,
-}
-ref = str(params["GTFS_DATE"])
-ref_date = f"{ref[:4]}-{ref[4:6]}-{ref[6:]}"
-peak_total = sum(r["peak_buses"] for r in file2)
-km_total = sum(r["daily_km"] for r in file2)
+TEXT = {k: html.escape(str(v)) for k, v in TEXT.items()}
 
 pack = {
-    "meta": {
-        "built": datetime.datetime.now().strftime("%d %b %Y, %H:%M"),
-        "timetable_date": ref_date,
-        "supply_date": params["SUPPLY_DATE"],
-        "params": {
-            "kwh_km": std["kwh_per_km"],
-            "range_km": std["range_km"],
-            "range_km_art": art["range_km"],
-            "charger_kw": params["CHARGER_KW"],
-            "window_h": params["CHARGE_HOURS"],
-            "eff": params["GRID_EFF"],
-        },
-        "baseline": baseline,
-        "counts": {
-            "duties": len(duties),
-            "duties_s1_2030": len(s1_2030),
-            "short_s1_2030": sum(r["flag"] == "short" for r in s1_2030),
-            "lines_short": sum(1 for v in per_line.values() if v[1]),
-            "peak_buses": peak_total,
-            "daily_km": round(km_total, 1),
-            "register": len(register),
-            "register_status": dict(Counter(r["status"] for r in register)),
-        },
-        "provenance": {
-            "V": [
-                "Peak buses per line: EMT's official supply file of "
-                + params["SUPPLY_DATE"]
-                + " (two lines without supply use the timetable peak, tagged proxy).",
-                "Depot connection: contracted access power, night tariff period, from EMT's electricity tender of February 2025 (Carabanchel, Fuencarral, Entrevías, Sanchinarro).",
-                "Grid factor 108.4 g CO2e per kWh (Red Eléctrica, Spain 2025) and 2.787 kg CO2e per kg of CNG (MITECO).",
-                "Peer fleets of Berlin and Brussels, and every peer target year, from the operators' own reports.",
-            ],
-            "D": [
-                "Daily km, km per bus, energy, charging strategy and CO2 avoided per line: computed from the EMT timetable of "
-                + ref_date
-                + " with the brief's fixed values.",
-                "The "
-                + f"{len(duties):,}"
-                + " vehicle duties and their battery level: built from the same timetable, including the runs to and from the depot.",
-                "Depot night energy and power; File 4 energy, CO2 and fleet counts; the fleet of 31 December 2025 ("
-                + f"{baseline['total']:,}"
-                + " buses) from EMT's fleet register.",
-                "Lines and daily km of the four peer cities: the same method on each city's timetable feed.",
-            ],
-            "P": [
-                "Helsinki and Paris fleet sizes (no exact total published) and the Paris line list.",
-                "Articulated buses on line 70 and on two lines chosen by passenger load.",
-                "Grid connection cost per MW, from a German reference.",
-            ],
-            "A": [
-                "Each line belongs to its nearest depot, within the depot's capacity.",
-                "Contracted power is read as the limit of the connection. It is a billing limit, not the physical capacity of the grid.",
-                "La Elipa's 20 MW is a planned substation (works awarded September 2026); today the site has 0.04 MW.",
-                "Ranking is depot by depot. S0 keeps the same order at the 2021-2025 pace, with a renewal floor.",
-                "One bus per duty, no top-up charging during the day; the six lines above range are labelled Opportunity.",
-            ],
-        },
-    },
     "file1": file1,
     "file2": file2,
     "file3": file3,
     "file4": file4,
+    "proxy": dict(proxy_fields),
+    "conn": {k: v["connection_basis"] for k, v in depots_model.items()},
+    "years": YEARS,
+    "brief": {
+        "charger_kw": SETTINGS["CHARGER_KW"],
+        "window": list(SETTINGS["CHARGE_WINDOW"]),
+    },
     "sim": {
         "shapes": shapes,
         "lines": sim_lines,
-        "s0_year": {r["line_id"]: first_ze_year(0, r["line_id"]) for r in file2},
-        "h2_lines": h2_lines,
+        "tech": tech,
         "depots": {
             d["depot_name"]: [
                 int(round(v)) for v in proj(d["latitude"], d["longitude"])
@@ -323,34 +397,34 @@ pack = {
         },
         "depot_names": depot_names,
         "duties": duties,
-        "conn": conn,
+        "short": short,
+        "moved": moved,
         "load_steps": steps,
         "depot_load": depot_load,
-        "whatif": whatif,
+        "recut": recut,
+        "works": works,
+        "summary": sim_summary,
     },
 }
 
-html = TEMPLATE.read_text(encoding="utf-8").replace(
+page = TEMPLATE.read_text(encoding="utf-8")
+missing = sorted(set(re.findall(r"\{\{(\w+)\}\}", page)) - set(TEXT))
+if missing:
+    raise SystemExit(f"template placeholders with no value: {missing}")
+page = re.sub(r"\{\{(\w+)\}\}", lambda m: TEXT[m.group(1)], page)
+page = page.replace(
     "__PACK__",
     json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
 )
 OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(html, encoding="utf-8")
+OUT.write_text(page, encoding="utf-8")
 
-c = pack["meta"]["counts"]
 print(
-    f"lines {len(file2)} | daily km {km_total:,.1f} | peak buses {peak_total} | shapes {len(shapes)} | duties {len(duties)}"
+    f"lines {len(file2)} | shapes {len(shapes)} | duties {len(duties)} | load steps {len(steps)}"
 )
+print(f"short duties by scenario-year: { {k: len(v) for k, v in short.items()} }")
 print(
-    f"S1 2030: {c['short_s1_2030']} of {c['duties_s1_2030']} electric duties run short | lines with a short duty: {c['lines_short']}"
+    f"lines at a temporary depot by scenario-year: { {k: len(v) for k, v in moved.items()} }"
 )
-print(
-    f"S1 years differ from File 2: {sum(1 for r in file2 if first_ze_year(1, r['line_id']) != r['electrification_year'])} | hydrogen lines: {h2_lines}"
-)
-print(f"lines without a shape: {[l for l, s in sim_lines.items() if not s['sh']]}")
-for d in file3:
-    cur = depot_load["1"]["2030"][d["depot_name"]]
-    print(
-        f"  {d['depot_name']:<12} {d['readiness_status']:<8} S1 2030 peak: all at once {max(cur['u']):.1f} MW, managed {max(cur['m']):.1f} MW, connection {d['connection_mw_estimate']} MW"
-    )
-print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size / 1e6:.2f} MB)")
+print(f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}")
+print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)")
