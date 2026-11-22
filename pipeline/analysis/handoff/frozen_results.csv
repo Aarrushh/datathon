@@ -1,0 +1,44 @@
+name,value,unit,source_table,source_column,how
+Madrid n_bus_lines (baseline),234,lines,analysis/files/File_1.csv,n_bus_lines,row city = Madrid
+Madrid daily_bus_km (baseline),338944.68,km a day,analysis/files/File_1.csv,daily_bus_km,row city = Madrid
+Madrid fleet_total (baseline),2210,buses,analysis/files/File_1.csv,fleet_total,row city = Madrid
+Madrid ze_fleet (baseline),462,buses,analysis/files/File_1.csv,ze_fleet,row city = Madrid
+Madrid ze_share_pct (baseline),20.9,%,analysis/files/File_1.csv,ze_share_pct,row city = Madrid
+Madrid energy_full_bev_mwh_day (baseline),440.628,MWh a day,analysis/files/File_1.csv,energy_full_bev_mwh_day,row city = Madrid
+Madrid grid_co2_g_kwh (baseline),108.4,g CO2e per kWh,analysis/files/File_1.csv,grid_co2_g_kwh,row city = Madrid
+depots,5,depots,analysis/files/File_3.csv,depot_name,count of rows
+"night energy, all depots",447.143,MWh a day,analysis/files/File_3.csv,night_energy_mwh,sum
+"managed peak, all depots",70.974,MW,analysis/files/File_3.csv,peak_mw_managed,sum
+depots rated Critical,3,depots,analysis/files/File_3.csv,readiness_status,count = Critical
+S0 zero-emission share 2030,55.5,%,analysis/files/File_4.csv,ze_share_pct,"scenario 0, year 2030"
+S0 first year at 100 % zero-emission,2035,year,analysis/files/File_4.csv,ze_share_pct,"scenario 0, first year = 100"
+S0 CO2 2030,75965.875,t CO2e,analysis/files/File_4.csv,co2_t,"scenario 0, year 2030"
+S0 CO2 avoided 2026-2035,563545.913,t CO2e,analysis/files/File_4.csv,co2_avoided_t,"scenario 0, sum 2026-2035"
+S0 capex 2026-2035,1394.898,M EUR,analysis/files/File_4.csv,capex_meur,"scenario 0, sum 2026-2035"
+S0 fleet 2035,2210,buses,analysis/files/File_4.csv,fleet_total,"scenario 0, year 2035"
+S1 zero-emission share 2030,100.0,%,analysis/files/File_4.csv,ze_share_pct,"scenario 1, year 2030"
+S1 first year at 100 % zero-emission,2030,year,analysis/files/File_4.csv,ze_share_pct,"scenario 1, first year = 100"
+S1 CO2 2030,19536.238,t CO2e,analysis/files/File_4.csv,co2_t,"scenario 1, year 2030"
+S1 CO2 avoided 2026-2035,842955.886,t CO2e,analysis/files/File_4.csv,co2_avoided_t,"scenario 1, sum 2026-2035"
+S1 capex 2026-2035,1393.974,M EUR,analysis/files/File_4.csv,capex_meur,"scenario 1, sum 2026-2035"
+S1 fleet 2035,2210,buses,analysis/files/File_4.csv,fleet_total,"scenario 1, year 2035"
+S1 2030 duties short before the re-cut,93,duties,analysis/handoff/duty_recut_by_year.csv,duties_short_timetable,"scenario 1, year 2030"
+S1 2030 duties short after the re-cut (home depot),0,duties,analysis/handoff/duty_recut_by_year.csv,duties_short_recut,"scenario 1, year 2030"
+extra buses for the re-cut (D-038),17,buses,analysis/handoff/duty_recut_by_year.csv,extra_buses,largest over scenarios and years
+price of the extra buses,10455000,EUR,analysis/handoff/duty_recut_by_year.csv,extra_buses_price_eur,largest over scenarios and years
+replay: duties in S1 2030,2115,duties,analysis/handoff/sim/duty_battery.csv,duty_id,"count, scenario 1, year 2030"
+"replay: S1 years with 0 duties short (re-cut, depot works)",9,years of 10,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, years with no flag = short"
+"replay: S1 duties short, most in one year",2,duties,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, year 2029, count flag = short"
+"replay: S1 shortfall, all years",1.396,kWh a day summed over years,analysis/handoff/sim/duty_battery.csv,shortfall_kwh,"scenario 1, sum"
+"replay: S1 2030 depots over their connection, managed charging",3,depots,analysis/handoff/sim/sim_summary.csv,over_connection_managed,"scenario 1, year 2030, count True"
+"replay: S1 2030 managed peak, all depots",73.099,MW,analysis/handoff/sim/sim_summary.csv,peak_mw_managed_sim,"scenario 1, year 2030, sum"
+"replay: S1 cases over the connection, managed charging",25,depot-years of 50,analysis/handoff/sim/sim_summary.csv,over_connection_managed,"scenario 1, count True"
+NB4 test charge_cap_usable_battery (D-040),tested-holds,result,analysis/handoff/sim/assumption_tests.csv,result,assumption = charge_cap_usable_battery
+NB4 assumptions that hold,6,of 6,analysis/handoff/sim/assumption_tests.csv,result,assumptions with result tested-holds
+depot works plan level (D-042),0.15,share of places lost,analysis/handoff/depot_works_summary.csv,places_lost_share,plan rows
+depot works: most depots under works in one year,2,depots,analysis/handoff/depot_works_summary.csv,n_depots_under_works,max over years
+depot works: lowest share of buses usable,100.0,%,analysis/handoff/depot_works_summary.csv,buses_usable_pct,min over years
+depot works: lowest share of displaced buses placed,100.0,%,analysis/handoff/depot_works_summary.csv,displaced_placed_pct,min over years
+depot works: lowest share of trips covered,100.0,%,analysis/handoff/depot_works_summary.csv,trips_covered_pct,min over years
+depot works: cost of the extra empty km 2026-2035,1462685.87,EUR,analysis/handoff/depot_works_summary.csv,extra_empty_km_cost_eur,sum over years
+NB4 cross-checks that pass,80,of 80,analysis/handoff/sim/m19_checks.csv,status,count PASS

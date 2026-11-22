@@ -52,25 +52,30 @@ File 3 has the five brief depots,PASS,5,5,
 n_bev + n_h2 + n_cng = fleet_total (all rows),PASS,0,0,"largest gap, buses"
 "ze_share_pct = (n_bev + n_h2) / fleet_total x 100, 1 dp",PASS,0.0,0,"largest gap, points"
 S1 ze_share_pct = 100 in 2030-2035,PASS,100.0,100.0,lowest value
-co2_t = cng_t x CNG factor + electricity_mwh x 2025 grid factor,PASS,0.002,0,"largest gap, t"
+co2_t = cng_t x CNG factor + electricity_mwh x 2025 grid factor,PASS,0.001,0,"largest gap, t"
 co2_t + co2_avoided_t = 2025-share counterfactual (constant),PASS,130410.6,130410.6,largest row vs 2025 emissions (energy_by_year.csv)
 cng_t = 0 whenever n_cng = 0,PASS,0.0,0.0,
-capex_meur >= 0 (all rows),PASS,0.0,0.0,lowest value
+capex_meur >= 0 (all rows),PASS,11.685,0.0,lowest value
 "fleet_total 2026 = 31 Dec 2025 baseline in both scenarios (fleet held constant, NB2 assumption)",PASS,"[2210, 2210]",2210,
 S1 2030 electricity_mwh = (File 3 night MWh - hydrogen line) x 365 / 0.90,PASS,180235.383,180235.426,hydrogen line 145 = 2.727 MWh a day; tolerance 5 MWh a year (File 3 rounding)
 duty depot from File 2 = depot_alloc.csv,PASS,100.0%,100.0%,share of duties
-duties short with depot runs = NB2 duties_deadhead over_range_with_depot_runs,PASS,95,95,
-duties short on service km = NB2 over_range_service_only,PASS,74,74,
+duty depot from File 2 = duties_recut.csv depot_name,PASS,100.0%,100.0%,share of duties
+"depot runs measured here from the File 3 depot = duties_recut.csv pullout_km and pullin_km (largest gap, km)",PASS,0.0005,0.001,the same method moves a line to its temporary depot
+"km + depot runs + links = duties_recut.csv km_with_depot_runs (largest gap, km)",PASS,0.0,0.001,
+duties short with empty runs = NB1 duties_recut over_range,PASS,0,0,
+"each duty's km and link km = the sum over its trips in duty_trips_recut.csv (largest gap, km)",PASS,0.0,0.001,
+timetable duties short with depot runs = NB2a duties_deadhead over_range_with_depot_runs,PASS,95,95,
 depot_hourly_load has 2 scenarios x 10 years x 5 depots x 2 modes x all steps,PASS,8000,8000,
 sim_summary has 2 x 10 x 5 rows,PASS,100,100,
+re-cut duties short at the home depot = NB1 duty_recut_by_year duties_short_recut (largest gap),PASS,0,0,
 every duty trip has its shape in route_shapes.geojson,PASS,100.00%,100.00%,share of trips
 duty_timeline.json under 15 MB,PASS,1.13,15,
-duty_timeline.json has every duty,PASS,2106,2106,
+duty_timeline.json has every duty,PASS,2123,2123,
 Carabanchel: simulated service battery MWh = File 3 night_energy_mwh,PASS,97.508,97.508,all lines electric; tolerance 0.01 MWh
 Entrevías: simulated service battery MWh = File 3 night_energy_mwh,PASS,83.481,83.481,all lines electric; tolerance 0.01 MWh
 Fuencarral: simulated service battery MWh = File 3 night_energy_mwh,PASS,113.772,113.772,all lines electric; tolerance 0.01 MWh
 La Elipa: simulated service battery MWh = File 3 night_energy_mwh,PASS,72.32,72.32,all lines electric; tolerance 0.01 MWh
 Sanchinarro: simulated service battery MWh = File 3 night_energy_mwh,PASS,80.062,80.062,all lines electric; tolerance 0.01 MWh
-window energy = service + depot runs - shortfall - outside window (all depots),PASS,0.001,0,"largest gap, MWh"
+window energy = service + empty runs - shortfall - outside window (all depots),PASS,0.001,0,"largest gap, MWh"
 S1 2030 Entrevías gap = minus the hydrogen line,PASS,-2.726,-2.727,
 S1 2030 other depots: simulated service MWh = File 3,PASS,0.0,0,"largest gap, MWh"

@@ -1,11 +1,11 @@
 scenario,depot,first_year_over_unmanaged,peak_unmanaged_2030,first_year_over_managed,peak_managed_2030,first_year_over_committed_managed,connection_mw
-S0,Carabanchel,2026,39.354,,16.065,,17.3
-S0,Fuencarral,2033,3.866,2033,1.361,2033,7.75
-S0,La Elipa,,0.0,,0.0,,20.0
-S0,Entrevías,2026,4.757,2035,1.628,2035,2.65
-S0,Sanchinarro,2028,18.428,2029,9.196,2030,3.235
-S1,Carabanchel,2026,39.354,,16.065,,17.3
-S1,Fuencarral,2028,42.295,2028,18.497,2028,7.75
-S1,La Elipa,2030,27.954,,11.926,,20.0
-S1,Entrevías,2026,32.09,2029,13.124,2029,2.65
-S1,Sanchinarro,2027,26.182,2027,12.116,2028,3.235
+S0,Carabanchel,2026,40.054,,16.257,,17.3
+S0,Fuencarral,2030,27.474,2030,12.515,2030,7.75
+S0,La Elipa,2035,0.0,,0.0,,20.0
+S0,Entrevías,2026,4.757,2032,1.628,2032,2.65
+S0,Sanchinarro,2028,27.282,2028,12.844,2029,3.235
+S1,Carabanchel,2026,40.054,2029,16.257,2029,17.3
+S1,Fuencarral,2028,43.095,2028,18.832,2028,7.75
+S1,La Elipa,2030,28.254,,12.019,,20.0
+S1,Entrevías,2026,32.269,2029,13.147,2029,2.65
+S1,Sanchinarro,2027,27.282,2027,12.844,2027,3.235
