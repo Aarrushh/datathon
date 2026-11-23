@@ -234,6 +234,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 .g-poster b{font:700 20px/1 var(--f-display)}
 .g-poster small{font-size:12px;color:#A9B6C3}
 #stage.started .g-poster,#stage.still .g-poster{display:none}
+#stage:not(.started):not(.still) .g-top{display:none}
 #stage:not(.started):not(.still) .g-cap{display:none}
 .vbtn{padding:0 14px}
 .g-credit{position:absolute;left:16px;bottom:58px;font-size:10.5px;color:#8696A6;pointer-events:none}
@@ -244,6 +245,32 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 #stage.explore .g-cap{bottom:180px}
 .g-side{max-height:calc(100% - 150px)}
 #stage.explore .g-side{max-height:calc(100% - 250px)}
+/* the stage as a minimal pitch (D-055): big words, nothing else until Explore is asked for */
+html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-focus]) body:not(.appendix)>nav,html:not([data-focus]) body:not(.appendix)>footer{display:none}
+#stage:not(.explore) .g-side,#stage:not(.explore) .g-top .what{display:none}
+#stage:not(.explore) .g-card{background:none;border:0;backdrop-filter:none;top:92px;left:6vw;width:min(520px,44vw);padding:0}
+#stage:not(.explore) .g-card .eyebrow,#stage:not(.explore) .g-card h1,#stage:not(.explore) .g-card h2,#stage:not(.explore) .g-card .src,#stage:not(.explore) .g-card .sm{display:none}
+#stage:not(.explore) .steps,#stage:not(.explore) .ticks{font-size:clamp(18px,1.7vw,24px);font-weight:600;color:#fff;text-shadow:0 2px 10px #000}
+#stage:not(.explore) .steps li,#stage:not(.explore) .ticks li{padding:7px 0}
+#stage:not(.explore) .steps li:before{width:28px;height:28px;font-size:15px;margin-right:12px}
+#stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(to top,rgba(4,8,14,.88),rgba(4,8,14,0));pointer-events:none}
+#stage>*:not(canvas){z-index:2}
+.g-top{top:22px;opacity:.9}
+.g-top .yr{font-size:34px}
+.g-top .clk{font-size:14px;opacity:.75}
+.g-cap{bottom:72px;width:min(1100px,84vw);background:none;padding:0;font:700 clamp(30px,3.6vw,58px)/1.12 var(--f-display);letter-spacing:-.01em;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.g-cap small{display:block;font:600 13px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:#8FB8FF;margin-bottom:12px;text-shadow:none}
+#stage.explore .g-cap{bottom:190px;font-size:clamp(20px,2vw,30px)}
+.g-player{left:0;right:0;bottom:0;border:0;border-radius:0;background:none;backdrop-filter:none;padding:10px 6vw 14px;opacity:.28;transition:opacity .25s}
+.g-player:hover,#stage.explore .g-player{opacity:1}
+.g-player .vbtn{height:28px;min-width:0;font-size:12px;padding:0 10px;background:none;color:#E4EBF2;border:1px solid #3A4A5A}
+.tl{height:16px}.tl span{height:3px}.tl span:hover,.tl span.cur{height:5px}
+#v-name{display:none}
+.g-credit{left:6vw;bottom:44px;opacity:.55}
+#stage.explore .g-credit{display:none}
+.g-poster{left:0;top:0;right:0;bottom:0;transform:none;border:0;border-radius:0;background:linear-gradient(to top,rgba(4,8,14,.9),rgba(4,8,14,0) 55%);backdrop-filter:none;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:14px;padding:0 6vw 84px;text-align:left}
+.g-title{font:700 clamp(44px,6vw,96px)/1.02 var(--f-display);letter-spacing:-.02em;color:#fff}
+.g-poster small{font:600 12px/1 var(--f-body);letter-spacing:.2em;text-transform:uppercase;color:#8FB8FF;border:1px solid #3A5A86;border-radius:6px;padding:6px 10px}
 @media (max-width:1000px){.g-side{display:none}.g-card{width:min(430px,70vw)}}
 </style>
 <script>
@@ -266,105 +293,110 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <div class="g-top"><div class="yr" id="h-year"></div><div class="clk" id="h-clock"></div><div class="what" id="h-what"></div></div>
 
   <div class="g-card" id="card">
-    <article id="ch-0" data-title="One bus" data-level="bus" data-year="conv" data-hour="9" data-play="day">
+    <article id="ch-0" data-title="" data-level="bus" data-year="conv" data-hour="9" data-play="day" data-dist="85" data-el="0.52">
       <p class="eyebrow">IE Sustainability Datathon · the Kearney challenge for EMT Madrid</p>
       <h1>One bus, one depot, one city</h1>
-      <p class="beat">This is one bus in Madrid, running its real timetable.</p>
-      <p class="beat" data-level="city" data-year="first" data-hour="9">EMT runs {{fleet_total}} of them on {{n_lines}} lines, out of {{n_depots}} depots. Today {{ze_share}} % are zero-emission.</p>
+      <p class="beat">One bus.</p>
+      <p class="beat" data-dist="900" data-el="0.6">On its real timetable.</p>
+      <p class="beat" data-level="city" data-year="first" data-hour="9">{{fleet_total}} buses. {{n_lines}} lines. {{n_depots}} depots.</p>
+      <p class="beat">{{ze_share}} % zero-emission today.</p>
     </article>
     <article id="ch-1" data-title="The challenge" data-level="city" data-year="first" data-hour="11" data-play="day" hidden>
       <p class="eyebrow">The challenge</p>
       <h2>Every bus zero-emission. How, when, and at what cost?</h2>
-      <p class="beat">The challenge: make every one of these buses zero-emission. The brief's scenario is 100 % by {{s1_full_year}}.</p>
-      <p class="beat">That is one big question. We split it into five small ones, and answer each of them on the real timetable.</p>
+      <p class="beat">100 % zero-emission by {{s1_full_year}}.</p>
+      <p class="beat">One big question. Five small ones.</p>
       <ol class="steps">
         <li data-b="1">How hard does each bus work?</li>
-        <li data-b="1">Where does it sleep, and can the depot power it?</li>
-        <li data-b="1">In what order, and at what cost?</li>
+        <li data-b="1">Can the depot power it?</li>
+        <li data-b="1">In what order, at what cost?</li>
         <li data-b="1">Does the method travel?</li>
-        <li data-b="1">Does it all agree, and survive a real day?</li>
+        <li data-b="1">Does it all agree?</li>
       </ol>
     </article>
-    <article id="ch-2" data-title="1 · How hard does each bus work?" data-level="bus" data-year="conv" data-hour="6.5" data-play="day" hidden>
+    <article id="ch-2" data-title="Question 1 of 5" data-level="bus" data-year="conv" data-hour="6.5" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
       <h2>How hard does each bus work?</h2>
-      <p class="beat">We start with one bus. We rebuilt one weekday from EMT's timetable, {{ref_date}}: {{n_lines}} lines, {{daily_km}} km.</p>
-      <p class="beat" data-hour="9">Now give this bus a battery, and watch it through its day.</p>
-      <p class="beat" data-hour="17">Line by line, almost every line fits one night charge. Bus by bus, {{short_before}} of {{duties_2030}} electric duties run out of battery.</p>
-      <p class="beat" data-hour="21">The fix needs no new timetable: move trips between buses of the same line. That leaves {{short_after}} short, with {{extra_buses}} buses already in the fleet.</p>
-      <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv</p>
+      <p class="beat">How hard does each bus work?</p>
+      <p class="beat" data-hour="9">One real weekday. {{n_lines}} lines, {{daily_km}} km.</p>
+      <p class="beat" data-hour="13" data-dist="120" data-el="0.52">Give it a battery.</p>
+      <p class="beat" data-hour="19" data-dist="200" data-el="0.55">{{short_before}} of {{duties_2030}} buses run out.</p>
+      <p class="beat" data-hour="21">Move trips between buses: {{short_after}} run out.</p>
+      <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv · {{extra_buses}} buses already in the fleet cover the re-cut</p>
     </article>
-    <article id="ch-3" data-title="2 · Can the depot power it?" data-level="depot" data-year="full" data-hour="21.5" data-play="day" data-charge="u" hidden>
+    <article id="ch-3" data-title="Question 2 of 5" data-level="depot" data-year="full" data-hour="21.5" data-play="day" data-charge="u" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p class="beat">At night the bus goes home. Every line sleeps at one of {{n_depots}} depots, and charges from {{window}} on {{charger_kw}} kW chargers.</p>
-      <p class="beat" data-hour="24.5">If every bus plugs in the moment it arrives, the column climbs through the frame. The frame is the depot's grid connection.</p>
-      <p class="beat" data-hour="24.5" data-charge="m">Spread the same energy over the night, and the whole city needs {{managed_peak}} MW.</p>
-      <p class="beat">Even managed, {{n_critical}} of {{n_depots}} depots need more than their connection gives: {{critical_list}}. Those connections have to be reinforced.</p>
-      <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv</p>
+      <p class="beat">Can the depot power it?</p>
+      <p class="beat" data-hour="24.5">Every bus plugs in at once.</p>
+      <p class="beat" data-hour="24.5" data-charge="m">Managed charging: {{managed_peak}} MW for the whole city.</p>
+      <p class="beat">{{n_critical}} of {{n_depots}} depots still need a bigger connection.</p>
+      <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · charging from {{window}} on {{charger_kw}} kW chargers · {{critical_list}}</p>
     </article>
-    <article id="ch-4" data-title="3 · In what order, at what cost?" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
+    <article id="ch-4" data-title="Question 3 of 5" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and at what cost?</h2>
-      <p class="beat">Now the order. Depots convert in the order {{order}}, and the lines of a depot turn blue together.</p>
-      <p class="beat">While a depot is rebuilt it never loses more than {{works_level}} % of its places at a time, so {{works_usable}} % of buses stay usable.</p>
-      <p class="beat" data-scen="0" data-year="full" data-hour="12" data-play="day">At today's pace, {{s0_2030_share}} % of the fleet is zero-emission in {{s1_full_year}}, and all of it in {{s0_full_year}}.</p>
-      <p class="beat" data-scen="1" data-year="full" data-hour="12">The brief's scenario gets there in {{s1_full_year}}. Over the decade it invests {{s1_capex}} M EUR against {{s0_capex}} M EUR, and avoids {{s1_avoided}} t CO2e against {{s0_avoided}} t.</p>
-      <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv</p>
+      <p class="beat">In what order, at what cost?</p>
+      <p class="beat">One depot at a time. {{works_usable}} % of buses stay in service.</p>
+      <p class="beat" data-scen="0" data-year="full" data-hour="12" data-play="day">Today's pace: {{s0_2030_share}} % by {{s1_full_year}}.</p>
+      <p class="beat" data-scen="1" data-year="full" data-hour="12">The brief's scenario: 100 %.</p>
+      <p class="beat">{{s1_capex}} M EUR, against {{s0_capex}} M EUR.</p>
+      <p class="beat">{{s1_avoided}} t CO2e avoided, against {{s0_avoided}} t.</p>
+      <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv · order {{order}} · works at {{works_level}} % of places at a time</p>
     </article>
-    <article id="ch-5" data-title="{{s1_full_year}} or {{credible_year}}?" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
+    <article id="ch-5" data-title="The date" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">The date</p>
       <h2>{{s1_full_year}} or {{credible_year}}?</h2>
-      <p class="beat">But can it be delivered? That scenario buys up to {{s1_max_buy}} electric buses in one year. EMT's best year so far is {{best_rate}}.</p>
-      <p class="beat">At {{best_rate}} buses a year, the last gas bus leaves in {{credible_year}}. So we recommend {{credible_year}}, and show {{s1_full_year}} as what the brief's scenario would need.</p>
+      <p class="beat">{{s1_full_year}} needs {{s1_max_buy}} buses in one year.</p>
+      <p class="beat">EMT's best year: {{best_rate}}.</p>
+      <p class="beat">We recommend {{credible_year}}.</p>
       <p class="src">How we got it: NB2b, the delivery capacity test · What we found: no tested rate reaches {{s1_full_year}}</p>
     </article>
-    <article id="ch-6" data-title="4 · Does the method travel?" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
+    <article id="ch-6" data-title="Question 4 of 5" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 5 · Benchmark</p>
       <h2>Does the method travel?</h2>
-      <p class="beat">Does the method travel? It is a recipe of {{recipe_n}} inputs. A new city supplies {{recipe_city}} of them.</p>
-      <p class="beat">Three kinds of input, three steps: a timetable feed and a reference day for the lines, the depot sites and their grid connections for the depots, prices for the cost.</p>
-      <p class="beat">Why it works: nothing in the steps names Madrid. We ran the same steps on the timetables of {{peer_run_cities}}.</p>
-      <p class="beat">Zero-emission share of the fleet today: Madrid {{ze_share}} %; {{peer_shares}}.</p>
-      <p class="beat">The target years: {{targets}}.</p>
+      <p class="beat">Does the method travel?</p>
+      <p class="beat">{{recipe_n}} inputs. A new city supplies {{recipe_city}}.</p>
+      <p class="beat">Run on {{peer_run_cities}}.</p>
+      <p class="beat">Madrid {{ze_share}} %. {{peer_shares}}.</p>
       <ol class="steps">
         <li data-b="1">Lines: a timetable feed, a reference day</li>
         <li data-b="1">Depots: the sites, their grid connections</li>
         <li data-b="1">Cost: bus, charger, works and grid prices</li>
       </ol>
-      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv</p>
+      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv · target years: {{targets}}</p>
     </article>
-    <article id="ch-7" data-title="5 · Does it all agree?" data-level="city" data-year="full" data-hour="18" data-play="day" hidden>
+    <article id="ch-7" data-title="Question 5 of 5" data-level="city" data-year="full" data-hour="18" data-play="day" hidden>
       <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a real day?</h2>
-      <p class="beat">We did not take our own numbers on trust. {{m19_pass}} cross-checks between the four files pass.</p>
-      <p class="beat">{{tests_n}} assumptions were tested in the notebooks. {{tests_hold}} held. {{tests_bounded}} move the result within a known range. {{tests_changed}} did not hold, and were fixed or replaced.</p>
-      <p class="beat">Three things we expected did not survive: one night charge for every bus, the depots' connections as they are, and delivery by {{s1_full_year}}. Each one changed the plan.</p>
-      <p class="beat" data-hour="20">Then every electric bus is replayed through its day, in every year. In {{replay_years_ok}} of {{years_n}} years no bus runs short; the most in any one year is {{replay_short_max}}.</p>
+      <p class="beat">Does it all agree?</p>
+      <p class="beat">{{tests_n}} assumptions tested. {{tests_hold}} held.</p>
+      <p class="beat">Three did not survive. Each changed the plan.</p>
+      <p class="beat" data-hour="20">Every bus, every year, replayed.</p>
       <ul class="ticks">
         <li data-b="0">{{m19_pass}} cross-checks between the four files pass</li>
-        <li data-b="1">{{tests_hold}} of {{tests_n}} assumptions held; {{tests_bounded}} bounded</li>
+        <li data-b="1">{{tests_hold}} of {{tests_n}} assumptions held; {{tests_bounded}} bounded; {{tests_changed}} fixed or replaced</li>
         <li data-b="2" class="no">One night charge for every bus: trips re-cut</li>
         <li data-b="2" class="no">Connections as they are: {{n_critical}} reinforced</li>
         <li data-b="2" class="no">Delivery by {{s1_full_year}}: we recommend {{credible_year}}</li>
-        <li data-b="3">Day replay: {{replay_years_ok}} of {{years_n}} years with no bus short</li>
+        <li data-b="3">{{replay_years_ok}} of {{years_n}} years with no bus short; the most in one year is {{replay_short_max}}</li>
       </ul>
       <p class="src">How we got it: NB4, sections 1 and 2; the assumption tests of NB1, NB2a, NB2b and NB3</p>
     </article>
-    <article id="ch-8" data-title="Keeping it zero-emission" data-level="city" data-year="last" data-hour="9" data-play="day" hidden>
+    <article id="ch-8" data-title="Keeping it" data-level="city" data-year="last" data-hour="9" data-play="day" hidden>
       <p class="eyebrow">After the last gas bus</p>
       <h2>And how does it stay zero-emission?</h2>
-      <p class="beat">Reaching it is half the job. This is {{last_year}}: the same weekday, with no gas bus left.</p>
-      <p class="beat">The fleet's CO2 falls from {{s1_co2_first}} t in {{first_year}} to {{s1_co2_last}} t in {{last_year}}.</p>
-      <p class="beat" data-level="depot" data-hour="25" data-charge="m">Three things keep it there: charging managed from the first day, the {{n_critical}} connections reinforced, and the re-cut trips kept in the timetable.</p>
-      <p class="beat">And buses wear out. We tested that too: {{repl_test}}. The plan still costs less per tonne of CO2 than today's pace.</p>
-      <p class="src">How we got it: NB2b, the assumption tests; NB4, the day replay · What we found: File_4.csv</p>
+      <p class="beat">{{last_year}}. No gas bus left.</p>
+      <p class="beat">{{s1_co2_first}} t of CO2 in {{first_year}}. {{s1_co2_last}} t in {{last_year}}.</p>
+      <p class="beat" data-level="depot" data-hour="25" data-charge="m">Managed charging. Reinforced connections. Re-cut trips.</p>
+      <p class="src">How we got it: NB2b, the assumption tests ({{repl_test}} still holds); NB4, the day replay · What we found: File_4.csv</p>
     </article>
-    <article id="ch-9" data-title="Your turn" data-level="city" data-play="day" data-explore="1" hidden>
-      <p class="eyebrow">Your turn</p>
-      <h2>Move freely</h2>
-      <p class="beat" data-secs="6">Now it is yours. Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
-      <p class="sm">Under this stage: the four topics in detail, how they connect, the brief's four views and the four files.</p>
+    <article id="ch-9" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
+      <p class="eyebrow">The answer</p>
+      <h2>Zero-emission by {{credible_year}}</h2>
+      <p class="beat">Zero-emission by {{credible_year}}. Managed charging from day one.</p>
+      <p class="beat" data-level="city" data-explore="1">Your turn.</p>
+      <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
     </article>
   </div>
 
@@ -401,7 +433,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 
   <div class="g-credit" id="g-credit"></div>
   <div class="g-cap" id="cap" aria-live="polite"></div>
-  <button type="button" class="g-poster" id="poster" aria-label="Start the presentation"><i>&#9654;</i><b>Start</b><small>Space or the right arrow: next step · left arrow: back</small></button>
+  <button type="button" class="g-poster" id="poster" aria-label="Start the presentation"><span class="g-title">Madrid's buses,<br>zero-emission.</span><small>Space</small></button>
   <div class="g-player">
     <button type="button" class="vbtn txt" id="v-prev" aria-label="One step back">&#8592;</button>
     <button type="button" class="vbtn" id="v-next">Next &#8594;</button>
@@ -428,7 +460,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <span class="gap"></span>
       <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
       <button type="button" class="sbtn" data-charge="u" aria-pressed="false">All at once</button>
-      <a class="down" href="#topic-lines">The topics, views and files ↓</a>
+      <a class="down" href="#topic-lines" id="appendix">Appendix: the topics, the four views and the files ↓</a>
     </div>
   </div>
 </section>
@@ -920,13 +952,13 @@ const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult:
 const cv = $('#world'), ctx = cv.getContext('2d'), stage = $('#stage');
 let W = 0, H = 0, dpr = 1, F = 1, dirty = true, cardDirty = true;
 const CX = (BB[0] + BB[2]) / 2, CY = (BB[1] + BB[3]) / 2, SPAN = Math.max(BB[2] - BB[0], BB[3] - BB[1]);
-const LEVEL = { bus: { dist: 460, el: 0.5 }, depot: { dist: 3400, el: 0.7 }, city: { dist: SPAN * 1.2, el: 1.0 } };
+const LEVEL = { bus: { dist: 200, el: 0.55 }, depot: { dist: 3400, el: 0.7 }, city: { dist: SPAN * 1.2, el: 1.0 } };
 const cam = { tx: CX, ty: CY, dist: LEVEL.city.dist, yaw: 0, el: LEVEL.city.el }, goal = Object.assign({}, cam);
 function resize() { const r = stage.getBoundingClientRect(); if (!r.width) return; W = r.width; H = r.height; dpr = Math.min(2, window.devicePixelRatio || 1); cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); F = H * 1.05; dirty = true; }
 let cyw = 1, syw = 0, ce = 0, se = 1;
 function camSet() { cyw = Math.cos(cam.yaw); syw = Math.sin(cam.yaw); ce = Math.cos(cam.el); se = Math.sin(cam.el); }
 // world metres (x east, y north, z up) to the screen; null when behind the camera
-function pr(x, y, z) { const dx = x - cam.tx, dy = y - cam.ty, rx = dx * cyw - dy * syw, ry = dx * syw + dy * cyw, d = cam.dist + ry * ce - z * se; if (d < cam.dist * 0.08) return null; const k = F / d; return [W / 2 + rx * k, H * 0.55 - (ry * se + z * ce) * k, d]; }
+function pr(x, y, z) { const dx = x - cam.tx, dy = y - cam.ty, rx = dx * cyw - dy * syw, ry = dx * syw + dy * cyw, d = cam.dist + ry * ce - z * se; if (d < cam.dist * 0.25) return null; const k = F / d; return [W / 2 + rx * k, H * 0.55 - (ry * se + z * ce) * k, d]; }
 const hex = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
 const mixc = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 const rgb = (c, a) => 'rgba(' + (c[0] | 0) + ',' + (c[1] | 0) + ',' + (c[2] | 0) + ',' + (a == null ? 1 : a) + ')';
@@ -996,9 +1028,14 @@ const MAPS = MAPL ? { st: MAPL.st.map((a) => mapShape(a, 1, a[0])), gr: MAPL.gr.
 if (MAPL) $('#g-credit').textContent = 'Map ' + MAPL.credit;
 function inView(s, R) { return Math.abs(s.cx - cam.tx) < R + s.r && Math.abs(s.cy - cam.ty) < R + s.r; }
 function mapFill(list, style, R) {
-  ctx.fillStyle = style; ctx.beginPath();
-  for (const s of list) { if (!inView(s, R)) continue; const P = s.P; let ok = true; const Q = []; for (let i = 0; i < P.length; i++) { const q = pr(P[i][0], P[i][1], 0); if (!q) { ok = false; break; } Q.push(q); } if (!ok) continue; ctx.moveTo(Q[0][0], Q[0][1]); for (let i = 1; i < Q.length; i++) ctx.lineTo(Q[i][0], Q[i][1]); ctx.closePath(); }
-  ctx.fill();
+  ctx.fillStyle = style; const tiny = 1.5 * cam.dist / F;
+  for (const s of list) {
+    if (s.r < tiny || !inView(s, R)) continue;
+    const P = s.P; let ok = true; const Q = [];
+    for (let i = 0; i < P.length; i++) { const q = pr(P[i][0], P[i][1], 0); if (!q) { ok = false; break; } Q.push(q); }
+    if (!ok) continue;
+    ctx.beginPath(); ctx.moveTo(Q[0][0], Q[0][1]); for (let i = 1; i < Q.length; i++) ctx.lineTo(Q[i][0], Q[i][1]); ctx.closePath(); ctx.fill();
+  }
 }
 function mapStroke(list, style, width, R, test) {
   ctx.strokeStyle = style; ctx.lineWidth = width; ctx.beginPath();
@@ -1017,7 +1054,7 @@ function mapGround(n, near, ink) {
 function mapBuildings(n) {
   if (cam.dist > 5200) return;
   const R = cam.dist * 1.5, list = [], fade = Math.min(1, (5200 - cam.dist) / 1200);
-  for (const s of MAPS.bd) { if (!inView(s, R)) continue; const q = pr(s.cx, s.cy, 0); if (!q || q[0] < -200 || q[0] > W + 200 || q[1] < -200 || q[1] > H + 300) continue; list.push([q[2], s]); }
+  for (const s of MAPS.bd) { if (!inView(s, R)) continue; const q = pr(s.cx, s.cy, 0); if (!q || q[0] < -200 || q[0] > W + 200 || q[1] < -200 || q[1] > H + 300 || s.r * F / q[2] < 5) continue; list.push([q[2], s]); }
   list.sort((a, b) => b[0] - a[0]);
   const wall1 = rgb(mixc(hex('#5B6E84'), hex('#1E2A3A'), n), 0.92 * fade), wall2 = rgb(mixc(hex('#46586C'), hex('#16202E'), n), 0.92 * fade), roof = rgb(mixc(hex('#7C8FA6'), hex('#2A394C'), n), 0.95 * fade);
   for (const it of list) {
@@ -1147,7 +1184,7 @@ function draw() {
   const b = busNow(); if (b.a != null) lastAng = b.a;
   const fq = pr(b.p[0], b.p[1], 0);
   if (fq) {
-    const s = Math.max(1, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#c9a227') : ft === 'H' ? HY[1] : short.has(S.follow.i) ? BAD : hex('#2f8cff');
+    const s = Math.max(0.4, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#c9a227') : ft === 'H' ? HY[1] : short.has(S.follow.i) ? BAD : hex('#2f8cff');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
     if (sh.every(Boolean)) { ctx.fillStyle = 'rgba(0,0,0,.28)'; poly(sh); }
     // where it has just been, fading (layout only)
@@ -1156,7 +1193,7 @@ function draw() {
     if (b.on && (!TRAIL.length || Math.hypot(TRAIL[TRAIL.length - 1][0] - b.p[0], TRAIL[TRAIL.length - 1][1] - b.p[1]) > 12)) { TRAIL.push([b.p[0], b.p[1]]); if (TRAIL.length > 70) TRAIL.shift(); }
     for (let i = 1; i < TRAIL.length; i++) { const a = pr(TRAIL[i - 1][0], TRAIL[i - 1][1], 0), c = pr(TRAIL[i][0], TRAIL[i][1], 0); if (!a || !c) continue; ctx.strokeStyle = rgb(mixc(body, [255, 255, 255], 0.5), 0.75 * i / TRAIL.length); ctx.lineWidth = 2 + 5 * i / TRAIL.length; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
     if (n > 0.3) { const gl = ctx.createRadialGradient(fq[0], fq[1], 0, fq[0], fq[1], 70); gl.addColorStop(0, 'rgba(255,240,200,' + (0.3 * n) + ')'); gl.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(fq[0], fq[1], 70, 0, 6.2832); ctx.fill(); }
-    if (BUSM && cam.dist < 6500) drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n);
+    if (BUSM && cam.dist < 1600) drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n);
     else box(b.p[0], b.p[1], 24 * s, 7 * s, 14 * s, lastAng, rgb(mixc(body, [255, 255, 255], 0.35)), rgb(body), rgb(mixc(body, [0, 0, 0], 0.3)));
     const tag =pr(b.p[0], b.p[1], 30 * s) || fq;
     ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
@@ -1296,6 +1333,9 @@ function apply(ds, scene) {
   if (ds.hour) setHour(+ds.hour);
   if (ds.charge) setCharge(ds.charge);
   if (ds.level) setLevel(ds.level);
+  if (ds.dist) goal.dist = +ds.dist;
+  if (ds.el) goal.el = +ds.el;
+  if (ds.explore) setExplore(true);
   if (ds.play || scene) setPlay(ds.play === 'day' || ds.play === 'decade', ds.play === 'decade');
 }
 function setExplore(on) { stage.classList.toggle('explore', on); $('#v-explore').setAttribute('aria-pressed', String(on)); }
@@ -1306,12 +1346,12 @@ function setBeat(i) {
   if (step) apply(b.p.dataset, false);
   else {
     S.chapter = b.ci; CH.forEach((a, k) => { a.hidden = k !== b.ci; });
+    setExplore(false);
     apply(CH[b.ci].dataset, true);
     BEATS.forEach((q) => { if (q.ci === b.ci && q.bi <= b.bi) apply(q.p.dataset, false); });
-    setExplore(!!CH[b.ci].dataset.explore);
   }
   Array.prototype.forEach.call(CH[b.ci].querySelectorAll('li[data-b]'), (li) => li.classList.toggle('on', +li.dataset.b <= b.bi));
-  const cap = $('#cap'); cap.innerHTML = b.p.innerHTML; cap.classList.remove('in'); void cap.offsetWidth; cap.classList.add('in');
+  const cap = $('#cap'), chap = CH[b.ci].dataset.title; cap.innerHTML = (chap ? '<small>' + chap + '</small>' : '') + b.p.innerHTML; cap.classList.remove('in'); void cap.offsetWidth; cap.classList.add('in');
   SEG.forEach((g, k) => { g.el.classList.toggle('cur', k === b.ci); g.f.style.width = (k < b.ci ? 100 : k > b.ci ? 0 : (b.bi + 1) / g.n * 100) + '%'; });
   $('#v-name').textContent = CH[b.ci].dataset.title || '';
   $('#v-time').textContent = (i + 1) + ' / ' + BEATS.length;
@@ -1323,6 +1363,7 @@ $('#v-next').addEventListener('click', next);
 $('#v-prev').addEventListener('click', () => jump(V.i - 1));
 $('#poster').addEventListener('click', next);
 $('#v-explore').addEventListener('click', () => setExplore(!stage.classList.contains('explore')));
+$('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('topic-lines').scrollIntoView({ behavior: 'smooth' }); });
 $('#s-yr').min = YEARS[0]; $('#s-yr').max = LASTY;
 $('#s-hour').addEventListener('input', (e) => setHour(+e.target.value));
 $('#s-yr').addEventListener('input', (e) => setYear(+e.target.value));
@@ -1353,7 +1394,7 @@ cv.addEventListener('pointerup', (e) => {
   else if (kind === 'depot') { setLevel('depot'); S.depot = best; cardDirty = true; }
 });
 cv.addEventListener('wheel', (e) => {
-  e.preventDefault(); goal.dist = Math.max(200, Math.min(SPAN * 2.2, goal.dist * Math.exp(e.deltaY * 0.0012)));
+  e.preventDefault(); goal.dist = Math.max(60, Math.min(SPAN * 2.2, goal.dist * Math.exp(e.deltaY * 0.0012)));
   if (S.level !== 'city' && goal.dist > 9000) { S.level = 'city'; press('.g-ctl [data-level]', (x) => x.dataset.level === 'city'); cardDirty = true; }
   else if (S.level === 'city' && goal.dist < 4500) { S.level = 'bus'; press('.g-ctl [data-level]', (x) => x.dataset.level === 'bus'); cardDirty = true; }
   dirty = true;
@@ -1369,13 +1410,13 @@ let last = 0, cardAt = 0, pinned = false;
 function frame(ts) {
   const dt = Math.min(0.1, (ts - last) / 1000); last = ts;
   if (S.playing) {
-    const sp = S.decade ? 2.4 : S.level === 'bus' ? 0.045 : S.level === 'depot' ? 0.5 : 1.6;
+    const sp = S.decade ? 2.4 : S.level === 'bus' ? Math.max(0.0006, 0.045 * Math.min(1, (cam.dist / 1250) * (cam.dist / 1250))) : S.level === 'depot' ? 0.5 : 1.6;
     S.T += dt * sp * S.mult;
     if (S.T >= 28) { if (S.decade) { if (S.year < LASTY) { S.T -= 24; setYear(S.year + 1); } else { S.T = 27.99; setPlay(false); } } else S.T -= 24; }
     $('#s-hour').value = S.T; dirty = true;
   }
   aim();
-  if (!pinned && !drag && S.level !== 'city') goal.yaw += dt * (S.level === 'bus' ? 0.03 : 0.05);
+  if (!pinned && !drag && S.level !== 'city') goal.yaw += dt * (S.level === 'bus' ? (cam.dist < 160 ? 0.16 : 0.04) : 0.05);
   const k = 1 - Math.exp(-dt * 4), kt = 1 - Math.exp(-dt * (S.level === 'bus' ? 9 : 4));
   for (const p of ['dist', 'yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
   for (const p of ['tx', 'ty']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 0.05) { cam[p] += v * kt; dirty = true; } }
