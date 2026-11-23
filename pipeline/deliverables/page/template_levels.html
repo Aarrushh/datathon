@@ -298,8 +298,8 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
       <p class="beat">At night the bus goes home. Every line sleeps at one of {{n_depots}} depots, and charges from {{window}} on {{charger_kw}} kW chargers.</p>
-      <p class="beat" data-hour="22.5">If every bus plugs in the moment it arrives, the column climbs through the frame. The frame is the depot's grid connection.</p>
-      <p class="beat" data-hour="22.5" data-charge="m">Spread the same energy over the night, and the whole city needs {{managed_peak}} MW.</p>
+      <p class="beat" data-hour="24.5">If every bus plugs in the moment it arrives, the column climbs through the frame. The frame is the depot's grid connection.</p>
+      <p class="beat" data-hour="24.5" data-charge="m">Spread the same energy over the night, and the whole city needs {{managed_peak}} MW.</p>
       <p class="beat">Even managed, {{n_critical}} of {{n_depots}} depots need more than their connection gives: {{critical_list}}. Those connections have to be reinforced.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv</p>
     </article>
@@ -356,7 +356,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <h2>And how does it stay zero-emission?</h2>
       <p class="beat">Reaching it is half the job. This is {{last_year}}: the same weekday, with no gas bus left.</p>
       <p class="beat">The fleet's CO2 falls from {{s1_co2_first}} t in {{first_year}} to {{s1_co2_last}} t in {{last_year}}.</p>
-      <p class="beat" data-level="depot" data-hour="22.5" data-charge="m">Three things keep it there: charging managed from the first day, the {{n_critical}} connections reinforced, and the re-cut trips kept in the timetable.</p>
+      <p class="beat" data-level="depot" data-hour="25" data-charge="m">Three things keep it there: charging managed from the first day, the {{n_critical}} connections reinforced, and the re-cut trips kept in the timetable.</p>
       <p class="beat">And buses wear out. We tested that too: {{repl_test}}. The plan still costs less per tonne of CO2 than today's pace.</p>
       <p class="src">How we got it: NB2b, the assumption tests; NB4, the day replay · What we found: File_4.csv</p>
     </article>
