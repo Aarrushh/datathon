@@ -204,6 +204,45 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 .g-ctl .btns{grid-column:1 / -1;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
 .g-ctl .gap{width:10px}
 .g-ctl .down{margin-left:auto;color:#C9D3DC;font-size:12.5px;text-decoration:none;border-bottom:1px solid #5D6670}
+/* the page plays like a video (D-050): one sentence at a time, a timeline, the controls one click away */
+.g-card{width:min(360px,30vw)}
+.g-card .beat{display:none}
+.g-card .sm{font-size:13px;color:#A9B6C3}
+.steps,.ticks{list-style:none;margin:10px 0 0;padding:0;font-size:14px;color:#D5DEE7}
+.steps{counter-reset:st}
+.steps li,.ticks li{padding:4px 0;opacity:0;transform:translateY(5px);transition:opacity .5s,transform .5s}
+.steps li.on,.ticks li.on{opacity:1;transform:none}
+.steps li:nth-child(2){transition-delay:.5s}.steps li:nth-child(3){transition-delay:1s}.steps li:nth-child(4){transition-delay:1.5s}.steps li:nth-child(5){transition-delay:2s}
+.steps li:before{counter-increment:st;content:counter(st);display:inline-grid;place-items:center;width:20px;height:20px;margin-right:9px;border-radius:50%;background:#62A8FF;color:#07101C;font:700 12px/1 var(--f-body)}
+.ticks li:before{content:"\2713";color:#35c27a;font-weight:700;margin-right:9px}
+.ticks li.no:before{content:"\2717";color:#ff6b5e}
+.g-cap{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);width:min(880px,58vw);text-align:center;font:600 clamp(18px,1.65vw,25px)/1.35 var(--f-body);color:#fff;text-shadow:0 2px 10px #000,0 0 3px #000;pointer-events:none}
+.g-cap.in{animation:capin .5s ease}
+@keyframes capin{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+.g-player{position:absolute;left:12px;right:12px;bottom:10px;display:flex;align-items:center;gap:12px;padding:7px 12px;background:rgba(9,15,24,.84);border:1px solid #2B3A49;border-radius:12px;backdrop-filter:blur(6px)}
+.vbtn{border:0;border-radius:8px;background:#E4EBF2;color:#07101C;min-width:38px;height:34px;font:700 14px/1 var(--f-body);cursor:pointer}
+.vbtn.txt{background:none;color:#E4EBF2;border:1px solid #3A4A5A;padding:0 12px;font-weight:600;font-size:13px}
+.vbtn.txt[aria-pressed=true]{background:#E4EBF2;color:#07101C}
+.tl{flex:1;display:flex;gap:3px;height:24px;align-items:center}
+.tl span{position:relative;height:6px;border-radius:3px;background:#33414F;cursor:pointer;overflow:hidden;transition:height .15s}
+.tl span:hover,.tl span.cur{height:10px}
+.tl span i{position:absolute;left:0;top:0;bottom:0;width:0;background:#62A8FF}
+.vt{font:500 12px/1 var(--f-mono);color:#A9B6C3;white-space:nowrap;font-variant-numeric:tabular-nums}
+#v-name{color:#E4EBF2;max-width:26vw;overflow:hidden;text-overflow:ellipsis}
+.g-poster{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:8px;padding:22px 34px 18px;border:1px solid #3A4A5A;border-radius:18px;background:rgba(9,15,24,.78);color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+.g-poster i{font-style:normal;display:grid;place-items:center;width:74px;height:74px;border-radius:50%;background:#62A8FF;color:#07101C;font-size:30px;padding-left:5px}
+.g-poster b{font:700 20px/1 var(--f-display)}
+.g-poster small{font-size:12px;color:#A9B6C3}
+#stage.started .g-poster,#stage.still .g-poster{display:none}
+#stage:not(.started):not(.still) .g-cap{display:none}
+.vbtn{padding:0 14px}
+.g-ctl{display:none;bottom:64px}
+.g-legend{display:none;bottom:170px}
+#stage.explore .g-ctl{display:grid}
+#stage.explore .g-legend{display:flex}
+#stage.explore .g-cap{bottom:180px}
+.g-side{max-height:calc(100% - 150px)}
+#stage.explore .g-side{max-height:calc(100% - 250px)}
 @media (max-width:1000px){.g-side{display:none}.g-card{width:min(430px,70vw)}}
 </style>
 <script>
@@ -226,60 +265,106 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <div class="g-top"><div class="yr" id="h-year"></div><div class="clk" id="h-clock"></div><div class="what" id="h-what"></div></div>
 
   <div class="g-card" id="card">
-    <article id="ch-0" data-level="bus" data-year="conv" data-hour="9" data-play="day">
+    <article id="ch-0" data-title="One bus" data-level="bus" data-year="conv" data-hour="9" data-play="day">
       <p class="eyebrow">IE Sustainability Datathon · the Kearney challenge for EMT Madrid</p>
       <h1>One bus, one depot, one city</h1>
-      <p>This is one of Madrid's buses on its real timetable. Follow it through its day and through the decade, then pull back to its depot, and to the whole city.</p>
-      <p>The question is how EMT's 2,210 buses become zero-emission. We answer it as five small questions.</p>
+      <p class="beat">This is one bus in Madrid, running its real timetable.</p>
+      <p class="beat" data-level="city" data-year="first" data-hour="9">EMT runs 2,210 of them on 234 lines, out of 5 depots. Today 20.9 % are zero-emission.</p>
     </article>
-    <article id="ch-1" data-level="bus" data-year="conv" data-hour="7.5" data-play="day" hidden>
+    <article id="ch-1" data-title="The challenge" data-level="city" data-year="first" data-hour="11" data-play="day" hidden>
+      <p class="eyebrow">The challenge</p>
+      <h2>Every bus zero-emission. How, when, and at what cost?</h2>
+      <p class="beat">The challenge: make every one of these buses zero-emission. The brief's scenario is 100 % by 2030.</p>
+      <p class="beat">That is one big question. We split it into five small ones, and answer each of them on the real timetable.</p>
+      <ol class="steps">
+        <li data-b="1">How hard does each bus work?</li>
+        <li data-b="1">Where does it sleep, and can the depot power it?</li>
+        <li data-b="1">In what order, and at what cost?</li>
+        <li data-b="1">Does the method travel?</li>
+        <li data-b="1">Does it all agree, and survive a real day?</li>
+      </ol>
+    </article>
+    <article id="ch-2" data-title="1 · How hard does each bus work?" data-level="bus" data-year="conv" data-hour="6.5" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
       <h2>How hard does each bus work?</h2>
-      <p>We rebuilt the weekday of 18 November 2026 from EMT's timetable: 234 lines, 338,944.68 km. Watch the battery of this bus through its day.</p>
-      <p>Line by line, almost every line fits one night charge. Bus by bus, 93 of 2,115 electric duties would run out of battery. Moving trips between buses of the same line brings that to 0, with 17 buses already in the fleet.</p>
+      <p class="beat">We start with one bus. We rebuilt one weekday from EMT's timetable, 18 November 2026: 234 lines, 338,944.68 km.</p>
+      <p class="beat" data-hour="9">Now give this bus a battery, and watch it through its day.</p>
+      <p class="beat" data-hour="17">Line by line, almost every line fits one night charge. Bus by bus, 93 of 2,115 electric duties run out of battery.</p>
+      <p class="beat" data-hour="21">The fix needs no new timetable: move trips between buses of the same line. That leaves 0 short, with 17 buses already in the fleet.</p>
       <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv</p>
     </article>
-    <article id="ch-2" data-level="depot" data-year="full" data-hour="22.5" data-play="day" data-charge="u" hidden>
+    <article id="ch-3" data-title="2 · Can the depot power it?" data-level="depot" data-year="full" data-hour="21.5" data-play="day" data-charge="u" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p>Every line is assigned to one of 5 depots. At night the buses charge between 23:00 to 06:00 on 100 kW chargers. The column over the depot is the power it draws; the frame is its connection.</p>
-      <p>Switch from <b>All at once</b> to <b>Managed</b>: spread over the night, the depots need 71.0 MW. Even then 3 of 5 depots (Fuencarral, Entrevías, Sanchinarro) need more than their connection gives.</p>
+      <p class="beat">At night the bus goes home. Every line sleeps at one of 5 depots, and charges between 23:00 to 06:00 on 100 kW chargers.</p>
+      <p class="beat" data-hour="22.5">If every bus plugs in the moment it arrives, the column climbs through the frame. The frame is the depot's grid connection.</p>
+      <p class="beat" data-hour="22.5" data-charge="m">Spread the same energy over the night, and the whole city needs 71.0 MW.</p>
+      <p class="beat">Even managed, 3 of 5 depots need more than their connection gives: Fuencarral, Entrevías, Sanchinarro. Those connections have to be reinforced.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv</p>
     </article>
-    <article id="ch-3" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
+    <article id="ch-4" data-title="3 · In what order, at what cost?" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and at what cost?</h2>
-      <p>Depots convert in the order Carab &gt; Sanch &gt; Fuenc &gt; Entre &gt; La El, and the lines of a depot turn blue together. At today's pace (S0) 55.5 % of the fleet is zero-emission in 2030 and all of it in 2035; the brief's scenario (S1) gets there in 2030.</p>
-      <p><b>We recommend 2032.</b> S1 needs more electric buses in a year than EMT has ever taken delivery of. At EMT's best year, 382 buses, the last gas bus leaves in 2032.</p>
-      <p>Over the decade S1 invests 1,394.0 M EUR against 1,394.9 M EUR, and avoids 842,956 t CO2e against 563,546 t. While a depot is rebuilt it never loses more than 15 % of its places at a time, so 100 % of buses stay usable.</p>
+      <p class="beat">Now the order. Depots convert in the order Carab &gt; Sanch &gt; Fuenc &gt; Entre &gt; La El, and the lines of a depot turn blue together.</p>
+      <p class="beat">While a depot is rebuilt it never loses more than 15 % of its places at a time, so 100 % of buses stay usable.</p>
+      <p class="beat" data-scen="0" data-year="full" data-hour="12" data-play="day">At today's pace, 55.5 % of the fleet is zero-emission in 2030, and all of it in 2035.</p>
+      <p class="beat" data-scen="1" data-year="full" data-hour="12">The brief's scenario gets there in 2030. Over the decade it invests 1,394.0 M EUR against 1,394.9 M EUR, and avoids 842,956 t CO2e against 563,546 t.</p>
       <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv</p>
     </article>
-    <article id="ch-4" data-level="city" data-year="first" data-hour="12" hidden>
+    <article id="ch-5" data-title="2030 or 2032?" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
+      <p class="eyebrow">The date</p>
+      <h2>2030 or 2032?</h2>
+      <p class="beat">But can it be delivered? That scenario buys up to 483 electric buses in one year. EMT's best year so far is 382.</p>
+      <p class="beat">At 382 buses a year, the last gas bus leaves in 2032. So we recommend 2032, and show 2030 as what the brief's scenario would need.</p>
+      <p class="src">How we got it: NB2b, the delivery capacity test · What we found: no tested rate reaches 2030</p>
+    </article>
+    <article id="ch-6" data-title="4 · Does the method travel?" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 5 · Benchmark</p>
       <h2>Does the method travel?</h2>
-      <p>The same timetable method runs on four other cities, with nothing in it that names a city. Zero-emission share of the fleet today: Madrid 20.9 %; Helsinki 46.0 %, Berlin 18.1 %, Brussels 10.8 %, Paris 23.4 %.</p>
-      <p>Their targets: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target.</p>
+      <p class="beat">Does the method travel? It is a recipe of 81 inputs. A new city supplies 62 of them.</p>
+      <p class="beat">Three kinds of input, three steps: a timetable feed and a reference day for the lines, the depot sites and their grid connections for the depots, prices for the cost.</p>
+      <p class="beat">Why it works: nothing in the steps names Madrid. We ran the same steps on the timetables of Helsinki, Berlin, Brussels, Paris.</p>
+      <p class="beat">Zero-emission share of the fleet today: Madrid 20.9 %; Helsinki 46.0 %, Berlin 18.1 %, Brussels 10.8 %, Paris 23.4 %.</p>
+      <p class="beat">Their targets: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target.</p>
+      <ol class="steps">
+        <li data-b="1">Lines: a timetable feed, a reference day</li>
+        <li data-b="1">Depots: the sites, their grid connections</li>
+        <li data-b="1">Cost: bus, charger, works and grid prices</li>
+      </ol>
       <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv</p>
     </article>
-    <article id="ch-5" data-level="city" data-year="full" data-hour="20" data-play="day" hidden>
-      <p class="eyebrow">Question 5 of 5 · The day replay</p>
+    <article id="ch-7" data-title="5 · Does it all agree?" data-level="city" data-year="full" data-hour="18" data-play="day" hidden>
+      <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a real day?</h2>
-      <p>80 cross-checks between the four files pass. Then every electric bus is replayed through its day, and every depot through its night, in every year of both scenarios.</p>
-      <p>Years of S1 in which no bus runs short: 9. Depots over their connection in 2030, even with managed charging: 3, at a peak of 73.1 MW across the city.</p>
-      <p class="src">How we got it: NB4, sections 1 and 2 · What we found: the four files agree</p>
+      <p class="beat">We did not take our own numbers on trust. 80 cross-checks between the four files pass.</p>
+      <p class="beat">100 assumptions were tested in the notebooks. 86 held. 11 move the result within a known range. 3 did not hold, and were fixed or replaced.</p>
+      <p class="beat">Three things we expected did not survive: one night charge for every bus, the depots' connections as they are, and delivery by 2030. Each one changed the plan.</p>
+      <p class="beat" data-hour="20">Then every electric bus is replayed through its day, in every year. No bus runs short in 9 of 10 years, and at most 2 duties in any year.</p>
+      <ul class="ticks">
+        <li data-b="0">80 cross-checks between the four files pass</li>
+        <li data-b="1">86 of 100 assumptions held; 11 bounded</li>
+        <li data-b="2" class="no">One night charge for every bus: trips re-cut</li>
+        <li data-b="2" class="no">Connections as they are: 3 reinforced</li>
+        <li data-b="2" class="no">Delivery by 2030: we recommend 2032</li>
+        <li data-b="3">Day replay: 9 of 10 years with no bus short</li>
+      </ul>
+      <p class="src">How we got it: NB4, sections 1 and 2; the assumption tests of NB1, NB2a, NB2b and NB3</p>
     </article>
-    <article id="ch-6" data-level="city" data-play="day" hidden>
+    <article id="ch-8" data-title="Keeping it zero-emission" data-level="city" data-year="last" data-hour="9" data-play="day" hidden>
+      <p class="eyebrow">After the last gas bus</p>
+      <h2>And how does it stay zero-emission?</h2>
+      <p class="beat">Reaching it is half the job. This is 2035: the same weekday, with no gas bus left.</p>
+      <p class="beat">The fleet's CO2 falls from 119,536 t in 2026 to 19,536 t in 2035.</p>
+      <p class="beat" data-level="depot" data-hour="22.5" data-charge="m">Three things keep it there: charging managed from the first day, the 3 connections reinforced, and the re-cut trips kept in the timetable.</p>
+      <p class="beat">And buses wear out. We tested that too: electric buses replaced at 15 years. The plan still costs less per tonne of CO2 than today's pace.</p>
+      <p class="src">How we got it: NB2b, the assumption tests; NB4, the day replay · What we found: File_4.csv</p>
+    </article>
+    <article id="ch-9" data-title="Your turn" data-level="city" data-play="day" data-explore="1" hidden>
       <p class="eyebrow">Your turn</p>
       <h2>Move freely</h2>
-      <p>Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city. Change the year, the hour, the scenario and the way of charging below.</p>
-      <p>Under this stage: the four topics in detail, how they connect, the brief's four views and the four files.</p>
+      <p class="beat" data-secs="6">Now it is yours. Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
+      <p class="sm">Under this stage: the four topics in detail, how they connect, the brief's four views and the four files.</p>
     </article>
-    <div class="chapnav">
-      <button type="button" class="sbtn" id="ch-prev" aria-label="Previous chapter">←</button>
-      <span class="dots" id="ch-dots"></span>
-      <button type="button" class="sbtn primary" id="ch-next">Next →</button>
-    </div>
-    <p class="chapnav hint" style="border:0;margin-top:6px;padding-top:0">Arrow keys step through the chapters. Space plays and pauses.</p>
   </div>
 
   <aside class="g-side" aria-label="What you are looking at">
@@ -313,6 +398,16 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     </div>
   </aside>
 
+  <div class="g-cap" id="cap" aria-live="polite"></div>
+  <button type="button" class="g-poster" id="poster" aria-label="Start the presentation"><i>&#9654;</i><b>Start</b><small>Space or the right arrow: next step · left arrow: back</small></button>
+  <div class="g-player">
+    <button type="button" class="vbtn txt" id="v-prev" aria-label="One step back">&#8592;</button>
+    <button type="button" class="vbtn" id="v-next">Next &#8594;</button>
+    <div class="tl" id="v-tl" role="group" aria-label="Chapters"></div>
+    <span class="vt" id="v-name"></span>
+    <span class="vt" id="v-time"></span>
+    <button type="button" class="vbtn txt" id="v-explore" aria-pressed="false">Explore</button>
+  </div>
   <div class="g-legend" id="g-legend"></div>
   <div class="g-ctl">
     <label for="s-yr">Year</label><input type="range" id="s-yr" step="1">
@@ -424,7 +519,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <div class="sec-head">
     <p class="eyebrow">Topic 3 of 4 · The plan</p>
     <h2>Depot by depot, year by year: two paths to 2035</h2>
-    <p>S0 carries on at the 2021-2025 pace. S1 makes the fleet fully zero-emission by 2030. The plan says which depot converts when, what the fleet looks like each year, and what it costs and saves.</p>
+    <p>S0 carries on at the 2021-2025 pace. S1 makes the fleet fully zero-emission by 2030. We recommend 2032: at EMT's best delivery year, 382 buses, that is when the last gas bus leaves. The plan says which depot converts when, what the fleet looks like each year, and what it costs and saves.</p>
   </div>
   <div class="topic-grid">
     <div class="half">
@@ -577,7 +672,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <div class="sec-head">
     <p class="eyebrow">View (iv) · File 4</p>
     <h2>The two scenarios, 2026 to 2035</h2>
-    <p>S0 at the 2021-2025 pace against S1, fully zero-emission by 2030. Over the decade S1 invests 1,394.0 M EUR against 1,394.9 M EUR and avoids 842,956 t CO2e against 563,546 t.</p>
+    <p>S0 at the 2021-2025 pace against S1, fully zero-emission by 2030. We recommend 2032: at EMT's best delivery year, 382 buses, that is when the last gas bus leaves. Over the decade S1 invests 1,394.0 M EUR against 1,394.9 M EUR and avoids 842,956 t CO2e against 563,546 t.</p>
   </div>
   <div class="cgrid">
     <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share" role="img" aria-label="Zero-emission share by year"></svg></div>
@@ -600,7 +695,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 23 November 2026, 21:50 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 23 November 2026, 23:07 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1117,22 +1212,52 @@ function setLevel(l) {
 }
 function setPlay(on, decade) { S.playing = on; S.decade = !!decade; $('#s-play').textContent = on && !decade ? 'Pause' : 'Play'; $('#s-decade').textContent = on && decade ? 'Pause' : 'Play the decade'; }
 const CH = Array.prototype.slice.call(document.querySelectorAll('#card article'));
-const dotsBox = $('#ch-dots'); CH.forEach((a, i) => { const d = el('i'); d.addEventListener('click', () => setChapter(i)); dotsBox.append(d); });
-function setChapter(i) {
-  S.chapter = Math.max(0, Math.min(CH.length - 1, i));
-  CH.forEach((a, k) => { a.hidden = k !== S.chapter; });
-  Array.prototype.forEach.call(dotsBox.children, (d, k) => d.classList.toggle('on', k === S.chapter));
-  $('#ch-next').textContent = S.chapter === CH.length - 1 ? 'Start again' : 'Next →';
-  const a = CH[S.chapter].dataset;
-  setScen(a.scen != null ? +a.scen : 1);
-  if (a.year) setYear(yearToken(a.year));
-  if (a.hour) setHour(+a.hour);
-  if (a.charge) setCharge(a.charge);
-  if (a.level) setLevel(a.level);
-  setPlay(a.play === 'day' || a.play === 'decade', a.play === 'decade');
+// the presentation: every chapter is a run of short sentences (steps); the presenter moves through
+// them one at a time, and each one may move the stage (D-050, D-051)
+const BEATS = [];
+CH.forEach((a, ci) => Array.prototype.forEach.call(a.querySelectorAll('.beat'), (p, bi) => BEATS.push({ ci: ci, bi: bi, p: p })));
+const V = { i: 0 };
+const SEG = CH.map((a, ci) => {
+  const sp = el('span'), f = el('i'); sp.append(f); sp.title = a.dataset.title || '';
+  const n = BEATS.filter((b) => b.ci === ci).length;
+  sp.style.flex = n + ' 1 0';
+  sp.addEventListener('click', (e) => { const r = sp.getBoundingClientRect(); stage.classList.add('started'); jump(BEATS.findIndex((q) => q.ci === ci) + Math.min(n - 1, Math.floor((e.clientX - r.left) / r.width * n))); });
+  $('#v-tl').append(sp);
+  return { el: sp, f: f, n: n };
+});
+function apply(ds, scene) {
+  if (ds.scen != null) setScen(+ds.scen); else if (scene) setScen(1);
+  if (ds.year) setYear(yearToken(ds.year));
+  if (ds.hour) setHour(+ds.hour);
+  if (ds.charge) setCharge(ds.charge);
+  if (ds.level) setLevel(ds.level);
+  if (ds.play || scene) setPlay(ds.play === 'day' || ds.play === 'decade', ds.play === 'decade');
 }
-$('#ch-next').addEventListener('click', () => setChapter(S.chapter === CH.length - 1 ? 0 : S.chapter + 1));
-$('#ch-prev').addEventListener('click', () => setChapter(S.chapter - 1));
+function setExplore(on) { stage.classList.toggle('explore', on); $('#v-explore').setAttribute('aria-pressed', String(on)); }
+function setBeat(i) {
+  i = Math.max(0, Math.min(BEATS.length - 1, i));
+  const b = BEATS[i], step = i === V.i + 1 && b.ci === S.chapter;
+  V.i = i;
+  if (step) apply(b.p.dataset, false);
+  else {
+    S.chapter = b.ci; CH.forEach((a, k) => { a.hidden = k !== b.ci; });
+    apply(CH[b.ci].dataset, true);
+    BEATS.forEach((q) => { if (q.ci === b.ci && q.bi <= b.bi) apply(q.p.dataset, false); });
+    setExplore(!!CH[b.ci].dataset.explore);
+  }
+  Array.prototype.forEach.call(CH[b.ci].querySelectorAll('li[data-b]'), (li) => li.classList.toggle('on', +li.dataset.b <= b.bi));
+  const cap = $('#cap'); cap.innerHTML = b.p.innerHTML; cap.classList.remove('in'); void cap.offsetWidth; cap.classList.add('in');
+  SEG.forEach((g, k) => { g.el.classList.toggle('cur', k === b.ci); g.f.style.width = (k < b.ci ? 100 : k > b.ci ? 0 : (b.bi + 1) / g.n * 100) + '%'; });
+  $('#v-name').textContent = CH[b.ci].dataset.title || '';
+  $('#v-time').textContent = (i + 1) + ' / ' + BEATS.length;
+}
+function jump(i) { V.i = -2; setBeat(i); }
+function next() { if (!stage.classList.contains('started')) { stage.classList.add('started'); return; } setBeat(V.i + 1); }
+function setChapter(i) { i = Math.max(0, Math.min(CH.length - 1, i)); jump(BEATS.findIndex((q) => q.ci === i)); }
+$('#v-next').addEventListener('click', next);
+$('#v-prev').addEventListener('click', () => jump(V.i - 1));
+$('#poster').addEventListener('click', next);
+$('#v-explore').addEventListener('click', () => setExplore(!stage.classList.contains('explore')));
 $('#s-yr').min = YEARS[0]; $('#s-yr').max = LASTY;
 $('#s-hour').addEventListener('input', (e) => setHour(+e.target.value));
 $('#s-yr').addEventListener('input', (e) => setYear(+e.target.value));
@@ -1145,9 +1270,10 @@ document.querySelectorAll('[data-charge]').forEach((b) => b.addEventListener('cl
 window.addEventListener('keydown', (e) => {
   if (/INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || '') && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
   const r = stage.getBoundingClientRect(); if (r.bottom < 80 || r.top > window.innerHeight - 80) return;
-  if (e.key === 'ArrowRight') { e.preventDefault(); setChapter(S.chapter + 1); }
-  else if (e.key === 'ArrowLeft') { e.preventDefault(); setChapter(S.chapter - 1); }
-  else if (e.key === ' ') { e.preventDefault(); setPlay(!S.playing, S.decade); }
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); next(); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); jump(V.i - 1); }
+  else if (e.key === 'PageDown') { e.preventDefault(); stage.classList.add('started'); setChapter(S.chapter + 1); }
+  else if (e.key === 'PageUp') { e.preventDefault(); setChapter(S.chapter - 1); }
 });
 // look around, zoom, pick
 let drag = null;
@@ -1195,18 +1321,19 @@ function frame(ts) {
 window.addEventListener('resize', resize);
 
 // The address can open the stage at a level, a year, an hour and a chapter, as a still picture:
-// #stage&chapter=2   #stage&level=bus&year=conv&hour=12   #stage&level=city&year=2035&hour=02
+// #stage&chapter=2&beat=1   #stage&level=bus&year=conv&hour=12   #stage&level=city&year=2035&hour=02
 function fromHash() {
   const parts = location.hash.replace(/^#/, '').split('&');
   if (parts[0] !== 'stage' || parts.length < 2) return false;
   const q = {}; parts.slice(1).forEach((p) => { const kv = p.split('='); q[kv[0]] = kv[1]; });
   setChapter(q.chapter != null ? +q.chapter : CH.length - 1);
+  if (q.beat != null) jump(V.i + +q.beat);
   if (q.scenario != null) setScen(+q.scenario);
   if (q.charge) setCharge(q.charge);
   if (q.year) setYear(yearToken(q.year));
   if (q.hour != null) { const hh = +q.hour; setHour(hh < 4 ? hh + 24 : hh); }
   if (q.level) setLevel(q.level);
-  setPlay(false); pinned = true;
+  setPlay(false); stage.classList.add('still'); pinned = true;
   aim(); Object.assign(cam, goal); dirty = cardDirty = true;
   return true;
 }

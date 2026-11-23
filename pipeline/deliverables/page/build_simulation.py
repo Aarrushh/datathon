@@ -149,6 +149,32 @@ delivery = next(
 year_at_rate = ast.literal_eval(delivery["value_tested"])
 best_rate = max(year_at_rate)
 credible_year = year_at_rate[best_rate]
+roadmap_tests = table(HAND / "roadmap_assumption_tests.csv")
+s1_max_buy = max(
+    r["ze_added"] for r in table(HAND / "fleet_ledger_capex.csv") if r["scenario"] == 1
+)
+# every assumption test of the four topic notebooks, by its outcome (D-050)
+test_outcomes = (
+    [str(r["outcome"]) for r in table(HAND / "nb1_assumption_tests.csv")]
+    + [str(r["verdict"]) for r in table(HAND / "depots_assumption_tests.csv")]
+    + [str(r["verdict"]) for r in table(HAND / "nb3_assumption_tests.csv")]
+    + ["holds" if r["holds"] else "fails" for r in roadmap_tests]
+)
+tests_hold = sum(o in ("holds", "tested-holds") for o in test_outcomes)
+tests_bounded = sum(o == "bounded" for o in test_outcomes)
+replacement_test = next(
+    r for r in roadmap_tests if str(r["variable"]).startswith("electric buses replaced")
+)
+if not replacement_test["holds"]:
+    sys.exit(
+        "the replacement test no longer holds: the page's last chapter says it does"
+    )
+recipe = table(HAND / "recipe.csv")
+peer_runs = [
+    r["city"]
+    for r in table(HAND / "peer_run_summary.csv")
+    if r["city"] != SETTINGS["CITY"] and "_" not in str(r["city"])
+]
 
 
 # ------------------------------------------------------------------ analysis tables read for the story
@@ -365,6 +391,20 @@ TEXT = {
     "s1_full_year": str(int(fz("S1 first year at 100 % zero-emission"))),
     "credible_year": str(int(credible_year)),
     "best_rate": fmt(best_rate),
+    "s1_max_buy": fmt(s1_max_buy),
+    "tests_n": fmt(len(test_outcomes)),
+    "tests_hold": fmt(tests_hold),
+    "tests_bounded": fmt(tests_bounded),
+    "tests_changed": fmt(len(test_outcomes) - tests_hold - tests_bounded),
+    "repl_test": str(replacement_test["variable"]),
+    "recipe_n": fmt(len(recipe)),
+    "recipe_city": fmt(sum(r["city_must_supply"] == "yes" for r in recipe)),
+    "peer_run_cities": ", ".join(peer_runs),
+    "years_n": fmt(len(YEARS)),
+    "first_year": str(YEARS[0]),
+    "last_year": str(YEARS[-1]),
+    "s1_co2_first": fmt(f4(1, YEARS[0])["co2_t"]),
+    "s1_co2_last": fmt(f4(1, YEARS[-1])["co2_t"]),
     "s0_full_year": str(int(fz("S0 first year at 100 % zero-emission"))),
     "s1_capex": fmt(fz("S1 capex 2026-2035"), 1),
     "s0_capex": fmt(fz("S0 capex 2026-2035"), 1),
