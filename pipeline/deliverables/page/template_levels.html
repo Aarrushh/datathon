@@ -236,6 +236,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 #stage.started .g-poster,#stage.still .g-poster{display:none}
 #stage:not(.started):not(.still) .g-cap{display:none}
 .vbtn{padding:0 14px}
+.g-credit{position:absolute;right:16px;bottom:58px;font-size:10.5px;color:#8696A6;pointer-events:none}
 .g-ctl{display:none;bottom:64px}
 .g-legend{display:none;bottom:170px}
 #stage.explore .g-ctl{display:grid}
@@ -398,6 +399,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     </div>
   </aside>
 
+  <div class="g-credit" id="g-credit"></div>
   <div class="g-cap" id="cap" aria-live="polite"></div>
   <button type="button" class="g-poster" id="poster" aria-label="Start the presentation"><i>&#9654;</i><b>Start</b><small>Space or the right arrow: next step · left arrow: back</small></button>
   <div class="g-player">
@@ -987,6 +989,48 @@ function yearToken(v) {
   return +v;
 }
 
+// ---- the street map under the stage (OpenStreetMap, D-052): layout only, no number of the plan
+const MAPL = PACK.map;
+function mapShape(a, from, kind) { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; const P = []; for (let i = from; i < a.length; i += 2) { const x = a[i], y = a[i + 1]; P.push([x, y]); if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; } return { P: P, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, r: Math.hypot(x1 - x0, y1 - y0) / 2, k: kind }; }
+const MAPS = MAPL ? { st: MAPL.st.map((a) => mapShape(a, 1, a[0])), gr: MAPL.gr.map((a) => mapShape(a, 0, 0)), wa: MAPL.wa.map((a) => mapShape(a, 0, 0)), rv: MAPL.rv.map((a) => mapShape(a, 0, 0)), bd: MAPL.bd.map((a, i) => { const s = mapShape(a, 1, 0); s.h = a[0] > 0 ? a[0] * 3.2 : 9 + (i * 7 % 10); return s; }) } : null;
+if (MAPL) $('#g-credit').textContent = 'Map ' + MAPL.credit;
+function inView(s, R) { return Math.abs(s.cx - cam.tx) < R + s.r && Math.abs(s.cy - cam.ty) < R + s.r; }
+function mapFill(list, style, R) {
+  ctx.fillStyle = style; ctx.beginPath();
+  for (const s of list) { if (!inView(s, R)) continue; const P = s.P; let ok = true; const Q = []; for (let i = 0; i < P.length; i++) { const q = pr(P[i][0], P[i][1], 0); if (!q) { ok = false; break; } Q.push(q); } if (!ok) continue; ctx.moveTo(Q[0][0], Q[0][1]); for (let i = 1; i < Q.length; i++) ctx.lineTo(Q[i][0], Q[i][1]); ctx.closePath(); }
+  ctx.fill();
+}
+function mapStroke(list, style, width, R, test) {
+  ctx.strokeStyle = style; ctx.lineWidth = width; ctx.beginPath();
+  for (const s of list) { if ((test && !test(s)) || !inView(s, R)) continue; const P = s.P; let pen = false; for (let i = 0; i < P.length; i++) { const q = pr(P[i][0], P[i][1], 0); if (!q) { pen = false; continue; } if (pen) ctx.lineTo(q[0], q[1]); else { ctx.moveTo(q[0], q[1]); pen = true; } } }
+  ctx.stroke();
+}
+function mapGround(n, near, ink) {
+  const R = Math.max(2500, cam.dist * 2.4);
+  mapFill(MAPS.gr, rgb(mixc(hex('#2F6B4A'), hex('#173626'), n), 0.55), R);
+  mapFill(MAPS.wa, rgb(mixc(hex('#2E6FA8'), hex('#16365A'), n), 0.7), R);
+  mapStroke(MAPS.rv, rgb(mixc(hex('#2E6FA8'), hex('#16365A'), n), 0.7), 2 + 6 * near, R);
+  if (cam.dist < 9000) mapStroke(MAPS.st, rgb(ink, 0.15), 1 + 5 * near, R, (s) => s.k === 4);
+  if (cam.dist < 22000) mapStroke(MAPS.st, rgb(ink, 0.19), 1 + 7 * near, R, (s) => s.k === 3);
+  mapStroke(MAPS.st, rgb(ink, 0.25), 1.2 + 9 * near, R, (s) => s.k < 3);
+}
+function mapBuildings(n) {
+  if (cam.dist > 5200) return;
+  const R = cam.dist * 1.5, list = [], fade = Math.min(1, (5200 - cam.dist) / 1200);
+  for (const s of MAPS.bd) { if (!inView(s, R)) continue; const q = pr(s.cx, s.cy, 0); if (!q || q[0] < -200 || q[0] > W + 200 || q[1] < -200 || q[1] > H + 300) continue; list.push([q[2], s]); }
+  list.sort((a, b) => b[0] - a[0]);
+  const wall1 = rgb(mixc(hex('#5B6E84'), hex('#1E2A3A'), n), 0.92 * fade), wall2 = rgb(mixc(hex('#46586C'), hex('#16202E'), n), 0.92 * fade), roof = rgb(mixc(hex('#7C8FA6'), hex('#2A394C'), n), 0.95 * fade);
+  for (const it of list) {
+    const P = it[1].P, h = it[1].h, C = []; let ok = true;
+    for (let i = 0; i < P.length; i++) { const lo = pr(P[i][0], P[i][1], 0), hi = pr(P[i][0], P[i][1], h); if (!lo || !hi) { ok = false; break; } C.push([lo, hi]); }
+    if (!ok) continue;
+    const m = C.length, walls = []; for (let i = 0; i < m; i++) { const j = (i + 1) % m; walls.push([(C[i][0][2] + C[j][0][2]) / 2, i, j]); }
+    walls.sort((a, b) => b[0] - a[0]);
+    for (const w of walls) { const a = C[w[1]], b = C[w[2]]; ctx.fillStyle = Math.abs(P[w[2]][0] - P[w[1]][0]) > Math.abs(P[w[2]][1] - P[w[1]][1]) ? wall1 : wall2; ctx.beginPath(); ctx.moveTo(a[0][0], a[0][1]); ctx.lineTo(b[0][0], b[0][1]); ctx.lineTo(b[1][0], b[1][1]); ctx.lineTo(a[1][0], a[1][1]); ctx.closePath(); ctx.fill(); }
+    ctx.fillStyle = roof; ctx.beginPath(); ctx.moveTo(C[0][1][0], C[0][1][1]); for (let i = 1; i < m; i++) ctx.lineTo(C[i][1][0], C[i][1][1]); ctx.closePath(); ctx.fill();
+  }
+}
+
 // ---- drawing
 function poly(P) { ctx.beginPath(); ctx.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) ctx.lineTo(P[i][0], P[i][1]); ctx.closePath(); ctx.fill(); }
 function box(x, y, hl, hw, hz, ang, top, s1, s2) {
@@ -1016,7 +1060,8 @@ function draw() {
   ctx.lineJoin = 'round'; ctx.lineCap = 'round';
   const near = Math.max(0, Math.min(1, (9000 - cam.dist) / 6000));
   // a ground grid near the camera, so the ground reads as ground (layout only)
-  if (near > 0) {
+  if (MAPS) mapGround(n, near, ink);
+  else if (near > 0) {
     ctx.strokeStyle = rgb(ink, 0.07 * near); ctx.lineWidth = 1; ctx.beginPath();
     const step = 250, R = 3000, gx = Math.round(cam.tx / step) * step, gy = Math.round(cam.ty / step) * step;
     for (let v = -R; v <= R; v += step) for (const hz of [0, 1]) { let pen = false; for (let u = -R; u <= R; u += 500) { const q = hz ? pr(gx + u, gy + v, 0) : pr(gx + v, gy + u, 0); if (!q) { pen = false; continue; } if (pen) ctx.lineTo(q[0], q[1]); else { ctx.moveTo(q[0], q[1]); pen = true; } } }
@@ -1031,6 +1076,7 @@ function draw() {
   routes(hy, rgb(mixc(HY[0], HY[1], n), 0.8), wide + 0.6);
   const fl = S.follow.line, ft = techOf(fl);
   if (S.level === 'bus') routes([fl], rgb(ft === 'C' ? hex('#C9D3DC') : hex('#9cc8ff'), 0.95), wide + 2.2);
+  if (MAPS) mapBuildings(n);
 
   // buses on the road, and the buses parked at each depot
   const short = new Set(SIM.short[key()] || []), B = { c: [], e: [], h: [], bad: [] }, PK = { c: [], e: [], h: [] }, parked = DPOS.map(() => 0);

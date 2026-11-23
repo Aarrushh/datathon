@@ -431,7 +431,52 @@ TEXT = {
 }
 TEXT = {k: html.escape(str(v)) for k, v in TEXT.items()}
 
+BASEMAP = PIPE / "evidence" / "tables" / "madrid_basemap.json"
+
+
+def map_layer():
+    """The OpenStreetMap shapes under the stage (D-052), in the stage's metres; layout only."""
+    if not BASEMAP.is_file():
+        print("no basemap file: the stage is drawn without the street map")
+        return None
+    base = json.loads(BASEMAP.read_text(encoding="utf-8"))
+
+    def metres(lonlat, tol, least):
+        pts = [proj(lonlat[i + 1], lonlat[i]) for i in range(0, len(lonlat), 2)]
+        pts = simplify(pts, tol)
+        return [round(v) for p in pts for v in p] if len(pts) >= least else None
+
+    def each(shapes, tol, least):
+        return [m for m in (metres(s, tol, least) for s in shapes) if m]
+
+    streets = [(s["k"], metres(s["p"], 6, 2)) for s in base["streets"]]
+    buildings = [(b["l"], metres(b["p"], 1.5, 4)) for b in base["buildings"]]
+    layer = {
+        "credit": base["credit"],
+        "st": [[k] + m for k, m in streets if m],
+        "gr": each(base["green"], 12, 4),
+        "wa": each(base["water"], 8, 4),
+        "rv": each(base["rivers"], 8, 2),
+        "bd": [[k] + m for k, m in buildings if m],
+    }
+    print(
+        "street map: "
+        + ", ".join(
+            f"{len(layer[k])} {n}"
+            for k, n in [
+                ("st", "streets"),
+                ("gr", "green areas"),
+                ("wa", "waters"),
+                ("rv", "river lines"),
+                ("bd", "buildings"),
+            ]
+        )
+    )
+    return layer
+
+
 pack = {
+    "map": map_layer(),
     "file1": file1,
     "file2": file2,
     "file3": file3,
