@@ -6,7 +6,9 @@ from 2026 to 2035, and every timetabled trip is still run by exactly one bus.
 Inputs:
     the saved EMT timetable feed (settings RAW_FILES["gtfs"]) on the reference date (GTFS_DATE)
 Tables looked for (name patterns):
-    TRIPS     pipeline/analysis/handoff/  duty_trips*.csv, *recut*trips*.csv
+    TRIPS     pipeline/analysis/handoff/  duty_trips_recut*.csv, then *recut*trips*.csv, then
+              duty_trips*.csv: the re-cut trips (duty_trips_recut.csv) when that table exists,
+              the timetable duties only when it does not
               one row per trip in a duty after the re-cut (task T-015): duty_id, trip_id, km
     REPLAY    pipeline/analysis/handoff/sim/  duty_battery*.csv
               the day replay, one row per scenario, year and duty: scenario, year, duty_id,
@@ -40,7 +42,7 @@ from pipeline.settings import load_settings
 SETTINGS = load_settings()
 RAW = ROOT / "pipeline" / "evidence" / "data_raw"
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"
-TRIPS = ("duty_trips*.csv", "*recut*trips*.csv")
+TRIPS = ("duty_trips_recut*.csv", "*recut*trips*.csv", "duty_trips*.csv")
 REPLAY = ("duty_battery*.csv",)
 YEARS = list(range(2026, 2036))
 S1 = {"1", "S1"}
