@@ -19,6 +19,7 @@ named `name` in TEXT below, formatted; the build stops if a placeholder has no v
 Run:  pipeline/.venv/Scripts/python.exe pipeline/deliverables/page/build_simulation.py
 """
 
+import ast
 import datetime
 import html
 import json
@@ -136,6 +137,17 @@ frozen = {r["name"]: r["value"] for r in frozen_rows}
 
 def fz(name):
     return frozen[name]
+
+
+# the year of 100 % at each delivery rate tested (NB2b); the top rate is EMT's best year (D-049)
+delivery = next(
+    r
+    for r in table(HAND / "roadmap_assumption_tests.csv")
+    if r["variable"] == "delivery capacity for the earliest credible year"
+)
+year_at_rate = ast.literal_eval(delivery["value_tested"])
+best_rate = max(year_at_rate)
+credible_year = year_at_rate[best_rate]
 
 
 # ------------------------------------------------------------------ analysis tables read for the story
@@ -350,6 +362,8 @@ TEXT = {
     "s1_2030_share": fmt(s1_2030["ze_share_pct"], 1),
     "s0_2030_share": fmt(s0_2030["ze_share_pct"], 1),
     "s1_full_year": str(int(fz("S1 first year at 100 % zero-emission"))),
+    "credible_year": str(int(credible_year)),
+    "best_rate": fmt(best_rate),
     "s0_full_year": str(int(fz("S0 first year at 100 % zero-emission"))),
     "s1_capex": fmt(fz("S1 capex 2026-2035"), 1),
     "s0_capex": fmt(fz("S0 capex 2026-2035"), 1),

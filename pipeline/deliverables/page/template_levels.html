@@ -249,7 +249,8 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     <article id="ch-3" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and at what cost?</h2>
-      <p>Depots convert in the order {{order}}, and the lines of a depot turn blue together. At today's pace (S0) {{s0_2030_share}} % of the fleet is zero-emission in 2030 and all of it in {{s0_full_year}}; the plan (S1) gets there in {{s1_full_year}}.</p>
+      <p>Depots convert in the order {{order}}, and the lines of a depot turn blue together. At today's pace (S0) {{s0_2030_share}} % of the fleet is zero-emission in 2030 and all of it in {{s0_full_year}}; the brief's scenario (S1) gets there in {{s1_full_year}}.</p>
+      <p><b>We recommend {{credible_year}}.</b> S1 needs more electric buses in a year than EMT has ever taken delivery of. At EMT's best year, {{best_rate}} buses, the last gas bus leaves in {{credible_year}}.</p>
       <p>Over the decade S1 invests {{s1_capex}} M EUR against {{s0_capex}} M EUR, and avoids {{s1_avoided}} t CO2e against {{s0_avoided}} t. While a depot is rebuilt it never loses more than {{works_level}} % of its places at a time, so {{works_usable}} % of buses stay usable.</p>
       <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv</p>
     </article>
@@ -325,7 +326,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <button type="button" class="sbtn" data-level="depot" aria-pressed="false">Depot</button>
       <button type="button" class="sbtn" data-level="city" aria-pressed="false">City</button>
       <span class="gap"></span>
-      <button type="button" class="sbtn" data-scen="1" aria-pressed="true">S1 · the plan</button>
+      <button type="button" class="sbtn" data-scen="1" aria-pressed="true">S1 · 100 % by {{s1_full_year}}</button>
       <button type="button" class="sbtn" data-scen="0" aria-pressed="false">S0 · today's pace</button>
       <span class="gap"></span>
       <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
@@ -1013,7 +1014,7 @@ function head() {
   const h = ((S.T % 24) + 24) % 24, win = PACK.brief.window.map((s) => { const p = s.split(':'); return +p[0] + (+p[1]) / 60; }), charging = h >= win[0] || h < win[1];
   $('#h-clock').textContent = hhmm(S.T) + (charging ? '  ·  charging window' : night(S.T) > 0.5 ? '  ·  night' : '  ·  day');
   const w = SIM.works[key()];
-  $('#h-what').textContent = (S.scen === 1 ? 'S1, the plan' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
+  $('#h-what').textContent = (S.scen === 1 ? 'S1, 100 % by {{s1_full_year}}' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
 }
 function busCard() {
   const d = S.follow, l = d.line, tech = techOf(l), t = dutyTime(d), home = SIM.depot_names[d.dep], now = SIM.depot_names[depOf(d)];

@@ -249,7 +249,8 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     <article id="ch-3" data-level="city" data-year="first" data-hour="10" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and at what cost?</h2>
-      <p>Depots convert in the order Carab &gt; Sanch &gt; Fuenc &gt; Entre &gt; La El, and the lines of a depot turn blue together. At today's pace (S0) 55.5 % of the fleet is zero-emission in 2030 and all of it in 2035; the plan (S1) gets there in 2030.</p>
+      <p>Depots convert in the order Carab &gt; Sanch &gt; Fuenc &gt; Entre &gt; La El, and the lines of a depot turn blue together. At today's pace (S0) 55.5 % of the fleet is zero-emission in 2030 and all of it in 2035; the brief's scenario (S1) gets there in 2030.</p>
+      <p><b>We recommend 2032.</b> S1 needs more electric buses in a year than EMT has ever taken delivery of. At EMT's best year, 382 buses, the last gas bus leaves in 2032.</p>
       <p>Over the decade S1 invests 1,394.0 M EUR against 1,394.9 M EUR, and avoids 842,956 t CO2e against 563,546 t. While a depot is rebuilt it never loses more than 15 % of its places at a time, so 100 % of buses stay usable.</p>
       <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv</p>
     </article>
@@ -325,7 +326,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <button type="button" class="sbtn" data-level="depot" aria-pressed="false">Depot</button>
       <button type="button" class="sbtn" data-level="city" aria-pressed="false">City</button>
       <span class="gap"></span>
-      <button type="button" class="sbtn" data-scen="1" aria-pressed="true">S1 · the plan</button>
+      <button type="button" class="sbtn" data-scen="1" aria-pressed="true">S1 · 100 % by 2030</button>
       <button type="button" class="sbtn" data-scen="0" aria-pressed="false">S0 · today's pace</button>
       <span class="gap"></span>
       <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
@@ -599,7 +600,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 23 November 2026, 20:02 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 23 November 2026, 21:50 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1013,7 +1014,7 @@ function head() {
   const h = ((S.T % 24) + 24) % 24, win = PACK.brief.window.map((s) => { const p = s.split(':'); return +p[0] + (+p[1]) / 60; }), charging = h >= win[0] || h < win[1];
   $('#h-clock').textContent = hhmm(S.T) + (charging ? '  ·  charging window' : night(S.T) > 0.5 ? '  ·  night' : '  ·  day');
   const w = SIM.works[key()];
-  $('#h-what').textContent = (S.scen === 1 ? 'S1, the plan' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
+  $('#h-what').textContent = (S.scen === 1 ? 'S1, 100 % by 2030' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
 }
 function busCard() {
   const d = S.follow, l = d.line, tech = techOf(l), t = dutyTime(d), home = SIM.depot_names[d.dep], now = SIM.depot_names[depOf(d)];
