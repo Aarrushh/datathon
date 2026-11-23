@@ -128,6 +128,30 @@ recut_2030 = {
 }
 short_rows = battery[(battery["scenario"] == 1) & (battery["flag"] == "short")]
 short_one = short_rows.iloc[0] if len(short_rows) else None
+replay_short_max = num("replay: S1 duties short, most in one year")
+replay_ok_years = num("replay: S1 years with 0 duties short (re-cut, depot works)")
+if short_one is None:
+    # Solved: the day replay on the re-cut duties and the works moves has no short duty.
+    replay_stat = (
+        f'<div class="stat good"><b>{n0(replay_short_max)}</b><span>duties short in every year '
+        f"of the 2030 path (S1), {n0(replay_ok_years)} of {n0(battery.loc[battery['scenario'] == 1, 'year'].nunique())} years, in the day replay "
+        f"on the re-cut duties, also while lines park at a temporary depot during works</span></div>"
+    )
+    replay_note = (
+        f"Then we replayed the day for every year of the 2030 path, with the re-cut duties and the depot works moves: "
+        f"{n0(replay_short_max)} duties run short in every year, also at the temporary depots."
+    )
+else:
+    replay_stat = (
+        f'<div class="stat warn"><b>{n0(replay_short_max)}</b><span>duties short in {short_one["year"]}, '
+        f"while line {short_one['line_id']} parks at {short_one['depot_name']} during works: "
+        f"{n2(short_one['shortfall_kwh'])} kWh each. Still open</span></div>"
+    )
+    replay_note = (
+        f"One gap is left: in {short_one['year']}, {n0(replay_short_max)} duties of line {short_one['line_id']} "
+        f"parked at {short_one['depot_name']} during works miss by {n2(short_one['shortfall_kwh'])} kWh each. "
+        f"We report it, we do not hide it."
+    )
 
 sim_2030 = sim[(sim["scenario"] == 1) & (sim["year"] == 2030)].set_index("depot_name")
 over_s1 = first_over[first_over["scenario"] == "S1"].set_index("depot")
@@ -353,7 +377,7 @@ slides = [
     <div class="stat"><b>{madrid["n_bus_lines"]}</b><span>lines, {n0(madrid["daily_bus_km"])} km a day, {n0(madrid["fleet_total"])} buses, rebuilt from EMT's timetable</span></div>
     <div class="stat"><b>{n0(recut_2030["duties_short_timetable"])} <small>of {n0(recut_2030["electric_duties_timetable"])}</small></b><span>electric duties in {recut_2030["year"]} on the 2030 path (S1) run short as timetabled. Every line but the Opportunity lines charges overnight at its depot</span></div>
     <div class="stat good"><b>{n0(num("S1 2030 duties short after the re-cut (home depot)"))} <small>of {n0(recut_2030["electric_duties_recut"])}</small></b><span>short after re-cutting the duties, with {n0(num("extra buses for the re-cut (D-038)"))} reserve buses already in the fleet ({meur(num("price of the extra buses"))}, in the investment of the 2030 path, S1)</span></div>
-    <div class="stat warn"><b>{n0(num("replay: S1 duties short, most in one year"))}</b><span>duties short in {short_one["year"] if short_one is not None else "no year"}, while line {short_one["line_id"] if short_one is not None else ""} parks at {short_one["depot_name"] if short_one is not None else ""} during works: {n2(short_one["shortfall_kwh"]) if short_one is not None else ""} kWh each. Still open</span></div>
+    {replay_stat}
   </div>
 </div>""",
         notes=[
@@ -361,7 +385,7 @@ slides = [
             f"Every line except {', '.join(str(x) for x in opp_lines['line_id'])} runs the day on one overnight depot charge with the brief's buses.",
             f"Averages hide long days, so we followed every bus. As timetabled, {recut_2030['duties_short_timetable']} of {n0(recut_2030['electric_duties_timetable'])} electric duties in {recut_2030['year']} run short.",
             f"Re-cut, they need {n0(num('extra buses for the re-cut (D-038)'))} more buses. We take them from the buses already in the fleet without a timetabled duty, so the fleet stays at {n0(madrid['fleet_total'])}. Then none run short at their home depot.",
-            f"One gap is left: in {short_one['year'] if short_one is not None else ''}, {n0(num('replay: S1 duties short, most in one year'))} duties of line {short_one['line_id'] if short_one is not None else ''} parked at {short_one['depot_name'] if short_one is not None else ''} during works miss by {n2(short_one['shortfall_kwh']) if short_one is not None else ''} kWh each. We report it, we do not hide it.",
+            replay_note,
             f"If asked: the lines {', '.join(str(x) for x in opp_lines['line_id'])} are labelled Opportunity, an end-of-route charger; our assumption, not a brief value.",
         ],
     ),
