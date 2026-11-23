@@ -96,6 +96,12 @@ SERVICE_DAYS_PER_YEAR = 365  # brief: 365 equivalent service days
 # Road km per straight-line km for the runs between a depot and a line end (assumption, tested 1.2 to 1.4).
 DEPOT_RUN_DETOUR = 1.30
 
+# ---- solar exploration (F-10, supplementary) -------------------------------------------------
+# Evidence tag A (assumption, no source): share of the solar energy put into a depot battery that comes back out
+# in the charging window. No public figure gives the losses of the battery container at Fuencarral; tested at
+# 0.75, 0.85 and 0.95 in NB2a section 10.2 (register: nb2-depots, depots_solar_storage_efficiency). Decision D-043.
+SOLAR_STORAGE_EFF = 0.85
+
 # ---- CO2 factors ---------------------------------------------------------------------------
 # Electricity: REE 2025 annual national factor (series 'tCO2 eq./MWh'), at full precision (decision D-022).
 ELEC_TCO2_PER_MWH = 0.10839290929042573
@@ -173,6 +179,7 @@ _SETTINGS = {
     "GRID_EFF": GRID_EFF,
     "SERVICE_DAYS_PER_YEAR": SERVICE_DAYS_PER_YEAR,
     "DEPOT_RUN_DETOUR": DEPOT_RUN_DETOUR,
+    "SOLAR_STORAGE_EFF": SOLAR_STORAGE_EFF,
     "ELEC_TCO2_PER_MWH": ELEC_TCO2_PER_MWH,
     "CNG_KGCO2_PER_KG": CNG_KGCO2_PER_KG,
     "CNG_FACTOR_ROW": CNG_FACTOR_ROW,
