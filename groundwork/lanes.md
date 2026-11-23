@@ -33,6 +33,7 @@ Tasks: task IDs in the order they run, comma-separated. Wave: 1, 2, 3 ...
 | LN-19 | Pitch (owner needed) | T-030, T-041 | 6 |
 | LN-20 | Final checks | T-031, T-032 | 7 |
 | LN-21 | Charts in the notebooks (agents, D-044) | T-040 | 6 |
+| LN-22 | Evidence sources and tags (agents, D-048) | T-042 | 5 |
 
 ## Order of work
 The user's words:
