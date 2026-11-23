@@ -27,9 +27,9 @@ S1 2030 duties short after the re-cut (home depot),0,duties,analysis/handoff/dut
 extra buses for the re-cut (D-038),17,buses,analysis/handoff/duty_recut_by_year.csv,extra_buses,largest over scenarios and years
 price of the extra buses,10455000,EUR,analysis/handoff/duty_recut_by_year.csv,extra_buses_price_eur,largest over scenarios and years
 replay: duties in S1 2030,2115,duties,analysis/handoff/sim/duty_battery.csv,duty_id,"count, scenario 1, year 2030"
-"replay: S1 years with 0 duties short (re-cut, depot works)",9,years of 10,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, years with no flag = short"
-"replay: S1 duties short, most in one year",2,duties,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, year 2029, count flag = short"
-"replay: S1 shortfall, all years",1.396,kWh a day summed over years,analysis/handoff/sim/duty_battery.csv,shortfall_kwh,"scenario 1, sum"
+"replay: S1 years with 0 duties short (re-cut, depot works)",10,years of 10,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, years with no flag = short"
+"replay: S1 duties short, most in one year",0,duties,analysis/handoff/sim/duty_battery.csv,flag,"scenario 1, largest count of flag = short over the years"
+"replay: S1 shortfall, all years",0.0,kWh a day summed over years,analysis/handoff/sim/duty_battery.csv,shortfall_kwh,"scenario 1, sum"
 "replay: S1 2030 depots over their connection, managed charging",3,depots,analysis/handoff/sim/sim_summary.csv,over_connection_managed,"scenario 1, year 2030, count True"
 "replay: S1 2030 managed peak, all depots",73.099,MW,analysis/handoff/sim/sim_summary.csv,peak_mw_managed_sim,"scenario 1, year 2030, sum"
 "replay: S1 cases over the connection, managed charging",25,depot-years of 50,analysis/handoff/sim/sim_summary.csv,over_connection_managed,"scenario 1, count True"
@@ -41,4 +41,4 @@ depot works: lowest share of buses usable,100.0,%,analysis/handoff/depot_works_s
 depot works: lowest share of displaced buses placed,100.0,%,analysis/handoff/depot_works_summary.csv,displaced_placed_pct,min over years
 depot works: lowest share of trips covered,100.0,%,analysis/handoff/depot_works_summary.csv,trips_covered_pct,min over years
 depot works: cost of the extra empty km 2026-2035,1462685.87,EUR,analysis/handoff/depot_works_summary.csv,extra_empty_km_cost_eur,sum over years
-NB4 cross-checks that pass,80,of 80,analysis/handoff/sim/m19_checks.csv,status,count PASS
+NB4 cross-checks that pass,81,of 81,analysis/handoff/sim/m19_checks.csv,status,count PASS

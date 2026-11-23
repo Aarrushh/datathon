@@ -4,7 +4,7 @@ depot_run_speed_kmh,15 km/h (main case 20 km/h),tested-holds,100.0,0.0,0.0,-0.17
 depot_run_speed_kmh,25 km/h (main case 20 km/h),tested-holds,100.0,0.0,0.0,-0.12,0.26,0.034,0.11,1.15,2.866,,
 depot_run_speed_kmh,30 km/h (main case 20 km/h),tested-holds,100.0,0.0,0.0,-0.12,0.88,0.116,0.18,2.12,8.767,,
 depot_run_speed_kmh,40 km/h (main case 20 km/h),tested-holds,100.0,0.0,0.0,-0.18,1.29,0.169,0.69,3.23,30.951,,
-time_step_minutes,5 min (main case 15 min),tested-holds,100.0,0.0,0.0,-0.06,0.0,0.002,0.15,1.81,-0.487,,
+time_step_minutes,5 min (main case 15 min),tested-holds,100.0,0.0,0.0,-0.06,0.0,0.002,0.12,1.81,-0.487,,
 time_step_minutes,10 min (main case 15 min),tested-holds,100.0,0.0,0.0,-0.06,0.0,0.002,-0.21,0.88,-0.415,,
 time_step_minutes,30 min (main case 15 min),tested-holds,100.0,0.0,0.0,0.0,0.21,0.007,-3.22,-0.22,0.175,,
 charge_cap_usable_battery,shortfall also charged at the depot at night (main case: not charged at night),tested-holds,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,

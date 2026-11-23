@@ -153,8 +153,9 @@ def test_the_set_up_cell_types_no_personal_folder_and_imports_only_the_settings(
     assert imported == ["pipeline.settings"]
 
 
-def test_the_owner_outline_is_still_the_first_cell():
-    assert source(cells()[0]).startswith(OUTLINE_START)
+def test_the_owner_outline_cell_is_gone():
+    """Decision D-043: the owner to-do outline cell is removed from the five notebooks."""
+    assert not any(source(cell).startswith(OUTLINE_START) for cell in cells())
 
 
 def test_the_notebook_ran_to_the_end_with_no_error():

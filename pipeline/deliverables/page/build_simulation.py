@@ -288,7 +288,17 @@ ref = str(SETTINGS["GTFS_DATE"])
 ref_date = datetime.date(int(ref[:4]), int(ref[4:6]), int(ref[6:])).strftime("%d %B %Y")
 supply_date = datetime.date.fromisoformat(SETTINGS["SUPPLY_DATE"]).strftime("%d %B %Y")
 critical = [d["depot_name"] for d in file3 if d["readiness_status"] == "Critical"]
-first_depot = min(file3, key=lambda d: d["conversion_year"])
+# File_3 conversion_year is the year a depot finishes; a depot starts in the first year after the
+# baseline in which File_2 electrifies one of its lines (lines electric at the baseline are not a start)
+baseline_year = int(str(SETTINGS["BASELINE_DATE"])[:4])
+depot_start = {}
+for r in file2:
+    year = int(r["electrification_year"])
+    if year > baseline_year:
+        depot_start[r["depot_name"]] = min(year, depot_start.get(r["depot_name"], year))
+first_depot = min(
+    file3, key=lambda d: (depot_start[d["depot_name"]], d["conversion_year"])
+)
 unphased_years = ", ".join(
     f"{r['year']} ({fmt(r['buses_usable_pct'], 1)} % of buses usable, {fmt(r['trips_covered_pct'], 1)} % of trips covered)"
     for r in unphased
@@ -343,6 +353,7 @@ TEXT = {
     # the plan
     "order": str(ranking["depot"]["order"]),
     "first_depot": first_depot["depot_name"],
+    "first_depot_start": str(depot_start[first_depot["depot_name"]]),
     "first_depot_year": str(first_depot["conversion_year"]),
     "s1_2030_share": fmt(s1_2030["ze_share_pct"], 1),
     "s0_2030_share": fmt(s0_2030["ze_share_pct"], 1),

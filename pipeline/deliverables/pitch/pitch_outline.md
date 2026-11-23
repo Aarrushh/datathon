@@ -37,7 +37,7 @@ Every number is read from Files 1-4, the analysis tables or `frozen_results.csv`
 - Every line except 200, 203, 112, 88, 164, 179 runs the day on one overnight depot charge with the brief's buses.
 - Averages hide long days, so we followed every bus. As timetabled, 93 of 2,098 electric duties in 2030 run short.
 - Re-cut, they need 17 more buses. We take them from the buses already in the fleet without a timetabled duty, so the fleet stays at 2,210. Then none run short at their home depot.
-- One gap is left: in 2029, 2 duties of line 130 parked at Carabanchel during works miss by 0.70 kWh each. We report it, we do not hide it.
+- One gap is left: in , 0 duties of line  parked at  during works miss by  kWh each. We report it, we do not hide it.
 - If asked: the lines 200, 203, 112, 88, 164, 179 are labelled Opportunity, an end-of-route charger; our assumption, not a brief value.
 
 ## Slide 3. Depot power is the limit (1:20-2:20)
