@@ -832,7 +832,7 @@ function pr(x, y, z) { const dx = x - cam.tx, dy = y - cam.ty, rx = dx * cyw - d
 const hex = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
 const mixc = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
 const rgb = (c, a) => 'rgba(' + (c[0] | 0) + ',' + (c[1] | 0) + ',' + (c[2] | 0) + ',' + (a == null ? 1 : a) + ')';
-const SKY = [hex('#E9EEF2'), hex('#070C14')], GROUND = [hex('#DDE3E8'), hex('#0C1420')], INK = [hex('#111417'), hex('#E4EBF2')], GAS = [hex('#9CA6B0'), hex('#46525F')], EL = [hex('#1f6fd1'), hex('#5aa2ff')], HY = [hex('#e0622b'), hex('#ff8a50')], BAD = hex('#ff3b30'), AMBER = hex('#e6a312');
+const SKY = [hex('#2A4660'), hex('#070C14')], GROUND = [hex('#16283A'), hex('#0C1420')], INK = [hex('#EEF3F7'), hex('#E4EBF2')], GAS = [hex('#8793A0'), hex('#46525F')], EL = [hex('#4a98f5'), hex('#5aa2ff')], HY = [hex('#e0622b'), hex('#ff8a50')], BAD = hex('#ff3b30'), AMBER = hex('#e6a312');
 function night(T) { const h = ((T % 24) + 24) % 24, s = (x) => x * x * (3 - 2 * x); if (h < 7.4) return 1; if (h < 8.4) return 1 - s(h - 7.4); if (h < 17.6) return 0; if (h < 18.6) return s(h - 17.6); return 1; }
 const hhmm = (h) => { h = ((h % 24) + 24) % 24; const hh = Math.floor(h), mm = Math.floor((h - hh) * 60); return String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0'); };
 const yi = () => YEARS.indexOf(S.year);
@@ -910,6 +910,8 @@ function label(text, x, y, ink, sky, align) { ctx.textAlign = align || 'left'; c
 let HITS = [], DHITS = [];
 function busNow() { const d = S.follow, t = dutyTime(d), dep = DPOS[depOf(d)]; if (t == null) return { p: [dep[0] + 240, dep[1] - 150], on: false, t: null, a: 0 }; const p = dutyAt(d, t, dep) || dep, p2 = dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p; return { p: p, on: true, t: t, a: (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : null }; }
 let lastAng = 0;
+const TRAIL = [];
+function socNow(d) { const t = dutyTime(d); return t == null ? (S.T * 3600 > d.pi[1] ? d.e : d.u) : socAt(d, t); }
 function draw() {
   camSet();
   const n = night(S.T), sky = mixc(SKY[0], SKY[1], n), ground = mixc(GROUND[0], GROUND[1], n), ink = mixc(INK[0], INK[1], n);
@@ -932,11 +934,11 @@ function draw() {
   routes(el_, rgb(mixc(EL[0], EL[1], n), 0.8), wide + 0.6);
   routes(hy, rgb(mixc(HY[0], HY[1], n), 0.8), wide + 0.6);
   const fl = S.follow.line, ft = techOf(fl);
-  if (S.level === 'bus') routes([fl], rgb(ft === 'C' ? mixc(hex('#6f7b87'), hex('#8795a3'), n) : mixc(EL[0], hex('#9cc8ff'), n), 0.95), wide + 2.2);
+  if (S.level === 'bus') routes([fl], rgb(ft === 'C' ? hex('#C9D3DC') : hex('#9cc8ff'), 0.95), wide + 2.2);
 
   // buses on the road, and the buses parked at each depot
   const short = new Set(SIM.short[key()] || []), B = { c: [], e: [], h: [], bad: [] }, PK = { c: [], e: [], h: [] }, parked = DPOS.map(() => 0);
-  HITS = [];
+  HITS = []; const NEARBY = [];
   for (const d of DUT) {
     const di = depOf(d), dep = DPOS[di], t = dutyTime(d), tech = techOf(d.line);
     const p = t == null ? null : dutyAt(d, t, dep);
@@ -948,11 +950,13 @@ function draw() {
     if (d === S.follow) continue;
     const q = pr(p[0], p[1], 0); if (!q || q[0] < -20 || q[0] > W + 20 || q[1] < -20 || q[1] > H + 20) continue;
     const r = Math.max(1.5, Math.min(8, F * 16 / q[2]));
+    if (r > 4.5) { const p2 = dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p; NEARBY.push([p, (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : 0, tech === 'C' ? hex('#B4BEC8') : tech === 'H' ? HY[1] : short.has(d.i) ? BAD : hex('#5aa2ff'), q[2]]); HITS.push(q[0], q[1], d.i); continue; }
     (tech === 'C' ? B.c : tech === 'H' ? B.h : short.has(d.i) ? B.bad : B.e).push(q[0], q[1], r);
     HITS.push(q[0], q[1], d.i);
   }
   for (const k of ['c', 'e', 'h']) { const a = PK[k]; if (!a.length) continue; ctx.strokeStyle = k === 'c' ? rgb(mixc(GAS[0], hex('#7d8a97'), n)) : k === 'h' ? rgb(HY[1]) : rgb(mixc(EL[0], EL[1], n)); ctx.lineWidth = Math.max(1.5, Math.min(7, F * 5 / (a[4] || 1))); ctx.lineCap = 'butt'; ctx.beginPath(); for (let i = 0; i < a.length; i += 5) { ctx.moveTo(a[i], a[i + 1]); ctx.lineTo(a[i + 2], a[i + 3]); } ctx.stroke(); ctx.lineCap = 'round'; }
-  dots(B.c, rgb(mixc(hex('#7d8894'), hex('#8794a1'), n), 0.95));
+  NEARBY.sort((a, b) => b[3] - a[3]).forEach((o) => { box(o[0][0], o[0][1], 13, 4.5, 8, o[1], rgb(mixc(o[2], [255, 255, 255], 0.3)), rgb(o[2]), rgb(mixc(o[2], [0, 0, 0], 0.3))); });
+  dots(B.c, rgb(hex('#B4BEC8'), 0.95));
   if (n > 0.3) dots(B.e.map((v, i) => i % 3 === 2 ? v * 2.6 : v), rgb(EL[1], 0.14 * n));
   dots(B.e, rgb(mixc(EL[0], hex('#d9e9ff'), n)));
   dots(B.h, rgb(mixc(HY[0], HY[1], n)));
@@ -986,13 +990,20 @@ function draw() {
     const s = Math.max(1, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#c9a227') : ft === 'H' ? HY[1] : short.has(S.follow.i) ? BAD : hex('#2f8cff');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
     if (sh.every(Boolean)) { ctx.fillStyle = 'rgba(0,0,0,.28)'; poly(sh); }
+    // where it has just been, fading (layout only)
+    const lastT = TRAIL[TRAIL.length - 1];
+    if (!b.on || (lastT && Math.hypot(lastT[0] - b.p[0], lastT[1] - b.p[1]) > 900)) TRAIL.length = 0;
+    if (b.on && (!TRAIL.length || Math.hypot(TRAIL[TRAIL.length - 1][0] - b.p[0], TRAIL[TRAIL.length - 1][1] - b.p[1]) > 12)) { TRAIL.push([b.p[0], b.p[1]]); if (TRAIL.length > 70) TRAIL.shift(); }
+    for (let i = 1; i < TRAIL.length; i++) { const a = pr(TRAIL[i - 1][0], TRAIL[i - 1][1], 0), c = pr(TRAIL[i][0], TRAIL[i][1], 0); if (!a || !c) continue; ctx.strokeStyle = rgb(mixc(body, [255, 255, 255], 0.5), 0.75 * i / TRAIL.length); ctx.lineWidth = 2 + 5 * i / TRAIL.length; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
+    if (n > 0.3) { const gl = ctx.createRadialGradient(fq[0], fq[1], 0, fq[0], fq[1], 70); gl.addColorStop(0, 'rgba(255,240,200,' + (0.3 * n) + ')'); gl.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(fq[0], fq[1], 70, 0, 6.2832); ctx.fill(); }
     box(b.p[0], b.p[1], 24 * s, 7 * s, 14 * s, lastAng, rgb(mixc(body, [255, 255, 255], 0.35)), rgb(body), rgb(mixc(body, [0, 0, 0], 0.3)));
     const tag = pr(b.p[0], b.p[1], 30 * s) || fq;
     ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
     label('Line ' + fl.line_id + (b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, ink, sky, 'center');
+    // its battery, floating over it, from the same values as the card
+    if (ft === 'E') { const soc = socNow(S.follow), f = Math.max(0, Math.min(1, soc / S.follow.u)), bw = 64, bx = tag[0] - bw / 2, by = tag[1] - 34; ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, 11); ctx.fillStyle = soc <= 0 ? '#ff3b30' : f < 0.2 ? '#e6a312' : '#35c27a'; ctx.fillRect(bx, by, bw * f, 7); }
     if (S.level !== 'bus') { ctx.strokeStyle = rgb(ink, 0.9); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(fq[0], fq[1], 11, 0, 6.2832); ctx.stroke(); }
   }
-  stage.style.setProperty('--hudink', n > 0.5 ? '#E4EBF2' : '#111417');
 }
 
 // ---- the cards
@@ -1013,7 +1024,7 @@ function busCard() {
   if (tech === 'C') { batt.className = 'batt off'; fill.style.width = '0'; txt.textContent = 'Gas (CNG) bus in ' + S.year; $('#b-state').textContent = convTxt; }
   else if (tech === 'H') { batt.className = 'batt off'; fill.style.width = '0'; txt.textContent = 'Hydrogen bus'; $('#b-state').textContent = 'Line ' + l.line_id + ' runs on hydrogen.'; }
   else {
-    const soc = t == null ? (S.T * 3600 > d.pi[1] || (S.T - 24) * 3600 > d.pi[1] ? d.e : d.u) : socAt(d, t), f = Math.max(0, Math.min(1, soc / d.u));
+    const soc = socNow(d), f = Math.max(0, Math.min(1, soc / d.u));
     batt.className = 'batt'; fill.style.width = (f * 100).toFixed(1) + '%'; fill.className = soc <= 0 ? 'out' : f < 0.2 ? 'low' : '';
     txt.textContent = num(Math.max(0, soc)) + ' of ' + num(d.u) + ' kWh';
     $('#b-state').textContent = t == null ? (soc === d.u ? 'At the depot, charged. It leaves at ' + hhmm(d.po[0] / 3600) + '.' : 'Back at the depot since ' + hhmm(d.pi[1] / 3600) + ' with ' + num(d.e) + ' kWh left. It charges in the night window.') : (t < d.po[1] ? 'Driving out from the depot.' : t > d.pi[0] ? 'Driving back to the depot.' : 'Trip ' + tripNo(d, t) + ' of ' + d.n + '. Ends the day with ' + num(d.e) + ' kWh left.');
