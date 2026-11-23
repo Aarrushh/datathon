@@ -297,7 +297,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     <article id="ch-3" data-title="2 · Can the depot power it?" data-level="depot" data-year="full" data-hour="21.5" data-play="day" data-charge="u" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p class="beat">At night the bus goes home. Every line sleeps at one of {{n_depots}} depots, and charges between {{window}} on {{charger_kw}} kW chargers.</p>
+      <p class="beat">At night the bus goes home. Every line sleeps at one of {{n_depots}} depots, and charges from {{window}} on {{charger_kw}} kW chargers.</p>
       <p class="beat" data-hour="22.5">If every bus plugs in the moment it arrives, the column climbs through the frame. The frame is the depot's grid connection.</p>
       <p class="beat" data-hour="22.5" data-charge="m">Spread the same energy over the night, and the whole city needs {{managed_peak}} MW.</p>
       <p class="beat">Even managed, {{n_critical}} of {{n_depots}} depots need more than their connection gives: {{critical_list}}. Those connections have to be reinforced.</p>
@@ -326,7 +326,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <p class="beat">Three kinds of input, three steps: a timetable feed and a reference day for the lines, the depot sites and their grid connections for the depots, prices for the cost.</p>
       <p class="beat">Why it works: nothing in the steps names Madrid. We ran the same steps on the timetables of {{peer_run_cities}}.</p>
       <p class="beat">Zero-emission share of the fleet today: Madrid {{ze_share}} %; {{peer_shares}}.</p>
-      <p class="beat">Their targets: {{targets}}.</p>
+      <p class="beat">The target years: {{targets}}.</p>
       <ol class="steps">
         <li data-b="1">Lines: a timetable feed, a reference day</li>
         <li data-b="1">Depots: the sites, their grid connections</li>
@@ -340,7 +340,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <p class="beat">We did not take our own numbers on trust. {{m19_pass}} cross-checks between the four files pass.</p>
       <p class="beat">{{tests_n}} assumptions were tested in the notebooks. {{tests_hold}} held. {{tests_bounded}} move the result within a known range. {{tests_changed}} did not hold, and were fixed or replaced.</p>
       <p class="beat">Three things we expected did not survive: one night charge for every bus, the depots' connections as they are, and delivery by {{s1_full_year}}. Each one changed the plan.</p>
-      <p class="beat" data-hour="20">Then every electric bus is replayed through its day, in every year. No bus runs short in {{replay_years_ok}} of {{years_n}} years, and at most {{replay_short_max}} duties in any year.</p>
+      <p class="beat" data-hour="20">Then every electric bus is replayed through its day, in every year. In {{replay_years_ok}} of {{years_n}} years no bus runs short; the most in any one year is {{replay_short_max}}.</p>
       <ul class="ticks">
         <li data-b="0">{{m19_pass}} cross-checks between the four files pass</li>
         <li data-b="1">{{tests_hold}} of {{tests_n}} assumptions held; {{tests_bounded}} bounded</li>

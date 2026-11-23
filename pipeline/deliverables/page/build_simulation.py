@@ -393,7 +393,10 @@ TEXT = {
     "unphased_level": pct(unphased[0]["places_lost_share"]) if unphased else "",
     "unphased_years": unphased_years,
     # the plan
-    "order": str(ranking["depot"]["order"]),
+    "order": ", ".join(
+        next((n for n in depot_names if n.startswith(part.strip())), part.strip())
+        for part in str(ranking["depot"]["order"]).split(">")
+    ),
     "first_depot": first_depot["depot_name"],
     "first_depot_start": str(depot_start[first_depot["depot_name"]]),
     "first_depot_year": str(first_depot["conversion_year"]),
