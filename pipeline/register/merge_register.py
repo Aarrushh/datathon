@@ -22,6 +22,9 @@ why_it_matters, sensitivity_check, model, status). The register keeps one row pe
                        status is its status word (for example "tested: bounded; NB1 section 23c" gives
                        "tested-bounded") and gate_note is the whole status text, which names the test,
                        followed by the register's earlier note;
+                     - otherwise, when the topic file's status records a decision ("decided: D-043 ..."
+                       or "team-decided: ..."): status is "decided" or "team-decided" and gate_note is
+                       the whole status text, which names the decision, followed by the earlier note;
                      - otherwise the status and gate_note already in the register;
                      - a variable that is new and says none of these counts as "decided" (or
                        "team-decided") when the topic file says so, and as "open" otherwise.
@@ -182,6 +185,9 @@ def merge() -> tuple[list[dict], list[str]]:
                 unchanged = topic_status == (old.get("builder_status") or "").strip()
                 if kind in ("open", "failing", "tested") and not unchanged:
                     entry["status"] = short_status(topic_status)
+                    entry["gate_note"] = with_earlier_note(topic_status, old)
+                elif kind == "decided" and not unchanged:
+                    entry["status"] = topic_status.split(":")[0].split()[0].lower()
                     entry["gate_note"] = with_earlier_note(topic_status, old)
             entry["owner"] = owner
             entry["source_file"] = path.name

@@ -57,7 +57,7 @@ def rows(path):
 
 def test_no_brief_value_or_co2_factor_is_typed_in_the_notebook():
     typed = []
-    for source in sources()[1:]:  # the first cell is the owner's to-do outline
+    for source in sources():  # the owner's to-do outline cell is gone (decision D-043)
         for line in source.splitlines():
             found = [m.group() for m in ALWAYS.finditer(line)]
             if RANGE_CONTEXT.search(line):

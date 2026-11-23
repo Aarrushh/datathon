@@ -65,6 +65,7 @@ duty depot from File 2 = duties_recut.csv depot_name,PASS,100.0%,100.0%,share of
 duties short with empty runs = NB1 duties_recut over_range,PASS,0,0,
 "each duty's km and link km = the sum over its trips in duty_trips_recut.csv (largest gap, km)",PASS,0.0,0.001,
 timetable duties short with depot runs = NB2a duties_deadhead over_range_with_depot_runs,PASS,95,95,
+"depot runs measured here from the temporary depot = duties_recut.csv pullout_km_works and pullin_km_works (largest gap, km)",PASS,0.0005,0.001,the parked lines run NB1's re-cut at their temporary depot
 depot_hourly_load has 2 scenarios x 10 years x 5 depots x 2 modes x all steps,PASS,8000,8000,
 sim_summary has 2 x 10 x 5 rows,PASS,100,100,
 re-cut duties short at the home depot = NB1 duty_recut_by_year duties_short_recut (largest gap),PASS,0,0,

@@ -21,6 +21,11 @@ as SLOW (not run) and is not counted as passed, unless --slow is given (decision
               proof's features passes through (the Covers column of the Proofs table, then the
               Feature homes and Layers tables of groundwork/architecture.md).
     unknown   a changed file that is in no layer folder selects every proof.
+
+Every proof whose command starts with `python` is started with the project's Python
+(pipeline/.venv, found the same way pipeline/run/tool.py finds a tool), so no proof fails on a
+package that only the project environment has (decision D-043, Q-166). On a computer without
+pipeline/.venv (Google Colab) the Python running this script is used.
 """
 
 from __future__ import annotations
@@ -35,6 +40,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 EVIDENCE_COMMIT = "^evidence:"
 SLOW_SCRIPT = "rebuild_all.py"
+
+
+def project_python() -> str:
+    """The project's Python (pipeline/.venv), or the Python running this script when there is none."""
+    for folder in (ROOT / "pipeline/.venv/Scripts", ROOT / "pipeline/.venv/bin"):
+        for candidate in (folder / "python.exe", folder / "python"):
+            if candidate.is_file():
+                return str(candidate)
+    return sys.executable
 
 
 def missing_script(command: str) -> str | None:
@@ -249,7 +263,7 @@ def main() -> int:
         if command not in results:
             to_run = command
             if command.startswith("python "):
-                to_run = f'"{sys.executable}" ' + command[len("python ") :]
+                to_run = f'"{project_python()}" ' + command[len("python ") :]
             r = subprocess.run(
                 to_run,
                 shell=True,

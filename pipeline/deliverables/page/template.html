@@ -272,7 +272,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
     <div class="half">
       <h3>How we got it <span class="badge">NB2b Roadmap</span></h3>
       <ol>
-        <li>Depots convert in order, by depot: {{order}}; {{first_depot}} goes first, in {{first_depot_year}}.</li>
+        <li>Depots convert in order, by depot: {{order}}; {{first_depot}} goes first: its first lines turn electric in {{first_depot_start}} and the depot is finished in {{first_depot_year}}.</li>
         <li>Within a depot, lines follow their priority rank in File 2.</li>
         <li>A fleet ledger each year: gas buses retired, electric buses bought at the brief's {{price_std}} EUR (Standard) and {{price_art}} EUR (Articulated), chargers, depot works and grid.</li>
         <li>Electricity, gas and CO2 from each year's fleet; CO2 avoided against the fleet of 2025.</li>
@@ -411,7 +411,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
       <svg class="map" id="v1-map" role="img" aria-label="Map of EMT routes"></svg>
       <div class="legend" id="v1-legend"></div>
     </div>
-    <div class="card"><h3>What the colours say</h3><p class="sub">The plan converts depot by depot, so the colours come in areas: {{first_depot}} first, in {{first_depot_year}}. Opportunity lines ({{opportunity}}) run further than one charge allows.</p><svg class="chart" id="v1-chart" role="img" aria-label="Electric buses by year, S1"></svg><p class="note">Battery-electric buses at year-end under S1, File 4.</p></div>
+    <div class="card"><h3>What the colours say</h3><p class="sub">The plan converts depot by depot, so the colours come in areas: {{first_depot}} first, starting in {{first_depot_start}} and finished in {{first_depot_year}}. Opportunity lines ({{opportunity}}) run further than one charge allows.</p><svg class="chart" id="v1-chart" role="img" aria-label="Electric buses by year, S1"></svg><p class="note">Battery-electric buses at year-end under S1, File 4.</p></div>
   </div>
 </section>
 
