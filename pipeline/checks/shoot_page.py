@@ -34,13 +34,12 @@ OUTPUT = ROOT / "pipeline" / "output"
 PAGE = ("*story*.html", "Madrid_*.html")
 SHOTS_DIR = ROOT / "pipeline" / "checks" / "verdicts" / "reports" / "shots"
 PARTS = [
-    "opening",
+    "stage",
     "topic-lines",
     "topic-depots",
     "topic-plan",
     "topic-benchmark",
     "connections",
-    "simulation",
     "view-i",
     "view-ii",
     "view-iii",
@@ -48,13 +47,22 @@ PARTS = [
 ]
 DAY_HOUR, NIGHT_HOUR = 12, 2
 SIM_YEARS = (2026, 2035)
+# the five questions are chapters 2, 3, 4, 6 and 7 of the stage (D-044, D-050)
+QUESTIONS = {1: 2, 2: 3, 3: 4, 4: 6, 5: 7}
 SHOTS = {
-    **{part: part for part in PARTS if part != "simulation"},
+    "opening": "stage",  # the opening bus and title
     **{
-        f"simulation-{year}-{name}": f"simulation&year={year}&hour={hour:02d}"
+        f"bus-{name}": f"stage&level=bus&year={year}&hour={DAY_HOUR:02d}"
+        for name, year in (("2026", "first"), ("conversion", "conv"), ("2035", "last"))
+    },
+    "depot-night": f"stage&level=depot&year=full&hour={NIGHT_HOUR:02d}",
+    **{
+        f"city-{year}-{name}": f"stage&level=city&year={year}&hour={hour:02d}"
         for year in SIM_YEARS
         for name, hour in (("day", DAY_HOUR), ("night", NIGHT_HOUR))
     },
+    **{f"chapter-{n}": f"stage&chapter={ch}" for n, ch in QUESTIONS.items()},
+    **{part: part for part in PARTS if part != "stage"},
 }
 WINDOW = "1440,900"
 WAIT_MS = 8000
