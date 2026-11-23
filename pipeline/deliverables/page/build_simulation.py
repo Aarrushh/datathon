@@ -42,7 +42,8 @@ HAND = PIPE / "analysis" / "handoff"
 SIMDIR = HAND / "sim"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
-if "--levels" in sys.argv:  # the page in three levels (T-039), built beside the current page
+# the page in three levels (T-039), built beside the current page
+if "--levels" in sys.argv:
     TEMPLATE = Path(__file__).with_name("template_levels.html")
     OUT = PIPE / "output" / "Madrid_Simulation_levels.html"
 
