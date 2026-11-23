@@ -42,10 +42,6 @@ HAND = PIPE / "analysis" / "handoff"
 SIMDIR = HAND / "sim"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
-# the page in three levels (T-039), built beside the current page
-if "--levels" in sys.argv:
-    TEMPLATE = Path(__file__).with_name("template_levels.html")
-    OUT = PIPE / "output" / "Madrid_Simulation_levels.html"
 
 SETTINGS = load_settings()
 STD, ART = SETTINGS["BUS_TYPES"]["std12"], SETTINGS["BUS_TYPES"]["art18"]
@@ -489,7 +485,113 @@ def map_layer():
     return layer
 
 
+BUS_MODEL = PIPE / "evidence" / "data_raw" / "bus_model" / "emt_pegaso_6035A.glb"
+BUS_MODEL_CREDIT = (
+    'Bus model: "Emt_pegaso_6035A" by umbrelabuses, Creative Commons Attribution 4.0'
+)
+BUS_MODEL_CELLS = 46  # the model is thinned to this many cells along its length
+
+
+def bus_model():
+    """The 3D model of the bus (D-052), thinned to coloured triangles; layout only.
+
+    Forward is x, up is z, and the length is 1, so the page gives it the size of a bus.
+    """
+    if not BUS_MODEL.is_file():
+        print("no bus model file: the bus is drawn as a box")
+        return None
+    import io
+    import struct
+
+    import numpy as np
+    from PIL import Image
+
+    raw = BUS_MODEL.read_bytes()
+    head = struct.unpack("<I", raw[12:16])[0]
+    doc = json.loads(raw[20 : 20 + head])
+    data = raw[20 + head + 8 :]
+
+    def chunk(view_index):
+        view = doc["bufferViews"][view_index]
+        start = view.get("byteOffset", 0)
+        return data[start : start + view["byteLength"]]
+
+    def values(accessor_index, kind, width):
+        acc = doc["accessors"][accessor_index]
+        view = doc["bufferViews"][acc["bufferView"]]
+        start = view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+        return np.frombuffer(data, kind, acc["count"] * width, start).reshape(-1, width)
+
+    part = doc["meshes"][0]["primitives"][0]
+    pos = values(part["attributes"]["POSITION"], "<f4", 3).astype(float)
+    uv = values(part["attributes"]["TEXCOORD_0"], "<f4", 2).astype(float)
+    index_kind = {5121: "u1", 5123: "<u2", 5125: "<u4"}[
+        doc["accessors"][part["indices"]]["componentType"]
+    ]
+    tri = values(part["indices"], index_kind, 1).reshape(-1, 3).astype(int)
+    texture = doc["materials"][part["material"]]["pbrMetallicRoughness"][
+        "baseColorTexture"
+    ]
+    image = doc["images"][doc["textures"][texture["index"]]["source"]]
+    paint = np.asarray(
+        Image.open(io.BytesIO(chunk(image["bufferView"]))).convert("RGB")
+    )
+
+    size = pos.max(0) - pos.min(0)
+    along, across = (
+        (2, 0) if size[2] >= size[0] else (0, 2)
+    )  # y is up in the model file
+    middle = (pos.max(0) + pos.min(0)) / 2
+    shape = (
+        np.stack(
+            [
+                pos[:, along] - middle[along],
+                pos[:, across] - middle[across],
+                pos[:, 1] - pos[:, 1].min(),
+            ],
+            axis=1,
+        )
+        / size[along]
+    )
+
+    cells = np.floor(shape * BUS_MODEL_CELLS).astype(int)
+    _, group = np.unique(cells, axis=0, return_inverse=True)
+    group = group.reshape(-1)
+    count = np.bincount(group)
+    corners = np.stack(
+        [np.bincount(group, shape[:, k]) / count for k in range(3)], axis=1
+    )
+
+    centre_uv = uv[tri].mean(axis=1) % 1.0
+    px = np.minimum((centre_uv[:, 0] * paint.shape[1]).astype(int), paint.shape[1] - 1)
+    py = np.minimum((centre_uv[:, 1] * paint.shape[0]).astype(int), paint.shape[0] - 1)
+    colour = paint[py, px].astype(float)
+
+    faces, seen = [], set()
+    for (a, b, c), rgb in zip(group[tri], colour):
+        if a == b or b == c or a == c:
+            continue
+        name = tuple(sorted((int(a), int(b), int(c))))
+        if name in seen:
+            continue
+        seen.add(name)
+        normal = np.cross(corners[b] - corners[a], corners[c] - corners[a])
+        length = np.linalg.norm(normal)
+        light = 0.62 + 0.38 * (
+            abs(normal[2]) / length if length else 0
+        )  # lit from above
+        r, g, bl = (int(min(255, v * light)) for v in rgb)
+        faces += [int(a), int(b), int(c), (r << 16) | (g << 8) | bl]
+    print(f"bus model: {len(tri)} triangles in the file, {len(faces) // 4} drawn")
+    return {
+        "credit": BUS_MODEL_CREDIT,
+        "v": [int(round(v * 1000)) for v in corners.reshape(-1)],
+        "t": faces,
+    }
+
+
 pack = {
+    "busm": bus_model(),
     "map": map_layer(),
     "file1": file1,
     "file2": file2,
