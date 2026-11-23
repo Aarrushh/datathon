@@ -1,85 +1,85 @@
-city,date,weekday,agency_id,agency_name,route_type,n_trips,n_routes
-brussels,2026-11-09,monday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-09,monday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-09,monday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-10,tuesday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-10,tuesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-10,tuesday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-11,wednesday,STIB/MIVB,STIB,0,3798,18
-brussels,2026-11-11,wednesday,STIB/MIVB,STIB,1,928,4
-brussels,2026-11-11,wednesday,STIB/MIVB,STIB,3,6693,48
-brussels,2026-11-12,thursday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-12,thursday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-12,thursday,STIB/MIVB,STIB,3,11038,53
-brussels,2026-11-13,friday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-13,friday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-13,friday,STIB/MIVB,STIB,3,11156,64
-brussels,2026-11-14,saturday,STIB/MIVB,STIB,0,4080,18
-brussels,2026-11-14,saturday,STIB/MIVB,STIB,1,1050,4
-brussels,2026-11-14,saturday,STIB/MIVB,STIB,3,7952,61
-brussels,2026-11-15,sunday,STIB/MIVB,STIB,0,3675,18
-brussels,2026-11-15,sunday,STIB/MIVB,STIB,1,928,4
-brussels,2026-11-15,sunday,STIB/MIVB,STIB,3,6786,49
-brussels,2026-11-16,monday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-16,monday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-16,monday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-17,tuesday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-17,tuesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-17,tuesday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-18,wednesday,STIB/MIVB,STIB,0,6196,18
-brussels,2026-11-18,wednesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-18,wednesday,STIB/MIVB,STIB,3,11153,53
-brussels,2026-11-19,thursday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-19,thursday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-19,thursday,STIB/MIVB,STIB,3,11038,53
-brussels,2026-11-20,friday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-20,friday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-20,friday,STIB/MIVB,STIB,3,11139,63
-brussels,2026-11-21,saturday,STIB/MIVB,STIB,0,4080,18
-brussels,2026-11-21,saturday,STIB/MIVB,STIB,1,1048,4
-brussels,2026-11-21,saturday,STIB/MIVB,STIB,3,7958,61
-brussels,2026-11-22,sunday,STIB/MIVB,STIB,0,3675,18
-brussels,2026-11-22,sunday,STIB/MIVB,STIB,1,928,4
-brussels,2026-11-22,sunday,STIB/MIVB,STIB,3,6693,48
-brussels,2026-11-23,monday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-23,monday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-23,monday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-24,tuesday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-24,tuesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-24,tuesday,STIB/MIVB,STIB,3,11013,52
-brussels,2026-11-25,wednesday,STIB/MIVB,STIB,0,6196,18
-brussels,2026-11-25,wednesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-25,wednesday,STIB/MIVB,STIB,3,11138,52
-brussels,2026-11-26,thursday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-26,thursday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-26,thursday,STIB/MIVB,STIB,3,11023,52
-brussels,2026-11-27,friday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-27,friday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-27,friday,STIB/MIVB,STIB,3,11217,64
-brussels,2026-11-28,saturday,STIB/MIVB,STIB,0,4080,18
-brussels,2026-11-28,saturday,STIB/MIVB,STIB,1,1077,4
-brussels,2026-11-28,saturday,STIB/MIVB,STIB,3,8071,61
-brussels,2026-11-29,sunday,STIB/MIVB,STIB,0,3675,18
-brussels,2026-11-29,sunday,STIB/MIVB,STIB,1,928,4
-brussels,2026-11-29,sunday,STIB/MIVB,STIB,3,6869,49
-brussels,2026-11-30,monday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-11-30,monday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-11-30,monday,STIB/MIVB,STIB,3,11018,52
-brussels,2026-12-01,tuesday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-12-01,tuesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-12-01,tuesday,STIB/MIVB,STIB,3,11027,53
-brussels,2026-12-02,wednesday,STIB/MIVB,STIB,0,6196,18
-brussels,2026-12-02,wednesday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-12-02,wednesday,STIB/MIVB,STIB,3,11143,52
-brussels,2026-12-03,thursday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-12-03,thursday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-12-03,thursday,STIB/MIVB,STIB,3,11028,52
-brussels,2026-12-04,friday,STIB/MIVB,STIB,0,6179,18
-brussels,2026-12-04,friday,STIB/MIVB,STIB,1,1383,4
-brussels,2026-12-04,friday,STIB/MIVB,STIB,3,11211,64
-brussels,2026-12-05,saturday,STIB/MIVB,STIB,0,4080,18
-brussels,2026-12-05,saturday,STIB/MIVB,STIB,1,1048,4
-brussels,2026-12-05,saturday,STIB/MIVB,STIB,3,8071,61
-brussels,2026-12-06,sunday,STIB/MIVB,STIB,0,3675,18
-brussels,2026-12-06,sunday,STIB/MIVB,STIB,1,928,4
-brussels,2026-12-06,sunday,STIB/MIVB,STIB,3,6796,49
+city,date,weekday,agency_id,agency_name,route_type,n_trips,n_routes,raw_file,class
+brussels,2026-11-09,monday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-09,monday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-09,monday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-10,tuesday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-10,tuesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-10,tuesday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-11,wednesday,STIB/MIVB,STIB,0,3798,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-11,wednesday,STIB/MIVB,STIB,1,928,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-11,wednesday,STIB/MIVB,STIB,3,6693,48,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-12,thursday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-12,thursday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-12,thursday,STIB/MIVB,STIB,3,11038,53,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-13,friday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-13,friday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-13,friday,STIB/MIVB,STIB,3,11156,64,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-14,saturday,STIB/MIVB,STIB,0,4080,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-14,saturday,STIB/MIVB,STIB,1,1050,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-14,saturday,STIB/MIVB,STIB,3,7952,61,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-15,sunday,STIB/MIVB,STIB,0,3675,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-15,sunday,STIB/MIVB,STIB,1,928,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-15,sunday,STIB/MIVB,STIB,3,6786,49,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-16,monday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-16,monday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-16,monday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-17,tuesday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-17,tuesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-17,tuesday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-18,wednesday,STIB/MIVB,STIB,0,6196,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-18,wednesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-18,wednesday,STIB/MIVB,STIB,3,11153,53,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-19,thursday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-19,thursday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-19,thursday,STIB/MIVB,STIB,3,11038,53,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-20,friday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-20,friday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-20,friday,STIB/MIVB,STIB,3,11139,63,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-21,saturday,STIB/MIVB,STIB,0,4080,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-21,saturday,STIB/MIVB,STIB,1,1048,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-21,saturday,STIB/MIVB,STIB,3,7958,61,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-22,sunday,STIB/MIVB,STIB,0,3675,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-22,sunday,STIB/MIVB,STIB,1,928,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-22,sunday,STIB/MIVB,STIB,3,6693,48,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-23,monday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-23,monday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-23,monday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-24,tuesday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-24,tuesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-24,tuesday,STIB/MIVB,STIB,3,11013,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-25,wednesday,STIB/MIVB,STIB,0,6196,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-25,wednesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-25,wednesday,STIB/MIVB,STIB,3,11138,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-26,thursday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-26,thursday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-26,thursday,STIB/MIVB,STIB,3,11023,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-27,friday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-27,friday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-27,friday,STIB/MIVB,STIB,3,11217,64,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-28,saturday,STIB/MIVB,STIB,0,4080,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-28,saturday,STIB/MIVB,STIB,1,1077,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-28,saturday,STIB/MIVB,STIB,3,8071,61,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-29,sunday,STIB/MIVB,STIB,0,3675,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-29,sunday,STIB/MIVB,STIB,1,928,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-29,sunday,STIB/MIVB,STIB,3,6869,49,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-30,monday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-30,monday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-11-30,monday,STIB/MIVB,STIB,3,11018,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-01,tuesday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-01,tuesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-01,tuesday,STIB/MIVB,STIB,3,11027,53,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-02,wednesday,STIB/MIVB,STIB,0,6196,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-02,wednesday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-02,wednesday,STIB/MIVB,STIB,3,11143,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-03,thursday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-03,thursday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-03,thursday,STIB/MIVB,STIB,3,11028,52,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-04,friday,STIB/MIVB,STIB,0,6179,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-04,friday,STIB/MIVB,STIB,1,1383,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-04,friday,STIB/MIVB,STIB,3,11211,64,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-05,saturday,STIB/MIVB,STIB,0,4080,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-05,saturday,STIB/MIVB,STIB,1,1048,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-05,saturday,STIB/MIVB,STIB,3,8071,61,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-06,sunday,STIB/MIVB,STIB,0,3675,18,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-06,sunday,STIB/MIVB,STIB,1,928,4,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed
+brussels,2026-12-06,sunday,STIB/MIVB,STIB,3,6796,49,pipeline/evidence/data_raw/peers/brussels/stib_gtfs.zip,D: counted from the city's GTFS feed

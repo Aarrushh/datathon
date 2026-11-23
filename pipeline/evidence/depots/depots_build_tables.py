@@ -17,6 +17,7 @@ P proxy, A assumption. Downloads are read as data only.
 
 import csv
 import os
+import re
 import sys
 
 from openpyxl import load_workbook
@@ -572,6 +573,29 @@ ASSUMPTIONS = [
 ]
 
 
+TAG_ORDER = "VDPA"
+LINE_TAGS = {
+    "official": "V: the cited press note names the depot",
+    "official (EMT open data; code-to-depot key derived, see assumptions)": "D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)",
+    "secondary": "P: Spanish Wikipedia infobox (crowd-sourced)",
+}
+
+
+def depot_tag(d):
+    """Evidence tag of one depots.csv row: the weakest of the tags written in its cells."""
+    tags = set()
+    for c in DEPOT_COLS:
+        v = str(d[c])
+        tags |= set(re.findall(r"\[(V|D|P|A)(?=[:,;\] ])", v))
+        tags |= set(re.findall(r"^(V|D|P|A):", v))
+    if not tags:
+        return "A: no evidence tag is written in this row"
+    return (
+        "%s: weakest of the tags written in this row (address, geocode_method, notes)"
+        % max(tags, key=TAG_ORDER.index)
+    )
+
+
 def w_csv(path, header, rows):
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
@@ -768,8 +792,16 @@ def build_lines():
             n_wiki += 1
     w_csv(
         os.path.join(RES, "depot_line_evidence.csv"),
-        ["line_id", "depot_name", "source_url", "quote", "date", "reliability"],
-        rows,
+        [
+            "line_id",
+            "depot_name",
+            "source_url",
+            "quote",
+            "date",
+            "reliability",
+            "class",
+        ],
+        [r + [LINE_TAGS[r[5]]] for r in rows],
     )
     print(
         "   official named pairings: %d; official group statements: 2; EMT coded lines: %d; Wikipedia lines: %d"
@@ -783,8 +815,8 @@ def main():
     os.makedirs(GATE, exist_ok=True)
     w_csv(
         os.path.join(RES, "depots.csv"),
-        DEPOT_COLS,
-        [[d[c] for c in DEPOT_COLS] for d in DEPOTS],
+        DEPOT_COLS + ["class"],
+        [[d[c] for c in DEPOT_COLS] + [depot_tag(d)] for d in DEPOTS],
     )
     build_supply()
     build_lines()

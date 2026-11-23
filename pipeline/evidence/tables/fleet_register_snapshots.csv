@@ -1,10 +1,10 @@
-as_of_date,total_unique,electric,hydrogen,cng,articulated_18m
-2025-03-24,2200,437,10,1753,86
-2025-06-30,2215,452,10,1753,86
-2025-07-02,2215,452,10,1753,86
-2025-12-03,2210,452,10,1748,85
-2025-12-31,2210,452,10,1748,85
-2026-03-06,2153,452,10,1691,84
-2026-03-31,2150,452,10,1688,84
-2026-07-30,2150,452,10,1688,84
-2026-09-30,2149,452,10,1687,84
+as_of_date,total_unique,electric,hydrogen,cng,articulated_18m,raw_file,class
+2025-03-24,2200,437,10,1753,86,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2025-06-30,2215,452,10,1753,86,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2025-07-02,2215,452,10,1753,86,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2025-12-03,2210,452,10,1748,85,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2025-12-31,2210,452,10,1748,85,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2026-03-06,2153,452,10,1691,84,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2026-03-31,2150,452,10,1688,84,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2026-07-30,2150,452,10,1688,84,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2026-09-30,2149,452,10,1687,84,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)

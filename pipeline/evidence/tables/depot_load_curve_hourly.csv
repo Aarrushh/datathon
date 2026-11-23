@@ -1,217 +1,217 @@
-cups,supply_point_name,hour,raw_mean_value,raw_max_value,n_quarter_hours
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,0,3830.3,7102.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,1,4205.7,7264.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,2,3523.9,6700.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,3,2764.1,6162.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,4,1562.4,4582.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,5,831.6,2727.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,6,297.2,1802.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,7,138.2,876.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,8,108.8,667.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,9,203.9,738.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,10,517.5,1604.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,11,420.1,1631.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,12,264.1,1152.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,13,195.2,1615.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,14,124.0,1424.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,15,200.0,1358.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,16,416.5,1885.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,17,332.3,1487.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,18,317.1,1617.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,19,338.8,1978.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,20,723.0,2402.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,21,1479.8,4427.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,22,2448.0,6692.0,366
-ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,23,3378.4,7111.0,366
-ES0021000012940077XK,EC Fuencarral,0,3151.5,4197.0,153
-ES0021000012940077XK,EC Fuencarral,1,2489.9,3759.0,153
-ES0021000012940077XK,EC Fuencarral,2,1486.7,2720.0,152
-ES0021000012940077XK,EC Fuencarral,3,880.1,1844.0,153
-ES0021000012940077XK,EC Fuencarral,4,495.4,1226.0,153
-ES0021000012940077XK,EC Fuencarral,5,521.7,1040.0,153
-ES0021000012940077XK,EC Fuencarral,6,581.4,987.0,153
-ES0021000012940077XK,EC Fuencarral,7,253.0,714.0,153
-ES0021000012940077XK,EC Fuencarral,8,162.5,470.0,153
-ES0021000012940077XK,EC Fuencarral,9,579.0,1064.0,153
-ES0021000012940077XK,EC Fuencarral,10,643.6,1230.0,153
-ES0021000012940077XK,EC Fuencarral,11,255.3,615.0,153
-ES0021000012940077XK,EC Fuencarral,12,155.0,417.0,153
-ES0021000012940077XK,EC Fuencarral,13,237.3,582.0,153
-ES0021000012940077XK,EC Fuencarral,14,222.8,493.0,153
-ES0021000012940077XK,EC Fuencarral,15,481.6,974.0,153
-ES0021000012940077XK,EC Fuencarral,16,416.7,977.0,153
-ES0021000012940077XK,EC Fuencarral,17,349.0,899.0,153
-ES0021000012940077XK,EC Fuencarral,18,394.4,893.0,153
-ES0021000012940077XK,EC Fuencarral,19,628.5,1357.0,153
-ES0021000012940077XK,EC Fuencarral,20,1201.6,1927.0,153
-ES0021000012940077XK,EC Fuencarral,21,1918.7,2973.0,153
-ES0021000012940077XK,EC Fuencarral,22,2232.5,3182.0,153
-ES0021000012940077XK,EC Fuencarral,23,2949.1,4462.0,153
-ES0022000008862658KD,EC SANCHINARRO,0,1571.5,2047.0,366
-ES0022000008862658KD,EC SANCHINARRO,1,185.0,958.0,366
-ES0022000008862658KD,EC SANCHINARRO,2,101.9,1010.0,366
-ES0022000008862658KD,EC SANCHINARRO,3,87.8,581.0,366
-ES0022000008862658KD,EC SANCHINARRO,4,102.4,222.0,366
-ES0022000008862658KD,EC SANCHINARRO,5,92.4,194.0,366
-ES0022000008862658KD,EC SANCHINARRO,6,342.2,668.0,366
-ES0022000008862658KD,EC SANCHINARRO,7,187.9,457.0,366
-ES0022000008862658KD,EC SANCHINARRO,8,132.1,422.0,366
-ES0022000008862658KD,EC SANCHINARRO,9,336.5,595.0,366
-ES0022000008862658KD,EC SANCHINARRO,10,439.9,894.0,366
-ES0022000008862658KD,EC SANCHINARRO,11,175.8,767.0,366
-ES0022000008862658KD,EC SANCHINARRO,12,127.9,316.0,366
-ES0022000008862658KD,EC SANCHINARRO,13,94.7,173.0,366
-ES0022000008862658KD,EC SANCHINARRO,14,106.0,259.0,366
-ES0022000008862658KD,EC SANCHINARRO,15,118.0,256.0,366
-ES0022000008862658KD,EC SANCHINARRO,16,118.7,270.0,366
-ES0022000008862658KD,EC SANCHINARRO,17,114.7,223.0,366
-ES0022000008862658KD,EC SANCHINARRO,18,126.8,246.0,366
-ES0022000008862658KD,EC SANCHINARRO,19,247.2,428.0,366
-ES0022000008862658KD,EC SANCHINARRO,20,698.9,1306.0,366
-ES0022000008862658KD,EC SANCHINARRO,21,833.7,1941.0,366
-ES0022000008862658KD,EC SANCHINARRO,22,1040.7,1780.0,366
-ES0022000008862658KD,EC SANCHINARRO,23,1787.3,2139.0,366
-ES0021000016799160NA,EC Carabanchel,0,1002.8,1438.0,366
-ES0021000016799160NA,EC Carabanchel,1,365.7,945.0,366
-ES0021000016799160NA,EC Carabanchel,2,260.8,912.0,366
-ES0021000016799160NA,EC Carabanchel,3,156.8,588.0,366
-ES0021000016799160NA,EC Carabanchel,4,44.9,253.0,366
-ES0021000016799160NA,EC Carabanchel,5,35.4,161.0,366
-ES0021000016799160NA,EC Carabanchel,6,180.3,355.0,366
-ES0021000016799160NA,EC Carabanchel,7,116.5,283.0,366
-ES0021000016799160NA,EC Carabanchel,8,57.1,250.0,366
-ES0021000016799160NA,EC Carabanchel,9,107.8,266.0,366
-ES0021000016799160NA,EC Carabanchel,10,157.1,395.0,366
-ES0021000016799160NA,EC Carabanchel,11,42.0,187.0,366
-ES0021000016799160NA,EC Carabanchel,12,15.4,139.0,366
-ES0021000016799160NA,EC Carabanchel,13,10.9,81.0,366
-ES0021000016799160NA,EC Carabanchel,14,9.5,53.0,366
-ES0021000016799160NA,EC Carabanchel,15,68.4,243.0,366
-ES0021000016799160NA,EC Carabanchel,16,60.4,219.0,366
-ES0021000016799160NA,EC Carabanchel,17,37.0,144.0,366
-ES0021000016799160NA,EC Carabanchel,18,40.1,158.0,366
-ES0021000016799160NA,EC Carabanchel,19,78.4,243.0,366
-ES0021000016799160NA,EC Carabanchel,20,334.4,732.0,366
-ES0021000016799160NA,EC Carabanchel,21,492.9,1340.0,366
-ES0021000016799160NA,EC Carabanchel,22,711.5,1297.0,366
-ES0021000016799160NA,EC Carabanchel,23,1316.4,1799.0,366
-ES0021000039632576CP,EC FUENCARRAL NORTE,0,743.1,1048.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,1,125.3,578.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,2,122.0,563.0,181
-ES0021000039632576CP,EC FUENCARRAL NORTE,3,122.5,563.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,4,122.2,567.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,5,121.9,586.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,6,127.4,683.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,7,137.3,765.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,8,141.2,1037.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,9,145.0,1766.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,10,128.4,673.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,11,130.2,672.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,12,129.0,676.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,13,120.2,656.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,14,110.4,1013.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,15,108.7,1013.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,16,108.9,1013.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,17,108.0,994.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,18,106.4,610.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,19,110.6,613.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,20,264.4,594.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,21,467.2,979.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,22,530.2,888.0,182
-ES0021000039632576CP,EC FUENCARRAL NORTE,23,826.8,1214.0,182
-ES0022000009127265AR,EC Entrevias,0,1011.8,1400.0,366
-ES0022000009127265AR,EC Entrevias,1,632.8,1046.0,366
-ES0022000009127265AR,EC Entrevias,2,211.5,448.0,366
-ES0022000009127265AR,EC Entrevias,3,120.0,661.0,366
-ES0022000009127265AR,EC Entrevias,4,61.9,420.0,366
-ES0022000009127265AR,EC Entrevias,5,139.5,385.0,366
-ES0022000009127265AR,EC Entrevias,6,332.2,798.0,366
-ES0022000009127265AR,EC Entrevias,7,116.0,601.0,366
-ES0022000009127265AR,EC Entrevias,8,58.6,431.0,366
-ES0022000009127265AR,EC Entrevias,9,258.5,647.0,366
-ES0022000009127265AR,EC Entrevias,10,300.7,743.0,366
-ES0022000009127265AR,EC Entrevias,11,86.0,629.0,366
-ES0022000009127265AR,EC Entrevias,12,30.8,369.0,366
-ES0022000009127265AR,EC Entrevias,13,18.0,238.0,366
-ES0022000009127265AR,EC Entrevias,14,12.8,120.0,366
-ES0022000009127265AR,EC Entrevias,15,116.3,289.0,366
-ES0022000009127265AR,EC Entrevias,16,96.9,403.0,366
-ES0022000009127265AR,EC Entrevias,17,82.5,512.0,366
-ES0022000009127265AR,EC Entrevias,18,84.9,333.0,366
-ES0022000009127265AR,EC Entrevias,19,141.2,364.0,366
-ES0022000009127265AR,EC Entrevias,20,565.2,1181.0,366
-ES0022000009127265AR,EC Entrevias,21,646.8,1237.0,366
-ES0022000009127265AR,EC Entrevias,22,779.7,1237.0,366
-ES0022000009127265AR,EC Entrevias,23,1247.2,1666.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,0,336.1,426.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,1,310.4,399.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,2,305.9,386.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,3,307.6,397.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,4,298.9,392.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,5,292.5,361.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,6,298.0,377.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,7,281.3,401.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,8,251.1,404.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,9,228.5,351.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,10,233.7,351.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,11,236.6,361.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,12,232.1,345.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,13,220.6,323.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,14,197.4,299.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,15,200.0,284.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,16,204.1,305.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,17,210.0,323.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,18,237.1,367.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,19,250.2,381.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,20,285.8,402.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,21,307.2,405.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,22,331.2,405.0,366
-ES0021000005094526JT,FUENCARRAL EFICIENCIA,23,344.3,417.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,0,197.9,267.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,1,172.7,253.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,2,168.1,258.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,3,165.3,226.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,4,159.0,217.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,5,166.9,229.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,6,177.9,227.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,7,166.2,224.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,8,156.2,221.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,9,152.7,219.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,10,139.4,221.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,11,125.8,207.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,12,117.4,212.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,13,119.2,224.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,14,104.2,211.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,15,105.3,205.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,16,116.6,201.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,17,129.0,198.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,18,146.0,219.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,19,165.1,234.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,20,196.7,263.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,21,200.8,262.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,22,201.3,277.0,366
-ES0022000008872698CK,SANCHINARRO EFICIENCIA,23,209.2,270.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,0,127.0,249.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,1,127.4,257.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,2,122.7,254.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,3,124.5,248.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,4,119.0,219.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,5,114.5,214.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,6,112.8,216.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,7,92.7,137.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,8,90.9,143.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,9,86.1,134.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,10,89.4,144.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,11,91.9,152.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,12,90.3,146.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,13,84.3,126.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,14,78.8,127.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,15,86.4,134.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,16,90.4,147.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,17,87.7,138.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,18,95.6,160.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,19,94.5,150.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,20,98.6,152.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,21,104.6,175.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,22,121.7,236.0,366
-ES0022000005731281BJ,ENTREVIAS EFICIENCIA,23,125.7,255.0,366
+cups,supply_point_name,hour,raw_mean_value,raw_max_value,n_quarter_hours,raw_file,class
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,0,3830.3,7102.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,1,4205.7,7264.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,2,3523.9,6700.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,3,2764.1,6162.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,4,1562.4,4582.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,5,831.6,2727.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,6,297.2,1802.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,7,138.2,876.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,8,108.8,667.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,9,203.9,738.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,10,517.5,1604.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,11,420.1,1631.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,12,264.1,1152.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,13,195.2,1615.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,14,124.0,1424.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,15,200.0,1358.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,16,416.5,1885.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,17,332.3,1487.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,18,317.1,1617.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,19,338.8,1978.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,20,723.0,2402.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,21,1479.8,4427.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,22,2448.0,6692.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000040157808VN,EC CARABANCHEL BUSES ELECTRICOS,23,3378.4,7111.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,0,3151.5,4197.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,1,2489.9,3759.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,2,1486.7,2720.0,152,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,3,880.1,1844.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,4,495.4,1226.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,5,521.7,1040.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,6,581.4,987.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,7,253.0,714.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,8,162.5,470.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,9,579.0,1064.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,10,643.6,1230.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,11,255.3,615.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,12,155.0,417.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,13,237.3,582.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,14,222.8,493.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,15,481.6,974.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,16,416.7,977.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,17,349.0,899.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,18,394.4,893.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,19,628.5,1357.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,20,1201.6,1927.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,21,1918.7,2973.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,22,2232.5,3182.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000012940077XK,EC Fuencarral,23,2949.1,4462.0,153,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,0,1571.5,2047.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,1,185.0,958.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,2,101.9,1010.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,3,87.8,581.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,4,102.4,222.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,5,92.4,194.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,6,342.2,668.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,7,187.9,457.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,8,132.1,422.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,9,336.5,595.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,10,439.9,894.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,11,175.8,767.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,12,127.9,316.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,13,94.7,173.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,14,106.0,259.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,15,118.0,256.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,16,118.7,270.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,17,114.7,223.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,18,126.8,246.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,19,247.2,428.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,20,698.9,1306.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,21,833.7,1941.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,22,1040.7,1780.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008862658KD,EC SANCHINARRO,23,1787.3,2139.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,0,1002.8,1438.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,1,365.7,945.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,2,260.8,912.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,3,156.8,588.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,4,44.9,253.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,5,35.4,161.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,6,180.3,355.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,7,116.5,283.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,8,57.1,250.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,9,107.8,266.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,10,157.1,395.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,11,42.0,187.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,12,15.4,139.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,13,10.9,81.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,14,9.5,53.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,15,68.4,243.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,16,60.4,219.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,17,37.0,144.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,18,40.1,158.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,19,78.4,243.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,20,334.4,732.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,21,492.9,1340.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,22,711.5,1297.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000016799160NA,EC Carabanchel,23,1316.4,1799.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,0,743.1,1048.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,1,125.3,578.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,2,122.0,563.0,181,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,3,122.5,563.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,4,122.2,567.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,5,121.9,586.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,6,127.4,683.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,7,137.3,765.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,8,141.2,1037.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,9,145.0,1766.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,10,128.4,673.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,11,130.2,672.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,12,129.0,676.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,13,120.2,656.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,14,110.4,1013.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,15,108.7,1013.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,16,108.9,1013.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,17,108.0,994.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,18,106.4,610.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,19,110.6,613.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,20,264.4,594.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,21,467.2,979.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,22,530.2,888.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000039632576CP,EC FUENCARRAL NORTE,23,826.8,1214.0,182,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,0,1011.8,1400.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,1,632.8,1046.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,2,211.5,448.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,3,120.0,661.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,4,61.9,420.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,5,139.5,385.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,6,332.2,798.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,7,116.0,601.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,8,58.6,431.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,9,258.5,647.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,10,300.7,743.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,11,86.0,629.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,12,30.8,369.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,13,18.0,238.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,14,12.8,120.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,15,116.3,289.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,16,96.9,403.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,17,82.5,512.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,18,84.9,333.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,19,141.2,364.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,20,565.2,1181.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,21,646.8,1237.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,22,779.7,1237.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000009127265AR,EC Entrevias,23,1247.2,1666.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,0,336.1,426.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,1,310.4,399.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,2,305.9,386.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,3,307.6,397.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,4,298.9,392.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,5,292.5,361.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,6,298.0,377.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,7,281.3,401.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,8,251.1,404.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,9,228.5,351.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,10,233.7,351.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,11,236.6,361.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,12,232.1,345.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,13,220.6,323.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,14,197.4,299.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,15,200.0,284.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,16,204.1,305.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,17,210.0,323.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,18,237.1,367.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,19,250.2,381.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,20,285.8,402.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,21,307.2,405.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,22,331.2,405.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0021000005094526JT,FUENCARRAL EFICIENCIA,23,344.3,417.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,0,197.9,267.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,1,172.7,253.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,2,168.1,258.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,3,165.3,226.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,4,159.0,217.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,5,166.9,229.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,6,177.9,227.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,7,166.2,224.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,8,156.2,221.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,9,152.7,219.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,10,139.4,221.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,11,125.8,207.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,12,117.4,212.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,13,119.2,224.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,14,104.2,211.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,15,105.3,205.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,16,116.6,201.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,17,129.0,198.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,18,146.0,219.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,19,165.1,234.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,20,196.7,263.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,21,200.8,262.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,22,201.3,277.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000008872698CK,SANCHINARRO EFICIENCIA,23,209.2,270.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,0,127.0,249.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,1,127.4,257.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,2,122.7,254.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,3,124.5,248.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,4,119.0,219.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,5,114.5,214.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,6,112.8,216.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,7,92.7,137.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,8,90.9,143.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,9,86.1,134.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,10,89.4,144.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,11,91.9,152.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,12,90.3,146.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,13,84.3,126.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,14,78.8,127.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,15,86.4,134.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,16,90.4,147.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,17,87.7,138.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,18,95.6,160.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,19,94.5,150.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,20,98.6,152.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,21,104.6,175.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,22,121.7,236.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2
+ES0022000005731281BJ,ENTREVIAS EFICIENCIA,23,125.7,255.0,366,pipeline/evidence/data_raw/depots_tenders/place_24_141_2_curvas_carga_cuartohoraria.xlsx; pipeline/evidence/data_raw/depots_tenders/place_24_141_2_anexo_potencias_contratadas.xlsx,D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2

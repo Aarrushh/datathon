@@ -47,6 +47,8 @@ COLS = [
     "km_prelim_feed_shape_dist",
     "route_type_counts_active",
     "note",
+    "raw_file",
+    "class",
 ]
 
 
@@ -207,6 +209,8 @@ def main():
                 round(km_f, 1) if km_f != "" else "",
                 ";".join("%s:%d" % kv for kv in sorted(types.items())),
                 "preliminary: trips x full shape length; not the File 1 value",
+                FEEDS[city] + ("; " + PARIS_LIST if city.startswith("paris") else ""),
+                "D: counted from the city's GTFS feed inside the perimeter; km is preliminary (every trip runs its whole shape)",
             ]
             w.writerow(row)
             print(row)

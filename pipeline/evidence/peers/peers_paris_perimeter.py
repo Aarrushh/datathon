@@ -14,11 +14,20 @@ The column perimeter_variant holds A_epic_ratp or B_ratp_cap_lot.
 
 import csv
 import io
+import os
 import sys
 import zipfile
 from collections import Counter
 
 csv.field_size_limit(10**9)
+ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
+)
+
+
+def project_path(path):
+    """The path of a saved raw copy as written in the table: from the project root, with /."""
+    return os.path.relpath(os.path.abspath(path), ROOT).replace("\\", "/")
 
 
 def table(zf, name):
@@ -75,6 +84,8 @@ def main():
                     if c
                     else "",
                     "current_route_type": c.get("route_type", "") if c else "",
+                    "raw_file": project_path(snap) + "; " + project_path(cur),
+                    "class": "D: RATP and RATP Cap lot bus routes selected from the IDFM GTFS snapshot of 31 Dec 2025, matched with the current feed",
                 }
             )
     with open(out, "w", newline="", encoding="utf-8") as f:

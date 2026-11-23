@@ -53,6 +53,10 @@ options = {
     "adjusted_low (30, 105, then 67)": [30, 105] + [67] * 8,
     "adjusted_high (70, 65, then 100)": [70, 65] + [100] * 8,
 }
+SOURCE = (
+    "pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, "
+    "counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+)
 rows = []
 for name, adds in options.items():
     stock = ze25
@@ -66,6 +70,7 @@ for name, adds in options.items():
                 "ze_stock_year_end": stock,
                 "ze_share_pct_of_%d" % fleet: round(100.0 * stock / fleet, 1),
                 "class": "A",
+                "source": SOURCE,
             }
         )
 cols = [
@@ -75,6 +80,7 @@ cols = [
     "ze_stock_year_end",
     "ze_share_pct_of_%d" % fleet,
     "class",
+    "source",
 ]
 with open(
     os.path.join(R, "s0_pace_options.csv"), "w", encoding="utf-8", newline=""

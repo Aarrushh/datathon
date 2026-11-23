@@ -127,11 +127,13 @@ def main():
             "articulated_sentences": "",
             "has_articulated": 0,
             "url": "",
+            "class": "A: no Wikipedia page found for this line; nothing extracted",
         }
         if p:
             txt = p["text"]
             row["last_edit"] = p["timestamp"][:10]
             row["url"] = "https://es.wikipedia.org/wiki/" + final.replace(" ", "_")
+            row["class"] = "P: Spanish Wikipedia page (crowd-sourced)"
             row["depot_field"] = infobox_field(txt, ["dep[oó]sitos?", "cocheras?"])
             row["fleet_field"] = infobox_field(
                 txt, ["flota", "veh[ií]culos", "material"]

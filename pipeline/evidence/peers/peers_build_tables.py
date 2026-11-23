@@ -19,6 +19,7 @@ Feed sizes and hashes are recomputed from the local files when this script runs.
 import csv
 import hashlib
 import os
+import re
 
 ACC = "accessed 2026-11-14"
 RAW = "pipeline/evidence/data_raw/peers/"
@@ -781,7 +782,25 @@ def lessons():
             "One maker and one battery batch. The AFP text counts 148 buses, the 2022 report 149.",
         ],
     ]
-    write("pipeline/evidence/tables/peer_lessons.csv", cols, R)
+    write(
+        "pipeline/evidence/tables/peer_lessons.csv",
+        cols + ["class"],
+        [r + [lesson_tag(r)] for r in R],
+    )
+
+
+def lesson_tag(row):
+    """Evidence tag of one lesson: V (quoted from the cited sources) unless a cell carries a weaker tag."""
+    tags = {"V"}
+    for v in row:
+        tags |= set(re.findall(r"\((V|D|P|A)(?=[:)])", v))
+    w = max(tags, key="VDPA".index)
+    if w == "V":
+        return "V: what_happened is quoted from the cited source(s)"
+    return (
+        "%s: weakest tag written in this row; what_happened is quoted from the cited source(s)"
+        % w
+    )
 
 
 # ---------------------------------------------------------------- assumptions

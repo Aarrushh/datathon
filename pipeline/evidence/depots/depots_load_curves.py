@@ -17,12 +17,22 @@ alternative (kWh per quarter-hour) reading, which would put most points far abov
 """
 
 import csv
+import os
 import sys
 from collections import defaultdict
 
 from openpyxl import load_workbook
 
 DEPOT_WORDS = ("CARABANCHEL", "FUENCARRAL", "ENTREVIAS", "SANCHINARRO", "ELIPA")
+ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
+)
+TAG = "D: summarised from the hourly load curves EMT published with its electricity tender 24/141/2"
+
+
+def project_path(path):
+    """The path of a saved raw copy as written in the tables: from the project root, with /."""
+    return os.path.relpath(os.path.abspath(path), ROOT).replace("\\", "/")
 
 
 def load_powers(path):
@@ -48,6 +58,7 @@ def load_powers(path):
 
 def main():
     curves, powers_path, out_summary, out_hourly = sys.argv[1:5]
+    raw_file = project_path(curves) + "; " + project_path(powers_path)
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     powers = load_powers(powers_path)
     print("supply points in the contracted-power annex:", len(powers))
@@ -147,6 +158,8 @@ def main():
                 "%.0f" % s["sum"],
                 "; ".join("%s=%.0f" % (k, v) for k, v in months),
                 s.get("anomalies", 0),
+                raw_file,
+                TAG,
             ]
         )
         print(
@@ -176,6 +189,8 @@ def main():
                         "%.1f" % (s["hour_sum"][h] / n if n else 0.0),
                         "%.1f" % s["hour_max"][h],
                         n,
+                        raw_file,
+                        TAG,
                     ]
                 )
     with open(out_summary, "w", encoding="utf-8", newline="") as f:
@@ -199,6 +214,8 @@ def main():
                 "raw_sum_value",
                 "raw_max_by_month",
                 "readings_dropped_as_artefacts",
+                "raw_file",
+                "class",
             ]
         )
         w.writerows(rows)
@@ -212,6 +229,8 @@ def main():
                 "raw_mean_value",
                 "raw_max_value",
                 "n_quarter_hours",
+                "raw_file",
+                "class",
             ]
         )
         w.writerows(hourly)

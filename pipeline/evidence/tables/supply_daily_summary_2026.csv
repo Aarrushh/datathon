@@ -1,274 +1,274 @@
-date,lines,sum_line_peaks,bus_hours,network_peak_buses,TipoDiaMo,dow
-2026-01-01,216,770,10903,673,FE,3
-2026-01-02,225,1952,27082,1696,LA,4
-2026-01-03,218,1255,17813,1010,SA,5
-2026-01-04,216,969,13932,852,FE,6
-2026-01-05,225,1946,27095,1694,LA,0
-2026-01-06,216,972,13988,854,FE,1
-2026-01-07,225,1834,26327,1695,LA,2
-2026-01-08,230,2046,28898,1920,LA,3
-2026-01-09,230,2150,29519,1906,LA,4
-2026-01-10,218,1259,17917,1018,SA,5
-2026-01-11,218,1004,14155,858,FE,6
-2026-01-12,232,2073,29081,1919,LA,0
-2026-01-13,232,2074,29076,1918,LA,1
-2026-01-14,232,2070,29023,1914,LA,2
-2026-01-15,232,2065,28884,1907,LA,3
-2026-01-16,230,2150,29537,1910,LA,4
-2026-01-17,218,1252,17794,1008,SA,5
-2026-01-18,219,1006,14099,857,FE,6
-2026-01-19,232,2042,28568,1885,LA,0
-2026-01-20,232,2046,28625,1888,LA,1
-2026-01-21,232,2043,28512,1882,LA,2
-2026-01-22,232,2034,28418,1875,LA,3
-2026-01-23,230,2117,28918,1871,LA,4
-2026-01-24,218,1239,17561,993,SA,5
-2026-01-25,219,1002,13975,851,FE,6
-2026-01-26,232,2044,28546,1885,LA,0
-2026-01-27,232,2043,28559,1889,LA,1
-2026-01-28,232,2034,28313,1868,LA,2
-2026-01-29,232,2030,28385,1869,LA,3
-2026-01-30,230,2108,29094,1863,LA,4
-2026-01-31,218,1249,17697,1003,SA,5
-2026-02-01,218,995,13984,853,FE,6
-2026-02-02,232,2041,28592,1887,LA,0
-2026-02-03,232,2052,28641,1890,LA,1
-2026-02-04,232,2046,28622,1885,LA,2
-2026-02-05,232,2034,28464,1876,LA,3
-2026-02-06,230,2126,29034,1883,LA,4
-2026-02-07,218,1244,17597,998,SA,5
-2026-02-08,219,994,13906,842,FE,6
-2026-02-09,232,2032,28365,1875,LA,0
-2026-02-10,232,2050,28601,1893,LA,1
-2026-02-11,232,2052,28643,1890,LA,2
-2026-02-12,233,2033,28411,1868,LA,3
-2026-02-13,230,2109,28941,1863,LA,4
-2026-02-14,218,1244,17638,993,SA,5
-2026-02-15,218,1003,14015,857,FE,6
-2026-02-16,232,2041,28585,1884,LA,0
-2026-02-17,232,2053,28665,1889,LA,1
-2026-02-18,232,2030,28414,1874,LA,2
-2026-02-19,232,2025,28335,1869,LA,3
-2026-02-20,230,2115,28893,1858,LA,4
-2026-02-21,219,1246,17613,999,SA,5
-2026-02-22,218,986,13848,835,FE,6
-2026-02-23,233,2042,28555,1875,LA,0
-2026-02-24,234,2053,28658,1884,LA,1
-2026-02-25,233,2046,28565,1882,LA,2
-2026-02-26,233,2035,28440,1873,LA,3
-2026-02-27,232,2137,29004,1871,LA,4
-2026-02-28,219,1255,17766,1004,SA,5
-2026-03-01,219,990,13815,843,FE,6
-2026-03-02,233,2052,28627,1888,LA,0
-2026-03-03,233,2053,28603,1887,LA,1
-2026-03-04,233,2043,28596,1882,LA,2
-2026-03-05,233,2033,28414,1874,LA,3
-2026-03-06,232,2131,29099,1882,LA,4
-2026-03-07,221,1269,17927,1014,SA,5
-2026-03-08,220,1007,14148,854,FE,6
-2026-03-09,233,2043,28512,1883,LA,0
-2026-03-10,234,2045,28370,1876,LA,1
-2026-03-11,233,2023,28199,1863,LA,2
-2026-03-12,233,2019,28200,1855,LA,3
-2026-03-13,231,2112,28784,1863,LA,4
-2026-03-14,220,1250,17647,993,SA,5
-2026-03-15,219,993,13888,844,FE,6
-2026-03-16,233,2029,28336,1865,LA,0
-2026-03-17,233,2060,28712,1893,LA,1
-2026-03-18,233,2040,28333,1874,LA,2
-2026-03-19,233,2021,28180,1858,LA,3
-2026-03-20,231,2117,28935,1868,LA,4
-2026-03-21,219,1237,17541,986,SA,5
-2026-03-22,219,992,13826,836,FE,6
-2026-03-23,233,2032,28374,1869,LA,0
-2026-03-24,233,2041,28467,1877,LA,1
-2026-03-25,233,2034,28359,1870,LA,2
-2026-03-26,233,2013,28081,1848,LA,3
-2026-03-27,229,1987,27406,1740,LA,4
-2026-03-28,219,1211,17193,961,SA,5
-2026-03-29,220,968,13578,814,FE,6
-2026-03-30,227,1805,25639,1647,LA,0
-2026-03-31,227,1805,25625,1647,LA,1
-2026-04-01,227,1914,26264,1636,LA,2
-2026-04-02,218,1132,15193,864,FE,3
-2026-04-03,216,1102,14952,864,FE,4
-2026-04-04,218,1176,16640,918,SA,5
-2026-04-05,218,948,13269,801,FE,6
-2026-04-06,225,1861,26358,1702,LA,0
-2026-04-07,232,2041,28390,1886,LA,1
-2026-04-08,232,2030,28309,1870,LA,2
-2026-04-09,232,2038,28421,1875,LA,3
-2026-04-10,230,2131,29088,1880,LA,4
-2026-04-11,218,1263,17952,1011,SA,5
-2026-04-12,218,1014,14225,862,FE,6
-2026-04-13,232,2023,28263,1860,LA,0
-2026-04-14,233,2040,28330,1874,LA,1
-2026-04-15,232,1999,27798,1841,LA,2
-2026-04-16,232,2012,28045,1857,LA,3
-2026-04-17,231,2117,28839,1864,LA,4
-2026-04-18,218,1261,17851,1003,SA,5
-2026-04-19,218,1010,14194,857,FE,6
-2026-04-20,232,2028,28388,1865,LA,0
-2026-04-21,232,2051,28651,1887,LA,1
-2026-04-22,232,2043,28533,1876,LA,2
-2026-04-23,232,2021,28225,1853,LA,3
-2026-04-24,230,2097,28612,1847,LA,4
-2026-04-25,220,1257,17736,994,SA,5
-2026-04-26,219,995,13795,837,FE,6
-2026-04-27,232,2041,28643,1881,LA,0
-2026-04-28,232,2070,28961,1902,LA,1
-2026-04-29,233,2051,28595,1879,LA,2
-2026-04-30,232,2098,28560,1817,LA,3
-2026-05-01,217,1112,15185,872,FE,4
-2026-05-02,217,1111,15147,870,FE,5
-2026-05-03,219,972,13569,819,FE,6
-2026-05-04,232,2026,28337,1862,LA,0
-2026-05-05,232,2042,28590,1877,LA,1
-2026-05-06,232,2029,28359,1864,LA,2
-2026-05-07,232,2043,28537,1879,LA,3
-2026-05-08,230,2109,28774,1850,LA,4
-2026-05-09,219,1252,17687,1001,SA,5
-2026-05-10,218,983,13772,839,FE,6
-2026-05-11,232,2019,28265,1853,LA,0
-2026-05-12,232,2040,28547,1878,LA,1
-2026-05-13,232,2038,28495,1871,LA,2
-2026-05-14,232,2115,28731,1827,LA,3
-2026-05-15,216,1148,15411,896,FE,4
-2026-05-16,218,1270,17975,1010,SA,5
-2026-05-17,219,1019,14261,861,FE,6
-2026-05-18,232,2029,28401,1861,LA,0
-2026-05-19,232,2074,28985,1902,LA,1
-2026-05-20,232,2001,28009,1837,LA,2
-2026-05-21,232,1998,27963,1836,LA,3
-2026-05-22,231,2100,28679,1847,LA,4
-2026-05-23,218,1253,17824,1004,SA,5
-2026-05-24,218,1000,14002,850,FE,6
-2026-05-25,232,2019,28210,1843,LA,0
-2026-05-26,232,2021,28311,1860,LA,1
-2026-05-27,232,2007,28062,1847,LA,2
-2026-05-28,232,2020,28140,1857,LA,3
-2026-05-29,230,2055,28090,1803,LA,4
-2026-05-30,218,1241,17536,980,SA,5
-2026-05-31,218,990,13823,833,FE,6
-2026-06-01,232,1966,27414,1794,LA,0
-2026-06-02,232,1986,27653,1829,LA,1
-2026-06-03,232,1971,27396,1801,LA,2
-2026-06-04,232,2049,28336,1859,LA,3
-2026-06-05,230,2094,28579,1824,LA,4
-2026-06-06,219,1315,18010,1035,SA,5
-2026-06-07,217,1021,14262,866,FE,6
-2026-06-08,232,2041,28659,1863,LA,0
-2026-06-09,232,2032,28631,1865,LA,1
-2026-06-10,232,1992,27929,1824,LA,2
-2026-06-11,232,1969,27664,1804,LA,3
-2026-06-12,230,2045,28028,1793,LA,4
-2026-06-13,218,1230,17316,971,SA,5
-2026-06-14,218,966,13524,816,FE,6
-2026-06-15,232,1945,27396,1781,LA,0
-2026-06-16,232,1955,27475,1791,LA,1
-2026-06-17,232,1956,27514,1792,LA,2
-2026-06-18,232,1949,27388,1785,LA,3
-2026-06-19,230,2025,27902,1775,LA,4
-2026-06-20,218,1203,17024,945,SA,5
-2026-06-21,218,961,13495,819,FE,6
-2026-06-22,232,1875,26584,1708,LA,0
-2026-06-23,232,1856,26334,1696,LA,1
-2026-06-24,232,1870,26463,1702,LA,2
-2026-06-25,232,1845,26055,1675,LA,3
-2026-06-26,230,1938,26803,1686,LA,4
-2026-06-27,220,1198,16839,930,SA,5
-2026-06-28,218,955,13309,799,FE,6
-2026-06-29,232,1851,26272,1684,LA,0
-2026-06-30,232,1854,26347,1689,LA,1
-2026-07-01,232,1776,25142,1600,LA,2
-2026-07-02,232,1788,25225,1612,LA,3
-2026-07-03,230,1863,25576,1598,LA,4
-2026-07-04,218,1160,16011,883,SA,5
-2026-07-05,218,944,13121,793,FE,6
-2026-07-06,232,1777,25117,1613,LA,0
-2026-07-07,232,1803,25429,1635,LA,1
-2026-07-08,233,1802,25356,1620,LA,2
-2026-07-09,233,1798,25146,1616,LA,3
-2026-07-10,231,1874,25409,1618,LA,4
-2026-07-11,219,1059,14649,788,SA,5
-2026-07-12,218,878,12088,724,FE,6
-2026-07-13,232,1588,22599,1422,LA,0
-2026-07-14,232,1600,22731,1440,LA,1
-2026-07-15,228,1590,22710,1425,LA,2
-2026-07-16,228,1573,22314,1405,LA,3
-2026-07-17,226,1655,22728,1411,LA,4
-2026-07-18,219,1072,15065,811,SA,5
-2026-07-19,218,871,11998,705,FE,6
-2026-07-20,227,1529,21786,1352,LA,0
-2026-07-21,227,1545,22164,1380,LA,1
-2026-07-22,227,1538,22109,1360,LA,2
-2026-07-23,227,1545,22117,1368,LA,3
-2026-07-24,225,1588,22601,1386,LA,4
-2026-07-25,218,1052,14858,813,SA,5
-2026-07-26,218,869,12114,715,FE,6
-2026-07-27,227,1536,22101,1374,LA,0
-2026-07-28,227,1550,22278,1389,LA,1
-2026-07-29,227,1555,22195,1386,LA,2
-2026-07-30,227,1552,22199,1383,LA,3
-2026-07-31,225,1584,22343,1388,LA,4
-2026-08-01,219,892,12764,675,SA,5
-2026-08-02,220,756,10621,605,FE,6
-2026-08-03,229,1236,18358,1075,LA,0
-2026-08-04,229,1248,18565,1086,LA,1
-2026-08-05,229,1247,18545,1087,LA,2
-2026-08-06,229,1236,18351,1074,LA,3
-2026-08-07,227,1256,18490,1062,LA,4
-2026-08-08,220,896,12811,676,SA,5
-2026-08-09,220,749,10588,606,FE,6
-2026-08-10,227,1207,17915,1034,LA,0
-2026-08-11,227,1218,18085,1051,LA,1
-2026-08-12,227,1187,17595,1019,LA,2
-2026-08-13,227,1198,17734,1031,LA,3
-2026-08-14,225,1277,18437,1057,LA,4
-2026-08-15,218,824,11161,607,FE,5
-2026-08-16,220,775,11023,629,FE,6
-2026-08-17,229,1199,17806,1037,LA,0
-2026-08-18,229,1211,17939,1039,LA,1
-2026-08-19,230,1206,17808,1032,LA,2
-2026-08-20,229,1188,17557,1020,LA,3
-2026-08-21,227,1222,17920,1023,LA,4
-2026-08-22,221,901,12909,673,SA,5
-2026-08-23,222,751,10558,599,FE,6
-2026-08-24,229,1217,17997,1047,LA,0
-2026-08-25,229,1215,18090,1054,LA,1
-2026-08-26,229,1246,18544,1088,LA,2
-2026-08-27,229,1242,18506,1081,LA,3
-2026-08-28,227,1287,18969,1094,LA,4
-2026-08-29,219,914,13146,699,SA,5
-2026-08-30,219,789,11130,640,FE,6
-2026-08-31,228,1235,18319,1075,LA,0
-2026-09-01,232,1284,18833,1124,LA,1
-2026-09-02,232,1603,22969,1443,LA,2
-2026-09-03,232,1601,22922,1441,LA,3
-2026-09-04,230,1643,23273,1450,LA,4
-2026-09-05,218,1077,15392,851,SA,5
-2026-09-06,218,909,12668,756,FE,6
-2026-09-07,232,1701,24077,1533,LA,0
-2026-09-08,232,1734,24394,1568,LA,1
-2026-09-09,232,1710,24058,1540,LA,2
-2026-09-10,232,1723,24219,1549,LA,3
-2026-09-11,235,1829,24847,1563,LA,4
-2026-09-12,223,1239,17307,977,SA,5
-2026-09-13,223,1028,14226,867,FE,6
-2026-09-14,233,1924,26699,1727,LA,0
-2026-09-15,232,1933,27083,1762,LA,1
-2026-09-16,233,1917,26858,1743,LA,2
-2026-09-17,232,1996,27933,1830,LA,3
-2026-09-18,232,2090,28484,1817,LA,4
-2026-09-19,220,1249,17530,978,SA,5
-2026-09-20,220,987,13682,824,FE,6
-2026-09-21,232,1999,27910,1831,LA,0
-2026-09-22,232,2003,28066,1838,LA,1
-2026-09-23,232,1992,27844,1829,LA,2
-2026-09-24,232,1993,27830,1827,LA,3
-2026-09-25,231,2083,28372,1821,LA,4
-2026-09-26,220,1257,17735,995,SA,5
-2026-09-27,220,1016,14168,862,FE,6
-2026-09-28,232,1999,27942,1834,LA,0
-2026-09-29,233,2023,28130,1855,LA,1
-2026-09-30,232,1998,27902,1837,LA,2
+date,lines,sum_line_peaks,bus_hours,network_peak_buses,TipoDiaMo,dow,raw_file,class
+2026-01-01,216,770,10903,673,FE,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-02,225,1952,27082,1696,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-03,218,1255,17813,1010,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-04,216,969,13932,852,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-05,225,1946,27095,1694,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-06,216,972,13988,854,FE,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-07,225,1834,26327,1695,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-08,230,2046,28898,1920,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-09,230,2150,29519,1906,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-10,218,1259,17917,1018,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-11,218,1004,14155,858,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-12,232,2073,29081,1919,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-13,232,2074,29076,1918,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-14,232,2070,29023,1914,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-15,232,2065,28884,1907,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-16,230,2150,29537,1910,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-17,218,1252,17794,1008,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-18,219,1006,14099,857,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-19,232,2042,28568,1885,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-20,232,2046,28625,1888,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-21,232,2043,28512,1882,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-22,232,2034,28418,1875,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-23,230,2117,28918,1871,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-24,218,1239,17561,993,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-25,219,1002,13975,851,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-26,232,2044,28546,1885,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-27,232,2043,28559,1889,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-28,232,2034,28313,1868,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-29,232,2030,28385,1869,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-30,230,2108,29094,1863,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-01-31,218,1249,17697,1003,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-01,218,995,13984,853,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-02,232,2041,28592,1887,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-03,232,2052,28641,1890,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-04,232,2046,28622,1885,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-05,232,2034,28464,1876,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-06,230,2126,29034,1883,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-07,218,1244,17597,998,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-08,219,994,13906,842,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-09,232,2032,28365,1875,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-10,232,2050,28601,1893,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-11,232,2052,28643,1890,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-12,233,2033,28411,1868,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-13,230,2109,28941,1863,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-14,218,1244,17638,993,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-15,218,1003,14015,857,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-16,232,2041,28585,1884,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-17,232,2053,28665,1889,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-18,232,2030,28414,1874,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-19,232,2025,28335,1869,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-20,230,2115,28893,1858,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-21,219,1246,17613,999,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-22,218,986,13848,835,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-23,233,2042,28555,1875,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-24,234,2053,28658,1884,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-25,233,2046,28565,1882,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-26,233,2035,28440,1873,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-27,232,2137,29004,1871,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-02-28,219,1255,17766,1004,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-01,219,990,13815,843,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-02,233,2052,28627,1888,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-03,233,2053,28603,1887,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-04,233,2043,28596,1882,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-05,233,2033,28414,1874,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-06,232,2131,29099,1882,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-07,221,1269,17927,1014,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-08,220,1007,14148,854,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-09,233,2043,28512,1883,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-10,234,2045,28370,1876,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-11,233,2023,28199,1863,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-12,233,2019,28200,1855,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-13,231,2112,28784,1863,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-14,220,1250,17647,993,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-15,219,993,13888,844,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-16,233,2029,28336,1865,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-17,233,2060,28712,1893,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-18,233,2040,28333,1874,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-19,233,2021,28180,1858,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-20,231,2117,28935,1868,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-21,219,1237,17541,986,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-22,219,992,13826,836,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-23,233,2032,28374,1869,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-24,233,2041,28467,1877,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-25,233,2034,28359,1870,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-26,233,2013,28081,1848,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-27,229,1987,27406,1740,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-28,219,1211,17193,961,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-29,220,968,13578,814,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-30,227,1805,25639,1647,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-03-31,227,1805,25625,1647,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-01,227,1914,26264,1636,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-02,218,1132,15193,864,FE,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-03,216,1102,14952,864,FE,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-04,218,1176,16640,918,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-05,218,948,13269,801,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-06,225,1861,26358,1702,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-07,232,2041,28390,1886,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-08,232,2030,28309,1870,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-09,232,2038,28421,1875,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-10,230,2131,29088,1880,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-11,218,1263,17952,1011,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-12,218,1014,14225,862,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-13,232,2023,28263,1860,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-14,233,2040,28330,1874,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-15,232,1999,27798,1841,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-16,232,2012,28045,1857,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-17,231,2117,28839,1864,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-18,218,1261,17851,1003,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-19,218,1010,14194,857,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-20,232,2028,28388,1865,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-21,232,2051,28651,1887,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-22,232,2043,28533,1876,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-23,232,2021,28225,1853,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-24,230,2097,28612,1847,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-25,220,1257,17736,994,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-26,219,995,13795,837,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-27,232,2041,28643,1881,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-28,232,2070,28961,1902,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-29,233,2051,28595,1879,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-04-30,232,2098,28560,1817,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-01,217,1112,15185,872,FE,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-02,217,1111,15147,870,FE,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-03,219,972,13569,819,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-04,232,2026,28337,1862,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-05,232,2042,28590,1877,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-06,232,2029,28359,1864,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-07,232,2043,28537,1879,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-08,230,2109,28774,1850,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-09,219,1252,17687,1001,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-10,218,983,13772,839,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-11,232,2019,28265,1853,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-12,232,2040,28547,1878,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-13,232,2038,28495,1871,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-14,232,2115,28731,1827,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-15,216,1148,15411,896,FE,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-16,218,1270,17975,1010,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-17,219,1019,14261,861,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-18,232,2029,28401,1861,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-19,232,2074,28985,1902,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-20,232,2001,28009,1837,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-21,232,1998,27963,1836,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-22,231,2100,28679,1847,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-23,218,1253,17824,1004,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-24,218,1000,14002,850,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-25,232,2019,28210,1843,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-26,232,2021,28311,1860,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-27,232,2007,28062,1847,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-28,232,2020,28140,1857,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-29,230,2055,28090,1803,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-30,218,1241,17536,980,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-05-31,218,990,13823,833,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-01,232,1966,27414,1794,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-02,232,1986,27653,1829,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-03,232,1971,27396,1801,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-04,232,2049,28336,1859,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-05,230,2094,28579,1824,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-06,219,1315,18010,1035,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-07,217,1021,14262,866,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-08,232,2041,28659,1863,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-09,232,2032,28631,1865,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-10,232,1992,27929,1824,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-11,232,1969,27664,1804,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-12,230,2045,28028,1793,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-13,218,1230,17316,971,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-14,218,966,13524,816,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-15,232,1945,27396,1781,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-16,232,1955,27475,1791,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-17,232,1956,27514,1792,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-18,232,1949,27388,1785,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-19,230,2025,27902,1775,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-20,218,1203,17024,945,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-21,218,961,13495,819,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-22,232,1875,26584,1708,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-23,232,1856,26334,1696,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-24,232,1870,26463,1702,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-25,232,1845,26055,1675,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-26,230,1938,26803,1686,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-27,220,1198,16839,930,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-28,218,955,13309,799,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-29,232,1851,26272,1684,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-06-30,232,1854,26347,1689,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-01,232,1776,25142,1600,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-02,232,1788,25225,1612,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-03,230,1863,25576,1598,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-04,218,1160,16011,883,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-05,218,944,13121,793,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-06,232,1777,25117,1613,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-07,232,1803,25429,1635,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-08,233,1802,25356,1620,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-09,233,1798,25146,1616,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-10,231,1874,25409,1618,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-11,219,1059,14649,788,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-12,218,878,12088,724,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-13,232,1588,22599,1422,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-14,232,1600,22731,1440,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-15,228,1590,22710,1425,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-16,228,1573,22314,1405,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-17,226,1655,22728,1411,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-18,219,1072,15065,811,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-19,218,871,11998,705,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-20,227,1529,21786,1352,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-21,227,1545,22164,1380,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-22,227,1538,22109,1360,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-23,227,1545,22117,1368,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-24,225,1588,22601,1386,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-25,218,1052,14858,813,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-26,218,869,12114,715,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-27,227,1536,22101,1374,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-28,227,1550,22278,1389,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-29,227,1555,22195,1386,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-30,227,1552,22199,1383,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-07-31,225,1584,22343,1388,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-01,219,892,12764,675,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-02,220,756,10621,605,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-03,229,1236,18358,1075,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-04,229,1248,18565,1086,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-05,229,1247,18545,1087,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-06,229,1236,18351,1074,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-07,227,1256,18490,1062,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-08,220,896,12811,676,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-09,220,749,10588,606,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-10,227,1207,17915,1034,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-11,227,1218,18085,1051,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-12,227,1187,17595,1019,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-13,227,1198,17734,1031,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-14,225,1277,18437,1057,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-15,218,824,11161,607,FE,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-16,220,775,11023,629,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-17,229,1199,17806,1037,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-18,229,1211,17939,1039,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-19,230,1206,17808,1032,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-20,229,1188,17557,1020,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-21,227,1222,17920,1023,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-22,221,901,12909,673,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-23,222,751,10558,599,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-24,229,1217,17997,1047,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-25,229,1215,18090,1054,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-26,229,1246,18544,1088,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-27,229,1242,18506,1081,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-28,227,1287,18969,1094,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-29,219,914,13146,699,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-30,219,789,11130,640,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-08-31,228,1235,18319,1075,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-01,232,1284,18833,1124,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-02,232,1603,22969,1443,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-03,232,1601,22922,1441,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-04,230,1643,23273,1450,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-05,218,1077,15392,851,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-06,218,909,12668,756,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-07,232,1701,24077,1533,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-08,232,1734,24394,1568,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-09,232,1710,24058,1540,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-10,232,1723,24219,1549,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-11,235,1829,24847,1563,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-12,223,1239,17307,977,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-13,223,1028,14226,867,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-14,233,1924,26699,1727,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-15,232,1933,27083,1762,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-16,233,1917,26858,1743,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-17,232,1996,27933,1830,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-18,232,2090,28484,1817,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-19,220,1249,17530,978,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-20,220,987,13682,824,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-21,232,1999,27910,1831,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-22,232,2003,28066,1838,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-23,232,1992,27844,1829,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-24,232,1993,27830,1827,LA,3,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-25,231,2083,28372,1821,LA,4,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-26,220,1257,17735,995,SA,5,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-27,220,1016,14168,862,FE,6,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-28,232,1999,27942,1834,LA,0,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-29,233,2023,28130,1855,LA,1,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file
+2026-09-30,232,1998,27902,1837,LA,2,pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: daily totals computed from EMT's 2026 bus supply file

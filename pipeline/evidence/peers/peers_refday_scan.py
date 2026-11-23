@@ -12,12 +12,17 @@ The zip is read as data only. stop_times is not read (no km here: that is M17 in
 import csv
 import datetime as dt
 import io
+import os
 import sys
 import zipfile
 from collections import defaultdict
 
 csv.field_size_limit(10**9)
 DOW = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
+)
+TAG = "D: counted from the city's GTFS feed"
 
 
 def open_text(zf, name):
@@ -31,6 +36,7 @@ def d(s):
 def main():
     city, path, out_csv = sys.argv[1], sys.argv[2], sys.argv[3]
     max_days = int(sys.argv[4]) if len(sys.argv) > 4 else 75
+    raw_file = os.path.relpath(os.path.abspath(path), ROOT).replace("\\", "/")
     zf = zipfile.ZipFile(path)
     names = set(zf.namelist())
 
@@ -98,6 +104,8 @@ def main():
                     key[1],
                     trips[key],
                     len(routes[key]),
+                    raw_file,
+                    TAG,
                 ]
             )
         day += dt.timedelta(days=1)
@@ -114,6 +122,8 @@ def main():
                 "route_type",
                 "n_trips",
                 "n_routes",
+                "raw_file",
+                "class",
             ]
         )
         w.writerows(rows)
