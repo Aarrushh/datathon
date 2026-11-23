@@ -41,6 +41,9 @@ HAND = PIPE / "analysis" / "handoff"
 SIMDIR = HAND / "sim"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
+if "--levels" in sys.argv:  # the page in three levels (T-039), built beside the current page
+    TEMPLATE = Path(__file__).with_name("template_levels.html")
+    OUT = PIPE / "output" / "Madrid_Simulation_levels.html"
 
 SETTINGS = load_settings()
 STD, ART = SETTINGS["BUS_TYPES"]["std12"], SETTINGS["BUS_TYPES"]["art18"]
