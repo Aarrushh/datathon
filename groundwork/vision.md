@@ -33,7 +33,7 @@ Today, without this plan: at the end of 2025, 462 of EMT's 2,210 buses were zero
 | SC-03 | G-02 | All checks pass | Gate verdicts and the cross-checks between the four files | 4 of 4 gates pass and 0 checks fail |
 | SC-04 | G-02 | A person has checked that each notebook answers the hypothesis it was testing | Named sign-off per notebook | 4 of 4 notebooks signed off by 1 person each |
 | SC-05 | G-02 | A failed assumption is fixed or replaced, then retested | Number of entries marked "tested-fails" in the assumptions register | 0 failing assumptions (on 2026-11-16: 1) |
-| SC-06 | G-03 | The page opens on a black outline of the whole city map, then brings in the title text | Open the HTML file and look at the first screen | Pass: the first thing shown is the city outline, followed by the title text, before any data |
+| SC-06 | G-03 | The page opens on one bus, then brings in the title text (changed by D-044; before: a black outline of the whole city) | Open the HTML file and look at the first screen | Pass: the first thing shown is one bus on its route with its battery level, followed by the title text, before any other data |
 | SC-07 | G-03 | Each topic (lines, depots, the plan, benchmark) is introduced with "how we got it" (the notebook) and "what we found" (the file) | Count of topics introduced with both parts | 4 of 4 topics introduced with both parts |
 | SC-08 | G-03 | The page explains how the topics connect to each other | Count of topics shown connected to at least one other | 4 of 4 topics shown connected |
 | SC-09 | G-03 | After the explanation, the simulation runs the city from 2026 to 2035, day through night | Years and hours covered by the simulation | All 10 years (2026-2035) and a full 24-hour day are shown |
@@ -49,6 +49,10 @@ Today, without this plan: at the end of 2025, 462 of EMT's 2,210 buses were zero
 | SC-19 | G-04 | The cost of moving buses during depot works is known | Extra empty km during works, priced per km, plus any extra buses | Pass: the report states the euro cost of the extra empty km |
 | SC-20 | G-05 | The first thesis step runs on another city with only the city's inputs swapped: the lines step and the test "can every line last the day on a night charge" | Count of other cities where both run | 1 other city |
 | SC-21 | G-05 | A recipe lists exactly which inputs a city must supply to run the depot and cost steps | Checklist of city-specific inputs, shown in a notebook or the report | Pass: the checklist names every city-specific input used for Madrid's depot and cost steps |
+| SC-22 | G-03 | One bus can be followed through its day and through the years (D-044) | Pick one bus (one duty of one line) on the page and move the year control | All 10 years (2026-2035) show that bus's technology, depot and battery level at the end of its day |
+| SC-23 | G-03 | The page has three levels the viewer can move between: bus, depot, city (D-044) | Count of levels reachable by zooming out from the bus, and back | 3 of 3 levels |
+| SC-24 | G-03 | The problem is shown as small questions, stepped through like slides (D-044) | Count of chapters reached with the arrow keys, each showing one question, its answer, and the notebook section and file it comes from | 5 of 5 chapters |
+| SC-25 | G-02, G-03 | The same small questions are visible in the notebooks (D-044) | Number of the five notebooks with no chart saved in their outputs | 0 notebooks without a chart (on 2026-11-23: 3, NB1, NB2a and NB2b) |
 
 ## Non-goals
 | ID | Non-goal | Why |

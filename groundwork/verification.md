@@ -27,12 +27,13 @@ Automated:  yes | no. Every feature needs at least one "yes".
 | V-12 | F-12, SC-02, SC-05 | data-contract | The register has 0 open and 0 failing entries, no repeated ID, and every tested entry names the script, notebook or file that tested it | `python pipeline/checks/check_register.py` | yes |
 | V-13 | F-13, SC-04 | data-contract | The sign-off record lists 4 of 4 notebooks, each with one named person and the hypothesis the notebook answers | `python pipeline/checks/check_signoff.py` | yes |
 | V-14 | F-14, SC-01 | data-contract | The brief checklist holds every requirement for each of the 5 deliverables, and 100 % are marked met | `python pipeline/checks/check_brief_checklist.py` | yes |
-| V-15 | F-15, SC-06, SC-07, SC-08, SC-09, SC-10 | screenshot | A script opens the HTML file and saves a picture of the opening outline and title, each of the four topic introductions, the view of how the topics connect, the simulation in 2026 and in 2035 by day and by night, and the brief's four required views | `python pipeline/checks/shoot_page.py` | yes |
+| V-15 | F-15, SC-06, SC-07, SC-08, SC-09, SC-10, SC-22, SC-23, SC-24 | screenshot | A script opens the HTML file and saves a picture of the opening bus and title, the same bus in 2026, in its conversion year and in 2035, the depot level at night, the city level in 2026 and in 2035 by day and by night, each of the five chapters, the view of how the topics connect, and the brief's four required views | `python pipeline/checks/shoot_page.py` | yes |
 | V-16 | F-15, F-16, F-17 | golden-output | Every number shown in the story page, the report and the pitch equals the value in the four files or the analysis tables | `python pipeline/checks/check_numbers_shown.py` | yes |
 | V-17 | F-16 | data-contract | The report PDF is produced by a script, its body is 3 to 5 pages before the annexes, and it has every section the brief lists | `python pipeline/checks/check_report.py` | yes |
 | V-18 | F-18 | data-contract | The new-person test record exists, with the person's name, the date and a yes or no on each of the 6 points | `python pipeline/checks/check_new_person_test.py` | yes |
 | V-19 | F-18, SC-11 | manual | 1 person who has never seen the project goes through the presentation and explains 6 of 6 points | - | no |
 | V-20 | F-19 | smoke-run | On a fresh copy of the repository, the packages install from the requirements file and the one rebuild command runs every step in order without error | `python pipeline/run/rebuild_all.py` | yes |
+| V-21 | F-02, F-03, F-04, SC-25 | unit-test | Each of the five executed notebooks has at least one chart saved in its outputs | `python pipeline/run/tool.py pytest pipeline/tests/test_notebook_charts.py -q` | yes |
 
 ## Verify command
 <!--
