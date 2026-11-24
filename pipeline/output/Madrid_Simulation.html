@@ -216,6 +216,17 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 .steps li:before{counter-increment:st;content:counter(st);display:inline-grid;place-items:center;width:20px;height:20px;margin-right:9px;border-radius:50%;background:#1F8A4C;color:#07101C;font:700 12px/1 var(--f-body)}
 .ticks li:before{content:"\2713";color:#35c27a;font-weight:700;margin-right:9px}
 .ticks li.no:before{content:"\2717";color:#ff6b5e}
+.ticks li[data-u]:not(.on){display:none}
+/* bars paired with a sentence (D-063): each row appears with its step and can leave with a later one */
+.bars{list-style:none;margin:14px 0 0;padding:0;width:min(520px,44vw)}
+.bars li{max-height:0;opacity:0;overflow:hidden;transition:opacity .5s,max-height .5s}
+.bars li.on{max-height:96px;opacity:1;padding:6px 0}
+.bars li span{display:flex;justify-content:space-between;gap:14px;font:600 clamp(15px,1.3vw,20px)/1.25 var(--f-serif,Georgia,serif);color:var(--cap,#fff)}
+.bars li i{display:block;height:13px;margin-top:5px;border-radius:7px;background:var(--accent,#1F8A4C);width:0;transition:width 1.1s .25s}
+.bars li.on i{width:var(--w)}
+.bars li.gas i{background:#B0703C}
+.bars li.grey i{background:#9A9384}
+.bars li.two i{width:100%;background:linear-gradient(to right,var(--accent,#1F8A4C) var(--w),#CFC5AF var(--w))}
 .g-cap{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);width:min(880px,58vw);text-align:center;font:600 clamp(18px,1.65vw,25px)/1.35 var(--f-body);color:#fff;background:rgba(7,12,20,.72);border-radius:12px;padding:10px 18px;pointer-events:none}
 .g-cap.in{animation:capin .5s ease}
 @keyframes capin{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
@@ -337,7 +348,15 @@ details.more>p{margin-top:6px}
       <p class="beat">2030: 843 thousand tonnes avoided. 2032: 746. Today's pace: 564.</p>
       <p class="beat">But 2030 needs 483 new buses in one year. EMT's best year is 382.</p>
       <p class="beat">At 382 a year, the last gas bus leaves in 2032.</p>
+      <p class="beat">EMT's own target is 2033. Its record pace gets there a year sooner.</p>
       <p class="beat">Our answer: 2032. The earliest date EMT can really reach, for the same money.</p>
+      <ul class="bars">
+        <li data-b="6" data-u="6" style="--w:100%"><span>2030<b>843 kt of CO2 avoided</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:89%"><span>2032<b>746 kt</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="grey" style="--w:67%"><span>Today's pace<b>564 kt</b></span><i></i></li>
+        <li data-b="7" data-u="9" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
+        <li data-b="7" data-u="9" style="--w:79%"><span>EMT's best year<b>382 buses</b></span><i></i></li>
+      </ul>
     </article>
     <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="9" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
@@ -381,13 +400,24 @@ details.more>p{margin-top:6px}
       <p class="beat">1,869 EUR a tonne, against 2,475.</p>
       <p class="beat">Against 2030: a highest year of 282 M EUR, not 349.</p>
       <p class="beat">And 75 M EUR of gas buses scrapped early, not 110.</p>
+      <p class="beat">It also runs cheaper: 85 M EUR a year today, 44 once all electric.</p>
+      <p class="beat">By 2035 that is 278 M EUR of energy and maintenance saved.</p>
+      <p class="beat">Does electric pay for itself? Not fully: running costs repay 72 % of each bus's extra price.</p>
+      <p class="beat">The hard part is the cash: the highest year is 5.3 times what EMT invested in 2025.</p>
       <ul class="ticks plain">
-        <li data-b="0">Buses 1,254 M EUR</li>
-        <li data-b="0">Depot works 69 M EUR</li>
-        <li data-b="0">Chargers 68 M EUR</li>
-        <li data-b="0">Grid 3.8 M EUR</li>
+        <li data-b="0" data-u="5">Buses 1,254 M EUR</li>
+        <li data-b="0" data-u="5">Depot works 69 M EUR</li>
+        <li data-b="0" data-u="5">Chargers 68 M EUR</li>
+        <li data-b="0" data-u="5">Grid 3.8 M EUR</li>
       </ul>
-      <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · 2030 avoids 843 thousand tonnes at 1,654 EUR a tonne</p>
+      <ul class="bars">
+        <li data-b="6" data-u="7" class="gas" style="--w:100%"><span>Today's fleet, energy and maintenance<b>85 M EUR a year</b></span><i></i></li>
+        <li data-b="6" data-u="7" style="--w:52%"><span>All electric<b>44 M EUR a year</b></span><i></i></li>
+        <li data-b="8" data-u="8" class="two" style="--w:72%"><span>Extra price of an electric bus: 324 k EUR<b>repaid: 234 k EUR</b></span><i></i></li>
+        <li data-b="9" class="grey" style="--w:19%"><span>EMT invested in 2025<b>52.7 M EUR</b></span><i></i></li>
+        <li data-b="9" class="gas" style="--w:100%"><span>Highest year of the plan<b>282 M EUR</b></span><i></i></li>
+      </ul>
+      <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · running costs: client_questions.py, sourced prices, maintenance from one study · 2030 avoids 843 thousand tonnes at 1,654 EUR a tonne</p>
     </article>
     <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
       <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
@@ -428,11 +458,13 @@ details.more>p{margin-top:6px}
       <p class="beat">Tender 382 electric buses a year, until 2032.</p>
       <p class="beat">Run managed charging from the first converted depot.</p>
       <p class="beat">Re-cut the timetable with the 17 reserve buses.</p>
+      <p class="beat">And agree the funding plan: who pays for a year 5.3 times today's investment.</p>
       <ol class="steps">
         <li data-b="1">The grid: Fuencarral, Entrevías, Sanchinarro</li>
         <li data-b="2">The buses: 382 a year</li>
         <li data-b="3">The software: managed charging</li>
         <li data-b="4">The timetable: the re-cut</li>
+        <li data-b="5">The money: the funding plan</li>
       </ol>
     </article>
     <article id="ch-8" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
@@ -441,6 +473,33 @@ details.more>p{margin-top:6px}
       <p class="beat">Zero-emission by 2032.</p>
       <p class="beat" data-level="city" data-explore="1">Your turn.</p>
       <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
+    </article>
+    <article id="ch-9" data-title="Questions" data-level="city" data-year="last" data-hour="12" data-play="day" hidden>
+      <p class="eyebrow">If you ask</p>
+      <h2>The questions behind the numbers</h2>
+      <p class="beat">The questions you may ask.</p>
+      <p class="beat">Is the CO2 figure fair? It is on the low side.</p>
+      <p class="beat">It counts the tailpipe only. The gas supply chain adds 20 %; making batteries takes some back.</p>
+      <p class="beat">Cleaner air? It will matter more: from 2030 the NO2 limit halves, and Madrid is above it.</p>
+      <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR, after 2035.</p>
+      <p class="beat">What could go wrong? Four things, each with an owner.</p>
+      <p class="beat">Not covered: staff training, a night without power, the resale of gas buses.</p>
+      <ul class="bars">
+        <li data-b="1" data-u="2" class="grey" style="--w:85%"><span>CO2 avoided, as reported<b>746 kt</b></span><i></i></li>
+        <li data-b="1" data-u="2" style="--w:100%"><span>With the gas chain and the batteries<b>841 to 875 kt</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="grey" style="--w:100%"><span>NO2 limit today<b>40</b></span><i></i></li>
+        <li data-b="3" data-u="3" style="--w:50%"><span>NO2 limit from 2030<b>20</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="gas" style="--w:80%"><span>Madrid's highest station, 2025<b>32</b></span><i></i></li>
+        <li data-b="4" data-u="4" class="grey" style="--w:100%"><span>Bus life<b>12 years</b></span><i></i></li>
+        <li data-b="4" data-u="4" style="--w:83%"><span>Battery warranty<b>10 years</b></span><i></i></li>
+      </ul>
+      <ul class="ticks plain">
+        <li data-b="5" data-u="5" class="no">The grid: each year late delays three depots a year</li>
+        <li data-b="5" data-u="5" class="no">Deliveries: at 300 a year, 2033</li>
+        <li data-b="5" data-u="5" class="no">The bus price: 10 % is 125 M EUR</li>
+        <li data-b="5" data-u="5" class="no">The funding: 5.3 times today's investment in one year</li>
+      </ul>
+      <p class="src">How we got it: client_questions.py on sourced inputs (client_questions_inputs.csv) · the gas chain is the EU default for CNG, battery making is IVL's range, NO2 is Madrid's own report and Directive (EU) 2024/2881 · prices and maintenance are proxies · per-bus figures use EMT's published km</p>
     </article>
   </div>
 
@@ -790,7 +849,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 24 November 2026, 21:02 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 24 November 2026, 23:42 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1524,7 +1583,7 @@ function setBeat(i) {
     apply(CH[b.ci].dataset, true);
     BEATS.forEach((q) => { if (q.ci === b.ci && q.bi <= b.bi) apply(q.p.dataset, false); });
   }
-  Array.prototype.forEach.call(CH[b.ci].querySelectorAll('li[data-b]'), (li) => li.classList.toggle('on', +li.dataset.b <= b.bi));
+  Array.prototype.forEach.call(CH[b.ci].querySelectorAll('li[data-b]'), (li) => li.classList.toggle('on', +li.dataset.b <= b.bi && (li.dataset.u === undefined || b.bi <= +li.dataset.u)));
   const cap = $('#cap'), chap = CH[b.ci].dataset.title; cap.innerHTML = (chap ? '<small>' + chap + '</small>' : '') + b.p.innerHTML; cap.classList.remove('in'); void cap.offsetWidth; cap.classList.add('in');
   SEG.forEach((g, k) => { g.el.classList.toggle('cur', k === b.ci); g.f.style.width = (k < b.ci ? 100 : k > b.ci ? 0 : (b.bi + 1) / g.n * 100) + '%'; });
   $('#v-name').textContent = CH[b.ci].dataset.title || '';

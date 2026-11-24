@@ -409,6 +409,18 @@ VALUES = [
         "V",
         "The highest station in 2025 (Plaza Elíptica).",
     ),
+    (
+        "eu_no2_limit_2030_ug_m3",
+        "directive_2024_2881_annex1.txt",
+        "2024-11-20",
+        "18 times per calendar year Calendar year 20 μg/m3",
+        r"Calendar year (\d+) μg/m3",
+        EN,
+        "ug NO2 per m3, yearly mean",
+        1,
+        "V",
+        "The EU limit that applies from 1 January 2030.",
+    ),
 ]
 
 

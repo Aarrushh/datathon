@@ -1,0 +1,6 @@
+Source: Directive (EU) 2024/2881 on ambient air quality and cleaner air for Europe, Annex I, Section 1, Table 1
+URL: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202402881
+Read on: 2026-11-24, in a web browser, text copied from the page.
+Text as read:
+Table 1 – Limit values for the protection of human health to be attained by 1 January 2030
+Nitrogen dioxide (NO2) 1 hour 200 μg/m3 not to be exceeded more than 3 times per calendar year 1 day 50 μg/m3 not to be exceeded more than 18 times per calendar year Calendar year 20 μg/m3

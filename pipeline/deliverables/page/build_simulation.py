@@ -171,6 +171,31 @@ paths_2032 = {
     str(r["path"]).split(" ")[0]: r for r in table(HAND / "path_2032_summary.csv")
 }
 path_s0, path_ours, path_s1 = paths_2032["S0"], paths_2032["2032"], paths_2032["S1"]
+# what a client asks beyond capex (D-063): the answers of client_questions.py, by item and path
+ASKED = {
+    (r["item"], r["path"]): r["value"] for r in table(HAND / "client_questions.csv")
+}
+
+
+def asked(item, path="all"):
+    return float(ASKED[item, path])
+
+
+# the slower delivery pace named among the risks: the next one below EMT's best year in the test
+SLOW_RATE = max(
+    int(k.split("_")[4])
+    for k, p in ASKED
+    if k.startswith("last_cng_year_at_")
+    and asked(k) > asked("emt_own_target_year") - 1
+    and asked(k) < asked("emt_own_target_year") + 1
+)
+
+
+def width(part, whole):
+    """A bar's length as a share of the longest bar, for the style of the bar only."""
+    return f"{100 * float(part) / float(whole):.0f}%"
+
+
 recut_full = next(
     r
     for r in table(HAND / "duty_recut_by_year.csv")
@@ -564,6 +589,45 @@ TEXT = {
     "s0_capex_long": fmt(bus_life[life_long]["s0_capex_meur"]),
     "s1_capex_long": fmt(bus_life[life_long]["s1_capex_meur"]),
     "recipe_fixed": fmt(sum(r["city_must_supply"] == "no" for r in recipe)),
+    # what a client asks beyond capex (D-063)
+    "emt_target_year": str(int(asked("emt_own_target_year"))),
+    "base_year": str(YEARS[0] - 1),
+    "run_now": fmt(asked("running_meur_year", "2025 fleet kept")),
+    "run_el": fmt(asked("running_meur_year", "all electric")),
+    "p32_run_saving": fmt(asked("running_saving_meur", "2032 path")),
+    "premium_keur": fmt(asked("electric_premium_keur")),
+    "life_saving_keur": fmt(asked("running_saving_bus_life_keur")),
+    "premium_pct": fmt(asked("premium_covered_pct")),
+    "inv_2025": fmt(asked("emt_investment_2025_meur"), 1),
+    "peak_times": fmt(asked("highest_year_times_2025", "2032 path"), 1),
+    "eu_known": fmt(asked("eu_funding_known_meur"), 1),
+    "gas_chain_pct": fmt(asked("gas_chain_pct")),
+    "both_low": fmt(asked("avoided_with_both_low_kt", "2032 path")),
+    "both_high": fmt(asked("avoided_with_both_high_kt", "2032 path")),
+    "no2_high": fmt(asked("madrid_no2_highest_2025")),
+    "no2_limit": fmt(asked("madrid_no2_limit")),
+    "no2_2030": fmt(asked("eu_no2_limit_2030")),
+    "w_no2_2030": width(asked("eu_no2_limit_2030"), asked("madrid_no2_limit")),
+    "warranty": fmt(asked("warranty_years")),
+    "pack_keur": fmt(asked("pack_keur")),
+    "price10": fmt(asked("bus_price_10pct_meur", "2032 path")),
+    "slow_rate": fmt(SLOW_RATE),
+    "slow_year": str(int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))),
+    "w_s0_kt": width(path_s0["co2_avoided_t"], path_s1["co2_avoided_t"]),
+    "w_p32_kt": width(path_ours["co2_avoided_t"], path_s1["co2_avoided_t"]),
+    "w_best": width(best_rate, s1_max_buy),
+    "w_run_el": width(
+        asked("running_meur_year", "all electric"),
+        asked("running_meur_year", "2025 fleet kept"),
+    ),
+    "w_premium": width(asked("premium_covered_pct"), 100),
+    "w_inv": width(asked("emt_investment_2025_meur"), path_ours["highest_year_meur"]),
+    "w_reported": width(
+        path_ours["co2_avoided_t"] / 1000,
+        asked("avoided_with_both_high_kt", "2032 path"),
+    ),
+    "w_no2": width(asked("madrid_no2_highest_2025"), asked("madrid_no2_limit")),
+    "w_warranty": width(asked("warranty_years"), life_used),
     "register_n": fmt(register_n),
     "brux_lines": fmt(len(brussels)),
     "brux_lines_ok": fmt(sum(bool(r["lasts_day_on_night_charge"]) for r in brussels)),

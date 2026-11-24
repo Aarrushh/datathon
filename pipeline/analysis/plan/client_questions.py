@@ -68,6 +68,9 @@ ELEC_FACTOR = float(SETTINGS["ELEC_TCO2_PER_MWH"])
 CNG_FACTOR = float(SETTINGS["CNG_KGCO2_PER_KG"])
 BUS_PRICE = float(SETTINGS["BUS_TYPES"]["std12"]["price_eur"])
 MJ_PER_KWH = 3.6
+DISCOUNT_RATE = (
+    0.04  # assumption: a public-sector rate, used only to show the effect of timing
+)
 COLUMNS = ["km_total", "km_ze", "cng_t", "electricity_mwh"]
 
 
@@ -102,6 +105,9 @@ def path_2032_years():
 
 TABLES = {S0: scenario_years(0), P32: path_2032_years(), S1: scenario_years(1)}
 BASE = TABLES[S0].loc[BASE_YEAR]
+# One weekday times 365 gives more km than EMT publishes for a year. Totals for comparing paths keep the
+# brief's rule; a figure for one bus, or one set against EMT's accounts, uses the published km.
+KM_REAL = float(SETTINGS["PUBLISHED"]["annual_km_2025"]) / float(BASE["km_total"])
 SUMMARY = {
     (S0 if r.path == "S0" else S1 if r.path == "S1" else P32): r
     for r in summary.itertuples()
@@ -417,7 +423,9 @@ def answers():
         ].iloc[0]
     )
     n_new = int(path32["ze_added"].sum())
-    per_bus = saving_year / n_new
+    per_bus = (
+        saving_year * KM_REAL / n_new
+    )  # at the km EMT publishes, not the weekday times 365
     add(
         q,
         "cng_bus_price_eur",
@@ -507,6 +515,127 @@ def answers():
         "the part of the extra price that running costs do not pay back in the bus life",
     )
 
+    # ---- at the km EMT publishes; the extra cost of going electric; the effect of timing
+    add(
+        q,
+        "km_published_pct_of_modelled",
+        ALL,
+        100 * KM_REAL,
+        "% of the modelled km",
+        "D",
+        "EMT's published km for 2025 against one weekday times 365",
+    )
+    add(
+        q,
+        "gas_bill_meur_year_published_km",
+        NOW,
+        BASE["cng_t"] * 1000 * cng_kg * KM_REAL / 1e6,
+        "M EUR a year",
+        "D",
+        "modelled gas bill of the 2025 fleet at the published km",
+    )
+    add(
+        q,
+        "running_saving_meur_year_published_km",
+        "all electric",
+        saving_year * KM_REAL / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    for name in TABLES:
+        add(
+            q,
+            "running_saving_meur_published_km",
+            name,
+            saved[name] * KM_REAL / 1e6,
+            "M EUR 2026-2035",
+            "D",
+            "the saving at the km EMT publishes",
+        )
+    p32 = SUMMARY[P32]
+    depot_side = float(p32.charger_meur) + float(p32.works_meur) + float(p32.grid_meur)
+    extra = n_new * (BUS_PRICE - cng_bus) / 1e6 + depot_side
+    add(
+        q,
+        "depot_side_meur",
+        ALL,
+        depot_side,
+        "M EUR",
+        "D",
+        "chargers, depot works and grid",
+    )
+    add(
+        q,
+        "electric_extra_meur",
+        ALL,
+        extra,
+        "M EUR",
+        "D",
+        "what going electric adds to renewing with CNG buses: the extra bus price and the depot side",
+    )
+    for name in TABLES:
+        avoided = float(SUMMARY[name].co2_avoided_t)
+        add(
+            q,
+            "electric_extra_eur_per_t",
+            name,
+            extra * 1e6 / avoided,
+            "EUR per t CO2",
+            "D",
+            "the extra cost of going electric per tonne avoided",
+        )
+        add(
+            q,
+            "electric_extra_eur_per_t_after_saving",
+            name,
+            (extra * 1e6 - saved[name]) / avoided,
+            "EUR per t CO2",
+            "D",
+            "the same, less the running cost saved in the decade",
+        )
+    add(
+        q,
+        "discount_rate_pct",
+        ALL,
+        100 * DISCOUNT_RATE,
+        "% a year",
+        "A",
+        "used only to show the effect of timing",
+    )
+    by_year = {
+        S0: {
+            int(r.year): float(r.capex_meur)
+            for r in file4[file4["scenario"] == 0].itertuples()
+        },
+        S1: {
+            int(r.year): float(r.capex_meur)
+            for r in file4[file4["scenario"] == 1].itertuples()
+        },
+        P32: {int(r.year): float(r.capex_meur) for r in path32.itertuples()},
+    }
+    for name, years in by_year.items():
+        worth = sum(
+            c / (1 + DISCOUNT_RATE) ** (y - BASE_YEAR) for y, c in years.items()
+        )
+        add(
+            q,
+            "capex_discounted_meur",
+            name,
+            worth,
+            "M EUR, value in 2025",
+            "A",
+            "capex of each year discounted to 2025",
+        )
+
+    add(
+        "air",
+        "eu_no2_limit_2030",
+        ALL,
+        IN["eu_no2_limit_2030_ug_m3"],
+        "ug per m3",
+        "V",
+        "applies from 1 January 2030",
+    )
     # ---- air
     q = "air"
     add(
@@ -846,7 +975,60 @@ def answers():
         "P",
     )
 
+    old_bev = FLEET - n_new - int(file4["n_h2"].iloc[0])
+    add(
+        q,
+        "electric_buses_2025",
+        ALL,
+        old_bev,
+        "buses",
+        "V",
+        "battery buses already in the fleet",
+    )
+    add(
+        q,
+        "existing_packs_meur",
+        ALL,
+        old_bev * pack / 1e6,
+        "M EUR",
+        "D",
+        "one new battery for each battery bus already in the fleet: a high bound, not costed in the plan",
+    )
+    most = path32.loc[path32["buses_bought"].idxmax()]
+    add(
+        q,
+        "buses_bought_most",
+        P32,
+        int(most.buses_bought),
+        "buses in one year",
+        "D",
+        "with the renewal of old electric buses",
+    )
+    add(q, "buses_bought_most_year", P32, int(most.year), "year", "D")
+    add(
+        q,
+        "renewals_in_that_year",
+        P32,
+        int(most.buses_bought) - int(most.ze_added),
+        "buses",
+        "D",
+    )
+
     # ---- what 2030 would need
+    s0_rows = file4[file4["scenario"] == 0].sort_values("year")
+    steps = (-s0_rows["n_cng"].diff()).tolist()
+    steps[0] = n_new - sum(steps[1:])
+    add(
+        "2030",
+        "s0_pace_adjusted_mean",
+        S0,
+        sum(steps) / len(steps),
+        "buses a year",
+        "D",
+        "S0's zero-emission buses added per year, 2026-2035",
+    )
+    add("2030", "s0_pace_adjusted_min", S0, min(steps), "buses a year", "D")
+    add("2030", "s0_pace_adjusted_max", S0, max(steps), "buses a year", "D")
     q = "2030"
     delivery = tests.loc[
         tests["variable"] == "delivery capacity for the earliest credible year"
