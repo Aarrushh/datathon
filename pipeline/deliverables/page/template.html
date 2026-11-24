@@ -292,6 +292,17 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
 .tl span{background:rgba(128,120,105,.32)}
 .tl span i{background:var(--accent)}
 #stage.explore .g-cap{color:var(--cap)}
+/* the appendix: the same paper and face as the stage, a guide at its top, long paragraphs folded (D-056) */
+:root{--paper:#F6F1E7;--surface:#FBF8F1;--ink:#15130F;--muted:#5E574B;--rule:#D9D0BF;--f-display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+h1,h2,h3{font-weight:600;letter-spacing:0}
+.apx{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 28px;counter-reset:apx}
+.apx li{counter-increment:apx;display:grid;grid-template-columns:28px 1fr;column-gap:8px;padding:10px 0;border-top:1px solid var(--rule)}
+.apx li:before{content:counter(apx);grid-row:1 / 3;font:600 20px/1.2 var(--f-display);color:var(--muted)}
+.apx a{color:var(--ink);text-decoration:none;font-family:var(--f-display);font-size:18px}
+.apx span{grid-column:2;font-size:13.5px;color:var(--muted)}
+details.more{margin-top:8px}
+details.more>summary{font:600 13px/1.3 var(--f-body);color:var(--muted);cursor:pointer}
+details.more>p{margin-top:6px}
 @media (max-width:1000px){.g-side{display:none}.g-card{width:min(430px,70vw)}}
 </style>
 <script>
@@ -478,7 +489,7 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
       <span class="gap"></span>
       <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
       <button type="button" class="sbtn" data-charge="u" aria-pressed="false">All at once</button>
-      <a class="down" href="#topic-lines" id="appendix">Appendix: the topics, the four views and the files ↓</a>
+      <a class="down" href="#appendix-top" id="appendix">Appendix: the topics, the four views and the files ↓</a>
     </div>
   </div>
 </section>
@@ -494,6 +505,23 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
   <a href="#view-i">Views (i) to (iv)</a>
   <a href="#files">The four files</a>
 </nav>
+
+<section class="sec" id="appendix-top">
+  <div class="sec-head">
+    <p class="eyebrow">Appendix</p>
+    <h2>Where the numbers come from</h2>
+    <p class="lede">Everything the presentation shows is computed in the notebooks and saved in four files. This appendix follows the same order as the presentation. Each topic has three parts: how we got it, what we found, and the map or chart that belongs to it.</p>
+  </div>
+  <ol class="apx">
+    <li><a href="#topic-lines"><b>Lines</b></a><span>How hard each bus works · NB1 · File_2.csv</span></li>
+    <li><a href="#topic-depots"><b>Depots</b></a><span>Where buses sleep and whether the grid can charge them · NB2a · File_3.csv</span></li>
+    <li><a href="#topic-plan"><b>The plan</b></a><span>The order, the date and the cost · NB2b · File_4.csv</span></li>
+    <li><a href="#topic-benchmark"><b>Benchmark</b></a><span>The same timetable step on other cities · NB3 · File_1.csv</span></li>
+    <li><a href="#connections"><b>How they connect</b></a><span>Which result feeds which</span></li>
+    <li><a href="#view-i"><b>The four required views</b></a><span>The brief's views (i) to (iv), one per file</span></li>
+    <li><a href="#files"><b>The files</b></a><span>The four tables as delivered</span></li>
+  </ol>
+</section>
 
 <section class="sec topic" id="topic-lines" style="--c:var(--lines)">
   <div class="sec-head">
@@ -1436,7 +1464,7 @@ $('#v-next').addEventListener('click', next);
 $('#v-prev').addEventListener('click', () => jump(V.i - 1));
 $('#poster').addEventListener('click', next);
 $('#v-explore').addEventListener('click', () => setExplore(!stage.classList.contains('explore')));
-$('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('topic-lines').scrollIntoView({ behavior: 'smooth' }); });
+$('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('appendix-top').scrollIntoView({ behavior: 'smooth' }); });
 $('#s-yr').min = YEARS[0]; $('#s-yr').max = LASTY;
 $('#s-hour').addEventListener('input', (e) => setHour(+e.target.value));
 $('#s-yr').addEventListener('input', (e) => setYear(+e.target.value));
@@ -1524,6 +1552,14 @@ if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp 
 resize(); cards();
 requestAnimationFrame(frame);
 })();
+</script>
+<script>
+// the appendix reads as context: a long paragraph is folded behind "The detail" (layout only)
+document.querySelectorAll('body > section:not(#stage) p').forEach(function (p) {
+  if (p.closest('details') || p.classList.contains('lede') || p.classList.contains('feeds') || p.textContent.length < 300) return;
+  var d = document.createElement('details'), sm = document.createElement('summary');
+  d.className = 'more'; sm.textContent = 'The detail'; p.replaceWith(d); d.append(sm, p);
+});
 </script>
 </body>
 </html>
