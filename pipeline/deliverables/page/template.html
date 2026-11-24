@@ -1589,7 +1589,9 @@ function fromHash() {
 }
 window.addEventListener('hashchange', () => { if (fromHash()) resize(); });
 resize();
-if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal); cam.tx = goal.tx; cam.ty = goal.ty; }
+if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal);
+  // the address #stage alone is the opening as a still picture: the bus and the title, nothing moving
+  if (location.hash === '#stage') { setPlay(false); pinned = true; dirty = cardDirty = true; } }
 resize(); cards();
 requestAnimationFrame(frame);
 })();

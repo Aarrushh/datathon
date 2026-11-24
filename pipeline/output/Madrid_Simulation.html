@@ -775,7 +775,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 24 November 2026, 15:20 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 24 November 2026, 15:39 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1589,7 +1589,9 @@ function fromHash() {
 }
 window.addEventListener('hashchange', () => { if (fromHash()) resize(); });
 resize();
-if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal); cam.tx = goal.tx; cam.ty = goal.ty; }
+if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal);
+  // the address #stage alone is the opening as a still picture: the bus and the title, nothing moving
+  if (location.hash === '#stage') { setPlay(false); pinned = true; dirty = cardDirty = true; } }
 resize(); cards();
 requestAnimationFrame(frame);
 })();
