@@ -319,6 +319,105 @@ for r in table(HAND / "depot_works_moves.csv", dtype={"line_id": str}):
         r["temporary_depot"]
     )
 
+
+# ------------------------------------------------------------------ one real bus that runs out, and its re-cut (D-062)
+def short_case():
+    """The duty the page follows: over its range as timetabled, within it after the re-cut.
+
+    Rule: on the lines File 2 labels Opportunity (over range on the line average), among the duties
+    over their range with the depot runs whose first trips of the day all went to one extra bus,
+    and which are still on the road after the re-cut at the moment they ran out as timetabled, the
+    one least over its range: the mildest case, not the worst. The battery along the day falls with
+    the km driven against the range of the bus; it is drawn as a bar, the km shown are the tables' own.
+    """
+    before = {
+        r["duty_id"]: r
+        for r in table(HAND / "duties_deadhead.csv", dtype={"line_id": str})
+    }
+    after = {
+        r["duty_id"]: r
+        for r in table(HAND / "duties_recut.csv", dtype={"line_id": str})
+    }
+    trips = read_table(HAND / "duty_trips.csv", dtype={"line_id": str})
+    now_in = read_table(
+        HAND / "duty_trips_recut.csv",
+        usecols=["trip_id", "duty_id", "duty_id_timetable", "dep_sec"],
+    )
+    shape_at = {sid: i for i, sid in enumerate(timeline["meta"]["shapes"])}
+    kmh = float(timeline["meta"]["deadhead_kmh"])
+    best = None
+    for did, b in before.items():
+        a = after.get(did)
+        if (
+            not b["over_range_with_depot_runs"]
+            or a is None
+            or did not in duty_index
+            or not a["trips_given"]
+            or str(a["line_id"]) not in opportunity
+        ):
+            continue
+        mine = now_in[now_in["duty_id_timetable"] == did]
+        given, kept = mine[mine["duty_id"] != did], mine[mine["duty_id"] == did]
+        went_to = set(given["duty_id"])
+        if (
+            len(went_to) != 1
+            or kept.empty
+            or given["dep_sec"].max() >= kept["dep_sec"].min()
+        ):
+            continue
+        helper = after[next(iter(went_to))]
+        if helper["recut_status"] != "extra_bus" or helper["duty_id"] not in duty_index:
+            continue
+        rows = trips[trips["duty_id"] == did].sort_values("dep_sec")
+        if not all(s in shape_at for s in rows["shape_id"]):
+            continue
+        full = usable["Articulated" if a["bus_type"] == "Articulated" else "Standard"]
+        reach, done, out, tr = float(b["range_km"]), float(b["pullout_km"]), None, []
+        for t in rows.itertuples():
+            start, done = done, done + float(t.km)
+            if out is None and done >= reach:
+                out = t.dep_sec + (t.arr_sec - t.dep_sec) * (reach - start) / float(
+                    t.km
+                )
+            tr += [
+                shape_at[t.shape_id],
+                int(t.dep_sec),
+                int(t.arr_sec),
+                round(max(0.0, full * (1 - done / reach))),
+            ]
+        if out is None or not a["start_sec"] <= out <= a["end_sec"]:
+            continue
+        over = float(b["km_with_depot_runs"]) - reach
+        if best is None or over < best["over"]:
+            first = int(rows["dep_sec"].iloc[0])
+            best = {
+                "over": over,
+                "duty": duty_index[did],
+                "helper": duty_index[helper["duty_id"]],
+                "line": str(a["line_id"]),
+                "range": reach,
+                "km_before": float(b["km_with_depot_runs"]),
+                "km_after": float(a["km_with_depot_runs"]),
+                "given": int(a["trips_given"]),
+                "helper_km": float(helper["km_with_depot_runs"]),
+                "po": [first - round(float(b["pullout_km"]) / kmh * 3600), first],
+                "tr": tr,
+                "out": round(out),
+            }
+    if best is None:
+        sys.exit(
+            "no duty fits the bus chapter's case: a bus that runs out, then is re-cut"
+        )
+    del best["over"]
+    return best
+
+
+CASE = short_case()
+over_range = table(HAND / "duties_deadhead.csv")
+bus_life = {r["life_years"]: r for r in table(HAND / "roadmap_bus_life_retest.csv")}
+life_used = next(y for y, r in bus_life.items() if r["used"])
+life_long = max(y for y, r in bus_life.items() if r["in_register_range"])
+
 sim_lines = {}
 for r in file2:
     lid = r["line_id"]
@@ -428,7 +527,7 @@ TEXT = {
     "best_rate": fmt(best_rate),
     "s1_max_buy": fmt(s1_max_buy),
     "duties_tt": fmt(recut_full["electric_duties_timetable"]),
-    "contracted_mw": fmt(contracted_mw),
+    "contracted_mw": fmt(contracted_mw, 1),
     "unmanaged_mw": fmt(unmanaged_mw),
     "managed_mw": fmt(managed_mw),
     "saved_mw": fmt(unmanaged_mw - managed_mw),
@@ -448,6 +547,23 @@ TEXT = {
     "p32_eur_t": fmt(path_ours["eur_per_t"]),
     "s1_eur_t": fmt(path_s1["eur_per_t"]),
     "s0_eur_t": fmt(path_s0["eur_per_t"]),
+    # the bus that runs out and its re-cut, the three paths in the opening, bus life (D-062)
+    "case_line": CASE["line"],
+    "case_km_before": fmt(CASE["km_before"]),
+    "case_km_after": fmt(CASE["km_after"]),
+    "case_range": fmt(CASE["range"]),
+    "case_given": fmt(CASE["given"]),
+    "case_helper_km": fmt(CASE["helper_km"]),
+    "tt_over_service": fmt(sum(bool(r["over_range_service_only"]) for r in over_range)),
+    "tt_over_runs": fmt(sum(bool(r["over_range_with_depot_runs"]) for r in over_range)),
+    "p32_early": fmt(path_ours["early_value_meur"]),
+    "s1_early": fmt(path_s1["early_value_meur"]),
+    "s0_peak": fmt(path_s0["highest_year_meur"]),
+    "life_used": fmt(life_used),
+    "life_long": fmt(life_long),
+    "s0_capex_long": fmt(bus_life[life_long]["s0_capex_meur"]),
+    "s1_capex_long": fmt(bus_life[life_long]["s1_capex_meur"]),
+    "recipe_fixed": fmt(sum(r["city_must_supply"] == "no" for r in recipe)),
     "register_n": fmt(register_n),
     "brux_lines": fmt(len(brussels)),
     "brux_lines_ok": fmt(sum(bool(r["lasts_day_on_night_charge"]) for r in brussels)),
@@ -692,6 +808,7 @@ pack = {
         },
         "depot_names": depot_names,
         "duties": duties,
+        "case": CASE,
         "short": short,
         "moved": moved,
         "load_steps": steps,

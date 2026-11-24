@@ -2,113 +2,125 @@
 
 > Written by `build_deck.py` from the tables. Do not edit by hand: change the builder and run it again, so these notes, the page and the files never disagree.
 
-The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no separate deck. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
+The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no separate deck. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
 | # | Time | Part | Serves |
 |---|---|---|---|
-| 1 | 0:00-0:25 | The answer | Path |
-| 2 | 0:25-1:05 | The bus: range is not the limit | Evidence |
-| 3 | 1:05-2:05 | The depots: power is the limit | Evidence, conditions, investment |
-| 4 | 2:05-2:50 | The plan: why 2032 | Path, conditions |
-| 5 | 2:50-3:30 | The cost | Investment |
-| 6 | 3:30-4:00 | Trust | Assumptions |
-| 7 | 4:00-4:25 | Other cities | Evidence |
-| 8 | 4:25-5:00 | Monday | Investment, implementation |
+| 1 | 0:00-0:45 | The answer: 2032, and why not 2030 | Path |
+| 2 | 0:45-1:30 | The bus: range is not the limit | Evidence |
+| 3 | 1:30-2:25 | The depots: power is the limit | Evidence, conditions, investment |
+| 4 | 2:25-2:55 | The plan | Path, conditions |
+| 5 | 2:55-3:35 | The cost | Investment |
+| 6 | 3:35-4:15 | Trust: what we assumed, and what failed | Assumptions |
+| 7 | 4:15-4:40 | Other cities: the method and what it needs | Evidence |
+| 8 | 4:40-5:00 | Monday | Investment, implementation |
 
 ---
 
-## 1. The answer (0:00-0:25)
+## 1. The answer: 2032, and why not 2030 (0:00-0:45)
 
-**On the page:** The opening and the first chapter: one bus, the city, the answer
+**On the page:** The opening: one bus, the city, then the three paths side by side
 
-**The numbers behind it:** 2,210 buses, 234 lines, 5 depots; the brief's scenario is 2030; our answer is 2032.
-
-**Say:**
-- This is one bus in Madrid. EMT runs 2,210.
-- Can every one be zero-emission by 2030? Technically yes. Credibly, 2032.
-- It costs the same as going faster and the same as today's pace. Three things explain it.
-
-## 2. The bus: range is not the limit (0:25-1:05)
-
-**On the page:** Chapter 'The bus': the bus and its battery through the day
-
-**The numbers behind it:** 93 of 2,098 electric duties run short as timetabled in 2030; 0 after the re-cut, with 17 buses already in the fleet.
+**The numbers behind it:** 2,210 buses, 234 lines, 5 depots. 2030 needs 483 new buses in one year; EMT's best year is 382; at 382 a year the last gas bus leaves in 2032. CO2 avoided over the decade: 2030 843 thousand tonnes, 2032 746 thousand, today's pace 564 thousand. Ten-year cost: 1,394.0, 1,394.9 and 1,394.9 M€.
 
 **Say:**
-- We rebuilt a real weekday from EMT's timetable and followed every bus.
-- 93 of 2,098 run out of battery.
-- Move trips between buses of the same line and 0 do, with 17 buses already in the fleet.
-- Range is not the limit.
+- This is one bus in Madrid. EMT runs 2,210 of them, on 234 lines, from 5 depots.
+- Can all of them be zero-emission by 2030? On paper, yes. In practice, no: 2030 needs 483 new buses in a single year, and EMT's best year was 382.
+- So we recommend 2032. Buy 382 electric buses a year, the pace EMT has already managed, and the last gas bus leaves in 2032.
+- Is 2030 better for the climate? Yes. It would avoid 843 thousand tonnes of CO2 over the decade, against 746 thousand for 2032. But a plan that cannot be delivered avoids nothing.
+- 2032 is the greenest plan EMT can actually deliver: 746 thousand tonnes avoided, against 564 thousand at today's pace, for the same 1,395 M€.
 
-## 3. The depots: power is the limit (1:05-2:05)
+## 2. The bus: range is not the limit (0:45-1:30)
 
-**On the page:** Chapter 'The depots': today, all at once, managed, reinforced
+**On the page:** Chapter 'The bus': the bus drives its day, its battery runs out and it stops; then the re-cut, and it keeps driving
 
-**The numbers behind it:** 71 MW with managed charging; 3 of 5 depots Critical (Fuencarral, Entrevías, Sanchinarro); grid reinforcement 3.8 M€ of the total. The page shows each depot's connection and need as bars.
+**The numbers behind it:** 93 of 2,098 electric buses run out as timetabled in 2030; 0 after the re-cut, which uses 17 reserve buses EMT already owns. The page shows the km of the bus on screen against its range.
 
 **Say:**
-- At night the bus goes home. These bars are the power each depot has today.
-- If every bus plugs in when it gets home, every depot is far over its connection.
-- Managed charging, which is software, brings the city to 71 MW.
-- 3 depots are still short. Reinforcing them is 3.8 M€. It is cheap. It is slow. So it comes first.
+- We replayed every bus through a real weekday of EMT's timetable.
+- Watch this one. It has more kilometres to drive than its battery lasts, so in the evening it stops. 93 of the 2,098 electric buses do this.
+- The fix is not a bigger battery. It is the schedule: we re-cut the trips, so that a reserve bus drives part of the day.
+- That takes 17 reserve buses, and EMT already owns them. After the re-cut, 0 buses run out.
+- So range is not the limit.
+
+## 3. The depots: power is the limit (1:30-2:25)
+
+**On the page:** Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced
+
+**The numbers behind it:** 30.9 MW contracted today; 200 MW if every bus plugs in on arrival; 71 MW with managed charging; 3 of 5 depots Critical (Fuencarral, Entrevías, Sanchinarro); reinforcement 25.6 MW for 3.8 M€.
+
+**Say:**
+- Power is the limit. EMT has 30.9 MW contracted at its depots today.
+- If every bus plugs in when it gets home, the depots need 200 MW.
+- Managed charging, software that spreads the charging over the night, brings that to 71 MW. That is the number to plan for.
+- 3 depots cannot reach their share even then: Fuencarral, Entrevías, Sanchinarro. Reinforcing them is 25.6 MW of grid works, 3.8 M€.
+- It is the cheapest line in the plan and the slowest to obtain. So the grid request goes in first, this year.
 - If asked: the connection is contracted power from EMT's February 2025 electricity tender, a billing limit and not cable capacity.
 
-## 4. The plan: why 2032 (2:05-2:50)
+## 4. The plan (2:25-2:55)
 
 **On the page:** Chapter 'The plan': the decade plays, depots and their lines turn green
 
-**The numbers behind it:** 2030 needs 483 electric buses in one year; EMT's best year is 382; at that pace the last gas bus leaves in 2032.
+**The numbers behind it:** First depot: Carabanchel, 100 % of buses usable during the works; 382 electric buses a year; last gas bus out in 2032.
 
 **Say:**
-- Depots convert one at a time, with the works phased, and every bus stays in service.
-- 2030 would need 483 buses in one year. EMT's best year is 382.
-- At that pace the last gas bus leaves in 2032.
+- Convert one depot at a time, Carabanchel first, with the works phased so that every bus stays in service.
+- Buy 382 electric buses a year.
+- The last gas bus leaves in 2032.
 
-## 5. The cost (2:50-3:30)
+## 5. The cost (2:55-3:35)
 
 **On the page:** Chapter 'The cost'
 
-**The numbers behind it:** Ten-year cost: today's pace 1,394.9 M€, our path 1,394.9 M€, 2030 1,394.0 M€. Highest year: 266.9, 281.5 and 348.6 M€. CO2 avoided: 564 thousand, 746 thousand and 843 thousand tonnes. Cost per tonne: 2,475, 1,869 and 1,654 €. Gas buses written off early: 1.3, 75.1 and 110.3 M€. Our path: buses 1,253.7 M€, depot works 69.3 M€, chargers 68.1 M€, grid 3.8 M€.
+**The numbers behind it:** Ten-year cost: today's pace 1,394.9 M€, our path 1,394.9 M€, 2030 1,394.0 M€. Highest year: 266.9, 281.5 and 348.6 M€. Cost per tonne: 2,475, 1,869 and 1,654 €. Gas buses written off early: 1.3, 75.1 and 110.3 M€.
 
 **Say:**
-- 1,394.9 M€ over ten years. The same as 2030, the same as today's pace: only when it is spent changes.
-- Our path's highest year is 281.5 M€, against 348.6 M€ for 2030.
-- It avoids 746 thousand tonnes of CO2, against 564 thousand at today's pace, at 1,869 € a tonne against 2,475 €.
+- Our path costs 1,394.9 M€ over ten years: buses 1,253.7, depot works 69.3, chargers 68.1, grid 3.8.
+- 2030 costs the same, and so does today's pace, because every gas bus is replaced once in the decade whichever path you take.
+- What the money buys is different. Per tonne of CO2 avoided it is 1,869 € on our path and 2,475 € at today's pace.
+- Against 2030, our highest year is 281.5 M€ instead of 348.6, and we scrap 75.1 M€ of gas buses early instead of 110.3.
 - If asked: The 2032 path uses the ledger of NB2b at 382 buses a year; its CO2 is interpolated and its depot works and grid are timed as in the 2030 scenario.
 
-## 6. Trust (3:30-4:00)
+## 6. Trust: what we assumed, and what failed (3:35-4:15)
 
-**On the page:** Chapter 'Trust': the ticks and crosses
+**On the page:** Chapter 'Trust': the three failed tests, one at a time, then the replay
 
-**The numbers behind it:** 81 cross-checks between the four files pass; every entry of the assumptions register is tested or decided; three tests failed and were fixed or replaced; the day replay finds no bus short.
+**The numbers behind it:** 200 assumptions in the register, every one tested or decided; 81 cross-checks between the four files pass. Buses over range as timetabled: 74 without the depot runs, 95 with them. Bus life: at 12 years today's pace costs 1,394.9 M€ and 2030 1,394.0; at 15 years, 924.4 and 1,273.4 M€.
 
 **Say:**
-- Every assumption is in a register, and each one is tested or decided.
-- Three tests failed, and each changed the plan: the runs to the depot, solar, one line's evidence.
-- Then every bus is replayed through its day in every year, and none runs short.
-- The one to watch is bus life.
+- We wrote down 200 assumptions and tested or decided every one. They are about four things: which day stands for the year, how much power each depot really has, how long buses last and what they cost, and whether other cities' data compares.
+- Three tests failed, and each one changed the plan.
+- One: we had left out the drive between the depot and the line. Adding it raised the buses over range from 74 to 95. That is why the re-cut exists.
+- Two: we assumed rooftop solar could cover the power gap. On working days it never does. That is why the grid request stays.
+- Three: one line's bus size rested on a Wikipedia page. We downgraded it, and the CO2 result moves by about 1 %.
+- The one to watch is bus life. Our same-cost claim holds at 12 years. If gas buses are kept 15 years, today's pace costs 924.4 M€ and 2030 costs 1,273.4: going slower becomes cheaper.
 
-## 7. Other cities (4:00-4:25)
+## 7. Other cities: the method and what it needs (4:15-4:40)
 
 **On the page:** Chapter 'Other cities': the method passes over four city maps
 
-**The numbers behind it:** The timetable step ran on Helsinki, Berlin, Brussels, Paris. Only that step ran there.
+**The numbers behind it:** The lines step ran on Helsinki, Berlin, Brussels, Paris; only that step ran there. Brussels: 53 of 53 lines last the day on a night charge. The method has 121 inputs: 94 from the city, 27 fixed.
 
 **Say:**
-- The same timetable step ran on Helsinki, Berlin, Brussels, Paris.
-- For the depot and cost steps a new city supplies its own inputs: a timetable, its depots and connections, its prices.
+- The method is three steps: lines, depots, cost.
+- The lines step needs only a public timetable. We ran it on Helsinki, Berlin, Brussels, Paris. In Brussels, 53 of 53 lines last the day on a night charge.
+- The depot and cost steps need 94 of the method's 121 inputs from the city itself: its depots and their grid connections, its fleet by age, its prices and its delivery pace.
+- The other 27 never change: the bus, the charger, the rules. So a second city's plan is a data request, not a new model.
+- We did not run the depot and cost steps on the other cities, and we say so.
 
-## 8. Monday (4:25-5:00)
+## 8. Monday (4:40-5:00)
 
 **On the page:** Chapter 'Monday', then the close on the bus
 
-**The numbers behind it:** Three actions: the grid request at Fuencarral, Entrevías, Sanchinarro; about 382 electric buses a year; managed charging.
+**The numbers behind it:** Four actions: 25.6 MW of reinforcement at Fuencarral, Entrevías, Sanchinarro (3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses.
 
 **Say:**
-- Request the 3 connections this year.
+- On Monday, four things.
+- Request 25.6 MW of grid reinforcement at Fuencarral, Entrevías, Sanchinarro: 3.8 M€.
 - Tender 382 electric buses a year.
-- Managed charging from the first converted depot.
-- Zero-emission by 2032.
+- Switch on managed charging at the first converted depot.
+- Re-cut the timetable with the 17 reserve buses.
+- That is a zero-emission fleet by 2032.
 
 ## To prepare
 

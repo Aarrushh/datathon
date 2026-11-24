@@ -331,49 +331,55 @@ details.more>p{margin-top:6px}
       <p class="beat">One bus.</p>
       <p class="beat" data-dist="900" data-el="0.6">On its real timetable.</p>
       <p class="beat" data-level="city" data-year="first" data-hour="10">{{fleet_total}} buses. {{n_lines}} lines. {{n_depots}} depots.</p>
-      <p class="beat">Zero-emission by {{s1_full_year}}?</p>
-      <p class="beat">Our answer: {{credible_year}}.</p>
+      <p class="beat">All zero-emission by {{s1_full_year}}? On paper, yes.</p>
+      <p class="beat">But {{s1_full_year}} needs {{s1_max_buy}} new buses in one year. EMT's best year is {{best_rate}}.</p>
+      <p class="beat">At {{best_rate}} a year, the last gas bus leaves in {{credible_year}}.</p>
+      <p class="beat">{{s1_full_year}} would avoid more CO2: {{s1_kt}} thousand tonnes, against {{p32_kt}}. It cannot be delivered.</p>
+      <p class="beat">{{credible_year}} avoids {{p32_kt}} thousand tonnes. Today's pace: {{s0_kt}}. Each costs about {{p32_capex}} M EUR.</p>
+      <p class="beat">Our answer: {{credible_year}}, the fastest pace EMT can deliver.</p>
     </article>
-    <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="7" data-play="day" hidden>
+    <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="9" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
       <h2>How hard does each bus work?</h2>
-      <p class="beat">How hard does each bus work?</p>
-      <p class="beat" data-hour="13" data-dist="120" data-el="0.52">Follow its battery.</p>
-      <p class="beat" data-hour="19" data-dist="200" data-el="0.55">{{short_before}} of {{duties_tt}} run out.</p>
-      <p class="beat" data-hour="21">Re-cut the trips: {{short_after}} run out.</p>
+      <p class="beat">We replayed every bus through a real weekday.</p>
+      <p class="beat" data-case="out" data-hour="13" data-dist="120" data-el="0.52">Line {{case_line}}, bus 1: {{case_km_before}} km to drive. Its battery lasts {{case_range}} km.</p>
+      <p class="beat" data-hour="out" data-dist="200" data-el="0.55">It stops. {{short_before}} of {{duties_tt}} buses run out like this.</p>
+      <p class="beat" data-case="recut" data-hour="handover" data-dist="230">The fix is the schedule: a reserve bus drives {{case_given}} of its trips.</p>
+      <p class="beat" data-hour="out" data-dist="200">Same minute, re-cut: {{case_km_after}} km, and still driving.</p>
+      <p class="beat">{{extra_buses}} reserve buses EMT already owns fix all {{short_before}}. {{short_after}} run out.</p>
       <p class="beat">Range is not the limit.</p>
-      <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv · {{extra_buses}} buses already in the fleet cover the re-cut</p>
+      <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv, duties_deadhead.csv, duties_recut.csv · line {{case_line}}, bus 1: {{case_km_before}} km as timetabled, {{case_km_after}} km after the re-cut, range {{case_range}} km; the reserve bus drives {{case_helper_km}} km · the battery bar falls with the km driven against the range</p>
     </article>
     <article id="ch-2" data-title="The depots" data-level="city" data-year="full" data-hour="25" data-play="off" data-power="now" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p class="beat">Can the depots power it?</p>
-      <p class="beat">Today: {{contracted_mw}} MW contracted.</p>
-      <p class="beat" data-power="all">Every bus plugs in at once: {{unmanaged_mw}} MW.</p>
-      <p class="beat" data-power="managed">Managed charging: {{managed_mw}} MW. {{saved_mw}} MW saved.</p>
-      <p class="beat">{{n_critical}} depots still fall short.</p>
-      <p class="beat" data-power="after">Reinforce them: {{grid_mw}} MW, {{grid_meur}} M EUR.</p>
-      <p class="beat">Cheap. Slow. So it comes first.</p>
+      <p class="beat">Power is the limit.</p>
+      <p class="beat">EMT has {{contracted_mw}} MW contracted at its depots today.</p>
+      <p class="beat" data-power="all">If every bus plugs in when it gets home: {{unmanaged_mw}} MW.</p>
+      <p class="beat" data-power="managed">Spread the charging over the night: {{managed_mw}} MW. Software saves {{saved_mw}} MW.</p>
+      <p class="beat">{{n_critical}} depots still cannot reach it: {{critical_list}}.</p>
+      <p class="beat" data-power="after">Reinforce those {{n_critical}}: {{grid_mw}} MW for {{grid_meur}} M EUR.</p>
+      <p class="beat">The cheapest line in the plan, and the slowest to get. Request it first.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots; La Elipa's connection is its planned substation · charging from {{window}} on {{charger_kw}} kW chargers · {{critical_list}}</p>
     </article>
     <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and when?</h2>
-      <p class="beat">One depot at a time.</p>
-      <p class="beat">{{works_usable}} % of buses stay in service.</p>
-      <p class="beat" data-year="full" data-hour="12" data-play="day">{{s1_full_year}} would need {{s1_max_buy}} buses in one year.</p>
-      <p class="beat">EMT's best year: {{best_rate}}.</p>
-      <p class="beat">At that pace: {{credible_year}}.</p>
+      <p class="beat">Convert one depot at a time. {{first_depot}} first, in {{first_depot_year}}.</p>
+      <p class="beat">{{works_usable}} % of buses stay in service during the works.</p>
+      <p class="beat" data-year="full" data-hour="12" data-play="day">Buy {{best_rate}} electric buses a year, the pace EMT has already managed.</p>
+      <p class="beat">The last gas bus leaves in {{credible_year}}.</p>
       <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv · order {{order}} · works at {{works_level}} % of places at a time · the map plays the brief's scenario, 100 % by {{s1_full_year}}</p>
     </article>
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">The cost of the {{credible_year}} path</p>
       <h2>What it costs</h2>
       <p class="beat">{{p32_capex}} M EUR over ten years.</p>
-      <p class="beat">The same as {{s1_full_year}}. The same as today's pace.</p>
-      <p class="beat">Its highest year is {{peak_saving}} M EUR below {{s1_full_year}}'s.</p>
-      <p class="beat">{{p32_kt}} thousand tonnes of CO2 avoided. Today's pace: {{s0_kt}}.</p>
+      <p class="beat">{{s1_full_year}} costs the same. So does today's pace: every gas bus is replaced once either way.</p>
+      <p class="beat">What the money buys differs: {{p32_kt}} thousand tonnes of CO2 avoided, against {{s0_kt}} at today's pace.</p>
       <p class="beat">{{p32_eur_t}} EUR a tonne, against {{s0_eur_t}}.</p>
+      <p class="beat">Against {{s1_full_year}}: a highest year of {{p32_peak}} M EUR, not {{s1_peak}}.</p>
+      <p class="beat">And {{p32_early}} M EUR of gas buses scrapped early, not {{s1_early}}.</p>
       <ul class="ticks plain">
         <li data-b="0">Buses {{bus_meur}} M EUR</li>
         <li data-b="0">Depot works {{works_meur}} M EUR</li>
@@ -385,39 +391,47 @@ details.more>p{margin-top:6px}
     <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
       <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a real day?</h2>
-      <p class="beat">Can you trust it?</p>
-      <p class="beat">{{register_n}} assumptions, each tested or decided.</p>
-      <p class="beat">Three tests failed. Each changed the plan.</p>
-      <p class="beat" data-hour="20">Every bus, every year, replayed. None runs short.</p>
+      <p class="beat">{{register_n}} assumptions, written down. Each one tested or decided.</p>
+      <p class="beat">They are about four things: the service day, the depots' power, the fleet and its prices, the other cities.</p>
+      <p class="beat">Three tests failed. Each one changed the plan.</p>
+      <p class="beat">We had left out the drive to the depot: {{tt_over_runs}} buses over range, not {{tt_over_service}}. So we re-cut the trips.</p>
+      <p class="beat">We assumed solar would cover the gap. On working days it never does. So the grid request stays.</p>
+      <p class="beat">One line's bus size came from Wikipedia. We downgraded it: the result moves 1 %.</p>
+      <p class="beat" data-hour="20">Then every bus, every year, replayed: none runs out.</p>
+      <p class="beat">The one to watch is bus life. At {{life_long}} years, not {{life_used}}, going slower is cheaper: {{s0_capex_long}} against {{s1_capex_long}} M EUR.</p>
       <ul class="ticks">
-        <li data-b="1">{{m19_pass}} cross-checks between the four files pass</li>
-        <li data-b="2" class="no">Runs to the depot left out: more buses over range, so trips were re-cut</li>
-        <li data-b="2" class="no">Solar the same every night: it is not, so the grid is still needed</li>
-        <li data-b="2" class="no">One line's bus size on weak evidence: its tag was lowered</li>
-        <li data-b="3">{{replay_years_ok}} of {{years_n}} years with no bus short</li>
+        <li data-b="0">{{m19_pass}} cross-checks between the four files pass</li>
+        <li data-b="3" class="no">The drive to the depot, left out</li>
+        <li data-b="4" class="no">Solar, taken as enough</li>
+        <li data-b="5" class="no">One line's bus size, on weak evidence</li>
+        <li data-b="6">{{replay_years_ok}} of {{years_n}} years with no bus short</li>
       </ul>
       <p class="src">How we got it: NB4, sections 1 and 2; the assumptions register; the test tables of NB1, NB2a, NB2b and NB3 · the one to watch is bus life</p>
     </article>
     <article id="ch-6" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 5 · Benchmark</p>
       <h2>Does the method travel?</h2>
-      <p class="beat">Does the method travel?</p>
-      <p class="beat" data-peers="1">The same timetable step, four cities.</p>
-      <p class="beat">Brussels: {{brux_lines_ok}} of {{brux_lines}} lines last the day.</p>
-      <p class="beat">A new city supplies {{recipe_city}} inputs.</p>
+      <p class="beat">The method is three steps: lines, depots, cost.</p>
+      <p class="beat" data-peers="1">Step one needs only a timetable. We ran it on {{peer_run_cities}}.</p>
+      <p class="beat">Brussels: {{brux_lines_ok}} of {{brux_lines}} lines last the day on a night charge.</p>
+      <p class="beat">Steps two and three need the city's own data: {{recipe_city}} of the method's {{recipe_n}} inputs.</p>
+      <p class="beat">Its depots and grid connections. Its fleet by age. Its prices and delivery pace.</p>
+      <p class="beat">The other {{recipe_fixed}} never change: the bus, the charger, the rules.</p>
       <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv · only the timetable step ran on the other cities; the recipe of {{recipe_n}} inputs says what the depot and cost steps need · target years: {{targets}}</p>
     </article>
     <article id="ch-7" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
       <h2>What EMT does on Monday</h2>
       <p class="beat">What EMT does on Monday.</p>
-      <p class="beat">Request the {{n_critical}} connections this year.</p>
-      <p class="beat">Tender {{best_rate}} electric buses a year.</p>
-      <p class="beat">Managed charging from the first converted depot.</p>
+      <p class="beat">Request {{grid_mw}} MW at {{critical_list}}: {{grid_meur}} M EUR.</p>
+      <p class="beat">Tender {{best_rate}} electric buses a year, until {{credible_year}}.</p>
+      <p class="beat">Run managed charging from the first converted depot.</p>
+      <p class="beat">Re-cut the timetable with the {{extra_buses}} reserve buses.</p>
       <ol class="steps">
         <li data-b="1">The grid: {{critical_list}}</li>
         <li data-b="2">The buses: {{best_rate}} a year</li>
         <li data-b="3">The software: managed charging</li>
+        <li data-b="4">The timetable: the re-cut</li>
       </ol>
     </article>
     <article id="ch-8" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
@@ -994,7 +1008,7 @@ tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
 
 // ------------------------------------------------------------------ the stage: one bus, its depot, the city (T-039)
 // Everything drawn is read from the pack. The camera, sizes and colours are layout, not results.
-const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0 };
+const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0, case: '' };
 const cv = $('#world'), ctx = cv.getContext('2d'), stage = $('#stage');
 let W = 0, H = 0, dpr = 1, F = 1, dirty = true, cardDirty = true;
 const CX = (BB[0] + BB[2]) / 2, CY = (BB[1] + BB[3]) / 2, SPAN = Math.max(BB[2] - BB[0], BB[3] - BB[1]);
@@ -1017,6 +1031,15 @@ const key = (y) => S.scen + '-' + (y == null ? S.year : y);
 const LASTY = YEARS[YEARS.length - 1];
 
 const DUT = SIM.duties.map((d, i) => ({ i: i, line: BY[d.l], dep: d.d, u: d.u, e: d.e, po: d.po, pi: d.pi, tr: d.tr, n: d.tr.length / 4 })).filter((d) => d.line && d.n && SH[d.tr[0]].P.length);
+// one real bus that runs out as timetabled and finishes after the re-cut (D-062): CASE.tt is its duty
+// as timetabled, CASE.me the same bus after the re-cut, CASE.help the reserve bus that drives its trips
+const CASE = (() => {
+  const c = SIM.case; if (!c) return null;
+  const me = DUT.find((d) => d.i === c.duty), help = DUT.find((d) => d.i === c.helper); if (!me || !help) return null;
+  const n = c.tr.length / 4, end = c.tr[(n - 1) * 4 + 2];
+  return { c: c, me: me, help: help, tt: { i: me.i, line: me.line, dep: me.dep, u: me.u, e: 0, po: c.po, pi: [end, end + (me.pi[1] - me.pi[0])], tr: c.tr, n: n } };
+})();
+const caseOn = (k) => !!CASE && S.case === k && S.follow === CASE.me;
 const DPOS = SIM.depot_names.map((n) => SIM.depots[n] || [0, 0]);
 const DEPI = SIM.depot_names.map((n) => DEP.findIndex((d) => d.row.depot_name === n));
 function shapeAt(sh, f) { const c = sh.cum, d = f * sh.len; let lo = 0, hi = c.length - 1; while (hi - lo > 1) { const m = (lo + hi) >> 1; if (c[m] <= d) lo = m; else hi = m; } const t = (d - c[lo]) / ((c[hi] - c[lo]) || 1), a = sh.P[lo], b = sh.P[hi]; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; }
@@ -1052,6 +1075,7 @@ function loadAt(name) { const set = loadSet(name), i = stepNow(); return set && 
 // the bus the page opens on: one whose line turns electric during the plan and, if any, is parked at
 // another depot during works; among those the one that ends its day with the least battery
 function pickBus() {
+  if (CASE) return CASE.me; // the bus of the bus chapter: it runs out as timetabled, the re-cut fixes it
   const movedLines = {}; for (const k in SIM.moved) if (k.charAt(0) === '1') for (const lid in SIM.moved[k]) movedLines[lid] = 1;
   let best = null;
   for (const d of DUT) { const t = d.line.tech[1] || '', conv = t.indexOf('E'); if (conv <= 0) continue; const s = (movedLines[d.line.line_id] ? 1e6 : 0) - d.e; if (!best || s > best.s) best = { d: d, s: s }; }
@@ -1204,7 +1228,17 @@ function routes(list, style, width) {
 function dots(a, style) { if (!a.length) return; ctx.fillStyle = style; ctx.beginPath(); for (let i = 0; i < a.length; i += 3) { ctx.moveTo(a[i] + a[i + 2], a[i + 1]); ctx.arc(a[i], a[i + 1], a[i + 2], 0, 6.2832); } ctx.fill(); }
 function label(text, x, y, ink, sky, align) { ctx.textAlign = align || 'left'; ctx.lineWidth = 4; ctx.strokeStyle = rgb(sky, 0.9); ctx.strokeText(text, x, y); ctx.fillStyle = rgb(ink); ctx.fillText(text, x, y); ctx.textAlign = 'left'; }
 let HITS = [], DHITS = [];
-function busNow() { const d = S.follow, t = dutyTime(d), dep = DPOS[depOf(d)]; if (t == null) return { p: [dep[0] + 240, dep[1] - 150], on: false, t: null, a: 0 }; const p = dutyAt(d, t, dep) || dep, p2 = dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p; return { p: p, on: true, t: t, a: (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : null }; }
+// where the bus followed is. In the case 'out' it drives its duty as timetabled and halts where its
+// battery is used up; the clock goes on, the bus does not
+function busNow() {
+  const out = caseOn('out'), d = out ? CASE.tt : S.follow, dep = DPOS[depOf(S.follow)], now = S.T * 3600;
+  const halt = out && now >= CASE.c.out && now < 30 * 3600, t = halt ? CASE.c.out : dutyTime(d);
+  if (t == null) return { p: [dep[0] + 240, dep[1] - 150], on: false, t: null, a: 0, halt: false };
+  const p = dutyAt(d, t, dep) || dep, p2 = halt ? p : dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p;
+  return { p: p, on: true, t: t, halt: halt, a: (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : null };
+}
+function followSoc(b) { return caseOn('out') ? (b.halt ? 0 : b.t == null ? CASE.tt.u : socAt(CASE.tt, b.t)) : socNow(S.follow); }
+const km0 = (v) => Math.round(v).toLocaleString('en-US');
 let lastAng = 0;
 const TRAIL = [];
 function socNow(d) { const t = dutyTime(d); return t == null ? (S.T * 3600 > d.pi[1] ? d.e : d.u) : socAt(d, t); }
@@ -1251,13 +1285,13 @@ function draw() {
     if (d === S.follow) continue;
     const q = pr(p[0], p[1], 0); if (!q || q[0] < -20 || q[0] > W + 20 || q[1] < -20 || q[1] > H + 20) continue;
     const r = Math.max(1.5, Math.min(8, F * 16 / q[2]));
-    if (r > 4.5) { const p2 = dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p; NEARBY.push([p, (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : 0, tech === 'C' ? hex('#8E877B') : tech === 'H' ? HY[1] : short.has(d.i) ? BAD : hex('#1F8A4C'), q[2]]); HITS.push(q[0], q[1], d.i); continue; }
+    if (r > 4.5) { const p2 = dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p; NEARBY.push([p, (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : 0, tech === 'C' ? hex('#8E877B') : tech === 'H' ? HY[1] : short.has(d.i) ? BAD : hex('#1F8A4C'), q[2], d]); HITS.push(q[0], q[1], d.i); continue; }
     (tech === 'C' ? B.c : tech === 'H' ? B.h : short.has(d.i) ? B.bad : B.e).push(q[0], q[1], r);
     HITS.push(q[0], q[1], d.i);
   }
   ctx.globalAlpha = S.show;
   for (const k of ['c', 'e', 'h']) { const a = PK[k]; if (!a.length) continue; ctx.strokeStyle = k === 'c' ? rgb(mixc(GAS[0], hex('#6F6A60'), n)) : k === 'h' ? rgb(HY[1]) : rgb(mixc(EL[0], EL[1], n)); ctx.lineWidth = Math.max(1.5, Math.min(7, F * 5 / (a[4] || 1))); ctx.lineCap = 'butt'; ctx.beginPath(); for (let i = 0; i < a.length; i += 5) { ctx.moveTo(a[i], a[i + 1]); ctx.lineTo(a[i + 2], a[i + 3]); } ctx.stroke(); ctx.lineCap = 'round'; }
-  NEARBY.sort((a, b) => b[3] - a[3]).forEach((o) => { box(o[0][0], o[0][1], 13, 4.5, 8, o[1], rgb(mixc(o[2], [255, 255, 255], 0.3)), rgb(o[2]), rgb(mixc(o[2], [0, 0, 0], 0.3))); });
+  NEARBY.sort((a, b) => b[3] - a[3]).forEach((o) => { ctx.globalAlpha = S.show * (S.case && !(caseOn('recut') && o[4] === CASE.help) ? 0.28 : 1); box(o[0][0], o[0][1], 13, 4.5, 8, o[1], rgb(mixc(o[2], [255, 255, 255], 0.3)), rgb(o[2]), rgb(mixc(o[2], [0, 0, 0], 0.3))); }); ctx.globalAlpha = S.show;
   dots(B.c, rgb(hex('#8E877B'), 0.95));
   if (n > 0.3) dots(B.e.map((v, i) => i % 3 === 2 ? v * 2.6 : v), rgb(EL[1], 0.14 * n));
   dots(B.e, rgb(mixc(EL[0], hex('#4FD08A'), n)));
@@ -1283,7 +1317,7 @@ function draw() {
   const b = busNow(); if (b.a != null) lastAng = b.a;
   const fq = S.decade ? null : pr(b.p[0], b.p[1], 0);
   if (fq) {
-    const s = Math.max(0.4, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : short.has(S.follow.i) ? BAD : hex('#1F8A4C');
+    const s = Math.max(0.4, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : b.halt || short.has(S.follow.i) ? BAD : hex('#1F8A4C');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
     const close = Math.max(0, Math.min(1, (1700 - cam.dist) / 600));
     if (close > 0 && sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13 * close); poly(sh); }
@@ -1293,14 +1327,39 @@ function draw() {
     if (b.on && (!TRAIL.length || Math.hypot(TRAIL[TRAIL.length - 1][0] - b.p[0], TRAIL[TRAIL.length - 1][1] - b.p[1]) > 12)) { TRAIL.push([b.p[0], b.p[1]]); if (TRAIL.length > 70) TRAIL.shift(); }
     for (let i = 1; i < TRAIL.length; i++) { const a = pr(TRAIL[i - 1][0], TRAIL[i - 1][1], 0), c = pr(TRAIL[i][0], TRAIL[i][1], 0); if (!a || !c) continue; ctx.strokeStyle = rgb(mixc(body, [255, 255, 255], 0.5), 0.75 * i / TRAIL.length); ctx.lineWidth = 2 + 5 * i / TRAIL.length; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
     if (n > 0.3) { const gl = ctx.createRadialGradient(fq[0], fq[1], 0, fq[0], fq[1], 70); gl.addColorStop(0, 'rgba(255,240,200,' + (0.3 * n) + ')'); gl.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(fq[0], fq[1], 70, 0, 6.2832); ctx.fill(); }
-    if (BUSM && close > 0) { ctx.globalAlpha = close; drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n); ctx.globalAlpha = 1; }
+    if (BUSM && close > 0) { ctx.globalAlpha = close; drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, b.halt ? 0.8 : short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n); ctx.globalAlpha = 1; }
     if (close < 1) { ctx.globalAlpha = (1 - close) * S.show; ctx.fillStyle = rgb(body); ctx.beginPath(); ctx.arc(fq[0], fq[1], 6, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1; }
     const tag =pr(b.p[0], b.p[1], 30 * s) || fq;
     ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
     const tagged = close > 0.5 || stage.classList.contains('explore'); // on the wide map the label waits for Explore
-    if (tagged) label('Line ' + fl.line_id + (b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, ink, sky, 'center');
-    // its battery, floating over it, from the same values as the card
-    if (ft === 'E' && tagged) { const soc = socNow(S.follow), f = Math.max(0, Math.min(1, soc / S.follow.u)), bw = 64, bx = tag[0] - bw / 2, by = tag[1] - 34; ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, 11); ctx.fillStyle = soc <= 0 ? '#ff3b30' : f < 0.2 ? '#e6a312' : '#35c27a'; ctx.fillRect(bx, by, bw * f, 7); }
+    if (tagged) label('Line ' + fl.line_id + (b.halt ? ' · out of battery' : b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, b.halt ? mixc(BAD, hex('#FF7A6E'), n) : ink, sky, 'center');
+    // its battery, floating over it, from the same values as the card; in the bus chapter's case it is
+    // larger, with the km the bus has to drive against its range (both from the tables)
+    if (ft === 'E' && tagged) {
+      const big = !!CASE && !!S.case && S.follow === CASE.me, soc = followSoc(b), f = Math.max(0, Math.min(1, soc / S.follow.u));
+      const bw = big ? 200 : 64, bh = big ? 15 : 7, bx = tag[0] - bw / 2, by = tag[1] - (big ? 64 : 34);
+      ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, bh + 4);
+      if (big) { ctx.strokeStyle = rgb(ink, 0.85); ctx.lineWidth = 1.5; ctx.strokeRect(bx - 2, by - 2, bw + 4, bh + 4); }
+      ctx.fillStyle = soc <= 0 ? '#ff3b30' : f < 0.2 ? '#e6a312' : '#35c27a'; ctx.fillRect(bx, by, bw * f, bh);
+      if (b.halt) { ctx.strokeStyle = rgb(BAD, 0.55 + 0.45 * Math.sin(performance.now() / 260)); ctx.lineWidth = 2.5; ctx.strokeRect(bx - 4, by - 4, bw + 8, bh + 8); }
+      if (big) {
+        const c = CASE.c;
+        ctx.font = '600 14px "Segoe UI",Arial,sans-serif';
+        label(km0(S.case === 'out' ? c.km_before : c.km_after) + ' km to drive · ' + km0(c.range) + ' km of range', tag[0], tag[1] - 33, b.halt ? mixc(BAD, hex('#FF7A6E'), n) : ink, sky, 'center');
+        if (S.case === 'recut') label('A reserve bus drives ' + c.given + ' of its trips', tag[0], by - 16, mixc(EL[0], EL[1], n), sky, 'center');
+      }
+    }
+    // the reserve bus of the re-cut, ringed and named where it is on the road
+    if (caseOn('recut')) {
+      const h = CASE.help, ht = dutyTime(h), hp = ht == null ? null : dutyAt(h, ht, DPOS[depOf(h)]), hq = hp && pr(hp[0], hp[1], 0);
+      if (hq && hq[0] > 0 && hq[0] < W && hq[1] > 0 && hq[1] < H) {
+        const g = mixc(EL[0], EL[1], n), hf = Math.max(0, Math.min(1, socAt(h, ht) / h.u)), top = pr(hp[0], hp[1], 22 * s) || hq;
+        ctx.strokeStyle = rgb(g, 0.95); ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(hq[0], hq[1], 20, 0, 6.2832); ctx.stroke();
+        ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
+        label('Reserve bus · ' + km0(CASE.c.helper_km) + ' km', top[0], top[1] - 30, g, sky, 'center');
+        ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(top[0] - 34, top[1] - 20, 68, 11); ctx.fillStyle = '#35c27a'; ctx.fillRect(top[0] - 32, top[1] - 18, 64 * hf, 7);
+      }
+    }
     if (S.level !== 'bus') { ctx.strokeStyle = rgb(ink, 0.9 * S.show); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(fq[0], fq[1], 11, 0, 6.2832); ctx.stroke(); }
   }
   if (S.peers && PEERS) drawPeers(ink, sky, n);
@@ -1430,13 +1489,21 @@ const SEG = CH.map((a, ci) => {
   $('#v-tl').append(sp);
   return { el: sp, f: f, n: n };
 });
+// an hour written as a moment of the bus chapter's case: just before the bus runs out as timetabled,
+// or just before it takes over from the reserve bus after the re-cut
+function hourToken(v) {
+  if (v === 'out') return CASE ? (CASE.c.out - 13) / 3600 : NaN;
+  if (v === 'handover') return CASE ? (CASE.me.po[1] - 26) / 3600 : NaN;
+  return +v;
+}
 function apply(ds, scene) {
   if (ds.scen != null) setScen(+ds.scen); else if (scene) setScen(1);
-  if (scene) { S.power = ''; S.peers = false; }
+  if (scene) { S.power = ''; S.peers = false; S.case = ''; }
   if (ds.power) S.power = ds.power;
+  if (ds.case) S.case = ds.case;
   if (ds.peers) { S.peers = true; peerT0 = performance.now(); }
   if (ds.year) setYear(yearToken(ds.year));
-  if (ds.hour) S.warp = +ds.hour;
+  if (ds.hour) { const h = hourToken(ds.hour); if (isFinite(h)) S.warp = h; }
   if (ds.charge) setCharge(ds.charge);
   if (ds.level) setLevel(ds.level);
   if (ds.dist) goal.dist = +ds.dist;
