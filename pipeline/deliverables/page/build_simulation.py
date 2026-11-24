@@ -594,8 +594,8 @@ def bus_model():
     shape = (
         np.stack(
             [
-                pos[:, along] - middle[along],
-                pos[:, across] - middle[across],
+                middle[along] - pos[:, along],  # the model file faces the other way:
+                middle[across] - pos[:, across],  # turned half round, not mirrored
                 pos[:, 1] - pos[:, 1].min(),
             ],
             axis=1,

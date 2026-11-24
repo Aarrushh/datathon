@@ -1519,8 +1519,10 @@ function frame(ts) {
   }
   aim();
   if (!pinned && !drag && S.level !== 'city') goal.yaw += dt * (S.level === 'bus' ? (cam.dist < 160 ? 0.16 : 0.04) : 0.05);
-  const k = 1 - Math.exp(-dt * 4), kt = 1 - Math.exp(-dt * (S.level === 'bus' ? 9 : 4));
-  for (const p of ['dist', 'yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
+  // the camera eases: its distance moves on a ratio scale, so a pull from one bus out to the city is even all the way
+  const zoom = Math.log(goal.dist / cam.dist), k = 1 - Math.exp(-dt * 1.5), kz = 1 - Math.exp(-dt * 1.15), kt = 1 - Math.exp(-dt * (S.level === 'bus' && Math.abs(zoom) < 0.6 ? 9 : 1.6));
+  if (Math.abs(zoom) > 1e-4) { cam.dist *= Math.exp(zoom * kz); dirty = true; }
+  for (const p of ['yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
   for (const p of ['tx', 'ty']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 0.05) { cam[p] += v * kt; dirty = true; } }
   if (dirty) { dirty = false; draw(); }
   if (cardDirty || (S.playing && ts - cardAt > 200)) { cardAt = ts; cards(); }
