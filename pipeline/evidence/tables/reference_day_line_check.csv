@@ -1,235 +1,235 @@
-route_id,daily_km,trips,blocks,route_short_name,peak_buses_supply,peak_buses_2026-09-29,peak_median_late_sep,in_gtfs,in_supply,km_per_bus_day
-001,1381.1499999999999,157,11,1,10.0,11.0,10.0,True,True,138.11499999999998
-002,1979.2759999999992,229,16,2,15.0,15.0,15.0,True,True,131.95173333333327
-003,1756.9649999999995,210,14,3,14.0,13.0,13.0,True,True,125.49749999999996
-004,1583.722,190,11,4,10.0,11.0,10.0,True,True,158.3722
-005,1565.8780000000002,166,10,5,9.0,9.0,9.0,True,True,173.98644444444446
-006,2165.3760000000007,256,16,6,14.0,14.0,14.0,True,True,154.66971428571432
-007,1496.5349999999999,157,9,7,8.0,9.0,8.0,True,True,187.06687499999998
-008,2058.819,183,13,8,12.0,13.0,12.5,True,True,171.56825
-009,2665.862,269,20,9,20.0,20.0,18.5,True,True,133.2931
-010,2282.048,252,16,10,16.0,15.0,15.0,True,True,142.628
-011,1172.9650000000001,171,9,11,8.0,9.0,8.5,True,True,146.62062500000002
-012,951.181,154,7,12,7.0,7.0,7.0,True,True,135.883
-014,2493.346,241,19,14,18.0,18.0,18.0,True,True,138.51922222222223
-015,837.6599999999999,134,7,15,6.0,7.0,6.0,True,True,139.60999999999999
-016,1459.1340000000002,186,10,16,10.0,10.0,9.5,True,True,145.91340000000002
-017,2144.721,205,14,17,13.0,13.0,13.0,True,True,164.97853846153845
-018,1464.648,150,10,18,9.0,9.0,9.0,True,True,162.73866666666666
-019,3267.2499999999995,429,27,19,29.0,28.0,28.5,True,True,112.66379310344826
-020,2581.7400000000007,274,18,20,17.0,17.0,17.0,True,True,151.86705882352945
-021,2845.3199999999997,309,21,21,20.0,20.0,20.0,True,True,142.266
-022,1448.82,180,7,22,6.0,6.0,6.0,True,True,241.47
-023,2938.1250000000005,273,18,23,17.0,17.0,17.0,True,True,172.83088235294122
-024,1773.579,251,14,24,14.0,13.0,13.0,True,True,126.68421428571428
-025,2422.1070000000004,237,17,25,16.0,16.0,16.0,True,True,151.38168750000003
-026,1246.465,197,9,26,8.0,8.0,8.0,True,True,155.808125
-027,3087.558,387,24,27,23.0,23.0,23.0,True,True,134.24165217391305
-028,3083.859,352,22,28,21.0,21.0,21.0,True,True,146.85042857142858
-029,1724.531,195,10,29,10.0,9.0,9.0,True,True,172.4531
-030,2436.9839999999995,272,15,30,14.0,15.0,14.0,True,True,174.0702857142857
-031,2384.1800000000003,293,16,31,15.0,15.0,15.0,True,True,158.94533333333337
-032,2502.0529999999994,261,15,32,14.0,15.0,14.5,True,True,178.7180714285714
-033,406.02,60,2,33,2.0,2.0,2.0,True,True,203.01
-034,3782.31,310,24,34,23.0,23.0,23.0,True,True,164.44826086956522
-035,2599.156,233,17,35,16.0,16.0,16.0,True,True,162.44725
-036,1596.476,148,8,36,8.0,8.0,7.5,True,True,199.5595
-037,1350.9280000000003,184,9,37,8.0,8.0,8.0,True,True,168.86600000000004
-038,2255.1590000000006,224,14,38,13.0,14.0,13.0,True,True,173.47376923076928
-039,3026.172,246,15,39,14.0,14.0,14.0,True,True,216.15514285714286
-040,1453.1399999999999,180,9,40,8.0,8.0,8.0,True,True,181.64249999999998
-041,733.1230000000003,112,4,41,4.0,4.0,4.0,True,True,183.28075000000007
-042,1243.926,217,8,42,7.0,8.0,7.0,True,True,177.70371428571428
-043,1384.1970000000001,173,10,43,10.0,10.0,10.0,True,True,138.4197
-044,1440.7520000000002,212,11,44,10.0,10.0,10.0,True,True,144.07520000000002
-045,2086.2699999999995,247,13,45,12.0,12.0,12.0,True,True,173.8558333333333
-046,1392.93,215,11,46,10.0,10.0,10.0,True,True,139.293
-047,1680.9020000000003,165,10,47,9.0,9.0,9.0,True,True,186.76688888888893
-048,1639.958,165,11,48,10.0,10.0,10.0,True,True,163.9958
-049,3433.827,331,22,49,21.0,21.0,21.0,True,True,163.51557142857143
-050,648.784,164,5,50,4.0,5.0,4.0,True,True,162.196
-051,1127.3080000000002,182,8,51,7.0,7.0,7.0,True,True,161.04400000000004
-052,1221.528,176,9,52,8.0,8.0,8.0,True,True,152.691
-053,1831.718,220,13,53,13.0,12.0,12.0,True,True,140.90138461538461
-054,1728.5800000000002,164,12,54,11.0,11.0,11.0,True,True,157.14363636363638
-055,1689.105,174,12,55,10.0,10.0,10.0,True,True,168.9105
-056,2039.517,342,16,56,15.0,15.0,15.0,True,True,135.9678
-057,1290.725,170,8,57,7.0,7.0,7.0,True,True,184.3892857142857
-058,1477.728,192,8,58,7.0,7.0,7.0,True,True,211.104
-059,1268.5439999999999,143,7,59,6.0,6.0,6.0,True,True,211.42399999999998
-060,2126.9910000000004,251,16,60,15.0,15.0,15.0,True,True,141.79940000000002
-061,1605.2459999999999,258,14,61,13.0,13.0,13.0,True,True,123.48046153846153
-062,1918.0070000000003,182,13,62,12.0,12.0,12.0,True,True,159.83391666666668
-063,2251.016,192,14,63,14.0,14.0,13.5,True,True,160.78685714285714
-064,1786.449,194,9,64,8.0,9.0,8.0,True,True,223.306125
-065,1679.58,168,12,65,11.0,10.0,11.0,True,True,152.6890909090909
-066,1651.8990000000001,183,9,66,9.0,8.0,8.5,True,True,183.54433333333336
-067,1464.1710000000003,180,9,67,8.0,9.0,8.0,True,True,183.02137500000003
-068,3500.2559999999994,394,24,C1,23.0,23.0,23.0,True,True,152.18504347826084
-069,3306.0280000000002,363,23,C2,22.0,22.0,22.0,True,True,150.274
-070,3238.243000000001,332,21,70,20.0,20.0,20.0,True,True,161.91215000000005
-071,1898.0829999999999,149,11,71,10.0,13.0,10.0,True,True,189.80829999999997
-072,1254.1539999999998,162,9,72,8.0,8.0,8.0,True,True,156.76924999999997
-073,1412.1690000000003,163,9,73,8.0,8.0,8.0,True,True,176.52112500000004
-074,1186.0749999999996,132,9,74,8.0,8.0,8.0,True,True,148.25937499999995
-075,609.695,165,5,75,5.0,5.0,5.0,True,True,121.93900000000001
-076,828.0540000000001,119,4,76,4.0,4.0,4.0,True,True,207.01350000000002
-077,2521.603,275,14,77,14.0,13.0,13.0,True,True,180.1145
-078,1601.802,158,10,78,9.0,9.0,9.0,True,True,177.97799999999998
-079,1302.9940000000004,105,5,79,5.0,5.0,5.0,True,True,260.5988000000001
-081,780.8659999999996,125,5,81,5.0,5.0,5.0,True,True,156.17319999999992
-082,2837.898,242,19,82,18.0,18.0,18.0,True,True,157.661
-083,3077.446,251,16,83,15.0,15.0,15.0,True,True,205.16306666666665
-085,2810.398,238,15,85,14.0,14.0,14.0,True,True,200.7427142857143
-086,1389.1960000000004,152,9,86,8.0,8.0,8.0,True,True,173.64950000000005
-087,1203.5479999999998,171,8,87,7.0,8.0,7.0,True,True,171.93542857142853
-088,635.0079999999999,82,2,88,2.0,2.0,2.0,True,True,317.50399999999996
-090,958.3559999999998,126,4,E,4.0,4.0,4.0,True,True,239.58899999999994
-091,963.0899999999999,255,9,F,9.0,9.0,9.0,True,True,107.00999999999999
-092,1116.1709999999996,343,13,G,13.0,13.0,12.5,True,True,85.85930769230767
-093,3719.5499999999997,415,16,A,16.0,16.0,16.0,True,True,232.47187499999998
-096,1565.076,201,9,H,9.0,8.0,8.0,True,True,173.89733333333334
-099,640.5879999999999,194,5,U,4.0,4.0,4.0,True,True,160.14699999999996
-100,1012.0510000000003,122,5,100,4.0,5.0,4.5,True,True,253.01275000000007
-101,1064.3180000000002,118,4,101,4.0,4.0,4.0,True,True,266.07950000000005
-102,2345.0550000000003,280,17,102,17.0,17.0,17.0,True,True,137.9444117647059
-103,1728.575,167,10,103,9.0,9.0,9.0,True,True,192.0638888888889
-104,1232.1939999999997,186,6,104,6.0,6.0,6.0,True,True,205.3656666666666
-105,1558.121,137,8,105,7.0,8.0,8.0,True,True,222.5887142857143
-106,1833.0080000000003,167,10,106,9.0,10.0,9.0,True,True,203.6675555555556
-107,1044.5599999999997,160,5,107,4.0,5.0,4.0,True,True,261.13999999999993
-108,476.1389999999999,86,4,108,4.0,4.0,4.0,True,True,119.03474999999997
-109,505.86899999999986,102,3,109,3.0,3.0,3.0,True,True,168.62299999999996
-110,217.80399999999997,34,2,110,2.0,2.0,2.0,True,True,108.90199999999999
-111,772.1279999999999,168,6,111,6.0,6.0,6.0,True,True,128.688
-112,1599.065,130,6,112,5.0,6.0,5.0,True,True,319.813
-113,1848.17,250,12,113,11.0,11.0,11.0,True,True,168.01545454545456
-114,3071.1160000000004,227,17,114,15.0,16.0,16.0,True,True,204.74106666666668
-115,4351.425000000001,295,22,115,21.0,22.0,21.0,True,True,207.21071428571435
-116,1953.4239999999998,151,12,116,11.0,11.0,11.0,True,True,177.58399999999997
-118,2267.6639999999993,224,15,118,14.0,14.0,14.0,True,True,161.97599999999994
-119,1039.087,131,7,119,7.0,7.0,7.0,True,True,148.441
-120,1367.026,167,9,120,8.0,8.0,8.0,True,True,170.87825
-121,1372.2379999999996,135,8,121,8.0,8.0,7.5,True,True,171.52974999999995
-122,1626.016,170,9,122,8.0,8.0,8.0,True,True,203.252
-123,1471.3939999999998,141,8,123,7.0,7.0,7.0,True,True,210.19914285714282
-124,2258.1639999999998,222,13,124,13.0,13.0,12.5,True,True,173.70492307692305
-125,1883.1439999999996,232,9,125,9.0,9.0,8.5,True,True,209.23822222222216
-126,1214.32,173,8,126,7.0,7.0,7.0,True,True,173.4742857142857
-127,1290.8079999999998,188,7,127,6.0,6.0,6.0,True,True,215.13466666666662
-128,1384.551,237,10,128,9.0,9.0,9.0,True,True,153.839
-129,913.836,147,5,129,4.0,5.0,5.0,True,True,228.459
-130,2169.3860000000004,130,9,130,9.0,9.0,9.0,True,True,241.04288888888894
-131,1512.7909999999997,144,9,131,8.0,8.0,8.0,True,True,189.09887499999996
-132,2782.088,239,15,132,14.0,14.0,14.0,True,True,198.72057142857145
-133,4285.172999999999,291,22,133,21.0,21.0,21.0,True,True,204.0558571428571
-134,1627.982,167,11,134,10.0,10.0,10.0,True,True,162.7982
-135,589.503,183,4,135,4.0,4.0,4.0,True,True,147.37575
-136,784.337,161,5,136,5.0,5.0,5.0,True,True,156.8674
-137,1648.8890000000004,143,9,137,9.0,8.0,8.5,True,True,183.20988888888894
-138,2709.4700000000003,231,16,138,16.0,16.0,15.5,True,True,169.34187500000002
-139,1020.37,130,6,139,6.0,6.0,6.0,True,True,170.06166666666667
-140,1486.886,170,9,140,9.0,9.0,9.0,True,True,165.20955555555554
-141,952.6609999999998,158,6,141,5.0,6.0,5.0,True,True,190.53219999999996
-142,1782.2060000000001,164,11,142,10.0,10.0,10.0,True,True,178.22060000000002
-143,2212.7940000000003,239,14,143,13.0,13.0,13.0,True,True,170.2149230769231
-144,1189.765,192,9,144,8.0,8.0,8.0,True,True,148.720625
-145,2097.6000000000004,160,8,145,8.0,8.0,7.5,True,True,262.20000000000005
-146,2098.6440000000002,234,16,146,15.0,15.0,15.0,True,True,139.9096
-147,3202.8810000000003,303,20,147,19.0,19.0,19.0,True,True,168.57268421052632
-148,1401.338,163,9,148,8.0,8.0,8.0,True,True,175.16725
-149,946.055,159,7,149,7.0,7.0,7.0,True,True,135.1507142857143
-150,2853.255,222,16,150,15.0,15.0,15.0,True,True,190.217
-151,1013.4949999999999,153,5,151,5.0,5.0,5.0,True,True,202.69899999999998
-152,887.8909999999998,202,6,152,6.0,6.0,5.5,True,True,147.9818333333333
-153,1546.1509999999998,150,9,153,9.0,9.0,8.0,True,True,171.79455555555555
-155,1695.318,175,9,155,9.0,9.0,9.0,True,True,188.36866666666666
-156,982.08,160,7,156,7.0,6.0,6.5,True,True,140.29714285714286
-158,1011.8159999999998,162,9,158,9.0,9.0,9.0,True,True,112.42399999999998
-159,1742.395,140,8,159,8.0,8.0,8.0,True,True,217.799375
-160,1562.4080000000001,138,7,160,7.0,7.0,6.5,True,True,223.20114285714288
-161,2566.274,186,13,161,12.0,13.0,12.0,True,True,213.85616666666667
-162,2575.7580000000003,179,10,162,10.0,10.0,10.0,True,True,257.5758
-163,516.9780000000001,66,2,163,2.0,2.0,2.0,True,True,258.48900000000003
-164,1984.2060000000001,144,6,164,6.0,6.0,6.0,True,True,330.701
-165,2443.591,152,9,165,9.0,9.0,9.0,True,True,271.5101111111111
-166,998.4059999999998,54,4,166,4.0,4.0,4.0,True,True,249.60149999999996
-167,1915.192,167,8,167,7.0,7.0,7.0,True,True,273.5988571428571
-170,2251.797,159,9,170,8.0,8.0,8.0,True,True,281.474625
-171,1445.206,196,7,171,8.0,8.0,8.0,True,True,180.65075
-172,1476.2150000000001,130,8,172,8.0,7.0,7.0,True,True,184.52687500000002
-173,1471.6289999999997,225,8,173,8.0,8.0,7.0,True,True,183.95362499999996
-174,2571.8189999999995,189,12,174,11.0,12.0,11.0,True,True,233.80172727272722
-175,1820.2780000000002,182,7,175,7.0,6.0,6.0,True,True,260.0397142857143
-176,2254.3559999999998,262,14,176,14.0,13.0,13.0,True,True,161.02542857142856
-177,446.82900000000006,149,5,177,5.0,5.0,5.0,True,True,89.36580000000001
-178,1306.3639999999998,170,9,178,9.0,9.0,9.0,True,True,145.15155555555555
-179,1246.5139999999997,76,4,179,4.0,4.0,4.0,True,True,311.6284999999999
-180,323.03599999999994,56,2,180,2.0,2.0,2.0,True,True,161.51799999999997
-200,2904.2550000000006,162,6,200,6.0,6.0,6.0,True,True,484.0425000000001
-203,3191.9879999999994,136,7,203,7.0,7.0,7.0,True,True,455.9982857142856
-210,995.8639999999999,195,8,210,8.0,8.0,7.5,True,True,124.48299999999999
-215,219.801,82,2,215,2.0,2.0,2.0,True,True,109.9005
-247,487.4939999999999,84,3,247,3.0,3.0,3.0,True,True,162.49799999999996
-310,663.9800000000001,127,5,310,5.0,5.0,5.0,True,True,132.79600000000002
-361,1050.6509999999998,218,12,001,11.0,11.0,11.0,True,True,95.51372727272725
-362,720.0050000000001,130,10,002,8.0,8.0,8.0,True,True,90.00062500000001
-363,863.9490000000001,138,8,C03,8.0,8.0,8.0,True,True,107.99362500000001
-401,2172.3709999999996,209,11,E1,10.0,10.0,10.5,True,True,217.23709999999997
-402,1638.56,196,6,E2,6.0,6.0,6.0,True,True,273.0933333333333
-403,3301.485,355,18,E3,17.0,20.0,17.0,True,True,194.205
-404,2186.5759999999996,274,10,E4,9.0,10.0,10.0,True,True,242.95288888888885
-405,3226.6059999999993,236,14,E5,13.0,13.0,13.0,True,True,248.2004615384615
-451,311.7600000000002,120,2,T11,2.0,2.0,2.0,True,True,155.8800000000001
-452,198.594,102,1,T23,1.0,1.0,1.0,True,True,198.594
-453,858.5979999999998,118,4,T32,4.0,4.0,4.0,True,True,214.64949999999996
-454,373.842,92,2,T31,2.0,2.0,2.0,True,True,186.921
-455,1062.9080000000001,143,5,T61,5.0,5.0,5.0,True,True,212.58160000000004
-456,365.70700000000005,94,2,T41,2.0,2.0,2.0,True,True,182.85350000000003
-481,441.47999999999996,240,4,H1,4.0,4.0,4.0,True,True,110.36999999999999
-501,286.3690000000001,21,3,N1,3.0,3.0,3.0,True,True,95.45633333333336
-502,341.286,21,3,N2,3.0,3.0,3.0,True,True,113.762
-503,257.912,21,3,N3,3.0,3.0,3.0,True,True,85.97066666666666
-504,358.05,21,3,N4,3.0,3.0,3.0,True,True,119.35000000000001
-505,360.052,21,4,N5,4.0,4.0,4.0,True,True,90.013
-506,431.13899999999995,21,4,N6,4.0,4.0,4.0,True,True,107.78474999999999
-507,294.991,21,3,N7,3.0,3.0,3.0,True,True,98.33033333333333
-508,281.305,21,3,N8,3.0,3.0,3.0,True,True,93.76833333333333
-509,385.245,21,3,N9,3.0,3.0,3.0,True,True,128.415
-510,171.36,22,2,N10,2.0,2.0,2.0,True,True,85.68
-511,207.19199999999998,21,3,N11,4.0,4.0,4.0,True,True,51.797999999999995
-512,288.61499999999995,21,3,N12,3.0,3.0,3.0,True,True,96.20499999999998
-513,267.384,21,3,N13,3.0,3.0,3.0,True,True,89.128
-514,289.042,21,3,N14,3.0,3.0,3.0,True,True,96.34733333333332
-515,243.44800000000004,21,3,N15,3.0,3.0,3.0,True,True,81.14933333333335
-516,307.376,21,3,N16,3.0,3.0,3.0,True,True,102.45866666666666
-517,261.266,21,3,N17,3.0,3.0,3.0,True,True,87.08866666666667
-518,280.661,21,3,N18,3.0,3.0,3.0,True,True,93.55366666666667
-519,294.675,21,3,N19,3.0,3.0,3.0,True,True,98.22500000000001
-520,332.598,21,3,N20,3.0,3.0,3.0,True,True,110.866
-521,249.24900000000005,21,3,N21,3.0,3.0,3.0,True,True,83.08300000000001
-522,228.95899999999997,21,3,N22,3.0,3.0,3.0,True,True,76.31966666666666
-523,309.632,21,3,N23,3.0,3.0,3.0,True,True,103.21066666666667
-524,365.8289999999999,21,3,N24,3.0,3.0,3.0,True,True,121.94299999999997
-525,215.67499999999998,21,3,N25,3.0,3.0,3.0,True,True,71.89166666666667
-526,244.10900000000004,21,3,N26,3.0,3.0,3.0,True,True,81.36966666666667
-527,484.41799999999995,22,2,N27,2.0,2.0,2.0,True,True,242.20899999999997
-528,238.77000000000004,20,2,N28,2.0,2.0,2.0,True,True,119.38500000000002
-529,180.48999999999995,20,2,NC1,2.0,2.0,2.0,True,True,90.24499999999998
-530,187.43,20,2,NC2,2.0,2.0,2.0,True,True,93.715
-531,269.32,20,2,N31,2.0,2.0,2.0,True,True,134.66
-532,387.8900000000001,20,2,N32,2.0,2.0,2.0,True,True,193.94500000000005
-601,365.437,142,7,M1,5.0,5.0,5.0,True,True,73.0874
-603,194.24199999999996,68,2,M3,2.0,2.0,2.0,True,True,97.12099999999998
-709,853.3119999999999,128,4,SE709,4.0,2.0,2.0,True,True,213.32799999999997
-718,214.513,26,1,SE718,1.0,1.0,1.0,True,True,214.513
-730,41.208000000000006,6,1,SE730,,,,True,False,
-766,52.554,6,1,SE766,,,,True,False,
-831,2564.703,164,10,BR1,10.0,10.0,9.0,True,True,256.4703
-832,513.15,44,2,SE832,2.0,2.0,2.0,True,True,256.575
-833,187.64199999999997,28,1,SE833,1.0,1.0,1.0,True,True,187.64199999999997
-866,537.7950000000001,222,4,SE3,4.0,4.0,4.0,True,True,134.44875000000002
-869,787.8359999999999,62,14,SC1,14.0,14.0,14.0,True,True,56.273999999999994
-870,797.792,62,14,SC2,15.0,17.0,14.5,True,True,53.18613333333334
-881,2448.2599999999998,785,15,S10,15.0,15.0,15.0,True,True,163.21733333333333
-898,867.9279999999998,92,3,SE2,3.0,3.0,3.0,True,True,289.30933333333326
+route_id,daily_km,trips,blocks,route_short_name,peak_buses_supply,peak_buses_2026-09-29,peak_median_late_sep,in_gtfs,in_supply,km_per_bus_day,raw_file,class
+001,1381.1499999999999,157,11,1,10.0,11.0,10.0,True,True,138.11499999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+002,1979.2759999999992,229,16,2,15.0,15.0,15.0,True,True,131.95173333333327,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+003,1756.9649999999995,210,14,3,14.0,13.0,13.0,True,True,125.49749999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+004,1583.722,190,11,4,10.0,11.0,10.0,True,True,158.3722,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+005,1565.8780000000002,166,10,5,9.0,9.0,9.0,True,True,173.98644444444446,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+006,2165.3760000000007,256,16,6,14.0,14.0,14.0,True,True,154.66971428571432,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+007,1496.5349999999999,157,9,7,8.0,9.0,8.0,True,True,187.06687499999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+008,2058.819,183,13,8,12.0,13.0,12.5,True,True,171.56825,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+009,2665.862,269,20,9,20.0,20.0,18.5,True,True,133.2931,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+010,2282.048,252,16,10,16.0,15.0,15.0,True,True,142.628,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+011,1172.9650000000001,171,9,11,8.0,9.0,8.5,True,True,146.62062500000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+012,951.181,154,7,12,7.0,7.0,7.0,True,True,135.883,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+014,2493.346,241,19,14,18.0,18.0,18.0,True,True,138.51922222222223,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+015,837.6599999999999,134,7,15,6.0,7.0,6.0,True,True,139.60999999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+016,1459.1340000000002,186,10,16,10.0,10.0,9.5,True,True,145.91340000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+017,2144.721,205,14,17,13.0,13.0,13.0,True,True,164.97853846153845,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+018,1464.648,150,10,18,9.0,9.0,9.0,True,True,162.73866666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+019,3267.2499999999995,429,27,19,29.0,28.0,28.5,True,True,112.66379310344826,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+020,2581.7400000000007,274,18,20,17.0,17.0,17.0,True,True,151.86705882352945,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+021,2845.3199999999997,309,21,21,20.0,20.0,20.0,True,True,142.266,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+022,1448.82,180,7,22,6.0,6.0,6.0,True,True,241.47,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+023,2938.1250000000005,273,18,23,17.0,17.0,17.0,True,True,172.83088235294122,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+024,1773.579,251,14,24,14.0,13.0,13.0,True,True,126.68421428571428,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+025,2422.1070000000004,237,17,25,16.0,16.0,16.0,True,True,151.38168750000003,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+026,1246.465,197,9,26,8.0,8.0,8.0,True,True,155.808125,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+027,3087.558,387,24,27,23.0,23.0,23.0,True,True,134.24165217391305,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+028,3083.859,352,22,28,21.0,21.0,21.0,True,True,146.85042857142858,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+029,1724.531,195,10,29,10.0,9.0,9.0,True,True,172.4531,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+030,2436.9839999999995,272,15,30,14.0,15.0,14.0,True,True,174.0702857142857,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+031,2384.1800000000003,293,16,31,15.0,15.0,15.0,True,True,158.94533333333337,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+032,2502.0529999999994,261,15,32,14.0,15.0,14.5,True,True,178.7180714285714,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+033,406.02,60,2,33,2.0,2.0,2.0,True,True,203.01,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+034,3782.31,310,24,34,23.0,23.0,23.0,True,True,164.44826086956522,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+035,2599.156,233,17,35,16.0,16.0,16.0,True,True,162.44725,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+036,1596.476,148,8,36,8.0,8.0,7.5,True,True,199.5595,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+037,1350.9280000000003,184,9,37,8.0,8.0,8.0,True,True,168.86600000000004,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+038,2255.1590000000006,224,14,38,13.0,14.0,13.0,True,True,173.47376923076928,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+039,3026.172,246,15,39,14.0,14.0,14.0,True,True,216.15514285714286,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+040,1453.1399999999999,180,9,40,8.0,8.0,8.0,True,True,181.64249999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+041,733.1230000000003,112,4,41,4.0,4.0,4.0,True,True,183.28075000000007,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+042,1243.926,217,8,42,7.0,8.0,7.0,True,True,177.70371428571428,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+043,1384.1970000000001,173,10,43,10.0,10.0,10.0,True,True,138.4197,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+044,1440.7520000000002,212,11,44,10.0,10.0,10.0,True,True,144.07520000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+045,2086.2699999999995,247,13,45,12.0,12.0,12.0,True,True,173.8558333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+046,1392.93,215,11,46,10.0,10.0,10.0,True,True,139.293,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+047,1680.9020000000003,165,10,47,9.0,9.0,9.0,True,True,186.76688888888893,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+048,1639.958,165,11,48,10.0,10.0,10.0,True,True,163.9958,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+049,3433.827,331,22,49,21.0,21.0,21.0,True,True,163.51557142857143,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+050,648.784,164,5,50,4.0,5.0,4.0,True,True,162.196,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+051,1127.3080000000002,182,8,51,7.0,7.0,7.0,True,True,161.04400000000004,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+052,1221.528,176,9,52,8.0,8.0,8.0,True,True,152.691,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+053,1831.718,220,13,53,13.0,12.0,12.0,True,True,140.90138461538461,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+054,1728.5800000000002,164,12,54,11.0,11.0,11.0,True,True,157.14363636363638,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+055,1689.105,174,12,55,10.0,10.0,10.0,True,True,168.9105,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+056,2039.517,342,16,56,15.0,15.0,15.0,True,True,135.9678,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+057,1290.725,170,8,57,7.0,7.0,7.0,True,True,184.3892857142857,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+058,1477.728,192,8,58,7.0,7.0,7.0,True,True,211.104,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+059,1268.5439999999999,143,7,59,6.0,6.0,6.0,True,True,211.42399999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+060,2126.9910000000004,251,16,60,15.0,15.0,15.0,True,True,141.79940000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+061,1605.2459999999999,258,14,61,13.0,13.0,13.0,True,True,123.48046153846153,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+062,1918.0070000000003,182,13,62,12.0,12.0,12.0,True,True,159.83391666666668,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+063,2251.016,192,14,63,14.0,14.0,13.5,True,True,160.78685714285714,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+064,1786.449,194,9,64,8.0,9.0,8.0,True,True,223.306125,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+065,1679.58,168,12,65,11.0,10.0,11.0,True,True,152.6890909090909,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+066,1651.8990000000001,183,9,66,9.0,8.0,8.5,True,True,183.54433333333336,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+067,1464.1710000000003,180,9,67,8.0,9.0,8.0,True,True,183.02137500000003,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+068,3500.2559999999994,394,24,C1,23.0,23.0,23.0,True,True,152.18504347826084,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+069,3306.0280000000002,363,23,C2,22.0,22.0,22.0,True,True,150.274,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+070,3238.243000000001,332,21,70,20.0,20.0,20.0,True,True,161.91215000000005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+071,1898.0829999999999,149,11,71,10.0,13.0,10.0,True,True,189.80829999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+072,1254.1539999999998,162,9,72,8.0,8.0,8.0,True,True,156.76924999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+073,1412.1690000000003,163,9,73,8.0,8.0,8.0,True,True,176.52112500000004,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+074,1186.0749999999996,132,9,74,8.0,8.0,8.0,True,True,148.25937499999995,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+075,609.695,165,5,75,5.0,5.0,5.0,True,True,121.93900000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+076,828.0540000000001,119,4,76,4.0,4.0,4.0,True,True,207.01350000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+077,2521.603,275,14,77,14.0,13.0,13.0,True,True,180.1145,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+078,1601.802,158,10,78,9.0,9.0,9.0,True,True,177.97799999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+079,1302.9940000000004,105,5,79,5.0,5.0,5.0,True,True,260.5988000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+081,780.8659999999996,125,5,81,5.0,5.0,5.0,True,True,156.17319999999992,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+082,2837.898,242,19,82,18.0,18.0,18.0,True,True,157.661,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+083,3077.446,251,16,83,15.0,15.0,15.0,True,True,205.16306666666665,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+085,2810.398,238,15,85,14.0,14.0,14.0,True,True,200.7427142857143,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+086,1389.1960000000004,152,9,86,8.0,8.0,8.0,True,True,173.64950000000005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+087,1203.5479999999998,171,8,87,7.0,8.0,7.0,True,True,171.93542857142853,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+088,635.0079999999999,82,2,88,2.0,2.0,2.0,True,True,317.50399999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+090,958.3559999999998,126,4,E,4.0,4.0,4.0,True,True,239.58899999999994,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+091,963.0899999999999,255,9,F,9.0,9.0,9.0,True,True,107.00999999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+092,1116.1709999999996,343,13,G,13.0,13.0,12.5,True,True,85.85930769230767,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+093,3719.5499999999997,415,16,A,16.0,16.0,16.0,True,True,232.47187499999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+096,1565.076,201,9,H,9.0,8.0,8.0,True,True,173.89733333333334,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+099,640.5879999999999,194,5,U,4.0,4.0,4.0,True,True,160.14699999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+100,1012.0510000000003,122,5,100,4.0,5.0,4.5,True,True,253.01275000000007,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+101,1064.3180000000002,118,4,101,4.0,4.0,4.0,True,True,266.07950000000005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+102,2345.0550000000003,280,17,102,17.0,17.0,17.0,True,True,137.9444117647059,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+103,1728.575,167,10,103,9.0,9.0,9.0,True,True,192.0638888888889,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+104,1232.1939999999997,186,6,104,6.0,6.0,6.0,True,True,205.3656666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+105,1558.121,137,8,105,7.0,8.0,8.0,True,True,222.5887142857143,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+106,1833.0080000000003,167,10,106,9.0,10.0,9.0,True,True,203.6675555555556,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+107,1044.5599999999997,160,5,107,4.0,5.0,4.0,True,True,261.13999999999993,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+108,476.1389999999999,86,4,108,4.0,4.0,4.0,True,True,119.03474999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+109,505.86899999999986,102,3,109,3.0,3.0,3.0,True,True,168.62299999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+110,217.80399999999997,34,2,110,2.0,2.0,2.0,True,True,108.90199999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+111,772.1279999999999,168,6,111,6.0,6.0,6.0,True,True,128.688,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+112,1599.065,130,6,112,5.0,6.0,5.0,True,True,319.813,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+113,1848.17,250,12,113,11.0,11.0,11.0,True,True,168.01545454545456,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+114,3071.1160000000004,227,17,114,15.0,16.0,16.0,True,True,204.74106666666668,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+115,4351.425000000001,295,22,115,21.0,22.0,21.0,True,True,207.21071428571435,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+116,1953.4239999999998,151,12,116,11.0,11.0,11.0,True,True,177.58399999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+118,2267.6639999999993,224,15,118,14.0,14.0,14.0,True,True,161.97599999999994,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+119,1039.087,131,7,119,7.0,7.0,7.0,True,True,148.441,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+120,1367.026,167,9,120,8.0,8.0,8.0,True,True,170.87825,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+121,1372.2379999999996,135,8,121,8.0,8.0,7.5,True,True,171.52974999999995,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+122,1626.016,170,9,122,8.0,8.0,8.0,True,True,203.252,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+123,1471.3939999999998,141,8,123,7.0,7.0,7.0,True,True,210.19914285714282,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+124,2258.1639999999998,222,13,124,13.0,13.0,12.5,True,True,173.70492307692305,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+125,1883.1439999999996,232,9,125,9.0,9.0,8.5,True,True,209.23822222222216,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+126,1214.32,173,8,126,7.0,7.0,7.0,True,True,173.4742857142857,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+127,1290.8079999999998,188,7,127,6.0,6.0,6.0,True,True,215.13466666666662,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+128,1384.551,237,10,128,9.0,9.0,9.0,True,True,153.839,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+129,913.836,147,5,129,4.0,5.0,5.0,True,True,228.459,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+130,2169.3860000000004,130,9,130,9.0,9.0,9.0,True,True,241.04288888888894,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+131,1512.7909999999997,144,9,131,8.0,8.0,8.0,True,True,189.09887499999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+132,2782.088,239,15,132,14.0,14.0,14.0,True,True,198.72057142857145,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+133,4285.172999999999,291,22,133,21.0,21.0,21.0,True,True,204.0558571428571,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+134,1627.982,167,11,134,10.0,10.0,10.0,True,True,162.7982,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+135,589.503,183,4,135,4.0,4.0,4.0,True,True,147.37575,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+136,784.337,161,5,136,5.0,5.0,5.0,True,True,156.8674,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+137,1648.8890000000004,143,9,137,9.0,8.0,8.5,True,True,183.20988888888894,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+138,2709.4700000000003,231,16,138,16.0,16.0,15.5,True,True,169.34187500000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+139,1020.37,130,6,139,6.0,6.0,6.0,True,True,170.06166666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+140,1486.886,170,9,140,9.0,9.0,9.0,True,True,165.20955555555554,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+141,952.6609999999998,158,6,141,5.0,6.0,5.0,True,True,190.53219999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+142,1782.2060000000001,164,11,142,10.0,10.0,10.0,True,True,178.22060000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+143,2212.7940000000003,239,14,143,13.0,13.0,13.0,True,True,170.2149230769231,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+144,1189.765,192,9,144,8.0,8.0,8.0,True,True,148.720625,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+145,2097.6000000000004,160,8,145,8.0,8.0,7.5,True,True,262.20000000000005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+146,2098.6440000000002,234,16,146,15.0,15.0,15.0,True,True,139.9096,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+147,3202.8810000000003,303,20,147,19.0,19.0,19.0,True,True,168.57268421052632,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+148,1401.338,163,9,148,8.0,8.0,8.0,True,True,175.16725,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+149,946.055,159,7,149,7.0,7.0,7.0,True,True,135.1507142857143,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+150,2853.255,222,16,150,15.0,15.0,15.0,True,True,190.217,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+151,1013.4949999999999,153,5,151,5.0,5.0,5.0,True,True,202.69899999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+152,887.8909999999998,202,6,152,6.0,6.0,5.5,True,True,147.9818333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+153,1546.1509999999998,150,9,153,9.0,9.0,8.0,True,True,171.79455555555555,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+155,1695.318,175,9,155,9.0,9.0,9.0,True,True,188.36866666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+156,982.08,160,7,156,7.0,6.0,6.5,True,True,140.29714285714286,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+158,1011.8159999999998,162,9,158,9.0,9.0,9.0,True,True,112.42399999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+159,1742.395,140,8,159,8.0,8.0,8.0,True,True,217.799375,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+160,1562.4080000000001,138,7,160,7.0,7.0,6.5,True,True,223.20114285714288,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+161,2566.274,186,13,161,12.0,13.0,12.0,True,True,213.85616666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+162,2575.7580000000003,179,10,162,10.0,10.0,10.0,True,True,257.5758,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+163,516.9780000000001,66,2,163,2.0,2.0,2.0,True,True,258.48900000000003,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+164,1984.2060000000001,144,6,164,6.0,6.0,6.0,True,True,330.701,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+165,2443.591,152,9,165,9.0,9.0,9.0,True,True,271.5101111111111,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+166,998.4059999999998,54,4,166,4.0,4.0,4.0,True,True,249.60149999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+167,1915.192,167,8,167,7.0,7.0,7.0,True,True,273.5988571428571,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+170,2251.797,159,9,170,8.0,8.0,8.0,True,True,281.474625,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+171,1445.206,196,7,171,8.0,8.0,8.0,True,True,180.65075,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+172,1476.2150000000001,130,8,172,8.0,7.0,7.0,True,True,184.52687500000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+173,1471.6289999999997,225,8,173,8.0,8.0,7.0,True,True,183.95362499999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+174,2571.8189999999995,189,12,174,11.0,12.0,11.0,True,True,233.80172727272722,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+175,1820.2780000000002,182,7,175,7.0,6.0,6.0,True,True,260.0397142857143,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+176,2254.3559999999998,262,14,176,14.0,13.0,13.0,True,True,161.02542857142856,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+177,446.82900000000006,149,5,177,5.0,5.0,5.0,True,True,89.36580000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+178,1306.3639999999998,170,9,178,9.0,9.0,9.0,True,True,145.15155555555555,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+179,1246.5139999999997,76,4,179,4.0,4.0,4.0,True,True,311.6284999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+180,323.03599999999994,56,2,180,2.0,2.0,2.0,True,True,161.51799999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+200,2904.2550000000006,162,6,200,6.0,6.0,6.0,True,True,484.0425000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+203,3191.9879999999994,136,7,203,7.0,7.0,7.0,True,True,455.9982857142856,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+210,995.8639999999999,195,8,210,8.0,8.0,7.5,True,True,124.48299999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+215,219.801,82,2,215,2.0,2.0,2.0,True,True,109.9005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+247,487.4939999999999,84,3,247,3.0,3.0,3.0,True,True,162.49799999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+310,663.9800000000001,127,5,310,5.0,5.0,5.0,True,True,132.79600000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+361,1050.6509999999998,218,12,001,11.0,11.0,11.0,True,True,95.51372727272725,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+362,720.0050000000001,130,10,002,8.0,8.0,8.0,True,True,90.00062500000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+363,863.9490000000001,138,8,C03,8.0,8.0,8.0,True,True,107.99362500000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+401,2172.3709999999996,209,11,E1,10.0,10.0,10.5,True,True,217.23709999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+402,1638.56,196,6,E2,6.0,6.0,6.0,True,True,273.0933333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+403,3301.485,355,18,E3,17.0,20.0,17.0,True,True,194.205,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+404,2186.5759999999996,274,10,E4,9.0,10.0,10.0,True,True,242.95288888888885,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+405,3226.6059999999993,236,14,E5,13.0,13.0,13.0,True,True,248.2004615384615,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+451,311.7600000000002,120,2,T11,2.0,2.0,2.0,True,True,155.8800000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+452,198.594,102,1,T23,1.0,1.0,1.0,True,True,198.594,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+453,858.5979999999998,118,4,T32,4.0,4.0,4.0,True,True,214.64949999999996,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+454,373.842,92,2,T31,2.0,2.0,2.0,True,True,186.921,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+455,1062.9080000000001,143,5,T61,5.0,5.0,5.0,True,True,212.58160000000004,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+456,365.70700000000005,94,2,T41,2.0,2.0,2.0,True,True,182.85350000000003,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+481,441.47999999999996,240,4,H1,4.0,4.0,4.0,True,True,110.36999999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+501,286.3690000000001,21,3,N1,3.0,3.0,3.0,True,True,95.45633333333336,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+502,341.286,21,3,N2,3.0,3.0,3.0,True,True,113.762,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+503,257.912,21,3,N3,3.0,3.0,3.0,True,True,85.97066666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+504,358.05,21,3,N4,3.0,3.0,3.0,True,True,119.35000000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+505,360.052,21,4,N5,4.0,4.0,4.0,True,True,90.013,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+506,431.13899999999995,21,4,N6,4.0,4.0,4.0,True,True,107.78474999999999,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+507,294.991,21,3,N7,3.0,3.0,3.0,True,True,98.33033333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+508,281.305,21,3,N8,3.0,3.0,3.0,True,True,93.76833333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+509,385.245,21,3,N9,3.0,3.0,3.0,True,True,128.415,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+510,171.36,22,2,N10,2.0,2.0,2.0,True,True,85.68,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+511,207.19199999999998,21,3,N11,4.0,4.0,4.0,True,True,51.797999999999995,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+512,288.61499999999995,21,3,N12,3.0,3.0,3.0,True,True,96.20499999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+513,267.384,21,3,N13,3.0,3.0,3.0,True,True,89.128,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+514,289.042,21,3,N14,3.0,3.0,3.0,True,True,96.34733333333332,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+515,243.44800000000004,21,3,N15,3.0,3.0,3.0,True,True,81.14933333333335,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+516,307.376,21,3,N16,3.0,3.0,3.0,True,True,102.45866666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+517,261.266,21,3,N17,3.0,3.0,3.0,True,True,87.08866666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+518,280.661,21,3,N18,3.0,3.0,3.0,True,True,93.55366666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+519,294.675,21,3,N19,3.0,3.0,3.0,True,True,98.22500000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+520,332.598,21,3,N20,3.0,3.0,3.0,True,True,110.866,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+521,249.24900000000005,21,3,N21,3.0,3.0,3.0,True,True,83.08300000000001,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+522,228.95899999999997,21,3,N22,3.0,3.0,3.0,True,True,76.31966666666666,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+523,309.632,21,3,N23,3.0,3.0,3.0,True,True,103.21066666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+524,365.8289999999999,21,3,N24,3.0,3.0,3.0,True,True,121.94299999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+525,215.67499999999998,21,3,N25,3.0,3.0,3.0,True,True,71.89166666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+526,244.10900000000004,21,3,N26,3.0,3.0,3.0,True,True,81.36966666666667,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+527,484.41799999999995,22,2,N27,2.0,2.0,2.0,True,True,242.20899999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+528,238.77000000000004,20,2,N28,2.0,2.0,2.0,True,True,119.38500000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+529,180.48999999999995,20,2,NC1,2.0,2.0,2.0,True,True,90.24499999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+530,187.43,20,2,NC2,2.0,2.0,2.0,True,True,93.715,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+531,269.32,20,2,N31,2.0,2.0,2.0,True,True,134.66,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+532,387.8900000000001,20,2,N32,2.0,2.0,2.0,True,True,193.94500000000005,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+601,365.437,142,7,M1,5.0,5.0,5.0,True,True,73.0874,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+603,194.24199999999996,68,2,M3,2.0,2.0,2.0,True,True,97.12099999999998,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+709,853.3119999999999,128,4,SE709,4.0,2.0,2.0,True,True,213.32799999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+718,214.513,26,1,SE718,1.0,1.0,1.0,True,True,214.513,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+730,41.208000000000006,6,1,SE730,,,,True,False,,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+766,52.554,6,1,SE766,,,,True,False,,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+831,2564.703,164,10,BR1,10.0,10.0,9.0,True,True,256.4703,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+832,513.15,44,2,SE832,2.0,2.0,2.0,True,True,256.575,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+833,187.64199999999997,28,1,SE833,1.0,1.0,1.0,True,True,187.64199999999997,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+866,537.7950000000001,222,4,SE3,4.0,4.0,4.0,True,True,134.44875000000002,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+869,787.8359999999999,62,14,SC1,14.0,14.0,14.0,True,True,56.273999999999994,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+870,797.792,62,14,SC2,15.0,17.0,14.5,True,True,53.18613333333334,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+881,2448.2599999999998,785,15,S10,15.0,15.0,15.0,True,True,163.21733333333333,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files
+898,867.9279999999998,92,3,SE2,3.0,3.0,3.0,True,True,289.30933333333326,pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip,D: timetable km per line and supply peaks computed from the raw files

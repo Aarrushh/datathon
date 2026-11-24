@@ -2418,12 +2418,14 @@ def build_hydrogen():
             "2026 and 2027 budget notes, EMT news index to 30 Oct 2026, web search of TED",
         ),
     ]
+    NOT_FOUND_TAG = "A: not found by the research"
     for fact, value, where in NF:
         out.append(
             {
                 "fact": fact,
                 "value": value,
                 "quote": "",
+                "evidence_tag": NOT_FOUND_TAG,
                 "class": "not_found",
                 "source_name": "searched: " + where,
                 "source_url": "",
@@ -2432,9 +2434,12 @@ def build_hydrogen():
                 "raw_file": "",
             }
         )
+    # D-053: evidence_tag comes before class; it is filled only on the facts not found (A), the
+    # other rows keep their tag in class.
     cols = [
         "fact",
         "value",
+        "evidence_tag",
         "class",
         "source_url",
         "quote",

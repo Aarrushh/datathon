@@ -1,444 +1,444 @@
-line_id,depot_name,source_url,quote,date,reliability
-34,Carabanchel,https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-licita-el-suministro-de-120-nuevos-autobuses-electricos-para-2026-y-2027/,se asignarán al Centro de Operaciones de EMT Madrid en Carabanchel y prestarán servicio en la línea 34,2025-12-03,official
-34,Carabanchel,https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-incorporara-a-la-flota-de-emt-madrid-120-nuevos-autobuses-electricos-de-los-que-30-seran-articulados-por-primera-vez/,"al Centro de Operaciones de Carabanchel, concretamente a la flota de la línea 34 (Cibeles-Las Águilas)",2026-03-30,official
-"La Elipa day lines (36 lines, not named in the note)",Fuencarral,https://diario.madrid.es/blog/notas-de-prensa/las-cocheras-de-la-emt-de-la-elipa-echan-el-cierre-para-resurgir-como-el-mayor-centro-de-operaciones-electrico-de-los-autobuses-madrilenos/,todas las líneas de La Elipa tendrán como base de operaciones el centro de Fuencarral,2022-03-07,official
-"La Elipa night lines (5, not named) and special service to Cañada Real",Entrevías,https://diario.madrid.es/blog/notas-de-prensa/las-cocheras-de-la-emt-de-la-elipa-echan-el-cierre-para-resurgir-como-el-mayor-centro-de-operaciones-electrico-de-los-autobuses-madrilenos/,exceptuando las cinco líneas nocturnas y el Servicio Especial a la Cañada Real,2022-03-07,official
-1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=001 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-2,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=002 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-3,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=003 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-4,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=004 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-07-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-5,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=005 depo=62825,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-6,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=006 depo=62835,2026-07-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-7,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=007 depo=62875,2014-10-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-8,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=008 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-9,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=009 depo=62875,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-10,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=010 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-11,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=011 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2016-05-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-12,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=012 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-14,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=014 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-15,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=015 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-16,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=016 depo=62825,2018-05-26,"official (EMT open data; code-to-depot key derived, see assumptions)"
-17,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=017 depo=62835,2017-03-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-18,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=018 depo=62835,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-19,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=019 depo=62865,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-20,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=020 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-21,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=021 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-08,"official (EMT open data; code-to-depot key derived, see assumptions)"
-22,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=022 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-23,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=023 depo=62835,2018-09-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-24,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=024 depo=62865,2024-11-26,"official (EMT open data; code-to-depot key derived, see assumptions)"
-25,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=025 depo=62835,2019-08-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-26,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=026 depo=62825,2018-12-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-27,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=027 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-28,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=028 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-29,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=029 depo=62875,2015-06-19,"official (EMT open data; code-to-depot key derived, see assumptions)"
-30,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=030 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-31,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=031 depo=62835,2018-02-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-32,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=032 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2026-01-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-33,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=033 depo=62835,2016-10-31,"official (EMT open data; code-to-depot key derived, see assumptions)"
-34,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=034 depo=62835,2017-02-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-35,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=035 depo=62835,2018-08-31,"official (EMT open data; code-to-depot key derived, see assumptions)"
-36,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=036 depo=62835,2018-06-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-37,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=037 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-38,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=038 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2023-04-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-39,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=039 depo=62835,2019-08-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-40,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=040 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-41,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=041 depo=62835,2017-09-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-42,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=042 depo=62825,2017-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-43,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=043 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-10-24,"official (EMT open data; code-to-depot key derived, see assumptions)"
-44,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=044 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-45,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=045 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-46,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=046 depo=62835; earlier codes 62835|62845,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-47,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=047 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-48,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=048 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-06,"official (EMT open data; code-to-depot key derived, see assumptions)"
-49,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=049 depo=62825,2018-01-31,"official (EMT open data; code-to-depot key derived, see assumptions)"
-50,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=050 depo=62835,2018-12-14,"official (EMT open data; code-to-depot key derived, see assumptions)"
-51,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=051 depo=62825,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-52,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=052 depo=62875; earlier codes 62825|62875,2021-03-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-53,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=053 depo=62875,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-54,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=054 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-55,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=055 depo=62835,2017-05-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-56,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=056 depo=62865,2026-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-57,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=057 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-58,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=058 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-59,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=059 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-60,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=060 depo=62835,2018-08-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-61,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=061 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-62,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=062 depo=62865,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-63,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=063 depo=62865,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-64,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=064 depo=62825,2018-06-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-65,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=065 depo=62835,2015-08-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-66,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=066 depo=62875,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-67,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=067 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-C1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=068 depo=62825,2020-08-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-C2,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=069 depo=62825,2018-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-70,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=070 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-71,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=071 depo=62865,2018-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-72,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=072 depo=62875,2018-06-08,"official (EMT open data; code-to-depot key derived, see assumptions)"
-73,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=073 depo=62875,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-74,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=074 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-75,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=075 depo=62835,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-76,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=076 depo=62835,2018-01-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-77,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=077 depo=62875; earlier codes 62845|62875,2021-03-08,"official (EMT open data; code-to-depot key derived, see assumptions)"
-78,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=078 depo=62865,2017-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-79,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=079 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-81,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=081 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-82,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=082 depo=62825,2018-12-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-83,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=083 depo=62875,2023-05-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-85,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=085 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-86,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=086 depo=62835,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-87,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=087 depo=62875,2018-10-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-88,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=088 depo=62875,2024-01-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=090 depo=62865,2017-12-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-F,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=091 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-G,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=092 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-A,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=093 depo=62825,2018-02-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-H,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=096 depo=62835,2018-02-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-U,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=099 depo=62835; earlier codes 62835|62845,2019-01-08,"official (EMT open data; code-to-depot key derived, see assumptions)"
-100,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=100 depo=62865,2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-101,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=101 depo=62875,2016-03-19,"official (EMT open data; code-to-depot key derived, see assumptions)"
-102,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=102 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-103,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=103 depo=62865,2018-07-18,"official (EMT open data; code-to-depot key derived, see assumptions)"
-104,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=104 depo=62875,2018-04-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-105,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=105 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-106,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=106 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-107,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=107 depo=62875,2017-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-108,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=108 depo=62835,2018-12-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-109,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=109 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2017-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-110,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=110 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-111,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=111 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-112,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=112 depo=62875,2017-06-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-113,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=113 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-114,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=114 depo=62875,2017-04-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-115,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=115 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-116,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=116 depo=62835,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-118,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=118 depo=62835,2018-08-31,"official (EMT open data; code-to-depot key derived, see assumptions)"
-119,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=119 depo=62835,2017-08-03,"official (EMT open data; code-to-depot key derived, see assumptions)"
-120,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=120 depo=62875,2018-10-24,"official (EMT open data; code-to-depot key derived, see assumptions)"
-121,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=121 depo=62835,2018-10-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-122,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=122 depo=62875,2017-06-26,"official (EMT open data; code-to-depot key derived, see assumptions)"
-123,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=123 depo=62835,2018-09-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-124,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=124 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-125,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=125 depo=62875,2013-02-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-126,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=126 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-127,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=127 depo=62875,2015-02-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-128,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=128 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-129,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=129 depo=62875,2012-12-19,"official (EMT open data; code-to-depot key derived, see assumptions)"
-130,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=130 depo=62835,2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-131,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=131 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-132,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=132 depo=62825,2015-02-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-133,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=133 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-134,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=134 depo=62875,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-135,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=135 depo=62875,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-136,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=136 depo=62865,2015-01-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-137,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=137 depo=62875,2015-07-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-138,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=138 depo=62835,2019-09-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-139,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=139 depo=62835,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-140,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=140 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-07-06,"official (EMT open data; code-to-depot key derived, see assumptions)"
-141,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=141 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-142,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=142 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-143,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=143 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-144,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=144 depo=62865,2016-12-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-145,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=145 depo=62865,2017-12-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-146,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=146 depo=62875,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-147,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=147 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-148,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=148 depo=62865,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-149,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=149 depo=62825,2018-10-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-150,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=150 depo=62875,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-151,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=151 depo=62875,2017-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-152,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=152 depo=62865,2017-02-27,"official (EMT open data; code-to-depot key derived, see assumptions)"
-153,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=153 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2013-06-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-155,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=155 depo=62835,2017-02-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-156,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=156 depo=62865,2017-10-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-158,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=158 depo=62835,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-159,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=159 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2020-03-16,"official (EMT open data; code-to-depot key derived, see assumptions)"
-160,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=160 depo=62825,2017-03-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-161,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=161 depo=62825,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-162,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=162 depo=62825,2018-10-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-163,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=163 depo=62825,2021-03-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-164,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=164 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-165,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=165 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-04-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-166,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=166 depo=62875,2019-04-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-167,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=167 depo=62875,2021-02-16,"official (EMT open data; code-to-depot key derived, see assumptions)"
-170,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=170 depo=62875,2022-04-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-171,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=171 depo=62875,2018-04-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-172,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=172 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-173,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=173 depo=62875,2018-05-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-174,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=174 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-175,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=175 depo=62875,2018-12-02,"official (EMT open data; code-to-depot key derived, see assumptions)"
-176,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=176 depo=62875,2017-06-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-177,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=177 depo=62875,2018-06-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-178,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=178 depo=62875,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-179,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=179 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-180,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=180 depo=62865,2025-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-200,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=200 depo=62875; earlier codes 62825|62875,2023-02-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-203,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=203 depo=62875,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-210,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=210 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-215,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=215 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-247,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=247 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-310,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=310 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-001,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=361 depo=62825,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-002,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=362 depo=62835,2025-05-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-C03,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=363 depo=62825,2020-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E1,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=401 depo=62835,2019-05-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E2,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=402 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-06-04,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E3,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=403 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E4,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=404 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-E5,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=405 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2021-03-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T11,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=451 depo=62875,2019-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T23,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=452 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2017-10-17,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T32,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=453 depo=62865,2015-01-20,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T31,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=454 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T61,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=455 depo=62875,2015-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-T41,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=456 depo=62835,2017-04-12,"official (EMT open data; code-to-depot key derived, see assumptions)"
-H1,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=481 depo=62865,2016-02-20,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N1,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=501 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N2,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=502 depo=62875,2018-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N3,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=503 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N4,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=504 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N5,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=505 depo=62875,2018-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N6,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=506 depo=62865; earlier codes 62845|62865,2023-04-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N7,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=507 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N8,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=508 depo=62865; earlier codes 62845|62865,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N9,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=509 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N10,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=510 depo=62865,2018-12-20,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N11,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=511 depo=62865,2016-10-14,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N12,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=512 depo=62865,2017-05-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N13,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=513 depo=62865,2018-06-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N14,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=514 depo=62865,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N15,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=515 depo=62835,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N16,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=516 depo=62835,2018-10-25,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N17,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=517 depo=62835,2017-05-24,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N18,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=518 depo=62835,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N19,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=519 depo=62835,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N20,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=520 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N21,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=521 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N22,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=522 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N23,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=523 depo=62825,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N24,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=524 depo=62875,2018-11-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N25,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=525 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N26,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=526 depo=62835,2017-03-22,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N27,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=527 depo=62875,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N28,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=528 depo=62825,2018-10-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-NC1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=529 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-NC2,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=530 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N31,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=531 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)"
-N32,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=532 depo=62875,2026-02-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-M1,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=601 depo=62835,2018-10-19,"official (EMT open data; code-to-depot key derived, see assumptions)"
-M3,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=603 depo=62835,2024-08-20,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE709,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=709 depo=62875,2026-09-30,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE718,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=718 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE730,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=730 depo=62835,2022-11-23,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE766,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=766 depo=62835; earlier codes 62825|62835|62865,2020-09-07,"official (EMT open data; code-to-depot key derived, see assumptions)"
-BR1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=831 depo=62825,2023-05-30,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=832 depo=62835,2023-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE833,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=833 depo=62875,2024-10-16,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE3,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=866 depo=62835,2025-02-10,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SC1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=869 depo=62825,2025-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SC2,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=870 depo=62835,2025-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)"
-S10,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=881 depo=62825,2026-03-28,"official (EMT open data; code-to-depot key derived, see assumptions)"
-SE2,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=898 depo=62865,2025-01-15,"official (EMT open data; code-to-depot key derived, see assumptions)"
-1,Fuencarral,https://es.wikipedia.org/wiki/Línea_1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary
-2,Fuencarral,https://es.wikipedia.org/wiki/Línea_2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary
-3,Fuencarral,https://es.wikipedia.org/wiki/Línea_3_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-14,secondary
-4,Fuencarral,https://es.wikipedia.org/wiki/Línea_4_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-30,secondary
-5,Fuencarral,https://es.wikipedia.org/wiki/Línea_5_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-31,secondary
-6,Carabanchel,https://es.wikipedia.org/wiki/Línea_6_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-10,secondary
-7,Sanchinarro,https://es.wikipedia.org/wiki/Línea_7_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary
-8,Entrevías,https://es.wikipedia.org/wiki/Línea_8_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-07,secondary
-9,Sanchinarro,https://es.wikipedia.org/wiki/Línea_9_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary
-10,Entrevías,https://es.wikipedia.org/wiki/Línea_10_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-13,secondary
-11,Fuencarral,https://es.wikipedia.org/wiki/Línea_11_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-13,secondary
-12,Fuencarral,https://es.wikipedia.org/wiki/Línea_12_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-12,secondary
-14,Entrevías,https://es.wikipedia.org/wiki/Línea_14_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-14,secondary
-15,Fuencarral,https://es.wikipedia.org/wiki/Línea_15_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-16,Fuencarral,https://es.wikipedia.org/wiki/Línea_16_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-04,secondary
-17,Carabanchel,https://es.wikipedia.org/wiki/Línea_17_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-02,secondary
-18,Carabanchel,https://es.wikipedia.org/wiki/Línea_18_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary
-19,Entrevías,https://es.wikipedia.org/wiki/Línea_19_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary
-20,Fuencarral,https://es.wikipedia.org/wiki/Línea_20_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary
-21,Fuencarral,https://es.wikipedia.org/wiki/Línea_21_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-30,secondary
-22,Carabanchel,https://es.wikipedia.org/wiki/Línea_22_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-15,secondary
-23,Carabanchel,https://es.wikipedia.org/wiki/Línea_23_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-31,secondary
-24,Entrevías,https://es.wikipedia.org/wiki/Línea_24_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-04,secondary
-25,Carabanchel,https://es.wikipedia.org/wiki/Línea_25_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-22,secondary
-26,Fuencarral,https://es.wikipedia.org/wiki/Línea_26_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-17,secondary
-27,Fuencarral,https://es.wikipedia.org/wiki/Línea_27_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-14,secondary
-28,Fuencarral,https://es.wikipedia.org/wiki/Línea_28_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-18,secondary
-29,Sanchinarro,https://es.wikipedia.org/wiki/Línea_29_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-11,secondary
-30,Fuencarral,https://es.wikipedia.org/wiki/Línea_30_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-17,secondary
-31,Carabanchel,https://es.wikipedia.org/wiki/Línea_31_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-09-29,secondary
-32,Fuencarral,https://es.wikipedia.org/wiki/Línea_32_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-28,secondary
-33,Carabanchel,https://es.wikipedia.org/wiki/Línea_33_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-14,secondary
-34,Carabanchel,https://es.wikipedia.org/wiki/Línea_34_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-17,secondary
-35,Carabanchel,https://es.wikipedia.org/wiki/Línea_35_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-17,secondary
-36,Carabanchel,https://es.wikipedia.org/wiki/Línea_36_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary
-37,Entrevías,https://es.wikipedia.org/wiki/Línea_37_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-11,secondary
-38,Fuencarral,https://es.wikipedia.org/wiki/Línea_38_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-19,secondary
-39,Carabanchel,https://es.wikipedia.org/wiki/Línea_39_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary
-40,Fuencarral,https://es.wikipedia.org/wiki/Línea_40_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-41,Carabanchel,https://es.wikipedia.org/wiki/Línea_41_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-28,secondary
-42,Fuencarral,https://es.wikipedia.org/wiki/Línea_42_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-01,secondary
-43,Fuencarral,https://es.wikipedia.org/wiki/Línea_43_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-15,secondary
-44,Fuencarral,https://es.wikipedia.org/wiki/Línea_44_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-16,secondary
-45,Entrevías,https://es.wikipedia.org/wiki/Línea_45_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-09,secondary
-46,Carabanchel,https://es.wikipedia.org/wiki/Línea_46_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-15,secondary
-47,Carabanchel,https://es.wikipedia.org/wiki/Línea_47_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary
-48,Fuencarral,https://es.wikipedia.org/wiki/Línea_48_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-01,secondary
-49,Fuencarral,https://es.wikipedia.org/wiki/Línea_49_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-31,secondary
-50,Carabanchel,https://es.wikipedia.org/wiki/Línea_50_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary
-51,Fuencarral,https://es.wikipedia.org/wiki/Línea_51_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary
-52,Sanchinarro,https://es.wikipedia.org/wiki/Línea_52_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary
-53,Sanchinarro,https://es.wikipedia.org/wiki/Línea_53_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-20,secondary
-54,Entrevías,https://es.wikipedia.org/wiki/Línea_54_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary
-55,Carabanchel,https://es.wikipedia.org/wiki/Línea_55_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-04-18,secondary
-56,Entrevías,https://es.wikipedia.org/wiki/Línea_56_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-06,secondary
-57,Entrevías,https://es.wikipedia.org/wiki/Línea_57_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-13,secondary
-58,Entrevías,https://es.wikipedia.org/wiki/Línea_58_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-11,secondary
-59,Entrevías,https://es.wikipedia.org/wiki/Línea_59_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-18,secondary
-60,Carabanchel,https://es.wikipedia.org/wiki/Línea_60_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary
-61,Fuencarral,https://es.wikipedia.org/wiki/Línea_61_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-62,Entrevías,https://es.wikipedia.org/wiki/Línea_62_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-04-05,secondary
-63,Entrevías,https://es.wikipedia.org/wiki/Línea_63_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary
-64,Fuencarral,https://es.wikipedia.org/wiki/Línea_64_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-15,secondary
-65,Carabanchel,https://es.wikipedia.org/wiki/Línea_65_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-27,secondary
-66,Sanchinarro,https://es.wikipedia.org/wiki/Línea_66_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary
-67,Fuencarral,https://es.wikipedia.org/wiki/Línea_67_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-C1,Fuencarral,https://es.wikipedia.org/wiki/Línea_C1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-21,secondary
-C2,Fuencarral,https://es.wikipedia.org/wiki/Línea_C2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-12,secondary
-70,Fuencarral,https://es.wikipedia.org/wiki/Línea_70_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-09,secondary
-71,Entrevías,https://es.wikipedia.org/wiki/Línea_71_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-20,secondary
-72,Sanchinarro,https://es.wikipedia.org/wiki/Línea_72_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-15,secondary
-73,Sanchinarro,https://es.wikipedia.org/wiki/Línea_73_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-31,secondary
-74,Fuencarral,https://es.wikipedia.org/wiki/Línea_74_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-75,Carabanchel,https://es.wikipedia.org/wiki/Línea_75_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-11,secondary
-76,Carabanchel,https://es.wikipedia.org/wiki/Línea_76_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-03,secondary
-77,Sanchinarro,https://es.wikipedia.org/wiki/Línea_77_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary
-78,Entrevías,https://es.wikipedia.org/wiki/Línea_78_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-18,secondary
-79,Carabanchel,https://es.wikipedia.org/wiki/Línea_79_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary
-81,Carabanchel,https://es.wikipedia.org/wiki/Línea_81_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary
-82,Fuencarral,https://es.wikipedia.org/wiki/Línea_82_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-22,secondary
-83,Sanchinarro,https://es.wikipedia.org/wiki/Línea_83_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-30,secondary
-85,Entrevías,https://es.wikipedia.org/wiki/Línea_85_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-31,secondary
-86,Carabanchel,https://es.wikipedia.org/wiki/Línea_86_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-30,secondary
-87,Sanchinarro,https://es.wikipedia.org/wiki/Línea_87_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-05,secondary
-88,Sanchinarro,https://es.wikipedia.org/wiki/Línea_88_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-20,secondary
-E,Entrevías,https://es.wikipedia.org/wiki/Línea_E_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-11,secondary
-F,Fuencarral,https://es.wikipedia.org/wiki/Línea_F_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-11,secondary
-G,Fuencarral,https://es.wikipedia.org/wiki/Línea_G_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-05,secondary
-A,Fuencarral,https://es.wikipedia.org/wiki/Línea_A_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-04,secondary
-H,Carabanchel,https://es.wikipedia.org/wiki/Línea_H_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-04,secondary
-U,Carabanchel,https://es.wikipedia.org/wiki/Línea_U_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary
-100,Entrevías,https://es.wikipedia.org/wiki/Línea_100_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary
-101,Sanchinarro,https://es.wikipedia.org/wiki/Línea_101_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary
-102,Entrevías,https://es.wikipedia.org/wiki/Línea_102_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-20,secondary
-103,Entrevías,https://es.wikipedia.org/wiki/Línea_103_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-05,secondary
-104,Sanchinarro,https://es.wikipedia.org/wiki/Línea_104_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary
-106,Fuencarral,https://es.wikipedia.org/wiki/Línea_106_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-30,secondary
-107,Sanchinarro,https://es.wikipedia.org/wiki/Línea_107_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary
-108,Carabanchel,https://es.wikipedia.org/wiki/Línea_108_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-23,secondary
-109,Fuencarral,https://es.wikipedia.org/wiki/Línea_109_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-08,secondary
-110,Fuencarral,https://es.wikipedia.org/wiki/Línea_110_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-31,secondary
-111,Entrevías,https://es.wikipedia.org/wiki/Línea_111_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-31,secondary
-112,Sanchinarro,https://es.wikipedia.org/wiki/Línea_112_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-27,secondary
-113,Entrevías,https://es.wikipedia.org/wiki/Línea_113_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-05,secondary
-114,Sanchinarro,https://es.wikipedia.org/wiki/Línea_114_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary
-115,Sanchinarro,https://es.wikipedia.org/wiki/Línea_115_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary
-116,Carabanchel,https://es.wikipedia.org/wiki/Línea_116_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-09,secondary
-118,Carabanchel,https://es.wikipedia.org/wiki/Línea_118_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-27,secondary
-119,Carabanchel,https://es.wikipedia.org/wiki/Línea_119_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-07,secondary
-120,Sanchinarro,https://es.wikipedia.org/wiki/Línea_120_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-13,secondary
-121,Carabanchel,https://es.wikipedia.org/wiki/Línea_121_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary
-122,Sanchinarro,https://es.wikipedia.org/wiki/Línea_122_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary
-123,Carabanchel,https://es.wikipedia.org/wiki/Línea_123_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-03,secondary
-124,Fuencarral,https://es.wikipedia.org/wiki/Línea_124_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-06,secondary
-125,Sanchinarro,https://es.wikipedia.org/wiki/Línea_125_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-03,secondary
-126,Fuencarral,https://es.wikipedia.org/wiki/Línea_126_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-08,secondary
-127,Sanchinarro,https://es.wikipedia.org/wiki/Línea_127_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary
-128,Fuencarral,https://es.wikipedia.org/wiki/Línea_128_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-12,secondary
-129,Sanchinarro,https://es.wikipedia.org/wiki/Línea_129_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary
-130,Carabanchel,https://es.wikipedia.org/wiki/Línea_130_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary
-131,Carabanchel,https://es.wikipedia.org/wiki/Línea_131_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary
-132,Fuencarral,https://es.wikipedia.org/wiki/Línea_132_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-133,Fuencarral,https://es.wikipedia.org/wiki/Línea_133_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary
-134,Sanchinarro,https://es.wikipedia.org/wiki/Línea_134_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary
-135,Sanchinarro,https://es.wikipedia.org/wiki/Línea_135_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary
-136,Entrevías,https://es.wikipedia.org/wiki/Línea_136_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-12,secondary
-137,Sanchinarro,https://es.wikipedia.org/wiki/Línea_137_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary
-138,Carabanchel,https://es.wikipedia.org/wiki/Línea_138_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary
-139,Carabanchel,https://es.wikipedia.org/wiki/Línea_139_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-09-29,secondary
-140,Fuencarral,https://es.wikipedia.org/wiki/Línea_140_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary
-141,Entrevías,https://es.wikipedia.org/wiki/Línea_141_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-09,secondary
-142,Entrevías,https://es.wikipedia.org/wiki/Línea_142_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary
-143,Entrevías,https://es.wikipedia.org/wiki/Línea_143_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-08,secondary
-144,Entrevías,https://es.wikipedia.org/wiki/Línea_144_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary
-145,Entrevías,https://es.wikipedia.org/wiki/Línea_145_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-08,secondary
-146,Sanchinarro,https://es.wikipedia.org/wiki/Línea_146_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary
-147,Fuencarral,https://es.wikipedia.org/wiki/Línea_147_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-04-24,secondary
-148,Entrevías,https://es.wikipedia.org/wiki/Línea_148_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary
-149,Fuencarral,https://es.wikipedia.org/wiki/Línea_149_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-01,secondary
-150,Sanchinarro,https://es.wikipedia.org/wiki/Línea_150_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-04-24,secondary
-151,Sanchinarro,https://es.wikipedia.org/wiki/Línea_151_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary
-152,Entrevías,https://es.wikipedia.org/wiki/Línea_152_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary
-153,Fuencarral,https://es.wikipedia.org/wiki/Línea_153_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-06-20,secondary
-155,Carabanchel,https://es.wikipedia.org/wiki/Línea_155_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary
-156,Entrevías,https://es.wikipedia.org/wiki/Línea_156_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-23,secondary
-158,Carabanchel,https://es.wikipedia.org/wiki/Línea_158_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary
-159,Fuencarral,https://es.wikipedia.org/wiki/Línea_159_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-31,secondary
-160,Fuencarral,https://es.wikipedia.org/wiki/Línea_160_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary
-161,Fuencarral,https://es.wikipedia.org/wiki/Línea_161_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary
-162,Fuencarral,https://es.wikipedia.org/wiki/Línea_162_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-02,secondary
-163,Fuencarral,https://es.wikipedia.org/wiki/Línea_163_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-02,secondary
-164,Sanchinarro,https://es.wikipedia.org/wiki/Línea_164_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary
-165,Fuencarral,https://es.wikipedia.org/wiki/Línea_165_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-23,secondary
-166,Sanchinarro,https://es.wikipedia.org/wiki/Línea_166_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-04,secondary
-167,Sanchinarro,https://es.wikipedia.org/wiki/Línea_167_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-03-09,secondary
-170,Sanchinarro,https://es.wikipedia.org/wiki/Línea_170_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-25,secondary
-171,Sanchinarro,https://es.wikipedia.org/wiki/Línea_171_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary
-172,Sanchinarro,https://es.wikipedia.org/wiki/Línea_172_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary
-173,Sanchinarro,https://es.wikipedia.org/wiki/Línea_173_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary
-174,Sanchinarro,https://es.wikipedia.org/wiki/Línea_174_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary
-175,Sanchinarro,https://es.wikipedia.org/wiki/Línea_175_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-01,secondary
-176,Sanchinarro,https://es.wikipedia.org/wiki/Línea_176_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary
-177,Sanchinarro,https://es.wikipedia.org/wiki/Línea_177_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-06,secondary
-178,Sanchinarro,https://es.wikipedia.org/wiki/Línea_178_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-11,secondary
-179,Sanchinarro,https://es.wikipedia.org/wiki/Línea_179_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-11,secondary
-180,Entrevías,https://es.wikipedia.org/wiki/Línea_180_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-09-29,secondary
-200,Sanchinarro,https://es.wikipedia.org/wiki/Línea_200_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-20,secondary
-203,Sanchinarro,https://es.wikipedia.org/wiki/Línea_Exprés_Aeropuerto_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-27,secondary
-210,Fuencarral,https://es.wikipedia.org/wiki/Línea_210_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-18,secondary
-215,Fuencarral,https://es.wikipedia.org/wiki/Línea_215_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-23,secondary
-247,Carabanchel,https://es.wikipedia.org/wiki/Línea_247_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary
-310,Entrevías,https://es.wikipedia.org/wiki/Línea_310_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-16,secondary
-001,Fuencarral,https://es.wikipedia.org/wiki/Línea_001_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-04-27,secondary
-002,Carabanchel,https://es.wikipedia.org/wiki/Línea_002_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-03-27,secondary
-C03,Fuencarral,https://es.wikipedia.org/wiki/Línea_C03_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-15,secondary
-E1,Carabanchel,https://es.wikipedia.org/wiki/Línea_E1_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-27,secondary
-E2,Fuencarral,https://es.wikipedia.org/wiki/Línea_E2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-05,secondary
-E3,Fuencarral,https://es.wikipedia.org/wiki/Línea_E3_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-20,secondary
-E4,Fuencarral,https://es.wikipedia.org/wiki/Línea_E4_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-13,secondary
-E5,Fuencarral,https://es.wikipedia.org/wiki/Línea_E5_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-02,secondary
-T11,Sanchinarro,https://es.wikipedia.org/wiki/Línea_T11_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-15,secondary
-T23,Fuencarral,https://es.wikipedia.org/wiki/Línea_T23_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-15,secondary
-T32,Entrevías,https://es.wikipedia.org/wiki/Línea_T32_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-08,secondary
-T31,Entrevías,https://es.wikipedia.org/wiki/Línea_T31_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary
-T61,Sanchinarro,https://es.wikipedia.org/wiki/Línea_T61_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-15,secondary
-T41,Carabanchel,https://es.wikipedia.org/wiki/Línea_T41_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary
-H1,Entrevías,https://es.wikipedia.org/wiki/Línea_H1_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary
-N1,Sanchinarro,https://es.wikipedia.org/wiki/Línea_N1_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2025-12-18,secondary
-N11,Entrevías,https://es.wikipedia.org/wiki/Línea_N11_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-13,secondary
-N19,Carabanchel,https://es.wikipedia.org/wiki/Línea_N19_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-01,secondary
-N27,Sanchinarro,https://es.wikipedia.org/wiki/Línea_Exprés_Aeropuerto_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-27,secondary
-NC1,Fuencarral,https://es.wikipedia.org/wiki/Línea_NC1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-21,secondary
-NC2,Fuencarral,https://es.wikipedia.org/wiki/Línea_NC2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-11,secondary
-N32,Sanchinarro,https://es.wikipedia.org/wiki/Línea_N32_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-05,secondary
-M1,Carabanchel,https://es.wikipedia.org/wiki/Línea_M1_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-01,secondary
-M3,Carabanchel,https://es.wikipedia.org/wiki/Línea_M3_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-01,secondary
-SE709,Sanchinarro,https://es.wikipedia.org/wiki/Línea_SE709_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-30,secondary
-SE718,Entrevías,https://es.wikipedia.org/wiki/Línea_SE718_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary
-BR1,Fuencarral,https://es.wikipedia.org/wiki/Línea_BR1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-29,secondary
-SE832,Carabanchel,https://es.wikipedia.org/wiki/Línea_SE832_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-15,secondary
-SE3,Carabanchel,https://es.wikipedia.org/wiki/Línea_SE3_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-05-06,secondary
-SC1,Fuencarral,https://es.wikipedia.org/wiki/Línea_SC1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-19,secondary
-SC2,Carabanchel,https://es.wikipedia.org/wiki/Línea_SC2_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-19,secondary
-S10,Fuencarral,https://es.wikipedia.org/wiki/Línea_S10_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-06,secondary
-SE2,Entrevías,https://es.wikipedia.org/wiki/Línea_SE2_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary
+line_id,depot_name,source_url,quote,date,reliability,class
+34,Carabanchel,https://diario.madrid.es/blog/notas-de-prensa/emt-madrid-licita-el-suministro-de-120-nuevos-autobuses-electricos-para-2026-y-2027/,se asignarán al Centro de Operaciones de EMT Madrid en Carabanchel y prestarán servicio en la línea 34,2025-12-03,official,V: the cited press note names the depot
+34,Carabanchel,https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-incorporara-a-la-flota-de-emt-madrid-120-nuevos-autobuses-electricos-de-los-que-30-seran-articulados-por-primera-vez/,"al Centro de Operaciones de Carabanchel, concretamente a la flota de la línea 34 (Cibeles-Las Águilas)",2026-03-30,official,V: the cited press note names the depot
+"La Elipa day lines (36 lines, not named in the note)",Fuencarral,https://diario.madrid.es/blog/notas-de-prensa/las-cocheras-de-la-emt-de-la-elipa-echan-el-cierre-para-resurgir-como-el-mayor-centro-de-operaciones-electrico-de-los-autobuses-madrilenos/,todas las líneas de La Elipa tendrán como base de operaciones el centro de Fuencarral,2022-03-07,official,V: the cited press note names the depot
+"La Elipa night lines (5, not named) and special service to Cañada Real",Entrevías,https://diario.madrid.es/blog/notas-de-prensa/las-cocheras-de-la-emt-de-la-elipa-echan-el-cierre-para-resurgir-como-el-mayor-centro-de-operaciones-electrico-de-los-autobuses-madrilenos/,exceptuando las cinco líneas nocturnas y el Servicio Especial a la Cañada Real,2022-03-07,official,V: the cited press note names the depot
+1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=001 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+2,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=002 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+3,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=003 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+4,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=004 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-07-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+5,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=005 depo=62825,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+6,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=006 depo=62835,2026-07-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+7,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=007 depo=62875,2014-10-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+8,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=008 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+9,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=009 depo=62875,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+10,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=010 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+11,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=011 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2016-05-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+12,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=012 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+14,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=014 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+15,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=015 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+16,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=016 depo=62825,2018-05-26,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+17,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=017 depo=62835,2017-03-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+18,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=018 depo=62835,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+19,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=019 depo=62865,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+20,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=020 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+21,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=021 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-08,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+22,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=022 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+23,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=023 depo=62835,2018-09-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+24,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=024 depo=62865,2024-11-26,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+25,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=025 depo=62835,2019-08-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+26,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=026 depo=62825,2018-12-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+27,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=027 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+28,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=028 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+29,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=029 depo=62875,2015-06-19,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+30,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=030 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+31,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=031 depo=62835,2018-02-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+32,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=032 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2026-01-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+33,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=033 depo=62835,2016-10-31,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+34,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=034 depo=62835,2017-02-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+35,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=035 depo=62835,2018-08-31,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+36,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=036 depo=62835,2018-06-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+37,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=037 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+38,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=038 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2023-04-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+39,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=039 depo=62835,2019-08-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+40,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=040 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+41,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=041 depo=62835,2017-09-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+42,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=042 depo=62825,2017-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+43,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=043 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-10-24,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+44,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=044 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+45,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=045 depo=62865,2017-10-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+46,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=046 depo=62835; earlier codes 62835|62845,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+47,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=047 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+48,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=048 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-06,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+49,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=049 depo=62825,2018-01-31,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+50,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=050 depo=62835,2018-12-14,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+51,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=051 depo=62825,2022-01-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+52,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=052 depo=62875; earlier codes 62825|62875,2021-03-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+53,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=053 depo=62875,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+54,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=054 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+55,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=055 depo=62835,2017-05-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+56,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=056 depo=62865,2026-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+57,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=057 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+58,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=058 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+59,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=059 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+60,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=060 depo=62835,2018-08-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+61,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=061 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+62,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=062 depo=62865,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+63,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=063 depo=62865,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+64,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=064 depo=62825,2018-06-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+65,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=065 depo=62835,2015-08-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+66,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=066 depo=62875,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+67,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=067 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+C1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=068 depo=62825,2020-08-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+C2,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=069 depo=62825,2018-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+70,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=070 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+71,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=071 depo=62865,2018-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+72,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=072 depo=62875,2018-06-08,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+73,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=073 depo=62875,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+74,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=074 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+75,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=075 depo=62835,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+76,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=076 depo=62835,2018-01-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+77,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=077 depo=62875; earlier codes 62845|62875,2021-03-08,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+78,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=078 depo=62865,2017-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+79,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=079 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+81,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=081 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+82,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=082 depo=62825,2018-12-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+83,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=083 depo=62875,2023-05-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+85,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=085 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+86,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=086 depo=62835,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+87,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=087 depo=62875,2018-10-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+88,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=088 depo=62875,2024-01-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=090 depo=62865,2017-12-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+F,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=091 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+G,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=092 depo=62825,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+A,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=093 depo=62825,2018-02-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+H,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=096 depo=62835,2018-02-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+U,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=099 depo=62835; earlier codes 62835|62845,2019-01-08,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+100,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=100 depo=62865,2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+101,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=101 depo=62875,2016-03-19,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+102,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=102 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+103,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=103 depo=62865,2018-07-18,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+104,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=104 depo=62875,2018-04-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+105,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=105 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+106,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=106 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+107,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=107 depo=62875,2017-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+108,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=108 depo=62835,2018-12-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+109,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=109 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2017-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+110,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=110 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+111,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=111 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+112,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=112 depo=62875,2017-06-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+113,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=113 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+114,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=114 depo=62875,2017-04-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+115,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=115 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+116,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=116 depo=62835,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+118,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=118 depo=62835,2018-08-31,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+119,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=119 depo=62835,2017-08-03,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+120,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=120 depo=62875,2018-10-24,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+121,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=121 depo=62835,2018-10-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+122,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=122 depo=62875,2017-06-26,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+123,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=123 depo=62835,2018-09-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+124,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=124 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+125,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=125 depo=62875,2013-02-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+126,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=126 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+127,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=127 depo=62875,2015-02-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+128,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=128 depo=62825,2018-06-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+129,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=129 depo=62875,2012-12-19,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+130,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=130 depo=62835,2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+131,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=131 depo=62835,2017-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+132,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=132 depo=62825,2015-02-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+133,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=133 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+134,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=134 depo=62875,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+135,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=135 depo=62875,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+136,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=136 depo=62865,2015-01-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+137,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=137 depo=62875,2015-07-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+138,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=138 depo=62835,2019-09-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+139,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=139 depo=62835,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+140,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=140 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-07-06,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+141,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=141 depo=62865,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+142,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=142 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+143,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=143 depo=62865,2017-04-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+144,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=144 depo=62865,2016-12-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+145,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=145 depo=62865,2017-12-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+146,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=146 depo=62875,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+147,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=147 depo=62825,2018-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+148,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=148 depo=62865,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+149,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=149 depo=62825,2018-10-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+150,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=150 depo=62875,2018-11-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+151,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=151 depo=62875,2017-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+152,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=152 depo=62865,2017-02-27,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+153,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=153 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2013-06-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+155,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=155 depo=62835,2017-02-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+156,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=156 depo=62865,2017-10-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+158,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=158 depo=62835,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+159,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=159 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2020-03-16,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+160,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=160 depo=62825,2017-03-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+161,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=161 depo=62825,2019-02-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+162,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=162 depo=62825,2018-10-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+163,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=163 depo=62825,2021-03-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+164,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=164 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+165,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=165 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-04-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+166,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=166 depo=62875,2019-04-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+167,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=167 depo=62875,2021-02-16,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+170,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=170 depo=62875,2022-04-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+171,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=171 depo=62875,2018-04-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+172,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=172 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+173,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=173 depo=62875,2018-05-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+174,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=174 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+175,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=175 depo=62875,2018-12-02,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+176,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=176 depo=62875,2017-06-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+177,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=177 depo=62875,2018-06-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+178,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=178 depo=62875,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+179,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=179 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+180,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=180 depo=62865,2025-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+200,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=200 depo=62875; earlier codes 62825|62875,2023-02-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+203,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=203 depo=62875,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+210,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=210 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+215,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=215 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+247,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=247 depo=62835,2018-09-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+310,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=310 depo=62865,2018-12-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+001,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=361 depo=62825,2021-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+002,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=362 depo=62835,2025-05-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+C03,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=363 depo=62825,2020-09-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E1,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=401 depo=62835,2019-05-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E2,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=402 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-06-04,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E3,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=403 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-06-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E4,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=404 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2018-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+E5,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=405 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2021-03-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T11,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=451 depo=62875,2019-01-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T23,La Elipa,https://datos.emtmadrid.es/dataset/lineas-emt,"linesemt.csv line=452 depo=62845; La Elipa code, fleet housed at Fuencarral since March 2022",2017-10-17,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T32,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=453 depo=62865,2015-01-20,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T31,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=454 depo=62865,2018-08-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T61,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=455 depo=62875,2015-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+T41,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=456 depo=62835,2017-04-12,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+H1,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=481 depo=62865,2016-02-20,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N1,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=501 depo=62875,2018-12-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N2,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=502 depo=62875,2018-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N3,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=503 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N4,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=504 depo=62875,2018-11-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N5,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=505 depo=62875,2018-09-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N6,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=506 depo=62865; earlier codes 62845|62865,2023-04-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N7,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=507 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N8,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=508 depo=62865; earlier codes 62845|62865,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N9,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=509 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N10,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=510 depo=62865,2018-12-20,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N11,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=511 depo=62865,2016-10-14,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N12,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=512 depo=62865,2017-05-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N13,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=513 depo=62865,2018-06-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N14,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=514 depo=62865,2018-09-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N15,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=515 depo=62835,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N16,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=516 depo=62835,2018-10-25,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N17,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=517 depo=62835,2017-05-24,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N18,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=518 depo=62835,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N19,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=519 depo=62835,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N20,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=520 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N21,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=521 depo=62825,2018-11-21,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N22,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=522 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N23,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=523 depo=62825,2018-12-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N24,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=524 depo=62875,2018-11-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N25,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=525 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N26,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=526 depo=62835,2017-03-22,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N27,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=527 depo=62875,2014-01-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N28,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=528 depo=62825,2018-10-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+NC1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=529 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+NC2,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=530 depo=62825,2023-11-29,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N31,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=531 depo=62875,2024-12-01,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+N32,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=532 depo=62875,2026-02-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+M1,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=601 depo=62835,2018-10-19,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+M3,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=603 depo=62835,2024-08-20,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE709,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=709 depo=62875,2026-09-30,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE718,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=718 depo=62865; earlier codes 62845|62865,2022-03-05,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE730,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=730 depo=62835,2022-11-23,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE766,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=766 depo=62835; earlier codes 62825|62835|62865,2020-09-07,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+BR1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=831 depo=62825,2023-05-30,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=832 depo=62835,2023-03-13,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE833,Sanchinarro,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=833 depo=62875,2024-10-16,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE3,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=866 depo=62835,2025-02-10,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SC1,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=869 depo=62825,2025-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SC2,Carabanchel,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=870 depo=62835,2025-03-09,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+S10,Fuencarral,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=881 depo=62825,2026-03-28,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+SE2,Entrevías,https://datos.emtmadrid.es/dataset/lineas-emt,linesemt.csv line=898 depo=62865,2025-01-15,"official (EMT open data; code-to-depot key derived, see assumptions)",D: depot code as published in EMT's linesemt.csv; the code-to-depot key is derived (see the depots assumptions)
+1,Fuencarral,https://es.wikipedia.org/wiki/Línea_1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+2,Fuencarral,https://es.wikipedia.org/wiki/Línea_2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+3,Fuencarral,https://es.wikipedia.org/wiki/Línea_3_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-14,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+4,Fuencarral,https://es.wikipedia.org/wiki/Línea_4_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+5,Fuencarral,https://es.wikipedia.org/wiki/Línea_5_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+6,Carabanchel,https://es.wikipedia.org/wiki/Línea_6_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-10,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+7,Sanchinarro,https://es.wikipedia.org/wiki/Línea_7_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+8,Entrevías,https://es.wikipedia.org/wiki/Línea_8_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-07,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+9,Sanchinarro,https://es.wikipedia.org/wiki/Línea_9_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+10,Entrevías,https://es.wikipedia.org/wiki/Línea_10_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+11,Fuencarral,https://es.wikipedia.org/wiki/Línea_11_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+12,Fuencarral,https://es.wikipedia.org/wiki/Línea_12_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+14,Entrevías,https://es.wikipedia.org/wiki/Línea_14_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-14,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+15,Fuencarral,https://es.wikipedia.org/wiki/Línea_15_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+16,Fuencarral,https://es.wikipedia.org/wiki/Línea_16_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-04,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+17,Carabanchel,https://es.wikipedia.org/wiki/Línea_17_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+18,Carabanchel,https://es.wikipedia.org/wiki/Línea_18_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+19,Entrevías,https://es.wikipedia.org/wiki/Línea_19_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+20,Fuencarral,https://es.wikipedia.org/wiki/Línea_20_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+21,Fuencarral,https://es.wikipedia.org/wiki/Línea_21_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+22,Carabanchel,https://es.wikipedia.org/wiki/Línea_22_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+23,Carabanchel,https://es.wikipedia.org/wiki/Línea_23_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+24,Entrevías,https://es.wikipedia.org/wiki/Línea_24_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-04,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+25,Carabanchel,https://es.wikipedia.org/wiki/Línea_25_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-22,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+26,Fuencarral,https://es.wikipedia.org/wiki/Línea_26_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-17,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+27,Fuencarral,https://es.wikipedia.org/wiki/Línea_27_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-14,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+28,Fuencarral,https://es.wikipedia.org/wiki/Línea_28_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+29,Sanchinarro,https://es.wikipedia.org/wiki/Línea_29_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+30,Fuencarral,https://es.wikipedia.org/wiki/Línea_30_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-17,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+31,Carabanchel,https://es.wikipedia.org/wiki/Línea_31_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+32,Fuencarral,https://es.wikipedia.org/wiki/Línea_32_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-28,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+33,Carabanchel,https://es.wikipedia.org/wiki/Línea_33_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-14,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+34,Carabanchel,https://es.wikipedia.org/wiki/Línea_34_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-17,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+35,Carabanchel,https://es.wikipedia.org/wiki/Línea_35_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-17,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+36,Carabanchel,https://es.wikipedia.org/wiki/Línea_36_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+37,Entrevías,https://es.wikipedia.org/wiki/Línea_37_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+38,Fuencarral,https://es.wikipedia.org/wiki/Línea_38_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-19,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+39,Carabanchel,https://es.wikipedia.org/wiki/Línea_39_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+40,Fuencarral,https://es.wikipedia.org/wiki/Línea_40_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+41,Carabanchel,https://es.wikipedia.org/wiki/Línea_41_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-28,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+42,Fuencarral,https://es.wikipedia.org/wiki/Línea_42_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+43,Fuencarral,https://es.wikipedia.org/wiki/Línea_43_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+44,Fuencarral,https://es.wikipedia.org/wiki/Línea_44_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-16,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+45,Entrevías,https://es.wikipedia.org/wiki/Línea_45_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-09,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+46,Carabanchel,https://es.wikipedia.org/wiki/Línea_46_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+47,Carabanchel,https://es.wikipedia.org/wiki/Línea_47_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+48,Fuencarral,https://es.wikipedia.org/wiki/Línea_48_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+49,Fuencarral,https://es.wikipedia.org/wiki/Línea_49_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+50,Carabanchel,https://es.wikipedia.org/wiki/Línea_50_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+51,Fuencarral,https://es.wikipedia.org/wiki/Línea_51_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+52,Sanchinarro,https://es.wikipedia.org/wiki/Línea_52_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+53,Sanchinarro,https://es.wikipedia.org/wiki/Línea_53_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+54,Entrevías,https://es.wikipedia.org/wiki/Línea_54_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+55,Carabanchel,https://es.wikipedia.org/wiki/Línea_55_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-04-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+56,Entrevías,https://es.wikipedia.org/wiki/Línea_56_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-06,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+57,Entrevías,https://es.wikipedia.org/wiki/Línea_57_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+58,Entrevías,https://es.wikipedia.org/wiki/Línea_58_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+59,Entrevías,https://es.wikipedia.org/wiki/Línea_59_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+60,Carabanchel,https://es.wikipedia.org/wiki/Línea_60_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+61,Fuencarral,https://es.wikipedia.org/wiki/Línea_61_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+62,Entrevías,https://es.wikipedia.org/wiki/Línea_62_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-04-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+63,Entrevías,https://es.wikipedia.org/wiki/Línea_63_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+64,Fuencarral,https://es.wikipedia.org/wiki/Línea_64_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+65,Carabanchel,https://es.wikipedia.org/wiki/Línea_65_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+66,Sanchinarro,https://es.wikipedia.org/wiki/Línea_66_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+67,Fuencarral,https://es.wikipedia.org/wiki/Línea_67_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+C1,Fuencarral,https://es.wikipedia.org/wiki/Línea_C1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-21,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+C2,Fuencarral,https://es.wikipedia.org/wiki/Línea_C2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+70,Fuencarral,https://es.wikipedia.org/wiki/Línea_70_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-09,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+71,Entrevías,https://es.wikipedia.org/wiki/Línea_71_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+72,Sanchinarro,https://es.wikipedia.org/wiki/Línea_72_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+73,Sanchinarro,https://es.wikipedia.org/wiki/Línea_73_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+74,Fuencarral,https://es.wikipedia.org/wiki/Línea_74_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+75,Carabanchel,https://es.wikipedia.org/wiki/Línea_75_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+76,Carabanchel,https://es.wikipedia.org/wiki/Línea_76_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-03,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+77,Sanchinarro,https://es.wikipedia.org/wiki/Línea_77_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+78,Entrevías,https://es.wikipedia.org/wiki/Línea_78_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+79,Carabanchel,https://es.wikipedia.org/wiki/Línea_79_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+81,Carabanchel,https://es.wikipedia.org/wiki/Línea_81_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+82,Fuencarral,https://es.wikipedia.org/wiki/Línea_82_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-22,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+83,Sanchinarro,https://es.wikipedia.org/wiki/Línea_83_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+85,Entrevías,https://es.wikipedia.org/wiki/Línea_85_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+86,Carabanchel,https://es.wikipedia.org/wiki/Línea_86_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+87,Sanchinarro,https://es.wikipedia.org/wiki/Línea_87_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+88,Sanchinarro,https://es.wikipedia.org/wiki/Línea_88_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E,Entrevías,https://es.wikipedia.org/wiki/Línea_E_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+F,Fuencarral,https://es.wikipedia.org/wiki/Línea_F_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+G,Fuencarral,https://es.wikipedia.org/wiki/Línea_G_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+A,Fuencarral,https://es.wikipedia.org/wiki/Línea_A_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-04,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+H,Carabanchel,https://es.wikipedia.org/wiki/Línea_H_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-04,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+U,Carabanchel,https://es.wikipedia.org/wiki/Línea_U_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+100,Entrevías,https://es.wikipedia.org/wiki/Línea_100_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+101,Sanchinarro,https://es.wikipedia.org/wiki/Línea_101_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+102,Entrevías,https://es.wikipedia.org/wiki/Línea_102_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+103,Entrevías,https://es.wikipedia.org/wiki/Línea_103_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+104,Sanchinarro,https://es.wikipedia.org/wiki/Línea_104_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+106,Fuencarral,https://es.wikipedia.org/wiki/Línea_106_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+107,Sanchinarro,https://es.wikipedia.org/wiki/Línea_107_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+108,Carabanchel,https://es.wikipedia.org/wiki/Línea_108_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-23,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+109,Fuencarral,https://es.wikipedia.org/wiki/Línea_109_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-08,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+110,Fuencarral,https://es.wikipedia.org/wiki/Línea_110_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+111,Entrevías,https://es.wikipedia.org/wiki/Línea_111_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+112,Sanchinarro,https://es.wikipedia.org/wiki/Línea_112_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+113,Entrevías,https://es.wikipedia.org/wiki/Línea_113_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+114,Sanchinarro,https://es.wikipedia.org/wiki/Línea_114_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+115,Sanchinarro,https://es.wikipedia.org/wiki/Línea_115_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+116,Carabanchel,https://es.wikipedia.org/wiki/Línea_116_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-09,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+118,Carabanchel,https://es.wikipedia.org/wiki/Línea_118_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+119,Carabanchel,https://es.wikipedia.org/wiki/Línea_119_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-07,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+120,Sanchinarro,https://es.wikipedia.org/wiki/Línea_120_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+121,Carabanchel,https://es.wikipedia.org/wiki/Línea_121_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+122,Sanchinarro,https://es.wikipedia.org/wiki/Línea_122_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+123,Carabanchel,https://es.wikipedia.org/wiki/Línea_123_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-03,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+124,Fuencarral,https://es.wikipedia.org/wiki/Línea_124_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-06,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+125,Sanchinarro,https://es.wikipedia.org/wiki/Línea_125_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-03,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+126,Fuencarral,https://es.wikipedia.org/wiki/Línea_126_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-08,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+127,Sanchinarro,https://es.wikipedia.org/wiki/Línea_127_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+128,Fuencarral,https://es.wikipedia.org/wiki/Línea_128_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+129,Sanchinarro,https://es.wikipedia.org/wiki/Línea_129_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+130,Carabanchel,https://es.wikipedia.org/wiki/Línea_130_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+131,Carabanchel,https://es.wikipedia.org/wiki/Línea_131_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+132,Fuencarral,https://es.wikipedia.org/wiki/Línea_132_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+133,Fuencarral,https://es.wikipedia.org/wiki/Línea_133_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+134,Sanchinarro,https://es.wikipedia.org/wiki/Línea_134_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+135,Sanchinarro,https://es.wikipedia.org/wiki/Línea_135_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+136,Entrevías,https://es.wikipedia.org/wiki/Línea_136_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-12,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+137,Sanchinarro,https://es.wikipedia.org/wiki/Línea_137_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+138,Carabanchel,https://es.wikipedia.org/wiki/Línea_138_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+139,Carabanchel,https://es.wikipedia.org/wiki/Línea_139_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+140,Fuencarral,https://es.wikipedia.org/wiki/Línea_140_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+141,Entrevías,https://es.wikipedia.org/wiki/Línea_141_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-09,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+142,Entrevías,https://es.wikipedia.org/wiki/Línea_142_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+143,Entrevías,https://es.wikipedia.org/wiki/Línea_143_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-08,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+144,Entrevías,https://es.wikipedia.org/wiki/Línea_144_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+145,Entrevías,https://es.wikipedia.org/wiki/Línea_145_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-08,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+146,Sanchinarro,https://es.wikipedia.org/wiki/Línea_146_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+147,Fuencarral,https://es.wikipedia.org/wiki/Línea_147_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-04-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+148,Entrevías,https://es.wikipedia.org/wiki/Línea_148_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+149,Fuencarral,https://es.wikipedia.org/wiki/Línea_149_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+150,Sanchinarro,https://es.wikipedia.org/wiki/Línea_150_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-04-24,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+151,Sanchinarro,https://es.wikipedia.org/wiki/Línea_151_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+152,Entrevías,https://es.wikipedia.org/wiki/Línea_152_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+153,Fuencarral,https://es.wikipedia.org/wiki/Línea_153_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-06-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+155,Carabanchel,https://es.wikipedia.org/wiki/Línea_155_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+156,Entrevías,https://es.wikipedia.org/wiki/Línea_156_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-03-23,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+158,Carabanchel,https://es.wikipedia.org/wiki/Línea_158_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+159,Fuencarral,https://es.wikipedia.org/wiki/Línea_159_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-31,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+160,Fuencarral,https://es.wikipedia.org/wiki/Línea_160_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+161,Fuencarral,https://es.wikipedia.org/wiki/Línea_161_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+162,Fuencarral,https://es.wikipedia.org/wiki/Línea_162_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+163,Fuencarral,https://es.wikipedia.org/wiki/Línea_163_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+164,Sanchinarro,https://es.wikipedia.org/wiki/Línea_164_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+165,Fuencarral,https://es.wikipedia.org/wiki/Línea_165_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-23,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+166,Sanchinarro,https://es.wikipedia.org/wiki/Línea_166_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-04,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+167,Sanchinarro,https://es.wikipedia.org/wiki/Línea_167_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-03-09,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+170,Sanchinarro,https://es.wikipedia.org/wiki/Línea_170_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-25,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+171,Sanchinarro,https://es.wikipedia.org/wiki/Línea_171_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+172,Sanchinarro,https://es.wikipedia.org/wiki/Línea_172_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+173,Sanchinarro,https://es.wikipedia.org/wiki/Línea_173_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+174,Sanchinarro,https://es.wikipedia.org/wiki/Línea_174_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+175,Sanchinarro,https://es.wikipedia.org/wiki/Línea_175_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+176,Sanchinarro,https://es.wikipedia.org/wiki/Línea_176_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+177,Sanchinarro,https://es.wikipedia.org/wiki/Línea_177_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-06,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+178,Sanchinarro,https://es.wikipedia.org/wiki/Línea_178_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+179,Sanchinarro,https://es.wikipedia.org/wiki/Línea_179_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-08-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+180,Entrevías,https://es.wikipedia.org/wiki/Línea_180_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+200,Sanchinarro,https://es.wikipedia.org/wiki/Línea_200_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-10-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+203,Sanchinarro,https://es.wikipedia.org/wiki/Línea_Exprés_Aeropuerto_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+210,Fuencarral,https://es.wikipedia.org/wiki/Línea_210_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-10-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+215,Fuencarral,https://es.wikipedia.org/wiki/Línea_215_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-23,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+247,Carabanchel,https://es.wikipedia.org/wiki/Línea_247_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-11-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+310,Entrevías,https://es.wikipedia.org/wiki/Línea_310_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-10-16,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+001,Fuencarral,https://es.wikipedia.org/wiki/Línea_001_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-04-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+002,Carabanchel,https://es.wikipedia.org/wiki/Línea_002_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-03-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+C03,Fuencarral,https://es.wikipedia.org/wiki/Línea_C03_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E1,Carabanchel,https://es.wikipedia.org/wiki/Línea_E1_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E2,Fuencarral,https://es.wikipedia.org/wiki/Línea_E2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E3,Fuencarral,https://es.wikipedia.org/wiki/Línea_E3_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-20,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E4,Fuencarral,https://es.wikipedia.org/wiki/Línea_E4_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+E5,Fuencarral,https://es.wikipedia.org/wiki/Línea_E5_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T11,Sanchinarro,https://es.wikipedia.org/wiki/Línea_T11_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T23,Fuencarral,https://es.wikipedia.org/wiki/Línea_T23_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T32,Entrevías,https://es.wikipedia.org/wiki/Línea_T32_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-08,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T31,Entrevías,https://es.wikipedia.org/wiki/Línea_T31_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-11-02,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T61,Sanchinarro,https://es.wikipedia.org/wiki/Línea_T61_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+T41,Carabanchel,https://es.wikipedia.org/wiki/Línea_T41_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-10-26,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+H1,Entrevías,https://es.wikipedia.org/wiki/Línea_H1_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+N1,Sanchinarro,https://es.wikipedia.org/wiki/Línea_N1_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2025-12-18,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+N11,Entrevías,https://es.wikipedia.org/wiki/Línea_N11_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-05-13,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+N19,Carabanchel,https://es.wikipedia.org/wiki/Línea_N19_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+N27,Sanchinarro,https://es.wikipedia.org/wiki/Línea_Exprés_Aeropuerto_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-02-27,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+NC1,Fuencarral,https://es.wikipedia.org/wiki/Línea_NC1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-21,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+NC2,Fuencarral,https://es.wikipedia.org/wiki/Línea_NC2_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-11,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+N32,Sanchinarro,https://es.wikipedia.org/wiki/Línea_N32_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-11-05,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+M1,Carabanchel,https://es.wikipedia.org/wiki/Línea_M1_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+M3,Carabanchel,https://es.wikipedia.org/wiki/Línea_M3_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-01,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SE709,Sanchinarro,https://es.wikipedia.org/wiki/Línea_SE709_(EMT_Madrid),infobox: depósitos=C.O. Sanchinarro,2026-09-30,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SE718,Entrevías,https://es.wikipedia.org/wiki/Línea_SE718_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+BR1,Fuencarral,https://es.wikipedia.org/wiki/Línea_BR1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-09-29,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SE832,Carabanchel,https://es.wikipedia.org/wiki/Línea_SE832_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SE3,Carabanchel,https://es.wikipedia.org/wiki/Línea_SE3_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-05-06,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SC1,Fuencarral,https://es.wikipedia.org/wiki/Línea_SC1_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-08-19,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SC2,Carabanchel,https://es.wikipedia.org/wiki/Línea_SC2_(EMT_Madrid),infobox: depósitos=C.O. Carabanchel,2026-08-19,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+S10,Fuencarral,https://es.wikipedia.org/wiki/Línea_S10_(EMT_Madrid),infobox: depósitos=C.O. Fuencarral,2026-11-06,secondary,P: Spanish Wikipedia infobox (crowd-sourced)
+SE2,Entrevías,https://es.wikipedia.org/wiki/Línea_SE2_(EMT_Madrid),infobox: depósitos=C.O. Entrevías,2026-02-15,secondary,P: Spanish Wikipedia infobox (crowd-sourced)

@@ -115,6 +115,8 @@ def main():
                     len(keep),
                     len(lines),
                     n_trips,
+                    path + ("; " + PARIS_LIST if city.startswith("paris") else ""),
+                    "D: counted from the city's GTFS feed inside the perimeter",
                 ]
             )
             day += dt.timedelta(days=1)
@@ -137,6 +139,8 @@ def main():
                 "perimeter_routes_in_feed",
                 "n_lines_active",
                 "n_trips",
+                "raw_file",
+                "class",
             ]
         )
         w.writerows(out)

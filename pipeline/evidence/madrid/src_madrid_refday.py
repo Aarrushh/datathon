@@ -343,7 +343,23 @@ def main():
             }
         )
     C = pd.DataFrame(rows)
-    C.to_csv(os.path.join(RES, "reference_day_candidates.csv"), index=False)
+    C.assign(
+        raw_file="; ".join(
+            "pipeline/evidence/data_raw/" + p
+            for p in (
+                "emt_gtfs/transitemt.zip",
+                "emt_gtfs/gtfs_emt.zip",
+                "emt_calendar/calendar.csv",
+                "madrid_calendars/ayto_madrid_calendario_laboral_2013_2027.csv",
+                "madrid_calendars/orden_2034_2026_calendario_escolar_2026-27.pdf",
+                "emt_supply/2026busoferta.zip",
+                "emt_ridership/2026demdialineafranjaanual.csv",
+            )
+        ),
+        **{
+            "class": "D: computed from the timetable feeds, the EMT, city and school calendars and the 2026 supply and ridership files"
+        },
+    ).to_csv(os.path.join(RES, "reference_day_candidates.csv"), index=False)
     F["candidates_file_rows"] = int(len(C))
     F["dates_in_both_feed_validity_and_supply"] = C[
         (C.side == "feed") & C.in_transitemt_validity & C.supply_published
@@ -541,9 +557,12 @@ def main():
     L["in_gtfs"] = L.daily_km.notna()
     L["in_supply"] = L.peak_buses_supply.notna()
     L["km_per_bus_day"] = L.daily_km / L.peak_buses_supply
-    L.sort_values("route_id").to_csv(
-        os.path.join(RES, "reference_day_line_check.csv"), index=False
-    )
+    L.sort_values("route_id").assign(
+        raw_file="pipeline/evidence/data_raw/emt_gtfs/transitemt.zip; pipeline/evidence/data_raw/emt_supply/2026busoferta.zip",
+        **{
+            "class": "D: timetable km per line and supply peaks computed from the raw files"
+        },
+    ).to_csv(os.path.join(RES, "reference_day_line_check.csv"), index=False)
     F["line_sets"] = {
         "gtfs_lines": int(L.in_gtfs.sum()),
         "supply_lines": int(L.in_supply.sum()),

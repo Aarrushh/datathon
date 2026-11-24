@@ -9,12 +9,19 @@ Read-only on the input.
 """
 
 import io
+import os
 import sys
 
 import pandas as pd
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 src, out = sys.argv[1], sys.argv[2]
+ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
+)
+# source and evidence tag written on every row of the four tables (V-01)
+RAW_FILE = os.path.relpath(os.path.abspath(src), ROOT).replace("\\", "/")
+TAG = "D: counted from EMT's fleet register (vehicles.csv)"
 v = pd.read_csv(src, dtype=str)
 for c in v.columns:
     v[c] = v[c].str.strip()
@@ -72,7 +79,7 @@ for y in range(2019, 2027):
 d = pd.DataFrame(rows)
 d["zero_emission"] = d.electric + d.hydrogen
 d["ze_net_increase"] = d.zero_emission.diff()
-d.to_csv(out, index=False)
+d.assign(raw_file=RAW_FILE, **{"class": TAG}).to_csv(out, index=False)
 print(d.to_string(index=False))
 z = d.set_index("as_of_date")
 print(
@@ -132,7 +139,9 @@ for sdate in snap_dates:
         }
     )
 s = pd.DataFrame(snaps)
-s.to_csv(os.path.join(folder, "fleet_register_snapshots.csv"), index=False)
+s.assign(raw_file=RAW_FILE, **{"class": TAG}).to_csv(
+    os.path.join(folder, "fleet_register_snapshots.csv"), index=False
+)
 print("\nregister snapshots")
 print(s.to_string(index=False))
 
@@ -155,7 +164,9 @@ for c in ["cng", "electric", "hydrogen"]:
         prof[c] = 0
 prof = prof[["entry_year", "cng", "electric", "hydrogen"]]
 prof["cng_cumulative_share"] = (prof.cng.cumsum() / prof.cng.sum()).round(4)
-prof.to_csv(os.path.join(folder, "fleet_age_profile_2025.csv"), index=False)
+prof.assign(raw_file=RAW_FILE, **{"class": TAG}).to_csv(
+    os.path.join(folder, "fleet_age_profile_2025.csv"), index=False
+)
 print("\nbuses active on 2025-12-31 by year of entry")
 print(prof.to_string(index=False))
 gone = pd.DataFrame({"first": first_ini, "end": last_end, "fuel": last_fuel})
@@ -172,7 +183,9 @@ ret = (
     .round(1)
     .reset_index()
 )
-ret.to_csv(os.path.join(folder, "fleet_cng_retirement_age.csv"), index=False)
+ret.assign(raw_file=RAW_FILE, **{"class": TAG}).to_csv(
+    os.path.join(folder, "fleet_cng_retirement_age.csv"), index=False
+)
 print("\nCNG buses leaving the register, age in years")
 print(ret.to_string(index=False))
 print(

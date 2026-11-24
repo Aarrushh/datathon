@@ -214,6 +214,8 @@ def main():
                         SRC[dist][1],
                         SRC[dist][0],
                         "%s; nearest %s substation is %.1f km away" % (role, dist, d0),
+                        "D: no %s substation within %.0f km, computed from the %s capacity file of %s"
+                        % (dist, MAX_KM, dist, SRC[dist][1]),
                     ]
                 )
                 continue
@@ -248,6 +250,8 @@ def main():
                             SRC[dist][1],
                             SRC[dist][0],
                             note,
+                            "D: busbar and spare capacity as published in the %s capacity file of %s; distance to the depot computed"
+                            % (dist, SRC[dist][1]),
                         ]
                     )
                     print(
@@ -275,6 +279,7 @@ def main():
                 "published_date",
                 "source_url",
                 "notes",
+                "class",
             ]
         )
         w.writerows(rows)

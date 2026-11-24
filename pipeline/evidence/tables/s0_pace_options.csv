@@ -1,41 +1,41 @@
-option,year,ze_added,ze_stock_year_end,ze_share_pct_of_2210,class
-unadjusted_76_per_year,2026,76,538,24.3,A
-unadjusted_76_per_year,2027,76,614,27.8,A
-unadjusted_76_per_year,2028,76,690,31.2,A
-unadjusted_76_per_year,2029,76,766,34.7,A
-unadjusted_76_per_year,2030,76,842,38.1,A
-unadjusted_76_per_year,2031,76,918,41.5,A
-unadjusted_76_per_year,2032,76,994,45.0,A
-unadjusted_76_per_year,2033,76,1070,48.4,A
-unadjusted_76_per_year,2034,76,1146,51.9,A
-unadjusted_76_per_year,2035,76,1222,55.3,A
-"adjusted_main (70, 65, then 76)",2026,70,532,24.1,A
-"adjusted_main (70, 65, then 76)",2027,65,597,27.0,A
-"adjusted_main (70, 65, then 76)",2028,76,673,30.5,A
-"adjusted_main (70, 65, then 76)",2029,76,749,33.9,A
-"adjusted_main (70, 65, then 76)",2030,76,825,37.3,A
-"adjusted_main (70, 65, then 76)",2031,76,901,40.8,A
-"adjusted_main (70, 65, then 76)",2032,76,977,44.2,A
-"adjusted_main (70, 65, then 76)",2033,76,1053,47.6,A
-"adjusted_main (70, 65, then 76)",2034,76,1129,51.1,A
-"adjusted_main (70, 65, then 76)",2035,76,1205,54.5,A
-"adjusted_low (30, 105, then 67)",2026,30,492,22.3,A
-"adjusted_low (30, 105, then 67)",2027,105,597,27.0,A
-"adjusted_low (30, 105, then 67)",2028,67,664,30.0,A
-"adjusted_low (30, 105, then 67)",2029,67,731,33.1,A
-"adjusted_low (30, 105, then 67)",2030,67,798,36.1,A
-"adjusted_low (30, 105, then 67)",2031,67,865,39.1,A
-"adjusted_low (30, 105, then 67)",2032,67,932,42.2,A
-"adjusted_low (30, 105, then 67)",2033,67,999,45.2,A
-"adjusted_low (30, 105, then 67)",2034,67,1066,48.2,A
-"adjusted_low (30, 105, then 67)",2035,67,1133,51.3,A
-"adjusted_high (70, 65, then 100)",2026,70,532,24.1,A
-"adjusted_high (70, 65, then 100)",2027,65,597,27.0,A
-"adjusted_high (70, 65, then 100)",2028,100,697,31.5,A
-"adjusted_high (70, 65, then 100)",2029,100,797,36.1,A
-"adjusted_high (70, 65, then 100)",2030,100,897,40.6,A
-"adjusted_high (70, 65, then 100)",2031,100,997,45.1,A
-"adjusted_high (70, 65, then 100)",2032,100,1097,49.6,A
-"adjusted_high (70, 65, then 100)",2033,100,1197,54.2,A
-"adjusted_high (70, 65, then 100)",2034,100,1297,58.7,A
-"adjusted_high (70, 65, then 100)",2035,100,1397,63.2,A
+option,year,ze_added,ze_stock_year_end,ze_share_pct_of_2210,class,source
+unadjusted_76_per_year,2026,76,538,24.3,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2027,76,614,27.8,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2028,76,690,31.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2029,76,766,34.7,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2030,76,842,38.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2031,76,918,41.5,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2032,76,994,45.0,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2033,76,1070,48.4,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2034,76,1146,51.9,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+unadjusted_76_per_year,2035,76,1222,55.3,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2026,70,532,24.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2027,65,597,27.0,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2028,76,673,30.5,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2029,76,749,33.9,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2030,76,825,37.3,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2031,76,901,40.8,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2032,76,977,44.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2033,76,1053,47.6,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2034,76,1129,51.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_main (70, 65, then 76)",2035,76,1205,54.5,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2026,30,492,22.3,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2027,105,597,27.0,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2028,67,664,30.0,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2029,67,731,33.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2030,67,798,36.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2031,67,865,39.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2032,67,932,42.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2033,67,999,45.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2034,67,1066,48.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_low (30, 105, then 67)",2035,67,1133,51.3,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2026,70,532,24.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2027,65,597,27.0,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2028,100,697,31.5,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2029,100,797,36.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2030,100,897,40.6,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2031,100,997,45.1,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2032,100,1097,49.6,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2033,100,1197,54.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2034,100,1297,58.7,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"
+"adjusted_high (70, 65, then 100)",2035,100,1397,63.2,A,"pipeline/evidence/tables/fleet_history_crosscheck.csv (zero-emission stock at end 2025 and net pace 2021-2025, counted from EMT's fleet register); the additions per year of each option are chosen in rf_findings_numbers.py"

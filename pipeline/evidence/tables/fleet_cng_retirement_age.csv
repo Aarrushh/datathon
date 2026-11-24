@@ -1,6 +1,6 @@
-year_out,count,median,min,max
-2022,50,13.1,9.8,13.7
-2023,188,11.8,10.2,13.4
-2024,72,12.2,11.1,13.9
-2025,17,11.7,8.0,14.7
-2026,61,14.9,8.9,15.1
+year_out,count,median,min,max,raw_file,class
+2022,50,13.1,9.8,13.7,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2023,188,11.8,10.2,13.4,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2024,72,12.2,11.1,13.9,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2025,17,11.7,8.0,14.7,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)
+2026,61,14.9,8.9,15.1,pipeline/evidence/data_raw/fleet/vehicles.csv,D: counted from EMT's fleet register (vehicles.csv)

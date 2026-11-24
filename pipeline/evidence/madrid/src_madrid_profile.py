@@ -278,7 +278,10 @@ def profile_supply():
         .merge(dz.drop_duplicates("date")[["date", "TipoDiaMo"]], on="date")
     )
     day["dow"] = pd.to_datetime(day.date).dt.day_of_week
-    day.to_csv(
+    day.assign(
+        raw_file="pipeline/evidence/data_raw/emt_supply/2026busoferta.zip",
+        **{"class": "D: daily totals computed from EMT's 2026 bus supply file"},
+    ).to_csv(
         os.path.join(
             ROOT, "pipeline", "evidence", "tables", "supply_daily_summary_2026.csv"
         ),
@@ -411,7 +414,12 @@ def profile_lines():
     dep["label"] = dep.label.str.strip()
     gt = FACTS_GTFS_ROUTES()
     dep["in_gtfs_tue_wed"] = dep.line.isin(gt)
-    dep.to_csv(
+    dep.assign(
+        raw_file="pipeline/evidence/data_raw/emt_lines/linesemt.csv; pipeline/evidence/data_raw/emt_gtfs/transitemt.zip",
+        **{
+            "class": "D: one row per line from EMT's linesemt.csv (depot codes as published, versions counted); in_gtfs_tue_wed from transitemt.zip"
+        },
+    ).to_csv(
         os.path.join(ROOT, "pipeline", "evidence", "tables", "lines_depot_codes.csv"),
         index=False,
     )
@@ -566,7 +574,10 @@ def profile_ridership():
         .agg(passengers=("v", "sum"), lines=("Linea", "nunique"))
         .reset_index()
     )
-    daily.to_csv(
+    daily.assign(
+        raw_file="pipeline/evidence/data_raw/emt_ridership/2026demdialineafranjaanual.csv",
+        **{"class": "D: daily totals computed from EMT's 2026 ridership file"},
+    ).to_csv(
         os.path.join(
             ROOT, "pipeline", "evidence", "tables", "ridership_daily_summary_2026.csv"
         ),

@@ -382,6 +382,36 @@ META = {
         None,
     ),
 }
+# D-043 (Q-152 option 2): these 5 pages were first committed with their CR characters removed and
+# their original bytes cannot be rebuilt (mixed line endings). bytes and sha256 are those of the copy
+# stored in git (recomputed from disk below); the original download values are kept here.
+ORIGINAL_DOWNLOAD = {
+    ("press_disruptions", "articulo14_huelga_general_11N_2026.html"): (
+        252417,
+        "9503f8555750dfb847afb8e4b6a272008cc2804e843f8a2dce52b4981a5ba92a",
+    ),
+    ("press_disruptions", "crtm_avisos_emt_20261114.html"): (
+        92468,
+        "bf574c71e8e4c9456bcaee21a1c18c18d7a66a746881ad4db278fce56e3cc561",
+    ),
+    ("press_disruptions", "crtm_informacion_actualizada_20261114.html"): (
+        100193,
+        "c4f4ac231d3994338ebb3f43d4d978cf64c8603851a9b1ad5cb9bacd8000e2c6",
+    ),
+    ("press_disruptions", "crtm_metro_l10_alternativas_s10.html"): (
+        93850,
+        "b20b78bf670bfabfba941bd0a65c2bc9bfd056a687543061a88b924d10ea608d",
+    ),
+    ("press_disruptions", "crtm_metro_l10_suspension.html"): (
+        84270,
+        "e180d00ee7766ba8df71a21eacaf130b0d7c4df2095d506b584a060f96fbf1b0",
+    ),
+}
+CHECKSUM_NOTE = (
+    "original download: %s bytes, sha256 %s. The file was first committed with its CR characters "
+    "removed (mixed line endings, so they cannot be put back); bytes and sha256 are those of the copy "
+    "stored in git, whose text is the same apart from the CR characters (D-043, Q-152)"
+)
 INHERITED = "file was on disk from an earlier run of this task; URL re-verified on 2026-11-14 by downloading again and matching sha256; downloaded_utc is the file's modification time"
 
 
@@ -416,7 +446,10 @@ def main():
             sid, period, notes, lic, land = META[key]
             r = log.get(key, {})
             sha, size = sha256_of(p), os.path.getsize(p)
-            if r.get("sha256") and r["sha256"] != sha:
+            original = ORIGINAL_DOWNLOAD.get(key)
+            if original and r.get("sha256") and r["sha256"] != original[1]:
+                problems.append("sha256 differs from download log: %s/%s" % key)
+            elif not original and r.get("sha256") and r["sha256"] != sha:
                 problems.append("sha256 differs from download log: %s/%s" % key)
             when = r.get("downloaded_utc")
             url = r.get("url", "")
@@ -444,6 +477,7 @@ def main():
                     "period_covered": period,
                     "licence_note": lic if lic is not None else LIC[folder],
                     "notes": notes,
+                    "checksum_note": CHECKSUM_NOTE % original if original else "",
                 }
             )
     for key in META:
@@ -462,6 +496,7 @@ def main():
         "period_covered",
         "licence_note",
         "notes",
+        "checksum_note",
     ]
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, quoting=csv.QUOTE_MINIMAL)
