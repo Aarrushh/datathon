@@ -31,7 +31,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
 
-from pipeline.common import read_table, write_table  # noqa: E402
+from pipeline.common import read_table, write_table
 
 HAND = ROOT / "pipeline" / "analysis" / "handoff"
 FILES = ROOT / "pipeline" / "analysis" / "files"

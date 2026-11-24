@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
 
-from pipeline.common.fetch import fetch  # noqa: E402
+from pipeline.common.fetch import fetch
 
 RAW = ROOT / "pipeline" / "evidence" / "data_raw"
 OSM = RAW / "osm"

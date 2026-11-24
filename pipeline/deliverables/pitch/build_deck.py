@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT))
 
-from pipeline.common.tables import read_table  # noqa: E402
+from pipeline.common.tables import read_table
 
 FILES = ROOT / "pipeline" / "analysis" / "files"
 HANDOFF = ROOT / "pipeline" / "analysis" / "handoff"

@@ -1,16 +1,17 @@
 check,result,detail
-duty_battery: 2 scenarios x 10 years,PASS,"{'min': 487.0, 'max': 2098.0}"
+duty_battery: 2 scenarios x 10 years,PASS,"{'min': 488.0, 'max': 2115.0}"
 sim_summary 2x10x5 rows,PASS,100
 hourly 2x10x5x2 modes x 40 steps,PASS,8000
 depots = File 3 depots,PASS,
 energy_kwh = km * fixed kWh/km,PASS,0.00050000000004502
 usable_kwh = range * kWh/km,PASS,"[np.float64(390.0), np.float64(444.0)]"
-energy_total = (km + depot_run_km) * kWh/km,PASS,0.00050000000004502
-"shortfall = max(0, energy_total - usable)",PASS,0.0010000000000189857
-flag != ok  <=>  duty km + depot runs > range,PASS,"{'ok': {False: 24543, True: 0}, 'short': {False: 0, True: 1309}}"
+energy_total = (km + depot_run_km) * kWh/km,PASS,0.0009000000000298769
+"shortfall = max(0, energy_total - usable)",PASS,0.0
+flag != ok  <=>  duty km + depot runs > range,PASS,{'ok': {False: 29411}}
 S1 2035 sim energy = File 3 night MWh except Entrevias (line 145),PASS,"{'Carabanchel': 0.0, 'Fuencarral': -0.0, 'La Elipa': -0.0, 'Entrevías': -2.726, 'Sanchinarro': -0.0}"
 Entrevias gap = line 145 energy,PASS,gap -2.726 vs line145 2.727
 peak_managed_sim = max hourly managed,PASS,0.0005000000000006111
-peak_unmanaged_sim = max hourly unmanaged,PASS,0.000500000000000167
+peak_unmanaged_sim = max hourly unmanaged,PASS,0.0005000000000023874
 over_connection_managed flag consistent,PASS,
 connection_mw_estimate = File 3,PASS,
+the day replay timeline holds duties,PASS,"2123 duties, 0 trips"
