@@ -47,8 +47,8 @@ PARTS = [
 ]
 DAY_HOUR, NIGHT_HOUR = 12, 2
 SIM_YEARS = (2026, 2035)
-# the five questions are chapters 2, 3, 4, 6 and 7 of the stage (D-044, D-050)
-QUESTIONS = {1: 2, 2: 3, 3: 4, 4: 6, 5: 7}
+# the five questions are chapters 1, 2, 3, 6 and 5 of the stage (D-044, D-056)
+QUESTIONS = {1: 1, 2: 2, 3: 3, 4: 6, 5: 5}
 SHOTS = {
     "opening": "stage",  # the opening bus and title
     **{

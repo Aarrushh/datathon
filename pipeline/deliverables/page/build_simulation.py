@@ -166,6 +166,31 @@ if not replacement_test["holds"]:
         "the replacement test no longer holds: the page's last chapter says it does"
     )
 recipe = table(HAND / "recipe.csv")
+# the three paths side by side (T-043), the depots' power, and the counts the new steps show (D-056)
+paths_2032 = {
+    str(r["path"]).split(" ")[0]: r for r in table(HAND / "path_2032_summary.csv")
+}
+path_s0, path_ours, path_s1 = paths_2032["S0"], paths_2032["2032"], paths_2032["S1"]
+recut_full = next(
+    r
+    for r in table(HAND / "duty_recut_by_year.csv")
+    if r["scenario"] == 1
+    and r["year"] == int(frozen["S1 first year at 100 % zero-emission"])
+)
+contracted_mw = sum(
+    d["connection_mw_estimate"]
+    for d in file3
+    if d["connection_evidence"] == "Evidenced"
+)
+unmanaged_mw = sum(d["peak_mw_unmanaged"] for d in file3)
+managed_mw = sum(d["peak_mw_managed"] for d in file3)
+grid_mw = sum(
+    r["grid_mw"] for r in table(HAND / "fleet_ledger_capex.csv") if r["scenario"] == 1
+)
+register_n = len(table(PIPE / "register" / "assumptions_register.csv"))
+brussels = [
+    r for r in table(HAND / "peer_run_night_charge.csv") if r["city"] == "Brussels"
+]
 peer_runs = [
     r["city"]
     for r in table(HAND / "peer_run_summary.csv")
@@ -402,6 +427,30 @@ TEXT = {
     "credible_year": str(int(credible_year)),
     "best_rate": fmt(best_rate),
     "s1_max_buy": fmt(s1_max_buy),
+    "duties_tt": fmt(recut_full["electric_duties_timetable"]),
+    "contracted_mw": fmt(contracted_mw),
+    "unmanaged_mw": fmt(unmanaged_mw),
+    "managed_mw": fmt(managed_mw),
+    "saved_mw": fmt(unmanaged_mw - managed_mw),
+    "grid_mw": fmt(grid_mw, 1),
+    "grid_meur": fmt(path_ours["grid_meur"], 1),
+    "bus_meur": fmt(path_ours["bus_meur"]),
+    "works_meur": fmt(path_ours["works_meur"]),
+    "charger_meur": fmt(path_ours["charger_meur"]),
+    "p32_capex": fmt(path_ours["capex_meur"]),
+    "p32_peak": fmt(path_ours["highest_year_meur"]),
+    "s1_peak": fmt(path_s1["highest_year_meur"]),
+    "peak_saving": fmt(path_s1["highest_year_meur"] - path_ours["highest_year_meur"]),
+    "early_saving": fmt(path_s1["early_value_meur"] - path_ours["early_value_meur"]),
+    "p32_kt": fmt(path_ours["co2_avoided_t"] / 1000),
+    "s1_kt": fmt(path_s1["co2_avoided_t"] / 1000),
+    "s0_kt": fmt(path_s0["co2_avoided_t"] / 1000),
+    "p32_eur_t": fmt(path_ours["eur_per_t"]),
+    "s1_eur_t": fmt(path_s1["eur_per_t"]),
+    "s0_eur_t": fmt(path_s0["eur_per_t"]),
+    "register_n": fmt(register_n),
+    "brux_lines": fmt(len(brussels)),
+    "brux_lines_ok": fmt(sum(bool(r["lasts_day_on_night_charge"]) for r in brussels)),
     "tests_n": fmt(len(test_outcomes)),
     "tests_hold": fmt(tests_hold),
     "tests_bounded": fmt(tests_bounded),
@@ -467,7 +516,7 @@ def map_layer():
         "gr": each(base["green"], 12, 4),
         "wa": each(base["water"], 8, 4),
         "rv": each(base["rivers"], 8, 2),
-        "bd": [[k] + m for k, m in buildings if m],
+        "bd": [],
     }
     print(
         "street map: "
@@ -590,7 +639,34 @@ def bus_model():
     }
 
 
+PEER_LINES = PIPE / "evidence" / "tables" / "peer_city_lines.json"
+
+
+def peer_layer():
+    """The bus lines of the four peer cities, in metres from the middle of each network; layout only."""
+    if not PEER_LINES.is_file():
+        print("no peer city lines file: the other cities are shown by name only")
+        return None
+    cities = json.loads(PEER_LINES.read_text(encoding="utf-8"))
+    out = {}
+    for city in [r["city"] for r in peers]:
+        if city not in cities:
+            continue
+        lon0, lat0 = cities[city]["centre"]
+        kx = math.cos(math.radians(lat0)) * 111_320
+        out[city] = [
+            [
+                round(v)
+                for i in range(0, len(line), 2)
+                for v in ((line[i] - lon0) * kx, (line[i + 1] - lat0) * 110_540)
+            ]
+            for line in cities[city]["lines"]
+        ]
+    return out
+
+
 pack = {
+    "peers": peer_layer(),
     "busm": bus_model(),
     "map": map_layer(),
     "file1": file1,
