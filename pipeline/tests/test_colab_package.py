@@ -31,10 +31,24 @@ def test_every_wave_4_task_is_in_exactly_one_notebook():
         assert len(homes) == 1, f"{task} is in {homes}"
 
 
-def test_open_assumptions_table_lists_only_open_or_failing_rows_of_the_owner():
+def test_open_assumptions_table_lists_only_open_or_failing_rows_of_the_owner(
+    tmp_path, monkeypatch
+):
+    register = tmp_path / "register"
+    register.mkdir()
+    (register / "assumptions_register.csv").write_text(
+        "id,owner,source_file,variable,value_or_range,status\n"
+        "AS-901,nb4-simulation,nb4-simulation.csv,an open value,1,open\n"
+        "AS-902,nb4-simulation,nb4-simulation.csv,a failing value,2,tested-fails\n"
+        "AS-903,nb4-simulation,nb4-simulation.csv,a closed value,3,tested-holds\n"
+        "AS-904,nb1-lines,nb1-lines.csv,another owner's open value,4,open\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(pkg, "PIPELINE", tmp_path)
     table = pkg.open_assumptions_table(["nb4-simulation"])
     rows = [line for line in table.splitlines()[2:] if line.strip()]
     assert rows, "no open rows found for nb4-simulation"
+    assert [r.split("|")[1].strip() for r in rows] == ["AS-901", "AS-902"]
     for row in rows:
         cells = [c.strip() for c in row.strip("|").split("|")]
         assert len(cells) == 5, row
