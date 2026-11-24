@@ -42,6 +42,14 @@ There is no sign-off row in the checklist. The sign-off is V-13 (`pipeline/check
 
 ## Result of the final check
 
+**Latest state (merge `43e6233`, after `gw/LN-17` 87830bd and 18cbb9c and main D-061).** The full verify was stopped at the user's request. Only the checks touched by the last merges were run:
+- V-17 report: 18 passed, 0 failed.
+- V-16 numbers shown: 10 passed, 0 failed (pitch 45 of 45).
+- V-15 page pictures: 27 passed, 0 failed, as reported by the planning session on 87830bd.
+- lint: within the baseline after the three `# noqa: E402` comments were removed (f70e2db).
+
+Still failing: V-18 and V-19, the new-person test, which needs a person. The tables below are from the earlier full run, before these merges.
+
 ### `python pipeline/run/verify.py` (full)
 It ended with `VERIFY: FAIL`. Only the smoke step fails, and only on the proofs listed below.
 
