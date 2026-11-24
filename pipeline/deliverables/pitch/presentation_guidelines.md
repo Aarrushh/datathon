@@ -4,8 +4,7 @@
 
 ## What you present from
 
-- **The page**, `pipeline/output/Madrid_Simulation.html`: one screen, a few words per step, the simulation behind them. Open it by double-click; it needs no internet.
-- **The deck**, `pitch_deck.html`: the same story as tables. It is what you send, and what you switch to if the page fails.
+- **The page**, `pipeline/output/Madrid_Simulation.html`: one screen, a few words per step, the simulation behind them. Open it by double-click; it needs no internet. It is the whole presentation: there is no separate deck.
 
 ## Running the page
 
@@ -18,16 +17,16 @@
 
 ## The five minutes
 
-| Time | Page | Slide if the page fails | Serves |
+| Time | Part | On the page | Serves |
 |---|---|---|---|
-| 0:00-0:25 | The opening and the first chapter: one bus, the city, the answer | 1. The answer | Path |
-| 0:25-1:05 | Chapter 'The bus': the bus and its battery through the day | 2. Range is not the limit | Evidence |
-| 1:05-2:05 | Chapter 'The depots': today, all at once, managed, reinforced | 3. Depot power is the limit | Evidence, conditions, investment |
-| 2:05-2:50 | Chapter 'The plan': the decade plays, depots and their lines turn green | 4. Why 2032 | Path, conditions |
-| 2:50-3:30 | Chapter 'The cost' | 5. What it costs | Investment |
-| 3:30-4:00 | Chapter 'Trust': the ticks and crosses | 6. Can you trust it | Assumptions |
-| 4:00-4:25 | Chapter 'Other cities': the method passes over four city maps | 7. Does the method travel | Evidence |
-| 4:25-5:00 | Chapter 'Monday', then the close on the bus | 8. What EMT does on Monday | Investment, implementation |
+| 0:00-0:25 | The answer | The opening and the first chapter: one bus, the city, the answer | Path |
+| 0:25-1:05 | The bus: range is not the limit | Chapter 'The bus': the bus and its battery through the day | Evidence |
+| 1:05-2:05 | The depots: power is the limit | Chapter 'The depots': today, all at once, managed, reinforced | Evidence, conditions, investment |
+| 2:05-2:50 | The plan: why 2032 | Chapter 'The plan': the decade plays, depots and their lines turn green | Path, conditions |
+| 2:50-3:30 | The cost | Chapter 'The cost' | Investment |
+| 3:30-4:00 | Trust | Chapter 'Trust': the ticks and crosses | Assumptions |
+| 4:00-4:25 | Other cities | Chapter 'Other cities': the method passes over four city maps | Evidence |
+| 4:25-5:00 | Monday | Chapter 'Monday', then the close on the bus | Investment, implementation |
 
 What to say on each is in `pitch_outline.md`.
 
@@ -40,9 +39,10 @@ What to say on each is in `pitch_outline.md`.
 
 ## If something fails
 
-- The page does not open or stutters: open `pitch_deck.html`, arrow keys move, N shows the notes.
+- The page is one file. Keep a second copy on the desktop and on a USB stick, and open it in Chrome or Edge.
 - A step shows the wrong view: press the left arrow, then the right arrow; the step sets its own view again.
 - You lose your place: click the bar at the bottom at the chapter you want.
+- The computer is slow: stay at the city level (the bar's later chapters) and speak the bus part without the close-up.
 
 ## Questions to expect
 
