@@ -994,7 +994,7 @@ tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
 
 // ------------------------------------------------------------------ the stage: one bus, its depot, the city (T-039)
 // Everything drawn is read from the pack. The camera, sizes and colours are layout, not results.
-const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null };
+const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0 };
 const cv = $('#world'), ctx = cv.getContext('2d'), stage = $('#stage');
 let W = 0, H = 0, dpr = 1, F = 1, dirty = true, cardDirty = true;
 const CX = (BB[0] + BB[2]) / 2, CY = (BB[1] + BB[3]) / 2, SPAN = Math.max(BB[2] - BB[0], BB[3] - BB[1]);
@@ -1210,7 +1210,7 @@ const TRAIL = [];
 function socNow(d) { const t = dutyTime(d); return t == null ? (S.T * 3600 > d.pi[1] ? d.e : d.u) : socAt(d, t); }
 function draw() {
   camSet();
-  const n = S.decade ? 0 : night(S.T), sky = mixc(SKY[0], SKY[1], n), ink = mixc(INK[0], INK[1], n);
+  const n = S.decade && S.warp == null ? 0 : night(S.T), sky = mixc(SKY[0], SKY[1], n), ink = mixc(INK[0], INK[1], n);
   if ((n > 0.5) !== stage.classList.contains('night')) stage.classList.toggle('night', n > 0.5);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.fillStyle = rgb(sky); ctx.fillRect(0, 0, W, H);
@@ -1255,6 +1255,7 @@ function draw() {
     (tech === 'C' ? B.c : tech === 'H' ? B.h : short.has(d.i) ? B.bad : B.e).push(q[0], q[1], r);
     HITS.push(q[0], q[1], d.i);
   }
+  ctx.globalAlpha = S.show;
   for (const k of ['c', 'e', 'h']) { const a = PK[k]; if (!a.length) continue; ctx.strokeStyle = k === 'c' ? rgb(mixc(GAS[0], hex('#6F6A60'), n)) : k === 'h' ? rgb(HY[1]) : rgb(mixc(EL[0], EL[1], n)); ctx.lineWidth = Math.max(1.5, Math.min(7, F * 5 / (a[4] || 1))); ctx.lineCap = 'butt'; ctx.beginPath(); for (let i = 0; i < a.length; i += 5) { ctx.moveTo(a[i], a[i + 1]); ctx.lineTo(a[i + 2], a[i + 3]); } ctx.stroke(); ctx.lineCap = 'round'; }
   NEARBY.sort((a, b) => b[3] - a[3]).forEach((o) => { box(o[0][0], o[0][1], 13, 4.5, 8, o[1], rgb(mixc(o[2], [255, 255, 255], 0.3)), rgb(o[2]), rgb(mixc(o[2], [0, 0, 0], 0.3))); });
   dots(B.c, rgb(hex('#8E877B'), 0.95));
@@ -1262,6 +1263,7 @@ function draw() {
   dots(B.e, rgb(mixc(EL[0], hex('#4FD08A'), n)));
   dots(B.h, rgb(mixc(HY[0], HY[1], n)));
   dots(B.bad, rgb(BAD));
+  ctx.globalAlpha = 1;
 
   // depots: an icon that turns green as its lines do, and bars for its power (connection and need)
   const works = ((SIM.works[key()] || {}).depots_under_works || '').split(';');
@@ -1283,23 +1285,26 @@ function draw() {
   if (fq) {
     const s = Math.max(0.4, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : short.has(S.follow.i) ? BAD : hex('#1F8A4C');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
-    if (sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13); poly(sh); }
+    const close = Math.max(0, Math.min(1, (1700 - cam.dist) / 600));
+    if (close > 0 && sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13 * close); poly(sh); }
     // where it has just been, fading (layout only)
     const lastT = TRAIL[TRAIL.length - 1];
     if (!b.on || (lastT && Math.hypot(lastT[0] - b.p[0], lastT[1] - b.p[1]) > 900)) TRAIL.length = 0;
     if (b.on && (!TRAIL.length || Math.hypot(TRAIL[TRAIL.length - 1][0] - b.p[0], TRAIL[TRAIL.length - 1][1] - b.p[1]) > 12)) { TRAIL.push([b.p[0], b.p[1]]); if (TRAIL.length > 70) TRAIL.shift(); }
     for (let i = 1; i < TRAIL.length; i++) { const a = pr(TRAIL[i - 1][0], TRAIL[i - 1][1], 0), c = pr(TRAIL[i][0], TRAIL[i][1], 0); if (!a || !c) continue; ctx.strokeStyle = rgb(mixc(body, [255, 255, 255], 0.5), 0.75 * i / TRAIL.length); ctx.lineWidth = 2 + 5 * i / TRAIL.length; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
     if (n > 0.3) { const gl = ctx.createRadialGradient(fq[0], fq[1], 0, fq[0], fq[1], 70); gl.addColorStop(0, 'rgba(255,240,200,' + (0.3 * n) + ')'); gl.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(fq[0], fq[1], 70, 0, 6.2832); ctx.fill(); }
-    if (BUSM && cam.dist < 1600) drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n);
-    else box(b.p[0], b.p[1], 24 * s, 7 * s, 14 * s, lastAng, rgb(mixc(body, [255, 255, 255], 0.35)), rgb(body), rgb(mixc(body, [0, 0, 0], 0.3)));
+    if (BUSM && close > 0) { ctx.globalAlpha = close; drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n); ctx.globalAlpha = 1; }
+    if (close < 1) { ctx.globalAlpha = (1 - close) * S.show; ctx.fillStyle = rgb(body); ctx.beginPath(); ctx.arc(fq[0], fq[1], 6, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1; }
     const tag =pr(b.p[0], b.p[1], 30 * s) || fq;
     ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
-    label('Line ' + fl.line_id + (b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, ink, sky, 'center');
+    const tagged = close > 0.5 || stage.classList.contains('explore'); // on the wide map the label waits for Explore
+    if (tagged) label('Line ' + fl.line_id + (b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, ink, sky, 'center');
     // its battery, floating over it, from the same values as the card
-    if (ft === 'E') { const soc = socNow(S.follow), f = Math.max(0, Math.min(1, soc / S.follow.u)), bw = 64, bx = tag[0] - bw / 2, by = tag[1] - 34; ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, 11); ctx.fillStyle = soc <= 0 ? '#ff3b30' : f < 0.2 ? '#e6a312' : '#35c27a'; ctx.fillRect(bx, by, bw * f, 7); }
-    if (S.level !== 'bus') { ctx.strokeStyle = rgb(ink, 0.9); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(fq[0], fq[1], 11, 0, 6.2832); ctx.stroke(); }
+    if (ft === 'E' && tagged) { const soc = socNow(S.follow), f = Math.max(0, Math.min(1, soc / S.follow.u)), bw = 64, bx = tag[0] - bw / 2, by = tag[1] - 34; ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, 11); ctx.fillStyle = soc <= 0 ? '#ff3b30' : f < 0.2 ? '#e6a312' : '#35c27a'; ctx.fillRect(bx, by, bw * f, 7); }
+    if (S.level !== 'bus') { ctx.strokeStyle = rgb(ink, 0.9 * S.show); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(fq[0], fq[1], 11, 0, 6.2832); ctx.stroke(); }
   }
   if (S.peers && PEERS) drawPeers(ink, sky, n);
+  if (S.veil > 0) { ctx.fillStyle = rgb(sky, S.veil); ctx.fillRect(0, 0, W, H); }
 }
 
 // ---- the cards
@@ -1407,7 +1412,7 @@ function setCharge(c) { S.charge = c; press('[data-charge]', (x) => x.dataset.ch
 function setLevel(l) {
   S.level = l; press('.g-ctl [data-level]', (x) => x.dataset.level === l);
   if (l === 'depot') S.depot = Math.max(0, DEPI[depOf(S.follow)]);
-  goal.dist = LEVEL[l].dist; goal.el = LEVEL[l].el; if (l === 'city') goal.yaw = 0;
+  goal.dist = LEVEL[l].dist; goal.el = LEVEL[l].el; if (l === 'city') goal.yaw = Math.round(cam.yaw / 6.2832) * 6.2832;
   dirty = cardDirty = true;
 }
 function setPlay(on, decade) { S.playing = on; S.decade = !!decade; $('#s-play').textContent = on && !decade ? 'Pause' : 'Play'; $('#s-decade').textContent = on && decade ? 'Pause' : 'Play the decade'; }
@@ -1508,22 +1513,56 @@ function aim() {
   else { goal.tx = CX; goal.ty = CY; }
 }
 let last = 0, cardAt = 0, pinned = false;
+// One camera move at a time (D-060): a single eased move of a set length. While it runs the clock stands
+// still and the other buses fade out, so the camera is the only thing moving. The hour then glides, also once.
+let move = null, glide = null, cut = null;
+const ease = (u) => u * u * u * (u * (6 * u - 15) + 10);
+const mix1 = (a, b, e) => a + (b - a) * e;
 function frame(ts) {
   const dt = Math.min(0.1, (ts - last) / 1000); last = ts;
-  if (S.warp != null) { const dv = S.warp - S.T; if (Math.abs(dv) < 0.03) { setHour(S.warp); S.warp = null; } else setHour(S.T + dv * (1 - Math.exp(-dt * 2.4))); }
-  else if (S.playing) {
-    const sp = S.decade ? 9.2 : S.level === 'bus' ? Math.max(0.0006, 0.045 * Math.min(1, (cam.dist / 1250) * (cam.dist / 1250))) : S.level === 'depot' ? 0.35 : 0.7;
-    S.T += dt * sp * S.mult;
-    if (S.T >= 28) { if (S.decade) { if (S.year < LASTY) { S.T -= 24; setYear(S.year + 1); } else { S.T = 27.99; setPlay(false); } } else S.T -= 24; }
-    $('#s-hour').value = S.T; dirty = true;
-  }
   aim();
-  if (!pinned && !drag && S.level !== 'city') goal.yaw += dt * (S.level === 'bus' ? (cam.dist < 160 ? 0.16 : 0.04) : 0.05);
-  // the camera eases: its distance moves on a ratio scale, so a pull from one bus out to the city is even all the way
-  const zoom = Math.log(goal.dist / cam.dist), k = 1 - Math.exp(-dt * 1.5), kz = 1 - Math.exp(-dt * 1.15), kt = 1 - Math.exp(-dt * (S.level === 'bus' && Math.abs(zoom) < 0.6 ? 9 : 1.6));
-  if (Math.abs(zoom) > 1e-4) { cam.dist *= Math.exp(zoom * kz); dirty = true; }
-  for (const p of ['yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
-  for (const p of ['tx', 'ty']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 0.05) { cam[p] += v * kt; dirty = true; } }
+  const far = Math.abs(Math.log(goal.dist / cam.dist)), held = pinned || !!drag;
+  const needMove = far > 0.3 || Math.abs(goal.el - cam.el) > 0.1 || Math.hypot(goal.tx - cam.tx, goal.ty - cam.ty) > cam.dist * 0.9;
+  // close to the bus, or when the hour changes by more than a few hours, the change is a cut: the picture fades to
+  // the background, the hour changes, it fades back. A small change on the map glides instead.
+  if (!held && !cut && !move && S.warp != null && (S.level === 'bus' || Math.abs(S.warp - S.T) > 5)) cut = { t: 0, done: false, snap: cam.dist < 3000 }; // already near a bus: land on it; coming from the map: the move follows
+  if (cut) {
+    glide = null; cut.t += dt;
+    if (cut.t >= 0.45 && !cut.done) { cut.done = true; if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); if (cut.snap) Object.assign(cam, goal); TRAIL.length = 0; }
+    S.veil = cut.t < 0.45 ? cut.t / 0.45 : Math.max(0, 1 - (cut.t - 0.45) / 0.7);
+    dirty = true; if (cut.t >= 1.15) { cut = null; S.veil = 0; }
+  } else if (move || (!held && needMove)) {
+    glide = null; // an hour still gliding starts again, from where it is, once the camera has arrived
+    if (!move) move = { t: 0, D: Math.max(2.2, Math.min(6.5, 2 + 1.25 * far)), dist: cam.dist, el: cam.el, yaw: cam.yaw, tx: cam.tx, ty: cam.ty };
+    move.t += dt; const u = Math.min(1, move.t / move.D), e = ease(u);
+    cam.dist = Math.exp(mix1(Math.log(move.dist), Math.log(goal.dist), e));
+    cam.el = mix1(move.el, goal.el, e); cam.yaw = mix1(move.yaw, goal.yaw, e);
+    // the point looked at shifts with the width of the view, so the bus stays in frame until the view is wide
+    const span = goal.dist - move.dist, w = Math.abs(span) > 1 ? Math.max(0, Math.min(1, (cam.dist - move.dist) / span)) : e;
+    cam.tx = mix1(move.tx, goal.tx, w); cam.ty = mix1(move.ty, goal.ty, w);
+    dirty = true; if (u >= 1) move = null;
+  } else {
+    if (!held && S.level === 'bus' && goal.dist < 160) goal.yaw += dt * 0.05; // a slow look around the bus, close up only
+    const k = 1 - Math.exp(-dt * 6), kt = 1 - Math.exp(-dt * (S.level === 'bus' ? 8 : 6));
+    if (far > 1e-4) { cam.dist *= Math.exp(Math.log(goal.dist / cam.dist) * k); dirty = true; }
+    for (const p of ['yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
+    for (const p of ['tx', 'ty']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 0.05) { cam[p] += v * kt; dirty = true; } }
+    // away from the bus the hour glides once, with the buses faded out
+    if (S.warp != null && !glide) glide = { t: 0, from: S.T, to: S.warp, D: Math.max(1.4, Math.min(3.5, 1.2 + 0.22 * Math.abs(S.warp - S.T))) };
+    if (glide) {
+      glide.t += dt; const u = Math.min(1, glide.t / glide.D);
+      setHour(mix1(glide.from, glide.to, ease(u)));
+      if (u >= 1 || S.warp !== glide.to) { if (u >= 1) S.warp = null; glide = null; }
+    } else if (S.playing) {
+      const sp = S.decade ? 9.2 : S.level === 'bus' ? Math.max(0.0006, 0.045 * Math.min(1, (goal.dist / 1250) * (goal.dist / 1250))) : S.level === 'depot' ? 0.35 : 0.7;
+      S.T += dt * sp * S.mult;
+      if (S.T >= 28) { if (S.decade) { if (S.year < LASTY) { S.T -= 24; setYear(S.year + 1); } else { S.T = 27.99; setPlay(false); } } else S.T -= 24; }
+      $('#s-hour').value = S.T; dirty = true;
+    }
+  }
+  // the other buses are shown only when nothing else is moving
+  const calm = move || glide || cut ? 0 : 1;
+  if (Math.abs(calm - S.show) > 0.01) { S.show += (calm - S.show) * (1 - Math.exp(-dt * (calm ? 2 : 7))); dirty = true; } else S.show = calm;
   if (dirty) { dirty = false; draw(); }
   if (cardDirty || (S.playing && ts - cardAt > 200)) { cardAt = ts; cards(); }
   requestAnimationFrame(frame);
@@ -1550,7 +1589,9 @@ function fromHash() {
 }
 window.addEventListener('hashchange', () => { if (fromHash()) resize(); });
 resize();
-if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); cam.tx = goal.tx; cam.ty = goal.ty; }
+if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal);
+  // the address #stage alone is the opening as a still picture: the bus and the title, nothing moving
+  if (location.hash === '#stage') { setPlay(false); pinned = true; dirty = cardDirty = true; } }
 resize(); cards();
 requestAnimationFrame(frame);
 })();
