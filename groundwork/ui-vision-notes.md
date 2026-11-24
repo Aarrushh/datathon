@@ -127,3 +127,31 @@ The ones that matter most even though they hold or are bounded: **bus life** (at
 
 **Deck**
 16. `build_deck.py` follows the draft above, one slide per row, same numbers from the tables.
+
+### 24 November, later: the report is the reference for the pitch and the page
+
+The user's words: "Report_The_Datathoners.docx refer to this docx when looking at the ptich and presentation too or if this report is missing anything tell me what to add to it."
+
+Read on 24 November: `Report_The_Datathoners.docx` in the project root (not in git), 5 pages of main text and annexes from page 6. Of 202 numbers in its main text, 195 are found in the frozen tables or in `report_files/cost_2032_path.csv`; the other 7 are two line codes, two unit costs (56,780 EUR per position, 150,000 EUR per MW), a rounding of a total, and 1,869 EUR per tonne (a division that is in no table).
+
+**Corrections to the section above**
+
+1. **The 2032 path is costed**, by `report_files/cost_2032_path.py` (the NB2b ledger rule; it first reproduces S0). Capex 2026-2035: 1,394.9 M EUR. Highest year: 281.5 M EUR in 2028, against 348.6 M EUR for S1. CO2 avoided: 746 thousand t, against 843 (S1) and 564 (S0). Cost per tonne: 1,869 EUR, against 1,654 and 2,475. Gas buses retired early: 75.1 M EUR, against 110.3 and 1.3. Its CO2 is interpolated and its works and grid are timed as in S1; the report says so. The script and its table are outside `pipeline/` and read an absolute path, so the page and the pitch cannot read them under R-05 until they are brought in.
+2. **Power the depots have today: 30.9 MW contracted** (four depots, evidenced) is the report's number. 50.9 MW adds La Elipa's planned 20 MW substation. The page and the pitch say 71 against 31 MW, and name La Elipa's 20 MW as planned.
+3. **Assumptions: the report says 200 register entries, all tested or decided.** The 100 in the section above are the rows of the four notebooks' test tables. The pitch uses the register's 200 and names the three tests that failed.
+4. **Other cities: only the timetable step ran on the four cities** (on Brussels 53 of 53 lines and 876 of 878 duties last the day). The depot and cost steps were not run there; the recipe lists what a city must supply. The page must not say the whole method ran on four cities.
+
+**The pitch, numbers changed by the report (draft 3 differs from draft 2 only here)**
+
+- Opening: "Our answer: 2032. The same 1,395 million euros as 2030, a peak year 67 million lower, and 35 million less of gas buses written off."
+- Depots: "71 MW managed against 31 contracted."
+- Cost: three columns, S0, our path, S1: 564, 746 and 843 thousand tonnes; 2,475, 1,869 and 1,654 EUR a tonne; peak year 267, 282 and 349 M EUR.
+- Trust: "200 assumptions in the register, every one tested or decided. Three tests failed and changed the plan."
+- Other cities: "The timetable step ran on four cities. For the rest, a recipe says what a city must supply."
+
+**What the report could add** (for the user to decide; it is at its 5 page limit, so each addition needs a cut)
+
+- The three tests that failed and what each meant (depot runs, solar by day, one line's evidence): two sentences in section 9.
+- Decision gates: for each condition, the date and the signal that says the plan is slipping (grid request not accepted by a date; first tender below 382; managed charging not in the first depot).
+- One line on what is not covered at all: who funds it, staff training, and a day without grid power.
+- Where "Sanchinarro's 8 MW" in the roadmap comes from; the tables give a 9.5 MW gap there (12.7 managed against 3.24).
