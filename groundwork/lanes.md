@@ -28,11 +28,12 @@ Tasks: task IDs in the order they run, comma-separated. Wave: 1, 2, 3 ...
 | LN-14 | Integration: NB4 (owner needed) | T-024 | 4 |
 | LN-15 | Checks (owner needed) | T-025 | 4 |
 | LN-16 | Register and data freeze (owner needed) | T-026, T-027 | 5 |
-| LN-17 | Story page (the user) | T-028 (first draft, replaced), T-039 | 6 |
+| LN-17 | Story page (the user) | T-028 (first draft, replaced), T-039, T-043 | 6 |
 | LN-18 | Report (owner needed) | T-029 | 6 |
 | LN-19 | Pitch (owner needed) | T-030, T-041 | 6 |
 | LN-20 | Final checks | T-031, T-032 | 7 |
 | LN-21 | Charts in the notebooks (agents, D-044) | T-040 | 6 |
+| LN-22 | Evidence sources and tags (agents, D-048) | T-042 | 5 |
 
 ## Order of work
 The user's words:
