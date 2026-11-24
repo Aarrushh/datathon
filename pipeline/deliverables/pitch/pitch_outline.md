@@ -25,10 +25,11 @@ The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no se
 
 **Say:**
 - This is one bus in Madrid. EMT runs 2,210 of them, on 234 lines, from 5 depots.
-- Can all of them be zero-emission by 2030? On paper, yes. In practice, no: 2030 needs 483 new buses in a single year, and EMT's best year was 382.
-- So we recommend 2032. Buy 382 electric buses a year, the pace EMT has already managed, and the last gas bus leaves in 2032.
-- Is 2030 better for the climate? Yes. It would avoid 843 thousand tonnes of CO2 over the decade, against 746 thousand for 2032. But a plan that cannot be delivered avoids nothing.
-- 2032 is the greenest plan EMT can actually deliver: 746 thousand tonnes avoided, against 564 thousand at today's pace, for the same 1,395 M€.
+- Can all of them be zero-emission by 2030? On paper, yes.
+- Start with the money. Every path costs about 1,395 M€, because every gas bus is replaced once in the decade whichever path you take. So cost does not choose the date.
+- What chooses it is CO2, and sooner is better: 2030 avoids 843 thousand tonnes, 2032 avoids 746 thousand, today's pace 564 thousand.
+- So why not 2030? Because it cannot be delivered: it needs 483 new buses in a single year, and EMT's best year was 382.
+- At 382 a year the last gas bus leaves in 2032. That is our recommendation: the earliest date EMT can really reach, for the same money as going slower.
 
 ## 2. The bus: range is not the limit (0:45-1:30)
 

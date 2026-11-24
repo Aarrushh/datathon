@@ -136,10 +136,11 @@ parts = [
         ),
         say=[
             f"This is one bus in Madrid. EMT runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots.",
-            f"Can all of them be zero-emission by {s1_year}? On paper, yes. In practice, no: {s1_year} needs {most_in_a_year} new buses in a single year, and EMT's best year was {best_rate}.",
-            f"So we recommend {credible_year}. Buy {best_rate} electric buses a year, the pace EMT has already managed, and the last gas bus leaves in {credible_year}.",
-            f"Is {s1_year} better for the climate? Yes. It would avoid {thousand(p_s1['co2_avoided_t'])} tonnes of CO2 over the decade, against {thousand(p_32['co2_avoided_t'])} for {credible_year}. But a plan that cannot be delivered avoids nothing.",
-            f"{credible_year} is the greenest plan EMT can actually deliver: {thousand(p_32['co2_avoided_t'])} tonnes avoided, against {thousand(p_s0['co2_avoided_t'])} at today's pace, for the same {n0(p_32['capex_meur'])} M€.",
+            f"Can all of them be zero-emission by {s1_year}? On paper, yes.",
+            f"Start with the money. Every path costs about {n0(p_32['capex_meur'])} M€, because every gas bus is replaced once in the decade whichever path you take. So cost does not choose the date.",
+            f"What chooses it is CO2, and sooner is better: {s1_year} avoids {thousand(p_s1['co2_avoided_t'])} tonnes, {credible_year} avoids {thousand(p_32['co2_avoided_t'])}, today's pace {thousand(p_s0['co2_avoided_t'])}.",
+            f"So why not {s1_year}? Because it cannot be delivered: it needs {most_in_a_year} new buses in a single year, and EMT's best year was {best_rate}.",
+            f"At {best_rate} a year the last gas bus leaves in {credible_year}. That is our recommendation: the earliest date EMT can really reach, for the same money as going slower.",
         ],
     ),
     dict(
