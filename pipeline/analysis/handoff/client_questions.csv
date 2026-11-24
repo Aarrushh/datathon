@@ -3,6 +3,7 @@ running cost,electricity_eur_mwh,all,109.80000000000001,EUR per MWh,P,"Eurostat,
 running cost,electricity_cent_kwh,all,10.98,cent per kWh,P,
 running cost,gas_eur_mwh,all,43.25,EUR per MWh,P,"Eurostat, Spain, band I4, 2025, no VAT"
 running cost,cng_eur_kg,all,0.582145,EUR per kg,P,gas price x 13.46 kWh per kg
+running cost,cng_kwh_per_kg,all,13.46,kWh per kg,D,MITECO factors
 running cost,cng_cent_kg,all,58.2145,cent per kg,P,
 running cost,maintenance_cng_eur_km,all,0.5069833333333333,EUR per km,P,"one European study, 2018 prices"
 running cost,maintenance_bev_eur_km,all,0.1954,EUR per km,P,"one European study, 2018 prices"

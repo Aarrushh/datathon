@@ -159,6 +159,15 @@ def answers():
         "Eurostat, Spain, band I4, 2025, no VAT",
     )
     add(q, "cng_eur_kg", ALL, cng_kg, "EUR per kg", "P", "gas price x 13.46 kWh per kg")
+    add(
+        q,
+        "cng_kwh_per_kg",
+        ALL,
+        IN["cng_kwh_per_kg"],
+        "kWh per kg",
+        "D",
+        "MITECO factors",
+    )
     add(q, "cng_cent_kg", ALL, cng_kg * 100, "cent per kg", "P")
     add(
         q,
