@@ -1,0 +1,6 @@
+Source: Council Directive (EU) 2015/652, Annex I, Part 2, point 5: Average life cycle greenhouse gas intensity default values for fuels other than biofuels and electricity
+URL: https://www.legislation.gov.uk/eudr/2015/652/annexes/adopted
+Read on: 2026-11-24, in a web browser, text copied from the page.
+Text as read:
+Raw material source and process | Fuel placed on the market | Life cycle GHG intensity (gCO2eq/MJ) | Weighted life cycle GHG intensity (gCO2eq/MJ)
+Natural Gas, EU mix | Compressed Natural Gas in a spark ignition engine | 69,3 | 69,3

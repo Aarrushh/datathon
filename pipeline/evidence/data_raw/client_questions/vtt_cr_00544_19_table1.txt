@@ -1,0 +1,7 @@
+Source: VTT customer report VTT-CR-00544-19, City bus performance evaluation (Nylund, Söderena, Mäkinen), 2019, Table 1: chassis dynamometer, Braunschweig bus cycle, two Euro VI CNG buses
+URL: https://sarjaweb.vtt.fi/julkaisut/muut/2019/VTT-CR-00544-19.pdf
+Read on: 2026-11-24, by a research agent from the published file; text as extracted from the PDF (accents may be lost).
+Text as read:
+Columns: buses, km min, km max, CO, HC, CH4, NOx, NOx std, PM (g/km), CO2, CO2eqv (g/km), fuel
+Combined cold (14%) and hot (86%) cycle: CNG Euro VI***** 2 347 35992 0,61 0,19 0,13 0,42 0,26 0,024 1078 1081 39,8 19,6
+Hot cycle: CNG Euro VI 2 347 36047 0,53 0,06 0,04 0,09 0,02 0,025 1068 1068 39,4 19,4

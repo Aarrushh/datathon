@@ -1,0 +1,157 @@
+question,item,path,value,unit,tag,note
+running cost,electricity_eur_mwh,all,109.80000000000001,EUR per MWh,P,"Eurostat, Spain, band IE, 2025, no VAT"
+running cost,electricity_cent_kwh,all,10.98,cent per kWh,P,
+running cost,gas_eur_mwh,all,43.25,EUR per MWh,P,"Eurostat, Spain, band I4, 2025, no VAT"
+running cost,cng_eur_kg,all,0.582145,EUR per kg,P,gas price x 13.46 kWh per kg
+running cost,cng_cent_kg,all,58.2145,cent per kg,P,
+running cost,maintenance_cng_eur_km,all,0.5069833333333333,EUR per km,P,"one European study, 2018 prices"
+running cost,maintenance_bev_eur_km,all,0.1954,EUR per km,P,"one European study, 2018 prices"
+running cost,maintenance_cng_cent_km,all,50.69833333333334,cent per km,P,
+running cost,maintenance_bev_cent_km,all,19.54,cent per km,P,
+running cost,maintenance_cng_eur_year,all,30419.0,EUR per bus per year,P,
+running cost,maintenance_bev_eur_year,all,11724.0,EUR per bus per year,P,
+running cost,maintenance_km_year,all,60000.0,km per bus per year,P,
+running cost,emt_gas_bill_2024_meur,all,28.8,M EUR,V,EMT accounts 2024
+running cost,emt_gas_bill_2023_meur,all,45.9,M EUR,V,EMT accounts 2024
+running cost,energy_meur_year,2025 fleet kept,30.24477045498032,M EUR a year,D,the 2025 fleet for one year
+running cost,gas_bill_meur_year,2025 fleet kept,26.459461829193316,M EUR a year,D,"modelled gas bill of the 2025 fleet, to compare with EMT's bill"
+running cost,maintenance_meur_year,2025 fleet kept,55.04622598359625,M EUR a year,D,
+running cost,running_meur_year,2025 fleet kept,85.29099643857657,M EUR a year,D,
+running cost,running_meur,2025 fleet kept,852.9099643857656,M EUR 2026-2035,D,
+running cost,energy_meur_year,all electric,19.789845101193507,M EUR a year,D,one year with no CNG bus
+running cost,maintenance_meur_year,all electric,24.173873522279997,M EUR a year,D,
+running cost,running_meur_year,all electric,43.963718623473504,M EUR a year,D,
+running cost,energy_saving_meur_year,all electric,10.45492535378681,M EUR a year,D,
+running cost,maintenance_saving_meur_year,all electric,30.872352461316254,M EUR a year,D,
+running cost,running_saving_meur_year,all electric,41.327277815103066,M EUR a year,D,every year once the fleet is all electric
+running cost,energy_meur,S0,249.29044534103969,M EUR 2026-2035,D,
+running cost,maintenance_meur,S0,394.34250697427245,M EUR 2026-2035,D,
+running cost,running_meur,S0,643.6329523153122,M EUR 2026-2035,D,
+running cost,energy_saving_meur,S0,53.15725920876351,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,maintenance_saving_meur,S0,156.1197528616901,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_meur,S0,209.2770120704536,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_pct_of_capex,S0,15.003024192677156,% of capex,D,
+running cost,capex_less_saving_meur,S0,1185.6218388732104,M EUR 2026-2035,D,capex less the running cost saved in the decade
+running cost,eur_per_t_after_saving,S0,2103.8602383994403,EUR per t CO2,D,"capex less running cost saved, per tonne avoided"
+running cost,energy_meur,2032 path,232.0598011218042,M EUR 2026-2035,D,
+running cost,maintenance_meur,2032 path,343.0892295577942,M EUR 2026-2035,D,
+running cost,running_meur,2032 path,575.1490306795985,M EUR 2026-2035,D,
+running cost,energy_saving_meur,2032 path,70.38790342799899,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,maintenance_saving_meur,2032 path,207.37303027816833,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_meur,2032 path,277.76093370616724,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_pct_of_capex,2032 path,19.912621873497066,% of capex,D,
+running cost,capex_less_saving_meur,2032 path,1117.1379172374966,M EUR 2026-2035,D,capex less the running cost saved in the decade
+running cost,eur_per_t_after_saving,2032 path,1496.7845173902979,EUR per t CO2,D,"capex less running cost saved, per tonne avoided"
+running cost,energy_meur,S1,222.95261963463756,M EUR 2026-2035,D,
+running cost,maintenance_meur,S1,316.12475219850376,M EUR 2026-2035,D,
+running cost,running_meur,S1,539.0773718331413,M EUR 2026-2035,D,
+running cost,energy_saving_meur,S1,79.49508491516563,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,maintenance_saving_meur,S1,234.3375076374588,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_meur,S1,313.83259255262436,M EUR 2026-2035,D,against the 2025 fleet kept
+running cost,running_saving_pct_of_capex,S1,22.51352077660369,% of capex,D,
+running cost,capex_less_saving_meur,S1,1080.1412583910396,M EUR 2026-2035,D,capex less the running cost saved in the decade
+running cost,eur_per_t_after_saving,S1,1281.3734103175118,EUR per t CO2,D,"capex less running cost saved, per tonne avoided"
+running cost,running_saving_meur_more_than_s0,2032 path,68.48392163571364,M EUR 2026-2035,D,
+running cost,running_saving_meur_more_than_2032,S1,36.071658846457126,M EUR 2026-2035,D,
+running cost,cng_bus_price_eur,all,291346.0,EUR per bus,V,"EMT award of 2021, not updated for prices since"
+running cost,electric_premium_eur,all,323654.0,EUR per bus,D,the brief's 12 m electric bus price less the CNG bus price
+running cost,electric_premium_keur,all,323.654,thousand EUR per bus,D,
+running cost,running_saving_eur_bus_year,all,23642.60744571114,EUR per bus per year,D,the yearly saving shared over the CNG buses replaced
+running cost,running_saving_keur_bus_year,all,23.64260744571114,thousand EUR per bus per year,D,
+running cost,premium_payback_years,all,13.689437628365821,years,D,the extra price of an electric bus divided by what it saves a year
+running cost,running_saving_bus_life_keur,all,283.7112893485337,thousand EUR per bus,D,saved over the bus life
+running cost,premium_covered_pct,all,87.65882372797299,% of the extra price,D,share of the extra price paid back by running costs in the bus life
+running cost,premium_not_covered_meur,all,69.81985821876314,M EUR,D,"the part not paid back, for all CNG buses replaced"
+running cost,premium_not_covered_keur,all,39.942710651466335,thousand EUR per bus,D,the part of the extra price that running costs do not pay back in the bus life
+air,cng_nox_g_km,all,0.42,g per km,P,two new Euro VI CNG buses on a test bench
+air,cng_pm_g_km,all,0.024,g per km,P,
+air,cng_pm_mg_km,all,24.0,mg per km,P,
+air,cng_mkm_year,2025 fleet kept,99.08216890499999,M km a year,D,
+air,nox_t_year,2025 fleet kept,41.61451094009999,t NOx a year,D,all CNG buses of the 2025 fleet
+air,pm_t_year,2025 fleet kept,2.3779720537199998,t particles a year,D,
+air,nox_avoided_t,S0,210.44224509839998,t NOx 2026-2035,D,
+air,pm_avoided_t,S0,12.025271148479998,t particles 2026-2035,D,
+air,nox_avoided_t,2032 path,279.5293053228049,t NOx 2026-2035,D,
+air,pm_avoided_t,2032 path,15.973103161303136,t particles 2026-2035,D,
+air,nox_avoided_t,S1,315.8761803938999,t NOx 2026-2035,D,
+air,pm_avoided_t,S1,18.050067451079997,t particles 2026-2035,D,
+air,madrid_no2_limit,all,40.0,ug per m3,V,
+air,madrid_no2_highest_2025,all,32.0,ug per m3,V,Plaza Elíptica
+air,passengers_2025_million,all,512.0,M trips,V,
+left out,cng_tailpipe_g_mj,all,57.516097077761266,g CO2e per MJ,D,the factor used in the four files
+left out,cng_life_cycle_g_mj,all,69.3,g CO2e per MJ,V,"EU default, Directive 2015/652"
+left out,gas_chain_pct,all,20.488008611410113,% on top of tailpipe,D,"extraction, transport and leaks of the gas"
+left out,methane_gwp100,all,29.8,kg CO2e per kg,V,
+left out,battery_kwh,all,430.0,kWh,P,
+left out,battery_production_low_kg_kwh,all,61.0,kg CO2e per kWh,P,
+left out,battery_production_high_kg_kwh,all,106.0,kg CO2e per kWh,P,
+left out,battery_production_low_t_bus,all,26.23,t CO2e per bus,D,
+left out,battery_production_high_t_bus,all,45.58,t CO2e per bus,D,
+left out,gas_chain_extra_avoided_kt,S0,131.90765094096332,kt CO2e 2026-2035,D,avoided on top of the reported figure
+left out,battery_production_low_kt,S0,45.85004,kt CO2e,D,making the batteries of the buses that replace CNG
+left out,battery_production_high_kt,S0,79.67384,kt CO2e,D,
+left out,avoided_with_both_low_kt,S0,615.7797239409634,kt CO2e 2026-2035,D,reported + gas chain - batteries (high)
+left out,avoided_with_both_high_kt,S0,649.6035239409633,kt CO2e 2026-2035,D,reported + gas chain - batteries (low)
+left out,gas_chain_extra_avoided_kt,2032 path,174.7015231046295,kt CO2e 2026-2035,D,avoided on top of the reported figure
+left out,battery_production_low_kt,2032 path,45.85004,kt CO2e,D,making the batteries of the buses that replace CNG
+left out,battery_production_high_kt,2032 path,79.67384,kt CO2e,D,
+left out,avoided_with_both_low_kt,2032 path,841.3862298814696,kt CO2e 2026-2035,D,reported + gas chain - batteries (high)
+left out,avoided_with_both_high_kt,2032 path,875.2100298814696,kt CO2e 2026-2035,D,reported + gas chain - batteries (low)
+left out,gas_chain_extra_avoided_kt,S1,197.31294260847963,kt CO2e 2026-2035,D,avoided on top of the reported figure
+left out,battery_production_low_kt,S1,45.85004,kt CO2e,D,making the batteries of the buses that replace CNG
+left out,battery_production_high_kt,S1,79.67384,kt CO2e,D,
+left out,avoided_with_both_low_kt,S1,960.5949886084798,kt CO2e 2026-2035,D,reported + gas chain - batteries (high)
+left out,avoided_with_both_high_kt,S1,994.4187886084796,kt CO2e 2026-2035,D,reported + gas chain - batteries (low)
+left out,cng_buses_replaced,all,1748.0,buses,D,
+cleaner grid,renewable_share_2025_pct,all,55.5,%,V,
+cleaner grid,renewable_share_2030_pct,all,81.0,%,V,
+cleaner grid,grid_factor_2025_g_kwh,all,108.39290929042573,g CO2e per kWh,V,
+cleaner grid,grid_factor_2030_g_kwh,all,46.28011857344019,g CO2e per kWh,A,falls with the non-renewable share
+cleaner grid,avoided_kt,S0,607.8599971653631,kt CO2e 2026-2035,A,
+cleaner grid,avoided_gain_pct,S0,7.863438123339384,% more avoided,A,
+cleaner grid,avoided_kt,2032 path,804.3622696130612,kt CO2e 2026-2035,A,
+cleaner grid,avoided_gain_pct,2032 path,7.771562754484559,% more avoided,A,
+cleaner grid,avoided_kt,S1,906.6104197422744,kt CO2e 2026-2035,A,
+cleaner grid,avoided_gain_pct,S1,7.551348154685566,% more avoided,A,
+battery,warranty_years,all,10.0,years,P,
+battery,bus_life_years,all,12.0,years,D,
+battery,years_after_warranty,all,2.0,years,D,
+battery,battery_eur_kwh,all,180.0,EUR per kWh,P,"2018 price, a high bound"
+battery,pack_eur,all,77400.0,EUR per bus,D,
+battery,pack_keur,all,77.4,thousand EUR per bus,D,
+battery,pack_pct_of_bus_price,all,12.585365853658537,% of the bus price,D,
+battery,all_packs_meur,all,135.2952,M EUR,D,one new battery for every bus that replaces a CNG bus: a high bound
+battery,first_warranty_end_year,2032 path,2038.0,year,D,warranty end of the first full-pace year's buses
+paying,emt_investment_2025_meur,all,52.7,M EUR,V,
+paying,emt_investment_2024_meur,all,123.0,M EUR,V,
+paying,capex_meur_a_year,S0,139.4898850943664,M EUR a year,D,average of 2026-2035
+paying,highest_year_times_2025,S0,5.064670110325804,times,D,
+paying,highest_year_times_2024,S0,2.169984673285934,times,D,
+paying,capex_meur_a_year,2032 path,139.48988509436637,M EUR a year,D,average of 2026-2035
+paying,highest_year_times_2025,2032 path,5.34249953021357,times,D,
+paying,highest_year_times_2024,2032 path,2.289022156441099,times,D,
+paying,capex_meur_a_year,S1,139.3973850943664,M EUR a year,D,average of 2026-2035
+paying,highest_year_times_2025,S1,6.614441629006014,times,D,
+paying,highest_year_times_2024,S1,2.8339924703139587,times,D,
+paying,eib_loan_meur,all,50.0,M EUR,V,
+paying,cef_grant_meur,all,15.4,M EUR,V,
+paying,eu_funding_known_meur,all,65.4,M EUR,D,the loan and the grant together
+paying,eu_funding_known_pct_of_capex,2032 path,4.688511998970837,% of capex,D,
+paying,emt_own_target_year,all,2033.0,year,P,
+paying,emt_own_cost_estimate_meur,all,2000.0,M EUR,P,
+paying,emt_own_cost_estimate_bn,all,2.0,bn EUR,P,
+2030,best_year_buses,all,382.0,buses a year,V,
+2030,s1_buses_a_year,S1,483.0,buses a year,D,
+2030,s1_buses_above_best,S1,101.0,buses a year,D,
+2030,s1_pct_above_best,S1,26.439790575916234,%,D,
+2030,s1_highest_year_more_meur,S1,67.0313486063618,M EUR,D,
+2030,s1_early_value_more_meur,S1,35.25286599999998,M EUR,D,
+2030,s1_co2_more_kt,S1,96.59733922315995,kt CO2,D,
+risks,bus_price_10pct_meur,2032 path,125.36600000000001,M EUR,D,a 10% change in the bus price
+risks,bus_share_of_capex_pct,2032 path,89.87461701268776,% of capex,D,
+risks,last_cng_year_at_154_a_year,all,2038.0,year,D,
+risks,last_cng_year_at_200_a_year,all,2036.0,year,D,
+risks,last_cng_year_at_250_a_year,all,2034.0,year,D,
+risks,last_cng_year_at_300_a_year,all,2033.0,year,D,
+risks,last_cng_year_at_382_a_year,all,2032.0,year,D,
+risks,gas_bill_swing_meur,all,17.1,M EUR,V,EMT's gas bill fell this much in one year

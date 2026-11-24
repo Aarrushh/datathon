@@ -1,0 +1,7 @@
+Source: Hooftman, Messagie and Coosemans (VUB-MOBI) for the European Copper Institute, 2018: Analysis of the potential for electric buses, Table 6 (maintenance, 12 m bus, 60,000 km a year) and Table 3 (battery)
+URL: https://leonardo-energy.pl/wp-content/uploads/2019/02/Analysis-of-the-potential-for-electric-buses.pdf
+Read on: 2026-11-24, by a research agent from the published file; text as extracted from the PDF (accents may be lost).
+Text as read:
+Table 6 columns: Diesel, CNG, PHEV, BEV. Annual maintenance cost €23.514 €30.419 €15.083 €11.724
+Annual distance in the model: 60.000 km
+Table 3: Battery cost (€/kWh)* 2018 180 ... 2022 90

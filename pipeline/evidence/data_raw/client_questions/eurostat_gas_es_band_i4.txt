@@ -1,0 +1,6 @@
+Source: Eurostat, Gas prices for non-household consumers, bi-annual data (nrg_pc_203), Spain, band I4 (100 000 to 999 999 GJ a year), excluding VAT and other recoverable taxes and levies, EUR per kWh
+URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_203?format=JSON&lang=EN&geo=ES&nrg_cons=GJ100000-999999&currency=EUR&unit=KWH&tax=X_VAT&siec=G3000&sinceTimePeriod=2025-S1
+Read on: 2026-11-24, in a web browser, text copied from the page.
+Text as read:
+"label":"Gas prices for non-household consumers - bi-annual data","source":"ESTAT","updated":"2026-10-19T11:00:00+0200","value":{"0":0.0472,"1":0.0393,"2":0.0472}
+Time index: 0 = 2025-S1, 1 = 2025-S2, 2 = 2026-S1. Band label: "Consumption from 100 000 GJ to 999 999 GJ - band I4". Tax label: "Excluding VAT and other recoverable taxes and levies".

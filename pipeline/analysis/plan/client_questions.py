@@ -1,0 +1,936 @@
+"""What a client asks beyond capex (task T-044, decision D-063).
+
+    python pipeline/analysis/plan/client_questions.py
+
+Reads   pipeline/evidence/tables/client_questions_inputs.csv   sourced prices and factors
+        pipeline/analysis/handoff/energy_by_year.csv           km, electricity and CNG of S0 and S1
+        pipeline/analysis/handoff/path_2032_by_year.csv        the 2032 path
+        pipeline/analysis/handoff/path_2032_summary.csv        S0, the 2032 path and S1 side by side
+        pipeline/analysis/handoff/roadmap_bus_life_retest.csv  the bus life used
+        pipeline/analysis/files/File_4.csv                     buses by technology per year
+Writes  pipeline/analysis/handoff/client_questions.csv
+            question, item, path, value, unit, tag, note
+
+Nothing here enters capex or the four files. The answers, for S0, the 2032 path and S1:
+    running cost    energy and maintenance, 2026-2035, against the 2025 fleet kept as it is
+    air             NOx and particles no longer emitted by CNG buses
+    left out        what the tank-to-wheel CO2 figure leaves out: the gas chain, battery making
+    cleaner grid    CO2 avoided when Spain's electricity reaches its 2030 renewable target
+    battery         the cost of one new battery, and when the warranty ends
+    paying          the highest year against what EMT invests today
+    2030            what S1 needs that EMT has not done
+    risks           the size of the main risks
+
+The 2032 path has no energy table of its own: its km, electricity and CNG are read off the line
+through S0's years at the path's number of zero-emission buses, as its CO2 is in path_2032.py.
+Limits: one weekday times 365 gives 1.21 times EMT's published km, so every yearly total here is
+about 20% high, the same in every path; prices are constant 2025 prices.
+"""
+
+from __future__ import annotations
+
+import ast
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT))
+
+from pipeline.common import read_table, write_table
+from pipeline.settings.settings import load_settings
+
+HAND = ROOT / "pipeline" / "analysis" / "handoff"
+FILES = ROOT / "pipeline" / "analysis" / "files"
+EVIDENCE = ROOT / "pipeline" / "evidence" / "tables"
+OUT = HAND / "client_questions.csv"
+
+SETTINGS = load_settings()
+inputs = read_table(EVIDENCE / "client_questions_inputs.csv")
+IN = dict(zip(inputs["item"], inputs["value"].astype(float)))
+TAG = dict(zip(inputs["item"], inputs["class"]))
+energy = read_table(HAND / "energy_by_year.csv")
+path32 = read_table(HAND / "path_2032_by_year.csv")
+summary = read_table(HAND / "path_2032_summary.csv")
+life_table = read_table(HAND / "roadmap_bus_life_retest.csv")
+tests = read_table(HAND / "roadmap_assumption_tests.csv")
+file4 = read_table(FILES / "File_4.csv")
+unit_costs = read_table(EVIDENCE / "unit_costs.csv")
+
+S0, P32, S1, NOW, ALL = "S0", "2032 path", "S1", "2025 fleet kept", "all"
+YEARS = sorted(int(y) for y in path32["year"])
+BASE_YEAR = YEARS[0] - 1
+FLEET = int(file4["fleet_total"].iloc[0])
+LIFE = int(life_table.loc[life_table["used"], "life_years"].iloc[0])
+ELEC_FACTOR = float(SETTINGS["ELEC_TCO2_PER_MWH"])
+CNG_FACTOR = float(SETTINGS["CNG_KGCO2_PER_KG"])
+BUS_PRICE = float(SETTINGS["BUS_TYPES"]["std12"]["price_eur"])
+MJ_PER_KWH = 3.6
+COLUMNS = ["km_total", "km_ze", "cng_t", "electricity_mwh"]
+
+
+def scenario_years(s):
+    """km, electricity and CNG of one File 4 scenario, 2025 first."""
+    rows = energy[energy["scenario"] == s].sort_values("year").set_index("year")
+    return rows[COLUMNS]
+
+
+def path_2032_years():
+    """The 2032 path, read off the line through S0's years at its zero-emission fleet."""
+    s0 = scenario_years(0)
+    f4 = file4[file4["scenario"] == 0].set_index("year")
+    ze = {int(y): FLEET - int(f4.loc[y, "n_cng"]) for y in YEARS}
+    first_cng = int(path32.sort_values("year")["n_cng"].iloc[0]) + int(
+        path32.sort_values("year")["ze_added"].iloc[0]
+    )
+    ze[BASE_YEAR] = FLEET - first_cng
+    known = sorted((ze[y], y) for y in s0.index)
+    xs = [n for n, _ in known]
+    out = {BASE_YEAR: s0.loc[BASE_YEAR]}
+    for row in path32.itertuples():
+        n = FLEET - int(row.n_cng)
+        out[int(row.year)] = pd.Series(
+            {
+                c: float(np.interp(n, xs, [s0.loc[y, c] for _, y in known]))
+                for c in COLUMNS
+            }
+        )
+    return pd.DataFrame(out).T[COLUMNS]
+
+
+TABLES = {S0: scenario_years(0), P32: path_2032_years(), S1: scenario_years(1)}
+BASE = TABLES[S0].loc[BASE_YEAR]
+SUMMARY = {
+    (S0 if r.path == "S0" else S1 if r.path == "S1" else P32): r
+    for r in summary.itertuples()
+}
+
+
+def grid_factor(year):
+    """Electricity factor when the renewable share rises in a line to its 2030 target, then holds."""
+    r0, r1 = IN["renewable_share_2025_pct"], IN["renewable_share_2030_pct"]
+    share = r0 + (r1 - r0) * min(max(year - BASE_YEAR, 0), 2030 - BASE_YEAR) / (
+        2030 - BASE_YEAR
+    )
+    return ELEC_FACTOR * (100 - share) / (100 - r0)
+
+
+def answers():
+    rows = []
+
+    def add(question, item, path, value, unit, tag, note=""):
+        rows.append(
+            {
+                "question": question,
+                "item": item,
+                "path": path,
+                "value": float(value),
+                "unit": unit,
+                "tag": tag,
+                "note": note,
+            }
+        )
+
+    e_mwh = IN["electricity_eur_kwh"] * 1000
+    cng_kg = IN["cng_eur_kg"]
+    m_cng, m_bev = IN["maintenance_cng_eur_km"], IN["maintenance_bev_eur_km"]
+
+    # ---- the prices used, repeated here so that every number shown is in an analysis table
+    q = "running cost"
+    add(
+        q,
+        "electricity_eur_mwh",
+        ALL,
+        e_mwh,
+        "EUR per MWh",
+        "P",
+        "Eurostat, Spain, band IE, 2025, no VAT",
+    )
+    add(q, "electricity_cent_kwh", ALL, e_mwh / 10, "cent per kWh", "P")
+    add(
+        q,
+        "gas_eur_mwh",
+        ALL,
+        IN["gas_eur_kwh"] * 1000,
+        "EUR per MWh",
+        "P",
+        "Eurostat, Spain, band I4, 2025, no VAT",
+    )
+    add(q, "cng_eur_kg", ALL, cng_kg, "EUR per kg", "P", "gas price x 13.46 kWh per kg")
+    add(q, "cng_cent_kg", ALL, cng_kg * 100, "cent per kg", "P")
+    add(
+        q,
+        "maintenance_cng_eur_km",
+        ALL,
+        m_cng,
+        "EUR per km",
+        "P",
+        "one European study, 2018 prices",
+    )
+    add(
+        q,
+        "maintenance_bev_eur_km",
+        ALL,
+        m_bev,
+        "EUR per km",
+        "P",
+        "one European study, 2018 prices",
+    )
+    add(q, "maintenance_cng_cent_km", ALL, m_cng * 100, "cent per km", "P")
+    add(q, "maintenance_bev_cent_km", ALL, m_bev * 100, "cent per km", "P")
+    add(
+        q,
+        "maintenance_cng_eur_year",
+        ALL,
+        IN["maintenance_cng_eur_year"],
+        "EUR per bus per year",
+        "P",
+    )
+    add(
+        q,
+        "maintenance_bev_eur_year",
+        ALL,
+        IN["maintenance_bev_eur_year"],
+        "EUR per bus per year",
+        "P",
+    )
+    add(
+        q,
+        "maintenance_km_year",
+        ALL,
+        IN["maintenance_km_year"],
+        "km per bus per year",
+        "P",
+    )
+    add(
+        q,
+        "emt_gas_bill_2024_meur",
+        ALL,
+        IN["emt_gas_bill_2024_eur"] / 1e6,
+        "M EUR",
+        "V",
+        "EMT accounts 2024",
+    )
+    add(
+        q,
+        "emt_gas_bill_2023_meur",
+        ALL,
+        IN["emt_gas_bill_2023_eur"] / 1e6,
+        "M EUR",
+        "V",
+        "EMT accounts 2024",
+    )
+
+    def year_cost(r):
+        fuel = r["electricity_mwh"] * e_mwh + r["cng_t"] * 1000 * cng_kg
+        upkeep = (r["km_total"] - r["km_ze"]) * m_cng + r["km_ze"] * m_bev
+        return fuel, upkeep
+
+    base_fuel, base_upkeep = year_cost(BASE)
+    add(
+        q,
+        "energy_meur_year",
+        NOW,
+        base_fuel / 1e6,
+        "M EUR a year",
+        "D",
+        "the 2025 fleet for one year",
+    )
+    add(
+        q,
+        "gas_bill_meur_year",
+        NOW,
+        BASE["cng_t"] * 1000 * cng_kg / 1e6,
+        "M EUR a year",
+        "D",
+        "modelled gas bill of the 2025 fleet, to compare with EMT's bill",
+    )
+    add(q, "maintenance_meur_year", NOW, base_upkeep / 1e6, "M EUR a year", "D")
+    add(
+        q,
+        "running_meur_year",
+        NOW,
+        (base_fuel + base_upkeep) / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    n = len(YEARS)
+    add(
+        q,
+        "running_meur",
+        NOW,
+        n * (base_fuel + base_upkeep) / 1e6,
+        "M EUR 2026-2035",
+        "D",
+    )
+    full = TABLES[S1].loc[YEARS[-1]]
+    full_fuel, full_upkeep = year_cost(full)
+    add(
+        q,
+        "energy_meur_year",
+        "all electric",
+        full_fuel / 1e6,
+        "M EUR a year",
+        "D",
+        "one year with no CNG bus",
+    )
+    add(
+        q,
+        "maintenance_meur_year",
+        "all electric",
+        full_upkeep / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    add(
+        q,
+        "running_meur_year",
+        "all electric",
+        (full_fuel + full_upkeep) / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    add(
+        q,
+        "energy_saving_meur_year",
+        "all electric",
+        (base_fuel - full_fuel) / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    add(
+        q,
+        "maintenance_saving_meur_year",
+        "all electric",
+        (base_upkeep - full_upkeep) / 1e6,
+        "M EUR a year",
+        "D",
+    )
+    saving_year = base_fuel + base_upkeep - full_fuel - full_upkeep
+    add(
+        q,
+        "running_saving_meur_year",
+        "all electric",
+        saving_year / 1e6,
+        "M EUR a year",
+        "D",
+        "every year once the fleet is all electric",
+    )
+
+    saved = {}
+    for name, table in TABLES.items():
+        fuel = upkeep = 0.0
+        for y in YEARS:
+            f, u = year_cost(table.loc[y])
+            fuel += f
+            upkeep += u
+        saved[name] = n * (base_fuel + base_upkeep) - fuel - upkeep
+        add(q, "energy_meur", name, fuel / 1e6, "M EUR 2026-2035", "D")
+        add(q, "maintenance_meur", name, upkeep / 1e6, "M EUR 2026-2035", "D")
+        add(q, "running_meur", name, (fuel + upkeep) / 1e6, "M EUR 2026-2035", "D")
+        add(
+            q,
+            "energy_saving_meur",
+            name,
+            (n * base_fuel - fuel) / 1e6,
+            "M EUR 2026-2035",
+            "D",
+            "against the 2025 fleet kept",
+        )
+        add(
+            q,
+            "maintenance_saving_meur",
+            name,
+            (n * base_upkeep - upkeep) / 1e6,
+            "M EUR 2026-2035",
+            "D",
+            "against the 2025 fleet kept",
+        )
+        add(
+            q,
+            "running_saving_meur",
+            name,
+            saved[name] / 1e6,
+            "M EUR 2026-2035",
+            "D",
+            "against the 2025 fleet kept",
+        )
+        capex = float(SUMMARY[name].capex_meur)
+        add(
+            q,
+            "running_saving_pct_of_capex",
+            name,
+            100 * saved[name] / 1e6 / capex,
+            "% of capex",
+            "D",
+        )
+        add(
+            q,
+            "capex_less_saving_meur",
+            name,
+            capex - saved[name] / 1e6,
+            "M EUR 2026-2035",
+            "D",
+            "capex less the running cost saved in the decade",
+        )
+        avoided = float(SUMMARY[name].co2_avoided_t)
+        add(
+            q,
+            "eur_per_t_after_saving",
+            name,
+            (capex * 1e6 - saved[name]) / avoided,
+            "EUR per t CO2",
+            "D",
+            "capex less running cost saved, per tonne avoided",
+        )
+    add(
+        q,
+        "running_saving_meur_more_than_s0",
+        P32,
+        (saved[P32] - saved[S0]) / 1e6,
+        "M EUR 2026-2035",
+        "D",
+    )
+    add(
+        q,
+        "running_saving_meur_more_than_2032",
+        S1,
+        (saved[S1] - saved[P32]) / 1e6,
+        "M EUR 2026-2035",
+        "D",
+    )
+    cng_bus = float(
+        unit_costs.loc[
+            unit_costs["item"].str.startswith("New CNG bus, standard 12 m (EMT award"),
+            "value_eur",
+        ].iloc[0]
+    )
+    n_new = int(path32["ze_added"].sum())
+    per_bus = saving_year / n_new
+    add(
+        q,
+        "cng_bus_price_eur",
+        ALL,
+        cng_bus,
+        "EUR per bus",
+        "V",
+        "EMT award of 2021, not updated for prices since",
+    )
+    add(
+        q,
+        "electric_premium_eur",
+        ALL,
+        BUS_PRICE - cng_bus,
+        "EUR per bus",
+        "D",
+        "the brief's 12 m electric bus price less the CNG bus price",
+    )
+    add(
+        q,
+        "electric_premium_keur",
+        ALL,
+        (BUS_PRICE - cng_bus) / 1000,
+        "thousand EUR per bus",
+        "D",
+    )
+    add(
+        q,
+        "running_saving_eur_bus_year",
+        ALL,
+        per_bus,
+        "EUR per bus per year",
+        "D",
+        "the yearly saving shared over the CNG buses replaced",
+    )
+    add(
+        q,
+        "running_saving_keur_bus_year",
+        ALL,
+        per_bus / 1000,
+        "thousand EUR per bus per year",
+        "D",
+    )
+    add(
+        q,
+        "premium_payback_years",
+        ALL,
+        (BUS_PRICE - cng_bus) / per_bus,
+        "years",
+        "D",
+        "the extra price of an electric bus divided by what it saves a year",
+    )
+    add(
+        q,
+        "running_saving_bus_life_keur",
+        ALL,
+        per_bus * LIFE / 1000,
+        "thousand EUR per bus",
+        "D",
+        "saved over the bus life",
+    )
+    add(
+        q,
+        "premium_covered_pct",
+        ALL,
+        100 * per_bus * LIFE / (BUS_PRICE - cng_bus),
+        "% of the extra price",
+        "D",
+        "share of the extra price paid back by running costs in the bus life",
+    )
+    add(
+        q,
+        "premium_not_covered_meur",
+        ALL,
+        n_new * (BUS_PRICE - cng_bus - per_bus * LIFE) / 1e6,
+        "M EUR",
+        "D",
+        "the part not paid back, for all CNG buses replaced",
+    )
+    add(
+        q,
+        "premium_not_covered_keur",
+        ALL,
+        (BUS_PRICE - cng_bus - per_bus * LIFE) / 1000,
+        "thousand EUR per bus",
+        "D",
+        "the part of the extra price that running costs do not pay back in the bus life",
+    )
+
+    # ---- air
+    q = "air"
+    add(
+        q,
+        "cng_nox_g_km",
+        ALL,
+        IN["cng_nox_g_km"],
+        "g per km",
+        "P",
+        "two new Euro VI CNG buses on a test bench",
+    )
+    add(q, "cng_pm_g_km", ALL, IN["cng_pm_g_km"], "g per km", "P")
+    add(q, "cng_pm_mg_km", ALL, IN["cng_pm_g_km"] * 1000, "mg per km", "P")
+    base_cng_km = BASE["km_total"] - BASE["km_ze"]
+    add(q, "cng_mkm_year", NOW, base_cng_km / 1e6, "M km a year", "D")
+    add(
+        q,
+        "nox_t_year",
+        NOW,
+        base_cng_km * IN["cng_nox_g_km"] / 1e6,
+        "t NOx a year",
+        "D",
+        "all CNG buses of the 2025 fleet",
+    )
+    add(
+        q,
+        "pm_t_year",
+        NOW,
+        base_cng_km * IN["cng_pm_g_km"] / 1e6,
+        "t particles a year",
+        "D",
+    )
+    for name, table in TABLES.items():
+        km = sum(
+            base_cng_km - (table.loc[y, "km_total"] - table.loc[y, "km_ze"])
+            for y in YEARS
+        )
+        add(
+            q,
+            "nox_avoided_t",
+            name,
+            km * IN["cng_nox_g_km"] / 1e6,
+            "t NOx 2026-2035",
+            "D",
+        )
+        add(
+            q,
+            "pm_avoided_t",
+            name,
+            km * IN["cng_pm_g_km"] / 1e6,
+            "t particles 2026-2035",
+            "D",
+        )
+    add(q, "madrid_no2_limit", ALL, IN["madrid_no2_limit_ug_m3"], "ug per m3", "V")
+    add(
+        q,
+        "madrid_no2_highest_2025",
+        ALL,
+        IN["madrid_no2_highest_2025_ug_m3"],
+        "ug per m3",
+        "V",
+        "Plaza Elíptica",
+    )
+    add(
+        q,
+        "passengers_2025_million",
+        ALL,
+        IN["emt_passengers_2025"] / 1e6,
+        "M trips",
+        "V",
+    )
+
+    # ---- what the CO2 figure leaves out
+    q = "left out"
+    tailpipe = CNG_FACTOR * 1000 / (IN["cng_kwh_per_kg"] * MJ_PER_KWH)
+    chain = IN["cng_life_cycle_g_mj"] / tailpipe - 1
+    add(
+        q,
+        "cng_tailpipe_g_mj",
+        ALL,
+        tailpipe,
+        "g CO2e per MJ",
+        "D",
+        "the factor used in the four files",
+    )
+    add(
+        q,
+        "cng_life_cycle_g_mj",
+        ALL,
+        IN["cng_life_cycle_g_mj"],
+        "g CO2e per MJ",
+        "V",
+        "EU default, Directive 2015/652",
+    )
+    add(
+        q,
+        "gas_chain_pct",
+        ALL,
+        100 * chain,
+        "% on top of tailpipe",
+        "D",
+        "extraction, transport and leaks of the gas",
+    )
+    add(q, "methane_gwp100", ALL, IN["methane_gwp100"], "kg CO2e per kg", "V")
+    battery_kwh = IN["battery_kwh_standard_bus"]
+    add(q, "battery_kwh", ALL, battery_kwh, "kWh", "P")
+    add(
+        q,
+        "battery_production_low_kg_kwh",
+        ALL,
+        IN["battery_production_low_kg_kwh"],
+        "kg CO2e per kWh",
+        "P",
+    )
+    add(
+        q,
+        "battery_production_high_kg_kwh",
+        ALL,
+        IN["battery_production_high_kg_kwh"],
+        "kg CO2e per kWh",
+        "P",
+    )
+    add(
+        q,
+        "battery_production_low_t_bus",
+        ALL,
+        battery_kwh * IN["battery_production_low_kg_kwh"] / 1000,
+        "t CO2e per bus",
+        "D",
+    )
+    add(
+        q,
+        "battery_production_high_t_bus",
+        ALL,
+        battery_kwh * IN["battery_production_high_kg_kwh"] / 1000,
+        "t CO2e per bus",
+        "D",
+    )
+    for name, table in TABLES.items():
+        cng_saved = sum(BASE["cng_t"] - table.loc[y, "cng_t"] for y in YEARS)
+        extra = cng_saved * CNG_FACTOR * chain
+        n_new = int(
+            path32["ze_added"].sum()
+        )  # every CNG bus is replaced by 2035 on every path
+        low = n_new * battery_kwh * IN["battery_production_low_kg_kwh"] / 1000
+        high = n_new * battery_kwh * IN["battery_production_high_kg_kwh"] / 1000
+        avoided = float(SUMMARY[name].co2_avoided_t)
+        add(
+            q,
+            "gas_chain_extra_avoided_kt",
+            name,
+            extra / 1000,
+            "kt CO2e 2026-2035",
+            "D",
+            "avoided on top of the reported figure",
+        )
+        add(
+            q,
+            "battery_production_low_kt",
+            name,
+            low / 1000,
+            "kt CO2e",
+            "D",
+            "making the batteries of the buses that replace CNG",
+        )
+        add(q, "battery_production_high_kt", name, high / 1000, "kt CO2e", "D")
+        add(
+            q,
+            "avoided_with_both_low_kt",
+            name,
+            (avoided + extra - high) / 1000,
+            "kt CO2e 2026-2035",
+            "D",
+            "reported + gas chain - batteries (high)",
+        )
+        add(
+            q,
+            "avoided_with_both_high_kt",
+            name,
+            (avoided + extra - low) / 1000,
+            "kt CO2e 2026-2035",
+            "D",
+            "reported + gas chain - batteries (low)",
+        )
+    add(q, "cng_buses_replaced", ALL, int(path32["ze_added"].sum()), "buses", "D")
+
+    # ---- cleaner grid
+    q = "cleaner grid"
+    add(q, "renewable_share_2025_pct", ALL, IN["renewable_share_2025_pct"], "%", "V")
+    add(q, "renewable_share_2030_pct", ALL, IN["renewable_share_2030_pct"], "%", "V")
+    add(q, "grid_factor_2025_g_kwh", ALL, ELEC_FACTOR * 1000, "g CO2e per kWh", "V")
+    add(
+        q,
+        "grid_factor_2030_g_kwh",
+        ALL,
+        grid_factor(2030) * 1000,
+        "g CO2e per kWh",
+        "A",
+        "falls with the non-renewable share",
+    )
+    for name, table in TABLES.items():
+        gain = sum(
+            (table.loc[y, "electricity_mwh"] - BASE["electricity_mwh"])
+            * (ELEC_FACTOR - grid_factor(y))
+            for y in YEARS
+        )
+        avoided = float(SUMMARY[name].co2_avoided_t)
+        add(q, "avoided_kt", name, (avoided + gain) / 1000, "kt CO2e 2026-2035", "A")
+        add(q, "avoided_gain_pct", name, 100 * gain / avoided, "% more avoided", "A")
+
+    # ---- battery
+    q = "battery"
+    pack = battery_kwh * IN["battery_eur_kwh_2018"]
+    add(q, "warranty_years", ALL, IN["battery_warranty_years"], "years", "P")
+    add(q, "bus_life_years", ALL, LIFE, "years", "D")
+    add(
+        q,
+        "years_after_warranty",
+        ALL,
+        LIFE - IN["battery_warranty_years"],
+        "years",
+        "D",
+    )
+    add(
+        q,
+        "battery_eur_kwh",
+        ALL,
+        IN["battery_eur_kwh_2018"],
+        "EUR per kWh",
+        "P",
+        "2018 price, a high bound",
+    )
+    add(q, "pack_eur", ALL, pack, "EUR per bus", "D")
+    add(q, "pack_keur", ALL, pack / 1000, "thousand EUR per bus", "D")
+    add(
+        q,
+        "pack_pct_of_bus_price",
+        ALL,
+        100 * pack / BUS_PRICE,
+        "% of the bus price",
+        "D",
+    )
+    n_new = int(path32["ze_added"].sum())
+    add(
+        q,
+        "all_packs_meur",
+        ALL,
+        n_new * pack / 1e6,
+        "M EUR",
+        "D",
+        "one new battery for every bus that replaces a CNG bus: a high bound",
+    )
+    first_big = int(
+        path32.loc[path32["ze_added"] == path32["ze_added"].max(), "year"].iloc[0]
+    )
+    add(
+        q,
+        "first_warranty_end_year",
+        P32,
+        first_big + IN["battery_warranty_years"],
+        "year",
+        "D",
+        "warranty end of the first full-pace year's buses",
+    )
+
+    # ---- paying for it
+    q = "paying"
+    p = SUMMARY[P32]
+    inv25, inv24 = (
+        IN["emt_investment_2025_eur"] / 1e6,
+        IN["emt_investment_2024_eur"] / 1e6,
+    )
+    add(q, "emt_investment_2025_meur", ALL, inv25, "M EUR", "V")
+    add(q, "emt_investment_2024_meur", ALL, inv24, "M EUR", "V")
+    for name in TABLES:
+        s = SUMMARY[name]
+        add(
+            q,
+            "capex_meur_a_year",
+            name,
+            float(s.capex_meur) / n,
+            "M EUR a year",
+            "D",
+            "average of 2026-2035",
+        )
+        add(
+            q,
+            "highest_year_times_2025",
+            name,
+            float(s.highest_year_meur) / inv25,
+            "times",
+            "D",
+        )
+        add(
+            q,
+            "highest_year_times_2024",
+            name,
+            float(s.highest_year_meur) / inv24,
+            "times",
+            "D",
+        )
+    add(q, "eib_loan_meur", ALL, IN["eib_loan_2024_eur"] / 1e6, "M EUR", "V")
+    add(q, "cef_grant_meur", ALL, IN["cef_grant_2024_eur"] / 1e6, "M EUR", "V")
+    known = (IN["eib_loan_2024_eur"] + IN["cef_grant_2024_eur"]) / 1e6
+    add(
+        q,
+        "eu_funding_known_meur",
+        ALL,
+        known,
+        "M EUR",
+        "D",
+        "the loan and the grant together",
+    )
+    add(
+        q,
+        "eu_funding_known_pct_of_capex",
+        P32,
+        100 * known / float(p.capex_meur),
+        "% of capex",
+        "D",
+    )
+    add(q, "emt_own_target_year", ALL, IN["emt_own_target_year"], "year", "P")
+    add(
+        q,
+        "emt_own_cost_estimate_meur",
+        ALL,
+        IN["emt_own_cost_estimate_eur"] / 1e6,
+        "M EUR",
+        "P",
+    )
+    add(
+        q,
+        "emt_own_cost_estimate_bn",
+        ALL,
+        IN["emt_own_cost_estimate_eur"] / 1e9,
+        "bn EUR",
+        "P",
+    )
+
+    # ---- what 2030 would need
+    q = "2030"
+    delivery = tests.loc[
+        tests["variable"] == "delivery capacity for the earliest credible year"
+    ].iloc[0]
+    by_rate = ast.literal_eval(delivery["value_tested"])
+    best = max(by_rate)
+    s1 = SUMMARY[S1]
+    add(q, "best_year_buses", ALL, best, "buses a year", "V")
+    add(q, "s1_buses_a_year", S1, int(s1.buses_a_year_at_most), "buses a year", "D")
+    add(
+        q,
+        "s1_buses_above_best",
+        S1,
+        int(s1.buses_a_year_at_most) - best,
+        "buses a year",
+        "D",
+    )
+    add(
+        q,
+        "s1_pct_above_best",
+        S1,
+        100 * (int(s1.buses_a_year_at_most) / best - 1),
+        "%",
+        "D",
+    )
+    add(
+        q,
+        "s1_highest_year_more_meur",
+        S1,
+        float(s1.highest_year_meur) - float(p.highest_year_meur),
+        "M EUR",
+        "D",
+    )
+    add(
+        q,
+        "s1_early_value_more_meur",
+        S1,
+        float(s1.early_value_meur) - float(p.early_value_meur),
+        "M EUR",
+        "D",
+    )
+    add(
+        q,
+        "s1_co2_more_kt",
+        S1,
+        (float(s1.co2_avoided_t) - float(p.co2_avoided_t)) / 1000,
+        "kt CO2",
+        "D",
+    )
+
+    # ---- risks
+    q = "risks"
+    add(
+        q,
+        "bus_price_10pct_meur",
+        P32,
+        0.10 * float(p.bus_meur),
+        "M EUR",
+        "D",
+        "a 10% change in the bus price",
+    )
+    add(
+        q,
+        "bus_share_of_capex_pct",
+        P32,
+        100 * float(p.bus_meur) / float(p.capex_meur),
+        "% of capex",
+        "D",
+    )
+    for rate, year in sorted(by_rate.items()):
+        add(q, f"last_cng_year_at_{rate}_a_year", ALL, year, "year", "D")
+    add(
+        q,
+        "gas_bill_swing_meur",
+        ALL,
+        (IN["emt_gas_bill_2023_eur"] - IN["emt_gas_bill_2024_eur"]) / 1e6,
+        "M EUR",
+        "V",
+        "EMT's gas bill fell this much in one year",
+    )
+    return pd.DataFrame(rows)
+
+
+def main():
+    table = answers()
+    doubles = table[table.duplicated(["item", "path"], keep=False)]
+    if len(doubles):
+        raise SystemExit(
+            f"an answer is there twice: {doubles[['item', 'path']].values.tolist()}"
+        )
+    write_table(table, OUT, index=False)
+    print(f"saved {OUT.name} ({len(table)} rows)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,5 @@
+Source: IPCC AR6 Working Group I, Chapter 7, Table 7.15 (GWP-20, GWP-100, GWP-500)
+URL: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter07.pdf
+Read on: 2026-11-24, by a research agent from the published file; text as extracted from the PDF (accents may be lost).
+Text as read:
+CH4-fossil 82.5 +/- 25.8 29.8 +/- 11 10.0 +/- 3.8

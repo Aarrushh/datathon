@@ -1,0 +1,5 @@
+Source: IVL Swedish Environmental Research Institute, report C 444 (Emilsson and Dahllöf, 2019), as reported by vision-mobility.de on 9 December 2019. The article writes gCO2 per kWh; IVL's unit is kg CO2-eq per kWh of battery capacity
+URL: https://vision-mobility.de/en/news/ivl-study-on-battery-production-e-vehicles-are-becoming-greener-5079.html
+Read on: 2026-11-24, by a research agent from the published file; text as extracted from the PDF (accents may be lost).
+Text as read:
+The production of lithium-ion batteries emits between 61 and 106 gCO2 per kWh.
