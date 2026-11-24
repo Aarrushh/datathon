@@ -15,7 +15,7 @@ Checked on 2026-11-24 on branch `gw/integration` (base commit `f12845c`, after t
 Also in the project but not submitted: `EMT_lines_buses1.ipynb` at the project root is the original starting notebook from the first snapshot. It is not one of the five submitted notebooks.
 
 ## Before submitting (needs a person)
-1. **The report wording (V-17):** the PDF is in place and V-16 matches its numbers. V-17 looks for seven sections by their words and does not find them: "reconcil", "depot allocation", "active" and "stock", "hypothes", "unadjusted", "earliest credible year" and "filter". It also wants the PDF named by a builder script in that folder, which the user's Word export does not have. Only the user can change the report or settle this with the planning session.
+1. **The report (V-17):** settled by D-061 (18cbb9c, merged). The report copy carries the brief's seven section terms, and `build_report_pdf.py` exports the PDF. On merge `43e6233`, V-17 passes 18 of 18 and V-16 passes 10 of 10.
 2. **The pitch:** the team gives it from the page, with the two speaking-note files, and rehearses it to five minutes.
 3. **New-person test** (V-18, V-19, T-031): `pipeline/checks/new_person_test.md` does not exist. It needs a person who has never seen the project, and no agent writes it.
 4. **Download from Colab:** the brief asks for `.ipynb` files downloaded from Colab, already executed. The notebooks here were executed locally with `rebuild_all.py --notebooks`.
