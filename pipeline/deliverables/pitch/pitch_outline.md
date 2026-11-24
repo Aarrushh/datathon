@@ -107,7 +107,7 @@ The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no se
 **Say:**
 - Request the 3 connections this year.
 - Tender 382 electric buses a year.
-- Managed charging from the first bus.
+- Managed charging from the first converted depot.
 - Zero-emission by 2032.
 
 ## To prepare

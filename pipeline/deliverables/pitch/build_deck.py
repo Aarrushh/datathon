@@ -214,7 +214,7 @@ parts = [
         say=[
             f"Request the {n_critical} connections this year.",
             f"Tender {best_rate} electric buses a year.",
-            "Managed charging from the first bus.",
+            "Managed charging from the first converted depot.",
             f"Zero-emission by {credible_year}.",
         ],
     ),

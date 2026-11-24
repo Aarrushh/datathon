@@ -9,7 +9,8 @@ Proof first: the same ledger run on today's pace must give S0 of fleet_ledger_ca
 year (buses bought, CNG buses retired early and their value). If it does not, nothing is saved.
 
 Read: fleet_ledger_capex.csv, File_4.csv, fleet_history.csv, roadmap_bus_life_retest.csv,
-roadmap_assumption_tests.csv (handoff and files) and fleet_age_profile_2025.csv (evidence).
+roadmap_assumption_tests.csv (handoff and files), fleet_age_profile_2025.csv and unit_costs.csv
+(evidence).
 Saved in pipeline/analysis/handoff/ :
     path_2032_by_year.csv   the path, one row per year
     path_2032_summary.csv   S0, the 2032 path and S1 side by side
@@ -42,6 +43,7 @@ cohorts = read_table(EVIDENCE / "fleet_age_profile_2025.csv")
 history = read_table(HAND / "fleet_history.csv").sort_values("year")
 life_table = read_table(HAND / "roadmap_bus_life_retest.csv")
 tests = read_table(HAND / "roadmap_assumption_tests.csv")
+unit_costs = read_table(EVIDENCE / "unit_costs.csv")
 
 LEDGER = {(int(r.scenario), int(r.year)): r for r in ledger_table.itertuples()}
 F4 = {(int(r.scenario), int(r.year)): r for r in file4.itertuples()}
@@ -66,6 +68,15 @@ aged = LEDGER[
     0, YEARS[1]
 ]  # the gas buses S0 retires early here are one year short of their life
 CNG_BUS_EUR = aged.early_value_eur * LIFE / aged.cng_retired_early
+WORKS_EUR = float(
+    unit_costs.loc[
+        unit_costs["item"].str.startswith("Depot civil works per charging position"),
+        "value_eur",
+    ].iloc[0]
+)  # per charging position, the evidence value the ledger uses
+GRID_EUR_PER_MW = sum(LEDGER[1, y].grid_eur for y in YEARS) / sum(
+    LEDGER[1, y].grid_mw for y in YEARS
+)
 BUS_AVG_EUR = sum(LEDGER[0, y].bus_eur for y in YEARS) / sum(
     LEDGER[0, y].bev_bought for y in YEARS
 )
@@ -231,7 +242,13 @@ def summary(path):
         "cng_retired_early": int(path["cng_retired_early"].sum()),
         "early_value_meur": path["early_value_meur"].sum(),
     }
-    return pd.DataFrame([scenario(0, "S0"), ours, scenario(1, "S1")])
+    both = pd.DataFrame([scenario(0, "S0"), ours, scenario(1, "S1")])
+    # the unit costs behind the parts, the same on every path
+    both["bus_eur_average"] = BUS_AVG_EUR
+    both["charger_eur_per_position"] = CHARGER_EUR
+    both["works_eur_per_position"] = WORKS_EUR
+    both["grid_eur_per_mw"] = GRID_EUR_PER_MW
+    return both
 
 
 def main():
