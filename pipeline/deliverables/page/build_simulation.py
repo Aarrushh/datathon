@@ -19,6 +19,7 @@ named `name` in TEXT below, formatted; the build stops if a placeholder has no v
 Run:  pipeline/.venv/Scripts/python.exe pipeline/deliverables/page/build_simulation.py
 """
 
+import ast
 import datetime
 import html
 import json
@@ -133,6 +134,68 @@ frozen = {r["name"]: r["value"] for r in frozen_rows}
 
 def fz(name):
     return frozen[name]
+
+
+# the year of 100 % at each delivery rate tested (NB2b); the top rate is EMT's best year (D-049)
+delivery = next(
+    r
+    for r in table(HAND / "roadmap_assumption_tests.csv")
+    if r["variable"] == "delivery capacity for the earliest credible year"
+)
+year_at_rate = ast.literal_eval(delivery["value_tested"])
+best_rate = max(year_at_rate)
+credible_year = year_at_rate[best_rate]
+roadmap_tests = table(HAND / "roadmap_assumption_tests.csv")
+s1_max_buy = max(
+    r["ze_added"] for r in table(HAND / "fleet_ledger_capex.csv") if r["scenario"] == 1
+)
+# every assumption test of the four topic notebooks, by its outcome (D-050)
+test_outcomes = (
+    [str(r["outcome"]) for r in table(HAND / "nb1_assumption_tests.csv")]
+    + [str(r["verdict"]) for r in table(HAND / "depots_assumption_tests.csv")]
+    + [str(r["verdict"]) for r in table(HAND / "nb3_assumption_tests.csv")]
+    + ["holds" if r["holds"] else "fails" for r in roadmap_tests]
+)
+tests_hold = sum(o in ("holds", "tested-holds") for o in test_outcomes)
+tests_bounded = sum(o == "bounded" for o in test_outcomes)
+replacement_test = next(
+    r for r in roadmap_tests if str(r["variable"]).startswith("electric buses replaced")
+)
+if not replacement_test["holds"]:
+    sys.exit(
+        "the replacement test no longer holds: the page's last chapter says it does"
+    )
+recipe = table(HAND / "recipe.csv")
+# the three paths side by side (T-043), the depots' power, and the counts the new steps show (D-056)
+paths_2032 = {
+    str(r["path"]).split(" ")[0]: r for r in table(HAND / "path_2032_summary.csv")
+}
+path_s0, path_ours, path_s1 = paths_2032["S0"], paths_2032["2032"], paths_2032["S1"]
+recut_full = next(
+    r
+    for r in table(HAND / "duty_recut_by_year.csv")
+    if r["scenario"] == 1
+    and r["year"] == int(frozen["S1 first year at 100 % zero-emission"])
+)
+contracted_mw = sum(
+    d["connection_mw_estimate"]
+    for d in file3
+    if d["connection_evidence"] == "Evidenced"
+)
+unmanaged_mw = sum(d["peak_mw_unmanaged"] for d in file3)
+managed_mw = sum(d["peak_mw_managed"] for d in file3)
+grid_mw = sum(
+    r["grid_mw"] for r in table(HAND / "fleet_ledger_capex.csv") if r["scenario"] == 1
+)
+register_n = len(table(PIPE / "register" / "assumptions_register.csv"))
+brussels = [
+    r for r in table(HAND / "peer_run_night_charge.csv") if r["city"] == "Brussels"
+]
+peer_runs = [
+    r["city"]
+    for r in table(HAND / "peer_run_summary.csv")
+    if r["city"] != SETTINGS["CITY"] and "_" not in str(r["city"])
+]
 
 
 # ------------------------------------------------------------------ analysis tables read for the story
@@ -351,13 +414,56 @@ TEXT = {
     "unphased_level": pct(unphased[0]["places_lost_share"]) if unphased else "",
     "unphased_years": unphased_years,
     # the plan
-    "order": str(ranking["depot"]["order"]),
+    "order": ", ".join(
+        next((n for n in depot_names if n.startswith(part.strip())), part.strip())
+        for part in str(ranking["depot"]["order"]).split(">")
+    ),
     "first_depot": first_depot["depot_name"],
     "first_depot_start": str(depot_start[first_depot["depot_name"]]),
     "first_depot_year": str(first_depot["conversion_year"]),
     "s1_2030_share": fmt(s1_2030["ze_share_pct"], 1),
     "s0_2030_share": fmt(s0_2030["ze_share_pct"], 1),
     "s1_full_year": str(int(fz("S1 first year at 100 % zero-emission"))),
+    "credible_year": str(int(credible_year)),
+    "best_rate": fmt(best_rate),
+    "s1_max_buy": fmt(s1_max_buy),
+    "duties_tt": fmt(recut_full["electric_duties_timetable"]),
+    "contracted_mw": fmt(contracted_mw),
+    "unmanaged_mw": fmt(unmanaged_mw),
+    "managed_mw": fmt(managed_mw),
+    "saved_mw": fmt(unmanaged_mw - managed_mw),
+    "grid_mw": fmt(grid_mw, 1),
+    "grid_meur": fmt(path_ours["grid_meur"], 1),
+    "bus_meur": fmt(path_ours["bus_meur"]),
+    "works_meur": fmt(path_ours["works_meur"]),
+    "charger_meur": fmt(path_ours["charger_meur"]),
+    "p32_capex": fmt(path_ours["capex_meur"]),
+    "p32_peak": fmt(path_ours["highest_year_meur"]),
+    "s1_peak": fmt(path_s1["highest_year_meur"]),
+    "peak_saving": fmt(path_s1["highest_year_meur"] - path_ours["highest_year_meur"]),
+    "early_saving": fmt(path_s1["early_value_meur"] - path_ours["early_value_meur"]),
+    "p32_kt": fmt(path_ours["co2_avoided_t"] / 1000),
+    "s1_kt": fmt(path_s1["co2_avoided_t"] / 1000),
+    "s0_kt": fmt(path_s0["co2_avoided_t"] / 1000),
+    "p32_eur_t": fmt(path_ours["eur_per_t"]),
+    "s1_eur_t": fmt(path_s1["eur_per_t"]),
+    "s0_eur_t": fmt(path_s0["eur_per_t"]),
+    "register_n": fmt(register_n),
+    "brux_lines": fmt(len(brussels)),
+    "brux_lines_ok": fmt(sum(bool(r["lasts_day_on_night_charge"]) for r in brussels)),
+    "tests_n": fmt(len(test_outcomes)),
+    "tests_hold": fmt(tests_hold),
+    "tests_bounded": fmt(tests_bounded),
+    "tests_changed": fmt(len(test_outcomes) - tests_hold - tests_bounded),
+    "repl_test": str(replacement_test["variable"]),
+    "recipe_n": fmt(len(recipe)),
+    "recipe_city": fmt(sum(r["city_must_supply"] == "yes" for r in recipe)),
+    "peer_run_cities": ", ".join(peer_runs),
+    "years_n": fmt(len(YEARS)),
+    "first_year": str(YEARS[0]),
+    "last_year": str(YEARS[-1]),
+    "s1_co2_first": fmt(f4(1, YEARS[0])["co2_t"]),
+    "s1_co2_last": fmt(f4(1, YEARS[-1])["co2_t"]),
     "s0_full_year": str(int(fz("S0 first year at 100 % zero-emission"))),
     "s1_capex": fmt(fz("S1 capex 2026-2035"), 1),
     "s0_capex": fmt(fz("S0 capex 2026-2035"), 1),
@@ -384,7 +490,185 @@ TEXT = {
 }
 TEXT = {k: html.escape(str(v)) for k, v in TEXT.items()}
 
+BASEMAP = PIPE / "evidence" / "tables" / "madrid_basemap.json"
+
+
+def map_layer():
+    """The OpenStreetMap shapes under the stage (D-052), in the stage's metres; layout only."""
+    if not BASEMAP.is_file():
+        print("no basemap file: the stage is drawn without the street map")
+        return None
+    base = json.loads(BASEMAP.read_text(encoding="utf-8"))
+
+    def metres(lonlat, tol, least):
+        pts = [proj(lonlat[i + 1], lonlat[i]) for i in range(0, len(lonlat), 2)]
+        pts = simplify(pts, tol)
+        return [round(v) for p in pts for v in p] if len(pts) >= least else None
+
+    def each(shapes, tol, least):
+        return [m for m in (metres(s, tol, least) for s in shapes) if m]
+
+    streets = [(s["k"], metres(s["p"], 6, 2)) for s in base["streets"]]
+    buildings = [(b["l"], metres(b["p"], 1.5, 4)) for b in base["buildings"]]
+    layer = {
+        "credit": base["credit"],
+        "st": [[k] + m for k, m in streets if m],
+        "gr": each(base["green"], 12, 4),
+        "wa": each(base["water"], 8, 4),
+        "rv": each(base["rivers"], 8, 2),
+        "bd": [],
+    }
+    print(
+        "street map: "
+        + ", ".join(
+            f"{len(layer[k])} {n}"
+            for k, n in [
+                ("st", "streets"),
+                ("gr", "green areas"),
+                ("wa", "waters"),
+                ("rv", "river lines"),
+                ("bd", "buildings"),
+            ]
+        )
+    )
+    return layer
+
+
+BUS_MODEL = PIPE / "evidence" / "data_raw" / "bus_model" / "emt_pegaso_6035A.glb"
+BUS_MODEL_CREDIT = (
+    'Bus model: "Emt_pegaso_6035A" by umbrelabuses, Creative Commons Attribution 4.0'
+)
+BUS_MODEL_CELLS = 46  # the model is thinned to this many cells along its length
+
+
+def bus_model():
+    """The 3D model of the bus (D-052), thinned to coloured triangles; layout only.
+
+    Forward is x, up is z, and the length is 1, so the page gives it the size of a bus.
+    """
+    if not BUS_MODEL.is_file():
+        print("no bus model file: the bus is drawn as a box")
+        return None
+    import io
+    import struct
+
+    import numpy as np
+    from PIL import Image
+
+    raw = BUS_MODEL.read_bytes()
+    head = struct.unpack("<I", raw[12:16])[0]
+    doc = json.loads(raw[20 : 20 + head])
+    data = raw[20 + head + 8 :]
+
+    def chunk(view_index):
+        view = doc["bufferViews"][view_index]
+        start = view.get("byteOffset", 0)
+        return data[start : start + view["byteLength"]]
+
+    def values(accessor_index, kind, width):
+        acc = doc["accessors"][accessor_index]
+        view = doc["bufferViews"][acc["bufferView"]]
+        start = view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+        return np.frombuffer(data, kind, acc["count"] * width, start).reshape(-1, width)
+
+    part = doc["meshes"][0]["primitives"][0]
+    pos = values(part["attributes"]["POSITION"], "<f4", 3).astype(float)
+    uv = values(part["attributes"]["TEXCOORD_0"], "<f4", 2).astype(float)
+    index_kind = {5121: "u1", 5123: "<u2", 5125: "<u4"}[
+        doc["accessors"][part["indices"]]["componentType"]
+    ]
+    tri = values(part["indices"], index_kind, 1).reshape(-1, 3).astype(int)
+    texture = doc["materials"][part["material"]]["pbrMetallicRoughness"][
+        "baseColorTexture"
+    ]
+    image = doc["images"][doc["textures"][texture["index"]]["source"]]
+    paint = np.asarray(
+        Image.open(io.BytesIO(chunk(image["bufferView"]))).convert("RGB")
+    )
+
+    size = pos.max(0) - pos.min(0)
+    along, across = (
+        (2, 0) if size[2] >= size[0] else (0, 2)
+    )  # y is up in the model file
+    middle = (pos.max(0) + pos.min(0)) / 2
+    shape = (
+        np.stack(
+            [
+                middle[along] - pos[:, along],  # the model file faces the other way:
+                middle[across] - pos[:, across],  # turned half round, not mirrored
+                pos[:, 1] - pos[:, 1].min(),
+            ],
+            axis=1,
+        )
+        / size[along]
+    )
+
+    cells = np.floor(shape * BUS_MODEL_CELLS).astype(int)
+    _, group = np.unique(cells, axis=0, return_inverse=True)
+    group = group.reshape(-1)
+    count = np.bincount(group)
+    corners = np.stack(
+        [np.bincount(group, shape[:, k]) / count for k in range(3)], axis=1
+    )
+
+    centre_uv = uv[tri].mean(axis=1) % 1.0
+    px = np.minimum((centre_uv[:, 0] * paint.shape[1]).astype(int), paint.shape[1] - 1)
+    py = np.minimum((centre_uv[:, 1] * paint.shape[0]).astype(int), paint.shape[0] - 1)
+    colour = paint[py, px].astype(float)
+
+    faces, seen = [], set()
+    for (a, b, c), rgb in zip(group[tri], colour):
+        if a == b or b == c or a == c:
+            continue
+        name = tuple(sorted((int(a), int(b), int(c))))
+        if name in seen:
+            continue
+        seen.add(name)
+        normal = np.cross(corners[b] - corners[a], corners[c] - corners[a])
+        length = np.linalg.norm(normal)
+        light = 0.62 + 0.38 * (
+            abs(normal[2]) / length if length else 0
+        )  # lit from above
+        r, g, bl = (int(min(255, v * light)) for v in rgb)
+        faces += [int(a), int(b), int(c), (r << 16) | (g << 8) | bl]
+    print(f"bus model: {len(tri)} triangles in the file, {len(faces) // 4} drawn")
+    return {
+        "credit": BUS_MODEL_CREDIT,
+        "v": [int(round(v * 1000)) for v in corners.reshape(-1)],
+        "t": faces,
+    }
+
+
+PEER_LINES = PIPE / "evidence" / "tables" / "peer_city_lines.json"
+
+
+def peer_layer():
+    """The bus lines of the four peer cities, in metres from the middle of each network; layout only."""
+    if not PEER_LINES.is_file():
+        print("no peer city lines file: the other cities are shown by name only")
+        return None
+    cities = json.loads(PEER_LINES.read_text(encoding="utf-8"))
+    out = {}
+    for city in [r["city"] for r in peers]:
+        if city not in cities:
+            continue
+        lon0, lat0 = cities[city]["centre"]
+        kx = math.cos(math.radians(lat0)) * 111_320
+        out[city] = [
+            [
+                round(v)
+                for i in range(0, len(line), 2)
+                for v in ((line[i] - lon0) * kx, (line[i + 1] - lat0) * 110_540)
+            ]
+            for line in cities[city]["lines"]
+        ]
+    return out
+
+
 pack = {
+    "peers": peer_layer(),
+    "busm": bus_model(),
+    "map": map_layer(),
     "file1": file1,
     "file2": file2,
     "file3": file3,

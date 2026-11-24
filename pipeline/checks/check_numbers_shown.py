@@ -6,7 +6,8 @@ the four files or the analysis tables.
 Files looked for (name patterns, the first in name order):
     PAGE     pipeline/output/                 *story*.html, Madrid_*.html     (task T-028)
     REPORT   pipeline/deliverables/report/    Analytical_Report*.pdf          (task T-029)
-    PITCH    pipeline/deliverables/pitch/     pitch_deck*.html                (task T-030)
+    PITCH    pipeline/deliverables/pitch/     pitch_outline*.md               (tasks T-030, T-041:
+                                               the pitch is spoken over the page, D-060)
 Values: every number in pipeline/analysis/files/*.csv and in every table under
 pipeline/analysis/handoff/ (.csv and .json).
 
@@ -46,7 +47,7 @@ DOCUMENTS = {
         ROOT / "pipeline" / "deliverables" / "report",
         ("Analytical_Report*.pdf",),
     ),
-    "pitch": (ROOT / "pipeline" / "deliverables" / "pitch", ("pitch_deck*.html",)),
+    "pitch": (ROOT / "pipeline" / "deliverables" / "pitch", ("pitch_outline*.md",)),
 }
 YEAR_LOW, YEAR_HIGH = 1990, 2100
 SMALL = 10
