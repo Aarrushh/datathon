@@ -1319,14 +1319,14 @@ function busNow() {
 }
 // the last gas bus (layout only, no number): the bus followed drives off its line and out of the city,
 // then goes boom. S.boom is set by the step and cleared by the next chapter
-const BOOM = { wait: 1.5, drive: 3.0, far: 800, show: 3.4 };
+const BOOM = { wait: 0.7, drive: 1.5, far: 800, show: 2.0 };
 function boomStep(b) {
   const o = { gone: false, t: null, k: 1 }; if (!S.boom) return o;
   const q = S.boom, bt = (performance.now() - q.t0) / 1000;
   if (bt < BOOM.wait) return o;
   if (!q.p) { let dx = b.p[0] - CX, dy = b.p[1] - CY; const m = Math.hypot(dx, dy); if (m < 1) { dx = Math.cos(lastAng); dy = Math.sin(lastAng); } else { dx /= m; dy /= m; } q.p = [b.p[0], b.p[1]]; q.d = [dx, dy]; q.a = Math.atan2(dy, dx); goal.dist = 700; goal.el = 0.8; }
   const u = Math.min(1, (bt - BOOM.wait) / BOOM.drive), e = u * u;
-  b.p = [q.p[0] + q.d[0] * BOOM.far * e, q.p[1] + q.d[1] * BOOM.far * e]; b.a = q.a; b.on = true; b.halt = false; o.k = 1 + 2.2 * Math.min(1, (bt - BOOM.wait) / 0.8);
+  b.p = [q.p[0] + q.d[0] * BOOM.far * e, q.p[1] + q.d[1] * BOOM.far * e]; b.a = q.a; b.on = true; b.halt = false; o.k = 1 + 2.2 * Math.min(1, (bt - BOOM.wait) / 0.45);
   if (u >= 1) { o.gone = true; const t = bt - BOOM.wait - BOOM.drive; if (t < BOOM.show) o.t = t; }
   return o;
 }
