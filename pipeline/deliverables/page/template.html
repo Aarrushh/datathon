@@ -341,48 +341,50 @@ details.more>p{margin-top:6px}
     <article id="ch-0" data-title="" data-level="bus" data-year="conv" data-hour="9" data-play="day" data-dist="85" data-el="0.52">
       <p class="eyebrow">IE Sustainability Datathon · the Kearney challenge for EMT Madrid</p>
       <h1>One bus, one depot, one city</h1>
-      <p class="beat">One bus.</p>
-      <p class="beat" data-dist="900" data-el="0.6">On its real timetable.</p>
-      <p class="beat" data-level="city" data-year="first" data-hour="10">{{fleet_total}} buses. {{n_lines}} lines. {{n_depots}} depots.</p>
-      <p class="beat">All zero-emission by {{s1_full_year}}? On paper, yes.</p>
-      <p class="beat">Every path costs about {{p32_capex}} M EUR. So the question is how soon.</p>
-      <p class="beat">Sooner avoids more CO2.</p>
-      <p class="beat">But {{s1_full_year}} needs {{s1_max_buy}} new buses in one year. EMT's best year is {{best_rate}}.</p>
-      <p class="beat">Our answer: {{credible_year}}. A year before EMT's own target, at the cost of going slower.</p>
+      <p class="beat">This is one bus in Madrid.</p>
+      <p class="beat" data-dist="900" data-el="0.6">It is driving its real timetable.</p>
+      <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs {{fleet_total}} of them, on {{n_lines}} lines, from {{n_depots}} depots. Most burn gas.</p>
+      <p class="beat">Can every one be zero-emission by {{s1_full_year}}?</p>
+      <p class="beat">We compared three paths: finish in {{s1_full_year}}, finish in {{credible_year}}, or keep today's pace and finish in {{last_year}}.</p>
+      <p class="beat">All three cost about {{p32_capex}} M EUR: every gas bus has to be replaced once in ten years on any path.</p>
+      <p class="beat">So money does not decide. CO2 does: the sooner the gas buses go, the more is avoided.</p>
+      <p class="beat">But {{s1_full_year}} cannot be delivered: it needs {{s1_max_buy}} new buses in one year, and the most EMT has received is {{best_rate}}.</p>
+      <p class="beat">At {{best_rate}} a year, the last gas bus leaves in {{credible_year}}. That is our recommendation.</p>
       <ul class="bars">
-        <li data-b="5" data-u="5" style="--w:100%"><span>{{s1_full_year}}<b>{{s1_kt}} kt of CO2 avoided</b></span><i></i></li>
-        <li data-b="5" data-u="5" style="--w:{{w_p32_kt}}"><span>{{credible_year}}<b>{{p32_kt}} kt</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="grey" style="--w:{{w_s0_kt}}"><span>Today's pace<b>{{s0_kt}} kt</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="gas" style="--w:100%"><span>{{s1_full_year}} needs<b>{{s1_max_buy}} buses in a year</b></span><i></i></li>
-        <li data-b="6" data-u="6" style="--w:{{w_best}}"><span>EMT's best year<b>{{best_rate}} buses</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:100%"><span>{{s1_full_year}}<b>{{s1_kt}} kt of CO2 avoided</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:{{w_p32_kt}}"><span>{{credible_year}}<b>{{p32_kt}} kt</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="grey" style="--w:{{w_s0_kt}}"><span>Today's pace<b>{{s0_kt}} kt</b></span><i></i></li>
+        <li data-b="7" data-u="7" class="gas" style="--w:100%"><span>{{s1_full_year}} needs<b>{{s1_max_buy}} buses in a year</b></span><i></i></li>
+        <li data-b="7" data-u="7" style="--w:{{w_best}}"><span>The most EMT has received<b>{{best_rate}} buses</b></span><i></i></li>
       </ul>
     </article>
     <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="9" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
       <h2>How hard does each bus work?</h2>
-      <p class="beat">We replayed every bus through a real weekday.</p>
+      <p class="beat">The first worry with electric buses is range. So we followed every bus through a normal weekday.</p>
       <p class="beat" data-case="out" data-hour="13" data-dist="120" data-el="0.52">Line {{case_line}}, bus 1: {{case_km_before}} km to drive. Its battery lasts {{case_range}} km.</p>
-      <p class="beat" data-hour="out" data-dist="200" data-el="0.55">It stops. {{short_before}} of {{duties_tt}} buses run out like this.</p>
-      <p class="beat" data-case="recut" data-hour="handover" data-dist="230">The fix is the schedule: a reserve bus drives {{case_given}} of its trips.</p>
-      <p class="beat" data-hour="out" data-dist="200">Same minute, re-cut: {{case_km_after}} km, and still driving.</p>
-      <p class="beat">{{extra_buses}} reserve buses EMT already owns fix all {{short_before}}. On a normal day, range is not the limit.</p>
+      <p class="beat" data-hour="out" data-dist="200" data-el="0.55">So in the evening it stops. {{short_before}} of {{duties_tt}} electric buses would do the same.</p>
+      <p class="beat" data-case="recut" data-hour="handover" data-dist="230">The fix is not a bigger battery. A spare bus takes over {{case_given}} of its trips.</p>
+      <p class="beat" data-hour="out" data-dist="200">Same minute, with the timetable rearranged: {{case_km_after}} km, and still driving.</p>
+      <p class="beat">EMT already owns the {{extra_buses}} spare buses this needs. On a normal day, range is not the problem.</p>
       <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv, duties_deadhead.csv, duties_recut.csv · line {{case_line}}, bus 1: {{case_km_before}} km as timetabled, {{case_km_after}} km after the re-cut, range {{case_range}} km; the reserve bus drives {{case_helper_km}} km · the battery bar falls with the km driven against the range</p>
     </article>
     <article id="ch-2" data-title="The depots" data-level="city" data-year="full" data-hour="25" data-play="off" data-power="now" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p class="beat">Power is the limit: EMT has {{contracted_mw}} MW contracted at its depots today.</p>
-      <p class="beat" data-power="all">If every bus plugs in when it gets home: {{unmanaged_mw}} MW.</p>
-      <p class="beat" data-power="managed">Spread the charging over the night: {{managed_mw}} MW. Software saves {{saved_mw}} MW.</p>
-      <p class="beat">{{n_critical}} depots still cannot reach it: {{critical_list}}.</p>
-      <p class="beat" data-power="after">Reinforce those {{n_critical}}: {{grid_mw}} MW for {{grid_meur}} M EUR. Cheap, but slow: request it first.</p>
+      <p class="beat">The real problem is electricity at the depots, where the buses charge at night.</p>
+      <p class="beat">Today the depots are connected for {{contracted_mw}} MW.</p>
+      <p class="beat" data-power="all">If every bus began charging the moment it got home, they would need {{unmanaged_mw}} MW.</p>
+      <p class="beat" data-power="managed">Software that spreads the charging across the night brings that down to {{managed_mw}} MW.</p>
+      <p class="beat">Even so, {{n_critical}} depots fall short: {{critical_list}}.</p>
+      <p class="beat" data-power="after">They need {{grid_mw}} MW more. It costs only {{grid_meur}} M EUR, but a grid connection takes years: request it first.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots; La Elipa's connection is its planned substation · charging from {{window}} on {{charger_kw}} kW chargers · {{critical_list}}</p>
     </article>
     <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and when?</h2>
-      <p class="beat">One depot at a time, {{first_depot}} first. Every bus stays in service.</p>
-      <p class="beat" data-year="full" data-hour="12" data-play="day">Replace {{best_rate}} gas buses a year, the pace EMT has already managed.</p>
+      <p class="beat">The plan converts one depot at a time, starting with {{first_depot}}. No bus is taken out of service during the works.</p>
+      <p class="beat" data-year="full" data-hour="12" data-play="day">Each year EMT replaces {{best_rate}} gas buses with electric ones, a pace it has already managed.</p>
       <p class="beat">The last gas bus leaves in {{credible_year}}.</p>
       <ol class="steps">
         <li data-b="0">{{depot_1}}</li>
@@ -396,99 +398,79 @@ details.more>p{margin-top:6px}
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">The cost of the {{credible_year}} path, and how to pay for it</p>
       <h2>What it costs, and who pays</h2>
-      <p class="beat">{{p32_capex}} M EUR over ten years.</p>
-      <p class="beat">Same cost on every path. Ours buys more: {{p32_eur_t}} EUR a tonne of CO2, against {{s0_eur_t}} at today's pace.</p>
-      <p class="beat">It also runs cheaper: {{run_now}} M EUR a year today, {{run_el}} once all electric.</p>
-      <p class="beat">Does electric pay for itself? Not fully: savings repay {{premium_pct}} % of each bus's extra price.</p>
-      <p class="beat">The hard part is the cash: the highest year is {{peak_times}} times what EMT invested in {{base_year}}.</p>
-      <p class="beat">Gas buses would cost {{fin_anyway}} M EUR anyway. The extra {{fin_extra}} is borrowed.</p>
-      <p class="beat">Savings repay {{fin_saving}} M EUR a year. The city and the Consorcio add {{fin_city_year}}: {{fin_cent}} cents a trip.</p>
+      <p class="beat">The plan costs {{p32_capex}} M EUR over ten years.</p>
+      <p class="beat">About half, {{fin_anyway}} M EUR, EMT would spend anyway: its old gas buses must be replaced with something.</p>
+      <p class="beat">The other half, {{fin_extra}} M EUR, is the extra cost of choosing electric. We propose that EMT borrows it.</p>
+      <p class="beat">Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about {{fin_saving}} M EUR a year.</p>
+      <p class="beat">The rest, {{fin_city_year}} M EUR a year, would come from the City Council and the regional transport authority: {{fin_cent}} cents per bus trip.</p>
       <ul class="ticks plain">
-        <li data-b="0" data-u="1">Buses {{bus_meur}} M EUR</li>
-        <li data-b="0" data-u="1">Depot works {{works_meur}} M EUR</li>
-        <li data-b="0" data-u="1">Chargers {{charger_meur}} M EUR</li>
-        <li data-b="0" data-u="1">Grid {{grid_meur}} M EUR</li>
+        <li data-b="0" data-u="0">Buses {{bus_meur}} M EUR</li>
+        <li data-b="0" data-u="0">Depot works {{works_meur}} M EUR</li>
+        <li data-b="0" data-u="0">Chargers {{charger_meur}} M EUR</li>
+        <li data-b="0" data-u="0">Grid {{grid_meur}} M EUR</li>
       </ul>
       <ul class="bars">
-        <li data-b="2" data-u="2" class="gas" style="--w:100%"><span>Today's fleet, energy and maintenance<b>{{run_now}} M EUR a year</b></span><i></i></li>
-        <li data-b="2" data-u="2" style="--w:{{w_run_el}}"><span>All electric<b>{{run_el}} M EUR a year</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="two" style="--w:{{w_premium}}"><span>Extra price of an electric bus: {{premium_keur}} k EUR<b>repaid: {{life_saving_keur}} k EUR</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:{{w_inv}}"><span>EMT invested in {{base_year}}<b>{{inv_2025}} M EUR</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="gas" style="--w:100%"><span>Highest year of the plan<b>{{p32_peak}} M EUR</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="three" style="--a:{{w_fin_a}};--b:100%"><span>{{p32_capex}} M EUR<b>in two parts</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="key"><span><u><em style="--k:#9A9384"></em>What gas buses would cost anyway</u><b>{{fin_anyway}} M EUR</b></span></li>
-        <li data-b="5" data-u="5" class="key"><span><u><em style="--k:var(--accent,#1F8A4C)"></em>The extra for electric, borrowed</u><b>{{fin_extra}} M EUR</b></span></li>
-        <li data-b="6" style="--w:100%"><span>From the savings, a year<b>{{fin_saving}} M EUR</b></span><i></i></li>
-        <li data-b="6" class="gas" style="--w:{{w_fin_city}}"><span>From the city and the Consorcio<b>{{fin_city_year}} M EUR</b></span><i></i></li>
-        <li data-b="6" class="key"><span><u><em style="--k:#9A9384"></em>Debt peaks in {{fin_peak_year}}, cleared by {{fin_end}}</u><b>{{fin_peak}} M EUR</b></span></li>
+        <li data-b="1" data-u="2" class="three" style="--a:{{w_fin_a}};--b:100%"><span>{{p32_capex}} M EUR<b>in two halves</b></span><i></i></li>
+        <li data-b="1" data-u="2" class="key"><span><u><em style="--k:#9A9384"></em>What EMT would spend anyway</u><b>{{fin_anyway}} M EUR</b></span></li>
+        <li data-b="2" data-u="2" class="key"><span><u><em style="--k:var(--accent,#1F8A4C)"></em>The extra for electric, borrowed</u><b>{{fin_extra}} M EUR</b></span></li>
+        <li data-b="3" style="--w:100%"><span>From cheaper running, a year<b>{{fin_saving}} M EUR</b></span><i></i></li>
+        <li data-b="4" class="gas" style="--w:{{w_fin_city}}"><span>From the city and the authority, a year<b>{{fin_city_year}} M EUR</b></span><i></i></li>
+        <li data-b="4" class="key"><span><u><em style="--k:#9A9384"></em>Most owed, in {{fin_peak_year}}; all repaid by {{fin_end}}</u><b>{{fin_peak}} M EUR</b></span></li>
       </ul>
       <p class="src">How we got it: the ledger of NB2b run at {{best_rate}} buses a year (path_2032.py), proved on today's pace · limits: its CO2 is interpolated, its works and grid are timed as in the {{s1_full_year}} scenario · running costs and the financing: client_questions.py, sourced prices, maintenance from one study · the extra is borrowed as it is spent, over {{fin_years}} years at {{fin_rate}} % · the savings are at EMT's published km · {{s1_full_year}} avoids {{s1_kt}} thousand tonnes at {{s1_eur_t}} EUR a tonne</p>
     </article>
     <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
       <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a bad day?</h2>
-      <p class="beat">{{register_n}} assumptions, written down. Each one tested or decided.</p>
-      <p class="beat">Three tests failed. Each one changed the plan.</p>
-      <p class="beat" data-hour="15">A hot day takes {{hot_loss}} % of the range: {{hot_short}} of {{duties_n}} buses fall short.</p>
-      <p class="beat">The fix: a midday top-up, a summer re-cut, and a battery sized for the worst day.</p>
-      <p class="beat" data-hour="26">If the depots lose power for a night, up to {{night_run}} % of the next day's trips still run.</p>
-      <p class="beat" data-hour="10">A grid connection takes about {{grid_years}} years. Ask for all three in {{first_year}}.</p>
-      <p class="beat">Deliveries slip to {{slow_rate}} a year: {{slow_year}}, still EMT's own target.</p>
-      <p class="beat">The one to watch is bus life. If EMT keeps buses {{life_long}} years, not {{life_used}}, the slower path becomes cheaper.</p>
+      <p class="beat">How sure are we? These numbers rest on {{register_n}} assumptions: which day stands for the year, how much power each depot has, how long a bus lasts.</p>
+      <p class="beat">We wrote them all down and tested them. Three were wrong.</p>
+      <p class="beat">We had ignored the drive between the depot and the line. Counting it made more buses run out, which is why we rearranged the timetable.</p>
+      <p class="beat">We had assumed solar panels on the depot roofs could supply the missing power. They cannot, which is why the grid request stays.</p>
+      <p class="beat">And one line's bus size came from Wikipedia, so we treat that line as uncertain.</p>
+      <p class="beat" data-hour="15">We also tested a very hot day: air conditioning uses {{hot_loss}} % of the battery, so {{hot_short}} of {{duties_n}} buses would need a recharge at midday.</p>
+      <p class="beat">What matters most is bus life. We assumed {{life_used}} years; if EMT keeps buses {{life_long}} years, going slowly becomes cheaper.</p>
       <ul class="ticks">
-        <li data-b="0" data-u="0">{{m19_pass}} cross-checks between the four files pass</li>
-        <li data-b="1" data-u="1" class="no">The drive to the depot, left out. So we re-cut the trips</li>
-        <li data-b="1" data-u="1" class="no">Solar, taken as enough. So the grid request stays</li>
-        <li data-b="1" data-u="1" class="no">One line's bus size, on weak evidence. The result moves 1 %</li>
+        <li data-b="0" data-u="1">{{m19_pass}} cross-checks between the four files pass</li>
+        <li data-b="2" data-u="4" class="no">The drive to the depot, left out</li>
+        <li data-b="3" data-u="4" class="no">Rooftop solar, taken as enough</li>
+        <li data-b="4" data-u="4" class="no">One line's bus size, from Wikipedia</li>
       </ul>
       <ul class="bars">
-        <li data-b="2" data-u="3" style="--w:{{w_hot_ok}}"><span>A normal day<b>{{short_after}} buses short</b></span><i></i></li>
-        <li data-b="2" data-u="3" class="gas" style="--w:{{w_hot}}"><span>A hot day<b>{{hot_short}} short</b></span><i></i></li>
-        <li data-b="2" data-u="3" class="gas" style="--w:100%"><span>A hot day, on a ten-year-old battery<b>{{hot_old_short}} short</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:100%"><span>A normal morning<b>100 % of trips</b></span><i></i></li>
-        <li data-b="4" data-u="4" style="--w:{{w_night_2028}}"><span>After a dark night in {{mid_year}}, gas buses still running<b>{{night_2028}} %</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="gas" style="--w:{{w_night}}"><span>After a dark night, all electric<b>{{night_run}} %</b></span><i></i></li>
+        <li data-b="5" data-u="5" style="--w:{{w_hot_ok}}"><span>A normal day<b>{{short_after}} buses short</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="gas" style="--w:{{w_hot}}"><span>A very hot day<b>{{hot_short}} need a midday recharge</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>A very hot day, on a ten-year-old battery<b>{{hot_old_short}}</b></span><i></i></li>
+        <li data-b="6" class="grey" style="--w:{{w_life}}"><span>Today's pace, buses kept {{life_long}} years<b>{{s0_capex_long}} M EUR</b></span><i></i></li>
+        <li data-b="6" class="gas" style="--w:100%"><span>{{s1_full_year}}, buses kept {{life_long}} years<b>{{s1_capex_long}} M EUR</b></span><i></i></li>
       </ul>
-      <ul class="bars">
-        <li data-b="7" class="grey" style="--w:{{w_life}}"><span>Today's pace, buses kept {{life_long}} years<b>{{s0_capex_long}} M EUR</b></span><i></i></li>
-        <li data-b="7" class="gas" style="--w:100%"><span>{{s1_full_year}}, buses kept {{life_long}} years<b>{{s1_capex_long}} M EUR</b></span><i></i></li>
-      </ul>
-      <ol class="steps">
-        <li data-b="5" data-u="5">{{grid_1}}</li>
-        <li data-b="5" data-u="5">{{grid_2}}</li>
-        <li data-b="5" data-u="5">{{grid_3}}</li>
-      </ol>
       <p class="src">How we got it: NB4, sections 1 and 2; the assumptions register; the test tables of the notebooks · the bad days: client_questions.py · hot day: one modelled study for Valencia · old battery: {{soh}} % of capacity, one maker's warranty · dark night: each bus keeps what its day left, {{spares}} spare buses are full, any bus can take any duty of its size, so it is an upper bound · a hot-day top-up is {{topup_min}} minutes of charging on average · the grid time is an assumption: the one study that covers Spain says "multiple years"</p>
     </article>
     <article id="ch-6" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 5 · Benchmark</p>
       <h2>Does the method travel?</h2>
-      <p class="beat">The method is three steps: lines, depots, cost.</p>
-      <p class="beat" data-peers="1">Step one needs only a timetable. We ran it on {{peer_run_cities}}.</p>
-      <p class="beat">Brussels: {{brux_lines_ok}} of {{brux_lines}} lines last the day on a night charge.</p>
-      <p class="beat">Steps two and three need the city's own data: {{recipe_city}} of {{recipe_n}} inputs. A second city is a data request, not a new model.</p>
+      <p class="beat">The same method works for other cities.</p>
+      <p class="beat" data-peers="1">We ran its first step on {{peer_run_cities}}, using only their public timetables.</p>
       <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv · only the timetable step ran on the other cities; the recipe of {{recipe_n}} inputs says what the depot and cost steps need; the other {{recipe_fixed}} never change · target years: {{targets}}</p>
     </article>
     <article id="ch-7" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
       <h2>What EMT does on Monday</h2>
-      <p class="beat">Monday. Request {{grid_mw}} MW at {{critical_list}}: {{grid_meur}} M EUR.</p>
-      <p class="beat">Tender {{best_rate}} electric buses a year, with the battery sized for the worst day.</p>
-      <p class="beat">Run managed charging from the first converted depot.</p>
-      <p class="beat">Re-cut the timetable with the {{extra_buses}} reserve buses.</p>
-      <p class="beat">Open the loan talks, and ask the city and the Consorcio for {{fin_city_year}} M EUR a year.</p>
+      <p class="beat">On Monday, EMT should do five things. First, request the extra {{grid_mw}} MW for the three depots.</p>
+      <p class="beat">Launch a tender for {{best_rate}} electric buses a year.</p>
+      <p class="beat">Switch on the charging software at the first converted depot.</p>
+      <p class="beat">Rearrange the timetable with the {{extra_buses}} spare buses.</p>
+      <p class="beat">And open loan talks, with the City Council and the transport authority at the table.</p>
       <ol class="steps">
         <li data-b="0">The grid: {{critical_list}}</li>
         <li data-b="1">The buses: {{best_rate}} a year</li>
-        <li data-b="2">The software: managed charging</li>
-        <li data-b="3">The timetable: the re-cut</li>
-        <li data-b="4">The money: a loan, the city and the Consorcio</li>
+        <li data-b="2">The software: charging spread over the night</li>
+        <li data-b="3">The timetable: rearranged</li>
+        <li data-b="4">The money: the loan talks</li>
       </ol>
     </article>
     <article id="ch-8" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
       <p class="eyebrow">The answer</p>
       <h2>Zero-emission by {{credible_year}}</h2>
-      <p class="beat">Zero-emission by {{credible_year}}.</p>
+      <p class="beat">Then Madrid's last gas bus leaves in {{credible_year}}.</p>
       <p class="beat" data-level="city" data-explore="1">Your turn.</p>
       <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
     </article>
@@ -496,27 +478,41 @@ details.more>p{margin-top:6px}
       <p class="eyebrow">If you ask</p>
       <h2>The questions behind the numbers</h2>
       <p class="beat">The questions you may ask.</p>
-      <p class="beat">Is the CO2 figure fair? It is on the low side.</p>
-      <p class="beat">It counts the tailpipe only. The gas supply chain adds {{gas_chain_pct}} %; making batteries takes some back.</p>
-      <p class="beat">Cleaner air? It will matter more: from {{s1_full_year}} the NO2 limit halves, and Madrid is above it.</p>
-      <p class="beat">The battery? Guaranteed {{warranty}} years of a {{life_used}}-year life. A new one costs up to {{pack_keur}} k EUR, after {{last_year}}.</p>
+      <p class="beat">Does electric pay for itself? Not fully: over its life, a bus saves {{premium_pct}} % of what it costs extra.</p>
+      <p class="beat">Is the cash a problem? Yes: the highest year is {{peak_times}} times what EMT invested in {{base_year}}. That is why the plan needs a loan.</p>
+      <p class="beat" data-hour="26">What if the depots lose power for a night? Up to {{night_run}} % of the next day's trips still run.</p>
+      <p class="beat" data-hour="12">How long does the grid take? About {{grid_years}} years, so all three requests go in {{first_year}}.</p>
+      <p class="beat">Is the CO2 figure fair? It is on the low side: it counts the tailpipe only.</p>
+      <p class="beat">Cleaner air? From {{s1_full_year}} the legal NO2 limit halves, and Madrid is above it.</p>
+      <p class="beat">The battery? Guaranteed {{warranty}} years of a {{life_used}}-year life. A new one costs up to {{pack_keur}} k EUR.</p>
       <p class="beat">If electricity gets dearer? It must rise {{el_breakeven}} % before energy stops being cheaper than gas.</p>
       <p class="beat">Why not grants? They are small or closed. That is why the loan carries the plan.</p>
-      <p class="beat">And the blackout of {{base_year}}? EMT's buses carried {{blackout_trips}} million people that day, a record.</p>
+      <p class="beat">The blackout of {{base_year}}? EMT's buses carried {{blackout_trips}} million people that day, a record.</p>
       <p class="beat">Not covered: staff training, the gas stations written off. Old gas buses sell for almost nothing.</p>
       <ul class="bars">
-        <li data-b="1" data-u="2" class="grey" style="--w:{{w_reported}}"><span>CO2 avoided, as reported<b>{{p32_kt}} kt</b></span><i></i></li>
-        <li data-b="1" data-u="2" style="--w:100%"><span>With the gas chain and the batteries<b>{{both_low}} to {{both_high}} kt</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="grey" style="--w:100%"><span>NO2 limit today<b>{{no2_limit}}</b></span><i></i></li>
-        <li data-b="3" data-u="3" style="--w:{{w_no2_2030}}"><span>NO2 limit from {{s1_full_year}}<b>{{no2_2030}}</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="gas" style="--w:{{w_no2}}"><span>Madrid's highest station, {{base_year}}<b>{{no2_high}}</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:100%"><span>Bus life<b>{{life_used}} years</b></span><i></i></li>
-        <li data-b="4" data-u="4" style="--w:{{w_warranty}}"><span>Battery warranty<b>{{warranty}} years</b></span><i></i></li>
-        <li data-b="5" data-u="5" style="--w:{{w_el_now}}"><span>Electricity today<b>{{el_now}} EUR per MWh</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>Where energy stops being cheaper<b>{{el_even}} EUR per MWh</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="grey" style="--w:{{w_scf}}"><span>Draft Social Climate Plan, all Spain's city buses, to 2032<b>{{scf_meur}} M EUR</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="gas" style="--w:100%"><span>The extra cost of going electric, EMT alone<b>{{fin_extra}} M EUR</b></span><i></i></li>
+        <li data-b="1" data-u="1" class="two" style="--w:{{w_premium}}"><span>Extra price of an electric bus: {{premium_keur}} k EUR<b>saved back: {{life_saving_keur}} k EUR</b></span><i></i></li>
+        <li data-b="2" data-u="2" class="grey" style="--w:{{w_inv}}"><span>EMT invested in {{base_year}}<b>{{inv_2025}} M EUR</b></span><i></i></li>
+        <li data-b="2" data-u="2" class="gas" style="--w:100%"><span>Highest year of the plan<b>{{p32_peak}} M EUR</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="grey" style="--w:100%"><span>A normal morning<b>100 % of trips</b></span><i></i></li>
+        <li data-b="3" data-u="3" style="--w:{{w_night_2028}}"><span>After a dark night in {{mid_year}}, gas buses still running<b>{{night_2028}} %</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="gas" style="--w:{{w_night}}"><span>After a dark night, all electric<b>{{night_run}} %</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="grey" style="--w:{{w_reported}}"><span>CO2 avoided, as reported<b>{{p32_kt}} kt</b></span><i></i></li>
+        <li data-b="5" data-u="5" style="--w:100%"><span>With the gas supply chain and the batteries<b>{{both_low}} to {{both_high}} kt</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="grey" style="--w:100%"><span>NO2 limit today<b>{{no2_limit}}</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:{{w_no2_2030}}"><span>NO2 limit from {{s1_full_year}}<b>{{no2_2030}}</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="gas" style="--w:{{w_no2}}"><span>Madrid's highest station, {{base_year}}<b>{{no2_high}}</b></span><i></i></li>
+        <li data-b="7" data-u="7" class="grey" style="--w:100%"><span>Bus life<b>{{life_used}} years</b></span><i></i></li>
+        <li data-b="7" data-u="7" style="--w:{{w_warranty}}"><span>Battery warranty<b>{{warranty}} years</b></span><i></i></li>
+        <li data-b="8" data-u="8" style="--w:{{w_el_now}}"><span>Electricity today<b>{{el_now}} EUR per MWh</b></span><i></i></li>
+        <li data-b="8" data-u="8" class="gas" style="--w:100%"><span>Where energy stops being cheaper<b>{{el_even}} EUR per MWh</b></span><i></i></li>
+        <li data-b="9" data-u="9" class="grey" style="--w:{{w_scf}}"><span>Draft Social Climate Plan, all Spain's city buses, to 2032<b>{{scf_meur}} M EUR</b></span><i></i></li>
+        <li data-b="9" data-u="9" class="gas" style="--w:100%"><span>The extra cost of going electric, EMT alone<b>{{fin_extra}} M EUR</b></span><i></i></li>
       </ul>
+      <ol class="steps">
+        <li data-b="4" data-u="4">{{grid_1}}</li>
+        <li data-b="4" data-u="4">{{grid_2}}</li>
+        <li data-b="4" data-u="4">{{grid_3}}</li>
+      </ol>
       <p class="src">How we got it: client_questions.py on sourced inputs (client_questions_inputs.csv) · the gas chain is the EU default for CNG, battery making is IVL's range, NO2 is Madrid's own report and Directive (EU) 2024/2881 · prices and maintenance are proxies · per-bus figures use EMT's published km · the blackout figure is press reporting the Mayor</p>
     </article>
   </div>

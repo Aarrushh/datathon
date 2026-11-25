@@ -38,7 +38,8 @@ What to say on each is in `pitch_outline.md`.
 - Say the number and its reason in the same sentence. Never a count on its own.
 - Say plainly that 2030 would avoid more CO2, and that it cannot be delivered. Do not let the audience find it.
 - Say the answer first and last: the year, and the five actions.
-- One sentence per step. Say it, let the picture move, then press.
+- One step on the page for each line of the notes, in the same order. Say the line, let the picture move, then press.
+- Kept for questions, with their pictures in the last chapter: the payback, the cash peak, a night without grid, the grid time, the CO2 figure, air, the battery, prices, grants.
 - Say the limits when you show the cost, once, without apology: The 2032 path uses the ledger of NB2b at 382 buses a year; its CO2 is interpolated and its depot works and grid are timed as in the 2030 scenario.
 
 ## If something fails

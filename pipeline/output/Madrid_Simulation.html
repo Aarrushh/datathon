@@ -341,48 +341,50 @@ details.more>p{margin-top:6px}
     <article id="ch-0" data-title="" data-level="bus" data-year="conv" data-hour="9" data-play="day" data-dist="85" data-el="0.52">
       <p class="eyebrow">IE Sustainability Datathon · the Kearney challenge for EMT Madrid</p>
       <h1>One bus, one depot, one city</h1>
-      <p class="beat">One bus.</p>
-      <p class="beat" data-dist="900" data-el="0.6">On its real timetable.</p>
-      <p class="beat" data-level="city" data-year="first" data-hour="10">2,210 buses. 234 lines. 5 depots.</p>
-      <p class="beat">All zero-emission by 2030? On paper, yes.</p>
-      <p class="beat">Every path costs about 1,395 M EUR. So the question is how soon.</p>
-      <p class="beat">Sooner avoids more CO2.</p>
-      <p class="beat">But 2030 needs 483 new buses in one year. EMT's best year is 382.</p>
-      <p class="beat">Our answer: 2032. A year before EMT's own target, at the cost of going slower.</p>
+      <p class="beat">This is one bus in Madrid.</p>
+      <p class="beat" data-dist="900" data-el="0.6">It is driving its real timetable.</p>
+      <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs 2,210 of them, on 234 lines, from 5 depots. Most burn gas.</p>
+      <p class="beat">Can every one be zero-emission by 2030?</p>
+      <p class="beat">We compared three paths: finish in 2030, finish in 2032, or keep today's pace and finish in 2035.</p>
+      <p class="beat">All three cost about 1,395 M EUR: every gas bus has to be replaced once in ten years on any path.</p>
+      <p class="beat">So money does not decide. CO2 does: the sooner the gas buses go, the more is avoided.</p>
+      <p class="beat">But 2030 cannot be delivered: it needs 483 new buses in one year, and the most EMT has received is 382.</p>
+      <p class="beat">At 382 a year, the last gas bus leaves in 2032. That is our recommendation.</p>
       <ul class="bars">
-        <li data-b="5" data-u="5" style="--w:100%"><span>2030<b>843 kt of CO2 avoided</b></span><i></i></li>
-        <li data-b="5" data-u="5" style="--w:89%"><span>2032<b>746 kt</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="grey" style="--w:67%"><span>Today's pace<b>564 kt</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
-        <li data-b="6" data-u="6" style="--w:79%"><span>EMT's best year<b>382 buses</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:100%"><span>2030<b>843 kt of CO2 avoided</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:89%"><span>2032<b>746 kt</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="grey" style="--w:67%"><span>Today's pace<b>564 kt</b></span><i></i></li>
+        <li data-b="7" data-u="7" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
+        <li data-b="7" data-u="7" style="--w:79%"><span>The most EMT has received<b>382 buses</b></span><i></i></li>
       </ul>
     </article>
     <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="9" data-play="day" hidden>
       <p class="eyebrow">Question 1 of 5 · Lines</p>
       <h2>How hard does each bus work?</h2>
-      <p class="beat">We replayed every bus through a real weekday.</p>
+      <p class="beat">The first worry with electric buses is range. So we followed every bus through a normal weekday.</p>
       <p class="beat" data-case="out" data-hour="13" data-dist="120" data-el="0.52">Line 88, bus 1: 338 km to drive. Its battery lasts 300 km.</p>
-      <p class="beat" data-hour="out" data-dist="200" data-el="0.55">It stops. 93 of 2,098 buses run out like this.</p>
-      <p class="beat" data-case="recut" data-hour="handover" data-dist="230">The fix is the schedule: a reserve bus drives 6 of its trips.</p>
-      <p class="beat" data-hour="out" data-dist="200">Same minute, re-cut: 292 km, and still driving.</p>
-      <p class="beat">17 reserve buses EMT already owns fix all 93. On a normal day, range is not the limit.</p>
+      <p class="beat" data-hour="out" data-dist="200" data-el="0.55">So in the evening it stops. 93 of 2,098 electric buses would do the same.</p>
+      <p class="beat" data-case="recut" data-hour="handover" data-dist="230">The fix is not a bigger battery. A spare bus takes over 6 of its trips.</p>
+      <p class="beat" data-hour="out" data-dist="200">Same minute, with the timetable rearranged: 292 km, and still driving.</p>
+      <p class="beat">EMT already owns the 17 spare buses this needs. On a normal day, range is not the problem.</p>
       <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv, duties_deadhead.csv, duties_recut.csv · line 88, bus 1: 338 km as timetabled, 292 km after the re-cut, range 300 km; the reserve bus drives 103 km · the battery bar falls with the km driven against the range</p>
     </article>
     <article id="ch-2" data-title="The depots" data-level="city" data-year="full" data-hour="25" data-play="off" data-power="now" hidden>
       <p class="eyebrow">Question 2 of 5 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
-      <p class="beat">Power is the limit: EMT has 30.9 MW contracted at its depots today.</p>
-      <p class="beat" data-power="all">If every bus plugs in when it gets home: 200 MW.</p>
-      <p class="beat" data-power="managed">Spread the charging over the night: 71 MW. Software saves 129 MW.</p>
-      <p class="beat">3 depots still cannot reach it: Fuencarral, Entrevías, Sanchinarro.</p>
-      <p class="beat" data-power="after">Reinforce those 3: 25.6 MW for 3.8 M EUR. Cheap, but slow: request it first.</p>
+      <p class="beat">The real problem is electricity at the depots, where the buses charge at night.</p>
+      <p class="beat">Today the depots are connected for 30.9 MW.</p>
+      <p class="beat" data-power="all">If every bus began charging the moment it got home, they would need 200 MW.</p>
+      <p class="beat" data-power="managed">Software that spreads the charging across the night brings that down to 71 MW.</p>
+      <p class="beat">Even so, 3 depots fall short: Fuencarral, Entrevías, Sanchinarro.</p>
+      <p class="beat" data-power="after">They need 25.6 MW more. It costs only 3.8 M EUR, but a grid connection takes years: request it first.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots; La Elipa's connection is its planned substation · charging from 23:00 to 06:00 on 100 kW chargers · Fuencarral, Entrevías, Sanchinarro</p>
     </article>
     <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and when?</h2>
-      <p class="beat">One depot at a time, Carabanchel first. Every bus stays in service.</p>
-      <p class="beat" data-year="full" data-hour="12" data-play="day">Replace 382 gas buses a year, the pace EMT has already managed.</p>
+      <p class="beat">The plan converts one depot at a time, starting with Carabanchel. No bus is taken out of service during the works.</p>
+      <p class="beat" data-year="full" data-hour="12" data-play="day">Each year EMT replaces 382 gas buses with electric ones, a pace it has already managed.</p>
       <p class="beat">The last gas bus leaves in 2032.</p>
       <ol class="steps">
         <li data-b="0">Carabanchel · 2027</li>
@@ -396,99 +398,79 @@ details.more>p{margin-top:6px}
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">The cost of the 2032 path, and how to pay for it</p>
       <h2>What it costs, and who pays</h2>
-      <p class="beat">1,395 M EUR over ten years.</p>
-      <p class="beat">Same cost on every path. Ours buys more: 1,869 EUR a tonne of CO2, against 2,475 at today's pace.</p>
-      <p class="beat">It also runs cheaper: 85 M EUR a year today, 44 once all electric.</p>
-      <p class="beat">Does electric pay for itself? Not fully: savings repay 72 % of each bus's extra price.</p>
-      <p class="beat">The hard part is the cash: the highest year is 5.3 times what EMT invested in 2025.</p>
-      <p class="beat">Gas buses would cost 688 M EUR anyway. The extra 707 is borrowed.</p>
-      <p class="beat">Savings repay 34 M EUR a year. The city and the Consorcio add 23: 4.5 cents a trip.</p>
+      <p class="beat">The plan costs 1,395 M EUR over ten years.</p>
+      <p class="beat">About half, 688 M EUR, EMT would spend anyway: its old gas buses must be replaced with something.</p>
+      <p class="beat">The other half, 707 M EUR, is the extra cost of choosing electric. We propose that EMT borrows it.</p>
+      <p class="beat">Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about 34 M EUR a year.</p>
+      <p class="beat">The rest, 23 M EUR a year, would come from the City Council and the regional transport authority: 4.5 cents per bus trip.</p>
       <ul class="ticks plain">
-        <li data-b="0" data-u="1">Buses 1,254 M EUR</li>
-        <li data-b="0" data-u="1">Depot works 69 M EUR</li>
-        <li data-b="0" data-u="1">Chargers 68 M EUR</li>
-        <li data-b="0" data-u="1">Grid 3.8 M EUR</li>
+        <li data-b="0" data-u="0">Buses 1,254 M EUR</li>
+        <li data-b="0" data-u="0">Depot works 69 M EUR</li>
+        <li data-b="0" data-u="0">Chargers 68 M EUR</li>
+        <li data-b="0" data-u="0">Grid 3.8 M EUR</li>
       </ul>
       <ul class="bars">
-        <li data-b="2" data-u="2" class="gas" style="--w:100%"><span>Today's fleet, energy and maintenance<b>85 M EUR a year</b></span><i></i></li>
-        <li data-b="2" data-u="2" style="--w:52%"><span>All electric<b>44 M EUR a year</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="two" style="--w:72%"><span>Extra price of an electric bus: 324 k EUR<b>repaid: 234 k EUR</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:19%"><span>EMT invested in 2025<b>52.7 M EUR</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="gas" style="--w:100%"><span>Highest year of the plan<b>282 M EUR</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="three" style="--a:49%;--b:100%"><span>1,395 M EUR<b>in two parts</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="key"><span><u><em style="--k:#9A9384"></em>What gas buses would cost anyway</u><b>688 M EUR</b></span></li>
-        <li data-b="5" data-u="5" class="key"><span><u><em style="--k:var(--accent,#1F8A4C)"></em>The extra for electric, borrowed</u><b>707 M EUR</b></span></li>
-        <li data-b="6" style="--w:100%"><span>From the savings, a year<b>34 M EUR</b></span><i></i></li>
-        <li data-b="6" class="gas" style="--w:67%"><span>From the city and the Consorcio<b>23 M EUR</b></span><i></i></li>
-        <li data-b="6" class="key"><span><u><em style="--k:#9A9384"></em>Debt peaks in 2031, cleared by 2042</u><b>416 M EUR</b></span></li>
+        <li data-b="1" data-u="2" class="three" style="--a:49%;--b:100%"><span>1,395 M EUR<b>in two halves</b></span><i></i></li>
+        <li data-b="1" data-u="2" class="key"><span><u><em style="--k:#9A9384"></em>What EMT would spend anyway</u><b>688 M EUR</b></span></li>
+        <li data-b="2" data-u="2" class="key"><span><u><em style="--k:var(--accent,#1F8A4C)"></em>The extra for electric, borrowed</u><b>707 M EUR</b></span></li>
+        <li data-b="3" style="--w:100%"><span>From cheaper running, a year<b>34 M EUR</b></span><i></i></li>
+        <li data-b="4" class="gas" style="--w:67%"><span>From the city and the authority, a year<b>23 M EUR</b></span><i></i></li>
+        <li data-b="4" class="key"><span><u><em style="--k:#9A9384"></em>Most owed, in 2031; all repaid by 2042</u><b>416 M EUR</b></span></li>
       </ul>
       <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · running costs and the financing: client_questions.py, sourced prices, maintenance from one study · the extra is borrowed as it is spent, over 15 years at 4 % · the savings are at EMT's published km · 2030 avoids 843 thousand tonnes at 1,654 EUR a tonne</p>
     </article>
     <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
       <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a bad day?</h2>
-      <p class="beat">200 assumptions, written down. Each one tested or decided.</p>
-      <p class="beat">Three tests failed. Each one changed the plan.</p>
-      <p class="beat" data-hour="15">A hot day takes 20 % of the range: 312 of 2,123 buses fall short.</p>
-      <p class="beat">The fix: a midday top-up, a summer re-cut, and a battery sized for the worst day.</p>
-      <p class="beat" data-hour="26">If the depots lose power for a night, up to 66 % of the next day's trips still run.</p>
-      <p class="beat" data-hour="10">A grid connection takes about 2 years. Ask for all three in 2026.</p>
-      <p class="beat">Deliveries slip to 300 a year: 2033, still EMT's own target.</p>
-      <p class="beat">The one to watch is bus life. If EMT keeps buses 15 years, not 12, the slower path becomes cheaper.</p>
+      <p class="beat">How sure are we? These numbers rest on 200 assumptions: which day stands for the year, how much power each depot has, how long a bus lasts.</p>
+      <p class="beat">We wrote them all down and tested them. Three were wrong.</p>
+      <p class="beat">We had ignored the drive between the depot and the line. Counting it made more buses run out, which is why we rearranged the timetable.</p>
+      <p class="beat">We had assumed solar panels on the depot roofs could supply the missing power. They cannot, which is why the grid request stays.</p>
+      <p class="beat">And one line's bus size came from Wikipedia, so we treat that line as uncertain.</p>
+      <p class="beat" data-hour="15">We also tested a very hot day: air conditioning uses 20 % of the battery, so 312 of 2,123 buses would need a recharge at midday.</p>
+      <p class="beat">What matters most is bus life. We assumed 12 years; if EMT keeps buses 15 years, going slowly becomes cheaper.</p>
       <ul class="ticks">
-        <li data-b="0" data-u="0">81 cross-checks between the four files pass</li>
-        <li data-b="1" data-u="1" class="no">The drive to the depot, left out. So we re-cut the trips</li>
-        <li data-b="1" data-u="1" class="no">Solar, taken as enough. So the grid request stays</li>
-        <li data-b="1" data-u="1" class="no">One line's bus size, on weak evidence. The result moves 1 %</li>
+        <li data-b="0" data-u="1">81 cross-checks between the four files pass</li>
+        <li data-b="2" data-u="4" class="no">The drive to the depot, left out</li>
+        <li data-b="3" data-u="4" class="no">Rooftop solar, taken as enough</li>
+        <li data-b="4" data-u="4" class="no">One line's bus size, from Wikipedia</li>
       </ul>
       <ul class="bars">
-        <li data-b="2" data-u="3" style="--w:1%"><span>A normal day<b>0 buses short</b></span><i></i></li>
-        <li data-b="2" data-u="3" class="gas" style="--w:41%"><span>A hot day<b>312 short</b></span><i></i></li>
-        <li data-b="2" data-u="3" class="gas" style="--w:100%"><span>A hot day, on a ten-year-old battery<b>757 short</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:100%"><span>A normal morning<b>100 % of trips</b></span><i></i></li>
-        <li data-b="4" data-u="4" style="--w:85%"><span>After a dark night in 2028, gas buses still running<b>85 %</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="gas" style="--w:66%"><span>After a dark night, all electric<b>66 %</b></span><i></i></li>
+        <li data-b="5" data-u="5" style="--w:1%"><span>A normal day<b>0 buses short</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="gas" style="--w:41%"><span>A very hot day<b>312 need a midday recharge</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>A very hot day, on a ten-year-old battery<b>757</b></span><i></i></li>
+        <li data-b="6" class="grey" style="--w:73%"><span>Today's pace, buses kept 15 years<b>924 M EUR</b></span><i></i></li>
+        <li data-b="6" class="gas" style="--w:100%"><span>2030, buses kept 15 years<b>1,273 M EUR</b></span><i></i></li>
       </ul>
-      <ul class="bars">
-        <li data-b="7" class="grey" style="--w:73%"><span>Today's pace, buses kept 15 years<b>924 M EUR</b></span><i></i></li>
-        <li data-b="7" class="gas" style="--w:100%"><span>2030, buses kept 15 years<b>1,273 M EUR</b></span><i></i></li>
-      </ul>
-      <ol class="steps">
-        <li data-b="5" data-u="5">Sanchinarro: no time to spare</li>
-        <li data-b="5" data-u="5">Fuencarral: 2 years to spare</li>
-        <li data-b="5" data-u="5">Entrevías: 3 years to spare</li>
-      </ol>
       <p class="src">How we got it: NB4, sections 1 and 2; the assumptions register; the test tables of the notebooks · the bad days: client_questions.py · hot day: one modelled study for Valencia · old battery: 80 % of capacity, one maker's warranty · dark night: each bus keeps what its day left, 87 spare buses are full, any bus can take any duty of its size, so it is an upper bound · a hot-day top-up is 27 minutes of charging on average · the grid time is an assumption: the one study that covers Spain says "multiple years"</p>
     </article>
     <article id="ch-6" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 5 · Benchmark</p>
       <h2>Does the method travel?</h2>
-      <p class="beat">The method is three steps: lines, depots, cost.</p>
-      <p class="beat" data-peers="1">Step one needs only a timetable. We ran it on Helsinki, Berlin, Brussels, Paris.</p>
-      <p class="beat">Brussels: 53 of 53 lines last the day on a night charge.</p>
-      <p class="beat">Steps two and three need the city's own data: 94 of 121 inputs. A second city is a data request, not a new model.</p>
+      <p class="beat">The same method works for other cities.</p>
+      <p class="beat" data-peers="1">We ran its first step on Helsinki, Berlin, Brussels, Paris, using only their public timetables.</p>
       <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv · only the timetable step ran on the other cities; the recipe of 121 inputs says what the depot and cost steps need; the other 27 never change · target years: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target</p>
     </article>
     <article id="ch-7" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
       <h2>What EMT does on Monday</h2>
-      <p class="beat">Monday. Request 25.6 MW at Fuencarral, Entrevías, Sanchinarro: 3.8 M EUR.</p>
-      <p class="beat">Tender 382 electric buses a year, with the battery sized for the worst day.</p>
-      <p class="beat">Run managed charging from the first converted depot.</p>
-      <p class="beat">Re-cut the timetable with the 17 reserve buses.</p>
-      <p class="beat">Open the loan talks, and ask the city and the Consorcio for 23 M EUR a year.</p>
+      <p class="beat">On Monday, EMT should do five things. First, request the extra 25.6 MW for the three depots.</p>
+      <p class="beat">Launch a tender for 382 electric buses a year.</p>
+      <p class="beat">Switch on the charging software at the first converted depot.</p>
+      <p class="beat">Rearrange the timetable with the 17 spare buses.</p>
+      <p class="beat">And open loan talks, with the City Council and the transport authority at the table.</p>
       <ol class="steps">
         <li data-b="0">The grid: Fuencarral, Entrevías, Sanchinarro</li>
         <li data-b="1">The buses: 382 a year</li>
-        <li data-b="2">The software: managed charging</li>
-        <li data-b="3">The timetable: the re-cut</li>
-        <li data-b="4">The money: a loan, the city and the Consorcio</li>
+        <li data-b="2">The software: charging spread over the night</li>
+        <li data-b="3">The timetable: rearranged</li>
+        <li data-b="4">The money: the loan talks</li>
       </ol>
     </article>
     <article id="ch-8" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
       <p class="eyebrow">The answer</p>
       <h2>Zero-emission by 2032</h2>
-      <p class="beat">Zero-emission by 2032.</p>
+      <p class="beat">Then Madrid's last gas bus leaves in 2032.</p>
       <p class="beat" data-level="city" data-explore="1">Your turn.</p>
       <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
     </article>
@@ -496,27 +478,41 @@ details.more>p{margin-top:6px}
       <p class="eyebrow">If you ask</p>
       <h2>The questions behind the numbers</h2>
       <p class="beat">The questions you may ask.</p>
-      <p class="beat">Is the CO2 figure fair? It is on the low side.</p>
-      <p class="beat">It counts the tailpipe only. The gas supply chain adds 20 %; making batteries takes some back.</p>
-      <p class="beat">Cleaner air? It will matter more: from 2030 the NO2 limit halves, and Madrid is above it.</p>
-      <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR, after 2035.</p>
+      <p class="beat">Does electric pay for itself? Not fully: over its life, a bus saves 72 % of what it costs extra.</p>
+      <p class="beat">Is the cash a problem? Yes: the highest year is 5.3 times what EMT invested in 2025. That is why the plan needs a loan.</p>
+      <p class="beat" data-hour="26">What if the depots lose power for a night? Up to 66 % of the next day's trips still run.</p>
+      <p class="beat" data-hour="12">How long does the grid take? About 2 years, so all three requests go in 2026.</p>
+      <p class="beat">Is the CO2 figure fair? It is on the low side: it counts the tailpipe only.</p>
+      <p class="beat">Cleaner air? From 2030 the legal NO2 limit halves, and Madrid is above it.</p>
+      <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR.</p>
       <p class="beat">If electricity gets dearer? It must rise 53 % before energy stops being cheaper than gas.</p>
       <p class="beat">Why not grants? They are small or closed. That is why the loan carries the plan.</p>
-      <p class="beat">And the blackout of 2025? EMT's buses carried 2 million people that day, a record.</p>
+      <p class="beat">The blackout of 2025? EMT's buses carried 2 million people that day, a record.</p>
       <p class="beat">Not covered: staff training, the gas stations written off. Old gas buses sell for almost nothing.</p>
       <ul class="bars">
-        <li data-b="1" data-u="2" class="grey" style="--w:85%"><span>CO2 avoided, as reported<b>746 kt</b></span><i></i></li>
-        <li data-b="1" data-u="2" style="--w:100%"><span>With the gas chain and the batteries<b>841 to 875 kt</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="grey" style="--w:100%"><span>NO2 limit today<b>40</b></span><i></i></li>
-        <li data-b="3" data-u="3" style="--w:50%"><span>NO2 limit from 2030<b>20</b></span><i></i></li>
-        <li data-b="3" data-u="3" class="gas" style="--w:80%"><span>Madrid's highest station, 2025<b>32</b></span><i></i></li>
-        <li data-b="4" data-u="4" class="grey" style="--w:100%"><span>Bus life<b>12 years</b></span><i></i></li>
-        <li data-b="4" data-u="4" style="--w:83%"><span>Battery warranty<b>10 years</b></span><i></i></li>
-        <li data-b="5" data-u="5" style="--w:65%"><span>Electricity today<b>110 EUR per MWh</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>Where energy stops being cheaper<b>168 EUR per MWh</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="grey" style="--w:54%"><span>Draft Social Climate Plan, all Spain's city buses, to 2032<b>381 M EUR</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="gas" style="--w:100%"><span>The extra cost of going electric, EMT alone<b>707 M EUR</b></span><i></i></li>
+        <li data-b="1" data-u="1" class="two" style="--w:72%"><span>Extra price of an electric bus: 324 k EUR<b>saved back: 234 k EUR</b></span><i></i></li>
+        <li data-b="2" data-u="2" class="grey" style="--w:19%"><span>EMT invested in 2025<b>52.7 M EUR</b></span><i></i></li>
+        <li data-b="2" data-u="2" class="gas" style="--w:100%"><span>Highest year of the plan<b>282 M EUR</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="grey" style="--w:100%"><span>A normal morning<b>100 % of trips</b></span><i></i></li>
+        <li data-b="3" data-u="3" style="--w:85%"><span>After a dark night in 2028, gas buses still running<b>85 %</b></span><i></i></li>
+        <li data-b="3" data-u="3" class="gas" style="--w:66%"><span>After a dark night, all electric<b>66 %</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="grey" style="--w:85%"><span>CO2 avoided, as reported<b>746 kt</b></span><i></i></li>
+        <li data-b="5" data-u="5" style="--w:100%"><span>With the gas supply chain and the batteries<b>841 to 875 kt</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="grey" style="--w:100%"><span>NO2 limit today<b>40</b></span><i></i></li>
+        <li data-b="6" data-u="6" style="--w:50%"><span>NO2 limit from 2030<b>20</b></span><i></i></li>
+        <li data-b="6" data-u="6" class="gas" style="--w:80%"><span>Madrid's highest station, 2025<b>32</b></span><i></i></li>
+        <li data-b="7" data-u="7" class="grey" style="--w:100%"><span>Bus life<b>12 years</b></span><i></i></li>
+        <li data-b="7" data-u="7" style="--w:83%"><span>Battery warranty<b>10 years</b></span><i></i></li>
+        <li data-b="8" data-u="8" style="--w:65%"><span>Electricity today<b>110 EUR per MWh</b></span><i></i></li>
+        <li data-b="8" data-u="8" class="gas" style="--w:100%"><span>Where energy stops being cheaper<b>168 EUR per MWh</b></span><i></i></li>
+        <li data-b="9" data-u="9" class="grey" style="--w:54%"><span>Draft Social Climate Plan, all Spain's city buses, to 2032<b>381 M EUR</b></span><i></i></li>
+        <li data-b="9" data-u="9" class="gas" style="--w:100%"><span>The extra cost of going electric, EMT alone<b>707 M EUR</b></span><i></i></li>
       </ul>
+      <ol class="steps">
+        <li data-b="4" data-u="4">Sanchinarro: no time to spare</li>
+        <li data-b="4" data-u="4">Fuencarral: 2 years to spare</li>
+        <li data-b="4" data-u="4">Entrevías: 3 years to spare</li>
+      </ol>
       <p class="src">How we got it: client_questions.py on sourced inputs (client_questions_inputs.csv) · the gas chain is the EU default for CNG, battery making is IVL's range, NO2 is Madrid's own report and Directive (EU) 2024/2881 · prices and maintenance are proxies · per-bus figures use EMT's published km · the blackout figure is press reporting the Mayor</p>
     </article>
   </div>
@@ -867,7 +863,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 25 November 2026, 10:40 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 25 November 2026, 10:58 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 

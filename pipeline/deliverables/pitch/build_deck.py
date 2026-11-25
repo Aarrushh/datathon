@@ -175,12 +175,14 @@ parts = [
             f"today's pace {thousand(p_s0['co2_avoided_t'])}. Ten-year cost: {n1(p_s1['capex_meur'])}, {capex} and {n1(p_s0['capex_meur'])} M€. EMT's own target: {emt_target}."
         ),
         say=[
-            f"This is one bus in Madrid, on its real timetable. EMT runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots.",
-            f"Can all of them be zero-emission by {s1_year}? On paper, yes.",
-            f"Every path costs about {n0(p_32['capex_meur'])} M€, so cost does not choose the date. The question is how soon.",
-            f"Sooner avoids more CO2: {thousand(p_s1['co2_avoided_t'])} tonnes by {s1_year}, {thousand(p_32['co2_avoided_t'])} by {credible_year}, {thousand(p_s0['co2_avoided_t'])} at today's pace.",
-            f"But {s1_year} needs {most_in_a_year} new buses in one year, and EMT's best year is {best_rate}.",
-            f"So our answer is {credible_year}: a year before EMT's own target, at the cost of going slower.",
+            "This is one bus in Madrid, driving its real timetable.",
+            f"EMT, the city's bus company, runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots, and most burn gas.",
+            f"Can every one be zero-emission by {s1_year}?",
+            f"We compared three paths: finishing in {s1_year}, finishing in {credible_year}, and keeping the pace of the last five years, which finishes in {last_year}.",
+            f"All three cost about {n0(p_32['capex_meur'])} million euros, because every gas bus has to be replaced once in the next ten years on any path.",
+            "So money does not decide. CO2 does: the sooner the gas buses go, the more is avoided.",
+            f"But {s1_year} cannot be delivered. It needs {most_in_a_year} new buses in one year, and the most EMT has ever received in a year is {best_rate}.",
+            f"At {best_rate} a year, the last gas bus leaves in {credible_year}. That is our recommendation.",
         ],
     ),
     dict(
@@ -193,10 +195,10 @@ parts = [
             f"which uses {reserve} reserve buses EMT already owns. The page shows the km of the bus on screen against its range."
         ),
         say=[
-            "We replayed every bus through a real weekday.",
-            f"This one has more kilometres to drive than its battery lasts, so it stops. {short_before} of {duties_tt} do.",
-            "The fix is the schedule, not a bigger battery: a reserve bus takes some of its trips.",
-            f"{reserve} reserve buses that EMT already owns fix all {short_before}. On a normal day, range is not the limit.",
+            "The first worry with electric buses is range, so we followed every bus through a normal weekday of EMT's timetable.",
+            f"This one has more kilometres to drive than its battery allows, so in the evening it stops. {short_before} of {duties_tt} electric buses would do the same.",
+            "The fix is not a bigger battery. It is to rearrange the timetable so that a spare bus takes over some of the trips.",
+            f"EMT already owns the {reserve} spare buses this needs, and then no bus runs out. On a normal day, range is not the problem.",
         ],
     ),
     dict(
@@ -209,11 +211,12 @@ parts = [
             f"{n_critical} of {n_depots} depots Critical ({critical}); reinforcement {grid_mw} MW for {n1(p_32['grid_meur'])} M€."
         ),
         say=[
-            f"Power is the limit. EMT has {contracted} MW contracted at its depots today.",
-            f"If every bus plugs in when it gets home, it needs {unmanaged}.",
-            f"Software that spreads the charging over the night brings that to {managed}.",
-            f"{n_critical} depots still cannot reach it: {critical}.",
-            f"Reinforcing them is {grid_mw} MW for {n1(p_32['grid_meur'])} M€: cheap, but slow, so it is requested first.",
+            "The real problem is electricity at the depots, where the buses charge at night.",
+            f"Today the depots are connected for {contracted} megawatts.",
+            f"If every bus began charging the moment it got home, they would need {unmanaged}.",
+            f"Software that spreads the charging across the night brings that down to {managed}.",
+            f"Even so, {n_critical} depots fall short: {critical}.",
+            f"They need {grid_mw} megawatts more. That costs only {n1(p_32['grid_meur'])} million euros, but a grid connection takes years, so it must be requested first.",
         ],
     ),
     dict(
@@ -226,8 +229,8 @@ parts = [
             f"{best_rate} electric buses a year; last gas bus out in {credible_year}. All electric on our path: {depot_years}."
         ),
         say=[
-            f"Convert one depot at a time, {first_depot['depot_name']} first, with every bus kept in service.",
-            f"Replace {best_rate} gas buses a year, the pace EMT has already managed.",
+            f"The plan converts one depot at a time, starting with {first_depot['depot_name']}, and no bus is taken out of service during the works.",
+            f"Each year EMT replaces {best_rate} gas buses with electric ones, a pace it has already managed.",
             f"The last gas bus leaves in {credible_year}.",
         ],
     ),
@@ -246,13 +249,11 @@ parts = [
             f"with {a('saving_meur_a_year', P32)} M€ a year of running cost saved (at EMT's published km) and {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
         ),
         say=[
-            f"It costs {n0(p_32['capex_meur'])} M€ over ten years, mostly buses.",
-            f"Every path costs the same, but ours buys more: {n0(p_32['eur_per_t'])} € a tonne of CO2, against {n0(p_s0['eur_per_t'])} at today's pace.",
-            f"It also runs cheaper: energy and maintenance fall from {a('running_meur_year', NOW)} to {a('running_meur_year', EL)} M€ a year.",
-            f"Does electric pay for itself? Not fully: the savings repay {a('premium_covered_pct')} % of each bus's extra price.",
-            f"And the cash is the hard part: the highest year is {peak_times} times what EMT invested in 2025.",
-            f"So here is who pays. Gas buses would cost {a('renewal_anyway_meur', P32)} M€ anyway. The extra {a('borrowed_extra_meur', P32)} M€ is borrowed.",
-            f"The savings repay {a('saving_meur_a_year', P32)} M€ a year. The city and the Consorcio add {a('city_meur_a_year', P32)}: {a('city_cent_per_trip', P32, 1)} cents a trip.",
+            f"The plan costs {n0(p_32['capex_meur'])} million euros over ten years.",
+            f"About half, {a('renewal_anyway_meur', P32)} million, EMT would spend anyway, because its old gas buses must be replaced with something.",
+            f"The other half, {a('borrowed_extra_meur', P32)} million, is the extra cost of choosing electric, and we propose that EMT borrows it.",
+            f"Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about {a('saving_meur_a_year', P32)} million euros a year in energy and maintenance.",
+            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the City Council and the regional transport authority that fund EMT. That is about {a('city_cent_per_trip', P32, 1)} cents per bus trip.",
         ],
     ),
     dict(
@@ -271,14 +272,13 @@ parts = [
             f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€."
         ),
         say=[
-            f"We wrote down {n0(len(register))} assumptions and tested or decided every one.",
-            "Three tests failed, and each one changed the plan.",
-            f"Then the bad days. A hot day takes {a('hot_day_range_loss_pct')} % of the range: {a('duties_short', 'hot day')} of {a('duties')} buses fall short.",
-            "The fix is a midday top-up, a summer re-cut, and a battery sized for the worst day.",
-            f"If the depots lose power for a night, up to {a('trips_run_pct', EL)} % of the next day's trips still run.",
-            f"A grid connection takes about {a('grid_connection_years')} years, so all three requests go in this year.",
-            f"If deliveries slip to {slow_rate} a year, the date is {emt_target}: still EMT's own target.",
-            f"The one to watch is bus life: if EMT keeps buses {n0(life_long['life_years'])} years, not {n0(life_used['life_years'])}, the slower path becomes cheaper.",
+            f"How sure are we? These numbers rest on {n0(len(register))} assumptions, such as which day represents the year, how much power each depot has, and how long a bus lasts.",
+            "We wrote them all down and tested them. Three were wrong.",
+            "We had ignored the drive between the depot and the line. Counting it made more buses run out, which is why we rearranged the timetable.",
+            "We had assumed solar panels on the depot roofs could supply the missing power. They cannot, which is why the grid request stays.",
+            "And one line's bus size came from Wikipedia, so we treat that line as uncertain.",
+            f"We also tested a very hot day: air conditioning uses about {a('hot_day_range_loss_pct')} % of the battery, so {a('duties_short', 'hot day')} of {a('duties')} buses would need a recharge at midday.",
+            f"The assumption that matters most is bus life. We assumed {n0(life_used['life_years'])} years; if EMT keeps buses {n0(life_long['life_years'])} years, going slowly becomes cheaper.",
         ],
     ),
     dict(
@@ -291,10 +291,8 @@ parts = [
             f"The method has {n0(len(recipe))} inputs: {recipe_city} from the city, {recipe_fixed} fixed."
         ),
         say=[
-            "The method is three steps: lines, depots, cost.",
-            f"The first needs only a timetable. We ran it on {peer_names}.",
-            f"In Brussels, {brussels_ok} of {n0(len(brussels))} lines last the day on a night charge.",
-            f"The other two need the city's own data, {recipe_city} of {n0(len(recipe))} inputs. So a second city is a data request, not a new model.",
+            "The same method works for other cities.",
+            f"We ran its first step on {peer_names}, using only their public timetables.",
         ],
     ),
     dict(
@@ -307,12 +305,12 @@ parts = [
             f"managed charging; the re-cut with {reserve} reserve buses; the loan talks and {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
         ),
         say=[
-            f"On Monday, five things. Request the {grid_mw} MW of grid.",
-            f"Tender {best_rate} electric buses a year, with the battery sized for the worst day.",
-            "Switch on managed charging at the first converted depot.",
-            f"Re-cut the timetable with the {reserve} reserve buses.",
-            f"Open the loan talks, and ask the city and the Consorcio for {a('city_meur_a_year', P32)} M€ a year.",
-            f"That is a zero-emission fleet by {credible_year}.",
+            f"So on Monday, EMT should do five things. Request the extra {grid_mw} megawatts for the three depots.",
+            f"Launch a tender for {best_rate} electric buses a year.",
+            "Switch on the charging software at the first converted depot.",
+            f"Rearrange the timetable with the {reserve} spare buses.",
+            "And open loan talks, with the City Council and the transport authority at the table.",
+            f"Then Madrid's last gas bus leaves in {credible_year}.",
         ],
     ),
 ]
@@ -325,9 +323,9 @@ spoken = sum(
     if not line.startswith("If asked")
 )
 spoken_seconds = round(60 * spoken / WORDS_A_MINUTE)
-if spoken_seconds > 270:
+if spoken_seconds > 300:
     raise SystemExit(
-        f"the pitch is {spoken} words, {spoken_seconds} s at {WORDS_A_MINUTE} words a minute: cut it below 4:30"
+        f"the pitch is {spoken} words, {spoken_seconds} s at {WORDS_A_MINUTE} words a minute: cut it to five minutes"
     )
 
 # ---------- what to say ----------
@@ -344,7 +342,7 @@ outline = [
     " Each part is marked with the one it serves.",
     "",
     f"The spoken lines are {spoken} words: {spoken_seconds // 60}:{spoken_seconds % 60:02d} at {WORDS_A_MINUTE} words a minute,"
-    " which leaves time for the pictures to play. The builder stops if the words go past 4:30.",
+    " the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.",
     "",
     "| # | Time | Part | Serves |",
     "|---|---|---|---|",
@@ -418,7 +416,8 @@ guide += [
     "- Say the number and its reason in the same sentence. Never a count on its own.",
     f"- Say plainly that {s1_year} would avoid more CO2, and that it cannot be delivered. Do not let the audience find it.",
     "- Say the answer first and last: the year, and the five actions.",
-    "- One sentence per step. Say it, let the picture move, then press.",
+    "- One step on the page for each line of the notes, in the same order. Say the line, let the picture move, then press.",
+    "- Kept for questions, with their pictures in the last chapter: the payback, the cash peak, a night without grid, the grid time, the CO2 figure, air, the battery, prices, grants.",
     "- Say the limits when you show the cost, once, without apology: " + LIMITS,
     "",
     "## If something fails",
