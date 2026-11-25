@@ -276,20 +276,6 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
 #stage.explore .g-cap{bottom:190px;font-size:clamp(20px,2vw,30px)}
 #stage:not(.explore) .g-cap.long{font-size:clamp(22px,2.5vw,40px);line-height:1.16}
 #stage:not(.explore) .g-cap.xlong{font-size:clamp(19px,2vw,32px);line-height:1.2}
-.boom{position:absolute;left:0;right:0;top:16%;height:44%;pointer-events:none;display:none;overflow:hidden}
-.boom.go{display:block}
-.boom .gbus{position:absolute;left:0;bottom:8%;width:clamp(200px,24vw,360px);transform:translateX(-120%)}
-.boom.go .gbus{animation:gdrive 3.4s cubic-bezier(.3,.1,.6,1) forwards}
-.boom.go .gbus svg{animation:gbounce .28s ease-in-out infinite alternate}
-.boom .puff{position:absolute;left:-14%;bottom:18%;width:16%;aspect-ratio:1;border-radius:50%;background:#9AA3AD;opacity:0}
-.boom.go .puff{animation:gpuff .7s ease-out infinite}
-.boom .bang{position:absolute;right:6%;bottom:0;width:clamp(220px,26vw,400px);transform:scale(0);opacity:0}
-.boom.go .bang{animation:gbang 2.6s 3.3s cubic-bezier(.2,1.6,.4,1) forwards}
-@keyframes gdrive{0%{transform:translateX(-120%)}92%{opacity:1}100%{transform:translateX(calc(100vw - 135%));opacity:0}}
-@keyframes gbounce{from{transform:translateY(0) rotate(-1deg)}to{transform:translateY(-5px) rotate(1deg)}}
-@keyframes gpuff{from{opacity:.7;transform:translate(0,0) scale(.5)}to{opacity:0;transform:translate(-160%,-60%) scale(1.6)}}
-@keyframes gbang{0%{transform:scale(0) rotate(-20deg);opacity:1}18%{transform:scale(1.15) rotate(6deg);opacity:1}30%{transform:scale(1) rotate(0);opacity:1}80%{transform:scale(1.05);opacity:1}100%{transform:scale(1.3);opacity:0}}
-@media (prefers-reduced-motion:reduce){.boom.go .gbus,.boom.go .puff{animation:none;display:none}.boom.go .bang{animation:none;transform:none;opacity:1}}
 .g-player{left:0;right:0;bottom:0;border:0;border-radius:0;background:none;backdrop-filter:none;padding:10px 6vw 14px;opacity:.28;transition:opacity .25s}
 .g-player:hover,#stage.explore .g-player{opacity:1}
 .g-player .vbtn{height:28px;min-width:0;font-size:12px;padding:0 10px;background:none;color:#E4EBF2;border:1px solid #3A4A5A}
@@ -487,8 +473,6 @@ details.more>p{margin-top:6px}
       <p class="eyebrow">The answer</p>
       <h2>Zero-emission by 2032</h2>
       <p class="beat" data-boom="1">Then Madrid's last gas bus leaves in 2032.</p>
-      <p class="beat" data-level="city" data-explore="1">Your turn.</p>
-      <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
     </article>
     <article id="ch-9" data-title="Questions" data-level="city" data-year="last" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">If you ask</p>
@@ -531,6 +515,12 @@ details.more>p{margin-top:6px}
       </ol>
       <p class="src">How we got it: client_questions.py on sourced inputs (client_questions_inputs.csv) · the gas chain is the EU default for CNG, battery making is IVL's range, NO2 is Madrid's own report and Directive (EU) 2024/2881 · prices and maintenance are proxies · per-bus figures use EMT's published km · the blackout figure is press reporting the Mayor</p>
     </article>
+    <article id="ch-10" data-title="" data-level="city" data-year="last" data-hour="12" data-play="day" hidden>
+      <p class="eyebrow">Explore</p>
+      <h2>Your turn</h2>
+      <p class="beat" data-explore="1">Your turn.</p>
+      <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
+    </article>
   </div>
 
   <aside class="g-side" aria-label="What you are looking at">
@@ -565,28 +555,6 @@ details.more>p{margin-top:6px}
   </aside>
 
   <div class="g-credit" id="g-credit"></div>
-  <div class="boom" id="boom" aria-hidden="true">
-    <div class="gbus"><span class="puff"></span>
-      <svg viewBox="0 0 360 190" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8" y="24" width="340" height="124" rx="26" fill="#2F7DD1" stroke="#0B1622" stroke-width="7"/>
-        <rect x="8" y="24" width="340" height="30" rx="14" fill="#F4F1E8" stroke="#0B1622" stroke-width="7"/>
-        <text x="178" y="46" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="21" fill="#0B1622">GAS BUS</text>
-        <rect x="28" y="64" width="62" height="40" rx="8" fill="#CFE8FA" stroke="#0B1622" stroke-width="5"/>
-        <rect x="102" y="64" width="62" height="40" rx="8" fill="#CFE8FA" stroke="#0B1622" stroke-width="5"/>
-        <rect x="176" y="64" width="62" height="40" rx="8" fill="#CFE8FA" stroke="#0B1622" stroke-width="5"/>
-        <rect x="252" y="62" width="84" height="46" rx="10" fill="#CFE8FA" stroke="#0B1622" stroke-width="5"/>
-        <circle cx="300" cy="82" r="7" fill="#0B1622"/><circle cx="322" cy="82" r="7" fill="#0B1622"/>
-        <path d="M298 96 q13 9 26 0" fill="none" stroke="#0B1622" stroke-width="4" stroke-linecap="round"/>
-        <text x="150" y="124" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="17" fill="#F4F1E8">BYE, MADRID</text>
-        <circle cx="84" cy="152" r="26" fill="#0B1622"/><circle cx="84" cy="152" r="11" fill="#9AA3AD"/>
-        <circle cx="276" cy="152" r="26" fill="#0B1622"/><circle cx="276" cy="152" r="11" fill="#9AA3AD"/>
-      </svg></div>
-    <svg class="bang" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="200,6 232,78 300,28 286,104 384,92 314,150 394,206 300,204 322,290 244,232 200,296 166,230 82,284 104,202 8,208 84,150 14,88 112,104 96,26 168,80" fill="#F2B632" stroke="#0B1622" stroke-width="8" stroke-linejoin="round"/>
-      <polygon points="200,60 220,108 268,82 256,128 316,128 270,156 312,194 256,192 262,240 220,206 200,246 180,206 136,236 144,192 88,194 132,158 88,126 144,128 134,84 180,108" fill="#E8542E"/>
-      <text x="200" y="176" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="62" fill="#fff" stroke="#0B1622" stroke-width="5" paint-order="stroke">BOOM!</text>
-    </svg>
-  </div>
   <div class="g-cap" id="cap" aria-live="polite"></div>
   <button type="button" class="g-poster" id="poster" aria-label="Start the presentation"><span class="g-title">Madrid's buses,<br>zero-emission.</span><small>Space</small></button>
   <div class="g-player">
@@ -901,7 +869,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 25 November 2026, 12:33 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 25 November 2026, 13:00 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1349,6 +1317,31 @@ function busNow() {
   const p = dutyAt(d, t, dep) || dep, p2 = halt ? p : dutyAt(d, Math.min(d.pi[1], t + 30), dep) || p;
   return { p: p, on: true, t: t, halt: halt, a: (p2[0] !== p[0] || p2[1] !== p[1]) ? Math.atan2(p2[1] - p[1], p2[0] - p[0]) : null };
 }
+// the last gas bus (layout only, no number): the bus followed drives off its line and out of the city,
+// then goes boom. S.boom is set by the step and cleared by the next chapter
+const BOOM = { wait: 1.5, drive: 3.0, far: 800, show: 3.4 };
+function boomStep(b) {
+  const o = { gone: false, t: null, k: 1 }; if (!S.boom) return o;
+  const q = S.boom, bt = (performance.now() - q.t0) / 1000;
+  if (bt < BOOM.wait) return o;
+  if (!q.p) { let dx = b.p[0] - CX, dy = b.p[1] - CY; const m = Math.hypot(dx, dy); if (m < 1) { dx = Math.cos(lastAng); dy = Math.sin(lastAng); } else { dx /= m; dy /= m; } q.p = [b.p[0], b.p[1]]; q.d = [dx, dy]; q.a = Math.atan2(dy, dx); goal.dist = 700; goal.el = 0.8; }
+  const u = Math.min(1, (bt - BOOM.wait) / BOOM.drive), e = u * u;
+  b.p = [q.p[0] + q.d[0] * BOOM.far * e, q.p[1] + q.d[1] * BOOM.far * e]; b.a = q.a; b.on = true; b.halt = false; o.k = 1 + 2.2 * Math.min(1, (bt - BOOM.wait) / 0.8);
+  if (u >= 1) { o.gone = true; const t = bt - BOOM.wait - BOOM.drive; if (t < BOOM.show) o.t = t; }
+  return o;
+}
+function star(x, y, R, r, n, rot) { ctx.beginPath(); for (let i = 0; i < n * 2; i++) { const a = rot + i * Math.PI / n, k = i % 2 ? r : R * (1 + 0.12 * Math.sin(i * 2.7)); ctx.lineTo(x + Math.cos(a) * k, y + Math.sin(a) * k); } ctx.closePath(); }
+function drawBoom(x, y, t) {
+  const u = Math.min(1, t / 0.28), pop = 1 + 1.7 * Math.pow(u - 1, 3) + 0.7 * Math.pow(u - 1, 2), fade = t > BOOM.show - 0.6 ? Math.max(0, (BOOM.show - t) / 0.6) : 1;
+  const R = Math.min(W, H) * 0.24 * pop * (1 + 0.03 * Math.sin(t * 22));
+  ctx.save(); ctx.globalAlpha = fade; ctx.lineJoin = 'round';
+  for (let i = 0; i < 9; i++) { const a = i * 0.698 + 0.3, d = R * (0.7 + 0.9 * Math.min(1, t / 1.4)), g = R * (0.16 + 0.1 * (i % 3)); ctx.fillStyle = 'rgba(110,118,128,' + (0.55 * Math.max(0, 1 - t / 2)) + ')'; ctx.beginPath(); ctx.arc(x + Math.cos(a) * d, y + Math.sin(a) * d * 0.8 - t * 14, g, 0, 6.2832); ctx.fill(); }
+  star(x, y, R, R * 0.56, 11, -0.25); ctx.fillStyle = '#F2B632'; ctx.fill(); ctx.lineWidth = Math.max(4, R * 0.05); ctx.strokeStyle = '#0B1622'; ctx.stroke();
+  star(x, y, R * 0.66, R * 0.38, 11, 0.04); ctx.fillStyle = '#E8542E'; ctx.fill();
+  ctx.font = '900 ' + Math.round(R * 0.42) + 'px "Arial Black",Arial,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.lineWidth = Math.max(4, R * 0.06); ctx.strokeStyle = '#0B1622'; ctx.strokeText('BOOM!', x, y); ctx.fillStyle = '#fff'; ctx.fillText('BOOM!', x, y);
+  ctx.restore();
+}
 function followSoc(b) { return caseOn('out') ? (b.halt ? 0 : b.t == null ? CASE.tt.u : socAt(CASE.tt, b.t)) : socNow(S.follow); }
 const km0 = (v) => Math.round(v).toLocaleString('en-US');
 let lastAng = 0;
@@ -1426,10 +1419,10 @@ function draw() {
   });
 
   // the bus followed: a bus-shaped box, larger than life so it can be seen
-  const b = busNow(); if (b.a != null) lastAng = b.a;
+  const b = busNow(); const boom = boomStep(b); if (b.a != null) lastAng = b.a;
   const fq = S.decade ? null : pr(b.p[0], b.p[1], 0);
   if (fq) {
-    const s = Math.max(0.4, cam.dist / 1500) * 1.7 * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : b.halt || short.has(S.follow.i) ? BAD : hex('#1F8A4C');
+    const s = Math.max(0.4, cam.dist / 1500) * 1.7 * boom.k * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = S.boom || ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : b.halt || short.has(S.follow.i) ? BAD : hex('#1F8A4C');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
     const close = Math.max(0, Math.min(1, (1700 - cam.dist) / 600));
     if (close > 0 && sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13 * close); poly(sh); }
@@ -1439,15 +1432,16 @@ function draw() {
     if (b.on && (!TRAIL.length || Math.hypot(TRAIL[TRAIL.length - 1][0] - b.p[0], TRAIL[TRAIL.length - 1][1] - b.p[1]) > 12)) { TRAIL.push([b.p[0], b.p[1]]); if (TRAIL.length > 70) TRAIL.shift(); }
     for (let i = 1; i < TRAIL.length; i++) { const a = pr(TRAIL[i - 1][0], TRAIL[i - 1][1], 0), c = pr(TRAIL[i][0], TRAIL[i][1], 0); if (!a || !c) continue; ctx.strokeStyle = rgb(mixc(body, [255, 255, 255], 0.5), 0.75 * i / TRAIL.length); ctx.lineWidth = 2 + 5 * i / TRAIL.length; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(c[0], c[1]); ctx.stroke(); }
     if (n > 0.3) { const gl = ctx.createRadialGradient(fq[0], fq[1], 0, fq[0], fq[1], 70); gl.addColorStop(0, 'rgba(255,240,200,' + (0.3 * n) + ')'); gl.addColorStop(1, 'rgba(255,240,200,0)'); ctx.fillStyle = gl; ctx.beginPath(); ctx.arc(fq[0], fq[1], 70, 0, 6.2832); ctx.fill(); }
-    if (BUSM && close > 0) { ctx.globalAlpha = close; drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, b.halt ? 0.8 : short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n); ctx.globalAlpha = 1; }
-    if (close < 1) { ctx.globalAlpha = (1 - close) * S.show; ctx.fillStyle = rgb(body); ctx.beginPath(); ctx.arc(fq[0], fq[1], 6, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1; }
+    if (BUSM && close > 0 && !boom.gone) { ctx.globalAlpha = close; drawModel(b.p[0], b.p[1], lastAng, 52 * s, body, b.halt ? 0.8 : short.has(S.follow.i) && ft === 'E' ? 0.6 : 0.38, n); ctx.globalAlpha = 1; }
+    if (close < 1 && !boom.gone) { ctx.globalAlpha = (1 - close) * S.show; ctx.fillStyle = rgb(body); ctx.beginPath(); ctx.arc(fq[0], fq[1], 6, 0, 6.2832); ctx.fill(); ctx.globalAlpha = 1; }
     const tag =pr(b.p[0], b.p[1], 30 * s) || fq;
-    ctx.font = '700 13px "Segoe UI",Arial,sans-serif';
-    const tagged = close > 0.5 || stage.classList.contains('explore'); // on the wide map the label waits for Explore
-    if (tagged) label('Line ' + fl.line_id + (b.halt ? ' · out of battery' : b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, b.halt ? mixc(BAD, hex('#FF7A6E'), n) : ink, sky, 'center');
+    ctx.font = S.boom ? '800 22px "Segoe UI",Arial,sans-serif' : '700 13px "Segoe UI",Arial,sans-serif';
+    const tagged = (close > 0.5 || stage.classList.contains('explore')) && !boom.gone; // on the wide map the label waits for Explore
+    if (tagged) label(S.boom ? 'THE LAST GAS BUS' : 'Line ' + fl.line_id + (b.halt ? ' · out of battery' : b.on ? '' : ' · at the depot'), tag[0], tag[1] - 10, b.halt ? mixc(BAD, hex('#FF7A6E'), n) : ink, sky, 'center');
     // its battery, floating over it, from the same values as the card; in the bus chapter's case it is
     // larger, with the km the bus has to drive against its range (both from the tables)
-    if (ft === 'E' && tagged) {
+    if (boom.t != null) drawBoom(fq[0], fq[1], boom.t);
+    if (ft === 'E' && tagged && !S.boom) {
       const big = !!CASE && !!S.case && S.follow === CASE.me, soc = followSoc(b), f = Math.max(0, Math.min(1, soc / S.follow.u));
       const bw = big ? 200 : 64, bh = big ? 15 : 7, bx = tag[0] - bw / 2, by = tag[1] - (big ? 64 : 34);
       ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.fillRect(bx - 2, by - 2, bw + 4, bh + 4);
@@ -1614,8 +1608,8 @@ function apply(ds, scene) {
   if (ds.power) S.power = ds.power;
   if (ds.case) S.case = ds.case;
   if (ds.peers) { S.peers = true; peerT0 = performance.now(); }
-  if (scene || ds.explore) $('#boom').classList.remove('go');
-  if (ds.boom) { const bm = $('#boom'); bm.classList.remove('go'); void bm.offsetWidth; bm.classList.add('go'); }
+  if (scene) S.boom = null;
+  if (ds.boom) S.boom = { t0: performance.now(), p: null, d: null, a: 0 };
   if (ds.year) setYear(yearToken(ds.year));
   if (ds.hour) { const h = hourToken(ds.hour); if (isFinite(h)) S.warp = h; }
   if (ds.charge) setCharge(ds.charge);
@@ -1694,7 +1688,9 @@ cv.addEventListener('wheel', (e) => {
 
 // ---- the loop
 function aim() {
-  if (S.level === 'bus') { const b = busNow(); goal.tx = b.p[0]; goal.ty = b.p[1]; }
+  if (S.boom) dirty = true;
+  if (S.boom && S.boom.p) { goal.tx = S.boom.p[0] + S.boom.d[0] * BOOM.far * 0.5; goal.ty = S.boom.p[1] + S.boom.d[1] * BOOM.far * 0.5; }
+  else if (S.level === 'bus') { const b = busNow(); goal.tx = b.p[0]; goal.ty = b.p[1]; }
   else if (S.level === 'depot') { const d = DEP[S.depot]; goal.tx = d.x + 200; goal.ty = d.y - 250; }
   else { goal.tx = CX; goal.ty = CY; }
 }
