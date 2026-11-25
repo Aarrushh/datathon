@@ -2,7 +2,7 @@
 
 > Written by `build_deck.py` from the tables. Do not edit by hand: change the builder and run it again, so these notes, the page and the files never disagree.
 
-The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no separate deck. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
+The pitch is given from the slideshow `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068): one slide per step of the story page `pipeline/output/Madrid_Simulation.html`, which is the live backup. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
 The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
 
@@ -89,7 +89,7 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 
 **On the page:** Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life
 
-**The numbers behind it:** 200 assumptions in the register, every one tested or decided; 81 cross-checks between the four files pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed; latest request Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, so all three go in now. At 300 buses a year the last gas bus leaves in 2033. Bus life: at 12 years today's pace costs 1,394.9 M€ and 2030 1,394.0; at 15 years, 924.4 and 1,273.4 M€.
+**The numbers behind it:** 200 assumptions in the register, every one tested or decided; 81 cross-checks of NB4 pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed; latest request Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, so all three go in now. At 300 buses a year the last gas bus leaves in 2033. Bus life: at 12 years today's pace costs 1,394.9 M€ and 2030 1,394.0; at 15 years, 924.4 and 1,273.4 M€.
 
 **Say:**
 - How sure are we? These numbers rest on 200 assumptions, such as which day represents the year, how much power each depot has, and how long a bus lasts.

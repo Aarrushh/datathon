@@ -4,7 +4,8 @@
 
 ## What you present from
 
-- **The page**, `pipeline/output/Madrid_Simulation.html`: one screen, one sentence per step, the simulation behind it. Open it by double-click; it needs no internet. It is the whole presentation: there is no separate deck.
+- **The slideshow**, `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068): one slide per step of the page, each with the clip the page shows at that step, which plays when the slide opens; the sentence to say is in the speaker notes. Start the slide show and press Space or the right arrow for the next step. It is recorded from the page by `build_slideshow.py`.
+- **The page**, `pipeline/output/Madrid_Simulation.html`, is the live backup: one screen, one sentence per step, the simulation behind it. Open it by double-click; it needs no internet. Use it if the clips do not play, and for questions (Explore).
 
 ## Running the page
 

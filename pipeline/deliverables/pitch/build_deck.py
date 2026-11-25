@@ -1,7 +1,7 @@
 """Write the speaking notes of the five-minute pitch and the presentation guidelines.
 
-The pitch is given from the story page, pipeline/output/Madrid_Simulation.html; there is no
-separate deck (decision D-060). It speaks as a consultant to a client: each part says what EMT
+The pitch is given from the slideshow Pitch_The_Datathoners.pptx, recorded from the story page
+pipeline/output/Madrid_Simulation.html (decision D-068). It speaks as a consultant to a client: each part says what EMT
 should do, why, and what it costs (decision D-062). This script writes what the presenter reads
 beforehand:
 
@@ -265,7 +265,7 @@ parts = [
         serves="Assumptions, conditions",
         page="Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life",
         numbers=(
-            f"{n0(len(register))} assumptions in the register, every one tested or decided; {n0(num('NB4 cross-checks that pass'))} cross-checks between the four files pass. "
+            f"{n0(len(register))} assumptions in the register, every one tested or decided; {n0(num('NB4 cross-checks that pass'))} cross-checks of NB4 pass. "
             f"Hot day: {a('hot_day_range_loss_pct')} % of the range lost, {a('duties_short', 'hot day')} of {a('duties')} buses short, {a('topup_minutes_average', 'hot day')} minutes of top-up on average; "
             f"with a battery at {a('battery_soh_warranty_pct')} % as well, {a('duties_short', 'hot day, aged battery')}. "
             f"Night without grid: {a('trips_run_pct', EL)} % of trips run all electric, {a('trips_run_pct', str(mid_year))} % in {mid_year}. "
@@ -338,7 +338,8 @@ outline = [
     "> Written by `build_deck.py` from the tables. Do not edit by hand: change the builder and run it again,"
     " so these notes, the page and the files never disagree.",
     "",
-    "The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no separate deck."
+    "The pitch is given from the slideshow `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068):"
+    " one slide per step of the story page `pipeline/output/Madrid_Simulation.html`, which is the live backup."
     " You speak as a consultant to EMT: each part says what to do, why, and what it costs."
     " The brief asks the pitch to state the recommended path and its critical conditions, to show which"
     " assumptions matter, and to turn the analysis into investment and implementation choices."
@@ -384,8 +385,11 @@ guide = [
     "",
     "## What you present from",
     "",
-    "- **The page**, `pipeline/output/Madrid_Simulation.html`: one screen, one sentence per step, the simulation behind it."
-    " Open it by double-click; it needs no internet. It is the whole presentation: there is no separate deck.",
+    "- **The slideshow**, `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068): one slide per step of the page,"
+    " each with the clip the page shows at that step, which plays when the slide opens; the sentence to say is in the speaker notes."
+    " Start the slide show and press Space or the right arrow for the next step. It is recorded from the page by `build_slideshow.py`.",
+    "- **The page**, `pipeline/output/Madrid_Simulation.html`, is the live backup: one screen, one sentence per step, the simulation behind it."
+    " Open it by double-click; it needs no internet. Use it if the clips do not play, and for questions (Explore).",
     "",
     "## Running the page",
     "",
