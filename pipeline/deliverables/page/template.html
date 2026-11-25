@@ -266,6 +266,10 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
 #stage:not(.explore) .steps,#stage:not(.explore) .ticks{font-size:clamp(18px,1.7vw,24px);font-weight:600;color:#fff;text-shadow:0 2px 10px #000}
 #stage:not(.explore) .steps li,#stage:not(.explore) .ticks li{padding:7px 0}
 #stage:not(.explore) .steps li:before{width:28px;height:28px;font-size:15px;margin-right:12px}
+#stage:not(.explore) .steps.road{font-size:clamp(14px,1.25vw,19px);max-width:40vw}
+#stage:not(.explore) .steps.road li{padding:4px 0}
+.steps.road li:before{display:none}
+.steps li:nth-child(6){transition-delay:2.5s}
 #stage:after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(to top,rgba(4,8,14,.88),rgba(4,8,14,0));pointer-events:none}
 #stage>*:not(canvas){z-index:2}
 .g-top{top:22px;opacity:.9}
@@ -274,6 +278,7 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
 .g-cap{bottom:72px;width:min(1100px,84vw);background:none;padding:0;font:700 clamp(30px,3.6vw,58px)/1.12 var(--f-display);letter-spacing:-.01em;text-shadow:0 3px 18px rgba(0,0,0,.7)}
 .g-cap small{display:block;font:600 13px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:#4FD08A;margin-bottom:12px;text-shadow:none}
 #stage.explore .g-cap{bottom:190px;font-size:clamp(20px,2vw,30px)}
+#stage.explore .g-cap{display:none}
 #stage:not(.explore) .g-cap.long{font-size:clamp(22px,2.5vw,40px);line-height:1.16}
 #stage:not(.explore) .g-cap.xlong{font-size:clamp(19px,2vw,32px);line-height:1.2}
 .g-player{left:0;right:0;bottom:0;border:0;border-radius:0;background:none;backdrop-filter:none;padding:10px 6vw 14px;opacity:.28;transition:opacity .25s}
@@ -382,20 +387,21 @@ details.more>p{margin-top:6px}
       <p class="beat" data-power="after">They need {{grid_mw}} MW more. It costs only {{grid_meur}} M EUR, but a grid connection takes years: request it first.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots; La Elipa's connection is its planned substation · charging from {{window}} on {{charger_kw}} kW chargers · {{critical_list}}</p>
     </article>
-    <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" hidden>
+    <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" data-path="1" hidden>
       <p class="eyebrow">Question 3 of 5 · The plan</p>
       <h2>In what order, and when?</h2>
-      <p class="beat">The plan converts one depot at a time, starting with {{first_depot}}. No bus is taken out of service during the works.</p>
-      <p class="beat" data-year="full" data-hour="12" data-play="day">Each year EMT replaces {{best_rate}} gas buses with electric ones, a pace it has already managed.</p>
-      <p class="beat">The last gas bus leaves in {{credible_year}}.</p>
-      <ol class="steps">
-        <li data-b="0">{{depot_1}}</li>
-        <li data-b="0">{{depot_2}}</li>
-        <li data-b="0">{{depot_3}}</li>
-        <li data-b="0">{{depot_4}}</li>
-        <li data-b="0">{{depot_5}}</li>
+      <p class="beat">The plan converts one depot at a time, from {{first_depot}} in {{path_first_year}} to {{last_depot}} in {{credible_year}}.</p>
+      <p class="beat">No depot gets its buses before its grid connection is live, and no bus leaves service during the works.</p>
+      <p class="beat" data-year="{{credible_year}}" data-hour="12" data-play="day">Each year EMT replaces {{best_rate}} gas buses, a pace it has managed.</p>
+      <ol class="steps road">
+        <li data-b="0">{{first_year}} · EMT requests the grid power and launches the tender</li>
+        <li data-b="0">{{depot_1}} · EMT awards the tender first</li>
+        <li data-b="0">{{depot_2}} · the distributor's connection first</li>
+        <li data-b="0">{{depot_3}} · the distributor's connection first</li>
+        <li data-b="0">{{depot_4}} · the distributor's connection first</li>
+        <li data-b="0">{{depot_5}} · the last gas bus leaves</li>
       </ol>
-      <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv · order {{order}} · works at {{works_level}} % of places at a time, {{works_usable}} % of buses usable · the year beside each depot is when the {{credible_year}} path has the electric buses for it (client_questions.py) · the map plays the brief's scenario, 100 % by {{s1_full_year}}</p>
+      <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv · order {{order}} · works at {{works_level}} % of places at a time, {{works_usable}} % of buses usable · the year beside each depot is when the {{credible_year}} path has the electric buses for it (client_questions.py) · the map follows the {{credible_year}} path: a depot's lines turn green in the year beside it · who acts and the gate before each step: the report's Annex P</p>
     </article>
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">The cost of the {{credible_year}} path, and how to pay for it</p>
@@ -469,7 +475,7 @@ details.more>p{margin-top:6px}
         <li data-b="4">The money: the loan talks</li>
       </ol>
     </article>
-    <article id="ch-8" data-title="" data-level="bus" data-year="last" data-hour="10" data-play="day" data-dist="110" data-el="0.52" hidden>
+    <article id="ch-8" data-title="" data-level="bus" data-year="{{credible_year}}" data-hour="10" data-play="day" data-dist="110" data-el="0.52" data-path="1" hidden>
       <p class="eyebrow">The answer</p>
       <h2>Zero-emission by {{credible_year}}</h2>
       <p class="beat" data-boom="1">Then Madrid's last gas bus leaves in {{credible_year}}.</p>
@@ -483,12 +489,16 @@ details.more>p{margin-top:6px}
       <p class="beat" data-hour="26">What if the depots lose power for a night? Up to {{night_run}} % of the next day's trips still run.</p>
       <p class="beat" data-hour="12">How long does the grid take? About {{grid_years}} years, so all three requests go in {{first_year}}.</p>
       <p class="beat">Is the CO2 figure fair? It is on the low side. With the gas supply chain and the batteries, a tonne costs {{t_net_low}} to {{t_net_high}} EUR, not {{t_gross}}.</p>
-      <p class="beat">Cleaner air? From {{s1_full_year}} the legal NO2 limit halves, and Madrid is above it.</p>
+      <p class="beat">Cleaner air? Worth only {{air_low}} to {{air_high}} M EUR, because gas buses are already clean. But the legal NO2 limit halves from {{s1_full_year}}, and Madrid is above it.</p>
       <p class="beat">The battery? Guaranteed {{warranty}} years of a {{life_used}}-year life. A new one costs up to {{pack_keur}} k EUR.</p>
       <p class="beat">If electricity gets dearer? It must rise {{el_breakeven}} % before energy stops being cheaper than gas.</p>
       <p class="beat">Why not grants? They are small or closed. That is why the loan carries the plan.</p>
       <p class="beat">Does discounting change the answer? No: with energy and maintenance, the three paths are within {{cost_spread}} % of each other.</p>
-      <p class="beat">Not covered: staff training, the gas stations written off. Old gas buses sell for almost nothing.</p>
+      <p class="beat">What if deliveries slip? At {{slow_rate}} buses a year instead of {{best_rate}}, the last gas bus leaves in {{slow_year}}.</p>
+      <p class="beat">EMT's own target? {{emt_target_year}}, for more than {{emt_meur}} M EUR. We find {{credible_year}} is possible, for {{p32_capex}} M EUR at the brief's prices.</p>
+      <p class="beat">Our weakest point? One weekday stands for the whole year. EMT's published km are {{km_pct}} % of ours, so our totals run high. The comparison between paths holds.</p>
+      <p class="beat">Has another city tried {{s1_full_year}}? Berlin did, and dropped it: depots, not buses, set the pace.</p>
+      <p class="beat">Not covered: staff training and the gas stations written off. Retiring gas buses early writes off {{p32_early}} M EUR of their value, and old gas buses sell for almost nothing.</p>
       <ul class="bars">
         <li data-b="1" data-u="1" class="two" style="--w:{{w_premium}}"><span>Extra price of an electric bus: {{premium_keur}} k EUR<b>saved back: {{life_saving_keur}} k EUR</b></span><i></i></li>
         <li data-b="2" data-u="2" class="grey" style="--w:{{w_inv}}"><span>EMT invested in {{base_year}}<b>{{inv_2025}} M EUR</b></span><i></i></li>
@@ -917,7 +927,7 @@ const pts = (flat) => { const o = []; for (let i = 0; i + 1 < flat.length; i += 
 const SH = SIM.shapes.map((flat) => { const P = pts(flat), cum = [0]; for (let i = 1; i < P.length; i++) cum.push(cum[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); return { P: P, cum: cum, len: cum[cum.length - 1] || 0 }; });
 const LINES = F2.map((r) => {
   const s = SIM.lines[r.line_id] || {}, sh = s.sh || [];
-  return Object.assign({}, r, { name: s.n || '', sh: sh, tech: { 0: SIM.tech['0'][r.line_id] || '', 1: SIM.tech['1'][r.line_id] || '' } });
+  return Object.assign({}, r, { name: s.n || '', sh: sh, tech: { 0: SIM.tech['0'][r.line_id] || '', 1: SIM.tech['1'][r.line_id] || '', 2: (SIM.tech['2'] || {})[r.line_id] || '' } });
 });
 const BY = {}; LINES.forEach((l) => { BY[l.line_id] = l; });
 const BB = SH.reduce((b, s) => s.P.reduce((c, p) => [Math.min(c[0], p[0]), Math.min(c[1], p[1]), Math.max(c[2], p[0]), Math.max(c[3], p[1])], b), [Infinity, Infinity, -Infinity, -Infinity]);
@@ -1088,7 +1098,7 @@ tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
 
 // ------------------------------------------------------------------ the stage: one bus, its depot, the city (T-039)
 // Everything drawn is read from the pack. The camera, sizes and colours are layout, not results.
-const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0, case: '' };
+const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0, case: '', path: false, boom: null };
 const cv = $('#world'), ctx = cv.getContext('2d'), stage = $('#stage');
 let W = 0, H = 0, dpr = 1, F = 1, dirty = true, cardDirty = true;
 const CX = (BB[0] + BB[2]) / 2, CY = (BB[1] + BB[3]) / 2, SPAN = Math.max(BB[2] - BB[0], BB[3] - BB[1]);
@@ -1106,7 +1116,9 @@ const SKY = [hex('#F6F1E7'), hex('#14110D')], GROUND = SKY, INK = [hex('#15130F'
 function night(T) { const h = ((T % 24) + 24) % 24, s = (x) => x * x * (3 - 2 * x); if (h < 6.2) return 1; if (h < 8.6) return 1 - s((h - 6.2) / 2.4); if (h < 17.4) return 0; if (h < 20) return s((h - 17.4) / 2.6); return 1; }
 const hhmm = (h) => { h = ((h % 24) + 24) % 24; const hh = Math.floor(h), mm = Math.floor((h - hh) * 60); return String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0'); };
 const yi = () => YEARS.indexOf(S.year);
-const techOf = (l, y) => (l.tech[S.scen] || '')[y == null ? yi() : y] || 'C';
+// S.path: the map follows the 2032 path (D-067), set by a chapter and cleared by the next one
+const techStr = (l) => (S.path && l.tech[2]) || l.tech[S.scen] || '';
+const techOf = (l, y) => techStr(l)[y == null ? yi() : y] || 'C';
 const key = (y) => S.scen + '-' + (y == null ? S.year : y);
 const LASTY = YEARS[YEARS.length - 1];
 
@@ -1322,7 +1334,8 @@ function busNow() {
 const BOOM = { wait: 0.7, drive: 1.5, far: 800, show: 2.0 };
 function boomStep(b) {
   const o = { gone: false, t: null, k: 1 }; if (!S.boom) return o;
-  const q = S.boom, bt = (performance.now() - q.t0) / 1000 * (BOOM.wait + BOOM.drive + BOOM.show) / clampT((V.talk || 3.4) + 0.8, 3, 5.5);
+  const q = S.boom; if (!q.p && (move || cut)) { q.t0 = performance.now(); return o; } // the clock waits for the camera to arrive
+  const bt = (performance.now() - q.t0) / 1000 * (BOOM.wait + BOOM.drive + BOOM.show) / clampT((V.talk || 3.4) + 0.8, 3, 5.5);
   if (bt < BOOM.wait) return o;
   if (!q.p) { let dx = b.p[0] - CX, dy = b.p[1] - CY; const m = Math.hypot(dx, dy); if (m < 1) { dx = Math.cos(lastAng); dy = Math.sin(lastAng); } else { dx /= m; dy /= m; } q.p = [b.p[0], b.p[1]]; q.d = [dx, dy]; q.a = Math.atan2(dy, dx); goal.dist = 700; goal.el = 0.8; }
   const u = Math.min(1, (bt - BOOM.wait) / BOOM.drive), e = u * u;
@@ -1365,7 +1378,7 @@ function draw() {
   }
   // lines: grey while gas, blue once electric in this scenario and year
   const gas = [], el_ = [], hy = [], turn = [], next = yi() + 1, frac = S.decade ? Math.max(0, Math.min(1, (S.T - 4) / 24)) : 0;
-  for (const l of LINES) { const t = techOf(l); if (t === 'C') { gas.push(l); if (frac > 0 && /[EH]/.test((l.tech[S.scen] || '').charAt(next))) turn.push(l); } else (t === 'H' ? hy : el_).push(l); }
+  for (const l of LINES) { const t = techOf(l); if (t === 'C') { gas.push(l); if (frac > 0 && /[EH]/.test(techStr(l).charAt(next))) turn.push(l); } else (t === 'H' ? hy : el_).push(l); }
   const turning = new Set(turn), wide = 0.9 + 2 * near;
   routes(gas, rgb(mixc(GAS[0], GAS[1], n), 0.5), wide);
   if (turn.length) routes(turn, rgb(mixc(EL[0], EL[1], n), 0.9 * frac), wide + 0.5);
@@ -1425,7 +1438,7 @@ function draw() {
     const s = Math.max(0.4, cam.dist / 1500) * 1.7 * boom.k * (fl.bus_type === 'Articulated' ? 1.35 : 1), body = S.boom || ft === 'C' ? hex('#A07B2A') : ft === 'H' ? HY[1] : b.halt || short.has(S.follow.i) ? BAD : hex('#1F8A4C');
     const sh = [[-1, -1], [1, -1], [1, 1], [-1, 1]].map((q) => pr(b.p[0] + q[0] * 26 * s * Math.cos(lastAng) - q[1] * 9 * s * Math.sin(lastAng) + 6 * s, b.p[1] + q[0] * 26 * s * Math.sin(lastAng) + q[1] * 9 * s * Math.cos(lastAng) - 6 * s, 0));
     const close = Math.max(0, Math.min(1, (1700 - cam.dist) / 600));
-    if (close > 0 && sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13 * close); poly(sh); }
+    if (close > 0 && !boom.gone && sh.every(Boolean)) { ctx.fillStyle = rgb(ink, 0.13 * close); poly(sh); }
     // where it has just been, fading (layout only)
     const lastT = TRAIL[TRAIL.length - 1];
     if (!b.on || (lastT && Math.hypot(lastT[0] - b.p[0], lastT[1] - b.p[1]) > 900)) TRAIL.length = 0;
@@ -1479,7 +1492,7 @@ function head() {
   const h = ((S.T % 24) + 24) % 24, win = PACK.brief.window.map((s) => { const p = s.split(':'); return +p[0] + (+p[1]) / 60; }), charging = h >= win[0] || h < win[1];
   $('#h-clock').textContent = hhmm(S.T) + (charging ? '  ·  charging window' : night(S.T) > 0.5 ? '  ·  night' : '  ·  day');
   const w = SIM.works[key()];
-  $('#h-what').textContent = (S.scen === 1 ? 'S1, 100 % by {{s1_full_year}}' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
+  $('#h-what').textContent = (S.path ? 'The {{credible_year}} path' : S.scen === 1 ? 'S1, 100 % by {{s1_full_year}}' : 'S0, today\'s pace') + (w && w.depots_under_works ? ' · depot works at ' + w.depots_under_works.split(';').filter(Boolean).join(' and ') : '');
 }
 function busCard() {
   const d = S.follow, l = d.line, tech = techOf(l), t = dutyTime(d), home = SIM.depot_names[d.dep], now = SIM.depot_names[depOf(d)];
@@ -1604,7 +1617,8 @@ function hourToken(v) {
 }
 function apply(ds, scene) {
   if (ds.scen != null) setScen(+ds.scen); else if (scene) setScen(1);
-  if (scene) { S.power = ''; S.peers = false; S.case = ''; }
+  if (scene) { S.power = ''; S.peers = false; S.case = ''; S.path = false; }
+  if (ds.path) S.path = true;
   if (ds.power) S.power = ds.power;
   if (ds.case) S.case = ds.case;
   if (ds.peers) { S.peers = true; peerT0 = performance.now(); }
@@ -1661,7 +1675,7 @@ $('#s-play').addEventListener('click', () => setPlay(!(S.playing && !S.decade), 
 $('#s-decade').addEventListener('click', () => { if (S.playing && S.decade) return setPlay(false); if (S.year === LASTY) { setYear(YEARS[0]); setHour(4); } setPlay(true, true); });
 $('#s-speed').addEventListener('click', (e) => { S.mult = S.mult === 1 ? 4 : S.mult === 4 ? 16 : 1; e.target.textContent = 'Speed ×' + S.mult; });
 document.querySelectorAll('.g-ctl [data-level]').forEach((b) => b.addEventListener('click', () => setLevel(b.dataset.level)));
-document.querySelectorAll('[data-scen]').forEach((b) => b.addEventListener('click', () => setScen(+b.dataset.scen)));
+document.querySelectorAll('[data-scen]').forEach((b) => b.addEventListener('click', () => { S.path = false; setScen(+b.dataset.scen); }));
 document.querySelectorAll('[data-charge]').forEach((b) => b.addEventListener('click', () => setCharge(b.dataset.charge)));
 window.addEventListener('keydown', (e) => {
   if (/INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || '') && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
@@ -1742,7 +1756,7 @@ function frame(ts) {
     } else if (S.playing) {
       const sp = S.decade ? 9.2 : S.level === 'bus' ? Math.max(0.0006, 0.045 * Math.min(1, (goal.dist / 1250) * (goal.dist / 1250))) : S.level === 'depot' ? 0.35 : 0.7;
       S.T += dt * sp * S.mult;
-      if (S.T >= 28) { if (S.decade) { if (S.year < LASTY) { S.T -= 24; setYear(S.year + 1); } else { S.T = 27.99; setPlay(false); } } else S.T -= 24; }
+      if (S.T >= 28) { if (S.decade) { if (S.year < (S.path ? Math.min(LASTY, +'{{credible_year}}') : LASTY)) { S.T -= 24; setYear(S.year + 1); } else { S.T = 27.99; setPlay(false); } } else S.T -= 24; }
       $('#s-hour').value = S.T; dirty = true;
     }
   }

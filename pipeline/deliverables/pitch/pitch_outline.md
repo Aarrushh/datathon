@@ -4,7 +4,7 @@
 
 The pitch is given from `pipeline/output/Madrid_Simulation.html`. There is no separate deck. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
-The spoken lines are 701 words: 5:00 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
+The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
 
 | # | Time | Part | Serves |
 |---|---|---|---|
@@ -63,14 +63,14 @@ The spoken lines are 701 words: 5:00 at 140 words a minute, the pitch's limit is
 
 ## 4. The plan (1:45-2:05)
 
-**On the page:** Chapter 'The plan': the decade plays, depots and their lines turn green; the depots listed in order with their year
+**On the page:** Chapter 'The plan': the decade plays on our path, each depot's lines turn green in its year; the roadmap beside it: the year, the depot, who acts and what must come first
 
 **The numbers behind it:** First depot: Carabanchel, 100 % of buses usable during the works; 382 electric buses a year; last gas bus out in 2032. All electric on our path: Carabanchel 2027, Sanchinarro 2028, Fuencarral 2030, Entrevías 2031, La Elipa 2032.
 
 **Say:**
-- The plan converts one depot at a time, starting with Carabanchel, and no bus is taken out of service during the works.
-- Each year EMT replaces 382 gas buses with electric ones, a pace it has already managed.
-- The last gas bus leaves in 2032.
+- The plan converts one depot at a time, from Carabanchel in 2027 to La Elipa in 2032.
+- No depot gets its buses before its grid connection is live, and no bus leaves service during the works.
+- Each year EMT replaces 382 gas buses, a pace it has managed.
 
 ## 5. The cost, and who pays (2:05-3:00)
 
@@ -83,7 +83,7 @@ The spoken lines are 701 words: 5:00 at 140 words a minute, the pitch's limit is
 - About half, 688 million, EMT would spend anyway, because its old gas buses must be replaced with something.
 - The other half, 707 million, is the extra cost of choosing electric, and we propose that EMT borrows it.
 - Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about 34 million euros a year in energy and maintenance.
-- The rest, 23 million a year, would come from the City Council and the regional transport authority that fund EMT. That is about 4.5 cents per bus trip.
+- The rest, 23 million a year, would come from the City Council and the regional transport authority. That is about 4.5 cents per bus trip.
 
 ## 6. Trust: what failed, and the bad days (3:00-3:55)
 
@@ -117,7 +117,7 @@ The spoken lines are 701 words: 5:00 at 140 words a minute, the pitch's limit is
 **The numbers behind it:** Five actions: 25.6 MW of reinforcement at Fuencarral, Entrevías, Sanchinarro (3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses; the loan talks and 23 M€ a year from the city and the Consorcio.
 
 **Say:**
-- So on Monday, EMT should do five things. Request the extra 25.6 megawatts for the three depots.
+- On Monday, EMT should do five things. Request the extra 25.6 megawatts for the three depots.
 - Launch a tender for 382 electric buses a year.
 - Switch on the charging software at the first converted depot.
 - Rearrange the timetable with the 17 spare buses.

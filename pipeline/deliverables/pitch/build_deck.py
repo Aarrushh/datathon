@@ -162,6 +162,8 @@ apply_years = ", ".join(
 )
 
 # ---------- the parts of the pitch, in the order of the story page (D-056, D-060, D-062, D-064) ----------
+# the first and the last depot of the path, as 'name year'
+path_first, path_last = depot_years.split(", ")[0], depot_years.split(", ")[-1]
 parts = [
     dict(
         time="0:00-0:40",
@@ -223,15 +225,15 @@ parts = [
         time="1:45-2:05",
         title="The plan",
         serves="Path, conditions",
-        page="Chapter 'The plan': the decade plays, depots and their lines turn green; the depots listed in order with their year",
+        page="Chapter 'The plan': the decade plays on our path, each depot's lines turn green in its year; the roadmap beside it: the year, the depot, who acts and what must come first",
         numbers=(
             f"First depot: {first_depot['depot_name']}, {n0(num('depot works: lowest share of buses usable'))} % of buses usable during the works; "
             f"{best_rate} electric buses a year; last gas bus out in {credible_year}. All electric on our path: {depot_years}."
         ),
         say=[
-            f"The plan converts one depot at a time, starting with {first_depot['depot_name']}, and no bus is taken out of service during the works.",
-            f"Each year EMT replaces {best_rate} gas buses with electric ones, a pace it has already managed.",
-            f"The last gas bus leaves in {credible_year}.",
+            f"The plan converts one depot at a time, from {path_first.rsplit(' ', 1)[0]} in {path_first.rsplit(' ', 1)[1]} to {path_last.rsplit(' ', 1)[0]} in {path_last.rsplit(' ', 1)[1]}.",
+            "No depot gets its buses before its grid connection is live, and no bus leaves service during the works.",
+            f"Each year EMT replaces {best_rate} gas buses, a pace it has managed.",
         ],
     ),
     dict(
@@ -254,7 +256,7 @@ parts = [
             f"About half, {a('renewal_anyway_meur', P32)} million, EMT would spend anyway, because its old gas buses must be replaced with something.",
             f"The other half, {a('borrowed_extra_meur', P32)} million, is the extra cost of choosing electric, and we propose that EMT borrows it.",
             f"Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about {a('saving_meur_a_year', P32)} million euros a year in energy and maintenance.",
-            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the City Council and the regional transport authority that fund EMT. That is about {a('city_cent_per_trip', P32, 1)} cents per bus trip.",
+            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the City Council and the regional transport authority. That is about {a('city_cent_per_trip', P32, 1)} cents per bus trip.",
         ],
     ),
     dict(
@@ -306,7 +308,7 @@ parts = [
             f"managed charging; the re-cut with {reserve} reserve buses; the loan talks and {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
         ),
         say=[
-            f"So on Monday, EMT should do five things. Request the extra {grid_mw} megawatts for the three depots.",
+            f"On Monday, EMT should do five things. Request the extra {grid_mw} megawatts for the three depots.",
             f"Launch a tender for {best_rate} electric buses a year.",
             "Switch on the charging software at the first converted depot.",
             f"Rearrange the timetable with the {reserve} spare buses.",
@@ -473,6 +475,10 @@ guide += [
     f"- **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is {n0(asked('electric_extra_meur'))} M€: the higher bus price and the depots. That is {n0(asked('electric_extra_eur_per_t', P32))} € a tonne on our path, {n0(asked('electric_extra_eur_per_t_after_saving', P32))} € after the running cost saved.",
     f"- **Is it really {best_rate} a year?** {best_rate} gas buses are replaced a year. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
     "- **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.",
+    f"- **What is your weakest point?** One weekday stands for the whole year. The km EMT really runs are {a('km_published_pct_of_modelled')} % of that, so our totals of energy and CO2 run high. Every path carries the same factor, so the comparison holds. Say it before they find it.",
+    f"- **Has another city tried {s1_year}?** Berlin did, and dropped it. Its lesson is ours: depots, not buses, set the pace. Staff shortage was also a stated cause there.",
+    f"- **How does this compare with EMT's own target?** EMT's chief executive has said {emt_target} and more than {a('emt_own_cost_estimate_meur')} M€. We find {credible_year} is possible at EMT's best delivery year, for {n1(p_32['capex_meur'])} M€ in 2026 to {last_year} at the brief's prices. The two figures do not cover the same things, so do not call ours cheaper.",
+    f"- **What about the gas buses retired early?** On our path {n1(p_32['early_value_meur'])} M€ of their value is written off. It is not new spending, so it is shown beside capex, not in it.",
     "- **What is not covered?** Staff and workshop training, the gas stations written off, and how available electric buses are. Say so plainly.",
     "",
 ]

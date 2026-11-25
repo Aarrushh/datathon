@@ -315,6 +315,25 @@ tech = {
     scen: {lid: "".join(ys.get(y, "C") for y in YEARS) for lid, ys in by_line.items()}
     for scen, by_line in state.items()
 }
+# the 2032 path on the map (D-067, a display rule, no new number): a depot's lines turn electric in the
+# year the answers table gives for that depot; a line that is not gas in the first year stays as it is
+PATH_YEAR = dict(DEPOT_YEARS)
+line_depot = {str(r["line_id"]): r["depot_name"] for r in file2}
+missing_depots = sorted(set(line_depot.values()) - set(PATH_YEAR))
+if missing_depots:
+    raise SystemExit(
+        f"no all-electric year in client_questions.csv for {missing_depots}"
+    )
+tech["2"] = {
+    lid: "".join(
+        first[0]
+        if first[0] != TECH_CODE["CNG"]
+        else TECH_CODE["BEV" if year >= PATH_YEAR[line_depot[lid]] else "CNG"]
+        for year in YEARS
+    )
+    for lid, first in tech["0"].items()
+    if lid in line_depot
+}
 
 # ------------------------------------------------------------------ shapes and duties (NB4 day replay on the re-cut duties)
 timeline = json.loads((SIMDIR / "duty_timeline.json").read_text(encoding="utf-8"))
@@ -678,9 +697,15 @@ TEXT = {
         for i, (name, year) in enumerate(GRID_APPLY, 1)
     },
     **{
-        f"depot_{i}": f"{name} · {year}"
+        f"depot_{i}": f"{year} · {name}"
         for i, (name, year) in enumerate(DEPOT_YEARS, 1)
     },
+    "path_first_year": str(DEPOT_YEARS[0][1]),
+    "last_depot": DEPOT_YEARS[-1][0],
+    "air_low": fmt(asked("air_value_low_meur", "2032 path")),
+    "air_high": fmt(asked("air_value_high_meur", "2032 path")),
+    "emt_meur": fmt(asked("emt_own_cost_estimate_meur")),
+    "km_pct": fmt(asked("km_published_pct_of_modelled")),
     "t_net_low": fmt(asked("eur_per_t_net_low", "2032 path")),
     "t_net_high": fmt(asked("eur_per_t_net_high", "2032 path")),
     "t_gross": fmt(asked("eur_per_t", "2032 path")),

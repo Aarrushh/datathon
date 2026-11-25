@@ -24,7 +24,7 @@
 | 0:00-0:40 | The answer: 2032, and why not 2030 | The opening: one bus, the city, then bars for the CO2 of the three paths, the buses 2030 needs, and EMT's own target | Path |
 | 0:40-1:10 | The bus: range is not the limit | Chapter 'The bus': the bus drives its day, its battery runs out and it stops; then the re-cut, and it keeps driving | Evidence |
 | 1:10-1:45 | The depots: power is the limit | Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced | Evidence, conditions, investment |
-| 1:45-2:05 | The plan | Chapter 'The plan': the decade plays, depots and their lines turn green; the depots listed in order with their year | Path, conditions |
+| 1:45-2:05 | The plan | Chapter 'The plan': the decade plays on our path, each depot's lines turn green in its year; the roadmap beside it: the year, the depot, who acts and what must come first | Path, conditions |
 | 2:05-3:00 | The cost, and who pays | Chapter 'The cost': the four parts of the cost, bars for the running cost, the payback and the cash peak, then one bar split in two (what gas buses would cost anyway, the extra that is borrowed) and bars for who repays it each year | Investment |
 | 3:00-3:55 | Trust: what failed, and the bad days | Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life | Assumptions, conditions |
 | 3:55-4:15 | Other cities: the method and what it needs | Chapter 'Other cities': the method passes over four city maps | Evidence |
@@ -93,4 +93,8 @@ What to say on each is in `pitch_outline.md`.
 - **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is 707 M€: the higher bus price and the depots. That is 947 € a tonne on our path, 575 € after the running cost saved.
 - **Is it really 382 a year?** 382 gas buses are replaced a year. With the renewal of old electric buses the path buys up to 401 in 2031, a little above EMT's record. Say it before they find it.
 - **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.
+- **What is your weakest point?** One weekday stands for the whole year. The km EMT really runs are 82 % of that, so our totals of energy and CO2 run high. Every path carries the same factor, so the comparison holds. Say it before they find it.
+- **Has another city tried 2030?** Berlin did, and dropped it. Its lesson is ours: depots, not buses, set the pace. Staff shortage was also a stated cause there.
+- **How does this compare with EMT's own target?** EMT's chief executive has said 2033 and more than 2,000 M€. We find 2032 is possible at EMT's best delivery year, for 1,394.9 M€ in 2026 to 2035 at the brief's prices. The two figures do not cover the same things, so do not call ours cheaper.
+- **What about the gas buses retired early?** On our path 75.1 M€ of their value is written off. It is not new spending, so it is shown beside capex, not in it.
 - **What is not covered?** Staff and workshop training, the gas stations written off, and how available electric buses are. Say so plainly.
