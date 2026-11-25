@@ -681,6 +681,10 @@ TEXT = {
         f"depot_{i}": f"{name} · {year}"
         for i, (name, year) in enumerate(DEPOT_YEARS, 1)
     },
+    "t_net_low": fmt(asked("eur_per_t_net_low", "2032 path")),
+    "t_net_high": fmt(asked("eur_per_t_net_high", "2032 path")),
+    "t_gross": fmt(asked("eur_per_t", "2032 path")),
+    "cost_spread": fmt(asked("cost_spread_4pct_pct"), 1),
     "el_breakeven": fmt(asked("electricity_breakeven_pct")),
     "el_now": fmt(asked("electricity_eur_mwh")),
     "el_even": fmt(asked("electricity_breakeven_eur_mwh")),
