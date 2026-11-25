@@ -42,6 +42,9 @@ HAND = PIPE / "analysis" / "handoff"
 SIMDIR = HAND / "sim"
 TEMPLATE = Path(__file__).with_name("template.html")
 OUT = PIPE / "output" / "Madrid_Simulation.html"
+# the BI page (D-068): the same filled template, opened straight on the four views
+OUT_BI = PIPE / "output" / "EMT_BI_Visualisation.html"
+BI_TITLE = "EMT Madrid bus fleet transition: the four views (The Datathoners)"
 
 SETTINGS = load_settings()
 STD, ART = SETTINGS["BUS_TYPES"]["std12"], SETTINGS["BUS_TYPES"]["art18"]
@@ -1001,6 +1004,13 @@ page = page.replace(
 )
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(page, encoding="utf-8")
+bi_page, n_title = re.subn(
+    r"<title>.*?</title>", f"<title>{BI_TITLE}</title>", page, count=1
+)
+bi_page, n_body = re.subn(r"<body>", '<body class="appendix bi">', bi_page, count=1)
+if (n_title, n_body) != (1, 1):
+    raise SystemExit("the template has no <title> or no <body> for the BI page")
+OUT_BI.write_text(bi_page, encoding="utf-8")
 
 print(
     f"lines {len(file2)} | shapes {len(shapes)} | duties {len(duties)} | load steps {len(steps)}"
@@ -1011,3 +1021,6 @@ print(
 )
 print(f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}")
 print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)")
+print(
+    f"wrote {OUT_BI.relative_to(ROOT).as_posix()} ({OUT_BI.stat().st_size / 1e6:.2f} MB)"
+)

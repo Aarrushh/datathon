@@ -323,6 +323,11 @@ h1,h2,h3{font-weight:600;letter-spacing:0}
 .apx li:before{content:counter(apx);grid-row:1 / 3;font:600 20px/1.2 var(--f-display);color:var(--muted)}
 .apx a{color:var(--ink);text-decoration:none;font-family:var(--f-display);font-size:18px}
 .apx span{grid-column:2;font-size:13.5px;color:var(--muted)}
+/* the BI page (D-068): the same file opened straight on the four views; the story parts are hidden */
+.bi-only{display:none}
+body.bi>#stage,body.bi>.topic,body.bi>#appendix-top,body.bi>#connections,body.bi .story-only{display:none}
+body.bi>section.bi-only{display:block;min-height:0;padding-top:48px;padding-bottom:36px}body.bi a.bi-only{display:inline}
+body.bi .sec.view,body.bi #files{min-height:0}
 details.more{margin-top:8px}
 details.more>summary{font:600 13px/1.3 var(--f-body);color:var(--muted);cursor:pointer}
 details.more>p{margin-top:6px}
@@ -603,15 +608,34 @@ details.more>p{margin-top:6px}
 
 <nav class="nav" aria-label="Sections">
   <b>Madrid bus transition</b>
-  <a href="#stage">The stage</a>
-  <a href="#topic-lines" style="--c:var(--lines)"><i></i>Lines</a>
-  <a href="#topic-depots" style="--c:var(--depots)"><i></i>Depots</a>
-  <a href="#topic-plan" style="--c:var(--plan)"><i></i>The plan</a>
-  <a href="#topic-benchmark" style="--c:var(--bench)"><i></i>Benchmark</a>
-  <a href="#connections">How they connect</a>
-  <a href="#view-i">Views (i) to (iv)</a>
+  <a href="#stage" class="story-only">The stage</a>
+  <a href="#topic-lines" class="story-only" style="--c:var(--lines)"><i></i>Lines</a>
+  <a href="#topic-depots" class="story-only" style="--c:var(--depots)"><i></i>Depots</a>
+  <a href="#topic-plan" class="story-only" style="--c:var(--plan)"><i></i>The plan</a>
+  <a href="#topic-benchmark" class="story-only" style="--c:var(--bench)"><i></i>Benchmark</a>
+  <a href="#connections" class="story-only">How they connect</a>
+  <a href="#view-i" class="story-only">Views (i) to (iv)</a>
+  <a href="#view-i" class="bi-only">(i) Routes</a>
+  <a href="#view-ii" class="bi-only">(ii) Depots</a>
+  <a href="#view-iii" class="bi-only">(iii) Benchmark</a>
+  <a href="#view-iv" class="bi-only">(iv) Scenarios</a>
   <a href="#files">The four files</a>
 </nav>
+
+<section class="sec bi-only" id="bi-top">
+  <div class="sec-head">
+    <p class="eyebrow">BI visualisation · The Datathoners</p>
+    <h2>EMT Madrid's bus fleet to zero emission, in four views</h2>
+    <p class="lede">One file, opened by double-click, with nothing to install and no connection needed. Every value shown is a row of the four files delivered with it. Hover a line, a depot or a bar for its values and where they come from.</p>
+  </div>
+  <ol class="apx">
+    <li><a href="#view-i"><b>View (i) · Routes</b></a><span>Each line by the year it turns electric, or by how it charges · File_2.csv</span></li>
+    <li><a href="#view-ii"><b>View (ii) · Depots</b></a><span>Lines, buses, power, connection and readiness. Green = Ready, amber = Upgrade, red = Critical; solid ring = evidenced connection, dashed ring = estimated · File_3.csv</span></li>
+    <li><a href="#view-iii"><b>View (iii) · Benchmark</b></a><span>Madrid against selected European cities; hatched bars rest on a proxy value · File_1.csv</span></li>
+    <li><a href="#view-iv"><b>View (iv) · Scenarios</b></a><span>S0 against S1, year by year from 2026 to 2035 · File_4.csv</span></li>
+    <li><a href="#files"><b>The four files</b></a><span>The tables exactly as the notebooks saved them</span></li>
+  </ol>
+</section>
 
 <section class="sec" id="appendix-top">
   <div class="sec-head">
@@ -874,7 +898,7 @@ details.more>p{margin-top:6px}
   <div class="sec-head">
     <p class="eyebrow">The four files</p>
     <h2>Every value on this page comes from these files</h2>
-    <p>The four files exactly as the notebooks saved them. The simulation adds the day replay of NB4, a modelled supplement that never changes the files.</p>
+    <p>The four files exactly as the notebooks saved them.<span class="story-only"> The simulation adds the day replay of NB4, a modelled supplement that never changes the files.</span></p>
   </div>
   <details open><summary>File_1.csv · benchmark</summary><div class="tw" id="t1"></div></details>
   <details><summary>File_2.csv · lines</summary><div class="tw" id="t2"></div></details>
@@ -882,7 +906,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 25 November 2026, 19:39 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 25 November 2026, 19:50 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -895,7 +919,7 @@ details.more>p{margin-top:6px}
 // A part opened alone (see the script in the head) gets a way back to the whole story.
 const FOCUS = document.documentElement.getAttribute('data-focus');
 if (FOCUS && document.getElementById(FOCUS)) {
-  const back = document.createElement('a'); back.className = 'whole'; back.href = location.pathname; back.textContent = 'Show the whole story';
+  const back = document.createElement('a'); back.className = 'whole'; back.href = location.pathname; back.textContent = document.body.classList.contains('bi') ? 'Show all four views' : 'Show the whole story';
   back.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', location.pathname); location.reload(); });
   document.body.appendChild(back);
 }

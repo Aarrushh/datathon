@@ -5,6 +5,7 @@ the four files or the analysis tables.
 
 Files looked for (name patterns, the first in name order):
     PAGE     pipeline/output/                 *story*.html, Madrid_*.html     (task T-028)
+    BI PAGE  pipeline/output/                 EMT_BI_*.html                   (task T-047)
     REPORT   pipeline/deliverables/report/    Analytical_Report*.pdf          (task T-029)
     PITCH    pipeline/deliverables/pitch/     pitch_outline*.md               (tasks T-030, T-041:
                                                the pitch is spoken over the page, D-060)
@@ -43,6 +44,7 @@ from pipeline.checks.check import check, finish, need, need_match
 ANALYSIS = ROOT / "pipeline" / "analysis"
 DOCUMENTS = {
     "story page": (ROOT / "pipeline" / "output", ("*story*.html", "Madrid_*.html")),
+    "BI page": (ROOT / "pipeline" / "output", ("EMT_BI_*.html",)),
     "report": (
         ROOT / "pipeline" / "deliverables" / "report",
         ("Analytical_Report*.pdf",),
