@@ -222,7 +222,7 @@ footer{padding:28px 6vw 48px;color:var(--muted);font-size:13px}
 .bars li{max-height:0;opacity:0;overflow:hidden;transition:opacity .5s,max-height .5s}
 .bars li.on{max-height:96px;opacity:1;padding:6px 0}
 .bars li span{display:flex;justify-content:space-between;gap:14px;font:600 clamp(15px,1.3vw,20px)/1.25 var(--f-serif,Georgia,serif);color:var(--cap,#fff)}
-.bars li i{display:block;height:13px;margin-top:5px;border-radius:7px;background:var(--accent,#1F8A4C);width:0;transition:width 1.1s .25s}
+.bars li i{display:block;height:13px;margin-top:5px;border-radius:7px;background:var(--accent,#1F8A4C);width:0;transition:width var(--bar,1.1s) .25s}
 .bars li.on i{width:var(--w)}
 .bars li.gas i{background:#B0703C}
 .bars li.grey i{background:#9A9384}
@@ -869,7 +869,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 25 November 2026, 14:01 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 25 November 2026, 14:06 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1270,7 +1270,7 @@ let peerT0 = 0;
 function drawPeers(ink, sky, n) {
   const names = Object.keys(PEERP), t = pinned ? 99 : (performance.now() - peerT0) / 1000, green = mixc(EL[0], EL[1], n);
   ctx.fillStyle = rgb(sky, 0.95); ctx.fillRect(0, 0, W, H);
-  const cw = W / names.length, R = Math.min(cw * 0.42, H * 0.27), cy = H * 0.4, sc = R / 13500, ix = -80 + (W + 160) * Math.min(1, t / 6.5);
+  const cw = W / names.length, R = Math.min(cw * 0.42, H * 0.27), cy = H * 0.4, sc = R / 13500, ix = -80 + (W + 160) * Math.min(1, t / clampT((V.talk || 7.6) * 0.85, 3, 8));
   names.forEach((name, i) => {
     const cx = cw * (i + 0.5), done = Math.max(0, Math.min(1, (ix - (cx - R)) / (2 * R)));
     ctx.save(); ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 0.9 / sc; ctx.strokeStyle = rgb(ink, 0.34); ctx.stroke(PEERP[name]); ctx.restore();
@@ -1322,7 +1322,7 @@ function busNow() {
 const BOOM = { wait: 0.7, drive: 1.5, far: 800, show: 2.0 };
 function boomStep(b) {
   const o = { gone: false, t: null, k: 1 }; if (!S.boom) return o;
-  const q = S.boom, bt = (performance.now() - q.t0) / 1000;
+  const q = S.boom, bt = (performance.now() - q.t0) / 1000 * (BOOM.wait + BOOM.drive + BOOM.show) / clampT((V.talk || 3.4) + 0.8, 3, 5.5);
   if (bt < BOOM.wait) return o;
   if (!q.p) { let dx = b.p[0] - CX, dy = b.p[1] - CY; const m = Math.hypot(dx, dy); if (m < 1) { dx = Math.cos(lastAng); dy = Math.sin(lastAng); } else { dx /= m; dy /= m; } q.p = [b.p[0], b.p[1]]; q.d = [dx, dy]; q.a = Math.atan2(dy, dx); goal.dist = 700; goal.el = 0.8; }
   const u = Math.min(1, (bt - BOOM.wait) / BOOM.drive), e = u * u;
@@ -1620,10 +1620,14 @@ function apply(ds, scene) {
   if (ds.play || scene) setPlay(ds.play === 'day' || ds.play === 'decade', ds.play === 'decade');
 }
 function setExplore(on) { stage.classList.toggle('explore', on); $('#v-explore').setAttribute('aria-pressed', String(on)); }
+// how long a step takes to say at the pitch's pace (140 words a minute): its animations last about that long
+const WPM = 140, clampT = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+function talkOf(el) { return clampT((el.textContent.trim().split(/\s+/).length) * 60 / WPM, 1.5, 12); }
+const story = () => !stage.classList.contains('explore');
 function setBeat(i) {
   i = Math.max(0, Math.min(BEATS.length - 1, i));
   const b = BEATS[i], step = i === V.i + 1 && b.ci === S.chapter;
-  V.i = i;
+  V.i = i; V.talk = talkOf(b.p); stage.style.setProperty('--bar', clampT(V.talk * 0.55, 0.8, 2.6).toFixed(2) + 's');
   if (step) apply(b.p.dataset, false);
   else {
     S.chapter = b.ci; CH.forEach((a, k) => { a.hidden = k !== b.ci; });
@@ -1715,7 +1719,7 @@ function frame(ts) {
     dirty = true; if (cut.t >= 1.15) { cut = null; S.veil = 0; }
   } else if (move || (!held && needMove)) {
     glide = null; // an hour still gliding starts again, from where it is, once the camera has arrived
-    if (!move) move = { t: 0, D: Math.max(2.2, Math.min(6.5, 2 + 1.25 * far)), dist: cam.dist, el: cam.el, yaw: cam.yaw, tx: cam.tx, ty: cam.ty };
+    if (!move) move = { t: 0, D: story() && V.talk ? clampT(V.talk * 0.8, 1.8, 6.5) : Math.max(2.2, Math.min(6.5, 2 + 1.25 * far)), dist: cam.dist, el: cam.el, yaw: cam.yaw, tx: cam.tx, ty: cam.ty };
     move.t += dt; const u = Math.min(1, move.t / move.D), e = ease(u);
     cam.dist = Math.exp(mix1(Math.log(move.dist), Math.log(goal.dist), e));
     cam.el = mix1(move.el, goal.el, e); cam.yaw = mix1(move.yaw, goal.yaw, e);
@@ -1730,7 +1734,7 @@ function frame(ts) {
     for (const p of ['yaw', 'el']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 1e-4) { cam[p] += v * k; dirty = true; } }
     for (const p of ['tx', 'ty']) { const v = goal[p] - cam[p]; if (Math.abs(v) > 0.05) { cam[p] += v * kt; dirty = true; } }
     // away from the bus the hour glides once, with the buses faded out
-    if (S.warp != null && !glide) glide = { t: 0, from: S.T, to: S.warp, D: Math.max(1.4, Math.min(3.5, 1.2 + 0.22 * Math.abs(S.warp - S.T))) };
+    if (S.warp != null && !glide) glide = { t: 0, from: S.T, to: S.warp, D: story() && V.talk ? clampT(V.talk * 0.6, 1.2, 3.5) : Math.max(1.4, Math.min(3.5, 1.2 + 0.22 * Math.abs(S.warp - S.T))) };
     if (glide) {
       glide.t += dt; const u = Math.min(1, glide.t / glide.D);
       setHour(mix1(glide.from, glide.to, ease(u)));
