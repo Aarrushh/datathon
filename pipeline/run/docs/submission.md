@@ -42,6 +42,14 @@ There is no sign-off row in the checklist. The sign-off is V-13 (`pipeline/check
 
 ## Result of the final check
 
+**Latest state (25 November 2026, evening, `gw/LN-17` after D-068 and D-069).** This block replaces what the older text below says about the report, the page, the pitch and the checklist.
+- The report is in the repository (`pipeline/deliverables/report/`): 5 body pages, annexes after it. V-17 passes, and V-16 matches every number of the story page, the BI page, the report and the pitch notes.
+- Deliverable 3 is `pipeline/output/EMT_BI_Visualisation.html`; Deliverable 5 is presented from `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx`, with `pipeline/output/Madrid_Simulation.html` as the live backup.
+- Views (i) and (ii) are static output in NB2b and NB2a (T-049); views (iii) and (iv) already were, in NB3 and NB2b.
+- The brief checklist stands at 56 of 57 rows met. The open row is D5-02: the team's rehearsal timed against a clock.
+- `python pipeline/run/verify.py`: plan-lock, format, lint, imports and tests pass. The smoke step fails only on V-14 (the open row D5-02) and V-18 (the new-person test record, which needs a person). V-03 and V-20 are slow and were not run.
+- Still for a person: the notebooks downloaded from Colab (brief 5.1), the new-person test, the timed rehearsal.
+
 **Latest state (merge `43e6233`, after `gw/LN-17` 87830bd and 18cbb9c and main D-061).** The full verify was stopped at the user's request. Only the checks touched by the last merges were run:
 - V-17 report: 18 passed, 0 failed.
 - V-16 numbers shown: 10 passed, 0 failed (pitch 45 of 45).
