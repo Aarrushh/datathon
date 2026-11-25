@@ -76,7 +76,7 @@ The spoken lines are 701 words: 5:00 at 140 words a minute, the pitch's limit is
 
 **On the page:** Chapter 'The cost': the four parts of the cost, bars for the running cost, the payback and the cash peak, then one bar split in two (what gas buses would cost anyway, the extra that is borrowed) and bars for who repays it each year
 
-**The numbers behind it:** Ten-year cost: today's pace 1,394.9 M€, our path 1,394.9 M€, 2030 1,394.0 M€. Cost per tonne: 2,475, 1,869 and 1,654 €. Energy and maintenance: 85.3 M€ a year today, 44.0 all electric. Highest year 281.5 M€ against EMT's 52.7 M€ of investment in 2025: 5.3 times. Financing: 688 M€ is the same buses bought as gas buses; the extra 707 M€ is borrowed as it is spent, 15 years at 4 %. The debt peaks at 416 M€ in 2031 and is cleared by 2042 with 34 M€ a year of running cost saved (at EMT's published km) and 23 M€ a year from the city and the Consorcio.
+**The numbers behind it:** Ten-year cost: today's pace 1,394.9 M€, our path 1,394.9 M€, 2030 1,394.0 M€. Cost per tonne: 2,475, 1,869 and 1,654 €; on the net CO2 figure our path is 1,594 to 1,658 €. Capex, energy and maintenance of the decade, discounted at 4 %: 1,629, 1,641 and 1,642 M€. Energy and maintenance: 85.3 M€ a year today, 44.0 all electric. Highest year 281.5 M€ against EMT's 52.7 M€ of investment in 2025: 5.3 times. Financing: 688 M€ is the same buses bought as gas buses; the extra 707 M€ is borrowed as it is spent, 15 years at 4 %. The debt peaks at 416 M€ in 2031 and is cleared by 2042 with 34 M€ a year of running cost saved (at EMT's published km) and 23 M€ a year from the city and the Consorcio.
 
 **Say:**
 - The plan costs 1,395 million euros over ten years.
