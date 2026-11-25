@@ -72,3 +72,62 @@ def test_a_cleaner_grid_only_raises_the_co2_avoided(table):
     assert c.grid_factor(2035) == pytest.approx(c.grid_factor(2030))
     for path in (c.S0, c.P32, c.S1):
         assert value(table, "avoided_gain_pct", path) > 0
+
+
+# ---- the edge cases (task T-045, decision D-064)
+
+
+@pytest.fixture(scope="module")
+def edge(table):
+    return c.edge_cases(table)
+
+
+def test_the_three_sources_of_money_add_up_to_the_capex(edge):
+    parts = sum(
+        value(edge, item, c.P32)
+        for item in (
+            "renewal_anyway_meur",
+            "loan_repaid_by_saving_meur",
+            "grant_or_city_meur",
+        )
+    )
+    assert parts == pytest.approx(float(c.SUMMARY[c.P32].capex_meur))
+
+
+def test_the_loan_is_within_what_the_eib_lends(edge):
+    assert value(edge, "loan_repaid_by_saving_meur", c.P32) < value(
+        edge, "eib_max_meur", c.P32
+    )
+
+
+def test_a_shorter_range_leaves_more_duties_short(edge):
+    short = {
+        path: value(edge, "duties_short", path)
+        for path in ("hot day", "aged battery", "hot day, aged battery")
+    }
+    assert 0 < short["hot day"] <= short["hot day, aged battery"]
+    assert short["aged battery"] <= short["hot day, aged battery"]
+    assert short["hot day, aged battery"] < value(edge, "duties", c.ALL)
+
+
+def test_spare_buses_help_after_a_night_without_grid():
+    duties = c.read_table(c.HAND / "duties_recut.csv")
+    none, _ = c.covered_without_charging(duties, 0)
+    some, trips = c.covered_without_charging(duties, 50)
+    assert none < some <= len(duties)
+    assert trips <= int(duties["n_trips"].sum())
+
+
+def test_gas_buses_soften_a_night_without_grid(edge):
+    electric = value(edge, "trips_run_pct", "all electric")
+    assert 0 < electric < 100
+    first, last = str(c.YEARS[0]), str(c.YEARS[-1])
+    assert value(edge, "trips_run_pct", first) > electric
+    assert value(edge, "trips_run_pct", last) == pytest.approx(electric)
+
+
+def test_the_last_depot_is_all_electric_when_the_last_gas_bus_leaves(edge):
+    years = edge[edge["item"] == "all_electric_year"]["value"]
+    assert len(years) == 5
+    assert int(years.max()) == int(c.SUMMARY[c.P32].first_year_100_pct)
+    assert list(years) == sorted(years)

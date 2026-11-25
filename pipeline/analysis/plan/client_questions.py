@@ -56,6 +56,13 @@ path32 = read_table(HAND / "path_2032_by_year.csv")
 summary = read_table(HAND / "path_2032_summary.csv")
 life_table = read_table(HAND / "roadmap_bus_life_retest.csv")
 tests = read_table(HAND / "roadmap_assumption_tests.csv")
+# assumption: a new grid connection takes two years. The one study that covers Spain says "multiple
+# years" and gives no count (Transport & Environment 2025, saved as te_depot_charging_2025.txt).
+GRID_YEARS = 2
+sweeps = read_table(HAND / "roadmap_sweeps.csv")
+DEPOT_ORDER = sweeps.loc[
+    (sweeps["sweep"] == "allocation") & (sweeps["value"] == "main"), "order"
+].iloc[0]
 file4 = read_table(FILES / "File_4.csv")
 unit_costs = read_table(EVIDENCE / "unit_costs.csv")
 
@@ -1112,8 +1119,579 @@ def answers():
     return pd.DataFrame(rows)
 
 
+def covered_without_charging(duties, spares):
+    """Trips that still run on the day after a night with no charging.
+
+    Each bus keeps what its own duty left in the battery; a bus can take any duty of its bus type
+    that fits in what it has left. Spare buses are full. Smallest need first, on the bus with the
+    least charge that still fits: this gives the most duties that can run.
+    """
+    run_trips = run_duties = 0
+    for kind, rows in duties.groupby("bus_type"):
+        left = sorted(1 - rows["km_with_depot_runs"] / rows["range_km"])
+        if kind == "Standard":
+            left = sorted(left + [1.0] * spares)
+        need = sorted(
+            zip(rows["km_with_depot_runs"] / rows["range_km"], rows["n_trips"])
+        )
+        i = 0
+        for share, trips in need:
+            while i < len(left) and left[i] < share:
+                i += 1
+            if i == len(left):
+                break
+            i += 1
+            run_duties += 1
+            run_trips += int(trips)
+    return run_duties, run_trips
+
+
+def edge_cases(table):
+    """The edge cases of decision D-064, from the answers so far and the tables of the notebooks."""
+    got = {(r.item, r.path): float(r.value) for r in table.itertuples()}
+    rows = []
+
+    def add(question, item, path, value, unit, tag, note=""):
+        rows.append(
+            {
+                "question": question,
+                "item": item,
+                "path": path,
+                "value": float(value),
+                "unit": unit,
+                "tag": tag,
+                "note": note,
+            }
+        )
+
+    duties = read_table(HAND / "duties_recut.csv")
+    by_year = read_table(HAND / "duty_recut_by_year.csv")
+    works = read_table(HAND / "depot_works_summary.csv")
+    file3 = read_table(FILES / "File_3.csv")
+    p = SUMMARY[P32]
+    capex = float(p.capex_meur)
+
+    # ---- how to pay: three sources for the 2032 path
+    q = "financing"
+    extra = got[("electric_extra_meur", ALL)]
+    anyway = capex - extra
+    years = len(YEARS)
+    add(
+        q,
+        "renewal_anyway_meur",
+        P32,
+        anyway,
+        "M EUR",
+        "D",
+        "the same buses bought as gas buses",
+    )
+    add(q, "renewal_anyway_meur_a_year", P32, anyway / years, "M EUR a year", "D")
+    add(q, "renewal_anyway_pct_of_capex", P32, 100 * anyway / capex, "% of capex", "D")
+    saving_year = got[("running_saving_meur_year_published_km", "all electric")]
+    term = int(IN["eib_tenor_years"])
+    factor = (1 - (1 + DISCOUNT_RATE) ** -term) / DISCOUNT_RATE
+    loan = saving_year * factor
+    add(
+        q,
+        "loan_rate_pct",
+        ALL,
+        100 * DISCOUNT_RATE,
+        "% a year",
+        "A",
+        "assumed, as the discount rate",
+    )
+    add(
+        q,
+        "loan_years",
+        ALL,
+        term,
+        "years",
+        "V",
+        "the length of the EIB's 2024 loan to EMT",
+    )
+    add(
+        q,
+        "region_green_bond_coupon_pct",
+        ALL,
+        IN["region_green_bond_coupon_pct"],
+        "% a year",
+        "P",
+        "what the Madrid region paid in 2026, for scale",
+    )
+    add(
+        q,
+        "city_contribution_2025_meur",
+        ALL,
+        IN["city_contribution_2025_eur"] / 1e6,
+        "M EUR",
+        "P",
+        "what the City Council paid EMT in 2025",
+    )
+    add(
+        q,
+        "emt_investment_2027_budget_meur",
+        ALL,
+        IN["emt_investment_2027_budget_eur"] / 1e6,
+        "M EUR",
+        "P",
+        "EMT's draft budget for 2027",
+    )
+    add(
+        q,
+        "emt_buses_2027_budget",
+        ALL,
+        IN["emt_buses_2027_budget"],
+        "electric buses",
+        "P",
+    )
+    add(
+        q,
+        "path_buses_2027",
+        P32,
+        float(path32.loc[path32["year"] == 2027, "buses_bought"].iloc[0]),
+        "buses",
+        "D",
+    )
+    add(
+        q,
+        "path_capex_2027_meur",
+        P32,
+        float(path32.loc[path32["year"] == 2027, "capex_meur"].iloc[0]),
+        "M EUR",
+        "D",
+    )
+    add(
+        q,
+        "lease_framework_meur",
+        ALL,
+        IN["lease_framework_eur"] / 1e6,
+        "M EUR",
+        "P",
+        "a Spanish operator's lease framework, 2026",
+    )
+    add(
+        q,
+        "afif_awarded_2025_meur",
+        ALL,
+        IN["afif_awarded_2025_eur"] / 1e6,
+        "M EUR",
+        "V",
+        "EU charging grants, all of Europe; the call is closed",
+    )
+    add(
+        q,
+        "social_climate_fleets_meur",
+        ALL,
+        IN["social_climate_fleets_eur"] / 1e6,
+        "M EUR",
+        "V",
+        "all of Spain, 2026-2032, draft",
+    )
+    add(
+        q,
+        "prtr_buses_grant_meur",
+        ALL,
+        IN["prtr_buses_grant_eur"] / 1e6,
+        "M EUR",
+        "V",
+        "closed in 2025",
+    )
+    add(q, "prtr_buses", ALL, IN["prtr_buses"], "electric buses", "V")
+    add(
+        q,
+        "prtr_grant_keur_per_bus",
+        ALL,
+        IN["prtr_buses_grant_eur"] / IN["prtr_buses"] / 1e3,
+        "thousand EUR per bus",
+        "D",
+    )
+    add(
+        q,
+        "loan_payment_meur_a_year",
+        P32,
+        saving_year,
+        "M EUR a year",
+        "P",
+        "the running cost saved once all electric, EMT's published km",
+    )
+    add(
+        q,
+        "loan_repaid_by_saving_meur",
+        P32,
+        loan,
+        "M EUR",
+        "P",
+        "the loan that payment repays",
+    )
+    add(q, "loan_pct_of_capex", P32, 100 * loan / capex, "% of capex", "P")
+    add(
+        q,
+        "eib_max_share_pct",
+        ALL,
+        IN["eib_max_share_pct"],
+        "% of project cost",
+        TAG["eib_max_share_pct"],
+    )
+    add(q, "eib_max_meur", P32, IN["eib_max_share_pct"] / 100 * capex, "M EUR", "D")
+    rest = extra - loan
+    add(
+        q,
+        "grant_or_city_meur",
+        P32,
+        rest,
+        "M EUR",
+        "P",
+        "the extra cost of going electric that the saving does not repay",
+    )
+    add(q, "grant_or_city_meur_a_year", P32, rest / years, "M EUR a year", "P")
+    add(q, "grant_or_city_pct_of_capex", P32, 100 * rest / capex, "% of capex", "P")
+    add(
+        q,
+        "grant_or_city_cent_per_trip",
+        P32,
+        100 * rest * 1e6 / years / IN["emt_passengers_2025"],
+        "cent per bus trip",
+        "P",
+        "over ten years of 2025's trips",
+    )
+    add(
+        q,
+        "eu_known_pct_of_grant_or_city",
+        P32,
+        100 * got[("eu_funding_known_meur", ALL)] / rest,
+        "%",
+        "D",
+        "the 2024 loan and grant, for scale",
+    )
+    highest = float(p.highest_year_meur)
+    add(
+        q,
+        "highest_year_above_renewal_meur",
+        P32,
+        highest - anyway / years,
+        "M EUR",
+        "D",
+        "what the loan has to smooth in the highest year",
+    )
+
+    # ---- a hot day, a cold day, an aged battery: the duties against a shorter range
+    q = "weather and age"
+    n = len(duties)
+    km, rng = duties["km_with_depot_runs"], duties["range_km"]
+    spares = int(
+        by_year.sort_values(["scenario", "year"])["buses_not_in_a_duty"].iloc[-1]
+    )
+    hot, cold = IN["hot_day_range_loss_pct"], IN["cold_day_uplift_pct"]
+    soh = IN["battery_soh_warranty_pct"]
+    cases = {
+        "hot day": 1 - hot / 100,
+        "cold day": 1 / (1 + cold / 100),
+        "aged battery": soh / 100,
+        "hot day, aged battery": soh / 100 * (1 - hot / 100),
+    }
+    add(
+        q,
+        "duties",
+        ALL,
+        n,
+        "duties",
+        "D",
+        "every bus-day of the all-electric fleet after the re-cut",
+    )
+    add(
+        q,
+        "hot_day_range_loss_pct",
+        ALL,
+        hot,
+        "% of the range",
+        TAG["hot_day_range_loss_pct"],
+    )
+    add(
+        q, "cold_day_uplift_pct", ALL, cold, "% more energy", TAG["cold_day_uplift_pct"]
+    )
+    add(
+        q,
+        "battery_soh_warranty_pct",
+        ALL,
+        soh,
+        "% of capacity",
+        TAG["battery_soh_warranty_pct"],
+    )
+    add(
+        q,
+        "spare_buses",
+        ALL,
+        spares,
+        "buses",
+        "D",
+        "buses in no duty on the reference day",
+    )
+    add(q, "spare_buses_pct", ALL, 100 * spares / n, "% of duties", "D")
+    for name, f in cases.items():
+        short = km > rng * f
+        add(q, "range_pct", name, 100 * f, "% of the range", "D")
+        add(
+            q,
+            "range_km_standard",
+            name,
+            float(SETTINGS["BUS_TYPES"]["std12"]["range_km"]) * f,
+            "km",
+            "D",
+        )
+        add(q, "duties_short", name, int(short.sum()), "duties", "P")
+        add(q, "duties_short_pct", name, 100 * short.mean(), "% of duties", "P")
+        add(q, "duties_ok_pct", name, 100 - 100 * short.mean(), "% of duties", "P")
+        add(
+            q,
+            "topup_km_average",
+            name,
+            float((km - rng * f)[short].mean()) if short.any() else 0.0,
+            "km",
+            "P",
+            "what a short duty lacks, on average",
+        )
+        lack_kwh = (
+            float((km - rng * f)[short].mean()) if short.any() else 0.0
+        ) * float(SETTINGS["BUS_TYPES"]["std12"]["kwh_per_km"])
+        add(
+            q,
+            "topup_minutes_average",
+            name,
+            60 * lack_kwh / float(SETTINGS["CHARGER_KW"]),
+            "minutes on a depot charger",
+            "P",
+            "at a standard bus's energy per km",
+        )
+
+    # ---- a night without grid
+    q = "night without grid"
+    run_duties, run_trips = covered_without_charging(duties, spares)
+    trips = int(duties["n_trips"].sum())
+    add(q, "duties_run", "all electric", run_duties, "duties", "D")
+    add(
+        q,
+        "trips_run_pct",
+        "all electric",
+        100 * run_trips / trips,
+        "% of trips",
+        "D",
+        "the day after a night with no charging",
+    )
+    add(
+        q,
+        "trips_lost_pct",
+        "all electric",
+        100 - 100 * run_trips / trips,
+        "% of trips",
+        "D",
+    )
+    add(
+        q,
+        "night_energy_mwh",
+        "all electric",
+        float(file3["night_energy_mwh"].sum()),
+        "MWh a night",
+        "D",
+    )
+    add(
+        q,
+        "blackout_2025_hours",
+        ALL,
+        IN["blackout_2025_hours"],
+        "hours",
+        TAG["blackout_2025_hours"],
+        "the longest anywhere in Spain",
+    )
+    add(
+        q,
+        "blackout_restored_hour",
+        ALL,
+        IN["blackout_restored_hour"],
+        "hour of the next morning",
+        "V",
+    )
+    add(
+        q,
+        "emt_passengers_blackout_day_m",
+        ALL,
+        IN["emt_passengers_blackout_day"] / 1e6,
+        "million bus trips",
+        "P",
+        "a record, on the day of the blackout",
+    )
+    add(
+        q,
+        "charge_hours",
+        ALL,
+        float(SETTINGS["CHARGE_HOURS"]),
+        "hours",
+        "V",
+        "the brief's night window",
+    )
+    lost_share = 1 - run_trips / trips
+    for row in path32.sort_values("year").itertuples():
+        electric = float(row.ze_share_pct) / 100
+        add(
+            q,
+            "trips_run_pct",
+            f"{int(row.year)}",
+            100 * (1 - electric * lost_share),
+            "% of trips",
+            "D",
+            "gas buses run as usual",
+        )
+
+    # ---- the grid connection, depot by depot, and the order of the 2032 path
+    q = "depots"
+    order = [s.strip() for s in str(DEPOT_ORDER).split(">")]
+    share = {int(r.year): float(r.ze_share_pct) for r in path32.itertuples()}
+    total = float(file3["buses_assigned"].sum())
+    done = 0.0
+    for rank, name in enumerate(order, 1):
+        d = file3[file3["depot_name"].str.startswith(name[:5])].iloc[0]
+        done += float(d.buses_assigned)
+        year = max(
+            min(y for y, s in share.items() if s >= 100 * done / total - 0.5),
+            int(d.conversion_year),
+        )
+        gap = max(float(d.peak_mw_managed) - float(d.connection_mw_estimate), 0.0)
+        add(q, "order", d.depot_name, rank, "place in the order", "D")
+        add(
+            q,
+            "all_electric_year",
+            d.depot_name,
+            year,
+            "year",
+            "D",
+            "first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3",
+        )
+        add(q, "need_mw", d.depot_name, float(d.peak_mw_managed), "MW", "D")
+        add(q, "has_mw", d.depot_name, float(d.connection_mw_estimate), "MW", "D")
+        add(q, "gap_mw", d.depot_name, gap, "MW", "D")
+        add(q, "buses", d.depot_name, float(d.buses_assigned), "buses", "D")
+        under = works[
+            (works["scenario"] == 1)
+            & works["depots_under_works"].fillna("").str.contains(d.depot_name[:5])
+        ]
+        if len(under):
+            add(
+                q,
+                "works_first_year",
+                d.depot_name,
+                int(under["year"].min()),
+                "year",
+                "D",
+            )
+            add(
+                q,
+                "works_last_year",
+                d.depot_name,
+                int(under["year"].max()),
+                "year",
+                "D",
+            )
+        if gap > 0:
+            apply = year - GRID_YEARS
+            add(
+                q,
+                "apply_by_year",
+                d.depot_name,
+                apply,
+                "year",
+                "A",
+                "the year the depot is all electric, less the connection time",
+            )
+            add(
+                q,
+                "slack_years",
+                d.depot_name,
+                apply - YEARS[0],
+                "years",
+                "A",
+                "after the first year of the plan",
+            )
+    add(
+        q,
+        "grid_connection_years",
+        ALL,
+        GRID_YEARS,
+        "years",
+        "A",
+        "assumed: 'multiple years' in the one study that covers Spain, read as two",
+    )
+    add(
+        q,
+        "grid_proposal_days",
+        ALL,
+        IN["grid_proposal_days"],
+        "days",
+        "V",
+        "the distributor's deadline to answer, by law",
+    )
+    add(
+        q,
+        "places_lost_all_placed_pct",
+        ALL,
+        100 * float(works["max_places_lost_share_all_placed"].max()),
+        "% of a depot's places",
+        "D",
+        "the most a depot can lose with every bus still placed",
+    )
+
+    # ---- the running-cost saving at other energy prices
+    q = "prices"
+    el = got[("energy_meur_year", "all electric")]
+    gas = got[("energy_meur_year", NOW)]
+    maint = got[("maintenance_saving_meur_year", "all electric")]
+    add(
+        q,
+        "electricity_breakeven_pct",
+        ALL,
+        100 * (gas / el - 1),
+        "% rise",
+        "P",
+        "the rise in the electricity price at which energy stops being cheaper",
+    )
+    add(
+        q,
+        "electricity_breakeven_eur_mwh",
+        ALL,
+        got[("electricity_eur_mwh", ALL)] * gas / el,
+        "EUR per MWh",
+        "P",
+    )
+    add(
+        q,
+        "electricity_all_saving_gone_pct",
+        ALL,
+        100 * (gas + maint) / el - 100,
+        "% rise",
+        "P",
+        "the rise at which the whole running-cost saving is gone",
+    )
+    for change in (-20, 20):
+        add(
+            q,
+            f"saving_meur_year_electricity_{change:+d}pct",
+            "all electric",
+            gas - el * (1 + change / 100) + maint,
+            "M EUR a year",
+            "P",
+        )
+        add(
+            q,
+            f"saving_meur_year_gas_{change:+d}pct",
+            "all electric",
+            gas * (1 + change / 100) - el + maint,
+            "M EUR a year",
+            "P",
+        )
+    return pd.DataFrame(rows)
+
+
 def main():
     table = answers()
+    table = pd.concat([table, edge_cases(table)], ignore_index=True)
     doubles = table[table.duplicated(["item", "path"], keep=False)]
     if len(doubles):
         raise SystemExit(

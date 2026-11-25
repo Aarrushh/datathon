@@ -183,3 +183,135 @@ risks,last_cng_year_at_250_a_year,all,2034.0,year,D,
 risks,last_cng_year_at_300_a_year,all,2033.0,year,D,
 risks,last_cng_year_at_382_a_year,all,2032.0,year,D,
 risks,gas_bill_swing_meur,all,17.1,M EUR,V,EMT's gas bill fell this much in one year
+financing,renewal_anyway_meur,2032 path,687.9128079999996,M EUR,D,the same buses bought as gas buses
+financing,renewal_anyway_meur_a_year,2032 path,68.79128079999995,M EUR a year,D,
+financing,renewal_anyway_pct_of_capex,2032 path,49.31632193507217,% of capex,D,
+financing,loan_rate_pct,all,4.0,% a year,A,"assumed, as the discount rate"
+financing,loan_years,all,15.0,years,V,the length of the EIB's 2024 loan to EMT
+financing,region_green_bond_coupon_pct,all,2.976,% a year,P,"what the Madrid region paid in 2026, for scale"
+financing,city_contribution_2025_meur,all,31.8,M EUR,P,what the City Council paid EMT in 2025
+financing,emt_investment_2027_budget_meur,all,167.2,M EUR,P,EMT's draft budget for 2027
+financing,emt_buses_2027_budget,all,65.0,electric buses,P,
+financing,path_buses_2027,2032 path,65.0,buses,D,
+financing,path_capex_2027_meur,2032 path,72.00094332153776,M EUR,D,
+financing,lease_framework_meur,all,120.0,M EUR,P,"a Spanish operator's lease framework, 2026"
+financing,afif_awarded_2025_meur,all,600.0,M EUR,V,"EU charging grants, all of Europe; the call is closed"
+financing,social_climate_fleets_meur,all,381.4,M EUR,V,"all of Spain, 2026-2032, draft"
+financing,prtr_buses_grant_meur,all,203.0,M EUR,V,closed in 2025
+financing,prtr_buses,all,837.0,electric buses,V,
+financing,prtr_grant_keur_per_bus,all,242.53285543608123,thousand EUR per bus,D,
+financing,loan_payment_meur_a_year,2032 path,34.04119027900595,M EUR a year,P,"the running cost saved once all electric, EMT's published km"
+financing,loan_repaid_by_saving_meur,2032 path,378.4831421741436,M EUR,P,the loan that payment repays
+financing,loan_pct_of_capex,2032 path,27.13337543565225,% of capex,P,
+financing,eib_max_share_pct,all,50.0,% of project cost,V,
+financing,eib_max_meur,2032 path,697.4494254718319,M EUR,D,
+financing,grant_or_city_meur,2032 path,328.5029007695206,M EUR,P,the extra cost of going electric that the saving does not repay
+financing,grant_or_city_meur_a_year,2032 path,32.85029007695206,M EUR a year,P,
+financing,grant_or_city_pct_of_capex,2032 path,23.550302629275585,% of capex,P,
+financing,grant_or_city_cent_per_trip,2032 path,6.416072280654698,cent per bus trip,P,over ten years of 2025's trips
+financing,eu_known_pct_of_grant_or_city,2032 path,19.908500000091326,%,D,"the 2024 loan and grant, for scale"
+financing,highest_year_above_renewal_meur,2032 path,212.75844444225518,M EUR,D,what the loan has to smooth in the highest year
+weather and age,duties,all,2123.0,duties,D,every bus-day of the all-electric fleet after the re-cut
+weather and age,hot_day_range_loss_pct,all,20.0,% of the range,P,
+weather and age,cold_day_uplift_pct,all,27.0,% more energy,P,
+weather and age,battery_soh_warranty_pct,all,80.0,% of capacity,P,
+weather and age,spare_buses,all,87.0,buses,D,buses in no duty on the reference day
+weather and age,spare_buses_pct,all,4.097974564295808,% of duties,D,
+weather and age,range_pct,hot day,80.0,% of the range,D,
+weather and age,range_km_standard,hot day,240.0,km,D,
+weather and age,duties_short,hot day,312.0,duties,P,
+weather and age,duties_short_pct,hot day,14.696184644371174,% of duties,P,
+weather and age,duties_ok_pct,hot day,85.30381535562883,% of duties,P,
+weather and age,topup_km_average,hot day,34.62186538461538,km,P,"what a short duty lacks, on average"
+weather and age,topup_minutes_average,hot day,27.005055000000002,minutes on a depot charger,P,at a standard bus's energy per km
+weather and age,range_pct,cold day,78.74015748031495,% of the range,D,
+weather and age,range_km_standard,cold day,236.22047244094486,km,D,
+weather and age,duties_short,cold day,335.0,duties,P,
+weather and age,duties_short_pct,cold day,15.779557230334431,% of duties,P,
+weather and age,duties_ok_pct,cold day,84.22044276966557,% of duties,P,
+weather and age,topup_km_average,cold day,35.84850718063229,km,P,"what a short duty lacks, on average"
+weather and age,topup_minutes_average,cold day,27.96183560089319,minutes on a depot charger,P,at a standard bus's energy per km
+weather and age,range_pct,aged battery,80.0,% of the range,D,
+weather and age,range_km_standard,aged battery,240.0,km,D,
+weather and age,duties_short,aged battery,312.0,duties,P,
+weather and age,duties_short_pct,aged battery,14.696184644371174,% of duties,P,
+weather and age,duties_ok_pct,aged battery,85.30381535562883,% of duties,P,
+weather and age,topup_km_average,aged battery,34.62186538461538,km,P,"what a short duty lacks, on average"
+weather and age,topup_minutes_average,aged battery,27.005055000000002,minutes on a depot charger,P,at a standard bus's energy per km
+weather and age,range_pct,"hot day, aged battery",64.00000000000001,% of the range,D,
+weather and age,range_km_standard,"hot day, aged battery",192.00000000000003,km,D,
+weather and age,duties_short,"hot day, aged battery",757.0,duties,P,
+weather and age,duties_short_pct,"hot day, aged battery",35.65708902496467,% of duties,P,
+weather and age,duties_ok_pct,"hot day, aged battery",64.34291097503532,% of duties,P,
+weather and age,topup_km_average,"hot day, aged battery",45.14257859973577,km,P,"what a short duty lacks, on average"
+weather and age,topup_minutes_average,"hot day, aged battery",35.2112113077939,minutes on a depot charger,P,at a standard bus's energy per km
+night without grid,duties_run,all electric,1538.0,duties,D,
+night without grid,trips_run_pct,all electric,66.12407542452338,% of trips,D,the day after a night with no charging
+night without grid,trips_lost_pct,all electric,33.87592457547662,% of trips,D,
+night without grid,night_energy_mwh,all electric,447.14300000000003,MWh a night,D,
+night without grid,blackout_2025_hours,all,18.5,hours,D,the longest anywhere in Spain
+night without grid,blackout_restored_hour,all,7.0,hour of the next morning,V,
+night without grid,emt_passengers_blackout_day_m,all,2.0,million bus trips,P,"a record, on the day of the blackout"
+night without grid,charge_hours,all,7.0,hours,V,the brief's night window
+night without grid,trips_run_pct,2026,91.84525254563187,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2027,90.84890182282373,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2028,84.99342526724362,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2029,79.1379487116635,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2030,73.28247215608337,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2031,67.42699560050326,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2032,66.12407542452338,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2033,66.12407542452338,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2034,66.12407542452338,% of trips,D,gas buses run as usual
+night without grid,trips_run_pct,2035,66.12407542452338,% of trips,D,gas buses run as usual
+depots,order,Carabanchel,1.0,place in the order,D,
+depots,all_electric_year,Carabanchel,2027.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
+depots,need_mw,Carabanchel,15.477,MW,D,
+depots,has_mw,Carabanchel,17.3,MW,D,
+depots,gap_mw,Carabanchel,0.0,MW,D,
+depots,buses,Carabanchel,446.0,buses,D,
+depots,order,Sanchinarro,2.0,place in the order,D,
+depots,all_electric_year,Sanchinarro,2028.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
+depots,need_mw,Sanchinarro,12.708,MW,D,
+depots,has_mw,Sanchinarro,3.235,MW,D,
+depots,gap_mw,Sanchinarro,9.473,MW,D,
+depots,buses,Sanchinarro,297.0,buses,D,
+depots,works_first_year,Sanchinarro,2026.0,year,D,
+depots,works_last_year,Sanchinarro,2027.0,year,D,
+depots,apply_by_year,Sanchinarro,2026.0,year,A,"the year the depot is all electric, less the connection time"
+depots,slack_years,Sanchinarro,0.0,years,A,after the first year of the plan
+depots,order,Fuencarral,3.0,place in the order,D,
+depots,all_electric_year,Fuencarral,2030.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
+depots,need_mw,Fuencarral,18.059,MW,D,
+depots,has_mw,Fuencarral,7.75,MW,D,
+depots,gap_mw,Fuencarral,10.309000000000001,MW,D,
+depots,buses,Fuencarral,510.0,buses,D,
+depots,works_first_year,Fuencarral,2027.0,year,D,
+depots,works_last_year,Fuencarral,2028.0,year,D,
+depots,apply_by_year,Fuencarral,2028.0,year,A,"the year the depot is all electric, less the connection time"
+depots,slack_years,Fuencarral,2.0,years,A,after the first year of the plan
+depots,order,Entrevías,4.0,place in the order,D,
+depots,all_electric_year,Entrevías,2031.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
+depots,need_mw,Entrevías,13.251,MW,D,
+depots,has_mw,Entrevías,2.65,MW,D,
+depots,gap_mw,Entrevías,10.600999999999999,MW,D,
+depots,buses,Entrevías,418.0,buses,D,
+depots,works_first_year,Entrevías,2028.0,year,D,
+depots,works_last_year,Entrevías,2029.0,year,D,
+depots,apply_by_year,Entrevías,2029.0,year,A,"the year the depot is all electric, less the connection time"
+depots,slack_years,Entrevías,3.0,years,A,after the first year of the plan
+depots,order,La Elipa,5.0,place in the order,D,
+depots,all_electric_year,La Elipa,2032.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
+depots,need_mw,La Elipa,11.479,MW,D,
+depots,has_mw,La Elipa,20.0,MW,D,
+depots,gap_mw,La Elipa,0.0,MW,D,
+depots,buses,La Elipa,329.0,buses,D,
+depots,grid_connection_years,all,2.0,years,A,"assumed: 'multiple years' in the one study that covers Spain, read as two"
+depots,grid_proposal_days,all,30.0,days,V,"the distributor's deadline to answer, by law"
+depots,places_lost_all_placed_pct,all,47.0,% of a depot's places,D,the most a depot can lose with every bus still placed
+prices,electricity_breakeven_pct,all,52.829748289218735,% rise,P,the rise in the electricity price at which energy stops being cheaper
+prices,electricity_breakeven_eur_mwh,all,167.80706362156218,EUR per MWh,P,
+prices,electricity_all_saving_gone_pct,all,208.830729112734,% rise,P,the rise at which the whole running-cost saving is gone
+prices,saving_meur_year_electricity_-20pct,all electric,45.285246835341766,M EUR a year,P,
+prices,saving_meur_year_gas_-20pct,all electric,35.278323724107004,M EUR a year,P,
+prices,saving_meur_year_electricity_+20pct,all electric,37.36930879486437,M EUR a year,P,
+prices,saving_meur_year_gas_+20pct,all electric,47.37623190609913,M EUR a year,P,
