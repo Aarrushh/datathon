@@ -627,24 +627,28 @@ TEXT = {
     "warranty": fmt(asked("warranty_years")),
     "pack_keur": fmt(asked("pack_keur")),
     "price10": fmt(asked("bus_price_10pct_meur", "2032 path")),
-    "w_years": width(
-        path_ours["first_year_100_pct"] - baseline_year,
-        asked("emt_own_target_year") - baseline_year,
-    ),
     "fin_anyway": fmt(asked("renewal_anyway_meur", "2032 path")),
-    "fin_loan": fmt(asked("loan_repaid_by_saving_meur", "2032 path")),
-    "fin_city": fmt(asked("grant_or_city_meur", "2032 path")),
-    "fin_city_year": fmt(asked("grant_or_city_meur_a_year", "2032 path")),
-    "fin_cent": fmt(asked("grant_or_city_cent_per_trip", "2032 path")),
+    "fin_extra": fmt(asked("borrowed_extra_meur", "2032 path")),
+    "fin_peak": fmt(asked("debt_peak_meur", "2032 path")),
+    "fin_peak_year": str(int(asked("debt_peak_year", "2032 path"))),
+    "fin_end": str(int(asked("loan_end_year", "2032 path"))),
+    "fin_saving": fmt(asked("saving_meur_a_year", "2032 path")),
+    "fin_city_year": fmt(asked("city_meur_a_year", "2032 path")),
+    "fin_cent": fmt(asked("city_cent_per_trip", "2032 path"), 1),
     "fin_years": fmt(asked("loan_years")),
     "fin_rate": fmt(asked("loan_rate_pct")),
     "w_fin_a": width(
         asked("renewal_anyway_meur", "2032 path"), path_ours["capex_meur"]
     ),
-    "w_fin_b": width(
-        asked("renewal_anyway_meur", "2032 path")
-        + asked("loan_repaid_by_saving_meur", "2032 path"),
-        path_ours["capex_meur"],
+    "w_fin_city": width(
+        asked("city_meur_a_year", "2032 path"), asked("saving_meur_a_year", "2032 path")
+    ),
+    "w_life": width(
+        bus_life[life_long]["s0_capex_meur"], bus_life[life_long]["s1_capex_meur"]
+    ),
+    "first_year": str(baseline_year + 1),
+    "w_scf": width(
+        asked("social_climate_fleets_meur"), asked("borrowed_extra_meur", "2032 path")
     ),
     "hot_loss": fmt(asked("hot_day_range_loss_pct")),
     "hot_short": fmt(asked("duties_short", "hot day")),
@@ -665,7 +669,12 @@ TEXT = {
     "grid_years": fmt(asked("grid_connection_years")),
     "grid_first": GRID_APPLY[0][0],
     **{
-        f"grid_{i}": f"{name}: request by {year}"
+        f"grid_{i}": f"{name}: "
+        + (
+            "no time to spare"
+            if year <= baseline_year + 1
+            else f"{year - baseline_year - 1} years to spare"
+        )
         for i, (name, year) in enumerate(GRID_APPLY, 1)
     },
     **{
@@ -679,7 +688,6 @@ TEXT = {
         asked("electricity_eur_mwh"), asked("electricity_breakeven_eur_mwh")
     ),
     "scf_meur": fmt(asked("social_climate_fleets_meur")),
-    "w_scf": width(asked("social_climate_fleets_meur"), path_ours["capex_meur"]),
     "blackout_trips": fmt(asked("emt_passengers_blackout_day_m")),
     "slow_rate": fmt(SLOW_RATE),
     "slow_year": str(int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))),

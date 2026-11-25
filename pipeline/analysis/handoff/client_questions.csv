@@ -34,6 +34,16 @@ running cost,running_saving_meur,S0,209.2770120704536,M EUR 2026-2035,D,against 
 running cost,running_saving_pct_of_capex,S0,15.003024192677156,% of capex,D,
 running cost,capex_less_saving_meur,S0,1185.6218388732104,M EUR 2026-2035,D,capex less the running cost saved in the decade
 running cost,eur_per_t_after_saving,S0,2103.8602383994403,EUR per t CO2,D,"capex less running cost saved, per tonne avoided"
+running cost,running_saving_meur_published_km,2026,1.3077589671590537,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2027,2.64055263085047,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2028,11.396654388874499,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2029,18.8141861212583,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2030,25.873517043126302,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2031,32.59365630436046,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2032,34.04119027900595,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2033,34.04119027900595,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2034,34.04119027900595,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
+running cost,running_saving_meur_published_km,2035,34.04119027900595,M EUR,D,"saved in this year against the 2025 fleet kept, EMT's published km"
 running cost,energy_meur,2032 path,232.0598011218042,M EUR 2026-2035,D,
 running cost,maintenance_meur,2032 path,343.0892295577942,M EUR 2026-2035,D,
 running cost,running_meur,2032 path,575.1490306795985,M EUR 2026-2035,D,
@@ -186,10 +196,44 @@ risks,gas_bill_swing_meur,all,17.1,M EUR,V,EMT's gas bill fell this much in one 
 financing,renewal_anyway_meur,2032 path,687.9128079999996,M EUR,D,the same buses bought as gas buses
 financing,renewal_anyway_meur_a_year,2032 path,68.79128079999995,M EUR a year,D,
 financing,renewal_anyway_pct_of_capex,2032 path,49.31632193507217,% of capex,D,
+financing,borrowed_extra_meur,2032 path,706.9860429436642,M EUR,D,"the extra cost of going electric, borrowed as it is spent"
+financing,borrowed_extra_pct_of_capex,2032 path,50.68367806492784,% of capex,D,
 financing,loan_rate_pct,all,4.0,% a year,A,"assumed, as the discount rate"
 financing,loan_years,all,15.0,years,V,the length of the EIB's 2024 loan to EMT
+financing,loan_end_year,2032 path,2042.0,year,A,the highest year plus the length of the loan
+financing,debt_peak_meur,2032 path,415.7741909910536,M EUR,P,the most that is owed
+financing,debt_peak_year,2032 path,2031.0,year,P,
+financing,debt_peak_pct_of_capex,2032 path,29.80676274195638,% of capex,P,
+financing,saving_meur_a_year,2032 path,34.04119027900595,M EUR a year,P,"the running cost saved once all electric, EMT's published km"
+financing,city_meur_a_year,2032 path,22.951516853902874,M EUR a year,P,the fixed yearly sum that clears the debt when the loan ends
+financing,city_years,2032 path,17.0,years,P,
+financing,city_cent_per_trip,2032 path,4.482718135527905,cent per bus trip,P,on 2025's trips
+financing,city_times_2025_contribution,2032 path,0.7217458130158136,times,P,against what the City Council paid EMT in 2025
+financing,extra_meur,2026,31.413577186146938,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2026,7.154301365085011,M EUR,P,owed at the end of the year
+financing,extra_meur,2027,49.77712000145825,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2027,31.625523936393314,M EUR,P,owed at the end of the year
+financing,extra_meur,2028,150.94202511501862,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2028,149.4843987660903,M EUR,P,owed at the end of the year
+financing,extra_meur,2029,128.79620458736247,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2029,242.49427632893526,M EUR,P,owed at the end of the year
+financing,extra_meur,2030,127.08491037773365,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2030,330.4539238627971,M EUR,P,owed at the end of the year
+financing,extra_meur,2031,127.64728333200799,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2031,415.7741909910536,M EUR,P,owed at the end of the year
+financing,extra_meur,2032,36.21237282504972,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2032,411.6248243228367,M EUR,P,owed at the end of the year
+financing,extra_meur,2033,15.746442719681916,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2033,386.8435528825232,M EUR,P,owed at the end of the year
+financing,extra_meur,2034,14.059323856858853,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2034,359.38391172177415,M EUR,P,owed at the end of the year
+financing,extra_meur,2035,25.306782942345944,M EUR,D,capex above the same buses as gas buses
+financing,debt_meur,2035,342.0733440000822,M EUR,P,owed at the end of the year
+financing,eib_max_share_pct,all,50.0,% of project cost,V,
+financing,eib_max_meur,2032 path,697.4494254718319,M EUR,D,
 financing,region_green_bond_coupon_pct,all,2.976,% a year,P,"what the Madrid region paid in 2026, for scale"
 financing,city_contribution_2025_meur,all,31.8,M EUR,P,what the City Council paid EMT in 2025
+financing,crtm_payment_2025_meur,all,776.8,M EUR,P,what the Consorcio paid EMT in 2025
 financing,emt_investment_2027_budget_meur,all,167.2,M EUR,P,EMT's draft budget for 2027
 financing,emt_buses_2027_budget,all,65.0,electric buses,P,
 financing,path_buses_2027,2032 path,65.0,buses,D,
@@ -200,17 +244,6 @@ financing,social_climate_fleets_meur,all,381.4,M EUR,V,"all of Spain, 2026-2032,
 financing,prtr_buses_grant_meur,all,203.0,M EUR,V,closed in 2025
 financing,prtr_buses,all,837.0,electric buses,V,
 financing,prtr_grant_keur_per_bus,all,242.53285543608123,thousand EUR per bus,D,
-financing,loan_payment_meur_a_year,2032 path,34.04119027900595,M EUR a year,P,"the running cost saved once all electric, EMT's published km"
-financing,loan_repaid_by_saving_meur,2032 path,378.4831421741436,M EUR,P,the loan that payment repays
-financing,loan_pct_of_capex,2032 path,27.13337543565225,% of capex,P,
-financing,eib_max_share_pct,all,50.0,% of project cost,V,
-financing,eib_max_meur,2032 path,697.4494254718319,M EUR,D,
-financing,grant_or_city_meur,2032 path,328.5029007695206,M EUR,P,the extra cost of going electric that the saving does not repay
-financing,grant_or_city_meur_a_year,2032 path,32.85029007695206,M EUR a year,P,
-financing,grant_or_city_pct_of_capex,2032 path,23.550302629275585,% of capex,P,
-financing,grant_or_city_cent_per_trip,2032 path,6.416072280654698,cent per bus trip,P,over ten years of 2025's trips
-financing,eu_known_pct_of_grant_or_city,2032 path,19.908500000091326,%,D,"the 2024 loan and grant, for scale"
-financing,highest_year_above_renewal_meur,2032 path,212.75844444225518,M EUR,D,what the loan has to smooth in the highest year
 weather and age,duties,all,2123.0,duties,D,every bus-day of the all-electric fleet after the re-cut
 weather and age,hot_day_range_loss_pct,all,20.0,% of the range,P,
 weather and age,cold_day_uplift_pct,all,27.0,% more energy,P,
@@ -267,13 +300,15 @@ depots,order,Carabanchel,1.0,place in the order,D,
 depots,all_electric_year,Carabanchel,2027.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
 depots,need_mw,Carabanchel,15.477,MW,D,
 depots,has_mw,Carabanchel,17.3,MW,D,
+depots,planned_mw,Carabanchel,17.3,MW,D,with what EMT has already announced
 depots,gap_mw,Carabanchel,0.0,MW,D,
 depots,buses,Carabanchel,446.0,buses,D,
 depots,order,Sanchinarro,2.0,place in the order,D,
 depots,all_electric_year,Sanchinarro,2028.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
 depots,need_mw,Sanchinarro,12.708,MW,D,
 depots,has_mw,Sanchinarro,3.235,MW,D,
-depots,gap_mw,Sanchinarro,9.473,MW,D,
+depots,planned_mw,Sanchinarro,8.0,MW,D,with what EMT has already announced
+depots,gap_mw,Sanchinarro,4.708,MW,D,
 depots,buses,Sanchinarro,297.0,buses,D,
 depots,works_first_year,Sanchinarro,2026.0,year,D,
 depots,works_last_year,Sanchinarro,2027.0,year,D,
@@ -283,6 +318,7 @@ depots,order,Fuencarral,3.0,place in the order,D,
 depots,all_electric_year,Fuencarral,2030.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
 depots,need_mw,Fuencarral,18.059,MW,D,
 depots,has_mw,Fuencarral,7.75,MW,D,
+depots,planned_mw,Fuencarral,7.75,MW,D,with what EMT has already announced
 depots,gap_mw,Fuencarral,10.309000000000001,MW,D,
 depots,buses,Fuencarral,510.0,buses,D,
 depots,works_first_year,Fuencarral,2027.0,year,D,
@@ -293,6 +329,7 @@ depots,order,Entrevías,4.0,place in the order,D,
 depots,all_electric_year,Entrevías,2031.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
 depots,need_mw,Entrevías,13.251,MW,D,
 depots,has_mw,Entrevías,2.65,MW,D,
+depots,planned_mw,Entrevías,2.65,MW,D,with what EMT has already announced
 depots,gap_mw,Entrevías,10.600999999999999,MW,D,
 depots,buses,Entrevías,418.0,buses,D,
 depots,works_first_year,Entrevías,2028.0,year,D,
@@ -303,6 +340,7 @@ depots,order,La Elipa,5.0,place in the order,D,
 depots,all_electric_year,La Elipa,2032.0,year,D,"first year the 2032 path has enough electric buses for this depot and those before it, and not before its year in File 3"
 depots,need_mw,La Elipa,11.479,MW,D,
 depots,has_mw,La Elipa,20.0,MW,D,
+depots,planned_mw,La Elipa,20.0,MW,D,with what EMT has already announced
 depots,gap_mw,La Elipa,0.0,MW,D,
 depots,buses,La Elipa,329.0,buses,D,
 depots,grid_connection_years,all,2.0,years,A,"assumed: 'multiple years' in the one study that covers Spain, read as two"

@@ -60,6 +60,7 @@ tests = read_table(HAND / "roadmap_assumption_tests.csv")
 # years" and gives no count (Transport & Environment 2025, saved as te_depot_charging_2025.txt).
 GRID_YEARS = 2
 sweeps = read_table(HAND / "roadmap_sweeps.csv")
+MODEL = read_table(HAND / "depots_model.csv")
 DEPOT_ORDER = sweeps.loc[
     (sweeps["sweep"] == "allocation") & (sweeps["value"] == "main"), "order"
 ].iloc[0]
@@ -348,6 +349,16 @@ def answers():
             f, u = year_cost(table.loc[y])
             fuel += f
             upkeep += u
+            if name == P32:
+                add(
+                    q,
+                    "running_saving_meur_published_km",
+                    str(y),
+                    KM_REAL * (base_fuel + base_upkeep - f - u) / 1e6,
+                    "M EUR",
+                    "D",
+                    "saved in this year against the 2025 fleet kept, EMT's published km",
+                )
         saved[name] = n * (base_fuel + base_upkeep) - fuel - upkeep
         add(q, "energy_meur", name, fuel / 1e6, "M EUR 2026-2035", "D")
         add(q, "maintenance_meur", name, upkeep / 1e6, "M EUR 2026-2035", "D")
@@ -1171,11 +1182,42 @@ def edge_cases(table):
     p = SUMMARY[P32]
     capex = float(p.capex_meur)
 
-    # ---- how to pay: three sources for the 2032 path
+    # ---- how to pay, year by year, for the 2032 path
+    # What the same buses would cost as gas buses is paid as they are bought. The rest is borrowed as it
+    # is spent. Each year the running cost saved (at EMT's published km) and one fixed sum from the city
+    # and the Consorcio pay the debt down; the fixed sum is the one that clears it when the loan ends.
     q = "financing"
     extra = got[("electric_extra_meur", ALL)]
     anyway = capex - extra
     years = len(YEARS)
+    rate = DISCOUNT_RATE
+    term = int(IN["eib_tenor_years"])
+    p_years = path32.sort_values("year").set_index("year")
+    bought = p_years["buses_bought"].astype(float)
+    extra_year = {
+        int(y): float(p_years.loc[y, "capex_meur"]) - anyway * bought[y] / bought.sum()
+        for y in YEARS
+    }
+    full_saving = got[("running_saving_meur_year_published_km", "all electric")]
+    peak_year = int(SUMMARY[P32].highest_year)
+    last = peak_year + term - 1
+    span = list(range(YEARS[0], last + 1))
+    saving = {
+        y: got.get(("running_saving_meur_published_km", str(y)), full_saving)
+        for y in span
+    }
+
+    def debt_path(city):
+        debt, out = 0.0, {}
+        for y in span:
+            debt = debt * (1 + rate) + extra_year.get(y, 0.0) - saving[y] - city
+            out[y] = debt
+        return out
+
+    end0, end1 = debt_path(0.0)[last], debt_path(1.0)[last]
+    city = end0 / (end0 - end1)
+    debt = debt_path(city)
+    top = max(debt, key=debt.get)
     add(
         q,
         "renewal_anyway_meur",
@@ -1187,15 +1229,21 @@ def edge_cases(table):
     )
     add(q, "renewal_anyway_meur_a_year", P32, anyway / years, "M EUR a year", "D")
     add(q, "renewal_anyway_pct_of_capex", P32, 100 * anyway / capex, "% of capex", "D")
-    saving_year = got[("running_saving_meur_year_published_km", "all electric")]
-    term = int(IN["eib_tenor_years"])
-    factor = (1 - (1 + DISCOUNT_RATE) ** -term) / DISCOUNT_RATE
-    loan = saving_year * factor
+    add(
+        q,
+        "borrowed_extra_meur",
+        P32,
+        extra,
+        "M EUR",
+        "D",
+        "the extra cost of going electric, borrowed as it is spent",
+    )
+    add(q, "borrowed_extra_pct_of_capex", P32, 100 * extra / capex, "% of capex", "D")
     add(
         q,
         "loan_rate_pct",
         ALL,
-        100 * DISCOUNT_RATE,
+        100 * rate,
         "% a year",
         "A",
         "assumed, as the discount rate",
@@ -1209,6 +1257,77 @@ def edge_cases(table):
         "V",
         "the length of the EIB's 2024 loan to EMT",
     )
+    add(
+        q,
+        "loan_end_year",
+        P32,
+        last,
+        "year",
+        "A",
+        "the highest year plus the length of the loan",
+    )
+    add(q, "debt_peak_meur", P32, debt[top], "M EUR", "P", "the most that is owed")
+    add(q, "debt_peak_year", P32, top, "year", "P")
+    add(q, "debt_peak_pct_of_capex", P32, 100 * debt[top] / capex, "% of capex", "P")
+    add(
+        q,
+        "saving_meur_a_year",
+        P32,
+        full_saving,
+        "M EUR a year",
+        "P",
+        "the running cost saved once all electric, EMT's published km",
+    )
+    add(
+        q,
+        "city_meur_a_year",
+        P32,
+        city,
+        "M EUR a year",
+        "P",
+        "the fixed yearly sum that clears the debt when the loan ends",
+    )
+    add(q, "city_years", P32, len(span), "years", "P")
+    add(
+        q,
+        "city_cent_per_trip",
+        P32,
+        100 * city * 1e6 / IN["emt_passengers_2025"],
+        "cent per bus trip",
+        "P",
+        "on 2025's trips",
+    )
+    add(
+        q,
+        "city_times_2025_contribution",
+        P32,
+        city * 1e6 / IN["city_contribution_2025_eur"],
+        "times",
+        "P",
+        "against what the City Council paid EMT in 2025",
+    )
+    for y in YEARS:
+        add(
+            q,
+            "extra_meur",
+            str(y),
+            extra_year[y],
+            "M EUR",
+            "D",
+            "capex above the same buses as gas buses",
+        )
+        add(
+            q, "debt_meur", str(y), debt[y], "M EUR", "P", "owed at the end of the year"
+        )
+    add(
+        q,
+        "eib_max_share_pct",
+        ALL,
+        IN["eib_max_share_pct"],
+        "% of project cost",
+        TAG["eib_max_share_pct"],
+    )
+    add(q, "eib_max_meur", P32, IN["eib_max_share_pct"] / 100 * capex, "M EUR", "D")
     add(
         q,
         "region_green_bond_coupon_pct",
@@ -1229,6 +1348,15 @@ def edge_cases(table):
     )
     add(
         q,
+        "crtm_payment_2025_meur",
+        ALL,
+        IN["crtm_payment_2025_eur"] / 1e6,
+        "M EUR",
+        "P",
+        "what the Consorcio paid EMT in 2025",
+    )
+    add(
+        q,
         "emt_investment_2027_budget_meur",
         ALL,
         IN["emt_investment_2027_budget_eur"] / 1e6,
@@ -1244,19 +1372,12 @@ def edge_cases(table):
         "electric buses",
         "P",
     )
-    add(
-        q,
-        "path_buses_2027",
-        P32,
-        float(path32.loc[path32["year"] == 2027, "buses_bought"].iloc[0]),
-        "buses",
-        "D",
-    )
+    add(q, "path_buses_2027", P32, float(bought[2027]), "buses", "D")
     add(
         q,
         "path_capex_2027_meur",
         P32,
-        float(path32.loc[path32["year"] == 2027, "capex_meur"].iloc[0]),
+        float(p_years.loc[2027, "capex_meur"]),
         "M EUR",
         "D",
     )
@@ -1304,74 +1425,6 @@ def edge_cases(table):
         IN["prtr_buses_grant_eur"] / IN["prtr_buses"] / 1e3,
         "thousand EUR per bus",
         "D",
-    )
-    add(
-        q,
-        "loan_payment_meur_a_year",
-        P32,
-        saving_year,
-        "M EUR a year",
-        "P",
-        "the running cost saved once all electric, EMT's published km",
-    )
-    add(
-        q,
-        "loan_repaid_by_saving_meur",
-        P32,
-        loan,
-        "M EUR",
-        "P",
-        "the loan that payment repays",
-    )
-    add(q, "loan_pct_of_capex", P32, 100 * loan / capex, "% of capex", "P")
-    add(
-        q,
-        "eib_max_share_pct",
-        ALL,
-        IN["eib_max_share_pct"],
-        "% of project cost",
-        TAG["eib_max_share_pct"],
-    )
-    add(q, "eib_max_meur", P32, IN["eib_max_share_pct"] / 100 * capex, "M EUR", "D")
-    rest = extra - loan
-    add(
-        q,
-        "grant_or_city_meur",
-        P32,
-        rest,
-        "M EUR",
-        "P",
-        "the extra cost of going electric that the saving does not repay",
-    )
-    add(q, "grant_or_city_meur_a_year", P32, rest / years, "M EUR a year", "P")
-    add(q, "grant_or_city_pct_of_capex", P32, 100 * rest / capex, "% of capex", "P")
-    add(
-        q,
-        "grant_or_city_cent_per_trip",
-        P32,
-        100 * rest * 1e6 / years / IN["emt_passengers_2025"],
-        "cent per bus trip",
-        "P",
-        "over ten years of 2025's trips",
-    )
-    add(
-        q,
-        "eu_known_pct_of_grant_or_city",
-        P32,
-        100 * got[("eu_funding_known_meur", ALL)] / rest,
-        "%",
-        "D",
-        "the 2024 loan and grant, for scale",
-    )
-    highest = float(p.highest_year_meur)
-    add(
-        q,
-        "highest_year_above_renewal_meur",
-        P32,
-        highest - anyway / years,
-        "M EUR",
-        "D",
-        "what the loan has to smooth in the highest year",
     )
 
     # ---- a hot day, a cold day, an aged battery: the duties against a shorter range
@@ -1554,7 +1607,12 @@ def edge_cases(table):
             min(y for y, s in share.items() if s >= 100 * done / total - 0.5),
             int(d.conversion_year),
         )
-        gap = max(float(d.peak_mw_managed) - float(d.connection_mw_estimate), 0.0)
+        planned = float(
+            MODEL.loc[
+                MODEL["depot_name"] == d.depot_name, "connection_mw_announced_2030"
+            ].iloc[0]
+        )
+        gap = max(float(d.peak_mw_managed) - planned, 0.0)
         add(q, "order", d.depot_name, rank, "place in the order", "D")
         add(
             q,
@@ -1567,6 +1625,15 @@ def edge_cases(table):
         )
         add(q, "need_mw", d.depot_name, float(d.peak_mw_managed), "MW", "D")
         add(q, "has_mw", d.depot_name, float(d.connection_mw_estimate), "MW", "D")
+        add(
+            q,
+            "planned_mw",
+            d.depot_name,
+            planned,
+            "MW",
+            "D",
+            "with what EMT has already announced",
+        )
         add(q, "gap_mw", d.depot_name, gap, "MW", "D")
         add(q, "buses", d.depot_name, float(d.buses_assigned), "buses", "D")
         under = works[

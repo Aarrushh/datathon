@@ -458,6 +458,18 @@ VALUES = [
         "What the City Council paid EMT in 2025. Local press reporting the City's release, which could not be opened.",
     ),
     (
+        "crtm_payment_2025_eur",
+        "vivir_emt_cuentas_2025.txt",
+        "2026-03-25",
+        "La aportación del Consorcio Regional de Transportes de Madrid asciende a 776,8 millones de euros y la del Ayuntamiento alcanza 31,8 millones de euros.",
+        r"asciende a ([\d,]+) millones",
+        ES,
+        "EUR",
+        1000000,
+        "P",
+        "What the Consorcio Regional de Transportes paid EMT in 2025, from the same press report.",
+    ),
+    (
         "emt_investment_2027_budget_eur",
         "ecoticias_emt_presupuesto_2027.txt",
         "2026-11-02",

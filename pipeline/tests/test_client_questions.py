@@ -82,22 +82,23 @@ def edge(table):
     return c.edge_cases(table)
 
 
-def test_the_three_sources_of_money_add_up_to_the_capex(edge):
-    parts = sum(
-        value(edge, item, c.P32)
-        for item in (
-            "renewal_anyway_meur",
-            "loan_repaid_by_saving_meur",
-            "grant_or_city_meur",
-        )
+def test_what_gas_buses_cost_and_the_extra_add_up_to_the_capex(edge):
+    parts = value(edge, "renewal_anyway_meur", c.P32) + value(
+        edge, "borrowed_extra_meur", c.P32
     )
     assert parts == pytest.approx(float(c.SUMMARY[c.P32].capex_meur))
+    extra = edge[edge["item"] == "extra_meur"]["value"].sum()
+    assert extra == pytest.approx(value(edge, "borrowed_extra_meur", c.P32))
 
 
-def test_the_loan_is_within_what_the_eib_lends(edge):
-    assert value(edge, "loan_repaid_by_saving_meur", c.P32) < value(
-        edge, "eib_max_meur", c.P32
-    )
+def test_the_debt_stays_within_what_the_eib_lends_and_falls_after_its_peak(edge):
+    peak = value(edge, "debt_peak_meur", c.P32)
+    assert 0 < peak < value(edge, "eib_max_meur", c.P32)
+    debts = edge[edge["item"] == "debt_meur"]
+    assert debts["value"].max() == pytest.approx(peak)
+    last = str(c.YEARS[-1])
+    assert value(edge, "debt_meur", last) < peak
+    assert value(edge, "city_meur_a_year", c.P32) > 0
 
 
 def test_a_shorter_range_leaves_more_duties_short(edge):
