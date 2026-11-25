@@ -296,6 +296,9 @@ html:not([data-focus]) body:not(.appendix)>section:not(#stage),html:not([data-fo
 #stage.night{--cap:#F3EDE0;--sub:#B9B09E;--accent:#4FD08A;--veil:20,17,13;background:#14110D}
 #stage:after{height:38%;background:linear-gradient(to top,rgba(var(--veil),.94),rgba(var(--veil),0))}
 .g-top{color:var(--cap)}
+/* a soft backing in the sky's colour, so the year and the lists read over the map's lines (layout only) */
+.g-top{padding:4px 16px 6px;border-radius:14px;background:rgba(var(--veil),.8);box-shadow:0 0 14px 6px rgba(var(--veil),.8)}
+#stage:not(.explore) .steps:has(li.on),#stage:not(.explore) .ticks:has(li.on),#stage:not(.explore) .bars:has(li.on){border-radius:8px;background:rgba(var(--veil),.82);box-shadow:0 0 12px 14px rgba(var(--veil),.82)}
 .g-top .yr{font-family:var(--f-serif);font-weight:600}
 .g-cap{color:var(--cap);text-shadow:none;font-family:var(--f-serif);font-weight:600;letter-spacing:0}
 .g-cap small{color:var(--accent);font-family:var(--f-body)}
@@ -879,7 +882,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 25 November 2026, 15:43 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
+<footer>Built 25 November 2026, 19:39 from the frozen files and analysis tables. The day replay is modelled on the timetable of 18 November 2026.</footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1263,6 +1266,8 @@ function depotIcon(x, y, r, share, ink, sky, n, under) {
 // two bars beside a depot: its connection (outline) and what it needs (filled)
 function powerBars(i, x, y, r, live, ink, n) {
   const conn = r.connection_mw_estimate, critical = r.readiness_status === 'Critical', mode = S.power;
+  // the night load table holds S0 and S1 only: while the map follows the 2032 path no load is drawn
+  if (S.path && !mode) live = 0;
   const need = mode === 'all' ? r.peak_mw_unmanaged : mode === 'managed' || mode === 'after' ? r.peak_mw_managed : mode === 'now' ? 0 : live;
   const have = mode === 'after' && critical ? Math.max(conn, r.peak_mw_managed) : mode || live > 0 ? conn : 0;
   const P = POW[i];
