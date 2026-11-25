@@ -1,4 +1,4 @@
-"""Build the sourced inputs for what a client asks beyond capex (tasks T-044 and T-045, decisions D-063 and D-064).
+"""Build the sourced inputs for what a client asks beyond capex (tasks T-044 and T-045, decisions D-063 to D-065).
 
 Usage:
     python pipeline/evidence/fleet/client_questions_inputs.py
@@ -45,7 +45,7 @@ ES, EN, WORD = (
     "en",
     "word",
 )  # how the figure is written: 30.419,5 or 30,419.5 or "diez"
-WORDS = {"diez": 10.0, "treinta": 30.0}
+WORDS = {"diez": 10.0, "treinta": 30.0, "dos": 2.0}
 ELECTRICITY = '"value":{"0":0.1111,"1":0.1085,"2":0.1048}'
 GAS = '"value":{"0":0.0472,"1":0.0393,"2":0.0472}'
 GAS_BILL = "los costes de consumo de gas hasta los 28,8 millones de euros frente a los 45,9 millones en 2023"
@@ -649,6 +649,42 @@ VALUES = [
         "P",
         "EMT's passengers on the day of the blackout, a record. Press reporting the Mayor.",
     ),
+    (
+        "resale_lot_eur",
+        "gobierto_emt_enajenacion_2024.txt",
+        "2024-09-18",
+        "1.200,00 €",
+        r"([\d.,]+) ?€",
+        ES,
+        "EUR",
+        1,
+        "P",
+        "What EMT was paid for the lot below. Broken vehicles sold for parts: a floor, not the price of a working bus.",
+    ),
+    (
+        "resale_lot_buses",
+        "gobierto_emt_enajenacion_2024.txt",
+        "2024-09-18",
+        "enajenación de dos vehículos de GNC averiados para su uso para piezas de repuesto",
+        r"de (dos) vehículos",
+        WORD,
+        "vehicles",
+        1,
+        "P",
+        "The CNG vehicles in that lot.",
+    ),
+    (
+        "donated_buses_2023",
+        "eu_observatory_emt_donation_2023.txt",
+        "2023-04-10",
+        "deliver 32 second-hand buses donated by the Municipal Transport Company (EMT) to Ukraine",
+        r"deliver (\d+) second-hand",
+        EN,
+        "buses",
+        1,
+        "V",
+        "Old buses EMT gave away in 2023, already fully written off: no income.",
+    ),
 ]
 
 
@@ -779,6 +815,15 @@ def build(root):
         "D",
         "from half past blackout_start_hour on 28 April to blackout_restored_hour on 29 April 2025",
         "The longest the blackout lasted anywhere; parts of Madrid had power back that evening.",
+    )
+    derived(
+        rows,
+        "resale_eur_per_bus",
+        value["resale_lot_eur"] / value["resale_lot_buses"],
+        "EUR per bus",
+        "P",
+        "resale_lot_eur / resale_lot_buses",
+        "A floor: broken CNG vehicles sold for parts. No price for a working EMT bus was found.",
     )
     return pd.DataFrame(list(rows.values()), columns=COLUMNS)
 

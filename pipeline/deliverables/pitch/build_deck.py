@@ -464,13 +464,13 @@ guide += [
     f"- **Are there enough spare buses?** {a('spare_buses')} buses are in no duty on the reference day, and the re-cut uses {reserve} more. Electric buses that are less available would need more; we did not model availability.",
     "- **And the Opportunity lines?** Six lines run further than the range and need a short top-up at the end of the route. Their chargers are not in the cost, and we say so.",
     f"- **What if a supplier cannot deliver?** At {slow_rate} a year the date is {emt_target}. Split the tender between makers, as EMT already does.",
-    "- **What happens to the gas buses and the gas stations?** The buses scrapped early are valued in the cost chapter. Their resale and the gas stations written off are not covered.",
+    f"- **What does EMT get for the old gas buses?** Almost nothing. The only sale we found is {a('resale_lot_eur')} € for {a('resale_lot_buses')} broken gas vehicles in 2024, and in 2023 EMT gave {a('donated_buses_2023')} old buses away. At that price the {a('gas_buses_leaving', P32)} buses bring {a('resale_meur', 'floor', 1)} M€. Even at ten times that it is {a('resale_meur', 'ten times the floor', 1)} M€, under 1 % of the plan, so no number in the plan changes. The gas stations written off are not covered.",
     "- **What if the rules change?** A tighter air limit or an earlier EU date favours going faster; a cut in funds favours going slower. The yearly tender lets EMT speed up or slow down without changing the plan.",
     f"- **You do not discount. Does that change the answer?** It changes the cost ranking, not the recommendation. At {n0(asked('discount_rate_pct'))} % a year the capex is worth {n0(asked('capex_discounted_meur', 'S0'))} M€ at today's pace, {n0(asked('capex_discounted_meur', P32))} M€ on our path and {n0(asked('capex_discounted_meur', 'S1'))} M€ for {s1_year}: later is cheaper. We choose {credible_year} for the CO2 it avoids, and say so.",
     f"- **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is {n0(asked('electric_extra_meur'))} M€: the higher bus price and the depots. That is {n0(asked('electric_extra_eur_per_t', P32))} € a tonne on our path, {n0(asked('electric_extra_eur_per_t_after_saving', P32))} € after the running cost saved.",
     f"- **Is it really {best_rate} a year?** {best_rate} gas buses are replaced a year. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
     "- **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.",
-    "- **What is not covered?** Staff and workshop training, the resale of gas buses, the gas stations written off, and how available electric buses are. Say so plainly.",
+    "- **What is not covered?** Staff and workshop training, the gas stations written off, and how available electric buses are. Say so plainly.",
     "",
 ]
 (HERE / "presentation_guidelines.md").write_text("\n".join(guide), encoding="utf-8")

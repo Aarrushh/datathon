@@ -244,6 +244,26 @@ financing,social_climate_fleets_meur,all,381.4,M EUR,V,"all of Spain, 2026-2032,
 financing,prtr_buses_grant_meur,all,203.0,M EUR,V,closed in 2025
 financing,prtr_buses,all,837.0,electric buses,V,
 financing,prtr_grant_keur_per_bus,all,242.53285543608123,thousand EUR per bus,D,
+resale,resale_lot_eur,all,1200.0,EUR,P,"two broken CNG vehicles sold for parts, 2024"
+resale,resale_lot_buses,all,2.0,vehicles,P,
+resale,resale_eur_per_bus,all,600.0,EUR per bus,P,a floor
+resale,donated_buses_2023,all,32.0,buses,V,"given away, fully written off"
+resale,gas_buses_leaving,2032 path,1748.0,buses,D,
+resale,eur_per_t,2032 path,1868.9393415102622,EUR per t CO2,D,"capex per tonne, before any resale"
+resale,price_eur_per_bus,floor,600.0,EUR per bus,P,
+resale,resale_meur,floor,1.0488,M EUR,P,
+resale,resale_pct_of_capex,floor,0.07518824746973414,% of capex,P,
+resale,resale_pct_of_early_value,floor,1.3970932024835185,% of the gas buses written off early,P,
+resale,capex_less_resale_meur,floor,1393.8500509436637,M EUR,P,
+resale,eur_per_t_less_resale,floor,1867.5341187731083,EUR per t CO2,P,
+resale,city_meur_a_year_with_resale,floor,22.878820235660505,M EUR a year,P,
+resale,price_eur_per_bus,ten times the floor,6000.0,EUR per bus,A,
+resale,resale_meur,ten times the floor,10.488,M EUR,A,
+resale,resale_pct_of_capex,ten times the floor,0.7518824746973415,% of capex,P,
+resale,resale_pct_of_early_value,ten times the floor,13.970932024835186,% of the gas buses written off early,P,
+resale,capex_less_resale_meur,ten times the floor,1384.4108509436637,M EUR,P,
+resale,eur_per_t_less_resale,ten times the floor,1854.8871141387226,EUR per t CO2,P,
+resale,city_meur_a_year_with_resale,ten times the floor,22.224550671477107,M EUR a year,P,
 weather and age,duties,all,2123.0,duties,D,every bus-day of the all-electric fleet after the re-cut
 weather and age,hot_day_range_loss_pct,all,20.0,% of the range,P,
 weather and age,cold_day_uplift_pct,all,27.0,% more energy,P,

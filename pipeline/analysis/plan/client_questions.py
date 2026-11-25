@@ -1,4 +1,4 @@
-"""What a client asks beyond capex (task T-044, decision D-063).
+"""What a client asks beyond capex (tasks T-044 and T-045, decisions D-063 to D-065).
 
     python pipeline/analysis/plan/client_questions.py
 
@@ -1207,10 +1207,11 @@ def edge_cases(table):
         for y in span
     }
 
-    def debt_path(city):
+    def debt_path(city, spent=None):
+        spent = extra_year if spent is None else spent
         debt, out = 0.0, {}
         for y in span:
-            debt = debt * (1 + rate) + extra_year.get(y, 0.0) - saving[y] - city
+            debt = debt * (1 + rate) + spent.get(y, 0.0) - saving[y] - city
             out[y] = debt
         return out
 
@@ -1426,6 +1427,79 @@ def edge_cases(table):
         "thousand EUR per bus",
         "D",
     )
+
+    # ---- what EMT gets for the gas buses that leave (D-065)
+    q = "resale"
+    price = IN["resale_eur_per_bus"]
+    cng = {BASE_YEAR: got[("cng_buses_replaced", ALL)]}
+    cng.update({int(r.year): float(r.n_cng) for r in path32.itertuples()})
+    leaving = {y: cng[y - 1] - cng[y] for y in YEARS}
+    co2 = float(SUMMARY[P32].co2_avoided_t)
+    add(
+        q,
+        "resale_lot_eur",
+        ALL,
+        IN["resale_lot_eur"],
+        "EUR",
+        "P",
+        "two broken CNG vehicles sold for parts, 2024",
+    )
+    add(q, "resale_lot_buses", ALL, IN["resale_lot_buses"], "vehicles", "P")
+    add(q, "resale_eur_per_bus", ALL, price, "EUR per bus", "P", "a floor")
+    add(
+        q,
+        "donated_buses_2023",
+        ALL,
+        IN["donated_buses_2023"],
+        "buses",
+        "V",
+        "given away, fully written off",
+    )
+    add(q, "gas_buses_leaving", P32, sum(leaving.values()), "buses", "D")
+    add(
+        q,
+        "eur_per_t",
+        P32,
+        float(SUMMARY[P32].eur_per_t),
+        "EUR per t CO2",
+        "D",
+        "capex per tonne, before any resale",
+    )
+    for name, times in (("floor", 1), ("ten times the floor", 10)):
+        income = {y: times * price * leaving[y] / 1e6 for y in YEARS}
+        total = sum(income.values())
+        spent = {y: extra_year[y] - income[y] for y in YEARS}
+        e0, e1 = debt_path(0.0, spent)[last], debt_path(1.0, spent)[last]
+        add(
+            q,
+            "price_eur_per_bus",
+            name,
+            times * price,
+            "EUR per bus",
+            "P" if times == 1 else "A",
+        )
+        add(q, "resale_meur", name, total, "M EUR", "P" if times == 1 else "A")
+        add(q, "resale_pct_of_capex", name, 100 * total / capex, "% of capex", "P")
+        add(
+            q,
+            "resale_pct_of_early_value",
+            name,
+            100 * total / float(SUMMARY[P32].early_value_meur),
+            "% of the gas buses written off early",
+            "P",
+        )
+        add(q, "capex_less_resale_meur", name, capex - total, "M EUR", "P")
+        add(
+            q,
+            "eur_per_t_less_resale",
+            name,
+            (capex - total) * 1e6 / co2,
+            "EUR per t CO2",
+            "P",
+        )
+        add(
+            q, "city_meur_a_year_with_resale", name, e0 / (e0 - e1), "M EUR a year", "P"
+        )
 
     # ---- a hot day, a cold day, an aged battery: the duties against a shorter range
     q = "weather and age"

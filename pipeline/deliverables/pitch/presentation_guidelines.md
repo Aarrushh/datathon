@@ -83,10 +83,10 @@ What to say on each is in `pitch_outline.md`.
 - **Are there enough spare buses?** 87 buses are in no duty on the reference day, and the re-cut uses 17 more. Electric buses that are less available would need more; we did not model availability.
 - **And the Opportunity lines?** Six lines run further than the range and need a short top-up at the end of the route. Their chargers are not in the cost, and we say so.
 - **What if a supplier cannot deliver?** At 300 a year the date is 2033. Split the tender between makers, as EMT already does.
-- **What happens to the gas buses and the gas stations?** The buses scrapped early are valued in the cost chapter. Their resale and the gas stations written off are not covered.
+- **What does EMT get for the old gas buses?** Almost nothing. The only sale we found is 1,200 € for 2 broken gas vehicles in 2024, and in 2023 EMT gave 32 old buses away. At that price the 1,748 buses bring 1.0 M€. Even at ten times that it is 10.5 M€, under 1 % of the plan, so no number in the plan changes. The gas stations written off are not covered.
 - **What if the rules change?** A tighter air limit or an earlier EU date favours going faster; a cut in funds favours going slower. The yearly tender lets EMT speed up or slow down without changing the plan.
 - **You do not discount. Does that change the answer?** It changes the cost ranking, not the recommendation. At 4 % a year the capex is worth 1,094 M€ at today's pace, 1,161 M€ on our path and 1,194 M€ for 2030: later is cheaper. We choose 2032 for the CO2 it avoids, and say so.
 - **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is 707 M€: the higher bus price and the depots. That is 947 € a tonne on our path, 575 € after the running cost saved.
 - **Is it really 382 a year?** 382 gas buses are replaced a year. With the renewal of old electric buses the path buys up to 401 in 2031, a little above EMT's record. Say it before they find it.
 - **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.
-- **What is not covered?** Staff and workshop training, the resale of gas buses, the gas stations written off, and how available electric buses are. Say so plainly.
+- **What is not covered?** Staff and workshop training, the gas stations written off, and how available electric buses are. Say so plainly.

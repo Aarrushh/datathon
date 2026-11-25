@@ -132,3 +132,15 @@ def test_the_last_depot_is_all_electric_when_the_last_gas_bus_leaves(edge):
     assert len(years) == 5
     assert int(years.max()) == int(c.SUMMARY[c.P32].first_year_100_pct)
     assert list(years) == sorted(years)
+
+
+def test_the_resale_is_small_and_never_raises_what_the_city_pays(edge):
+    city = value(edge, "city_meur_a_year", c.P32)
+    floor = value(edge, "city_meur_a_year_with_resale", "floor")
+    ten = value(edge, "city_meur_a_year_with_resale", "ten times the floor")
+    assert ten < floor < city
+    assert value(edge, "resale_pct_of_capex", "ten times the floor") < 1
+    income = value(edge, "gas_buses_leaving", c.P32) * value(
+        edge, "resale_eur_per_bus", c.ALL
+    )
+    assert value(edge, "resale_meur", "floor") * 1e6 == pytest.approx(income)
