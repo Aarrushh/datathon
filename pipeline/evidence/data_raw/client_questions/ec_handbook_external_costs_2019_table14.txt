@@ -1,0 +1,8 @@
+Source: European Commission, DG MOVE, Handbook on the external costs of transport, Version 2019 (CE Delft 4.K83, January 2019 V1.1), Table 14: Air pollution costs: average damage cost in EUR/kg emission, national averages for transport emissions in 2016 (excl. maritime) (All effects: health effects, crop loss, biodiversity loss, material damage)
+URL: https://op.europa.eu/en/publication-detail/-/publication/9781f65f-8448-11ea-bf12-01aa75ed71a1/language-en
+Read on: 2026-11-25, by a research agent from the published PDF; text as extracted from the PDF (the euro sign and the footnote marks are lost, spacing reduced to single spaces). Prices of 2016. CE Delft lists an erratum to the Handbook that was not read.
+Text as read:
+Columns: 2016/kg NH3 NMVOC SO2 NOx transport city NOx transport rural PM2.5 transport metropole PM2.5 transport city PM2.5 transport rural PM10 average
+Spain 6.4 0.7 6.8 8.5 5.1 348 112 46
+EU28 17.5 1.2 10.9 21.3 12.6 381 123 70
+Footnote: metropole applies only to cities larger than 0.5 million inhabitants. The PM10 column is for non-exhaust particles and its value does not appear on these lines.

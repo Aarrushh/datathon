@@ -1830,9 +1830,316 @@ def edge_cases(table):
     return pd.DataFrame(rows)
 
 
+RATES = (
+    0.02,
+    DISCOUNT_RATE,
+    0.06,
+)  # assumption: the rate used, and one lower and one higher
+
+
+def fuller_case(table):
+    """Decision D-066: the CO2 ledger from gas not burnt to the net figure, the value of cleaner air,
+    and one discounted cost per path."""
+    got = {(r.item, r.path): float(r.value) for r in table.itertuples()}
+    rows = []
+
+    def add(question, item, path, value, unit, tag, note=""):
+        rows.append(
+            {
+                "question": question,
+                "item": item,
+                "path": path,
+                "value": float(value),
+                "unit": unit,
+                "tag": tag,
+                "note": note,
+            }
+        )
+
+    e_mwh = IN["electricity_eur_kwh"] * 1000
+    cng_kg = IN["cng_eur_kg"]
+    m_cng, m_bev = IN["maintenance_cng_eur_km"], IN["maintenance_bev_eur_km"]
+    capex_year = {
+        S0: {
+            int(r.year): float(r.capex_meur)
+            for r in file4[file4["scenario"] == 0].itertuples()
+        },
+        S1: {
+            int(r.year): float(r.capex_meur)
+            for r in file4[file4["scenario"] == 1].itertuples()
+        },
+        P32: {int(r.year): float(r.capex_meur) for r in path32.itertuples()},
+    }
+    electric_added = {
+        P32: {int(r.year): float(r.ze_added) for r in path32.itertuples()}
+    }
+    for name, s in ((S0, 0), (S1, 1)):
+        left = file4[file4["scenario"] == s].set_index("year")["n_cng"].astype(float)
+        electric_added[name] = {
+            y: left[y - 1] - left[y] if y - 1 in left.index else 0.0 for y in YEARS
+        }
+
+    for name, years in TABLES.items():
+        capex = float(SUMMARY[name].capex_meur)
+        reported = float(SUMMARY[name].co2_avoided_t) / 1000
+
+        # ---- the CO2 ledger: gas not burnt, the electricity used instead, the gas chain, the batteries
+        q = "net co2"
+        gas = sum(BASE["cng_t"] - years.loc[y, "cng_t"] for y in YEARS) * CNG_FACTOR
+        power = sum(
+            (years.loc[y, "electricity_mwh"] - BASE["electricity_mwh"]) * ELEC_FACTOR
+            for y in YEARS
+        )
+        if name != P32 and abs((gas - power) / 1000 - reported) > 0.01 * reported:
+            raise SystemExit(
+                f"{name}: gas not burnt less electricity is {(gas - power) / 1000:.1f} kt, "
+                f"the reported figure is {reported:.1f} kt"
+            )
+        add(
+            q,
+            "gas_not_burnt_kt",
+            name,
+            gas / 1000,
+            "kt CO2 2026-2035",
+            "D",
+            "tailpipe of the gas no longer burnt",
+        )
+        add(
+            q,
+            "electricity_used_kt",
+            name,
+            power / 1000,
+            "kt CO2 2026-2035",
+            "D",
+            "making the extra electricity, at today's grid factor",
+        )
+        add(
+            q,
+            "electricity_pct_of_gas",
+            name,
+            100 * power / gas,
+            "% of the gas not burnt",
+            "D",
+        )
+        add(q, "reported_avoided_kt", name, reported, "kt CO2 2026-2035", "D")
+        low = got[("avoided_with_both_low_kt", name)]
+        high = got[("avoided_with_both_high_kt", name)]
+        net_low, net_high = min(low, high), max(low, high)
+        add(
+            q,
+            "net_avoided_low_kt",
+            name,
+            net_low,
+            "kt CO2e 2026-2035",
+            "P",
+            "reported, plus the gas chain, less making the batteries (high estimate)",
+        )
+        add(
+            q,
+            "net_avoided_high_kt",
+            name,
+            net_high,
+            "kt CO2e 2026-2035",
+            "P",
+            "the same with the low estimate for the batteries",
+        )
+        add(
+            q,
+            "net_gain_low_pct",
+            name,
+            100 * (net_low / reported - 1),
+            "% more than reported",
+            "P",
+        )
+        add(
+            q,
+            "net_gain_high_pct",
+            name,
+            100 * (net_high / reported - 1),
+            "% more than reported",
+            "P",
+        )
+        add(
+            q,
+            "eur_per_t_reported",
+            name,
+            1000 * capex / reported,
+            "EUR per t CO2",
+            "D",
+            "capex over the reported figure",
+        )
+        add(
+            q,
+            "eur_per_t_net_high",
+            name,
+            1000 * capex / net_low,
+            "EUR per t CO2e",
+            "P",
+            "capex over the lower net figure",
+        )
+        add(
+            q,
+            "eur_per_t_net_low",
+            name,
+            1000 * capex / net_high,
+            "EUR per t CO2e",
+            "P",
+            "capex over the higher net figure",
+        )
+
+        # ---- cleaner air, valued with the published damage cost of each pollutant
+        q = "air value"
+        nox, pm = got[("nox_avoided_t", name)], got[("pm_avoided_t", name)]
+        value = {}
+        for end in ("low", "high"):
+            value[end] = (
+                nox * IN[f"damage_nox_{end}_eur_kg"]
+                + pm * IN[f"damage_pm_{end}_eur_kg"]
+            ) / 1000
+            add(
+                q,
+                f"air_value_{end}_meur",
+                name,
+                value[end],
+                "M EUR 2026-2035",
+                "P",
+                "NOx and particles no longer emitted, times the damage cost per kg",
+            )
+            add(
+                q,
+                f"air_value_{end}_pct_of_capex",
+                name,
+                100 * value[end] / capex,
+                "% of capex",
+                "P",
+            )
+        add(
+            q,
+            "eur_per_t_net_less_air_low",
+            name,
+            1000 * (capex - value["high"]) / net_high,
+            "EUR per t CO2e",
+            "P",
+            "the lowest case: higher net figure, higher air value",
+        )
+        add(
+            q,
+            "eur_per_t_net_less_air_high",
+            name,
+            1000 * (capex - value["low"]) / net_low,
+            "EUR per t CO2e",
+            "P",
+            "the highest case: lower net figure, lower air value",
+        )
+
+        # ---- one cost per path: capex, energy and upkeep of 2026-2035, each year brought back to 2025
+        q = "lifetime cost"
+        running = {}
+        for y in YEARS:
+            r = years.loc[y]
+            running[y] = (
+                r["electricity_mwh"] * e_mwh
+                + r["cng_t"] * 1000 * cng_kg
+                + (r["km_total"] - r["km_ze"]) * m_cng
+                + r["km_ze"] * m_bev
+            ) / 1e6
+        add(
+            q,
+            "cost_decade_meur",
+            name,
+            capex + sum(running.values()),
+            "M EUR 2026-2035",
+            "P",
+            "capex, energy and upkeep, not discounted",
+        )
+        for rate in RATES:
+            worth = sum(
+                (capex_year[name][y] + running[y]) / (1 + rate) ** (y - BASE_YEAR)
+                for y in YEARS
+            )
+            add(
+                q,
+                f"cost_discounted_{round(100 * rate)}pct_meur",
+                name,
+                worth,
+                "M EUR, value in 2025",
+                "A",
+                "capex, energy and upkeep of each year discounted to 2025",
+            )
+        # the first replacement battery of each new electric bus falls due when its warranty ends
+        wait = int(IN["battery_warranty_years"])
+        packs = sum(
+            n
+            * got[("pack_eur", ALL)]
+            / 1e6
+            / (1 + DISCOUNT_RATE) ** (y + wait - BASE_YEAR)
+            for y, n in electric_added[name].items()
+        )
+        add(
+            q,
+            "packs_discounted_meur",
+            name,
+            packs,
+            "M EUR, value in 2025",
+            "A",
+            "one new battery per new electric bus when its warranty ends, all after 2035",
+        )
+    for rate in RATES:
+        key = f"cost_discounted_{round(100 * rate)}pct_meur"
+        worth = {r["path"]: r["value"] for r in rows if r["item"] == key}
+        for name in (P32, S1):
+            add(
+                "lifetime cost",
+                f"cost_above_s0_{round(100 * rate)}pct_meur",
+                name,
+                worth[name] - worth[S0],
+                "M EUR, value in 2025",
+                "A",
+                "this path less S0, same years and rate",
+            )
+    for rate in RATES:
+        add(
+            "lifetime cost",
+            f"rate_{round(100 * rate)}_pct",
+            ALL,
+            100 * rate,
+            "% a year",
+            "A",
+        )
+        key = f"cost_discounted_{round(100 * rate)}pct_meur"
+        worth = [r["value"] for r in rows if r["item"] == key]
+        add(
+            "lifetime cost",
+            f"cost_spread_{round(100 * rate)}pct_pct",
+            ALL,
+            100 * (max(worth) / min(worth) - 1),
+            "% between the cheapest and the dearest path",
+            "A",
+        )
+    for end in ("low", "high"):
+        add(
+            "air value",
+            f"damage_nox_{end}_eur_kg",
+            ALL,
+            IN[f"damage_nox_{end}_eur_kg"],
+            "EUR per kg NOx",
+            TAG[f"damage_nox_{end}_eur_kg"],
+        )
+        add(
+            "air value",
+            f"damage_pm_{end}_eur_kg",
+            ALL,
+            IN[f"damage_pm_{end}_eur_kg"],
+            "EUR per kg particles",
+            TAG[f"damage_pm_{end}_eur_kg"],
+        )
+    return pd.DataFrame(rows)
+
+
 def main():
     table = answers()
     table = pd.concat([table, edge_cases(table)], ignore_index=True)
+    table = pd.concat([table, fuller_case(table)], ignore_index=True)
     doubles = table[table.duplicated(["item", "path"], keep=False)]
     if len(doubles):
         raise SystemExit(

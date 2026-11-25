@@ -144,3 +144,56 @@ def test_the_resale_is_small_and_never_raises_what_the_city_pays(edge):
         edge, "resale_eur_per_bus", c.ALL
     )
     assert value(edge, "resale_meur", "floor") * 1e6 == pytest.approx(income)
+
+
+@pytest.fixture(scope="module")
+def fuller(table, edge):
+    import pandas as pd
+
+    return c.fuller_case(pd.concat([table, edge], ignore_index=True))
+
+
+def test_the_co2_ledger_closes_on_the_reported_figure(fuller):
+    for path in (c.S0, c.S1):
+        gas = value(fuller, "gas_not_burnt_kt", path)
+        power = value(fuller, "electricity_used_kt", path)
+        assert gas - power == pytest.approx(
+            value(fuller, "reported_avoided_kt", path), rel=0.01
+        )
+        assert 0 < power < gas
+
+
+def test_the_net_figure_is_higher_so_a_tonne_costs_less(fuller):
+    for path in (c.S0, c.P32, c.S1):
+        reported = value(fuller, "reported_avoided_kt", path)
+        low = value(fuller, "net_avoided_low_kt", path)
+        high = value(fuller, "net_avoided_high_kt", path)
+        assert reported < low < high
+        assert (
+            value(fuller, "eur_per_t_net_low", path)
+            < value(fuller, "eur_per_t_net_high", path)
+            < value(fuller, "eur_per_t_reported", path)
+        )
+
+
+def test_cleaner_air_is_worth_little_next_to_capex(fuller):
+    for path in (c.S0, c.P32, c.S1):
+        low = value(fuller, "air_value_low_meur", path)
+        high = value(fuller, "air_value_high_meur", path)
+        assert 0 < low < high
+        assert value(fuller, "air_value_high_pct_of_capex", path) < 5
+    assert value(fuller, "air_value_high_meur", c.S0) < value(
+        fuller, "air_value_high_meur", c.S1
+    )
+
+
+def test_a_higher_rate_lowers_every_cost_and_favours_the_slow_path(fuller):
+    keys = [f"cost_discounted_{round(100 * r)}pct_meur" for r in c.RATES]
+    for path in (c.S0, c.P32, c.S1):
+        costs = [value(fuller, k, path) for k in keys]
+        assert costs == sorted(costs, reverse=True)
+        assert costs[0] < value(fuller, "cost_decade_meur", path)
+    gaps = [
+        value(fuller, f"cost_above_s0_{round(100 * r)}pct_meur", c.S1) for r in c.RATES
+    ]
+    assert gaps == sorted(gaps)

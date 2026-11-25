@@ -373,3 +373,85 @@ prices,saving_meur_year_electricity_-20pct,all electric,45.285246835341766,M EUR
 prices,saving_meur_year_gas_-20pct,all electric,35.278323724107004,M EUR a year,P,
 prices,saving_meur_year_electricity_+20pct,all electric,37.36930879486437,M EUR a year,P,
 prices,saving_meur_year_gas_+20pct,all electric,47.37623190609913,M EUR a year,P,
+net co2,gas_not_burnt_kt,S0,643.8285606122879,kt CO2 2026-2035,D,tailpipe of the gas no longer burnt
+net co2,electricity_used_kt,S0,80.28264771156489,kt CO2 2026-2035,D,"making the extra electricity, at today's grid factor"
+net co2,electricity_pct_of_gas,S0,12.469569171522187,% of the gas not burnt,D,
+net co2,reported_avoided_kt,S0,563.545913,kt CO2 2026-2035,D,
+net co2,net_avoided_low_kt,S0,615.7797239409634,kt CO2e 2026-2035,P,"reported, plus the gas chain, less making the batteries (high estimate)"
+net co2,net_avoided_high_kt,S0,649.6035239409633,kt CO2e 2026-2035,P,the same with the low estimate for the batteries
+net co2,net_gain_low_pct,S0,9.26877646275528,% more than reported,P,
+net co2,net_gain_high_pct,S0,15.270736413088537,% more than reported,P,
+net co2,eur_per_t_reported,S0,2475.217757357179,EUR per t CO2,D,capex over the reported figure
+net co2,eur_per_t_net_high,S0,2265.2562218456496,EUR per t CO2e,P,capex over the lower net figure
+net co2,eur_per_t_net_low,S0,2147.3080110175542,EUR per t CO2e,P,capex over the higher net figure
+air value,air_value_low_meur,S0,3.1355894519661596,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_low_pct_of_capex,S0,0.2247897365350111,% of capex,P,
+air value,air_value_high_meur,S0,8.66721418026696,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_high_pct_of_capex,S0,0.6213507290799972,% of capex,P,
+air value,eur_per_t_net_less_air_low,S0,2133.9656970355036,EUR per t CO2e,P,"the lowest case: higher net figure, higher air value"
+air value,eur_per_t_net_less_air_high,S0,2260.1641583527203,EUR per t CO2e,P,"the highest case: lower net figure, lower air value"
+lifetime cost,cost_decade_meur,S0,2038.5318032589762,M EUR 2026-2035,P,"capex, energy and upkeep, not discounted"
+lifetime cost,cost_discounted_2pct_meur,S0,1817.9260168028904,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_4pct_meur,S0,1629.0607340345352,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_6pct_meur,S0,1466.5669119618449,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,packs_discounted_meur,S0,68.67068946746949,"M EUR, value in 2025",A,"one new battery per new electric bus when its warranty ends, all after 2035"
+net co2,gas_not_burnt_kt,2032 path,852.7013357820209,kt CO2 2026-2035,D,tailpipe of the gas no longer burnt
+net co2,electricity_used_kt,2032 path,106.34278513741445,kt CO2 2026-2035,D,"making the extra electricity, at today's grid factor"
+net co2,electricity_pct_of_gas,2032 path,12.471281640468689,% of the gas not burnt,D,
+net co2,reported_avoided_kt,2032 path,746.3585467768401,kt CO2 2026-2035,D,
+net co2,net_avoided_low_kt,2032 path,841.3862298814696,kt CO2e 2026-2035,P,"reported, plus the gas chain, less making the batteries (high estimate)"
+net co2,net_avoided_high_kt,2032 path,875.2100298814696,kt CO2e 2026-2035,P,the same with the low estimate for the batteries
+net co2,net_gain_low_pct,2032 path,12.732175911297317,% more than reported,P,
+net co2,net_gain_high_pct,2032 path,17.264019238618822,% more than reported,P,
+net co2,eur_per_t_reported,2032 path,1868.9393415102625,EUR per t CO2,D,capex over the reported figure
+net co2,eur_per_t_net_high,2032 path,1657.8579508487683,EUR per t CO2e,P,capex over the lower net figure
+net co2,eur_per_t_net_low,2032 path,1593.7875519234808,EUR per t CO2e,P,capex over the higher net figure
+air value,air_value_low_meur,2032 path,4.1649866493097925,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_low_pct_of_capex,2032 path,0.2985870012361208,% of capex,P,
+air value,air_value_high_meur,2032 path,11.512614103509234,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_high_pct_of_capex,2032 path,0.8253368404254422,% of capex,P,
+air value,eur_per_t_net_less_air_low,2032 path,1580.6334360993417,EUR per t CO2e,P,"the lowest case: higher net figure, higher air value"
+air value,eur_per_t_net_less_air_high,2032 path,1652.9078025085742,EUR per t CO2e,P,"the highest case: lower net figure, lower air value"
+lifetime cost,cost_decade_meur,2032 path,1970.0478816232621,M EUR 2026-2035,P,"capex, energy and upkeep, not discounted"
+lifetime cost,cost_discounted_2pct_meur,2032 path,1794.4209557208267,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_4pct_meur,2032 path,1640.6510837822932,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_6pct_meur,2032 path,1505.409448648213,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,packs_discounted_meur,2032 path,77.07375474449945,"M EUR, value in 2025",A,"one new battery per new electric bus when its warranty ends, all after 2035"
+net co2,gas_not_burnt_kt,S1,963.0655001706353,kt CO2 2026-2035,D,tailpipe of the gas no longer burnt
+net co2,electricity_used_kt,S1,120.10961671304932,kt CO2 2026-2035,D,"making the extra electricity, at today's grid factor"
+net co2,electricity_pct_of_gas,S1,12.471593748480075,% of the gas not burnt,D,
+net co2,reported_avoided_kt,S1,842.9558860000001,kt CO2 2026-2035,D,
+net co2,net_avoided_low_kt,S1,960.5949886084798,kt CO2e 2026-2035,P,"reported, plus the gas chain, less making the batteries (high estimate)"
+net co2,net_avoided_high_kt,S1,994.4187886084796,kt CO2e 2026-2035,P,the same with the low estimate for the batteries
+net co2,net_gain_low_pct,S1,13.95554673290218,% more than reported,P,
+net co2,net_gain_high_pct,S1,17.968069874593606,% more than reported,P,
+net co2,eur_per_t_reported,S1,1653.6735481596293,EUR per t CO2,D,capex over the reported figure
+net co2,eur_per_t_net_high,S1,1451.1566971247455,EUR per t CO2e,P,capex over the lower net figure
+net co2,eur_per_t_net_low,S1,1401.7975795633286,EUR per t CO2e,P,capex over the higher net figure
+air value,air_value_low_meur,S1,4.706555087869108,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_low_pct_of_capex,S1,0.3376358232748025,% of capex,P,
+air value,air_value_high_meur,S1,13.009586115365908,M EUR 2026-2035,P,"NOx and particles no longer emitted, times the damage cost per kg"
+air value,air_value_high_pct_of_capex,S1,0.9332733255045597,% of capex,P,
+air value,eur_per_t_net_less_air_low,S1,1388.7149766756957,EUR per t CO2e,P,"the lowest case: higher net figure, higher air value"
+air value,eur_per_t_net_less_air_high,S1,1446.257072263401,EUR per t CO2e,P,"the highest case: lower net figure, lower air value"
+lifetime cost,cost_decade_meur,S1,1933.0512227768054,M EUR 2026-2035,P,"capex, energy and upkeep, not discounted"
+lifetime cost,cost_discounted_2pct_meur,S1,1778.5204013651219,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_4pct_meur,S1,1642.337192188949,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,cost_discounted_6pct_meur,S1,1521.7449881068721,"M EUR, value in 2025",A,"capex, energy and upkeep of each year discounted to 2025"
+lifetime cost,packs_discounted_meur,S1,71.74485975651487,"M EUR, value in 2025",A,"one new battery per new electric bus when its warranty ends, all after 2035"
+lifetime cost,cost_above_s0_2pct_meur,2032 path,-23.505061082063776,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,cost_above_s0_2pct_meur,S1,-39.405615437768574,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,cost_above_s0_4pct_meur,2032 path,11.590349747757955,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,cost_above_s0_4pct_meur,S1,13.276458154413831,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,cost_above_s0_6pct_meur,2032 path,38.84253668636802,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,cost_above_s0_6pct_meur,S1,55.17807614502726,"M EUR, value in 2025",A,"this path less S0, same years and rate"
+lifetime cost,rate_2_pct,all,2.0,% a year,A,
+lifetime cost,cost_spread_2pct_pct,all,2.2156403383128076,% between the cheapest and the dearest path,A,
+lifetime cost,rate_4_pct,all,4.0,% a year,A,
+lifetime cost,cost_spread_4pct_pct,all,0.8149762545398342,% between the cheapest and the dearest path,A,
+lifetime cost,rate_6_pct,all,6.0,% a year,A,
+lifetime cost,cost_spread_6pct_pct,all,3.7623974531932447,% between the cheapest and the dearest path,A,
+air value,damage_nox_low_eur_kg,all,8.5,EUR per kg NOx,P,
+air value,damage_pm_low_eur_kg,all,112.0,EUR per kg particles,P,
+air value,damage_nox_high_eur_kg,all,21.3,EUR per kg NOx,P,
+air value,damage_pm_high_eur_kg,all,348.0,EUR per kg particles,P,

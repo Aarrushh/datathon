@@ -52,6 +52,8 @@ GAS_BILL = "los costes de consumo de gas hasta los 28,8 millones de euros frente
 MAINTENANCE = "Annual maintenance cost €23.514 €30.419 €15.083 €11.724"
 BENCH = "CNG Euro VI***** 2 347 35992 0,61 0,19 0,13 0,42 0,26 0,024"
 BATTERY_MADE = "emits between 61 and 106 gCO2 per kWh"
+DAMAGE_ES = "Spain 6.4 0.7 6.8 8.5 5.1 348 112 46"
+DAMAGE_EU = "EU28 17.5 1.2 10.9 21.3 12.6 381 123 70"
 
 # (item, raw copy, date, quote that must be in the raw copy, pattern whose first group is the
 #  figure, how it is written, unit, multiplier, class, note)
@@ -684,6 +686,54 @@ VALUES = [
         1,
         "V",
         "Old buses EMT gave away in 2023, already fully written off: no income.",
+    ),
+    (
+        "damage_nox_low_eur_kg",
+        "ec_handbook_external_costs_2019_table14.txt",
+        "2019",
+        DAMAGE_ES,
+        r"6\.8 ([\d.]+) 5\.1",
+        EN,
+        "EUR per kg NOx",
+        1,
+        "P",
+        "Spain, NOx from transport in a city, prices of 2016. A national average, not a figure for Madrid.",
+    ),
+    (
+        "damage_nox_high_eur_kg",
+        "ec_handbook_external_costs_2019_table14.txt",
+        "2019",
+        DAMAGE_EU,
+        r"10\.9 ([\d.]+) 12\.6",
+        EN,
+        "EUR per kg NOx",
+        1,
+        "P",
+        "EU28, NOx from transport in a city, prices of 2016. Used as the high end for a dense capital.",
+    ),
+    (
+        "damage_pm_low_eur_kg",
+        "ec_handbook_external_costs_2019_table14.txt",
+        "2019",
+        DAMAGE_ES,
+        r"348 (\d+) 46",
+        EN,
+        "EUR per kg particles",
+        1,
+        "P",
+        "Spain, exhaust particles (PM2.5) from transport in a city, prices of 2016.",
+    ),
+    (
+        "damage_pm_high_eur_kg",
+        "ec_handbook_external_costs_2019_table14.txt",
+        "2019",
+        DAMAGE_ES,
+        r"5\.1 (\d+) 112",
+        EN,
+        "EUR per kg particles",
+        1,
+        "P",
+        "Spain, exhaust particles (PM2.5) in a city of more than 0.5 million people, prices of 2016.",
     ),
 ]
 
