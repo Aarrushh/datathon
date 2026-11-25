@@ -191,6 +191,22 @@ SLOW_RATE = max(
 )
 
 
+# the depots in the order of the plan, with the year the 2032 path has the electric buses for each,
+# and the year by which the three short of power must ask for their connection (D-064)
+DEPOT_YEARS = [
+    (p, int(v))
+    for (k, p), v in sorted(ASKED.items(), key=lambda kv: float(kv[1]))
+    if k == "all_electric_year"
+]
+GRID_APPLY = [
+    (p, int(v))
+    for (k, p), v in sorted(ASKED.items(), key=lambda kv: float(kv[1]))
+    if k == "apply_by_year"
+]
+# the year shown for a night without grid while gas buses still run: the path's highest-cost year
+MID_YEAR = int(path_ours["highest_year"])
+
+
 def width(part, whole):
     """A bar's length as a share of the longest bar, for the style of the bar only."""
     return f"{100 * float(part) / float(whole):.0f}%"
@@ -611,6 +627,60 @@ TEXT = {
     "warranty": fmt(asked("warranty_years")),
     "pack_keur": fmt(asked("pack_keur")),
     "price10": fmt(asked("bus_price_10pct_meur", "2032 path")),
+    "w_years": width(
+        path_ours["first_year_100_pct"] - baseline_year,
+        asked("emt_own_target_year") - baseline_year,
+    ),
+    "fin_anyway": fmt(asked("renewal_anyway_meur", "2032 path")),
+    "fin_loan": fmt(asked("loan_repaid_by_saving_meur", "2032 path")),
+    "fin_city": fmt(asked("grant_or_city_meur", "2032 path")),
+    "fin_city_year": fmt(asked("grant_or_city_meur_a_year", "2032 path")),
+    "fin_cent": fmt(asked("grant_or_city_cent_per_trip", "2032 path")),
+    "fin_years": fmt(asked("loan_years")),
+    "fin_rate": fmt(asked("loan_rate_pct")),
+    "w_fin_a": width(
+        asked("renewal_anyway_meur", "2032 path"), path_ours["capex_meur"]
+    ),
+    "w_fin_b": width(
+        asked("renewal_anyway_meur", "2032 path")
+        + asked("loan_repaid_by_saving_meur", "2032 path"),
+        path_ours["capex_meur"],
+    ),
+    "hot_loss": fmt(asked("hot_day_range_loss_pct")),
+    "hot_short": fmt(asked("duties_short", "hot day")),
+    "hot_old_short": fmt(asked("duties_short", "hot day, aged battery")),
+    "duties_n": fmt(asked("duties")),
+    "topup_min": fmt(asked("topup_minutes_average", "hot day")),
+    "soh": fmt(asked("battery_soh_warranty_pct")),
+    "spares": fmt(asked("spare_buses")),
+    "w_hot": width(
+        asked("duties_short", "hot day"), asked("duties_short", "hot day, aged battery")
+    ),
+    "w_hot_ok": "1%",
+    "night_run": fmt(asked("trips_run_pct", "all electric")),
+    "mid_year": str(MID_YEAR),
+    "night_2028": fmt(asked("trips_run_pct", str(MID_YEAR))),
+    "w_night": width(asked("trips_run_pct", "all electric"), 100),
+    "w_night_2028": width(asked("trips_run_pct", str(MID_YEAR)), 100),
+    "grid_years": fmt(asked("grid_connection_years")),
+    "grid_first": GRID_APPLY[0][0],
+    **{
+        f"grid_{i}": f"{name}: request by {year}"
+        for i, (name, year) in enumerate(GRID_APPLY, 1)
+    },
+    **{
+        f"depot_{i}": f"{name} · {year}"
+        for i, (name, year) in enumerate(DEPOT_YEARS, 1)
+    },
+    "el_breakeven": fmt(asked("electricity_breakeven_pct")),
+    "el_now": fmt(asked("electricity_eur_mwh")),
+    "el_even": fmt(asked("electricity_breakeven_eur_mwh")),
+    "w_el_now": width(
+        asked("electricity_eur_mwh"), asked("electricity_breakeven_eur_mwh")
+    ),
+    "scf_meur": fmt(asked("social_climate_fleets_meur")),
+    "w_scf": width(asked("social_climate_fleets_meur"), path_ours["capex_meur"]),
+    "blackout_trips": fmt(asked("emt_passengers_blackout_day_m")),
     "slow_rate": fmt(SLOW_RATE),
     "slow_year": str(int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))),
     "w_s0_kt": width(path_s0["co2_avoided_t"], path_s1["co2_avoided_t"]),

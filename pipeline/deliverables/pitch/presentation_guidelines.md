@@ -14,21 +14,21 @@
 - Nothing moves on by itself. Say the sentence, then press.
 - In the bus chapter, wait a few seconds after 'It stops': the battery bar empties, the bus turns red and halts. On the next step the reserve bus arrives and the bus sets off; on the one after, it is still driving at the minute it had stopped.
 - **Explore** (bottom right) shows the sources, the data cards, the sliders and the appendix with the brief's four required views. Use it for questions, not during the five minutes.
-- After the close there is one more chapter, 'Questions': the CO2 figure, the air, the battery, the risks and what is not covered, each with its picture. Do not show it in the five minutes; click the last part of the bar when a question comes.
+- After the close there is one more chapter, 'Questions': the CO2 figure, the air, the battery, the electricity price, grants, the 2025 blackout and what is not covered, each with its picture. Do not show it in the five minutes; click the last part of the bar when a question comes.
 - By day the page is warm white with the city in black; at night the same picture is inverted. Green is electric, grey is gas, red is out of battery.
 
 ## The five minutes
 
 | Time | Part | On the page | Serves |
 |---|---|---|---|
-| 0:00-0:45 | The answer: 2032, and why not 2030 | The opening: one bus, the city, then the three paths side by side | Path |
-| 0:45-1:30 | The bus: range is not the limit | Chapter 'The bus': the bus drives its day, its battery runs out and it stops; then the re-cut, and it keeps driving | Evidence |
-| 1:30-2:25 | The depots: power is the limit | Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced | Evidence, conditions, investment |
-| 2:25-2:55 | The plan | Chapter 'The plan': the decade plays, depots and their lines turn green | Path, conditions |
-| 2:55-3:50 | The cost | Chapter 'The cost': the four parts of the cost, then bars for the running cost, the payback and the cash peak | Investment |
-| 3:50-4:25 | Trust: what we assumed, and what failed | Chapter 'Trust': the three failed tests, one at a time, then the replay | Assumptions |
-| 4:25-4:42 | Other cities: the method and what it needs | Chapter 'Other cities': the method passes over four city maps | Evidence |
-| 4:42-5:00 | Monday | Chapter 'Monday', then the close on the bus | Investment, implementation |
+| 0:00-0:40 | The answer: 2032, and why not 2030 | The opening: one bus, the city, then bars for the CO2 of the three paths, the buses 2030 needs, and EMT's own target | Path |
+| 0:40-1:10 | The bus: range is not the limit | Chapter 'The bus': the bus drives its day, its battery runs out and it stops; then the re-cut, and it keeps driving | Evidence |
+| 1:10-1:45 | The depots: power is the limit | Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced | Evidence, conditions, investment |
+| 1:45-2:05 | The plan | Chapter 'The plan': the decade plays, depots and their lines turn green; the depots listed in order with their year | Path, conditions |
+| 2:05-3:00 | The cost, and who pays | Chapter 'The cost': the four parts of the cost, bars for the running cost, the payback and the cash peak, then one bar split into the three sources of money | Investment |
+| 3:00-3:55 | Trust: what failed, and the bad days | Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the dates for the grid requests | Assumptions, conditions |
+| 3:55-4:15 | Other cities: the method and what it needs | Chapter 'Other cities': the method passes over four city maps | Evidence |
+| 4:15-4:45 | Monday | Chapter 'Monday', then the close on the bus | Investment, implementation |
 
 What to say on each is in `pitch_outline.md`.
 
@@ -38,6 +38,7 @@ What to say on each is in `pitch_outline.md`.
 - Say the number and its reason in the same sentence. Never a count on its own.
 - Say plainly that 2030 would avoid more CO2, and that it cannot be delivered. Do not let the audience find it.
 - Say the answer first and last: the year, and the five actions.
+- One sentence per step. Say it, let the picture move, then press.
 - Say the limits when you show the cost, once, without apology: The 2032 path uses the ledger of NB2b at 382 buses a year; its CO2 is interpolated and its depot works and grid are timed as in the 2030 scenario.
 
 ## If something fails
@@ -64,10 +65,25 @@ What to say on each is in `pitch_outline.md`.
 - **Is the CO2 figure fair?** It is on the low side. It counts the tailpipe only. With the gas supply chain (20 % more) and battery production, our path avoids 841 to 875 kt, not 746 kt. If Spain's grid reaches its 2030 target, 804 kt.
 - **Does it clean Madrid's air?** A little: 280 tonnes of NOx in the decade. Madrid's highest station is at 32: under today's limit of 40, above the 20 that applies from 2030. So it helps, but the main case is CO2.
 - **What about the batteries?** EMT asks for a 10-year warranty; the bus lasts 12. A new battery is up to 77 thousand € a bus, and for buses bought from 2028 it falls after 2035.
-- **How is it paid for?** That is the open item. The highest year is 5.3 times EMT's 2025 investment and 2.3 times its 2024 investment. The EU support we found, 65.4 M€ in 2024 (a loan and a grant), was for earlier purchases; nothing is identified for this plan. EMT's own chief executive has said more than 2,000 M€ by 2033.
-- **What could go wrong?** Four things, each with an owner: the grid connection late, deliveries below 382 a year, the bus price (10 % is 125 M€), and the funding.
+- **How is it paid for?** Three sources. 688 M€ is what the same buses would cost as gas buses: EMT's normal renewal, 69 M€ a year, and EMT invested 52.7 M€ in 2025 and 123 M€ in 2024. 378 M€ is a loan: 15 years at 4 %, repaid by the 34 M€ a year of running cost saved. 329 M€ is left for the city and grants: 33 M€ a year, about what the City Council already pays EMT (31.8 M€ in 2025).
+- **Why a loan, and from whom?** The EIB lends up to 50 % of a project and lent EMT 50 M€ over 15 years in 2024. Our loan is 27 % of the plan. The rate is our assumption; the Madrid region paid 3.0 % on a green bond in 2026. One condition: the payment EMT gets per km must not be cut as its costs fall, or the saving cannot repay the loan.
+- **Why not grants?** They are small or closed. The Next Generation grants ended in 2025 (203 M€ for 837 buses in all of Spain). The EU charging call is closed. The draft Social Climate Plan has 381.4 M€ for all of Spain's city buses to 2032. Apply for them, but do not build the plan on them.
+- **Why not lease the buses?** It is a real option: a Spanish operator signed a lease framework of 120 M€ in 2026 that also moves the battery risk to the lessor. It costs more than an EIB loan, so we keep it as the fallback if the loan is smaller than planned.
+- **Is EMT already planning this?** Its draft 2027 budget has 65 electric buses and 167.2 M€ of investment. Our path also buys 65 buses in 2027. The step up comes in 2028.
+- **What if there is no grid for a night?** Each bus keeps what its day left in the battery, and 87 spare buses are full. All electric, 66 % of the next day's trips still run; in 2028, with gas buses, 85 %. So keep the last gas buses as a reserve until the depots have a second feed. In the blackout of 2025, which lasted up to 18.5 hours, EMT's buses carried about 2 million people, a record.
+- **What about a very hot or cold day?** A hot day takes 20 % of the range (one study, Valencia): 312 of 2,123 buses fall short, by 35 km on average. A cold day is about the same: 335. The fix is a 27-minute top-up at the depot at midday, a summer re-cut, and a tender that states the range on the worst day.
+- **And when the battery is old?** At 80 % of capacity, 312 buses fall short on a normal day and 757 on a hot one. That is why the tender asks for the range at the end of the warranty, and why the new battery is in the risk list.
+- **What if the grid connection is late?** We assume 2 years; the one study that covers Spain says 'multiple years'. By law the distributor answers in 30 days; the works take the time. So request Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029. Until then a depot charges what its connection allows and keeps gas buses.
+- **Which depot when, on your path?** Carabanchel 2027, Sanchinarro 2028, Fuencarral 2030, Entrevías 2031, La Elipa 2032. The works keep the dates of the 2030 scenario, so each depot is ready before its buses arrive.
+- **What if electricity gets dearer?** It must rise 53 %, to 168 € per MWh, before energy stops being cheaper than gas. Maintenance still saves 31 M€ a year. A 20 % rise takes the yearly saving from 41 to 37 M€.
+- **What if a depot fails, or a charger?** In the works test a depot can lose up to 47 % of its places and every bus still finds a place at another depot. A failed charger is a spare charger; a failed depot is that same move.
+- **Are there enough spare buses?** 87 buses are in no duty on the reference day, and the re-cut uses 17 more. Electric buses that are less available would need more; we did not model availability.
+- **And the Opportunity lines?** Six lines run further than the range and need a short top-up at the end of the route. Their chargers are not in the cost, and we say so.
+- **What if a supplier cannot deliver?** At 300 a year the date is 2033. Split the tender between makers, as EMT already does.
+- **What happens to the gas buses and the gas stations?** The buses scrapped early are valued in the cost chapter. Their resale and the gas stations written off are not covered.
+- **What if the rules change?** A tighter air limit or an earlier EU date favours going faster; a cut in funds favours going slower. The yearly tender lets EMT speed up or slow down without changing the plan.
 - **You do not discount. Does that change the answer?** It changes the cost ranking, not the recommendation. At 4 % a year the capex is worth 1,094 M€ at today's pace, 1,161 M€ on our path and 1,194 M€ for 2030: later is cheaper. We choose 2032 for the CO2 it avoids, and say so.
 - **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is 707 M€: the higher bus price and the depots. That is 947 € a tonne on our path, 575 € after the running cost saved.
 - **Is it really 382 a year?** 382 gas buses are replaced a year. With the renewal of old electric buses the path buys up to 401 in 2031, a little above EMT's record. Say it before they find it.
 - **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.
-- **What is not covered?** Staff and workshop training, a night without grid power, the resale of gas buses, a very hot day. Say so plainly.
+- **What is not covered?** Staff and workshop training, the resale of gas buses, the gas stations written off, and how available electric buses are. Say so plainly.
