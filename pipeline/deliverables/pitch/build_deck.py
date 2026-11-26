@@ -236,7 +236,17 @@ maint_study_year = re.search(
     r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
 ).group(1)
 plan_first_year = int(ledger["year"].min())
-grid_ready_year = plan_first_year + int(asked("grid_connection_years"))
+# the year the Critical depots are reinforced, as the register holds it (AS-120), and the first year
+# the 2032 path buys EMT's best year of buses (path_2032_by_year.csv)
+grid_ready_year = re.match(
+    r"((?:19|20)\d\d)",
+    one(
+        register[register["variable"] == "Critical depots reinforced and usable from"],
+        "the reinforced year in the register",
+    )["value_or_range"],
+).group(1)
+path_by_year = read_table(HANDOFF / "path_2032_by_year.csv")
+full_rate_year = int(path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].min())
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
     f"{p} {int(v)}"
@@ -322,12 +332,12 @@ parts = [
         page="Chapter 'The plan': the decade plays on our path, each depot's lines turn green in its year; the roadmap beside it: the year, the depot, who acts and what must come first",
         numbers=(
             f"First depot: {first_depot['depot_name']}, {n0(num('depot works: lowest share of buses usable'))} % of buses usable during the works; "
-            f"{best_rate} electric buses a year from 2028 ({best_rate} is EMT's best year for all buses, {best_rate_year}); last gas bus out in {credible_year}. All electric on our path: {depot_years}."
+            f"{best_rate} electric buses a year from {full_rate_year} ({best_rate} is EMT's best year for all buses, {best_rate_year}); last gas bus out in {credible_year}. All electric on our path: {depot_years}."
         ),
         say=[
             f"The plan converts one depot at a time, from {path_first.rsplit(' ', 1)[0]} in {path_first.rsplit(' ', 1)[1]} to {path_last.rsplit(' ', 1)[0]} in {path_last.rsplit(' ', 1)[1]}.",
             "No depot gets its buses before its grid connection is live, and no bus leaves service during the works.",
-            f"From 2028 the plan replaces {best_rate} gas buses a year, EMT's best year for all buses; the 2028 tender must show makers can deliver that many electric ones.",
+            f"From {full_rate_year} the plan replaces {best_rate} gas buses a year, EMT's best year for all buses; the {full_rate_year} tender must show makers can deliver that many electric ones.",
             f"Ours is below EMT's own figure of more than {a('emt_own_cost_estimate_meur')} million: it leaves out VAT, escalation, contingency and unpriced costs.",
         ],
     ),
@@ -422,7 +432,7 @@ parts = [
             f"managed charging; the re-cut with {reserve} reserve buses; the loan talks, with {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio as a condition."
         ),
         say=[
-            f"On Monday, EMT should do five things. Request the extra {shortfall} megawatts for the three depots.",
+            f"On Monday, EMT should do five things. Request the extra {shortfall} megawatts for the {n_critical} depots.",
             f"Launch a tender for {best_rate} electric buses a year.",
             "Switch on the charging software at the first converted depot.",
             f"Rearrange the timetable with the {reserve} spare buses.",
@@ -554,7 +564,7 @@ guide += [
     f"- **What does {credible_year} cost?** {capex} M€ over ten years, against {n1(p_s1['capex_meur'])} M€ and {n1(p_s0['capex_meur'])} M€. "
     + LIMITS,
     f"- **Is the grid in the cost?** Yes: {n1(p_32['grid_meur'])} M€ for {grid_mw} MW at the central cost per MW; the {grid_mw} MW counts Sanchinarro's announced {sanch_mw} MW, "
-    f"and against File 3 the three depots are {shortfall} MW short. With no grid cost or twice it, S1 capex is {n1(grid_sweep[0])} to {n1(grid_sweep[-1])} M€. "
+    f"and against File 3 the {n_critical} depots are {shortfall} MW short. With no grid cost or twice it, S1 capex is {n1(grid_sweep[0])} to {n1(grid_sweep[-1])} M€. "
     "It is small; the time it takes is the risk, so the request comes first.",
     f"- **Where do the {reserve} buses come from?** EMT's reserve: buses it owns that are in no duty on the reference day. The fleet does not grow.",
     "- **What is the connection number?** Contracted power from EMT's February 2025 electricity tender: a billing limit, not cable capacity; reading it as the site's physical limit is an assumption (AS-004). "
@@ -593,7 +603,7 @@ guide += [
     "- **What if the rules change?** A tighter air limit or an earlier EU date favours going faster; a cut in funds favours going slower. The yearly tender lets EMT speed up or slow down without changing the plan.",
     f"- **You do not discount. Does that change the answer?** No. Take everything EMT pays in the decade, capex, energy and maintenance, and bring each year back to 2025 at {a('rate_4_pct')} %: {a('cost_discounted_4pct_meur', 'S0')} M€ at {S0_NAME}, {a('cost_discounted_4pct_meur', P32)} M€ on our path, {a('cost_discounted_4pct_meur', 'S1')} M€ for {s1_year}. They are within {a('cost_spread_4pct_pct', d=1)} % of each other: going faster spends earlier and saves on running costs sooner. At {a('rate_2_pct')} % our path is the cheaper one, at {a('rate_6_pct')} % {S0_NAME} is, by {a('cost_above_s0_6pct_meur', P32)} M€. So cost does not choose between the paths. CO2 does.",
     f"- **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is {n0(asked('electric_extra_meur'))} M€: the higher bus price and the depots. That is {n0(asked('electric_extra_eur_per_t', P32))} € a tonne on our path.",
-    f"- **Is it really {best_rate} a year?** From 2028 the plan replaces {best_rate} gas buses a year; {best_rate} is EMT's best year for all buses, in {best_rate_year}. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
+    f"- **Is it really {best_rate} a year?** From {full_rate_year} the plan replaces {best_rate} gas buses a year; {best_rate} is EMT's best year for all buses, in {best_rate_year}. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
     "- **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.",
     f"- **What is your weakest point?** One weekday stands for the whole year. The km EMT really runs are {a('km_published_pct_of_modelled')} % of that, so our totals of energy and CO2 run high. Every path carries the same factor, so the comparison holds. Say it before they find it.",
     f"- **Has another city tried {s1_year}?** Berlin did, and dropped it. Its lesson is ours: depots, not buses, set the pace. Staff shortage was also a stated cause there.",

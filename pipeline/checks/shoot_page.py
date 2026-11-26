@@ -77,6 +77,9 @@ BI_SHOTS = {
     **{f"bi-{part}": part for part in BI_PARTS},
 }
 WINDOW = "1440,900"
+# view (iv) is a 2x2 grid of charts with its legend below (T-061): its picture is as tall as the whole
+# message, so Annex K shows all four charts
+WINDOW_FOR = {"bi-view-iv": "1440,1260"}
 WAIT_MS = 8000
 SHOT_TIMEOUT_S = 120
 BROWSERS = [
@@ -150,7 +153,7 @@ def main() -> None:
                     "--headless=new",
                     "--disable-gpu",
                     "--hide-scrollbars",
-                    f"--window-size={WINDOW}",
+                    f"--window-size={WINDOW_FOR.get(name, WINDOW)}",
                     f"--virtual-time-budget={WAIT_MS}",
                     f"--screenshot={picture}",
                     url,

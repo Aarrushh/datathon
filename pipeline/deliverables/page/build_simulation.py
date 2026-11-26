@@ -309,8 +309,28 @@ cng_price_year = re.search(r"award of ((?:19|20)\d\d)", NOTES["cng_bus_price_eur
 maint_study_year = re.search(
     r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
 ).group(1)
-# the year the connections requested in the plan's first year are live, at the assumed connection time
-grid_ready_year = YEARS[0] + int(asked("grid_connection_years"))
+# the years of the plan's steps, as the tables hold them (T-061): the year the Critical depots are
+# reinforced and La Elipa is usable (the register, AS-120 and AS-122), and the first year the 2032 path
+# buys EMT's best year of buses
+REG_BY_VARIABLE = {
+    r["variable"]: str(r["value_or_range"])
+    for r in table(PIPE / "register" / "assumptions_register.csv")
+}
+grid_ready_year = re.match(
+    r"((?:19|20)\d\d)", REG_BY_VARIABLE["Critical depots reinforced and usable from"]
+).group(1)
+elipa_year = re.match(r"((?:19|20)\d\d)", REG_BY_VARIABLE["La Elipa usable from"]).group(1)
+full_rate_year = min(
+    int(r["year"])
+    for r in table(HAND / "path_2032_by_year.csv")
+    if r["ze_added"] == best_rate
+)
+
+
+def mw(value):
+    """Depot power as the report and the pitch write it: one decimal, none when it is whole."""
+    text = fmt(value, 1)
+    return text[:-2] if text.endswith(".0") else text
 # S0 named for what it is (D-079): today's pace with the renewal floor, beside the unadjusted pace
 # (the pace used, in the words of the roadmap test table) and the two factors that adjust it
 pace_test = next(r for r in roadmap_tests if r["variable"] == "ze_stock_2020-12-31")
@@ -702,19 +722,21 @@ TEXT = {
     "best_rate": fmt(best_rate),
     "s1_max_buy": fmt(s1_max_buy),
     "duties_tt": fmt(recut_full["electric_duties_timetable"]),
-    "contracted_mw": fmt(contracted_mw, 1),
+    "contracted_mw": mw(contracted_mw),
     "unmanaged_mw": fmt(unmanaged_mw),
     "managed_mw": fmt(managed_mw),
     "saved_mw": fmt(unmanaged_mw - managed_mw),
-    "grid_mw": fmt(grid_mw, 1),
+    "grid_mw": mw(grid_mw),
     "grid_meur": fmt(path_ours["grid_meur"], 1),
-    "connection_mw": fmt(connection_mw, 1),
-    "planned_mw": fmt(planned_mw, 1),
-    "shortfall_mw": fmt(shortfall_mw, 1),
-    "sanchinarro_mw": fmt(planned_sanchinarro, 1),
+    "connection_mw": mw(connection_mw),
+    "planned_mw": mw(planned_mw),
+    "shortfall_mw": mw(shortfall_mw),
+    "sanchinarro_mw": mw(planned_sanchinarro),
     "cng_price_year": cng_price_year,
     "maint_study_year": maint_study_year,
-    "grid_ready_year": str(grid_ready_year),
+    "grid_ready_year": grid_ready_year,
+    "elipa_year": elipa_year,
+    "full_rate_year": str(full_rate_year),
     "grid_capex_none": fmt(grid_sweep[0], 1),
     "grid_capex_twice": fmt(grid_sweep[-1], 1),
     "mc_capex_low": fmt(mc_capex["low (p5)"], 1),

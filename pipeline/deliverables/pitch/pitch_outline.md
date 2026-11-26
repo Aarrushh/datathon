@@ -129,7 +129,7 @@ The spoken lines are 691 words: 4:56 at 140 words a minute, the pitch's limit is
 **The numbers behind it:** Five actions: request the File 3 shortfall of Fuencarral, Entrevías, Sanchinarro, 30.4 MW (25.6 MW once Sanchinarro's announced 8 MW arrives; 3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses; the loan talks, with 22 M€ a year from the city and the Consorcio as a condition.
 
 **Say:**
-- On Monday, EMT should do five things. Request the extra 30.4 megawatts for the three depots.
+- On Monday, EMT should do five things. Request the extra 30.4 megawatts for the 3 depots.
 - Launch a tender for 382 electric buses a year.
 - Switch on the charging software at the first converted depot.
 - Rearrange the timetable with the 17 spare buses.

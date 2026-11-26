@@ -447,7 +447,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs {{fleet_total}} of them, on {{n_lines}} lines, from {{n_depots}} depots. Most burn gas.</p>
       <p class="beat">Can every one be zero-emission by {{s1_full_year}}?</p>
       <p class="beat">No: {{s1_full_year}} cannot be delivered. It needs {{s1_max_buy}} new buses in one year; EMT's best year for all buses is {{best_rate}}.</p>
-      <p class="beat">And the depots: with charging managed over the night they need {{managed_mw}} MW, against {{contracted_mw}} MW contracted today and La Elipa's {{planned_mw}} MW planned. {{s1_full_year}} needs more grid power at {{n_critical}} depots by 2028 and La Elipa open before mid-2029.</p>
+      <p class="beat">And the depots: with charging managed over the night they need {{managed_mw}} MW, against {{contracted_mw}} MW contracted today and La Elipa's {{planned_mw}} MW planned. {{s1_full_year}} needs more grid power at {{n_critical}} depots by {{grid_ready_year}} and La Elipa open before mid-{{elipa_year}}.</p>
       <p class="beat">{{credible_year}} can be delivered, at {{best_rate}} buses a year, for about the same money: at the brief's prices every path costs about {{p32_capex}} M EUR, because every gas bus is replaced once in ten years.</p>
       <p class="beat">{{answer}}</p>
       <ul class="bars">
@@ -486,7 +486,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <h2>In what order, and when?</h2>
       <p class="beat">The plan converts one depot at a time, from {{first_depot}} in {{path_first_year}} to {{last_depot}} in {{credible_year}}.</p>
       <p class="beat">No depot gets its buses before its grid connection is live, and no bus leaves service during the works.</p>
-      <p class="beat" data-year="{{credible_year}}" data-hour="12" data-play="day">From 2028 the plan replaces {{best_rate}} gas buses a year with electric ones. {{best_rate}} is the most buses EMT has received in one year, in {{best_rate_year}}; its best gain in zero-emission buses is {{ze_gain}}, in {{ze_gain_year}}. So the 2028 tender is where makers must show {{best_rate}} electric buses a year.</p>
+      <p class="beat" data-year="{{credible_year}}" data-hour="12" data-play="day">From {{full_rate_year}} the plan replaces {{best_rate}} gas buses a year with electric ones. {{best_rate}} is the most buses EMT has received in one year, in {{best_rate_year}}; its best gain in zero-emission buses is {{ze_gain}}, in {{ze_gain_year}}. So the {{full_rate_year}} tender is where makers must show {{best_rate}} electric buses a year.</p>
       <p class="beat">The plan costs {{p32_capex}} M EUR, below EMT's own figure of more than {{emt_meur}} M EUR: ours leaves out VAT, price escalation, contingency and the costs of going faster, and EMT's is a quoted order of size, not a costed plan.</p>
       <ol class="steps road">
         <li data-b="0">{{first_year}} · EMT requests the grid power and launches the tender</li>
@@ -788,7 +788,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <div class="kpis">
         <div class="kpi"><b>{{n_lines}}</b><span>bus lines on the reference weekday</span></div>
         <div class="kpi"><b>{{daily_km}}</b><span>km run a day</span></div>
-        <div class="kpi"><b>{{short_before}} → {{short_after}}</b><span>S1 2030 duties short of battery, before and after the re-cut</span></div>
+        <div class="kpi"><b>{{short_before}} → {{short_after}}</b><span>S1 {{s1_full_year}} duties short of battery, before and after the re-cut</span></div>
         <div class="kpi"><b>{{extra_buses}}</b><span>extra buses the re-cut needs, taken from buses that run no duty today; the fleet stays at {{fleet_total}}</span></div>
       </div>
       <p>Most lines last the day on a night charge at the depot. Lines {{opportunity}} run further than the range and are marked Opportunity: they would need a top-up at the end of the route.</p>
@@ -1025,10 +1025,10 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
   <div class="sec-head msg-head">
     <p class="eyebrow"><span class="num">3</span>The pace · roadmap analysis</p>
     <h2>{{s1_full_year}} cannot be delivered</h2>
-    <p class="claim">S1 needs {{s1_max_buy}} new electric buses in one year; the most EMT has received is {{best_rate}}, in {{best_rate_year}}, and its best gain in zero-emission buses is {{ze_gain}}. The {{credible_year}} path holds {{best_rate}} a year from 2028.</p>
+    <p class="claim">S1 needs {{s1_max_buy}} new electric buses in one year; the most EMT has received is {{best_rate}}, in {{best_rate_year}}, and its best gain in zero-emission buses is {{ze_gain}}. The {{credible_year}} path holds {{best_rate}} a year from {{full_rate_year}}.</p>
   </div>
   <div class="card paceCard"><h3>Electric buses added each year, in place of gas buses</h3><p class="sub">EMT's record to {{base_year}}, then the three paths to {{last_year}}; the dashed line is EMT's best year</p><svg class="chart" id="m3-chart" role="img" aria-label="Electric buses added each year under S1, the 2032 path and S0, against EMT's best year"></svg><div class="legend" id="m3-legend"></div></div>
-  <p class="means"><b>For the plan:</b> the 2028 tender must secure {{best_rate}} electric buses a year. At {{slow_rate}} a year the last gas bus leaves in {{slow_year}}, the stop-loss.</p>
+  <p class="means"><b>For the plan:</b> the {{full_rate_year}} tender must secure {{best_rate}} electric buses a year. At {{slow_rate}} a year the last gas bus leaves in {{slow_year}}, the stop-loss.</p>
   <p class="src-line">Sources: fleet_ledger_capex.csv (S0, S1) · path_2032_by_year.csv (the {{credible_year}} path) · fleet_history.csv (EMT's record) · roadmap_assumption_tests.csv (EMT's best year)</p>
 </section>
 
@@ -1097,6 +1097,7 @@ const $ = (s) => document.querySelector(s);
 const NS = 'http://www.w3.org/2000/svg';
 const sv = (tag, attrs, parent, txt) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (txt != null) e.textContent = txt; if (parent) parent.appendChild(e); return e; };
 const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const mwTxt = (n) => (n == null || isNaN(n)) ? '–' : Number(n).toLocaleString('en-GB', { minimumFractionDigits: 0, maximumFractionDigits: 1 });
 const num = (n, d) => (n == null || isNaN(n)) ? '–' : Number(n).toLocaleString('en-GB', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
 const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const COL = { lines: css('--lines'), depots: css('--depots'), plan: css('--plan'), bench: css('--bench'), ok: css('--ok'), warn: css('--warn'), bad: css('--bad'), cng: css('--cng'), elec: css('--elec'), h2: css('--h2'), ink: css('--ink'), muted: css('--muted') };
@@ -1244,11 +1245,16 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   const m = netMap($('#v2-map'), { w: BIP ? 700 : 900, h: BIP ? 560 : 620, width: 1.4, opacity: 0.75, colour: (l) => depotColour[l.depot_name] || COL.cng, tip: (l) => ['Line ' + l.line_id + ' ' + l.name, 'Assigned to ' + l.depot_name] });
   DEP.forEach((d) => {
     const r = d.row, x = m.X(d.x), y = m.Y(d.y), g = depotMark(m.g, x, y, r, 9, { ring: true });
-    const right = d.right, tx = right ? x + 26 : x - 26, anchor = right ? 'start' : 'end';
+    const lines = [r.depot_name + ' · ' + r.readiness_status, num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses', mwTxt(r.peak_mw_managed) + ' MW managed · ' + mwTxt(r.connection_mw_estimate) + ' MW ' + r.connection_evidence.toLowerCase()];
+    // on the BI page the chart beside the map gives each depot's power and connection, so its label keeps two lines
+    if (BIP) lines.pop();
+    // a label goes on the side away from its nearest depot, unless it would leave the map (layout only)
+    const MW_ = BIP ? 700 : 900, reach = 26 + Math.max.apply(null, lines.map((t) => t.length)) * (BIP ? 15.5 : 12.5) * 0.56;
+    let right = d.right; if (right && x + reach > MW_) right = false; else if (!right && x - reach < 0) right = true;
+    const tx = right ? x + 26 : x - 26, anchor = right ? 'start' : 'end';
     const box = sv('g', {}, m.g);
-    const lines = [r.depot_name + ' · ' + r.readiness_status, num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses', num(r.peak_mw_managed, 1) + ' MW managed · ' + num(r.connection_mw_estimate, 1) + ' MW ' + r.connection_evidence.toLowerCase()];
-    lines.forEach((t, i) => { const tt = sv('text', { x: tx, y: y - 12 + i * 16, 'text-anchor': anchor, 'font-size': i ? 12.5 : 14, 'font-weight': i ? 400 : 700, fill: COL.ink, stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke' }, box, t); });
-    const tipParts = [r.depot_name + ' depot', 'Readiness: ' + r.readiness_status, 'Connection ' + num(r.connection_mw_estimate, 1) + ' MW, ' + r.connection_evidence, 'Source: ' + (PACK.conn[r.depot_name] || '')];
+    lines.forEach((t, i) => { const tt = sv('text', { x: tx, y: y - (BIP ? 16 : 12) + i * (BIP ? 20 : 16), 'text-anchor': anchor, 'font-size': BIP ? (i ? 15.5 : 17) : (i ? 12.5 : 14), 'font-weight': i ? 400 : 700, fill: COL.ink, stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke' }, box, t); });
+    const tipParts = [r.depot_name + ' depot', 'Readiness: ' + r.readiness_status, 'Connection ' + mwTxt(r.connection_mw_estimate) + ' MW, ' + r.connection_evidence, 'Source: ' + (PACK.conn[r.depot_name] || '')];
     [g, box].forEach((n) => { n.addEventListener('mousemove', (e) => showTip(e, tipParts)); n.addEventListener('mouseleave', hideTip); n.style.cursor = 'help'; });
   });
   legend($('#v2-legend'), [{ c: COL.ok, t: 'Ready', pt: true }, { c: COL.warn, t: 'Upgrade', pt: true }, { c: COL.bad, t: 'Critical', pt: true }, { c: COL.ink, t: 'Evidenced connection (solid ring)', pt: true }, { c: COL.ink, t: 'Estimated connection (dashed ring)', pt: true, dash: true }]);
@@ -1258,9 +1264,9 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     const y = i * rowH + 6;
     sv('text', { x: lab - 8, y: y + 14, 'text-anchor': 'end', class: 'lbl' }, svg, d.depot_name);
     sv('rect', { x: lab, y: y + 4, width: d.peak_mw_managed / max * bw, height: 14, fill: READY[d.readiness_status], rx: 2 }, svg);
-    sv('text', { x: lab + d.peak_mw_managed / max * bw + 5, y: y + 15, class: 'val' }, svg, num(d.peak_mw_managed, 1) + ' managed');
+    sv('text', { x: lab + d.peak_mw_managed / max * bw + 5, y: y + 15, class: 'val' }, svg, mwTxt(d.peak_mw_managed) + ' managed');
     sv('rect', { x: lab, y: y + 22, width: d.connection_mw_estimate / max * bw, height: 10, fill: 'none', stroke: COL.ink, 'stroke-dasharray': d.connection_evidence === 'Evidenced' ? 'none' : '4 3', rx: 2 }, svg);
-    sv('text', { x: lab + d.connection_mw_estimate / max * bw + 5, y: y + 31, class: 'val' }, svg, num(d.connection_mw_estimate, 1) + ' connection');
+    sv('text', { x: lab + d.connection_mw_estimate / max * bw + 5, y: y + 31, class: 'val' }, svg, mwTxt(d.connection_mw_estimate) + ' connection');
   });
   legend($('#v2-chart-legend'), [{ c: COL.ok, t: 'Managed peak: Ready' }, { c: COL.warn, t: 'Upgrade' }, { c: COL.bad, t: 'Critical' }, { c: COL.ink, t: 'Outline: connection, solid = evidenced' }, { c: COL.ink, t: 'dashed = estimated', dash: true }]);
   tableInto($('#v2-table'), F3, ['depot_name', 'n_lines_assigned', 'buses_assigned', 'peak_mw_managed', 'connection_mw_estimate', 'connection_evidence', 'readiness_status', 'conversion_year']);
