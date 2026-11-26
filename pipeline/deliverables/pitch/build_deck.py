@@ -1,7 +1,6 @@
 """Write the speaking notes of the five-minute pitch and the presentation guidelines.
 
-The pitch is given from the slideshow Pitch_The_Datathoners.pptx, recorded from the story page
-pipeline/output/Madrid_Simulation.html (decision D-068). It speaks as a consultant to a client: each part says what EMT
+The pitch is given from the story page pipeline/output/Madrid_Simulation.html (decision D-070). It speaks as a consultant to a client: each part says what EMT
 should do, why, and what it costs (decision D-062). This script writes what the presenter reads
 beforehand:
 
@@ -338,8 +337,8 @@ outline = [
     "> Written by `build_deck.py` from the tables. Do not edit by hand: change the builder and run it again,"
     " so these notes, the page and the files never disagree.",
     "",
-    "The pitch is given from the slideshow `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068):"
-    " one slide per step of the story page `pipeline/output/Madrid_Simulation.html`, which is the live backup."
+    "The pitch is given from the story page `pipeline/output/Madrid_Simulation.html` (D-070):"
+    " one sentence per step, the simulation behind it."
     " You speak as a consultant to EMT: each part says what to do, why, and what it costs."
     " The brief asks the pitch to state the recommended path and its critical conditions, to show which"
     " assumptions matter, and to turn the analysis into investment and implementation choices."
@@ -385,11 +384,10 @@ guide = [
     "",
     "## What you present from",
     "",
-    "- **The slideshow**, `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068): one slide per step of the page,"
-    " each with the clip the page shows at that step, which plays when the slide opens; the sentence to say is in the speaker notes."
-    " Start the slide show and press Space or the right arrow for the next step. It is recorded from the page by `build_slideshow.py`.",
-    "- **The page**, `pipeline/output/Madrid_Simulation.html`, is the live backup: one screen, one sentence per step, the simulation behind it."
-    " Open it by double-click; it needs no internet. Use it if the clips do not play, and for questions (Explore).",
+    "- **The story page**, `pipeline/output/Madrid_Simulation.html` (D-070): one screen, one sentence per step, the simulation behind it."
+    " Open it by double-click; it needs no internet.",
+    "- **The BI page**, `pipeline/output/EMT_BI_Visualisation.html` (Deliverable 3): the same simulation, free to play, with the brief's four views."
+    " Open it for questions about the data, after the five minutes.",
     "",
     "## Running the page",
     "",
@@ -399,8 +397,8 @@ guide = [
     "- Nothing moves on by itself. Say the sentence, then press.",
     "- In the bus chapter, wait a few seconds after 'It stops': the battery bar empties, the bus turns red and halts."
     " On the next step the reserve bus arrives and the bus sets off; on the one after, it is still driving at the minute it had stopped.",
-    "- **Explore** (bottom right) shows the sources, the data cards, the sliders and the appendix with the brief's four required views."
-    " Use it for questions, not during the five minutes.",
+    "- **Explore** (bottom right) shows the sources, the data cards and the sliders. Use it for questions, not during the five minutes;"
+    " for the brief's four views, open the BI page.",
     "- After the close there is one more chapter, 'Questions': the CO2 figure, the air, the battery, the electricity price, grants, the 2025 blackout and what is not covered,"
     " each with its picture. Do not show it in the five minutes; click the last part of the bar when a question comes.",
     "- By day the page is warm white with the city in black; at night the same picture is inverted. Green is electric, grey is gas, red is out of battery.",

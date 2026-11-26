@@ -4,8 +4,8 @@
 
 ## What you present from
 
-- **The slideshow**, `pipeline/deliverables/pitch/Pitch_The_Datathoners.pptx` (D-068): one slide per step of the page, each with the clip the page shows at that step, which plays when the slide opens; the sentence to say is in the speaker notes. Start the slide show and press Space or the right arrow for the next step. It is recorded from the page by `build_slideshow.py`.
-- **The page**, `pipeline/output/Madrid_Simulation.html`, is the live backup: one screen, one sentence per step, the simulation behind it. Open it by double-click; it needs no internet. Use it if the clips do not play, and for questions (Explore).
+- **The story page**, `pipeline/output/Madrid_Simulation.html` (D-070): one screen, one sentence per step, the simulation behind it. Open it by double-click; it needs no internet.
+- **The BI page**, `pipeline/output/EMT_BI_Visualisation.html` (Deliverable 3): the same simulation, free to play, with the brief's four views. Open it for questions about the data, after the five minutes.
 
 ## Running the page
 
@@ -14,7 +14,7 @@
 - A click on the thin bar at the bottom jumps to that chapter. The bar is faint until the mouse is over it.
 - Nothing moves on by itself. Say the sentence, then press.
 - In the bus chapter, wait a few seconds after 'It stops': the battery bar empties, the bus turns red and halts. On the next step the reserve bus arrives and the bus sets off; on the one after, it is still driving at the minute it had stopped.
-- **Explore** (bottom right) shows the sources, the data cards, the sliders and the appendix with the brief's four required views. Use it for questions, not during the five minutes.
+- **Explore** (bottom right) shows the sources, the data cards and the sliders. Use it for questions, not during the five minutes; for the brief's four views, open the BI page.
 - After the close there is one more chapter, 'Questions': the CO2 figure, the air, the battery, the electricity price, grants, the 2025 blackout and what is not covered, each with its picture. Do not show it in the five minutes; click the last part of the bar when a question comes.
 - By day the page is warm white with the city in black; at night the same picture is inverted. Green is electric, grey is gas, red is out of battery.
 

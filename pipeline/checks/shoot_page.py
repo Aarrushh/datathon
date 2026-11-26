@@ -4,8 +4,10 @@ and in 2035 by day and by night, and the brief's four required views.
 
     python pipeline/checks/shoot_page.py
 
-File looked for in pipeline/output/ (name patterns): PAGE   *story*.html, Madrid_*.html
-    the story page (task T-028); the first in name order.
+Files looked for in pipeline/output/ (name patterns, the first in name order):
+    PAGE      *story*.html, Madrid_*.html   the story page (task T-028)
+    BI PAGE   EMT_BI_*.html                 the BI page (tasks T-047, T-050): its simulation under each
+                                            lens of the brief's views, and the views (i) to (iv)
 
 What the page must offer (the contract this check reads):
     an element with each id in PARTS: the opening outline and title, the four topics, how the
@@ -64,6 +66,17 @@ SHOTS = {
     **{f"chapter-{n}": f"stage&chapter={ch}" for n, ch in QUESTIONS.items()},
     **{part: part for part in PARTS if part != "stage"},
 }
+# the BI page (T-047, T-050): the simulation it opens on, each lens of the brief's views on the map, and
+# the four views as charts below it
+BI_PAGE = ("EMT_BI_*.html",)
+BI_LENSES = ("live", "year", "strategy", "depots", "cities")
+BI_SHOTS = {
+    **{
+        f"bi-{lens}": f"stage&lens={lens}&level=city&year=2030&hour={DAY_HOUR:02d}"
+        for lens in BI_LENSES
+    },
+    **{f"bi-{part}": part for part in PARTS if part.startswith("view-")},
+}
 WINDOW = "1440,900"
 WAIT_MS = 8000
 SHOT_TIMEOUT_S = 120
@@ -111,11 +124,20 @@ def main() -> None:
         exe or f"none of {BROWSERS[:4]}",
     ):
         finish()
+    bi_page = need_match(OUTPUT, BI_PAGE, "the BI page (tasks T-047, T-050)")
+    bi_html = bi_page.read_text(encoding="utf-8", errors="replace")
+    check(
+        "the BI page offers every lens of the views on its simulation",
+        all(f'data-lens="{lens}"' in bi_html for lens in BI_LENSES),
+        ", ".join(BI_LENSES),
+    )
     SHOTS_DIR.mkdir(parents=True, exist_ok=True)  # the check's own report folder
-    for name, anchor in SHOTS.items():
+    jobs = [(page, name, anchor) for name, anchor in SHOTS.items()]
+    jobs += [(bi_page, name, anchor) for name, anchor in BI_SHOTS.items()]
+    for doc, name, anchor in jobs:
         picture = SHOTS_DIR / f"{name}.png"  # the check's own report
         picture.unlink(missing_ok=True)  # an old report picture never counts
-        url = page.resolve().as_uri() + "#" + anchor
+        url = doc.resolve().as_uri() + "#" + anchor
         try:
             subprocess.run(
                 [

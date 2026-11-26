@@ -325,7 +325,22 @@ h1,h2,h3{font-weight:600;letter-spacing:0}
 .apx span{grid-column:2;font-size:13.5px;color:var(--muted)}
 /* the BI page (D-068): the same file opened straight on the four views; the story parts are hidden */
 .bi-only{display:none}
-body.bi>#stage,body.bi>.topic,body.bi>#appendix-top,body.bi>#connections,body.bi .story-only{display:none}
+body.bi>.topic,body.bi>#appendix-top,body.bi>#connections,body.bi .story-only{display:none}
+/* the BI page opens on the simulation, free to play (D-070): no presenter's card, caption, poster or chapter bar */
+.g-bi{display:none}
+body.bi #card,body.bi .g-player,body.bi .g-cap,body.bi .g-poster,body.bi .g-credit{display:none!important}
+body.bi .g-bi{display:block;position:absolute;left:18px;top:16px;width:min(400px,32vw);padding:12px 16px 14px;border-radius:14px;background:rgba(var(--veil),.86);box-shadow:0 0 14px 6px rgba(var(--veil),.6);color:var(--cap)}
+body.bi .g-bi h1{font:600 clamp(22px,2.1vw,32px)/1.1 var(--f-serif);margin:4px 0 8px}
+body.bi .g-bi .eyebrow{color:var(--accent)}
+body.bi .g-bi .sm{font-size:13.5px;line-height:1.45;color:var(--sub)}
+body.bi #stage .g-ctl{bottom:12px}
+body.bi #stage .g-legend{bottom:146px;max-width:62%;padding:6px 12px;border-radius:9px;background:rgba(var(--veil),.9);box-shadow:0 0 10px 4px rgba(var(--veil),.6);color:var(--cap)}
+body.bi #stage .g-side{max-height:calc(100% - 200px)}
+.g-ctl .lens{display:inline-flex;gap:4px;flex-wrap:wrap}
+.g-legend b{font-weight:700;margin-right:4px}
+.card.wide{margin-bottom:16px}
+#v3-trans{width:100%;height:auto}
+.legend.dark{color:#C9D3DC;font-size:12px;margin-top:6px}
 body.bi>section.bi-only{display:block;min-height:0;padding-top:48px;padding-bottom:36px}body.bi a.bi-only{display:inline}
 body.bi .sec.view,body.bi #files{min-height:0}
 details.more{margin-top:8px}
@@ -351,6 +366,11 @@ details.more>p{margin-top:6px}
 <section id="stage" aria-label="One bus, its depot and the city, from 2026 to 2035">
   <canvas id="world" aria-label="One bus on its route, its depot and the city, for the chosen year and hour"></canvas>
   <div class="g-top"><div class="yr" id="h-year"></div><div class="clk" id="h-clock"></div><div class="what" id="h-what"></div></div>
+  <div class="g-bi" id="g-bi">
+    <p class="eyebrow">BI visualisation · The Datathoners</p>
+    <h1>EMT Madrid's buses to zero emission</h1>
+    <p class="sm">The city, its depots and every bus of a weekday, year by year. Pick a timeline, S0 or S1, play the decade, and switch the map between the brief's views. Click a bus or a depot for its values. The charts and the four files are below the map.</p>
+  </div>
 
   <div class="g-card" id="card">
     <article id="ch-0" data-title="" data-level="bus" data-year="conv" data-hour="9" data-play="day" data-dist="85" data-el="0.52">
@@ -533,12 +553,6 @@ details.more>p{margin-top:6px}
       </ol>
       <p class="src">How we got it: client_questions.py on sourced inputs (client_questions_inputs.csv) · the gas chain is the EU default for CNG, battery making is IVL's range, NO2 is Madrid's own report and Directive (EU) 2024/2881 · prices and maintenance are proxies · per-bus figures use EMT's published km · the blackout figure is press reporting the Mayor</p>
     </article>
-    <article id="ch-10" data-title="" data-level="city" data-year="last" data-hour="12" data-play="day" hidden>
-      <p class="eyebrow">Explore</p>
-      <h2>Your turn</h2>
-      <p class="beat" data-explore="1">Your turn.</p>
-      <p class="sm">Click any bus to follow it, or a depot to visit it. Drag to look around, scroll to zoom from one bus out to the city.</p>
-    </article>
   </div>
 
   <aside class="g-side" aria-label="What you are looking at">
@@ -569,6 +583,14 @@ details.more>p{margin-top:6px}
       <table id="f-depots"></table>
       <p class="sm" id="f-works"></p>
       <svg class="chart" id="f-bench" role="img" aria-label="Madrid this year against peer cities"></svg>
+    </div>
+    <div class="g-pane" id="c-cities" hidden>
+      <p class="eyebrow">View (iii) · the other cities · File 1 and File 4</p>
+      <h3>Madrid's path, and where the others stand</h3>
+      <svg class="chart" id="c-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg>
+      <div class="legend dark" id="c-trans-legend"></div>
+      <table id="c-table"></table>
+      <p class="fine">Every city is measured with the same timetable method (NB3). Only Madrid has a year-by-year path; for the others the files hold the share at the end of 2025 and the published target year, so no year between is drawn.</p>
     </div>
   </aside>
 
@@ -601,7 +623,16 @@ details.more>p{margin-top:6px}
       <span class="gap"></span>
       <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
       <button type="button" class="sbtn" data-charge="u" aria-pressed="false">All at once</button>
-      <a class="down" href="#appendix-top" id="appendix">Appendix: the topics, the four views and the files ↓</a>
+      <span class="gap"></span>
+      <span class="lens" role="group" aria-label="What the map shows">
+        <button type="button" class="sbtn" data-lens="live" aria-pressed="true">Live</button>
+        <button type="button" class="sbtn" data-lens="year" aria-pressed="false">(i) Electrification year</button>
+        <button type="button" class="sbtn" data-lens="strategy" aria-pressed="false">(i) Charging strategy</button>
+        <button type="button" class="sbtn" data-lens="depots" aria-pressed="false">(ii) Depots</button>
+        <button type="button" class="sbtn" data-lens="cities" aria-pressed="false">(iii) Other cities</button>
+      </span>
+      <a class="down story-only" href="#appendix-top" id="appendix">Appendix: the topics, the four views and the files ↓</a>
+      <a class="down bi-only" href="#bi-top">The charts and the four files ↓</a>
     </div>
   </div>
 </section>
@@ -625,8 +656,8 @@ details.more>p{margin-top:6px}
 <section class="sec bi-only" id="bi-top">
   <div class="sec-head">
     <p class="eyebrow">BI visualisation · The Datathoners</p>
-    <h2>EMT Madrid's bus fleet to zero emission, in four views</h2>
-    <p class="lede">One file, opened by double-click, with nothing to install and no connection needed. Every value shown is a row of the four files delivered with it. Hover a line, a depot or a bar for its values and where they come from.</p>
+    <h2>The four views as charts and maps</h2>
+    <p class="lede">The simulation above plays the views on the city: the routes (i) and the depots (ii) on the map, the other cities (iii) beside Madrid's path, and the two timelines S0 and S1 (iv). Here the same views are drawn as still maps and charts. One file, opened by double-click, with nothing to install and no connection needed. Every value shown is a row of the four files delivered with it. Hover a line, a depot or a bar for its values and where they come from.</p>
   </div>
   <ol class="apx">
     <li><a href="#view-i"><b>View (i) · Routes</b></a><span>Each line by the year it turns electric, or by how it charges · File_2.csv</span></li>
@@ -869,6 +900,7 @@ details.more>p{margin-top:6px}
     <h2>Benchmark: Madrid against selected European cities</h2>
     <p>Lines and daily km from each city's timetable with the same method as Madrid; fleets from the operators. Hatched bars rest on a proxy value.</p>
   </div>
+  <div class="card wide"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
   <div class="cgrid">
     <div class="card"><h3>Zero-emission share of the fleet</h3><p class="sub">%, end 2025</p><svg class="chart" id="v3-share" role="img" aria-label="Zero-emission share by city"></svg></div>
     <div class="card"><h3>Buses in the fleet</h3><p class="sub">end 2025</p><svg class="chart" id="v3-fleet" role="img" aria-label="Fleet by city"></svg></div>
@@ -937,6 +969,7 @@ const DEPOT_COL = ['#2a78d6', '#139a6c', '#e0622b', '#7d55c7', '#c2457a'];
 const YEAR_COL = ['#08306b', '#0d47a1', '#1565c0', '#1e88e5', '#42a5f5', '#90caf9'];
 const STRAT_COL = { Depot: COL.depots, Opportunity: COL.lines, Not_feasible: COL.bad };
 const S0C = '#8a96a3', S1C = COL.plan;
+const PEER_COL = ['#7d55c7', '#c2457a', '#2a78d6', '#0f9fa8'];
 
 // ------------------------------------------------------------------ tooltip
 const tip = $('#tip');
@@ -1098,6 +1131,8 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   barChart($('#v3-energy'), rows('energy_full_bev_mwh_day', 1, ' MWh'), { w: 420 });
   barChart($('#v3-grid'), rows('grid_co2_g_kwh', 1, ' g'), { w: 420 });
   tableInto($('#v3-targets'), F1, ['city', 'ze_target_year', 'fleet_data_year', 'charging_model']);
+  transitionChart($('#v3-trans'), { w: 1100, h: 360 });
+  legend($('#v3-trans-legend'), transLegend());
 })();
 
 // ------------------------------------------------------------------ view (iv): scenarios
@@ -1125,7 +1160,9 @@ tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
 
 // ------------------------------------------------------------------ the stage: one bus, its depot, the city (T-039)
 // Everything drawn is read from the pack. The camera, sizes and colours are layout, not results.
-const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0, case: '', path: false, boom: null };
+const S = { scen: 1, year: YEARS[0], T: 12, playing: false, decade: false, mult: 1, charge: 'm', level: 'bus', chapter: 0, depot: 0, follow: null, power: '', peers: false, warp: null, show: 1, veil: 0, case: '', path: false, boom: null, lens: 'live' };
+// the BI page (D-070): the same stage, opened free to play, with the brief's views as lenses on the map
+const BI = document.body.classList.contains('bi');
 const cv = $('#world'), ctx = cv.getContext('2d'), stage = $('#stage');
 let W = 0, H = 0, dpr = 1, F = 1, dirty = true, cardDirty = true;
 const CX = (BB[0] + BB[2]) / 2, CY = (BB[1] + BB[3]) / 2, SPAN = Math.max(BB[2] - BB[0], BB[3] - BB[1]);
@@ -1332,6 +1369,169 @@ function drawPeers(ink, sky, n) {
   if (t < 7) dirty = true;
 }
 
+// ---- the lenses of the BI page (D-070): the brief's views drawn on the stage itself
+// (i) each line by the year it turns electric in the chosen timeline (S1: File 2's electrification_year;
+// S0: the first electric year of the line in the simulation's line table), or by its charging strategy;
+// (ii) each line in its depot's colour, each depot ringed in its readiness colour, solid when the connection
+// is evidenced and dashed when estimated; (iii) the other cities beside Madrid. Colours are layout only.
+function lineYear(l) {
+  if (S.scen === 1) return +l.electrification_year;
+  const i = (l.tech[0] || '').search(/[EH]/);
+  if (i < 0) return null;
+  return i === 0 && +l.electrification_year < YEARS[0] ? +l.electrification_year : YEARS[i];
+}
+// the years of the chosen timeline in order, each a step of one colour ramp (layout only)
+const RAMP = ['#1f3b8c', '#3a6fd8', '#7a5bd0', '#c2457a', '#e0622b', '#f2a93b'].map(hex);
+const LYEARS = {};
+function lensYears() { return LYEARS[S.scen] || (LYEARS[S.scen] = Array.from(new Set(LINES.map(lineYear).filter((y) => y != null && y >= YEARS[0]))).sort()); }
+function yearColour(y, n) {
+  if (y == null) return rgb(mixc(GAS[0], GAS[1], n), 0.55);
+  if (y < YEARS[0]) return rgb(mixc(EL[0], EL[1], n));
+  const ys = lensYears(), t = ys.length > 1 ? Math.max(0, ys.indexOf(y)) / (ys.length - 1) : 0, f = t * (RAMP.length - 1), i = Math.min(RAMP.length - 2, Math.floor(f));
+  return rgb(mixc(RAMP[i], RAMP[i + 1], f - i));
+}
+function lensColour(l, n) {
+  if (S.lens === 'strategy') return STRAT_COL[l.charging_strategy] || rgb(mixc(GAS[0], GAS[1], n), 0.6);
+  if (S.lens === 'depots') return depotColour[l.depot_name] || rgb(mixc(GAS[0], GAS[1], n), 0.6);
+  return yearColour(lineYear(l), n);
+}
+function depotLens(d, x, y, rad, ink, sky) {
+  const r = d.row;
+  ctx.save(); ctx.strokeStyle = READY[r.readiness_status] || COL.muted; ctx.lineWidth = 4.5;
+  ctx.setLineDash(r.connection_evidence === 'Evidenced' ? [] : [7, 5]);
+  ctx.beginPath(); ctx.arc(x, y, rad + 9, 0, 6.2832); ctx.stroke(); ctx.restore();
+  // the values go on the side away from the nearest depot, clear of the power bars (layout only)
+  const tx = d.right ? x + rad + 52 : x - rad - 16, al = d.right ? 'left' : 'right';
+  ctx.font = '700 12.5px "Segoe UI",Arial,sans-serif';
+  label(r.readiness_status, tx, y - 30, ink, sky, al);
+  ctx.font = '600 12px "Segoe UI",Arial,sans-serif';
+  [num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses',
+    num(r.peak_mw_managed, 1) + ' MW managed',
+    num(r.connection_mw_estimate, 2) + ' MW connection, ' + r.connection_evidence.toLowerCase()]
+    .forEach((t, i) => label(t, tx, y - 15 + i * 15, ink, sky, al));
+}
+let MPATH = null;
+function madridPaths() {
+  if (MPATH) return MPATH;
+  MPATH = LINES.map((l) => { const p = new Path2D(); for (const si of l.sh) { const P = SH[si].P; if (!P.length) continue; p.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) p.lineTo(P[i][0], P[i][1]); } return { l: l, p: p }; });
+  return MPATH;
+}
+// Madrid and the other cities side by side: each network drawn from its published timetable (NB3). Madrid's
+// lines turn green in the year they convert in the chosen timeline; for another city the green part of its
+// network is its fleet share at the end of 2025 (File 1): no table says which of its lines are electric.
+function drawCities(ink, sky, n) {
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = rgb(sky, 0.97); ctx.fillRect(0, 0, W, H);
+  const names = ['Madrid'].concat(Object.keys(PEERP)), side = Math.min(340, W * 0.3) + 36, ctl = (stage.querySelector('.g-ctl') || {}).offsetHeight || 120;
+  const top = BI ? 210 : 120, bottom = H - ctl - 120, cw = (W - side - 24) / names.length;
+  const R = Math.max(30, Math.min(cw * 0.44, (bottom - top) * 0.42)), cy = top + R;
+  const green = mixc(EL[0], EL[1], n), gas = mixc(GAS[0], GAS[1], n), f4 = F4.find((q) => q.scenario === S.scen && q.year === S.year) || {};
+  names.forEach((name, i) => {
+    const cx = 12 + cw * (i + 0.5), f1 = F1.find((q) => q.city === name) || {}, mad = name === 'Madrid';
+    ctx.save(); ctx.beginPath(); ctx.rect(cx - cw / 2 + 4, cy - R - 10, cw - 8, 2 * R + 20); ctx.clip();
+    if (mad) {
+      const sc = R / (SPAN / 2);
+      ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.translate(-CX, -CY); ctx.lineWidth = 1.3 / sc;
+      for (const o of madridPaths()) { const t = techOf(o.l); ctx.strokeStyle = t === 'C' ? rgb(gas, 0.45) : t === 'H' ? rgb(mixc(HY[0], HY[1], n), 0.9) : rgb(green, 0.95); ctx.stroke(o.p); }
+    } else {
+      const sc = R / 13500, share = Math.max(0, Math.min(1, (f1.ze_share_pct || 0) / 100));
+      ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 1 / sc; ctx.strokeStyle = rgb(gas, 0.45); ctx.stroke(PEERP[name]);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.beginPath(); ctx.rect(cx - R - 10, cy - R - 10, (2 * R + 20) * share, 2 * R + 20); ctx.clip();
+      ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 1.5 / sc; ctx.strokeStyle = rgb(green, 0.95); ctx.stroke(PEERP[name]);
+    }
+    ctx.restore();
+    const share = mad ? f4.ze_share_pct : f1.ze_share_pct, bw = Math.min(2 * R, cw - 24);
+    let y = cy + R + 34;
+    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = rgb(ink); ctx.font = '600 21px "Palatino Linotype",Palatino,Georgia,serif'; ctx.fillText(name, cx, y);
+    y += 12; ctx.fillStyle = rgb(gas, 0.35); ctx.fillRect(cx - bw / 2, y, bw, 8);
+    ctx.fillStyle = rgb(green); ctx.fillRect(cx - bw / 2, y, bw * Math.max(0, Math.min(1, (share || 0) / 100)), 8);
+    ctx.font = '600 15px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink); ctx.fillText(num(share, 1) + ' % zero-emission', cx, y + 28);
+    ctx.font = '500 12.5px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink, 0.72);
+    ctx.fillText((mad ? S.year + (S.scen ? ' · S1' : ' · S0') : 'end of ' + f1.fleet_data_year) + ' · ' + num(mad ? f4.fleet_total : f1.fleet_total) + ' buses', cx, y + 46);
+    ctx.fillText(f1.ze_target_year ? 'Target: ' + f1.ze_target_year : 'No published target year', cx, y + 63);
+  });
+  ctx.textAlign = 'left'; ctx.font = '500 13px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink, 0.7);
+  const ty = cy + R + 140;
+  ctx.fillText('Every network is drawn from its own published timetable, measured with the same method as Madrid (NB3).', 24, ty);
+  ctx.fillText('Madrid\'s lines turn green in the year they convert in the timeline chosen below. For the other cities the green part of the', 24, ty + 18);
+  ctx.fillText('network is their fleet share at the end of 2025 (File 1): no table says which of their lines are electric, and no year after it is drawn.', 24, ty + 36);
+}
+// Madrid's zero-emission share by year (the fleet history up to 2025, then File 4 for S0 and S1) beside each
+// other city's share at the end of 2025 and its published target year (File 1). Nothing between is drawn.
+function transitionChart(svg, o) {
+  const W = o.w || 900, H = o.h || 340, fs = o.fs || 12, m = { l: 46, r: 24, t: 14, b: 28 }, dark = !!o.dark, hist = PACK.hist || [];
+  const x0 = hist.length ? hist[0].year : YEARS[0], x1 = Math.max.apply(null, [YEARS[YEARS.length - 1]].concat(F1.map((r) => r.ze_target_year || 0)));
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.textContent = '';
+  const X = (y) => m.l + (W - m.l - m.r) * (y - x0) / (x1 - x0), Y = (v) => H - m.b - (H - m.t - m.b) * v / 100;
+  const txt = dark ? '#C9D3DC' : COL.muted, grid = dark ? '#2B3A49' : '#E4DED2', inkc = dark ? '#E4EBF2' : COL.ink;
+  [0, 25, 50, 75, 100].forEach((v) => { sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: grid }, svg); sv('text', { x: m.l - 6, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', fill: txt, 'font-size': fs }, svg, v + ' %'); });
+  for (let y = x0; y <= x1; y++) if (y % 5 === 0 || y === x0) sv('text', { x: X(y), y: H - m.b + 17, 'text-anchor': 'middle', fill: txt, 'font-size': fs }, svg, String(y));
+  if (o.year) sv('line', { x1: X(o.year), x2: X(o.year), y1: m.t, y2: H - m.b, stroke: inkc, 'stroke-dasharray': '3 3', opacity: 0.55 }, svg);
+  const mark = (x, y, r, c, parts, diamond) => {
+    const e = diamond ? sv('path', { d: 'M' + x + ' ' + (y - r - 2) + 'L' + (x + r + 2) + ' ' + y + 'L' + x + ' ' + (y + r + 2) + 'L' + (x - r - 2) + ' ' + y + 'Z', fill: dark ? '#0B121C' : '#fff', stroke: c, 'stroke-width': 2.2 }, svg) : sv('circle', { cx: x, cy: y, r: r, fill: c, stroke: dark ? '#0B121C' : '#fff', 'stroke-width': 1 }, svg);
+    e.addEventListener('mousemove', (ev) => showTip(ev, parts)); e.addEventListener('mouseleave', hideTip); e.style.cursor = 'help';
+  };
+  const line = (P, c, w, dash) => { if (!P.length) return; let d = ''; P.forEach((p, i) => { d += (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1); }); sv('path', { d: d, fill: 'none', stroke: c, 'stroke-width': w, 'stroke-dasharray': dash || 'none', 'stroke-linejoin': 'round' }, svg); };
+  const last = hist[hist.length - 1];
+  [0, 1].forEach((s) => {
+    const P = YEARS.map((y) => { const r = F4.find((q) => q.scenario === s && q.year === y); return r ? [y, r.ze_share_pct] : null; }).filter(Boolean), on = o.scen == null || o.scen === s, c = s ? S1C : S0C;
+    line((last ? [[last.year, last.ze_share_pct]] : []).concat(P), c, on ? 2.8 : 1.5, s ? null : '6 4');
+    P.forEach((p) => mark(X(p[0]), Y(p[1]), on ? 3.2 : 2.2, c, ['Madrid · ' + (s ? 'S1' : 'S0') + ' · ' + p[0], num(p[1], 1) + ' % zero-emission at year-end (File 4)']));
+  });
+  line(hist.map((r) => [r.year, r.ze_share_pct]), inkc, 2.8);
+  hist.forEach((r) => mark(X(r.year), Y(r.ze_share_pct), 3.2, inkc, ['Madrid · end of ' + r.year, num(r.ze_share_pct, 1) + ' % zero-emission (EMT fleet records)']));
+  const peers = F1.filter((r) => r.city !== 'Madrid');
+  F1.forEach((r) => {
+    const k = peers.indexOf(r), c = k < 0 ? inkc : PEER_COL[k % PEER_COL.length], dx = k < 0 ? 0 : (k - (peers.length - 1) / 2) * 7;
+    if (k >= 0) mark(X(r.fleet_data_year) + dx, Y(r.ze_share_pct), 5, c, [r.city + ' · end of ' + r.fleet_data_year, num(r.ze_share_pct, 1) + ' % zero-emission · ' + num(r.fleet_total) + ' buses (File 1)']);
+    if (r.ze_target_year) mark(X(r.ze_target_year) + dx, Y(100), 4.5, c, [r.city + ' · published target', 'A zero-emission fleet by ' + r.ze_target_year + ' (File 1)'], true);
+  });
+}
+function transLegend() {
+  return [{ c: COL.ink, t: 'Madrid, EMT fleet records' }, { c: S1C, t: 'Madrid S1' }, { c: S0C, t: 'Madrid S0', dash: true }]
+    .concat(F1.filter((r) => r.city !== 'Madrid').map((r, k) => ({ c: PEER_COL[k % PEER_COL.length], t: r.city + (r.ze_target_year ? '' : ' (no target year)'), pt: true })))
+    .concat([{ c: COL.muted, t: 'Diamond: the published target year', pt: true, dash: true }]);
+}
+let citiesKey = '';
+function citiesCard() {
+  const k = S.scen + '-' + S.year; if (k === citiesKey) return; citiesKey = k;
+  transitionChart($('#c-trans'), { w: 320, h: 210, dark: true, year: S.year, scen: S.scen, fs: 11 });
+  legend($('#c-trans-legend'), transLegend());
+  const t = $('#c-table'), f4 = F4.find((q) => q.scenario === S.scen && q.year === S.year) || {}; t.textContent = '';
+  const hr = el('tr'); ['City', 'Zero-emission', 'Buses', 'Target'].forEach((x) => hr.append(el('th', null, x))); t.append(hr);
+  F1.forEach((r) => { const tr = el('tr'), mad = r.city === 'Madrid'; tr.append(el('td', null, mad ? 'Madrid ' + S.year : r.city + ' ' + r.fleet_data_year), el('td', null, num(mad ? f4.ze_share_pct : r.ze_share_pct, 1) + ' %'), el('td', null, num(mad ? f4.fleet_total : r.fleet_total)), el('td', null, r.ze_target_year ? String(r.ze_target_year) : '–')); t.append(tr); });
+}
+// the legend under the map follows the lens and the timeline
+function stageLegend() {
+  const box_ = $('#g-legend'); box_.textContent = '';
+  const add = (t, c, dash) => { const s = el('span'), i = el('i'); if (dash) { i.style.background = 'none'; i.style.border = '2px dashed ' + c; } else i.style.background = c; s.append(i, document.createTextNode(t)); box_.append(s); };
+  const title = (t) => box_.append(el('b', null, t));
+  if (S.lens === 'year') {
+    title('(i) Electrification year, ' + (S.scen ? 'S1 (File 2)' : 'S0') + ':');
+    Array.from(new Set(LINES.map(lineYear).filter((y) => y != null))).sort().forEach((y) => add(y < YEARS[0] ? 'electric by ' + y : String(y), yearColour(y, 0)));
+    if (LINES.some((l) => lineYear(l) == null)) add('gas through ' + YEARS[YEARS.length - 1], '#9AA4AE');
+  } else if (S.lens === 'strategy') {
+    title('(i) Charging strategy (File 2):');
+    Object.keys(STRAT_COL).forEach((k) => add(k.replace('_', ' '), STRAT_COL[k]));
+  } else if (S.lens === 'depots') {
+    title('(ii) Depots (File 3):');
+    add('Ready', COL.ok); add('Upgrade', COL.warn); add('Critical', COL.bad);
+    add('Solid ring: connection evidenced', COL.muted); add('Dashed ring: connection estimated', COL.muted, true);
+    F3.forEach((d) => add(d.depot_name + '\'s lines', depotColour[d.depot_name]));
+  } else if (S.lens === 'cities') {
+    title('(iii) Other cities (File 1):');
+    add('Zero-emission', '#1F8A4C'); add('Gas or not yet zero-emission', '#9AA4AE');
+  } else {
+    [['Electric line and bus', '#1F8A4C'], ['Gas (CNG) line and bus', '#9AA4AE'], ['Hydrogen', '#ff8a50'], ['Bus short of battery', '#ff3b30'], ['Depot load within connection', '#35c27a'], ['Depot load over connection', '#ff3b30'], ['Depot under works', '#e6a312']].forEach((it) => add(it[0], it[1]));
+  }
+}
+function setLens(l) {
+  S.lens = l; press('[data-lens]', (x) => x.dataset.lens === l);
+  if (l !== 'live' && l !== 'cities' && S.level === 'bus') setLevel('city');
+  citiesKey = ''; stageLegend(); dirty = cardDirty = true;
+}
+
 // ---- drawing
 function poly(P) { ctx.beginPath(); ctx.moveTo(P[0][0], P[0][1]); for (let i = 1; i < P.length; i++) ctx.lineTo(P[i][0], P[i][1]); ctx.closePath(); ctx.fill(); }
 function box(x, y, hl, hw, hz, ang, top, s1, s2) {
@@ -1409,10 +1609,17 @@ function draw() {
   const gas = [], el_ = [], hy = [], turn = [], next = yi() + 1, frac = S.decade ? Math.max(0, Math.min(1, (S.T - 4) / 24)) : 0;
   for (const l of LINES) { const t = techOf(l); if (t === 'C') { gas.push(l); if (frac > 0 && /[EH]/.test(techStr(l).charAt(next))) turn.push(l); } else (t === 'H' ? hy : el_).push(l); }
   const turning = new Set(turn), wide = 0.9 + 2 * near;
-  routes(gas, rgb(mixc(GAS[0], GAS[1], n), 0.5), wide);
-  if (turn.length) routes(turn, rgb(mixc(EL[0], EL[1], n), 0.9 * frac), wide + 0.5);
-  routes(el_, rgb(mixc(EL[0], EL[1], n), 0.9), wide + 0.5);
-  routes(hy, rgb(mixc(HY[0], HY[1], n), 0.9), wide + 0.5);
+  if (S.lens === 'year' || S.lens === 'strategy' || S.lens === 'depots') {
+    // a lens of view (i) or (ii): every line in the colour of its row of File 2
+    const groups = {};
+    for (const l of LINES) { const c = lensColour(l, n); (groups[c] = groups[c] || []).push(l); }
+    for (const c in groups) routes(groups[c], c, wide + 0.6);
+  } else {
+    routes(gas, rgb(mixc(GAS[0], GAS[1], n), 0.5), wide);
+    if (turn.length) routes(turn, rgb(mixc(EL[0], EL[1], n), 0.9 * frac), wide + 0.5);
+    routes(el_, rgb(mixc(EL[0], EL[1], n), 0.9), wide + 0.5);
+    routes(hy, rgb(mixc(HY[0], HY[1], n), 0.9), wide + 0.5);
+  }
   const fl = S.follow.line, ft = techOf(fl);
   if (S.level === 'bus') routes([fl], rgb(ft === 'C' ? ink : mixc(EL[0], EL[1], n), 0.95), wide + 2.2);
 
@@ -1457,6 +1664,7 @@ function draw() {
     powerBars(o.i, q[0] + rad + 9, q[1] + rad, r, loadAt(r.depot_name), ink, n);
     ctx.font = '600 13px "Segoe UI",Arial,sans-serif';
     label(r.depot_name + (under ? ' · works' : ''), q[0], q[1] + rad + 14, ink, sky, 'center');
+    if (S.lens === 'depots') depotLens(o.d, q[0], q[1], rad, ink, sky);
     DHITS.push(q[0], q[1], o.i);
   });
 
@@ -1511,7 +1719,8 @@ function draw() {
     if (S.level !== 'bus') { ctx.strokeStyle = rgb(ink, 0.9 * S.show); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(fq[0], fq[1], 11, 0, 6.2832); ctx.stroke(); }
   }
   if (S.peers && PEERS) drawPeers(ink, sky, n);
-  if (S.veil > 0) { ctx.fillStyle = rgb(sky, S.veil); ctx.fillRect(0, 0, W, H); }
+  if (S.lens === 'cities') drawCities(ink, sky, n);
+  if (S.veil > 0){ ctx.fillStyle = rgb(sky, S.veil); ctx.fillRect(0, 0, W, H); }
 }
 
 // ---- the cards
@@ -1553,7 +1762,7 @@ function depotCard() {
   row(t, 'Night peak, all at once', num(s.peak_u, 1) + ' MW');
   row(t, 'Night peak, managed', num(s.peak_m, 1) + ' MW');
   const works = ((SIM.works[key()] || {}).depots_under_works || '').split(';').indexOf(r.depot_name) >= 0;
-  $('#d-note').textContent = (s.over_m ? 'Over its connection in ' + S.year + ' even with managed charging. ' : 'Within its connection in ' + S.year + ' with managed charging. ') + (works ? 'Under works this year.' : '') + ' Converts in ' + r.conversion_year + ' (File 3).';
+  $('#d-note').textContent = (s.over_m ? 'Over its connection in ' + S.year + ' even with managed charging. ' : 'Within its connection in ' + S.year + ' with managed charging. ') + (works ? 'Under works this year.' : '') + ' Converts in ' + r.conversion_year + ' (File 3).' + (PACK.conn[r.depot_name] ? ' Connection: ' + r.connection_evidence.toLowerCase() + ', ' + PACK.conn[r.depot_name] + '.' : '');
   // the night load curve of the replay: both ways of charging against the connection
   const c = $('#d-chart'), w = c.clientWidth || 300, h = c.clientHeight || 130, x = c.getContext('2d'), set = loadSet(r.depot_name);
   c.width = w * dpr; c.height = h * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); x.clearRect(0, 0, w, h);
@@ -1602,19 +1811,17 @@ function cityCard() {
 }
 function cards() {
   cardDirty = false; head();
-  $('#c-bus').hidden = S.level !== 'bus'; $('#c-depot').hidden = S.level !== 'depot'; $('#c-city').hidden = S.level !== 'city';
-  if (S.level === 'bus') busCard(); else if (S.level === 'depot') depotCard(); else cityCard();
+  const city = S.lens === 'cities';
+  $('#c-bus').hidden = city || S.level !== 'bus'; $('#c-depot').hidden = city || S.level !== 'depot'; $('#c-city').hidden = city || S.level !== 'city'; $('#c-cities').hidden = !city;
+  if (city) citiesCard(); else if (S.level === 'bus') busCard(); else if (S.level === 'depot') depotCard(); else cityCard();
 }
-(function legendStage() {
-  const box_ = $('#g-legend');
-  [['Electric line and bus', '#1F8A4C'], ['Gas (CNG) line and bus', '#9AA4AE'], ['Hydrogen', '#ff8a50'], ['Bus short of battery', '#ff3b30'], ['Depot load within connection', '#35c27a'], ['Depot load over connection', '#ff3b30'], ['Depot under works', '#e6a312']].forEach((it) => { const s = el('span'), i = el('i'); i.style.background = it[1]; s.append(i, document.createTextNode(it[0])); box_.append(s); });
-})();
+stageLegend();
 
 // ---- controls
 const press = (sel, test) => document.querySelectorAll(sel).forEach((x) => x.setAttribute('aria-pressed', String(test(x))));
 function setYear(y) { S.year = Math.max(YEARS[0], Math.min(LASTY, y)); $('#s-yr').value = S.year; dirty = cardDirty = true; }
 function setHour(T) { S.T = T; $('#s-hour').value = T; dirty = cardDirty = true; }
-function setScen(s) { S.scen = s; press('[data-scen]', (x) => +x.dataset.scen === s); dirty = cardDirty = true; }
+function setScen(s) { S.scen = s; press('[data-scen]', (x) => +x.dataset.scen === s); if (S.lens === 'year') stageLegend(); dirty = cardDirty = true; }
 function setCharge(c) { S.charge = c; press('[data-charge]', (x) => x.dataset.charge === c); dirty = cardDirty = true; }
 function setLevel(l) {
   S.level = l; press('.g-ctl [data-level]', (x) => x.dataset.level === l);
@@ -1646,7 +1853,7 @@ function hourToken(v) {
 }
 function apply(ds, scene) {
   if (ds.scen != null) setScen(+ds.scen); else if (scene) setScen(1);
-  if (scene) { S.power = ''; S.peers = false; S.case = ''; S.path = false; }
+  if (scene) { S.power = ''; S.peers = false; S.case = ''; S.path = false; if (!BI && S.lens !== 'live') setLens('live'); }
   if (ds.path) S.path = true;
   if (ds.power) S.power = ds.power;
   if (ds.case) S.case = ds.case;
@@ -1662,7 +1869,7 @@ function apply(ds, scene) {
   if (ds.explore) setExplore(true);
   if (ds.play || scene) setPlay(ds.play === 'day' || ds.play === 'decade', ds.play === 'decade');
 }
-function setExplore(on) { stage.classList.toggle('explore', on); $('#v-explore').setAttribute('aria-pressed', String(on)); }
+function setExplore(on) { if (BI) on = true; stage.classList.toggle('explore', on); $('#v-explore').setAttribute('aria-pressed', String(on)); }
 // how long a step takes to say at the pitch's pace (140 words a minute): its animations last about that long
 const WPM = 140, clampT = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 function talkOf(el) { return clampT((el.textContent.trim().split(/\s+/).length) * 60 / WPM, 1.5, 12); }
@@ -1706,9 +1913,16 @@ $('#s-speed').addEventListener('click', (e) => { S.mult = S.mult === 1 ? 4 : S.m
 document.querySelectorAll('.g-ctl [data-level]').forEach((b) => b.addEventListener('click', () => setLevel(b.dataset.level)));
 document.querySelectorAll('[data-scen]').forEach((b) => b.addEventListener('click', () => { S.path = false; setScen(+b.dataset.scen); }));
 document.querySelectorAll('[data-charge]').forEach((b) => b.addEventListener('click', () => setCharge(b.dataset.charge)));
+document.querySelectorAll('[data-lens]').forEach((b) => b.addEventListener('click', () => setLens(b.dataset.lens)));
 window.addEventListener('keydown', (e) => {
   if (/INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || '') && e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
   const r = stage.getBoundingClientRect(); if (r.bottom < 80 || r.top > window.innerHeight - 80) return;
+  // the BI page has no presenter's steps: Space plays or pauses, the arrows move the year
+  if (BI) {
+    if (e.key === ' ') { e.preventDefault(); setPlay(!S.playing, S.decade); }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { if (/INPUT/.test((e.target || {}).tagName || '')) return; e.preventDefault(); setYear(S.year + (e.key === 'ArrowRight' ? 1 : -1)); }
+    return;
+  }
   if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); next(); }
   else if (e.key === 'ArrowLeft') { e.preventDefault(); jump(V.i - 1); }
   else if (e.key === 'PageDown') { e.preventDefault(); stage.classList.add('started'); setChapter(S.chapter + 1); }
@@ -1812,6 +2026,7 @@ function fromHash() {
   if (q.year) setYear(yearToken(q.year));
   if (q.hour != null) { const hh = +q.hour; setHour(hh < 4 ? hh + 24 : hh); }
   if (q.level) setLevel(q.level);
+  if (q.lens) setLens(q.lens);
   setPlay(false); stage.classList.add('still'); pinned = true;
   aim(); Object.assign(cam, goal); dirty = cardDirty = true;
   return true;
@@ -1821,6 +2036,8 @@ resize();
 if (!fromHash()) { setChapter(0); if (S.warp != null) { setHour(S.warp); S.warp = null; } aim(); Object.assign(cam, goal);
   // the address #stage alone is the opening as a still picture: the bus and the title, nothing moving
   if (location.hash === '#stage') { setPlay(false); pinned = true; dirty = cardDirty = true; } }
+// the BI page opens on the city in the first year, the day playing, free to explore (D-070)
+if (BI && !pinned) { stage.classList.add('started'); setExplore(true); setScen(1); setYear(YEARS[0]); setHour(12); setLevel('city'); setPlay(true, false); aim(); Object.assign(cam, goal); }
 resize(); cards();
 requestAnimationFrame(frame);
 })();

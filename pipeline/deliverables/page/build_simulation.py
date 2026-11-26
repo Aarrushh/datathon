@@ -957,6 +957,12 @@ def peer_layer():
 
 pack = {
     "peers": peer_layer(),
+    # Madrid's zero-emission share at each year-end up to the base year (EMT's fleet records), for the
+    # transition chart of the BI page beside File 4 and File 1 (D-070)
+    "hist": [
+        {"year": int(r["year"]), "ze_share_pct": r["ze_share_pct"]}
+        for r in table(HAND / "fleet_history.csv")
+    ],
     "busm": bus_model(),
     "map": map_layer(),
     "file1": file1,
