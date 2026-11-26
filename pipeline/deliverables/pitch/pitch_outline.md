@@ -4,7 +4,7 @@
 
 The pitch is given from the story page `pipeline/output/Madrid_Simulation.html` (D-070): one sentence per step, the simulation behind it. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
-The spoken lines are 690 words: 4:56 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
+The spoken lines are 691 words: 4:56 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
 
 | # | Time | Part | Serves |
 |---|---|---|---|
@@ -51,7 +51,7 @@ The spoken lines are 690 words: 4:56 at 140 words a minute, the pitch's limit is
 
 **On the page:** Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced
 
-**The numbers behind it:** Connections in File 3: 50.9 MW, of which 30.9 MW contracted today (contracted power; reading it as the site's physical limit is an assumption, AS-004) and La Elipa's 20 MW planned; 200 MW if every bus plugs in on arrival; 71 MW with managed charging; 3 of 5 depots Critical (Fuencarral, Entrevías, Sanchinarro), together 30.4 MW short of their File 3 connection; 25.6 MW with Sanchinarro's announced 8 MW (AS-121), 3.8 M€ at the central cost per MW; with no grid cost or twice it, S1 capex is 1,495.4 to 1,503.1 M€.
+**The numbers behind it:** Depot power in File 3: 30.9 MW contracted (contracted power; reading it as the site's physical limit is an assumption, AS-004) and La Elipa's 20 MW planned, 50.9 MW in all; 200 MW if every bus plugs in on arrival; 71 MW with managed charging; 3 of 5 depots Critical (Fuencarral, Entrevías, Sanchinarro), together 30.4 MW short of their File 3 connection; 25.6 MW with Sanchinarro's announced 8 MW (AS-121), 3.8 M€ at the central cost per MW; with no grid cost or twice it, S1 capex is 1,495.4 to 1,503.1 M€.
 
 **Say:**
 - The real problem is electricity at the depots, where the buses charge at night.
@@ -102,7 +102,7 @@ The spoken lines are 690 words: 4:56 at 140 words a minute, the pitch's limit is
 
 **On the page:** Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life
 
-**The numbers behind it:** 200 assumptions in the register: 61 on depots and grid, 44 on lines and timetable, 36 on other cities, 28 on roadmap and costs, 19 on the fleet, 12 on the simulation; 178 tested, the others decided or verified. 81 cross-checks of NB4 pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed. The plan requests all three in 2026, so they are reinforced by 2028; the latest dates, Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, are the last moment a request still keeps the 2032 path. At 300 buses a year the last gas bus leaves in 2033, the stop-loss. Bus life: at 12 years today's pace with the renewal floor costs 1,500.1 M€ and 2030 1,499.2; at 15 years, 1,044.7 and 1,378.7 M€, which is why the case rests on delivery, not on cost.
+**The numbers behind it:** 200 assumptions in the register: 61 on depots and grid, 44 on lines and timetable, 36 on other cities, 28 on roadmap and costs, 19 on the fleet, 12 on the simulation; 178 tested, the others decided or verified. 81 cross-checks of NB4 pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed. The plan requests all 3 in 2026, so they are reinforced by 2028; the latest dates, Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, are the last moment a request still keeps the 2032 path. At 300 buses a year the last gas bus leaves in 2033, the stop-loss. Bus life: at 12 years today's pace with the renewal floor costs 1,500.1 M€ and 2030 1,499.2; at 15 years, 1,044.7 and 1,378.7 M€, which is why the case rests on delivery, not on cost.
 
 **Say:**
 - These numbers rest on 200 assumptions, from depot power and bus life to bus prices and which day stands for the year.
@@ -126,10 +126,10 @@ The spoken lines are 690 words: 4:56 at 140 words a minute, the pitch's limit is
 
 **On the page:** Chapter 'Monday': the five actions
 
-**The numbers behind it:** Five actions: the power Fuencarral, Entrevías, Sanchinarro are short, 30.4 MW (25.6 MW with Sanchinarro's announced 8 MW; 3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses; the loan talks, with 22 M€ a year from the city and the Consorcio as a condition.
+**The numbers behind it:** Five actions: request the File 3 shortfall of Fuencarral, Entrevías, Sanchinarro, 30.4 MW (25.6 MW once Sanchinarro's announced 8 MW arrives; 3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses; the loan talks, with 22 M€ a year from the city and the Consorcio as a condition.
 
 **Say:**
-- On Monday, EMT should do five things. Request the extra power for the three depots.
+- On Monday, EMT should do five things. Request the extra 30.4 megawatts for the three depots.
 - Launch a tender for 382 electric buses a year.
 - Switch on the charging software at the first converted depot.
 - Rearrange the timetable with the 17 spare buses.

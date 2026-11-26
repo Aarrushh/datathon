@@ -1,5 +1,5 @@
 """Proof V-15: a script opens the HTML files and saves a picture of the opening outline and title,
-the simulation in 2026 and in 2035 by day and by night and the question chapters (the story page),
+the simulation in 2026 and in 2035 by day and by night and the six question chapters (the story page),
 and the brief's four required views and the four files (the BI page). The story page has no appendix
 (D-078, Q-185): its topics and the view of how they connect are no longer pictured.
 
@@ -16,7 +16,9 @@ What the page must offer (the contract this check reads):
     the story page: an element with each id in PARTS, the simulation with the opening outline and title;
     the BI page: an element with each id in BI_PARTS, the four views (i) to (iv), the answer bar, the
     pace message and the four files;
-    the simulation shows the year and hour given in the address, as #simulation&year=YYYY&hour=HH.
+    the simulation shows the year and hour given in the address, as #simulation&year=YYYY&hour=HH;
+    an address with ?still is a capture: the page shows no "Show the whole page" button;
+    the BI page's route map (view (i)) opens on Charging strategy.
 
 What it does: for each picture in SHOTS it opens the page at that address in a headless Chrome or
 Edge (installed on the computer; nothing is installed), and saves a picture of the window in
@@ -42,8 +44,9 @@ SHOTS_DIR = ROOT / "pipeline" / "checks" / "verdicts" / "reports" / "shots"
 PARTS = ["stage"]
 DAY_HOUR, NIGHT_HOUR = 12, 2
 SIM_YEARS = (2026, 2035)
-# the five questions are chapters 1, 2, 3, 6 and 5 of the stage (D-044, D-056)
-QUESTIONS = {1: 1, 2: 2, 3: 3, 4: 6, 5: 5}
+# the six question chapters, each pictured by its own number (D-078, D-084): Lines, Depots, Plan,
+# Cost, Benchmark and Checking ourselves are chapters 1 to 6 of the stage
+QUESTIONS = {n: n for n in range(1, 7)}
 SHOTS = {
     "opening": "stage",  # the opening bus and title
     **{
@@ -139,7 +142,7 @@ def main() -> None:
     for doc, name, anchor in jobs:
         picture = SHOTS_DIR / f"{name}.png"  # the check's own report
         picture.unlink(missing_ok=True)  # an old report picture never counts
-        url = doc.resolve().as_uri() + "#" + anchor
+        url = doc.resolve().as_uri() + "?still#" + anchor  # a capture: no "Show the whole page"
         try:
             subprocess.run(
                 [

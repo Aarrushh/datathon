@@ -302,6 +302,15 @@ shortfall_mw = sum(
     if r["readiness_status"] == "Critical"
 )
 planned_sanchinarro = float(ASKED["planned_mw", "Sanchinarro"])
+# the years the page names beside a price or a source, read from the answers table's own notes
+# (T-061): the year of EMT's award for a gas bus and the year of the one maintenance study
+NOTES = {r["item"]: str(r["note"]) for r in table(HAND / "client_questions.csv")}
+cng_price_year = re.search(r"award of ((?:19|20)\d\d)", NOTES["cng_bus_price_eur"]).group(1)
+maint_study_year = re.search(
+    r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
+).group(1)
+# the year the connections requested in the plan's first year are live, at the assumed connection time
+grid_ready_year = YEARS[0] + int(asked("grid_connection_years"))
 # S0 named for what it is (D-079): today's pace with the renewal floor, beside the unadjusted pace
 # (the pace used, in the words of the roadmap test table) and the two factors that adjust it
 pace_test = next(r for r in roadmap_tests if r["variable"] == "ze_stock_2020-12-31")
@@ -700,9 +709,12 @@ TEXT = {
     "grid_mw": fmt(grid_mw, 1),
     "grid_meur": fmt(path_ours["grid_meur"], 1),
     "connection_mw": fmt(connection_mw, 1),
-    "planned_mw": fmt(planned_mw),
+    "planned_mw": fmt(planned_mw, 1),
     "shortfall_mw": fmt(shortfall_mw, 1),
-    "sanchinarro_mw": fmt(planned_sanchinarro),
+    "sanchinarro_mw": fmt(planned_sanchinarro, 1),
+    "cng_price_year": cng_price_year,
+    "maint_study_year": maint_study_year,
+    "grid_ready_year": str(grid_ready_year),
     "grid_capex_none": fmt(grid_sweep[0], 1),
     "grid_capex_twice": fmt(grid_sweep[-1], 1),
     "mc_capex_low": fmt(mc_capex["low (p5)"], 1),
@@ -721,7 +733,7 @@ TEXT = {
     "bus_meur": fmt(path_ours["bus_meur"]),
     "works_meur": fmt(path_ours["works_meur"]),
     "charger_meur": fmt(path_ours["charger_meur"]),
-    "p32_capex": fmt(path_ours["capex_meur"]),
+    "p32_capex": fmt(path_ours["capex_meur"], 1),
     "p32_peak": fmt(path_ours["highest_year_meur"]),
     "s1_peak": fmt(path_s1["highest_year_meur"]),
     "peak_saving": fmt(path_s1["highest_year_meur"] - path_ours["highest_year_meur"]),
@@ -1212,9 +1224,13 @@ story_page, n_link = re.subn(
     story_page,
     count=1,
 )
-if (n_nav, n_link) != (1, 1):
+# the link to the four files belongs to the BI page, where the files are (T-061)
+story_page, n_files_link = re.subn(
+    r'\s*<a class="down bi-only" href="#files">.*?</a>', "", story_page, count=1
+)
+if (n_nav, n_link, n_files_link) != (1, 1, 1):
     raise SystemExit(
-        "the template has no section bar or appendix link to leave off the story page"
+        "the template has no section bar, appendix link or files link to leave off the story page"
     )
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(story_page, encoding="utf-8")

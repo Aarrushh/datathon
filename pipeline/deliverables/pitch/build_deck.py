@@ -228,6 +228,15 @@ ANSWER = (
     f" EMT moves to {year_at_slow_rate} at {slow_rate} buses a year."
 )
 sanch_mw = n0(asked("planned_mw", "Sanchinarro"))
+# the years said beside a source or a request (T-061): the maintenance study's year in the answers
+# table's own note, the plan's first year (the year of the grid requests), and the year those
+# connections are live at the assumed connection time
+NOTES = dict(zip(asked_table["item"], asked_table["note"].astype(str)))
+maint_study_year = re.search(
+    r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
+).group(1)
+plan_first_year = int(ledger["year"].min())
+grid_ready_year = plan_first_year + int(asked("grid_connection_years"))
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
     f"{p} {int(v)}"
@@ -291,8 +300,8 @@ parts = [
         serves="Evidence, conditions, investment",
         page="Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced",
         numbers=(
-            f"Connections in File 3: {connection} MW, of which {contracted} MW contracted today (contracted power; reading it as the site's physical limit "
-            f"is an assumption, AS-004) and La Elipa's {planned} MW planned; {unmanaged} MW if every bus plugs in on arrival; {managed} MW with managed charging; "
+            f"Depot power in File 3: {contracted} MW contracted (contracted power; reading it as the site's physical limit is an assumption, AS-004) "
+            f"and La Elipa's {planned} MW planned, {connection} MW in all; {unmanaged} MW if every bus plugs in on arrival; {managed} MW with managed charging; "
             f"{n_critical} of {n_depots} depots Critical ({critical}), together {shortfall} MW short of their File 3 connection; {grid_mw} MW with "
             f"Sanchinarro's announced {sanch_mw} MW (AS-121), {n1(p_32['grid_meur'])} M€ at the central cost per MW; with no grid cost or twice it, "
             f"S1 capex is {n1(grid_sweep[0])} to {n1(grid_sweep[-1])} M€."
@@ -334,7 +343,7 @@ parts = [
             f"{a('electric_extra_eur_per_t', P32)} and {a('electric_extra_eur_per_t', 'S1')} € per tonne of CO2 avoided. "
             f"Capex, energy and maintenance of the decade, discounted at {a('rate_4_pct')} %: {a('cost_discounted_4pct_meur', 'S0')}, {a('cost_discounted_4pct_meur', P32)} and {a('cost_discounted_4pct_meur', 'S1')} M€. "
             f"Energy and maintenance: {a('running_meur_year', NOW, 1)} M€ a year today, {a('running_meur_year', EL, 1)} all electric; maintenance from one study "
-            "(Hooftman, Messagie and Coosemans, 2018). "
+            f"(Hooftman, Messagie and Coosemans, {maint_study_year}). "
             f"Highest year {n1(p_32['highest_year_meur'])} M€ against EMT's {a('emt_investment_2025_meur', d=1)} M€ of investment in 2025: {peak_times} times. "
             f"Financing: {a('renewal_anyway_meur', P32)} M€ is the same buses bought as gas buses; the extra {a('borrowed_extra_meur', P32)} M€ is borrowed as it is spent, "
             f"{a('loan_years')} years at {a('loan_rate_pct')} %. The debt peaks at {a('debt_peak_meur', P32)} M€ in {int(asked('debt_peak_year', P32))} and is cleared by {int(asked('loan_end_year', P32))} "
@@ -376,7 +385,7 @@ parts = [
             f"Hot day: {a('hot_day_range_loss_pct')} % of the range lost, {a('duties_short', 'hot day')} of {a('duties')} buses short, {a('topup_minutes_average', 'hot day')} minutes of top-up on average; "
             f"with a battery at {a('battery_soh_warranty_pct')} % as well, {a('duties_short', 'hot day, aged battery')}. "
             f"Night without grid: {a('trips_run_pct', EL)} % of trips run all electric, {a('trips_run_pct', str(mid_year))} % in {mid_year}. "
-            f"Grid connection: {a('grid_connection_years')} years assumed. The plan requests all three in 2026, so they are reinforced by 2028; the latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path. "
+            f"Grid connection: {a('grid_connection_years')} years assumed. The plan requests all {n_critical} in {plan_first_year}, so they are reinforced by {grid_ready_year}; the latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path. "
             f"At {slow_rate} buses a year the last gas bus leaves in {year_at_slow_rate}, the stop-loss. "
             f"Bus life: at {n0(life_used['life_years'])} years {S0_NAME} costs {n1(life_used['s0_capex_meur'])} M€ and {s1_year} {n1(life_used['s1_capex_meur'])}; "
             f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€, which is why the case rests on delivery, not on cost."
@@ -409,11 +418,11 @@ parts = [
         serves="Investment, implementation",
         page="Chapter 'Monday': the five actions",
         numbers=(
-            f"Five actions: the power {critical} are short, {shortfall} MW ({grid_mw} MW with Sanchinarro's announced {sanch_mw} MW; {n1(p_32['grid_meur'])} M€); {best_rate} electric buses a year; "
+            f"Five actions: request the File 3 shortfall of {critical}, {shortfall} MW ({grid_mw} MW once Sanchinarro's announced {sanch_mw} MW arrives; {n1(p_32['grid_meur'])} M€); {best_rate} electric buses a year; "
             f"managed charging; the re-cut with {reserve} reserve buses; the loan talks, with {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio as a condition."
         ),
         say=[
-            "On Monday, EMT should do five things. Request the extra power for the three depots.",
+            f"On Monday, EMT should do five things. Request the extra {shortfall} megawatts for the three depots.",
             f"Launch a tender for {best_rate} electric buses a year.",
             "Switch on the charging software at the first converted depot.",
             f"Rearrange the timetable with the {reserve} spare buses.",
@@ -555,7 +564,7 @@ guide += [
     "That is why our case rests on what can be delivered, not on cost.",
     f"- **Did the whole method run on the other cities?** No. The lines step did; the recipe lists the {recipe_city} inputs a city supplies for the depot and cost steps.",
     f"- **What about running costs?** Outside capex, on sourced prices: {n1(asked('running_meur_year', NOW))} M€ a year today, {n1(asked('running_meur_year', EL))} M€ all electric. Our path saves {run_saving} M€ by {last_year}, {n0(asked('running_saving_meur_more_than_s0', P32))} M€ more than {S0_NAME}. The modelled gas bill is {n1(asked('gas_bill_meur_year', NOW))} M€; EMT paid {n1(asked('emt_gas_bill_2024_meur'))} M€ in 2024.",
-    f"- **Does it pay for itself?** Not quite. The extra price of an electric bus is repaid in {n1(asked('premium_payback_years'))} years; the bus lasts {bus_life_years}. The gap is about {n0(asked('premium_not_covered_meur'))} M€ for the whole fleet. Maintenance rests on one study (Hooftman, Messagie and Coosemans, 2018), so say it is a proxy.",
+    f"- **Does it pay for itself?** Not quite. The extra price of an electric bus is repaid in {n1(asked('premium_payback_years'))} years; the bus lasts {bus_life_years}. The gap is about {n0(asked('premium_not_covered_meur'))} M€ for the whole fleet. Maintenance rests on one study (Hooftman, Messagie and Coosemans, {maint_study_year}), so say it is a proxy.",
     f"- **Is the CO2 figure fair?** It is on the low side. It counts the gas at the tailpipe and already takes off the CO2 of the electricity the buses use, {a('electricity_pct_of_gas', P32)} % of the saving. It leaves out the gas supply chain ({n0(asked('gas_chain_pct'))} % more) and battery production. With both, our path avoids {n0(asked('avoided_with_both_low_kt', P32))} to {n0(asked('avoided_with_both_high_kt', P32))} kt, not {n0(p_32['co2_avoided_t'] / 1e3)} kt. If Spain's grid reaches its 2030 target, {n0(asked('avoided_kt', P32))} kt before those two.",
     f"- **Does it clean Madrid's air?** A little: {n0(asked('nox_avoided_t', P32))} tonnes of NOx in the decade. Madrid's highest station is at {n0(asked('madrid_no2_highest_2025'))}: under today's limit of {n0(asked('madrid_no2_limit'))}, above the {n0(asked('eu_no2_limit_2030'))} that applies from 2030. So it helps, but the main case is CO2.",
     f"- **What is the cleaner air worth in euros?** Little, and we say so. At the European Commission's published damage costs the NOx and the particles avoided are worth {a('air_value_low_meur', P32)} to {a('air_value_high_meur', P32)} M€ in the decade, at most {a('air_value_high_pct_of_capex', P32, 1)} % of the plan. Modern gas buses are already clean at the tailpipe; our rates are from two new buses on a test bench, so it is a floor. Cleaner air does not pay for the plan. CO2 and the {n0(asked('eu_no2_limit_2030'))} limit from 2030 do.",
@@ -573,7 +582,7 @@ guide += [
     f"- **What if there is no grid for a night?** Each bus keeps what its day left in the battery, and {a('spare_buses')} spare buses are full. All electric, up to {a('trips_run_pct', EL)} % of the next day's trips still run; in {mid_year}, with gas buses, {a('trips_run_pct', str(mid_year))} %. It is an upper bound: it lets any bus take any duty of its size. Until {credible_year} the gas buses are the reserve; after that each depot needs a second grid feed, as Carabanchel has. In the blackout of 2025, which lasted up to {a('blackout_2025_hours', d=1)} hours, EMT's buses carried about {a('emt_passengers_blackout_day_m')} million people, a record.",
     f"- **What about a very hot or cold day?** A hot day takes {a('hot_day_range_loss_pct')} % of the range (one study, Valencia): {a('duties_short', 'hot day')} of {a('duties')} buses fall short, by {a('topup_km_average', 'hot day')} km on average. A cold day is about the same: {a('duties_short', 'cold day')}. The fix is a top-up at midday ({a('topup_minutes_average', 'hot day')} minutes of charging on average, plus the drive to the depot), which needs a summer re-cut, and a tender that states the range on the worst day.",
     f"- **And when the battery is old?** At {a('battery_soh_warranty_pct')} % of capacity, {a('duties_short', 'aged battery')} buses fall short on a normal day and {a('duties_short', 'hot day, aged battery')} on a hot one. That is why the tender asks for the range at the end of the warranty, and why the new battery is in the risk list.",
-    f"- **What if the grid connection is late?** We assume {a('grid_connection_years')} years; the one study that covers Spain says 'multiple years'. By law the distributor answers in {a('grid_proposal_days')} days; the works take the time. The plan requests all three in 2026, so they are reinforced by 2028. The latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path; only the first has no time to spare. Until the power arrives a depot charges what its connection allows and keeps gas buses.",
+    f"- **What if the grid connection is late?** We assume {a('grid_connection_years')} years; the one study that covers Spain says 'multiple years'. By law the distributor answers in {a('grid_proposal_days')} days; the works take the time. The plan requests all {n_critical} in {plan_first_year}, so they are reinforced by {grid_ready_year}. The latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path; only the first has no time to spare. Until the power arrives a depot charges what its connection allows and keeps gas buses.",
     f"- **Which depot when, on your path?** {depot_years}. The works keep the dates of the {s1_year} scenario, so each depot is ready before its buses arrive.",
     f"- **What if electricity gets dearer?** It must rise {a('electricity_breakeven_pct')} %, to {a('electricity_breakeven_eur_mwh')} € per MWh, before energy stops being cheaper than gas. Maintenance still saves {a('maintenance_saving_meur_year', EL)} M€ a year. A 20 % rise takes the yearly saving from {a('running_saving_meur_year', EL)} to {a('saving_meur_year_electricity_+20pct', EL)} M€.",
     f"- **What if a depot fails, or a charger?** In the works test a depot can lose up to {a('places_lost_all_placed_pct')} % of its places and every bus still finds a place at another depot. A failed charger is a spare charger; a failed depot is that same move.",

@@ -353,6 +353,8 @@ body:not(.bi) .bi-show{display:none!important}
 body.bi{--go:#1F8A4C}
 body.bi .nav{gap:4px 18px;padding:10px 6vw}
 body.bi .nav a{padding:3px 0}
+body.bi>section{scroll-margin-top:var(--navh,48px)}
+body.bi #stage{height:calc(100vh - var(--navh,48px))}
 #answer{padding:52px 6vw 44px;background:var(--surface);min-height:0}
 .ans{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(320px,1fr);gap:28px 48px;align-items:center;max-width:1320px}
 .ans .eyebrow{color:var(--go)}
@@ -391,6 +393,8 @@ body.bi #v2-chart-card .chart text{font-size:12.5px}
 body.bi #v2-table{display:none}
 .v4grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .v4grid .card{padding:14px 14px 12px}
+body.bi .v4grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+body.bi .v4grid .chart text{font-size:14px}
 .v4grid h3{font-size:16px}
 body.bi #view-iv .legend,body.bi #m3-legend,body.bi #v2-chart-legend{font-size:13.5px;gap:6px 20px;margin-top:12px}
 body.bi #view-iv .legend i,body.bi #m3-legend i{width:22px;height:4px}
@@ -400,6 +404,7 @@ table.bench th{font:600 11.5px/1.25 var(--f-body);color:var(--muted);text-align:
 table.bench td{padding:8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
 table.bench th:first-child,table.bench td:first-child{text-align:left}
 table.bench tr.mad td{font-weight:700}
+table.bench td small{display:block;font:400 12px/1.3 var(--f-body);color:var(--muted);white-space:normal}
 table.bench td.px{background:repeating-linear-gradient(45deg,rgba(125,85,199,.13) 0 4px,transparent 4px 8px)}
 .paceCard{max-width:1180px}
 /* explore it yourself: the main controls in view, the rest behind More controls */
@@ -453,9 +458,9 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="ans-how">Five findings follow, one chart each; then the simulation to explore and the four files. Every value is a row of the four files or of a named analysis table. Hover a line, a depot or a bar for its values.</p>
     </div>
     <div class="ans-nums">
-      <div class="stat bad"><b>71<small>MW</small></b><span>the depots' peak with managed charging, against 50.9 MW of connection today (30.9 MW contracted, 20 MW planned) · File 3</span></div>
+      <div class="stat bad"><b>71<small>MW</small></b><span>the depots' peak with managed charging, against 30.9 MW contracted and 20.0 MW planned at La Elipa, 50.9 MW in File 3 · File 3</span></div>
       <div class="stat bad"><b>483</b><span>new electric buses in one year that 100 % by 2030 needs (S1) · fleet_ledger_capex.csv</span></div>
-      <div class="stat go"><b>382</b><span>the most buses EMT has received in one year, in 2018: the pace of the 2032 path</span></div>
+      <div class="stat go"><b>382</b><span>the most buses EMT has received in one year, in 2018: the pace of the 2032 path · roadmap_assumption_tests.csv</span></div>
     </div>
   </div>
   <ol class="msgs">
@@ -533,7 +538,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
         <li>Each line belongs to its nearest depot, within the depot's capacity.</li>
         <li>Night energy: the energy of the depot's lines, with 90 % charging efficiency.</li>
         <li>Peak power two ways: every bus plugged in at once on a 100 kW charger, and managed charging spread over 23:00 to 06:00.</li>
-        <li>Connection: the power EMT has contracted for each site at night (Evidenced); reading it as the site's physical limit is an assumption (AS-004). At La Elipa a planned substation (Estimated). In all 50.9 MW: 30.9 MW contracted and 20 MW planned.</li>
+        <li>Connection: the power EMT has contracted for each site at night (Evidenced); reading it as the site's physical limit is an assumption (AS-004). At La Elipa a planned substation (Estimated). In all 50.9 MW: 30.9 MW contracted and 20.0 MW planned.</li>
         <li>Depot works tested year by year: buses moved to another depot, places, trips and extra empty km.</li>
       </ol>
     </div>
@@ -696,7 +701,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
   <div class="sec-head msg-head bi-show">
     <p class="eyebrow"><span class="num">2</span>View (ii) · the depots · File 3</p>
     <h2>Depot power is the limit</h2>
-    <p class="claim">With charging managed over the night the depots need 71 MW; File 3 connects 50.9 MW. 3 depots fall short: Fuencarral, Entrevías, Sanchinarro.</p>
+    <p class="claim">With charging managed over the night the depots need 71 MW; File 3 holds 30.9 MW contracted and 20.0 MW planned at La Elipa, 50.9 MW in all. 3 depots fall short: Fuencarral, Entrevías, Sanchinarro.</p>
   </div>
   <div class="sec-head story-only">
     <p class="eyebrow">View (ii) · File 3</p>
@@ -707,7 +712,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
     <div class="card"><svg class="map" id="v2-map" role="img" aria-label="Map of depots and their assigned lines"></svg><div class="legend" id="v2-legend"></div></div>
     <div class="card" id="v2-chart-card"><h3>Managed peak against connection</h3><p class="sub">MW, File 3</p><svg class="chart" id="v2-chart" role="img" aria-label="Managed peak and connection by depot"></svg><div class="legend bi-show" id="v2-chart-legend"></div><div class="tw" id="v2-table"></div></div>
   </div>
-  <p class="means bi-show"><b>For the plan:</b> request the grid first: 30.4 MW more for Fuencarral, Entrevías, Sanchinarro. A connection takes about 2 years, so all three requests go in 2026.</p>
+  <p class="means bi-show"><b>For the plan:</b> request the grid first: the File 3 shortfall, 30.4 MW more for Fuencarral, Entrevías, Sanchinarro; 25.6 MW once Sanchinarro's announced 8.0 MW arrives. A connection takes about 2 years, so all 3 requests go in 2026.</p>
   <p class="src-line bi-show">Sources: File_3.csv (peaks, connections, readiness, evidence) · solar_study.csv (the shortfall against each depot's connection)</p>
 </section>
 
@@ -727,7 +732,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
   <div class="sec-head msg-head bi-show">
     <p class="eyebrow"><span class="num">4</span>View (iv) · the two scenarios · File 4</p>
     <h2>2032, with 2033 as the stop-loss: money does not separate the paths</h2>
-    <p class="claim">At the brief's prices S1 invests 1,499.2 M EUR over the decade, S0 1,500.1 M EUR and the 2032 path 1,500 M EUR: every gas bus is replaced once in ten years on any path. What separates them is what can be delivered.</p>
+    <p class="claim">At the brief's prices S1 invests 1,499.2 M EUR over the decade, S0 1,500.1 M EUR and the 2032 path 1,500.1 M EUR: every gas bus is replaced once in ten years on any path. What separates them is what can be delivered.</p>
   </div>
   <div class="sec-head story-only">
     <p class="eyebrow">View (iv) · File 4</p>
@@ -756,7 +761,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
 <section class="sec view" id="view-iii">
   <div class="sec-head msg-head bi-show">
     <p class="eyebrow"><span class="num">5</span>View (iii) · the benchmark · File 1</p>
-    <h2>The method travels</h2>
+    <h2>The method travels: the same first step ran on Helsinki, Berlin, Brussels, Paris</h2>
     <p class="claim">The method's first step ran on Helsinki, Berlin, Brussels, Paris from their public timetables alone, so every city is measured the same way as Madrid. Their lessons fit Madrid's plan.</p>
   </div>
   <div class="sec-head story-only">
@@ -765,8 +770,8 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
     <p>Lines and daily km from each city's timetable with the same method as Madrid; fleets from the operators. Hatched bars rest on a proxy value.</p>
   </div>
   <div class="v3grid bi-show">
-    <div class="card"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to 2025, then S0 and S1 (File 4). The other cities at the end of 2025 and their published target year (File 1).</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
-    <div class="card"><h3>The cities side by side</h3><p class="sub">File 1, one row per city · hatched: rests on a proxy value</p><div id="v3-table"></div></div>
+    <div class="card"><h3>One method for every city: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to 2025, then S0 and S1 (File 4). The other cities, each measured from its own timetable by the same first step as Madrid, at the end of 2025 and their published target year (File 1).</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
+    <div class="card"><h3>The cities side by side, measured the same way</h3><p class="sub">File 1, one row per city: lines and bus km from each city's timetable by the same method · hatched: rests on a proxy value</p><div id="v3-table"></div></div>
   </div>
   <div class="card wide story-only"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
   <div class="cgrid story-only">
@@ -799,15 +804,15 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs 2,210 of them, on 234 lines, from 5 depots. Most burn gas.</p>
       <p class="beat">Can every one be zero-emission by 2030?</p>
       <p class="beat">No: 2030 cannot be delivered. It needs 483 new buses in one year; EMT's best year for all buses is 382.</p>
-      <p class="beat">And the depots: with charging managed over the night they need 71 MW, against 30.9 MW contracted today and La Elipa's 20 MW planned. 2030 needs more grid power at 3 depots by 2028 and La Elipa open before mid-2029.</p>
-      <p class="beat">2032 can be delivered, at 382 buses a year, for about the same money: at the brief's prices every path costs about 1,500 M EUR, because every gas bus is replaced once in ten years.</p>
+      <p class="beat">And the depots: with charging managed over the night they need 71 MW, against 30.9 MW contracted today and La Elipa's 20.0 MW planned. 2030 needs more grid power at 3 depots by 2028 and La Elipa open before mid-2029.</p>
+      <p class="beat">2032 can be delivered, at 382 buses a year, for about the same money: at the brief's prices every path costs about 1,500.1 M EUR, because every gas bus is replaced once in ten years.</p>
       <p class="beat">Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
       <ul class="bars">
         <li data-b="4" data-u="4" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
         <li data-b="4" data-u="4" style="--w:79%"><span>EMT's best year for all buses<b>382 buses</b></span><i></i></li>
         <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>The depots' peak, charging managed<b>71 MW</b></span><i></i></li>
         <li data-b="5" data-u="5" style="--w:44%"><span>Contracted today<b>30.9 MW</b></span><i></i></li>
-        <li data-b="5" data-u="5" class="grey" style="--w:28%"><span>La Elipa's substation, planned<b>20 MW</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="grey" style="--w:28%"><span>La Elipa's substation, planned<b>20.0 MW</b></span><i></i></li>
         <li data-b="7" data-u="7" style="--w:100%"><span>The answer<b>2032 · stop-loss 2033</b></span><i></i></li>
       </ul>
     </article>
@@ -826,12 +831,12 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="eyebrow">Question 2 of 6 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
       <p class="beat">The real problem is electricity at the depots, where the buses charge at night.</p>
-      <p class="beat">Today the depots have 30.9 MW contracted, and La Elipa's 20 MW is planned.</p>
+      <p class="beat">Today the depots have 30.9 MW contracted, and La Elipa's 20.0 MW is planned.</p>
       <p class="beat" data-power="all">If every bus began charging the moment it got home, they would need 200 MW.</p>
       <p class="beat" data-power="managed">Software that spreads the charging across the night brings that down to 71 MW.</p>
       <p class="beat">Even so, 3 depots fall short: Fuencarral, Entrevías, Sanchinarro. Fuencarral falls short under every one of the 7 connection readings we tested.</p>
-      <p class="beat" data-power="after">Together they are 30.4 MW short, or 25.6 MW once Sanchinarro's announced 8 MW is in. The grid costs little next to the buses, but a connection takes years: request it first.</p>
-      <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots, read as the site's physical limit (an assumption, AS-004); La Elipa's connection is its planned substation · the shortfall against each depot's File 3 connection: solar_study.csv · 25.6 MW counts Sanchinarro's announced 8 MW (AS-121) · the grid costs 3.8 M EUR at the central cost per MW; with no grid cost or at twice it, S1 capex is 1,495.4 to 1,503.1 M EUR · charging from 23:00 to 06:00 on 100 kW chargers · Fuencarral, Entrevías, Sanchinarro</p>
+      <p class="beat" data-power="after">Together they are 30.4 MW short, or 25.6 MW once Sanchinarro's announced 8.0 MW is in. The grid costs little next to the buses, but a connection takes years: request it first.</p>
+      <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots, read as the site's physical limit (an assumption, AS-004); La Elipa's connection is its planned substation · the shortfall against each depot's File 3 connection: solar_study.csv · 25.6 MW counts Sanchinarro's announced 8.0 MW (AS-121) · the grid costs 3.8 M EUR at the central cost per MW; with no grid cost or at twice it, S1 capex is 1,495.4 to 1,503.1 M EUR · charging from 23:00 to 06:00 on 100 kW chargers · Fuencarral, Entrevías, Sanchinarro</p>
     </article>
     <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" data-path="1" hidden>
       <p class="eyebrow">Question 3 of 6 · The plan</p>
@@ -839,7 +844,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat">The plan converts one depot at a time, from Carabanchel in 2027 to La Elipa in 2032.</p>
       <p class="beat">No depot gets its buses before its grid connection is live, and no bus leaves service during the works.</p>
       <p class="beat" data-year="2032" data-hour="12" data-play="day">From 2028 the plan replaces 382 gas buses a year with electric ones. 382 is the most buses EMT has received in one year, in 2018; its best gain in zero-emission buses is 115, in 2024. So the 2028 tender is where makers must show 382 electric buses a year.</p>
-      <p class="beat">The plan costs 1,500 M EUR, below EMT's own figure of more than 2,000 M EUR: ours leaves out VAT, price escalation, contingency and the costs of going faster, and EMT's is a quoted order of size, not a costed plan.</p>
+      <p class="beat">The plan costs 1,500.1 M EUR, below EMT's own figure of more than 2,000 M EUR: ours leaves out VAT, price escalation, contingency and the costs of going faster, and EMT's is a quoted order of size, not a costed plan.</p>
       <ol class="steps road">
         <li data-b="0">2026 · EMT requests the grid power and launches the tender</li>
         <li data-b="0">2027 · Carabanchel · EMT awards the tender first</li>
@@ -853,7 +858,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
       <p class="eyebrow">Question 4 of 6 · Cost</p>
       <h2>What it costs, and who pays</h2>
-      <p class="beat">The plan costs 1,500 M EUR over ten years.</p>
+      <p class="beat">The plan costs 1,500.1 M EUR over ten years.</p>
       <p class="beat">About half, 822 M EUR, EMT would spend anyway: its old gas buses must be replaced with something.</p>
       <p class="beat">The other half, 678 M EUR, is the extra cost of choosing electric. We propose that EMT borrows it. Its bus prices come from different years: the electric bus is the brief's 2026 price, the gas bus EMT's award of 2021.</p>
       <p class="beat">Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about 34 M EUR a year. Most of that is maintenance, and its figures come from a single source: one 2018 study.</p>
@@ -865,7 +870,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
         <li data-b="0" data-u="0">Grid 3.8 M EUR</li>
       </ul>
       <ul class="bars">
-        <li data-b="1" data-u="2" class="three" style="--a:55%;--b:100%"><span>1,500 M EUR<b>in two halves</b></span><i></i></li>
+        <li data-b="1" data-u="2" class="three" style="--a:55%;--b:100%"><span>1,500.1 M EUR<b>in two halves</b></span><i></i></li>
         <li data-b="1" data-u="2" class="key"><span><u><em style="--k:#9A9384"></em>What EMT would spend anyway</u><b>822 M EUR</b></span></li>
         <li data-b="2" data-u="2" class="key"><span><u><em style="--k:var(--accent,#1F8A4C)"></em>The extra for electric, borrowed</u><b>678 M EUR</b></span></li>
         <li data-b="3" style="--w:100%"><span>From cheaper running, a year<b>34 M EUR</b></span><i></i></li>
@@ -916,7 +921,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
     <article id="ch-8" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
       <h2>What EMT does on Monday</h2>
-      <p class="beat">On Monday, EMT should do five things. First, request the extra power for the three depots: 30.4 MW, or 25.6 MW with Sanchinarro's announced 8 MW.</p>
+      <p class="beat">On Monday, EMT should do five things. First, request the extra power for the 3 Critical depots: the File 3 shortfall, 30.4 MW; 25.6 MW once Sanchinarro's announced 8.0 MW arrives.</p>
       <p class="beat">Launch a tender for 382 electric buses a year.</p>
       <p class="beat">Switch on the charging software at the first converted depot.</p>
       <p class="beat">Rearrange the timetable with the 17 spare buses.</p>
@@ -936,7 +941,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat">Does electric pay for itself? Not fully: over its life, a bus saves 72 % of what it costs extra.</p>
       <p class="beat">Is the cash a problem? Yes: the highest year is 6.0 times what EMT invested in 2025. That is why the plan needs a loan.</p>
       <p class="beat" data-hour="26">What if the depots lose power for a night? At least 66 % of the next day's trips still run.</p>
-      <p class="beat" data-hour="12">How long does the grid take? About 2 years. The plan requests all three in 2026, so they are reinforced by 2028; each depot's latest date is the last moment a request still keeps the 2032 path.</p>
+      <p class="beat" data-hour="12">How long does the grid take? About 2 years. The plan requests all 3 in 2026, so they are reinforced by 2028; each depot's latest date is the last moment a request still keeps the 2032 path.</p>
       <p class="beat">Is the CO2 figure fair? It is on the low side. With the gas supply chain and the batteries, our path avoids 841 to 875 kt, not 746.</p>
       <p class="beat">Cleaner air? Worth only 4 to 12 M EUR, because gas buses are already clean. But the legal NO2 limit halves from 2030, and Madrid is above it.</p>
       <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR.</p>
@@ -944,7 +949,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat">Why not grants? They are small or closed. That is why the loan carries the plan.</p>
       <p class="beat">Does discounting change the answer? No: at the brief's flat prices, with energy and maintenance, the three paths are within 0.6 % of each other.</p>
       <p class="beat">Where does 382 come from, and what if deliveries slip? 382 is EMT's best year for all buses, in 2018; its best gain in zero-emission buses is 115, in 2024. At 300 buses a year the last gas bus leaves in 2033, our stop-loss.</p>
-      <p class="beat">EMT's own target? Madrid's published target is 2030 (File 1), and its latest wording covers the buses in service, not the whole fleet. EMT's chief executive has since given 2033, for more than 2,000 M EUR. We find 2032 is possible, for 1,500 M EUR at the brief's prices. Ours is lower because it leaves out VAT, price escalation, contingency and the costs of going faster; EMT's is a quoted order of size, not a costed plan.</p>
+      <p class="beat">EMT's own target? Madrid's published target is 2030 (File 1), and its latest wording covers the buses in service, not the whole fleet. EMT's chief executive has since given 2033, for more than 2,000 M EUR. We find 2032 is possible, for 1,500.1 M EUR at the brief's prices. Ours is lower because it leaves out VAT, price escalation, contingency and the costs of going faster; EMT's is a quoted order of size, not a costed plan.</p>
       <p class="beat">Our weakest point? One weekday stands for the whole year. EMT's published km are 82 % of ours, so our totals run high. The comparison between paths holds.</p>
       <p class="beat">Has another city tried 2030? Berlin did, and dropped it: depots, not buses, set the pace.</p>
       <p class="beat">Not covered: staff training and the gas stations written off. Retiring gas buses early writes off 75 M EUR of their value, and old gas buses sell for almost nothing.</p>
@@ -1071,7 +1076,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
   <details><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 26 November 2026, 22:48 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
+<footer>Built 26 November 2026, 23:15 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1083,7 +1088,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
 "use strict";
 // A part opened alone (see the script in the head) gets a way back to the whole story.
 const FOCUS = document.documentElement.getAttribute('data-focus');
-if (FOCUS && document.getElementById(FOCUS)) {
+if (FOCUS && document.getElementById(FOCUS) && !/(^|[?&])still(&|$)/.test(location.search.replace(/^\?/, ''))) {
   const back = document.createElement('a'); back.className = 'whole'; back.href = location.pathname; back.textContent = document.body.classList.contains('bi') ? 'Show the whole page' : 'Show the whole story';
   back.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', location.pathname); location.reload(); });
   document.body.appendChild(back);
@@ -1196,8 +1201,9 @@ function seriesChart(svg, series, o) {
       s.v.forEach((v, i) => { const r = sv('rect', { x: m.l + cw * i + cw * 0.1 + bw * si, y: Y(v), width: bw - 1, height: H - m.b - Y(v), fill: s.c }, svg); r.addEventListener('mousemove', (e) => showTip(e, [s.name + ' · ' + xs[i], num(v, o.d) + (o.unit || '')])); r.addEventListener('mouseleave', hideTip); });
     } else {
       let d = ''; s.v.forEach((v, i) => { d += (i ? 'L' : 'M') + (m.l + cw * (i + 0.5)).toFixed(1) + ' ' + Y(v).toFixed(1); });
+      if (s.halo) sv('path', { d: d, fill: 'none', stroke: '#fff', 'stroke-width': (s.width || 2.6) + 3.5, 'stroke-linejoin': 'round' }, svg);
       sv('path', { d: d, fill: 'none', stroke: s.c, 'stroke-width': s.width || 2.6, 'stroke-dasharray': s.dash || 'none', 'stroke-linejoin': s.width ? 'round' : 'miter' }, svg);
-      s.v.forEach((v, i) => { const c = sv('circle', { cx: m.l + cw * (i + 0.5), cy: Y(v), r: 3.5, fill: s.c }, svg); c.addEventListener('mousemove', (e) => showTip(e, [s.name + ' · ' + xs[i], num(v, o.d) + (o.unit || '')])); c.addEventListener('mouseleave', hideTip); });
+      s.v.forEach((v, i) => { const c = sv('circle', { cx: m.l + cw * (i + 0.5), cy: Y(v), r: s.halo ? 4.5 : 3.5, fill: s.c, stroke: s.halo ? '#fff' : 'none', 'stroke-width': s.halo ? 1.5 : 0 }, svg); c.addEventListener('mousemove', (e) => showTip(e, [s.name + ' · ' + xs[i], num(v, o.d) + (o.unit || '')])); c.addEventListener('mouseleave', hideTip); });
     }
   });
 }
@@ -1220,7 +1226,8 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 // ------------------------------------------------------------------ view (i): routes by year or strategy
 (function viewOne() {
   if (!$('#view-i')) return;
-  let mode = 'year';
+  let mode = document.body.classList.contains('bi') ? 'strategy' : 'year';
+  document.querySelectorAll('#v1-mode button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.mode === mode)));
   const years = Array.from(new Set(F2.map((r) => r.electrification_year))).sort();
   const yc = (y) => YEAR_COL[Math.max(0, Math.min(YEAR_COL.length - 1, years.indexOf(y)))];
   function draw() {
@@ -1241,9 +1248,9 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     const r = d.row, x = m.X(d.x), y = m.Y(d.y), g = depotMark(m.g, x, y, r, 9, { ring: true });
     const right = d.right, tx = right ? x + 26 : x - 26, anchor = right ? 'start' : 'end';
     const box = sv('g', {}, m.g);
-    const lines = [r.depot_name + ' · ' + r.readiness_status, num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses', num(r.peak_mw_managed, 1) + ' MW managed · ' + num(r.connection_mw_estimate, 2) + ' MW ' + r.connection_evidence.toLowerCase()];
+    const lines = [r.depot_name + ' · ' + r.readiness_status, num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses', num(r.peak_mw_managed, 1) + ' MW managed · ' + num(r.connection_mw_estimate, 1) + ' MW ' + r.connection_evidence.toLowerCase()];
     lines.forEach((t, i) => { const tt = sv('text', { x: tx, y: y - 12 + i * 16, 'text-anchor': anchor, 'font-size': i ? 12.5 : 14, 'font-weight': i ? 400 : 700, fill: COL.ink, stroke: '#fff', 'stroke-width': 4, 'paint-order': 'stroke' }, box, t); });
-    const tipParts = [r.depot_name + ' depot', 'Readiness: ' + r.readiness_status, 'Connection ' + num(r.connection_mw_estimate, 2) + ' MW, ' + r.connection_evidence, 'Source: ' + (PACK.conn[r.depot_name] || '')];
+    const tipParts = [r.depot_name + ' depot', 'Readiness: ' + r.readiness_status, 'Connection ' + num(r.connection_mw_estimate, 1) + ' MW, ' + r.connection_evidence, 'Source: ' + (PACK.conn[r.depot_name] || '')];
     [g, box].forEach((n) => { n.addEventListener('mousemove', (e) => showTip(e, tipParts)); n.addEventListener('mouseleave', hideTip); n.style.cursor = 'help'; });
   });
   legend($('#v2-legend'), [{ c: COL.ok, t: 'Ready', pt: true }, { c: COL.warn, t: 'Upgrade', pt: true }, { c: COL.bad, t: 'Critical', pt: true }, { c: COL.ink, t: 'Evidenced connection (solid ring)', pt: true }, { c: COL.ink, t: 'Estimated connection (dashed ring)', pt: true, dash: true }]);
@@ -1255,7 +1262,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     sv('rect', { x: lab, y: y + 4, width: d.peak_mw_managed / max * bw, height: 14, fill: READY[d.readiness_status], rx: 2 }, svg);
     sv('text', { x: lab + d.peak_mw_managed / max * bw + 5, y: y + 15, class: 'val' }, svg, num(d.peak_mw_managed, 1) + ' managed');
     sv('rect', { x: lab, y: y + 22, width: d.connection_mw_estimate / max * bw, height: 10, fill: 'none', stroke: COL.ink, 'stroke-dasharray': d.connection_evidence === 'Evidenced' ? 'none' : '4 3', rx: 2 }, svg);
-    sv('text', { x: lab + d.connection_mw_estimate / max * bw + 5, y: y + 31, class: 'val' }, svg, num(d.connection_mw_estimate, 2) + ' connection');
+    sv('text', { x: lab + d.connection_mw_estimate / max * bw + 5, y: y + 31, class: 'val' }, svg, num(d.connection_mw_estimate, 1) + ' connection');
   });
   legend($('#v2-chart-legend'), [{ c: COL.ok, t: 'Managed peak: Ready' }, { c: COL.warn, t: 'Upgrade' }, { c: COL.bad, t: 'Critical' }, { c: COL.ink, t: 'Outline: connection, solid = evidenced' }, { c: COL.ink, t: 'dashed = estimated', dash: true }]);
   tableInto($('#v2-table'), F3, ['depot_name', 'n_lines_assigned', 'buses_assigned', 'peak_mw_managed', 'connection_mw_estimate', 'connection_evidence', 'readiness_status', 'conversion_year']);
@@ -1274,7 +1281,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   transitionChart($('#v3-trans'), { w: 1100, h: 360 });
   legend($('#v3-trans-legend'), transLegend());
   if (!document.body.classList.contains('bi')) return;
-  transitionChart($('#v3-trans-bi'), { w: 760, h: 420, fs: 13 });
+  transitionChart($('#v3-trans-bi'), { w: 760, h: 420, fs: 15 });
   legend($('#v3-trans-bi-legend'), transLegend());
   // the six small bar charts as one table: every value a cell of File 1, a proxy value hatched
   const cols = [['city', 'City'], ['ze_share_pct', 'Zero-emission share, %', 1, ['ze_fleet', 'fleet_total']], ['fleet_total', 'Buses', 0], ['daily_bus_km', 'Bus km a day', 0], ['energy_full_bev_mwh_day', 'MWh a day, all electric', 1], ['grid_co2_g_kwh', 'Grid g CO2e per kWh', 1], ['ze_target_year', 'Target year']];
@@ -1286,7 +1293,10 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     const tr = el('tr', r.city === 'Madrid' ? 'mad' : null);
     cols.forEach((c) => {
       const v = r[c[0]], px = c[0] !== 'city' && (c[3] || [c[0]]).some((k) => isProxy(r.city, k));
-      tr.append(el('td', px ? 'px' : null, c[0] === 'city' ? v : c[0] === 'ze_target_year' ? (v ? String(v) : 'none') : num(v, c[2])));
+      const td = el('td', px ? 'px' : null, c[0] === 'city' ? v : c[0] === 'ze_target_year' ? (v ? String(v) : 'none') : num(v, c[2]));
+      // Madrid's target is the published one (File 1); the recommendation sits beside it
+      if (c[0] === 'ze_target_year' && r.city === 'Madrid' && v) td.append(el('small', null, 'published target (File 1); we recommend 2032'));
+      tr.append(td);
     });
     tb.append(tr);
   });
@@ -1305,9 +1315,9 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   if (!document.body.classList.contains('bi')) return;
   // the 2032 path is roadmap analysis (path_2032_by_year.csv), drawn beside File 4's two scenarios, never as a third scenario of it
   const P32 = PACK.path32 || [], p32 = (key) => YEARS.map((y) => { const r = P32.find((q) => q.year === y); return r ? r[key] : null; });
-  const P32N = 'Our recommendation · roadmap analysis, not File 4', o4 = { w: 330, h: 236 };
-  seriesChart($('#v4-share-bi'), two('ze_share_pct').concat([{ name: P32N, c: GO, v: p32('ze_share_pct'), line: true, width: 3.2 }]), Object.assign({ ymax: 100, unit: ' %', d: 1, fmtY: (v) => num(v) + ' %' }, o4));
-  seriesChart($('#v4-capex-bi'), two('capex_meur').concat([{ name: P32N, c: GO, v: p32('capex_meur'), line: true, width: 3.2 }]), Object.assign({ bars: true, unit: ' M EUR', d: 1 }, o4));
+  const P32N = 'Our recommendation · roadmap analysis, not File 4', o4 = { w: 620, h: 300 };
+  seriesChart($('#v4-share-bi'), two('ze_share_pct').concat([{ name: P32N, c: GO, v: p32('ze_share_pct'), line: true, width: 3.4, halo: true }]), Object.assign({ ymax: 100, unit: ' %', d: 1, fmtY: (v) => num(v) + ' %' }, o4));
+  seriesChart($('#v4-capex-bi'), two('capex_meur').concat([{ name: P32N, c: GO, v: p32('capex_meur'), line: true, width: 3.4, halo: true }]), Object.assign({ bars: true, unit: ' M EUR', d: 1 }, o4));
   seriesChart($('#v4-co2-bi'), two('co2_t'), Object.assign({ unit: ' t', fmtY: (v) => num(v / 1000) + 'k' }, o4));
   seriesChart($('#v4-av-bi'), two('co2_avoided_t'), Object.assign({ bars: true, unit: ' t', fmtY: (v) => num(v / 1000) + 'k' }, o4));
   legend($('#v4-legend-bi'), [{ c: S0C, t: 'S0 · today\'s pace with the renewal floor (File 4)' }, { c: S1C, t: 'S1 · 100 % by 2030 (File 4)' }, { c: GO, t: '2032 path · our recommendation · roadmap analysis, not File 4 (share and investment)' }]);
@@ -1317,15 +1327,16 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 (function pace() {
   if (!document.body.classList.contains('bi')) return;
   const svg = $('#m3-chart'), PC = PACK.pace, hist = (PACK.hist || []).filter((r) => r.ze_net_added != null);
-  const xs = hist.map((r) => r.year).concat(YEARS), W = 1100, H = 380, m = { l: 52, r: 150, t: 14, b: 28 };
+  const xs = hist.map((r) => r.year).concat(YEARS), W = 1100, H = 400, m = { l: 52, r: 170, t: 34, b: 28 };
   const led = (s) => YEARS.map((y) => { const r = PC.ledger.find((q) => q.scenario === s && q.year === y); return r ? r.ze_added : null; });
   const p32 = YEARS.map((y) => { const r = (PACK.path32 || []).find((q) => q.year === y); return r ? r.ze_added : null; });
   const series = [{ name: 'S1 · 100 % by 2030 (fleet_ledger_capex.csv)', c: S1C, v: led(1) }, { name: '2032 path · our recommendation (path_2032_by_year.csv)', c: GO, v: p32, w: 3.4 }, { name: 'S0 · today\'s pace with the renewal floor (fleet_ledger_capex.csv)', c: S0C, v: led(0), dash: '6 4' }];
   const ymax = niceMax(Math.max.apply(null, series.flatMap((s) => s.v).concat([PC.best_rate])));
   svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.textContent = '';
   const cw = (W - m.l - m.r) / xs.length, X = (i) => m.l + cw * (i + 0.5), Y = (v) => H - m.b - (H - m.t - m.b) * v / ymax;
-  for (let i = 0; i <= 4; i++) { const v = ymax * i / 4; sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: '#E4DED2' }, svg); sv('text', { x: m.l - 8, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-size': 12.5 }, svg, num(v)); }
-  xs.forEach((x, i) => sv('text', { x: X(i), y: H - m.b + 18, 'text-anchor': 'middle', 'font-size': 12.5 }, svg, String(x)));
+  for (let i = 0; i <= 4; i++) { const v = ymax * i / 4; sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: '#E4DED2' }, svg); sv('text', { x: m.l - 8, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', style: 'font-size:12.5px' }, svg, num(v)); }
+  sv('text', { x: m.l - 44, y: 14, style: 'font-size:13px;font-weight:600' }, svg, 'Zero-emission buses added a year');
+  xs.forEach((x, i) => sv('text', { x: X(i), y: H - m.b + 18, 'text-anchor': 'middle', style: 'font-size:12.5px' }, svg, String(x)));
   const tipOn = (n, parts) => { n.addEventListener('mousemove', (e) => showTip(e, parts)); n.addEventListener('mouseleave', hideTip); };
   hist.forEach((r, i) => tipOn(sv('rect', { x: X(i) - cw * 0.3, y: Y(r.ze_net_added), width: cw * 0.6, height: H - m.b - Y(r.ze_net_added), rx: 2, fill: '#B9B09E' }, svg), ['EMT · ' + r.year, num(r.ze_net_added) + ' zero-emission buses gained, net (fleet_history.csv)']));
   const off = hist.length;
@@ -1335,10 +1346,10 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     s.v.forEach((v, i) => tipOn(sv('circle', { cx: X(off + i), cy: Y(v), r: 4, fill: s.c, stroke: '#fff', 'stroke-width': 1 }, svg), [s.name + ' · ' + YEARS[i], num(v) + ' electric buses added in place of gas buses']));
   });
   sv('line', { x1: m.l, x2: W - m.r, y1: Y(PC.best_rate), y2: Y(PC.best_rate), stroke: COL.ink, 'stroke-width': 1.6, 'stroke-dasharray': '7 5' }, svg);
-  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) - 8, 'font-size': 13, 'font-weight': 700, fill: COL.ink }, svg, "EMT's best year");
-  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) + 10, 'font-size': 13, fill: COL.ink }, svg, num(PC.best_rate) + ' buses, ' + PC.best_rate_year);
+  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) - 8, style: 'font-size:14px;font-weight:700', fill: COL.ink }, svg, "EMT's best year");
+  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) + 12, style: 'font-size:14px', fill: COL.ink }, svg, num(PC.best_rate) + ' buses, ' + PC.best_rate_year);
   const top = series[0].v.indexOf(Math.max.apply(null, series[0].v));
-  sv('text', { x: X(off + top) + 10, y: Y(series[0].v[top]) - 6, 'font-size': 13, 'font-weight': 700, fill: S1C }, svg, num(series[0].v[top]) + ' in ' + YEARS[top]);
+  sv('text', { x: X(off + top) + 10, y: Y(series[0].v[top]) - 6, style: 'font-size:14px;font-weight:700', fill: S1C }, svg, num(series[0].v[top]) + ' in ' + YEARS[top]);
   legend($('#m3-legend'), [{ c: '#B9B09E', t: 'EMT\'s record: zero-emission buses gained, net (fleet_history.csv)' }].concat(series.map((s) => ({ c: s.c, t: s.name, dash: !!s.dash }))).concat([{ c: COL.ink, t: 'EMT\'s best year (roadmap_assumption_tests.csv)', dash: true }]));
 })();
 
@@ -1659,13 +1670,13 @@ function drawCities(ink, sky, n) {
 // Madrid's zero-emission share by year (the fleet history up to 2025, then File 4 for S0 and S1) beside each
 // other city's share at the end of 2025 and its published target year (File 1). Nothing between is drawn.
 function transitionChart(svg, o) {
-  const W = o.w || 900, H = o.h || 340, fs = o.fs || 12, m = { l: 46, r: 24, t: 14, b: 28 }, dark = !!o.dark, hist = PACK.hist || [];
+  const W = o.w || 900, H = o.h || 340, fs = o.fs || 12, m = { l: 46, r: 24, t: 14, b: fs + 20 }, dark = !!o.dark, hist = PACK.hist || [];
   const x0 = hist.length ? hist[0].year : YEARS[0], x1 = Math.max.apply(null, [YEARS[YEARS.length - 1]].concat(F1.map((r) => r.ze_target_year || 0)));
   svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.textContent = '';
   const X = (y) => m.l + (W - m.l - m.r) * (y - x0) / (x1 - x0), Y = (v) => H - m.b - (H - m.t - m.b) * v / 100;
   const txt = dark ? '#C9D3DC' : COL.muted, grid = dark ? '#2B3A49' : '#E4DED2', inkc = dark ? '#E4EBF2' : COL.ink;
-  [0, 25, 50, 75, 100].forEach((v) => { sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: grid }, svg); sv('text', { x: m.l - 6, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', fill: txt, 'font-size': fs }, svg, v + ' %'); });
-  for (let y = x0; y <= x1; y++) if (y % 5 === 0 || y === x0) sv('text', { x: X(y), y: H - m.b + 17, 'text-anchor': 'middle', fill: txt, 'font-size': fs }, svg, String(y));
+  [0, 25, 50, 75, 100].forEach((v) => { sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: grid }, svg); sv('text', { x: m.l - 6, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', fill: txt, style: 'font-size:' + fs + 'px' }, svg, v + ' %'); });
+  for (let y = x0; y <= x1; y++) if (y % 5 === 0 || y === x0) sv('text', { x: X(y), y: H - m.b + fs + 9, 'text-anchor': 'middle', fill: txt, style: 'font-size:' + fs + 'px' }, svg, String(y));
   if (o.year) sv('line', { x1: X(o.year), x2: X(o.year), y1: m.t, y2: H - m.b, stroke: inkc, 'stroke-dasharray': '3 3', opacity: 0.55 }, svg);
   const mark = (x, y, r, c, parts, diamond) => {
     const e = diamond ? sv('path', { d: 'M' + x + ' ' + (y - r - 2) + 'L' + (x + r + 2) + ' ' + y + 'L' + x + ' ' + (y + r + 2) + 'L' + (x - r - 2) + ' ' + y + 'Z', fill: dark ? '#0B121C' : '#fff', stroke: c, 'stroke-width': 2.2 }, svg) : sv('circle', { cx: x, cy: y, r: r, fill: c, stroke: dark ? '#0B121C' : '#fff', 'stroke-width': 1 }, svg);
@@ -1695,7 +1706,7 @@ function transLegend() {
 let citiesKey = '';
 function citiesCard() {
   const k = S.scen + '-' + S.year; if (k === citiesKey) return; citiesKey = k;
-  transitionChart($('#c-trans'), { w: 320, h: 210, dark: true, year: S.year, scen: S.scen, fs: 11 });
+  transitionChart($('#c-trans'), { w: 320, h: 210, dark: true, year: S.year, scen: S.scen, fs: BI ? 12.5 : 11 });
   legend($('#c-trans-legend'), transLegend());
   const t = $('#c-table'), f4 = F4.find((q) => q.scenario === S.scen && q.year === S.year) || {}; t.textContent = '';
   const hr = el('tr'); ['City', 'Zero-emission', 'Buses', 'Target'].forEach((x) => hr.append(el('th', null, x))); t.append(hr);
@@ -2006,7 +2017,7 @@ function cityCard() {
   const rows = F1.filter((c) => c.city !== 'Madrid').map((c) => ({ label: c.city + ' ' + c.fleet_data_year, v: c.ze_share_pct, c: '#7d55c7', txt: num(c.ze_share_pct, 1) + ' %' }));
   rows.unshift({ label: 'Madrid ' + S.year, v: r.ze_share_pct, c: '#E4EBF2', txt: num(r.ze_share_pct, 1) + ' %' });
   barChart($('#f-bench'), rows, { w: 320, rowH: 22, lab: 104, max: 100 });
-  $('#f-bench').querySelectorAll('text').forEach((t) => { t.style.fill = '#C9D3DC'; });
+  $('#f-bench').querySelectorAll('text').forEach((t) => { t.style.fill = '#C9D3DC'; if (BI) t.style.fontSize = '12.5px'; });
 }
 function cards() {
   cardDirty = false; head();
@@ -2212,6 +2223,9 @@ function frame(ts) {
   requestAnimationFrame(frame);
 }
 window.addEventListener('resize', resize);
+const navBar = document.querySelector('nav.nav');
+function navHeight() { if (navBar) document.body.style.setProperty('--navh', navBar.offsetHeight + 'px'); }
+window.addEventListener('resize', navHeight); navHeight();
 
 // The address can open the stage at a level, a year, an hour and a chapter, as a still picture:
 // #stage&chapter=2&beat=1   #stage&level=bus&year=conv&hour=12   #stage&level=city&year=2035&hour=02
