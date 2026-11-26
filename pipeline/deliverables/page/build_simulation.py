@@ -853,6 +853,10 @@ TEXT = {
     "w_s0_kt": width(path_s0["co2_avoided_t"], path_s1["co2_avoided_t"]),
     "w_p32_kt": width(path_ours["co2_avoided_t"], path_s1["co2_avoided_t"]),
     "w_best": width(best_rate, s1_max_buy),
+    "w_short_after": width(
+        fz("S1 2030 duties short after the re-cut (home depot)"),
+        fz("S1 2030 duties short before the re-cut"),
+    ),
     "w_run_el": width(
         asked("running_meur_year", "all electric"),
         asked("running_meur_year", "2025 fleet kept"),
@@ -1087,8 +1091,39 @@ pack = {
     # Madrid's zero-emission share at each year-end up to the base year (EMT's fleet records), for the
     # transition chart of the BI page beside File 4 and File 1 (D-070)
     "hist": [
-        {"year": int(r["year"]), "ze_share_pct": r["ze_share_pct"]}
+        {
+            "year": int(r["year"]),
+            "ze_share_pct": r["ze_share_pct"],
+            "ze_net_added": r["ze_net_added"]
+            if r["ze_net_added"] == r["ze_net_added"]
+            else None,
+        }
         for r in table(HAND / "fleet_history.csv")
+    ],
+    # the BI page's message on the pace (D-077): electric buses added each year in place of gas buses,
+    # under S0 and S1 (the NB2b ledger) and on the 2032 path (path_2032.py), against EMT's best year
+    "pace": {
+        "ledger": [
+            {
+                "year": int(r["year"]),
+                "scenario": int(r["scenario"]),
+                "ze_added": r["ze_added"],
+            }
+            for r in table(HAND / "fleet_ledger_capex.csv")
+        ],
+        "best_rate": best_rate,
+        "best_rate_year": best_rate_year,
+    },
+    # the 2032 path year by year (path_2032.py): the third line on the BI page's share and investment
+    # charts, labelled as roadmap analysis, not File 4 (D-077)
+    "path32": [
+        {
+            "year": int(r["year"]),
+            "ze_added": r["ze_added"],
+            "ze_share_pct": r["ze_share_pct"],
+            "capex_meur": r["capex_meur"],
+        }
+        for r in table(HAND / "path_2032_by_year.csv")
     ],
     "busm": bus_model(),
     "map": map_layer(),
@@ -1141,8 +1176,32 @@ bi_page, n_title = re.subn(
     r"<title>.*?</title>", f"<title>{BI_TITLE}</title>", page, count=1
 )
 bi_page, n_body = re.subn(r"<body>", '<body class="appendix bi">', bi_page, count=1)
-if (n_title, n_body) != (1, 1):
-    raise SystemExit("the template has no <title> or no <body> for the BI page")
+# the BI page reads top to bottom (D-077): the answer and the five messages first, then the simulation
+# as "Explore it yourself", then the four files, closed until opened
+stage_part = re.search(r'<section id="stage".*?\n</section>\n', bi_page, flags=re.S)
+n_files = bi_page.count('<section class="sec" id="files">')
+if (n_title, n_body, n_files) != (1, 1, 1) or not stage_part:
+    raise SystemExit(
+        "the template has no <title>, <body>, stage or files part for the BI page"
+    )
+bi_page = bi_page.replace(stage_part.group(0), "", 1).replace(
+    '<section class="sec" id="files">',
+    stage_part.group(0) + '\n<section class="sec" id="files">',
+    1,
+)
+bi_page = bi_page.replace("<details open><summary>File_", "<details><summary>File_")
+# message 5, the method travels (view (iii)), comes after message 4 (view (iv)) on the BI page
+view_three = re.search(
+    r'<section class="sec view" id="view-iii">.*?\n</section>\n', bi_page, flags=re.S
+)
+view_four = re.search(
+    r'<section class="sec view" id="view-iv">.*?\n</section>\n', bi_page, flags=re.S
+)
+if not (view_three and view_four):
+    raise SystemExit("the template has no view (iii) or view (iv) for the BI page")
+bi_page = bi_page.replace(view_three.group(0), "", 1).replace(
+    view_four.group(0), view_four.group(0) + "\n" + view_three.group(0), 1
+)
 OUT_BI.write_text(bi_page, encoding="utf-8")
 
 print(

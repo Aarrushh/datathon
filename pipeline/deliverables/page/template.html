@@ -347,6 +347,67 @@ details.more{margin-top:8px}
 details.more>summary{font:600 13px/1.3 var(--f-body);color:var(--muted);cursor:pointer}
 details.more>p{margin-top:6px}
 @media (max-width:1000px){.g-side{display:none}.g-card{width:min(430px,70vw)}}
+/* the BI page as a short read (D-077): the answer, five messages with one chart each, the simulation to
+   explore, the four files; parts marked bi-show exist on the BI page only, story-only ones on the story page only */
+body:not(.bi) .bi-show{display:none!important}
+body.bi{--go:#1F8A4C}
+body.bi .nav{gap:4px 18px;padding:10px 6vw}
+body.bi .nav a{padding:3px 0}
+#answer{padding:52px 6vw 44px;background:var(--surface);min-height:0}
+.ans{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(320px,1fr);gap:28px 48px;align-items:center;max-width:1320px}
+.ans .eyebrow{color:var(--go)}
+.ans h1{font-size:clamp(34px,3.6vw,54px);line-height:1.06;margin:12px 0 18px}
+.ans-line{font-size:18px;line-height:1.5;max-width:60ch;padding-left:16px;border-left:4px solid var(--go)}
+.ans-how{font-size:14px;color:var(--muted);margin-top:16px;max-width:62ch}
+.ans-nums{display:grid;gap:12px}
+.stat{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:14px 18px;border:1px solid var(--rule);border-radius:12px;background:var(--paper)}
+.stat b{font:600 42px/1 var(--f-display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat b small{font:600 15px/1 var(--f-body);color:var(--muted);margin-left:4px}
+.stat span{font-size:13.5px;line-height:1.4;color:var(--muted)}
+.stat.bad b{color:var(--bad)}
+.stat.go b{color:var(--go)}
+.msgs{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;max-width:1320px}
+.msgs a{display:block;height:100%;padding:12px 14px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink);text-decoration:none;font:600 15px/1.3 var(--f-display)}
+.msgs a:hover{border-color:var(--ink)}
+.msgs a small{display:block;margin-bottom:6px;font:600 11px/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+body.bi .sec.view,body.bi #msg-pace{min-height:0;padding:60px 6vw 52px}
+body.bi #msg-pace{display:block}
+.msg-head{max-width:100ch;margin-bottom:22px}
+.msg-head .eyebrow{display:flex;align-items:center;gap:10px}
+.msg-head .num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:700 13px/1 var(--f-body);letter-spacing:0}
+.msg-head h2{font-size:clamp(30px,3.1vw,44px)}
+.sec-head .claim{color:var(--ink);font-size:17px;line-height:1.5;max-width:86ch}
+.means{margin-top:18px;font-size:15.5px;line-height:1.5;max-width:110ch;padding:12px 16px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--go);border-radius:8px}
+.means b{font-weight:600}
+.src-line{margin-top:8px;font:500 12px/1.45 var(--f-mono);color:var(--muted)}
+.hbars{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px}
+.hbars li{display:grid;grid-template-columns:120px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px}
+.hbars i{display:block;height:16px;border-radius:4px;background:var(--bad);width:var(--w);min-width:2px}
+.hbars li.ok i{background:var(--go)}
+.hbars b{font:600 22px/1 var(--f-display);font-variant-numeric:tabular-nums;text-align:right}
+body.bi #view-ii .vgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+body.bi #v2-chart-card{order:-1}
+body.bi #v2-chart-card .chart text{font-size:12.5px}
+body.bi #v2-table{display:none}
+.v4grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.v4grid .card{padding:14px 14px 12px}
+.v4grid h3{font-size:16px}
+body.bi #view-iv .legend,body.bi #m3-legend,body.bi #v2-chart-legend{font-size:13.5px;gap:6px 20px;margin-top:12px}
+body.bi #view-iv .legend i,body.bi #m3-legend i{width:22px;height:4px}
+.v3grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+table.bench{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums;margin-top:10px}
+table.bench th{font:600 11.5px/1.25 var(--f-body);color:var(--muted);text-align:right;padding:6px 8px;border-bottom:1px solid var(--ink);vertical-align:bottom}
+table.bench td{padding:8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+table.bench th:first-child,table.bench td:first-child{text-align:left}
+table.bench tr.mad td{font-weight:700}
+table.bench td.px{background:repeating-linear-gradient(45deg,rgba(125,85,199,.13) 0 4px,transparent 4px 8px)}
+.paceCard{max-width:1180px}
+/* explore it yourself: the main controls in view, the rest behind More controls */
+body.bi .g-bi h2{font:600 clamp(22px,2.1vw,30px)/1.1 var(--f-serif);margin:4px 0 8px}
+body.bi #stage:not(.more) .g-ctl .mc{display:none!important}
+body.bi #stage:not(.more) .g-ctl{grid-template-columns:auto minmax(0,1fr)}
+body.bi #stage:not(.more) .g-legend{bottom:112px}
+@media (max-width:1100px){.ans,.v3grid{grid-template-columns:minmax(0,1fr)}.msgs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.v4grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
 <script>
 // An address that names one part (#opening, #topic-lines, #view-iii, #simulation&year=2035&hour=02)
@@ -367,9 +428,9 @@ details.more>p{margin-top:6px}
   <canvas id="world" aria-label="One bus on its route, its depot and the city, for the chosen year and hour"></canvas>
   <div class="g-top"><div class="yr" id="h-year"></div><div class="clk" id="h-clock"></div><div class="what" id="h-what"></div></div>
   <div class="g-bi" id="g-bi">
-    <p class="eyebrow">BI visualisation · The Datathoners</p>
-    <h1>EMT Madrid's buses to zero emission</h1>
-    <p class="sm">The city, its depots and every bus of a weekday, year by year. Pick a timeline, S0 or S1, play the decade, and switch the map between the brief's views. Click a bus or a depot for its values. The charts and the four files are below the map.</p>
+    <p class="eyebrow">Explore it yourself</p>
+    <h2>Every bus of a weekday, year by year</h2>
+    <p class="sm">Pick the year, play the day or the decade, choose S0 or S1, and switch the map between the brief's views. Click a bus or a depot for its values. The hour, the speed, managed charging and the bus, depot or city level are under More controls.</p>
   </div>
 
   <div class="g-card" id="card">
@@ -611,21 +672,21 @@ details.more>p{margin-top:6px}
   <div class="g-legend" id="g-legend"></div>
   <div class="g-ctl">
     <label for="s-yr">Year</label><input type="range" id="s-yr" step="1">
-    <label for="s-hour">Hour</label><input type="range" id="s-hour" min="4" max="27.99" step="0.05" value="12">
+    <label for="s-hour" class="mc">Hour</label><input type="range" id="s-hour" class="mc" min="4" max="27.99" step="0.05" value="12">
     <div class="btns">
       <button type="button" class="sbtn primary" id="s-play">Play</button>
       <button type="button" class="sbtn" id="s-decade">Play the decade</button>
-      <button type="button" class="sbtn" id="s-speed">Speed ×1</button>
-      <span class="gap"></span>
-      <button type="button" class="sbtn" data-level="bus" aria-pressed="true">Bus</button>
-      <button type="button" class="sbtn" data-level="depot" aria-pressed="false">Depot</button>
-      <button type="button" class="sbtn" data-level="city" aria-pressed="false">City</button>
+      <button type="button" class="sbtn mc" id="s-speed">Speed ×1</button>
+      <span class="gap mc"></span>
+      <button type="button" class="sbtn mc" data-level="bus" aria-pressed="true">Bus</button>
+      <button type="button" class="sbtn mc" data-level="depot" aria-pressed="false">Depot</button>
+      <button type="button" class="sbtn mc" data-level="city" aria-pressed="false">City</button>
       <span class="gap"></span>
       <button type="button" class="sbtn" data-scen="1" aria-pressed="true">S1 · 100 % by {{s1_full_year}}</button>
       <button type="button" class="sbtn" data-scen="0" aria-pressed="false">S0 · today's pace with the renewal floor</button>
-      <span class="gap"></span>
-      <button type="button" class="sbtn" data-charge="m" aria-pressed="true">Managed charging</button>
-      <button type="button" class="sbtn" data-charge="u" aria-pressed="false">All at once</button>
+      <span class="gap mc"></span>
+      <button type="button" class="sbtn mc" data-charge="m" aria-pressed="true">Managed charging</button>
+      <button type="button" class="sbtn mc" data-charge="u" aria-pressed="false">All at once</button>
       <span class="gap"></span>
       <span class="lens" role="group" aria-label="What the map shows">
         <button type="button" class="sbtn" data-lens="live" aria-pressed="true">Live</button>
@@ -635,7 +696,8 @@ details.more>p{margin-top:6px}
         <button type="button" class="sbtn" data-lens="cities" aria-pressed="false">(iii) Other cities</button>
       </span>
       <a class="down story-only" href="#appendix-top" id="appendix">Appendix: the topics, the four views and the files ↓</a>
-      <a class="down bi-only" href="#bi-top">The charts and the four files ↓</a>
+      <button type="button" class="sbtn bi-show" id="s-more" aria-expanded="false">More controls</button>
+      <a class="down bi-only" href="#files">The four files ↓</a>
     </div>
   </div>
 </section>
@@ -649,25 +711,36 @@ details.more>p{margin-top:6px}
   <a href="#topic-benchmark" class="story-only" style="--c:var(--bench)"><i></i>Benchmark</a>
   <a href="#connections" class="story-only">How they connect</a>
   <a href="#view-i" class="story-only">Views (i) to (iv)</a>
-  <a href="#view-i" class="bi-only">(i) Routes</a>
-  <a href="#view-ii" class="bi-only">(ii) Depots</a>
-  <a href="#view-iii" class="bi-only">(iii) Benchmark</a>
-  <a href="#view-iv" class="bi-only">(iv) Scenarios</a>
+  <a href="#answer" class="bi-only">The answer</a>
+  <a href="#view-i" class="bi-only">1 · Range, view (i)</a>
+  <a href="#view-ii" class="bi-only">2 · Depot power, view (ii)</a>
+  <a href="#msg-pace" class="bi-only">3 · The pace</a>
+  <a href="#view-iv" class="bi-only">4 · {{credible_year}}, view (iv)</a>
+  <a href="#view-iii" class="bi-only">5 · The method, view (iii)</a>
+  <a href="#stage" class="bi-only">Explore it yourself</a>
   <a href="#files">The four files</a>
 </nav>
 
-<section class="sec bi-only" id="bi-top">
-  <div class="sec-head">
-    <p class="eyebrow">BI visualisation · The Datathoners</p>
-    <h2>The four views as charts and maps</h2>
-    <p class="lede">The simulation above plays the views on the city: the routes (i) and the depots (ii) on the map, the other cities (iii) beside Madrid's path, and the two timelines S0 and S1 (iv). Here the same views are drawn as still maps and charts. One file, opened by double-click, with nothing to install and no connection needed. Every value shown is a row of the four files delivered with it. Hover a line, a depot or a bar for its values and where they come from.</p>
+<section class="sec bi-only" id="answer" aria-label="The answer">
+  <div class="ans">
+    <div>
+      <p class="eyebrow">BI visualisation · EMT Madrid's buses to zero emission · The Datathoners</p>
+      <h1>Zero-emission by {{credible_year}}, with {{slow_year}} as the stop-loss</h1>
+      <p class="ans-line">{{answer}}</p>
+      <p class="ans-how">Five findings follow, one chart each; then the simulation to explore and the four files. Every value is a row of the four files or of a named analysis table. Hover a line, a depot or a bar for its values.</p>
+    </div>
+    <div class="ans-nums">
+      <div class="stat bad"><b>{{managed_mw}}<small>MW</small></b><span>the depots' peak with managed charging, against {{connection_mw}} MW of connection today ({{contracted_mw}} MW contracted, {{planned_mw}} MW planned) · File 3</span></div>
+      <div class="stat bad"><b>{{s1_max_buy}}</b><span>new electric buses in one year that 100 % by {{s1_full_year}} needs (S1) · fleet_ledger_capex.csv</span></div>
+      <div class="stat go"><b>{{best_rate}}</b><span>the most buses EMT has received in one year, in {{best_rate_year}}: the pace of the {{credible_year}} path</span></div>
+    </div>
   </div>
-  <ol class="apx">
-    <li><a href="#view-i"><b>View (i) · Routes</b></a><span>Each line by the year it turns electric, or by how it charges · File_2.csv</span></li>
-    <li><a href="#view-ii"><b>View (ii) · Depots</b></a><span>Lines, buses, power, connection and readiness. Green = Ready, amber = Upgrade, red = Critical; solid ring = evidenced connection, dashed ring = estimated · File_3.csv</span></li>
-    <li><a href="#view-iii"><b>View (iii) · Benchmark</b></a><span>Madrid against selected European cities; hatched bars rest on a proxy value · File_1.csv</span></li>
-    <li><a href="#view-iv"><b>View (iv) · Scenarios</b></a><span>S0 against S1, year by year from {{first_year}} to {{last_year}} · File_4.csv</span></li>
-    <li><a href="#files"><b>The four files</b></a><span>The tables exactly as the notebooks saved them</span></li>
+  <ol class="msgs">
+    <li><a href="#view-i"><small>1 · View (i)</small>Battery range is not the limit</a></li>
+    <li><a href="#view-ii"><small>2 · View (ii)</small>Depot power is the limit</a></li>
+    <li><a href="#msg-pace"><small>3 · The pace</small>{{s1_full_year}} cannot be delivered</a></li>
+    <li><a href="#view-iv"><small>4 · View (iv)</small>{{credible_year}}, with {{slow_year}} as the stop-loss</a></li>
+    <li><a href="#view-iii"><small>5 · View (iii)</small>The method travels</a></li>
   </ol>
 </section>
 
@@ -870,7 +943,12 @@ details.more>p{margin-top:6px}
 </section>
 
 <section class="sec view" id="view-i">
-  <div class="sec-head">
+  <div class="sec-head msg-head bi-show">
+    <p class="eyebrow"><span class="num">1</span>View (i) · the routes · File 2</p>
+    <h2>Battery range is not the limit</h2>
+    <p class="claim">Re-cutting the timetable takes the electric duties short of battery in {{s1_full_year}} from {{short_before}} to {{short_after}}, with {{extra_buses}} spare buses EMT already owns. Each route is coloured by the year it turns electric, or by how it charges.</p>
+  </div>
+  <div class="sec-head story-only">
     <p class="eyebrow">View (i) · File 2</p>
     <h2>EMT routes by electrification year and charging strategy</h2>
     <p>Each line in the year it turns electric under S1, or by how it charges. Hover a line for its row of File 2.</p>
@@ -881,30 +959,52 @@ details.more>p{margin-top:6px}
       <svg class="map" id="v1-map" role="img" aria-label="Map of EMT routes"></svg>
       <div class="legend" id="v1-legend"></div>
     </div>
-    <div class="card"><h3>What the colours say</h3><p class="sub">The plan converts depot by depot, so the colours come in areas: {{first_depot}} first, in {{first_depot_year}}. Opportunity lines ({{opportunity}}) run further than one charge allows.</p><svg class="chart" id="v1-chart" role="img" aria-label="Electric buses by year, S1"></svg><p class="note">Battery-electric buses at year-end under S1, File 4.</p></div>
+    <div class="card bi-show"><h3>Duties short of battery, S1 {{s1_full_year}}</h3><p class="sub">of {{duties_tt}} electric duties on the reference weekday · frozen_results.csv (NB1 re-cut)</p>
+      <ul class="hbars"><li><span>As timetabled</span><i style="--w:100%"></i><b>{{short_before}}</b></li><li class="ok"><span>After the re-cut</span><i style="--w:{{w_short_after}}"></i><b>{{short_after}}</b></li></ul>
+      <p class="note">The re-cut hands trips from a bus that would run out to a spare bus, so every bus finishes its day on a night charge. Lines {{opportunity}} run further than one charge allows and are marked Opportunity.</p>
+    </div>
+    <div class="card story-only"><h3>What the colours say</h3><p class="sub">The plan converts depot by depot, so the colours come in areas: {{first_depot}} first, in {{first_depot_year}}. Opportunity lines ({{opportunity}}) run further than one charge allows.</p><svg class="chart" id="v1-chart" role="img" aria-label="Electric buses by year, S1"></svg><p class="note">Battery-electric buses at year-end under S1, File 4.</p></div>
   </div>
+  <p class="means bi-show"><b>For the plan:</b> buy buses with the brief's standard batteries and re-cut the timetable; range does not set the year.</p>
+  <p class="src-line bi-show">Sources: File_2.csv (the map) · frozen_results.csv (duties short before and after the re-cut)</p>
 </section>
 
 <section class="sec view" id="view-ii">
-  <div class="sec-head">
+  <div class="sec-head msg-head bi-show">
+    <p class="eyebrow"><span class="num">2</span>View (ii) · the depots · File 3</p>
+    <h2>Depot power is the limit</h2>
+    <p class="claim">With charging managed over the night the depots need {{managed_mw}} MW; File 3 connects {{connection_mw}} MW. {{n_critical}} depots fall short: {{critical_list}}.</p>
+  </div>
+  <div class="sec-head story-only">
     <p class="eyebrow">View (ii) · File 3</p>
     <h2>Depots: lines, buses, power, connection and readiness</h2>
     <p>Green = Ready, amber = Upgrade, red = Critical. A solid ring marks a connection evidenced from EMT's contracted power; a dashed ring an estimated one. Hover a depot for the source of its connection value.</p>
   </div>
   <div class="vgrid">
     <div class="card"><svg class="map" id="v2-map" role="img" aria-label="Map of depots and their assigned lines"></svg><div class="legend" id="v2-legend"></div></div>
-    <div class="card"><h3>Managed peak against connection</h3><p class="sub">MW, File 3</p><svg class="chart" id="v2-chart" role="img" aria-label="Managed peak and connection by depot"></svg><div class="tw" id="v2-table"></div></div>
+    <div class="card" id="v2-chart-card"><h3>Managed peak against connection</h3><p class="sub">MW, File 3</p><svg class="chart" id="v2-chart" role="img" aria-label="Managed peak and connection by depot"></svg><div class="legend bi-show" id="v2-chart-legend"></div><div class="tw" id="v2-table"></div></div>
   </div>
+  <p class="means bi-show"><b>For the plan:</b> request the grid first: {{shortfall_mw}} MW more for {{critical_list}}. A connection takes about {{grid_years}} years, so all three requests go in {{first_year}}.</p>
+  <p class="src-line bi-show">Sources: File_3.csv (peaks, connections, readiness, evidence) · solar_study.csv (the shortfall against each depot's connection)</p>
 </section>
 
 <section class="sec view" id="view-iii">
-  <div class="sec-head">
+  <div class="sec-head msg-head bi-show">
+    <p class="eyebrow"><span class="num">5</span>View (iii) · the benchmark · File 1</p>
+    <h2>The method travels</h2>
+    <p class="claim">The method's first step ran on {{peer_run_cities}} from their public timetables alone, so every city is measured the same way as Madrid. Their lessons fit Madrid's plan.</p>
+  </div>
+  <div class="sec-head story-only">
     <p class="eyebrow">View (iii) · File 1</p>
     <h2>Benchmark: Madrid against selected European cities</h2>
     <p>Lines and daily km from each city's timetable with the same method as Madrid; fleets from the operators. Hatched bars rest on a proxy value.</p>
   </div>
-  <div class="card wide"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
-  <div class="cgrid">
+  <div class="v3grid bi-show">
+    <div class="card"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to {{base_year}}, then S0 and S1 (File 4). The other cities at the end of 2025 and their published target year (File 1).</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
+    <div class="card"><h3>The cities side by side</h3><p class="sub">File 1, one row per city · hatched: rests on a proxy value</p><div id="v3-table"></div></div>
+  </div>
+  <div class="card wide story-only"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
+  <div class="cgrid story-only">
     <div class="card"><h3>Zero-emission share of the fleet</h3><p class="sub">%, end 2025</p><svg class="chart" id="v3-share" role="img" aria-label="Zero-emission share by city"></svg></div>
     <div class="card"><h3>Buses in the fleet</h3><p class="sub">end 2025</p><svg class="chart" id="v3-fleet" role="img" aria-label="Fleet by city"></svg></div>
     <div class="card"><h3>Bus km a day</h3><p class="sub">reference weekday timetable</p><svg class="chart" id="v3-km" role="img" aria-label="Daily km by city"></svg></div>
@@ -912,29 +1012,56 @@ details.more>p{margin-top:6px}
     <div class="card"><h3>Grid CO2</h3><p class="sub">g CO2e per kWh</p><svg class="chart" id="v3-grid" role="img" aria-label="Grid CO2 by city"></svg></div>
     <div class="card"><h3>Zero-emission target year</h3><p class="sub">as published by each city</p><div class="tw" id="v3-targets"></div></div>
   </div>
+  <p class="means bi-show"><b>For the plan:</b> secure the grid first, as Helsinki and Paris did; manage charging depot by depot, as Berlin and Paris do; convert one depot at a time, as Brussels does.</p>
+  <p class="src-line bi-show">Sources: File_1.csv (the cities) · File_4.csv and fleet_history.csv (Madrid's path) · nb3_lessons.csv (the lessons)</p>
+</section>
+
+<section class="sec bi-only" id="msg-pace">
+  <div class="sec-head msg-head">
+    <p class="eyebrow"><span class="num">3</span>The pace · roadmap analysis</p>
+    <h2>{{s1_full_year}} cannot be delivered</h2>
+    <p class="claim">S1 needs {{s1_max_buy}} new electric buses in one year; the most EMT has received is {{best_rate}}, in {{best_rate_year}}, and its best gain in zero-emission buses is {{ze_gain}}. The {{credible_year}} path holds {{best_rate}} a year from 2028.</p>
+  </div>
+  <div class="card paceCard"><h3>Electric buses added each year, in place of gas buses</h3><p class="sub">EMT's record to {{base_year}}, then the three paths to {{last_year}}; the dashed line is EMT's best year</p><svg class="chart" id="m3-chart" role="img" aria-label="Electric buses added each year under S1, the 2032 path and S0, against EMT's best year"></svg><div class="legend" id="m3-legend"></div></div>
+  <p class="means"><b>For the plan:</b> the 2028 tender must secure {{best_rate}} electric buses a year. At {{slow_rate}} a year the last gas bus leaves in {{slow_year}}, the stop-loss.</p>
+  <p class="src-line">Sources: fleet_ledger_capex.csv (S0, S1) · path_2032_by_year.csv (the {{credible_year}} path) · fleet_history.csv (EMT's record) · roadmap_assumption_tests.csv (EMT's best year)</p>
 </section>
 
 <section class="sec view" id="view-iv">
-  <div class="sec-head">
+  <div class="sec-head msg-head bi-show">
+    <p class="eyebrow"><span class="num">4</span>View (iv) · the two scenarios · File 4</p>
+    <h2>{{credible_year}}, with {{slow_year}} as the stop-loss: money does not separate the paths</h2>
+    <p class="claim">At the brief's prices S1 invests {{s1_capex}} M EUR over the decade, S0 {{s0_capex}} M EUR and the {{credible_year}} path {{p32_capex}} M EUR: every gas bus is replaced once in ten years on any path. What separates them is what can be delivered.</p>
+  </div>
+  <div class="sec-head story-only">
     <p class="eyebrow">View (iv) · File 4</p>
     <h2>The two scenarios, 2026 to 2035</h2>
     <p>S0, today's pace with the renewal floor (unadjusted, the 2021-2025 pace is {{s0_pace_unadj}} zero-emission buses a year; the adjustment adds EMT's budgeted {{s0_2026}} and {{s0_2027}} buses in 2026 and 2027 and replaces every gas bus at the end of its life with an electric one), against S1, fully zero-emission by 2030. Over the decade S1 invests {{s1_capex}} M EUR ({{mc_capex_low}} to {{mc_capex_high}} in 1,000 random draws) against {{s0_capex}} M EUR and avoids {{s1_avoided}} t CO2e against {{s0_avoided}} t. At the brief's flat prices the money is about the same, but the costs of going faster that are not priced fall mostly on S1, and S1 needs {{s1_max_buy}} new buses in one year against EMT's best year of {{best_rate}}. We recommend {{credible_year}} because it can be delivered.</p>
     <p><b>{{answer}}</b></p>
   </div>
-  <div class="cgrid">
+  <div class="v4grid bi-show">
+    <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share-bi" role="img" aria-label="Zero-emission share by year, S0, S1 and the 2032 path"></svg></div>
+    <div class="card"><h3>Investment</h3><p class="sub">M EUR a year</p><svg class="chart" id="v4-capex-bi" role="img" aria-label="Investment by year, S0, S1 and the 2032 path"></svg></div>
+    <div class="card"><h3>Fleet CO2</h3><p class="sub">t CO2e a year</p><svg class="chart" id="v4-co2-bi" role="img" aria-label="CO2 by year"></svg></div>
+    <div class="card"><h3>CO2 avoided</h3><p class="sub">t CO2e a year, against the fleet of 2025</p><svg class="chart" id="v4-av-bi" role="img" aria-label="CO2 avoided by year"></svg></div>
+  </div>
+  <div class="legend bi-show" id="v4-legend-bi"></div>
+  <p class="means bi-show">{{answer}}</p>
+  <p class="src-line bi-show">Sources: File_4.csv (S0 and S1, all four charts) · path_2032_by_year.csv (the {{credible_year}} line on the share and investment charts: our recommendation, roadmap analysis, not File 4)</p>
+  <div class="cgrid story-only">
     <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share" role="img" aria-label="Zero-emission share by year"></svg></div>
     <div class="card"><h3>Investment</h3><p class="sub">M EUR a year</p><svg class="chart" id="v4-capex" role="img" aria-label="Investment by year"></svg></div>
     <div class="card"><h3>Fleet CO2</h3><p class="sub">t CO2e a year</p><svg class="chart" id="v4-co2" role="img" aria-label="CO2 by year"></svg></div>
     <div class="card"><h3>CO2 avoided</h3><p class="sub">t CO2e a year, against the fleet of 2025</p><svg class="chart" id="v4-av" role="img" aria-label="CO2 avoided by year"></svg></div>
   </div>
-  <div class="legend" id="v4-legend"></div>
+  <div class="legend story-only" id="v4-legend"></div>
 </section>
 
 <section class="sec" id="files">
   <div class="sec-head">
     <p class="eyebrow">The four files</p>
     <h2>Every value on this page comes from these files</h2>
-    <p>The four files exactly as the notebooks saved them.<span class="story-only"> The simulation adds the day replay of NB4, a modelled supplement that never changes the files.</span></p>
+    <p>The four files exactly as the notebooks saved them.<span class="bi-show"> Click a file to open it. The {{credible_year}} path, the buses added each year and EMT's record come from the analysis tables named under each chart.</span><span class="story-only"> The simulation adds the day replay of NB4, a modelled supplement that never changes the files.</span></p>
   </div>
   <details open><summary>File_1.csv · benchmark</summary><div class="tw" id="t1"></div></details>
   <details><summary>File_2.csv · lines</summary><div class="tw" id="t2"></div></details>
@@ -955,7 +1082,7 @@ details.more>p{margin-top:6px}
 // A part opened alone (see the script in the head) gets a way back to the whole story.
 const FOCUS = document.documentElement.getAttribute('data-focus');
 if (FOCUS && document.getElementById(FOCUS)) {
-  const back = document.createElement('a'); back.className = 'whole'; back.href = location.pathname; back.textContent = document.body.classList.contains('bi') ? 'Show all four views' : 'Show the whole story';
+  const back = document.createElement('a'); back.className = 'whole'; back.href = location.pathname; back.textContent = document.body.classList.contains('bi') ? 'Show the whole page' : 'Show the whole story';
   back.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(null, '', location.pathname); location.reload(); });
   document.body.appendChild(back);
 }
@@ -972,7 +1099,7 @@ const READY = { Ready: COL.ok, Upgrade: COL.warn, Critical: COL.bad };
 const DEPOT_COL = ['#2a78d6', '#139a6c', '#e0622b', '#7d55c7', '#c2457a'];
 const YEAR_COL = ['#08306b', '#0d47a1', '#1565c0', '#1e88e5', '#42a5f5', '#90caf9'];
 const STRAT_COL = { Depot: COL.depots, Opportunity: COL.lines, Not_feasible: COL.bad };
-const S0C = '#8a96a3', S1C = COL.plan;
+const S0C = '#8a96a3', S1C = COL.plan, GO = '#1F8A4C';
 const PEER_COL = ['#7d55c7', '#c2457a', '#2a78d6', '#0f9fa8'];
 
 // ------------------------------------------------------------------ tooltip
@@ -1060,13 +1187,14 @@ function seriesChart(svg, series, o) {
   const xs = YEARS, ymax = o.ymax || niceMax(Math.max.apply(null, series.flatMap((s) => s.v)));
   axes(svg, W, H, m, ymax, o.fmtY || ((v) => num(v)), xs);
   const cw = (W - m.l - m.r) / xs.length, Y = (v) => H - m.b - (H - m.t - m.b) * v / ymax;
+  const nb = series.filter((s) => !s.line).length || 1;
   series.forEach((s, si) => {
-    if (o.bars) {
-      const bw = cw * 0.8 / series.length;
+    if (o.bars && !s.line) {
+      const bw = cw * 0.8 / nb;
       s.v.forEach((v, i) => { const r = sv('rect', { x: m.l + cw * i + cw * 0.1 + bw * si, y: Y(v), width: bw - 1, height: H - m.b - Y(v), fill: s.c }, svg); r.addEventListener('mousemove', (e) => showTip(e, [s.name + ' · ' + xs[i], num(v, o.d) + (o.unit || '')])); r.addEventListener('mouseleave', hideTip); });
     } else {
       let d = ''; s.v.forEach((v, i) => { d += (i ? 'L' : 'M') + (m.l + cw * (i + 0.5)).toFixed(1) + ' ' + Y(v).toFixed(1); });
-      sv('path', { d: d, fill: 'none', stroke: s.c, 'stroke-width': 2.6 }, svg);
+      sv('path', { d: d, fill: 'none', stroke: s.c, 'stroke-width': s.width || 2.6, 'stroke-dasharray': s.dash || 'none', 'stroke-linejoin': s.width ? 'round' : 'miter' }, svg);
       s.v.forEach((v, i) => { const c = sv('circle', { cx: m.l + cw * (i + 0.5), cy: Y(v), r: 3.5, fill: s.c }, svg); c.addEventListener('mousemove', (e) => showTip(e, [s.name + ' · ' + xs[i], num(v, o.d) + (o.unit || '')])); c.addEventListener('mouseleave', hideTip); });
     }
   });
@@ -1102,7 +1230,8 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ view (ii): depots
 (function viewTwo() {
-  const m = netMap($('#v2-map'), { w: 900, h: 620, width: 1.4, opacity: 0.75, colour: (l) => depotColour[l.depot_name] || COL.cng, tip: (l) => ['Line ' + l.line_id + ' ' + l.name, 'Assigned to ' + l.depot_name] });
+  const BIP = document.body.classList.contains('bi');
+  const m = netMap($('#v2-map'), { w: BIP ? 700 : 900, h: BIP ? 560 : 620, width: 1.4, opacity: 0.75, colour: (l) => depotColour[l.depot_name] || COL.cng, tip: (l) => ['Line ' + l.line_id + ' ' + l.name, 'Assigned to ' + l.depot_name] });
   DEP.forEach((d) => {
     const r = d.row, x = m.X(d.x), y = m.Y(d.y), g = depotMark(m.g, x, y, r, 9, { ring: true });
     const right = d.right, tx = right ? x + 26 : x - 26, anchor = right ? 'start' : 'end';
@@ -1114,7 +1243,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   });
   legend($('#v2-legend'), [{ c: COL.ok, t: 'Ready', pt: true }, { c: COL.warn, t: 'Upgrade', pt: true }, { c: COL.bad, t: 'Critical', pt: true }, { c: COL.ink, t: 'Evidenced connection (solid ring)', pt: true }, { c: COL.ink, t: 'Estimated connection (dashed ring)', pt: true, dash: true }]);
   const svg = $('#v2-chart'), W = 420, rowH = 46, lab = 96; svg.setAttribute('viewBox', '0 0 ' + W + ' ' + (F3.length * rowH + 10)); svg.textContent = '';
-  const max = Math.max.apply(null, F3.flatMap((d) => [d.peak_mw_managed, d.connection_mw_estimate])), bw = W - lab - 60;
+  const max = Math.max.apply(null, F3.flatMap((d) => [d.peak_mw_managed, d.connection_mw_estimate])), bw = W - lab - (BIP ? 118 : 60);
   F3.forEach((d, i) => {
     const y = i * rowH + 6;
     sv('text', { x: lab - 8, y: y + 14, 'text-anchor': 'end', class: 'lbl' }, svg, d.depot_name);
@@ -1123,6 +1252,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
     sv('rect', { x: lab, y: y + 22, width: d.connection_mw_estimate / max * bw, height: 10, fill: 'none', stroke: COL.ink, 'stroke-dasharray': d.connection_evidence === 'Evidenced' ? 'none' : '4 3', rx: 2 }, svg);
     sv('text', { x: lab + d.connection_mw_estimate / max * bw + 5, y: y + 31, class: 'val' }, svg, num(d.connection_mw_estimate, 2) + ' connection');
   });
+  legend($('#v2-chart-legend'), [{ c: COL.ok, t: 'Managed peak: Ready' }, { c: COL.warn, t: 'Upgrade' }, { c: COL.bad, t: 'Critical' }, { c: COL.ink, t: 'Outline: connection, solid = evidenced' }, { c: COL.ink, t: 'dashed = estimated', dash: true }]);
   tableInto($('#v2-table'), F3, ['depot_name', 'n_lines_assigned', 'buses_assigned', 'peak_mw_managed', 'connection_mw_estimate', 'connection_evidence', 'readiness_status', 'conversion_year']);
 })();
 
@@ -1137,6 +1267,24 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   tableInto($('#v3-targets'), F1, ['city', 'ze_target_year', 'fleet_data_year', 'charging_model']);
   transitionChart($('#v3-trans'), { w: 1100, h: 360 });
   legend($('#v3-trans-legend'), transLegend());
+  if (!document.body.classList.contains('bi')) return;
+  transitionChart($('#v3-trans-bi'), { w: 760, h: 420, fs: 13 });
+  legend($('#v3-trans-bi-legend'), transLegend());
+  // the six small bar charts as one table: every value a cell of File 1, a proxy value hatched
+  const cols = [['city', 'City'], ['ze_share_pct', 'Zero-emission share, %', 1, ['ze_fleet', 'fleet_total']], ['fleet_total', 'Buses', 0], ['daily_bus_km', 'Bus km a day', 0], ['energy_full_bev_mwh_day', 'MWh a day, all electric', 1], ['grid_co2_g_kwh', 'Grid g CO2e per kWh', 1], ['ze_target_year', 'Target year']];
+  const t = el('table', 'bench'), hr = el('tr');
+  cols.forEach((c) => hr.append(el('th', null, c[1])));
+  const th = el('thead'); th.append(hr); t.append(th);
+  const tb = el('tbody');
+  F1.forEach((r) => {
+    const tr = el('tr', r.city === 'Madrid' ? 'mad' : null);
+    cols.forEach((c) => {
+      const v = r[c[0]], px = c[0] !== 'city' && (c[3] || [c[0]]).some((k) => isProxy(r.city, k));
+      tr.append(el('td', px ? 'px' : null, c[0] === 'city' ? v : c[0] === 'ze_target_year' ? (v ? String(v) : 'none') : num(v, c[2])));
+    });
+    tb.append(tr);
+  });
+  t.append(tb); $('#v3-table').append(t);
 })();
 
 // ------------------------------------------------------------------ view (iv): scenarios
@@ -1147,6 +1295,44 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
   seriesChart($('#v4-co2'), two('co2_t'), { unit: ' t', fmtY: (v) => num(v / 1000) + 'k' });
   seriesChart($('#v4-av'), two('co2_avoided_t'), { bars: true, unit: ' t', fmtY: (v) => num(v / 1000) + 'k' });
   legend($('#v4-legend'), [{ c: S0C, t: 'S0 · today\'s pace with the renewal floor' }, { c: S1C, t: 'S1 · 100 % by 2030' }]);
+  if (!document.body.classList.contains('bi')) return;
+  // the 2032 path is roadmap analysis (path_2032_by_year.csv), drawn beside File 4's two scenarios, never as a third scenario of it
+  const P32 = PACK.path32 || [], p32 = (key) => YEARS.map((y) => { const r = P32.find((q) => q.year === y); return r ? r[key] : null; });
+  const P32N = 'Our recommendation · roadmap analysis, not File 4', o4 = { w: 330, h: 236 };
+  seriesChart($('#v4-share-bi'), two('ze_share_pct').concat([{ name: P32N, c: GO, v: p32('ze_share_pct'), line: true, width: 3.2 }]), Object.assign({ ymax: 100, unit: ' %', d: 1, fmtY: (v) => num(v) + ' %' }, o4));
+  seriesChart($('#v4-capex-bi'), two('capex_meur').concat([{ name: P32N, c: GO, v: p32('capex_meur'), line: true, width: 3.2 }]), Object.assign({ bars: true, unit: ' M EUR', d: 1 }, o4));
+  seriesChart($('#v4-co2-bi'), two('co2_t'), Object.assign({ unit: ' t', fmtY: (v) => num(v / 1000) + 'k' }, o4));
+  seriesChart($('#v4-av-bi'), two('co2_avoided_t'), Object.assign({ bars: true, unit: ' t', fmtY: (v) => num(v / 1000) + 'k' }, o4));
+  legend($('#v4-legend-bi'), [{ c: S0C, t: 'S0 · today\'s pace with the renewal floor (File 4)' }, { c: S1C, t: 'S1 · 100 % by 2030 (File 4)' }, { c: GO, t: '{{credible_year}} path · our recommendation · roadmap analysis, not File 4 (share and investment)' }]);
+})();
+
+// ------------------------------------------------------------------ message 3: the pace, against EMT's best year
+(function pace() {
+  if (!document.body.classList.contains('bi')) return;
+  const svg = $('#m3-chart'), PC = PACK.pace, hist = (PACK.hist || []).filter((r) => r.ze_net_added != null);
+  const xs = hist.map((r) => r.year).concat(YEARS), W = 1100, H = 380, m = { l: 52, r: 150, t: 14, b: 28 };
+  const led = (s) => YEARS.map((y) => { const r = PC.ledger.find((q) => q.scenario === s && q.year === y); return r ? r.ze_added : null; });
+  const p32 = YEARS.map((y) => { const r = (PACK.path32 || []).find((q) => q.year === y); return r ? r.ze_added : null; });
+  const series = [{ name: 'S1 · 100 % by 2030 (fleet_ledger_capex.csv)', c: S1C, v: led(1) }, { name: '{{credible_year}} path · our recommendation (path_2032_by_year.csv)', c: GO, v: p32, w: 3.4 }, { name: 'S0 · today\'s pace with the renewal floor (fleet_ledger_capex.csv)', c: S0C, v: led(0), dash: '6 4' }];
+  const ymax = niceMax(Math.max.apply(null, series.flatMap((s) => s.v).concat([PC.best_rate])));
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.textContent = '';
+  const cw = (W - m.l - m.r) / xs.length, X = (i) => m.l + cw * (i + 0.5), Y = (v) => H - m.b - (H - m.t - m.b) * v / ymax;
+  for (let i = 0; i <= 4; i++) { const v = ymax * i / 4; sv('line', { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: '#E4DED2' }, svg); sv('text', { x: m.l - 8, y: Y(v), 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-size': 12.5 }, svg, num(v)); }
+  xs.forEach((x, i) => sv('text', { x: X(i), y: H - m.b + 18, 'text-anchor': 'middle', 'font-size': 12.5 }, svg, String(x)));
+  const tipOn = (n, parts) => { n.addEventListener('mousemove', (e) => showTip(e, parts)); n.addEventListener('mouseleave', hideTip); };
+  hist.forEach((r, i) => tipOn(sv('rect', { x: X(i) - cw * 0.3, y: Y(r.ze_net_added), width: cw * 0.6, height: H - m.b - Y(r.ze_net_added), rx: 2, fill: '#B9B09E' }, svg), ['EMT · ' + r.year, num(r.ze_net_added) + ' zero-emission buses gained, net (fleet_history.csv)']));
+  const off = hist.length;
+  series.forEach((s) => {
+    let d = ''; s.v.forEach((v, i) => { d += (i ? 'L' : 'M') + X(off + i).toFixed(1) + ' ' + Y(v).toFixed(1); });
+    sv('path', { d: d, fill: 'none', stroke: s.c, 'stroke-width': s.w || 2.8, 'stroke-dasharray': s.dash || 'none', 'stroke-linejoin': 'round' }, svg);
+    s.v.forEach((v, i) => tipOn(sv('circle', { cx: X(off + i), cy: Y(v), r: 4, fill: s.c, stroke: '#fff', 'stroke-width': 1 }, svg), [s.name + ' · ' + YEARS[i], num(v) + ' electric buses added in place of gas buses']));
+  });
+  sv('line', { x1: m.l, x2: W - m.r, y1: Y(PC.best_rate), y2: Y(PC.best_rate), stroke: COL.ink, 'stroke-width': 1.6, 'stroke-dasharray': '7 5' }, svg);
+  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) - 8, 'font-size': 13, 'font-weight': 700, fill: COL.ink }, svg, "EMT's best year");
+  sv('text', { x: W - m.r + 8, y: Y(PC.best_rate) + 10, 'font-size': 13, fill: COL.ink }, svg, num(PC.best_rate) + ' buses, ' + PC.best_rate_year);
+  const top = series[0].v.indexOf(Math.max.apply(null, series[0].v));
+  sv('text', { x: X(off + top) + 10, y: Y(series[0].v[top]) - 6, 'font-size': 13, 'font-weight': 700, fill: S1C }, svg, num(series[0].v[top]) + ' in ' + YEARS[top]);
+  legend($('#m3-legend'), [{ c: '#B9B09E', t: 'EMT\'s record: zero-emission buses gained, net (fleet_history.csv)' }].concat(series.map((s) => ({ c: s.c, t: s.name, dash: !!s.dash }))).concat([{ c: COL.ink, t: 'EMT\'s best year (roadmap_assumption_tests.csv)', dash: true }]));
 })();
 
 // ------------------------------------------------------------------ the four files as tables
@@ -1907,6 +2093,8 @@ $('#v-next').addEventListener('click', next);
 $('#v-prev').addEventListener('click', () => jump(V.i - 1));
 $('#poster').addEventListener('click', next);
 $('#v-explore').addEventListener('click', () => setExplore(!stage.classList.contains('explore')));
+// the BI page keeps year, play, scenario and lens in view; the rest opens with More controls (D-077)
+$('#s-more').addEventListener('click', (e) => { const on = !stage.classList.contains('more'); stage.classList.toggle('more', on); e.target.setAttribute('aria-expanded', String(on)); e.target.textContent = on ? 'Fewer controls' : 'More controls'; });
 $('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('appendix-top').scrollIntoView({ behavior: 'smooth' }); });
 $('#s-yr').min = YEARS[0]; $('#s-yr').max = LASTY;
 $('#s-hour').addEventListener('input', (e) => setHour(+e.target.value));
@@ -2049,7 +2237,7 @@ requestAnimationFrame(frame);
 <script>
 // the appendix reads as context: a long paragraph is folded behind "The detail" (layout only)
 document.querySelectorAll('body > section:not(#stage) p').forEach(function (p) {
-  if (p.closest('details') || p.classList.contains('lede') || p.classList.contains('feeds') || p.textContent.length < 300) return;
+  if (p.closest('details') || p.classList.contains('lede') || p.classList.contains('feeds') || p.matches('.claim,.means,.ans-line,.ans-how') || p.textContent.length < 300) return;
   var d = document.createElement('details'), sm = document.createElement('summary');
   d.className = 'more'; sm.textContent = 'The detail'; p.replaceWith(d); d.append(sm, p);
 });

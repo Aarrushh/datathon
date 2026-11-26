@@ -6,8 +6,9 @@ and in 2035 by day and by night, and the brief's four required views.
 
 Files looked for in pipeline/output/ (name patterns, the first in name order):
     PAGE      *story*.html, Madrid_*.html   the story page (task T-028)
-    BI PAGE   EMT_BI_*.html                 the BI page (tasks T-047, T-050): its simulation under each
-                                            lens of the brief's views, and the views (i) to (iv)
+    BI PAGE   EMT_BI_*.html                 the BI page (tasks T-047, T-050, T-057): its answer bar, its
+                                            five messages (views (i), (ii), (iv), (iii) and the pace), and
+                                            its simulation under each lens of the brief's views
 
 What the page must offer (the contract this check reads):
     an element with each id in PARTS: the opening outline and title, the four topics, how the
@@ -70,12 +71,16 @@ SHOTS = {
 # the four views as charts below it
 BI_PAGE = ("EMT_BI_*.html",)
 BI_LENSES = ("live", "year", "strategy", "depots", "cities")
+BI_PARTS = ("answer", "msg-pace")
 BI_SHOTS = {
     **{
         f"bi-{lens}": f"stage&lens={lens}&level=city&year=2030&hour={DAY_HOUR:02d}"
         for lens in BI_LENSES
     },
     **{f"bi-{part}": part for part in PARTS if part.startswith("view-")},
+    # the answer bar and the message with no view of its own (T-057, D-077): with views (i), (ii), (iv)
+    # and (iii) above, a picture of each of the five messages
+    **{f"bi-{part}": part for part in BI_PARTS},
 }
 WINDOW = "1440,900"
 WAIT_MS = 8000
@@ -126,6 +131,12 @@ def main() -> None:
         finish()
     bi_page = need_match(OUTPUT, BI_PAGE, "the BI page (tasks T-047, T-050)")
     bi_html = bi_page.read_text(encoding="utf-8", errors="replace")
+    absent_bi = [p for p in BI_PARTS if f'id="{p}"' not in bi_html]
+    check(
+        "the BI page marks its answer bar and its pace message",
+        not absent_bi,
+        f"no element with id: {absent_bi}" if absent_bi else ", ".join(BI_PARTS),
+    )
     check(
         "the BI page offers every lens of the views on its simulation",
         all(f'data-lens="{lens}"' in bi_html for lens in BI_LENSES),
