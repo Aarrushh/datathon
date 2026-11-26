@@ -15,6 +15,7 @@ Run: pipeline/.venv/Scripts/python.exe -I pipeline/deliverables/pitch/build_deck
 """
 
 import ast
+import re
 import sys
 from pathlib import Path
 
@@ -40,6 +41,7 @@ recipe = read_table(HANDOFF / "recipe.csv")
 night_charge = read_table(HANDOFF / "peer_run_night_charge.csv")
 register = read_table(ROOT / "pipeline" / "register" / "assumptions_register.csv")
 asked_table = read_table(HANDOFF / "client_questions.csv")
+depots_model = read_table(HANDOFF / "depots_model.csv")
 
 
 def one(frame, what):
@@ -143,10 +145,37 @@ def a(item, path="all", d=0):
 
 
 mid_year = int(p_32["highest_year"])
+# where the delivery rate comes from (D-073), in the register's own words
+best_rate_year = re.search(
+    r"best year in the register, ((?:19|20)\d\d)",
+    one(
+        register[
+            register["variable"] == "delivery capacity for the earliest credible year"
+        ],
+        "the delivery capacity row of the register",
+    )["value_or_range"],
+).group(1)
+# the connection readings of NB2a (the main one and six alternatives), and the depots Critical in all
+READINGS = [
+    c
+    for c in depots_model.columns
+    if c.startswith("readiness_")
+    and c not in ("readiness_nearest", "readiness_four_sites", "readiness_opp_adjusted")
+]
+always_critical = ", ".join(
+    depots_model.loc[(depots_model[READINGS] == "Critical").all(axis=1), "depot_name"]
+)
+n_readings = n0(len(READINGS))
 slow_rate = max(
     int(k.split("_")[4])
     for k, _ in ASKED
     if k.startswith("last_cng_year_at_") and asked(k) == emt_target
+)
+# the answer as a target with a stop-loss, in the same words as the report, the story page and the BI page (D-076)
+ANSWER = (
+    f"Our answer: 100 % zero-emission by {credible_year}; if the 2028-2031 electric-bus orders (about {best_rate} a year)"
+    " or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027,"
+    f" EMT moves to {emt_target} at {slow_rate} buses a year."
 )
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
@@ -177,13 +206,13 @@ parts = [
         ),
         say=[
             "This is one bus in Madrid, driving its real timetable.",
-            f"EMT, the city's bus company, runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots, and most burn gas.",
+            f"EMT runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots, and most burn gas.",
             f"Can every one be zero-emission by {s1_year}?",
-            f"We compared three paths: finishing in {s1_year}, finishing in {credible_year}, and keeping the pace of the last five years, which finishes in {last_year}.",
-            f"All three cost about {n0(p_32['capex_meur'])} million euros, because every gas bus has to be replaced once in the next ten years on any path.",
-            "So money does not decide. CO2 does: the sooner the gas buses go, the more is avoided.",
-            f"But {s1_year} cannot be delivered. It needs {most_in_a_year} new buses in one year, and the most EMT has ever received in a year is {best_rate}.",
-            f"At {best_rate} a year, the last gas bus leaves in {credible_year}. That is our recommendation.",
+            f"We compared three paths: finishing in {s1_year}, in {credible_year}, or at today's pace in {last_year}.",
+            f"At the brief's prices all three cost about {n0(p_32['capex_meur'])} million euros, because every gas bus is replaced once in ten years on any path.",
+            f"So money does not decide, though {s1_year} avoids the most CO2; and the unpriced costs of going faster fall mostly on {s1_year}.",
+            f"And {s1_year} cannot be delivered: it needs {most_in_a_year} new buses in a year against EMT's best of {best_rate}, grid power at {n_critical} depots by 2028, and La Elipa by mid-2029.",
+            ANSWER,
         ],
     ),
     dict(
@@ -196,10 +225,10 @@ parts = [
             f"which uses {reserve} reserve buses EMT already owns. The page shows the km of the bus on screen against its range."
         ),
         say=[
-            "The first worry with electric buses is range, so we followed every bus through a normal weekday of EMT's timetable.",
+            "The first worry is range, so we followed every bus through a normal weekday.",
             f"This one has more kilometres to drive than its battery allows, so in the evening it stops. {short_before} of {duties_tt} electric buses would do the same.",
-            "The fix is not a bigger battery. It is to rearrange the timetable so that a spare bus takes over some of the trips.",
-            f"EMT already owns the {reserve} spare buses this needs, and then no bus runs out. On a normal day, range is not the problem.",
+            "The fix is not a bigger battery: a spare bus takes over some of its trips.",
+            f"EMT already owns the {reserve} spare buses this needs. Range is not the problem.",
         ],
     ),
     dict(
@@ -216,8 +245,8 @@ parts = [
             f"Today the depots are connected for {contracted} megawatts.",
             f"If every bus began charging the moment it got home, they would need {unmanaged}.",
             f"Software that spreads the charging across the night brings that down to {managed}.",
-            f"Even so, {n_critical} depots fall short: {critical}.",
-            f"They need {grid_mw} megawatts more. That costs only {n1(p_32['grid_meur'])} million euros, but a grid connection takes years, so it must be requested first.",
+            f"Even so, {n_critical} depots fall short: {critical}. {always_critical} falls short under all {n_readings} connection readings we tested.",
+            f"They need {grid_mw} megawatts more: only {n1(p_32['grid_meur'])} million euros, but years to connect, so request it first.",
         ],
     ),
     dict(
@@ -232,7 +261,8 @@ parts = [
         say=[
             f"The plan converts one depot at a time, from {path_first.rsplit(' ', 1)[0]} in {path_first.rsplit(' ', 1)[1]} to {path_last.rsplit(' ', 1)[0]} in {path_last.rsplit(' ', 1)[1]}.",
             "No depot gets its buses before its grid connection is live, and no bus leaves service during the works.",
-            f"Each year EMT replaces {best_rate} gas buses, a pace it has managed.",
+            f"Each year EMT replaces {best_rate} gas buses, its best year for all buses, in {best_rate_year}; the 2028 tender must show makers can deliver that many electric ones.",
+            f"Ours is below EMT's own {a('emt_own_cost_estimate_meur')} million because it leaves out VAT, escalation, contingency and unpriced costs of going faster.",
         ],
     ),
     dict(
@@ -252,10 +282,10 @@ parts = [
         ),
         say=[
             f"The plan costs {n0(p_32['capex_meur'])} million euros over ten years.",
-            f"About half, {a('renewal_anyway_meur', P32)} million, EMT would spend anyway, because its old gas buses must be replaced with something.",
+            f"About half, {a('renewal_anyway_meur', P32)} million, EMT would spend anyway on replacing old gas buses.",
             f"The other half, {a('borrowed_extra_meur', P32)} million, is the extra cost of choosing electric, and we propose that EMT borrows it.",
-            f"Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about {a('saving_meur_a_year', P32)} million euros a year in energy and maintenance.",
-            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the City Council and the regional transport authority. That is about {a('city_cent_per_trip', P32, 1)} cents per bus trip.",
+            f"Cheaper running repays part of it: about {a('saving_meur_a_year', P32)} million euros a year.",
+            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the city and the transport authority: {a('city_cent_per_trip', P32, 1)} cents per trip.",
         ],
     ),
     dict(
@@ -274,13 +304,13 @@ parts = [
             f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€."
         ),
         say=[
-            f"How sure are we? These numbers rest on {n0(len(register))} assumptions, such as which day represents the year, how much power each depot has, and how long a bus lasts.",
+            f"These numbers rest on {n0(len(register))} assumptions, such as how much power each depot has and how long a bus lasts.",
             "We wrote them all down and tested them. Three were wrong.",
-            "We had ignored the drive between the depot and the line. Counting it made more buses run out, which is why we rearranged the timetable.",
-            "We had assumed solar panels on the depot roofs could supply the missing power. They cannot, which is why the grid request stays.",
+            "We had ignored the drive to the depot; counting it is why we rearranged the timetable.",
+            "We had assumed rooftop solar could supply the missing power; it cannot, so the grid request stays.",
             "And one line's bus size came from Wikipedia, so we treat that line as uncertain.",
-            f"We also tested a very hot day: air conditioning uses about {a('hot_day_range_loss_pct')} % of the battery, so {a('duties_short', 'hot day')} of {a('duties')} buses would need a recharge at midday.",
-            f"The assumption that matters most is bus life. We assumed {n0(life_used['life_years'])} years; if EMT keeps buses {n0(life_long['life_years'])} years, going slowly becomes cheaper.",
+            f"On a very hot day, air conditioning uses about {a('hot_day_range_loss_pct')} % of the battery: {a('duties_short', 'hot day')} of {a('duties')} buses need a midday recharge.",
+            f"Bus life matters most: we assumed {n0(life_used['life_years'])} years; at {n0(life_long['life_years'])}, going slowly becomes cheaper.",
         ],
     ),
     dict(
@@ -295,6 +325,8 @@ parts = [
         say=[
             "The same method works for other cities.",
             f"We ran its first step on {peer_names}, using only their public timetables.",
+            "Their lessons fit Madrid: grid first, charging managed depot by depot, one depot at a time.",
+            f"And be wary of {s1_year}: Berlin's {s1_year} target slipped to 2035.",
         ],
     ),
     dict(
@@ -311,7 +343,7 @@ parts = [
             f"Launch a tender for {best_rate} electric buses a year.",
             "Switch on the charging software at the first converted depot.",
             f"Rearrange the timetable with the {reserve} spare buses.",
-            "And open loan talks, with the City Council and the transport authority at the table.",
+            "And open loan talks with the city and the transport authority.",
             f"Then Madrid's last gas bus leaves in {credible_year}.",
         ],
     ),

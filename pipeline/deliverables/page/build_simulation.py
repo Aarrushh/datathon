@@ -250,6 +250,42 @@ for r in table(HAND / "file1_field_evidence.csv"):
             proxy_fields[r["city"]].append(one.strip())
 
 depots_model = {r["depot_name"]: r for r in table(HAND / "depots_model.csv")}
+# the connection readings of NB2a (the main one and the six alternatives) and the depots Critical in every one (D-073)
+READINGS = ["readiness_status"] + [
+    c
+    for c in next(iter(depots_model.values()))
+    if c.startswith("readiness_")
+    and c
+    not in (
+        "readiness_status",
+        "readiness_nearest",
+        "readiness_four_sites",
+        "readiness_opp_adjusted",
+    )
+]
+always_critical = [
+    name
+    for name, r in depots_model.items()
+    if all(r[c] == "Critical" for c in READINGS)
+]
+# where the delivery rate comes from (D-073): EMT's best year for all buses, in the register's own words,
+# and its largest yearly net gain in zero-emission buses
+delivery_row = next(
+    r
+    for r in table(PIPE / "register" / "assumptions_register.csv")
+    if r["variable"] == "delivery capacity for the earliest credible year"
+)
+best_rate_year = re.search(
+    r"best year in the register, ((?:19|20)\d\d)", delivery_row["value_or_range"]
+).group(1)
+ze_gain_row = max(
+    (
+        r
+        for r in table(HAND / "fleet_history.csv")
+        if r["ze_net_added"] is not None and r["ze_net_added"] == r["ze_net_added"]
+    ),
+    key=lambda r: r["ze_net_added"],
+)
 ranking = {r["ranking"]: r for r in table(HAND / "ranking_comparison.csv")}
 recut = {
     f"{r['scenario']}-{r['year']}": {
@@ -722,6 +758,11 @@ TEXT = {
     "scf_meur": fmt(asked("social_climate_fleets_meur")),
     "blackout_trips": fmt(asked("emt_passengers_blackout_day_m")),
     "slow_rate": fmt(SLOW_RATE),
+    "best_rate_year": best_rate_year,
+    "ze_gain": fmt(ze_gain_row["ze_net_added"]),
+    "ze_gain_year": str(int(ze_gain_row["year"])),
+    "n_readings": fmt(len(READINGS)),
+    "always_critical": ", ".join(always_critical),
     "slow_year": str(int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))),
     "w_s0_kt": width(path_s0["co2_avoided_t"], path_s1["co2_avoided_t"]),
     "w_p32_kt": width(path_ours["co2_avoided_t"], path_s1["co2_avoided_t"]),

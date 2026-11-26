@@ -381,10 +381,10 @@ details.more>p{margin-top:6px}
       <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs 2,210 of them, on 234 lines, from 5 depots. Most burn gas.</p>
       <p class="beat">Can every one be zero-emission by 2030?</p>
       <p class="beat">We compared three paths: finish in 2030, finish in 2032, or keep today's pace and finish in 2035.</p>
-      <p class="beat">All three cost about 1,500 M EUR: every gas bus has to be replaced once in ten years on any path.</p>
-      <p class="beat">So money does not decide. CO2 does: the sooner the gas buses go, the more is avoided.</p>
-      <p class="beat">But 2030 cannot be delivered: it needs 483 new buses in one year, and the most EMT has received is 382.</p>
-      <p class="beat">At 382 a year, the last gas bus leaves in 2032. That is our recommendation.</p>
+      <p class="beat">At the brief's prices all three cost about 1,500 M EUR: every gas bus has to be replaced once in ten years on any path.</p>
+      <p class="beat">So at those prices money does not decide, and 2030 avoids the most CO2. But the costs of going faster that nobody has priced fall mostly on 2030.</p>
+      <p class="beat">And 2030 cannot be delivered. It would need three things: 483 new buses in one year, when the most EMT has received is 382; more grid power at 3 depots by 2028; and La Elipa open before mid-2029.</p>
+      <p class="beat">Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
       <ul class="bars">
         <li data-b="6" data-u="6" style="--w:100%"><span>2030<b>843 kt of CO2 avoided</b></span><i></i></li>
         <li data-b="6" data-u="6" style="--w:89%"><span>2032<b>746 kt</b></span><i></i></li>
@@ -411,7 +411,7 @@ details.more>p{margin-top:6px}
       <p class="beat">Today the depots are connected for 30.9 MW.</p>
       <p class="beat" data-power="all">If every bus began charging the moment it got home, they would need 200 MW.</p>
       <p class="beat" data-power="managed">Software that spreads the charging across the night brings that down to 71 MW.</p>
-      <p class="beat">Even so, 3 depots fall short: Fuencarral, Entrevías, Sanchinarro.</p>
+      <p class="beat">Even so, 3 depots fall short: Fuencarral, Entrevías, Sanchinarro. Fuencarral falls short under every one of the 7 connection readings we tested.</p>
       <p class="beat" data-power="after">They need 25.6 MW more. It costs only 3.8 M EUR, but a grid connection takes years: request it first.</p>
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots; La Elipa's connection is its planned substation · charging from 23:00 to 06:00 on 100 kW chargers · Fuencarral, Entrevías, Sanchinarro</p>
     </article>
@@ -420,7 +420,8 @@ details.more>p{margin-top:6px}
       <h2>In what order, and when?</h2>
       <p class="beat">The plan converts one depot at a time, from Carabanchel in 2027 to La Elipa in 2032.</p>
       <p class="beat">No depot gets its buses before its grid connection is live, and no bus leaves service during the works.</p>
-      <p class="beat" data-year="2032" data-hour="12" data-play="day">Each year EMT replaces 382 gas buses, a pace it has managed.</p>
+      <p class="beat" data-year="2032" data-hour="12" data-play="day">Each year EMT replaces 382 gas buses: its best year for all buses, in 2018. Its best gain in zero-emission buses is 115, in 2024, so the 2028 tender is where makers must show 382 electric buses a year.</p>
+      <p class="beat">The plan costs 1,500 M EUR, below EMT's own figure of more than 2,000 M EUR: ours leaves out VAT, price escalation, contingency and the costs of going faster, and EMT's is a quoted order of size, not a costed plan.</p>
       <ol class="steps road">
         <li data-b="0">2026 · EMT requests the grid power and launches the tender</li>
         <li data-b="0">2027 · Carabanchel · EMT awards the tender first</li>
@@ -456,7 +457,7 @@ details.more>p{margin-top:6px}
       <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · running costs and the financing: client_questions.py, sourced prices, maintenance from one study · the extra is borrowed as it is spent, over 15 years at 4 % · the savings are at EMT's published km · 2030 avoids 843 thousand tonnes at 1,779 EUR a tonne</p>
     </article>
     <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
-      <p class="eyebrow">Question 5 of 5 · Checking ourselves</p>
+      <p class="eyebrow">Question 4 of 5 · Checking ourselves</p>
       <h2>Does it all agree, and survive a bad day?</h2>
       <p class="beat">How sure are we? These numbers rest on 200 assumptions: which day stands for the year, how much power each depot has, how long a bus lasts.</p>
       <p class="beat">We wrote them all down and tested them. Three were wrong.</p>
@@ -481,11 +482,13 @@ details.more>p{margin-top:6px}
       <p class="src">How we got it: NB4, sections 1 and 2; the assumptions register; the test tables of the notebooks · the bad days: client_questions.py · hot day: one modelled study for Valencia · old battery: 80 % of capacity, one maker's warranty · dark night: each bus keeps what its day left, 87 spare buses are full, any bus can take any duty of its size, so it is an upper bound · a hot-day top-up is 27 minutes of charging on average · the grid time is an assumption: the one study that covers Spain says "multiple years"</p>
     </article>
     <article id="ch-6" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
-      <p class="eyebrow">Question 4 of 5 · Benchmark</p>
-      <h2>Does the method travel?</h2>
+      <p class="eyebrow">Question 5 of 5 · Benchmark</p>
+      <h2>Does the method travel, and what do other cities teach?</h2>
       <p class="beat">The same method works for other cities.</p>
       <p class="beat" data-peers="1">We ran its first step on Helsinki, Berlin, Brussels, Paris, using only their public timetables.</p>
-      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv · only the timetable step ran on the other cities; the recipe of 123 inputs says what the depot and cost steps need; the other 27 never change · target years: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target</p>
+      <p class="beat">Their lessons fit Madrid: secure the grid first, as Helsinki and Paris did; manage charging depot by depot, as Berlin and Paris do; convert one depot at a time, as Brussels and Paris do.</p>
+      <p class="beat">And be wary of 2030: Berlin's 2030 target slipped to 2035.</p>
+      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv, nb3_lessons.csv ·only the timetable step ran on the other cities; the recipe of 123 inputs says what the depot and cost steps need; the other 27 never change · target years: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target</p>
     </article>
     <article id="ch-7" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
@@ -521,9 +524,9 @@ details.more>p{margin-top:6px}
       <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR.</p>
       <p class="beat">If electricity gets dearer? It must rise 53 % before energy stops being cheaper than gas.</p>
       <p class="beat">Why not grants? They are small or closed. That is why the loan carries the plan.</p>
-      <p class="beat">Does discounting change the answer? No: with energy and maintenance, the three paths are within 0.6 % of each other.</p>
-      <p class="beat">What if deliveries slip? At 300 buses a year instead of 382, the last gas bus leaves in 2033.</p>
-      <p class="beat">EMT's own target? 2033, for more than 2,000 M EUR. We find 2032 is possible, for 1,500 M EUR at the brief's prices.</p>
+      <p class="beat">Does discounting change the answer? No: at the brief's flat prices, with energy and maintenance, the three paths are within 0.6 % of each other.</p>
+      <p class="beat">Where does 382 come from, and what if deliveries slip? 382 is EMT's best year for all buses, in 2018; its best gain in zero-emission buses is 115, in 2024. At 300 buses a year the last gas bus leaves in 2033, our stop-loss.</p>
+      <p class="beat">EMT's own target? 2033, for more than 2,000 M EUR. We find 2032 is possible, for 1,500 M EUR at the brief's prices. Ours is lower because it leaves out VAT, price escalation, contingency and the costs of going faster; EMT's is a quoted order of size, not a costed plan.</p>
       <p class="beat">Our weakest point? One weekday stands for the whole year. EMT's published km are 82 % of ours, so our totals run high. The comparison between paths holds.</p>
       <p class="beat">Has another city tried 2030? Berlin did, and dropped it: depots, not buses, set the pace.</p>
       <p class="beat">Not covered: staff training and the gas stations written off. Retiring gas buses early writes off 75 M EUR of their value, and old gas buses sell for almost nothing.</p>
@@ -782,7 +785,7 @@ details.more>p{margin-top:6px}
         <div class="kpi"><b>1,499.2</b><span>M EUR invested 2026-2035 in S1 (1,500.1 in S0)</span></div>
         <div class="kpi"><b>842,956</b><span>t CO2e avoided 2026-2035 in S1 (563,546 in S0)</span></div>
       </div>
-      <p>Going faster costs about the same money over the decade and avoids far more CO2: in 2030 the fleet emits 19,536 t under S1 against 75,966 t under S0.</p>
+      <p>S1 avoids the most CO2: in 2030 the fleet emits 19,536 t under S1 against 75,966 t under S0. At the brief's flat prices it costs about the same money, but the costs of going faster that are not priced fall mostly on S1, and it needs 483 new buses in one year against EMT's best year of 382. So we recommend 2032, because it can be delivered.</p>
       <p class="feeds">Feeds <b>Lines</b> (each line's electrification year, written back to File 2) and <b>the simulation</b> (which buses are electric in each year).</p>
     </div>
     <div class="visual">
@@ -915,7 +918,8 @@ details.more>p{margin-top:6px}
   <div class="sec-head">
     <p class="eyebrow">View (iv) · File 4</p>
     <h2>The two scenarios, 2026 to 2035</h2>
-    <p>S0 at the 2021-2025 pace against S1, fully zero-emission by 2030. We recommend 2032: at EMT's best delivery year, 382 buses, that is when the last gas bus leaves. Over the decade S1 invests 1,499.2 M EUR against 1,500.1 M EUR and avoids 842,956 t CO2e against 563,546 t.</p>
+    <p>S0 at the 2021-2025 pace against S1, fully zero-emission by 2030. Over the decade S1 invests 1,499.2 M EUR against 1,500.1 M EUR and avoids 842,956 t CO2e against 563,546 t. At the brief's flat prices the money is about the same, but the costs of going faster that are not priced fall mostly on S1, and S1 needs 483 new buses in one year against EMT's best year of 382. We recommend 2032 because it can be delivered.</p>
+    <p><b>Our answer:</b> 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
   </div>
   <div class="cgrid">
     <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share" role="img" aria-label="Zero-emission share by year"></svg></div>
@@ -938,7 +942,7 @@ details.more>p{margin-top:6px}
   <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
 </section>
 
-<footer>Built 26 November 2026, 14:43 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
+<footer>Built 26 November 2026, 17:27 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
 
 <div class="tipbox" id="tip" hidden></div>
 

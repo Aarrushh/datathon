@@ -14,13 +14,13 @@
 
 ## 1. The answer in brief
 
-Madrid can run a fully zero-emission bus network with the buses and chargers the brief specifies. It cannot do so by 2030 under credible conditions. We recommend committing to **100% zero-emission by 2032**, with managed charging at every depot from the first day.
+Madrid can run a fully zero-emission bus network with the buses and chargers the brief specifies. It cannot do so by 2030 under credible conditions. Our answer: **100 % zero-emission by 2032**; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year. Managed charging runs at every depot from the first day.
 
 Three findings carry the argument:
 
 1. **Battery range is not the limit.** 228 of 234 lines can run a full day on one overnight depot charge [D]. In our simulation of the day, 2,005 of 2,098 electric bus duties (95.6%) finish with battery left [D].
 2. **Depot power is the limit.** With charging spread over the night, the five depots need 71 MW. EMT has about 31 MW contracted today [V]. Three depots need between 2.3 and 5.0 times their connection even with managed charging [D].
-3. **2030 is a question of timing and money.** It requires about 480 new buses a year in 2028-2030. EMT's best year was 382 [D]. No peer city with a zero-emission target aims before 2035 [V].
+3. **2030 is a question of timing and money.** It requires about 480 new buses a year in 2028-2030. EMT's best year was 382, for all buses (2018); its largest yearly net gain in zero-emission buses is 115 (2024) [D]. The 2028 tender is where makers must show 382 electric buses a year; at 300 a year the date is 2033. No peer city with a zero-emission target aims before 2035 [V].
 
 The recommendation holds on three conditions: grid reinforcement at Fuencarral and Entrevías by 2028 and Sanchinarro's 8 MW in 2027; delivery of about 380 electric buses a year from 2028; and a top-up or vehicle swap for the roughly 30 lines where some duties run short.
 
@@ -87,7 +87,7 @@ The first adjustment moves 2030 from 38.4% to 37.5%. The second lifts 2035 from 
 
 **Cost method.** Constant 2025 euros, undiscounted. Buses at the brief's prices. One 100 kW charging position per added bus at 38,983 EUR [D]. Depot works at 56,780 EUR per position [D] and grid reinforcement at 150,000 EUR per MW [P], both only at depots that are not Ready. In S1 buses are 89% of capex; depot works are 69 M EUR and 25.6 MW of grid reinforcement only 3.8 M EUR. The grid figure looks low; five times more would add 1%. The 134 M EUR of depot works EMT has already committed (La Elipa, Sanchinarro, Carabanchel) falls in both scenarios and is outside these totals (Annex F).
 
-**The price of acceleration is not robust.** The extra 349 M EUR avoids an extra 489 kt: 715 EUR per tonne. But this is mostly timing, and only because every unit cost is the same in every year: no premium is priced for buying and building above EMT's record pace, so S1's cost is understated (Annex T of the Word report). In 2035, S0 still has 520 gas buses to replace. If buses last 12 years the premium is about zero; at 18 years it is 1,275 EUR per tonne. We report the range, not the number.
+**At the brief's flat unit prices, cost does not separate the paths; the costs of going faster that are not priced fall mostly on S1 (Annex T).** The extra 349 M EUR avoids an extra 489 kt: 715 EUR per tonne. But this is mostly timing, and only because every unit cost is the same in every year: no premium is priced for buying and building above EMT's record pace, so S1's cost is understated (Annex T of the Word report). In 2035, S0 still has 520 gas buses to replace. If buses last 12 years the premium is about zero; at 18 years it is 1,275 EUR per tonne. We report the range, not the number.
 
 ## 7. Benchmark and lessons for Madrid
 
@@ -134,7 +134,7 @@ Limitations:
 | Mid-2029 | La Elipa reopens as an all-electric depot with 20 MW. |
 | 2032 | Last CNG bus leaves service. |
 
-Delaying two years against the 2030 goal is the well-argued option: it keeps deliveries within what EMT has already shown it can absorb and gives the grid works time to finish.
+2032 is chosen because it can be delivered, not for its cost per tonne: S1 avoids CO2 more cheaply per tonne but needs deliveries EMT has never made. Our capex is below EMT's own figure (more than 2,000 M EUR) because it excludes VAT, price escalation, contingency and the items of Annex T; EMT's is a quoted order of size, not a costed plan.
 
 <div class="pagebreak"></div>
 
