@@ -311,7 +311,7 @@ for sc in (0, 1):
     print(
         f"S{sc} ledger: bought {int(L.bev_bought.sum())}, cng retired {int(L.cng_retired.sum())}, early {int(L.cng_retired_early.sum())}, bus {L.bus_eur.sum() / 1e6:.1f} chg {L.charger_eur.sum() / 1e6:.1f} works {L.works_eur.sum() / 1e6:.1f} grid {L.grid_eur.sum() / 1e6:.2f} M, grid MW {L.grid_mw.sum():.1f}"
     )
-    cap = (L.bus_eur + L.charger_eur + L.works_eur + L.grid_eur) / 1e6
+    cap = (L.bus_eur + L.charger_eur + L.works_eur + L.grid_eur + L.committed_eur) / 1e6
     chk(
         f"S{sc} capex components sum",
         np.allclose(

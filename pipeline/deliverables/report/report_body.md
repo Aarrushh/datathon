@@ -87,7 +87,7 @@ The first adjustment moves 2030 from 38.4% to 37.5%. The second lifts 2035 from 
 
 **Cost method.** Constant 2025 euros, undiscounted. Buses at the brief's prices. One 100 kW charging position per added bus at 38,983 EUR [D]. Depot works at 56,780 EUR per position [D] and grid reinforcement at 150,000 EUR per MW [P], both only at depots that are not Ready. In S1 buses are 89% of capex; depot works are 69 M EUR and 25.6 MW of grid reinforcement only 3.8 M EUR. The grid figure looks low; five times more would add 1%. The 134 M EUR of depot works EMT has already committed (La Elipa, Sanchinarro, Carabanchel) falls in both scenarios and is outside these totals (Annex F).
 
-**The price of acceleration is not robust.** The extra 349 M EUR avoids an extra 489 kt: 715 EUR per tonne. But this is mostly timing. In 2035, S0 still has 520 gas buses to replace. If buses last 12 years the premium is about zero; at 18 years it is 1,275 EUR per tonne. We report the range, not the number.
+**The price of acceleration is not robust.** The extra 349 M EUR avoids an extra 489 kt: 715 EUR per tonne. But this is mostly timing, and only because every unit cost is the same in every year: no premium is priced for buying and building above EMT's record pace, so S1's cost is understated (Annex T of the Word report). In 2035, S0 still has 520 gas buses to replace. If buses last 12 years the premium is about zero; at 18 years it is 1,275 EUR per tonne. We report the range, not the number.
 
 ## 7. Benchmark and lessons for Madrid
 
@@ -121,6 +121,7 @@ Limitations:
 - The mandatory ×365 rule gives 123.7 million km a year against 101.9 million published by EMT [V]. A real week from the feed gives 110.4 million. Absolute energy, fuel and CO2 are about a fifth too high; comparisons between scenarios are unaffected.
 - Helsinki's and Paris's fleets are proxies, and Paris's km could not be validated against a published figure.
 - Terminal chargers for the six Opportunity lines and top-ups for the 93 short duties are not costed.
+- Costs of going faster are not priced: a premium for pace, drivers for the re-cut buses, high-voltage training, night yard staff, contingency, price escalation, the idle gas stations and rider disruption during works. Most would raise S1 more than S0.
 - Las Tablas, EMT's planned sixth depot, is outside Files 1-4. Its opening year and connection are not published; we show it as a what-if only.
 
 ## 9. Roadmap

@@ -17,7 +17,8 @@ Saved in pipeline/analysis/handoff/ :
 
 Two limits, to state wherever these values are shown:
     the path's CO2 is interpolated on the zero-emission fleet along S0's line order;
-    its depot works and grid reinforcement are timed as in S1.
+    its depot works, grid reinforcement and committed works are timed as in S1;
+    its chargers cost S1's charger total per bus added, spread evenly over the buses (D-072).
 """
 
 from __future__ import annotations
@@ -62,8 +63,14 @@ delivery = tests.loc[
 BEST_RATE = max(ast.literal_eval(delivery["value_tested"]))  # EMT's best delivery year
 
 # unit costs, read back from the ledger itself
-first = LEDGER[0, YEARS[0]]
-CHARGER_EUR = first.charger_eur / first.chargers  # per charger position
+CHARGER_EUR = (
+    sum(LEDGER[1, y].charger_eur for y in YEARS)
+    / sum(LEDGER[1, y].chargers - LEDGER[1, y].positions_covered for y in YEARS)
+)  # per charger position paid for (D-072: positions the committed works pay for are not charged again)
+CHARGER_PER_ADDED = (
+    sum(LEDGER[1, y].charger_eur for y in YEARS)
+    / sum(LEDGER[1, y].ze_added for y in YEARS)
+)  # charger cost per zero-emission bus added, as in S1 (one position per active bus, D-072)
 aged = LEDGER[
     0, YEARS[1]
 ]  # the gas buses S0 retires early here are one year short of their life
@@ -144,7 +151,7 @@ def prove():
             sys.exit(
                 f"the ledger does not reproduce S0 in {row['year']}: nothing is saved"
             )
-    for part in ("charger_eur", "works_eur", "grid_eur"):
+    for part in ("charger_eur", "works_eur", "grid_eur", "committed_eur"):
         totals = [sum(getattr(LEDGER[s, y], part) for y in YEARS) for s in (0, 1)]
         if abs(totals[0] - totals[1]) >= 1:
             sys.exit(f"{part} differs between S0 and S1: nothing is saved")
@@ -174,10 +181,11 @@ def path_by_year():
     for row in ledger(pace):
         year = row["year"]
         buses = row["bought"] * BUS_AVG_EUR
-        chargers = row["ze_added"] * CHARGER_EUR
-        works, grid = (
+        chargers = row["ze_added"] * CHARGER_PER_ADDED
+        works, grid, committed = (
             LEDGER[1, year].works_eur,
             LEDGER[1, year].grid_eur,
+            LEDGER[1, year].committed_eur,
         )  # timed as in S1
         co2 = co2_at(row["n_ze"])
         rows.append(
@@ -191,7 +199,8 @@ def path_by_year():
                 "charger_meur": chargers / 1e6,
                 "works_meur": works / 1e6,
                 "grid_meur": grid / 1e6,
-                "capex_meur": (buses + chargers + works + grid) / 1e6,
+                "committed_meur": committed / 1e6,
+                "capex_meur": (buses + chargers + works + grid + committed) / 1e6,
                 "co2_t": co2,
                 "co2_avoided_t": CO2_START - co2,
                 "cng_retired_early": row["early"],
@@ -217,6 +226,7 @@ def summary(path):
             "charger_meur": sum(r.charger_eur for r in rows) / 1e6,
             "works_meur": sum(r.works_eur for r in rows) / 1e6,
             "grid_meur": sum(r.grid_eur for r in rows) / 1e6,
+            "committed_meur": sum(r.committed_eur for r in rows) / 1e6,
             "highest_year_meur": max(capex),
             "highest_year": YEARS[capex.index(max(capex))],
             "co2_avoided_t": avoided,
@@ -235,6 +245,7 @@ def summary(path):
         "charger_meur": path["charger_meur"].sum(),
         "works_meur": path["works_meur"].sum(),
         "grid_meur": path["grid_meur"].sum(),
+        "committed_meur": path["committed_meur"].sum(),
         "highest_year_meur": top["capex_meur"],
         "highest_year": int(top["year"]),
         "co2_avoided_t": path["co2_avoided_t"].sum(),

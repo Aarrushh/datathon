@@ -23,8 +23,10 @@ def test_the_last_gas_bus_leaves_in_the_year_of_the_delivery_test(path):
     assert int(path.loc[path["n_cng"] == 0, "year"].iloc[0]) == years[p.BEST_RATE]
 
 
-def test_the_four_parts_add_up_to_the_capex_of_each_year(path):
-    parts = path[["bus_meur", "charger_meur", "works_meur", "grid_meur"]].sum(axis=1)
+def test_the_five_parts_add_up_to_the_capex_of_each_year(path):
+    parts = path[
+        ["bus_meur", "charger_meur", "works_meur", "grid_meur", "committed_meur"]
+    ].sum(axis=1)  # the committed works are inside capex (D-072)
     assert (parts - path["capex_meur"]).abs().max() < 1e-9
 
 
@@ -33,6 +35,7 @@ def test_depot_costs_total_the_same_as_in_s1(path):
         ("charger_eur", "charger_meur"),
         ("works_eur", "works_meur"),
         ("grid_eur", "grid_meur"),
+        ("committed_eur", "committed_meur"),
     ):
         s1 = sum(getattr(p.LEDGER[1, y], part) for y in p.YEARS) / 1e6
         assert path[column].sum() == pytest.approx(s1, abs=1e-6)
