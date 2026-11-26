@@ -441,21 +441,21 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat" data-dist="900" data-el="0.6">It is driving its real timetable.</p>
       <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs 2,210 of them, on 234 lines, from 5 depots. Most burn gas.</p>
       <p class="beat">Can every one be zero-emission by 2030?</p>
-      <p class="beat">We compared three paths: finish in 2030, finish in 2032, or keep today's pace with the renewal floor and finish in 2035.</p>
-      <p class="beat">At the brief's prices all three cost about 1,500 M EUR: every gas bus has to be replaced once in ten years on any path.</p>
-      <p class="beat">So at those prices money does not decide, and 2030 avoids the most CO2. But the costs of going faster that nobody has priced fall mostly on 2030.</p>
-      <p class="beat">And 2030 cannot be delivered. It would need three things: 483 new buses in one year, when the most EMT has received is 382; more grid power at 3 depots by 2028; and La Elipa open before mid-2029.</p>
+      <p class="beat">No: 2030 cannot be delivered. It needs 483 new buses in one year; EMT's best year for all buses is 382.</p>
+      <p class="beat">And the depots: with charging managed over the night they need 71 MW, against 30.9 MW contracted today and La Elipa's 20 MW planned. 2030 needs more grid power at 3 depots by 2028 and La Elipa open before mid-2029.</p>
+      <p class="beat">2032 can be delivered, at 382 buses a year, for about the same money: at the brief's prices every path costs about 1,500 M EUR, because every gas bus is replaced once in ten years.</p>
       <p class="beat">Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
       <ul class="bars">
-        <li data-b="6" data-u="6" style="--w:100%"><span>2030<b>843 kt of CO2 avoided</b></span><i></i></li>
-        <li data-b="6" data-u="6" style="--w:89%"><span>2032<b>746 kt</b></span><i></i></li>
-        <li data-b="6" data-u="6" class="grey" style="--w:67%"><span>Today's pace with the renewal floor<b>564 kt</b></span><i></i></li>
-        <li data-b="7" data-u="7" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
-        <li data-b="7" data-u="7" style="--w:79%"><span>The most EMT has received<b>382 buses</b></span><i></i></li>
+        <li data-b="4" data-u="4" class="gas" style="--w:100%"><span>2030 needs<b>483 buses in a year</b></span><i></i></li>
+        <li data-b="4" data-u="4" style="--w:79%"><span>EMT's best year for all buses<b>382 buses</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="gas" style="--w:100%"><span>The depots' peak, charging managed<b>71 MW</b></span><i></i></li>
+        <li data-b="5" data-u="5" style="--w:44%"><span>Contracted today<b>30.9 MW</b></span><i></i></li>
+        <li data-b="5" data-u="5" class="grey" style="--w:28%"><span>La Elipa's substation, planned<b>20 MW</b></span><i></i></li>
+        <li data-b="7" data-u="7" style="--w:100%"><span>The answer<b>2032 · stop-loss 2033</b></span><i></i></li>
       </ul>
     </article>
     <article id="ch-1" data-title="The bus" data-level="bus" data-year="conv" data-hour="9" data-play="day" hidden>
-      <p class="eyebrow">Question 1 of 5 · Lines</p>
+      <p class="eyebrow">Question 1 of 6 · Lines</p>
       <h2>How hard does each bus work?</h2>
       <p class="beat">The first worry with electric buses is range. So we followed every bus through a normal weekday.</p>
       <p class="beat" data-case="out" data-hour="13" data-dist="120" data-el="0.52">Line 88, bus 1: 338 km to drive. Its battery lasts 300 km.</p>
@@ -466,10 +466,10 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="src">How we got it: NB1, sections 5 and 22 · What we found: File_2.csv, duties_deadhead.csv, duties_recut.csv · line 88, bus 1: 338 km as timetabled, 292 km after the re-cut, range 300 km; the reserve bus drives 103 km · the battery bar falls with the km driven against the range</p>
     </article>
     <article id="ch-2" data-title="The depots" data-level="city" data-year="full" data-hour="25" data-play="off" data-power="now" hidden>
-      <p class="eyebrow">Question 2 of 5 · Depots</p>
+      <p class="eyebrow">Question 2 of 6 · Depots</p>
       <h2>Where does it sleep, and can the depot power it?</h2>
       <p class="beat">The real problem is electricity at the depots, where the buses charge at night.</p>
-      <p class="beat">Today the depots are connected for 50.9 MW: 30.9 MW contracted, and La Elipa's 20 MW planned.</p>
+      <p class="beat">Today the depots have 30.9 MW contracted, and La Elipa's 20 MW is planned.</p>
       <p class="beat" data-power="all">If every bus began charging the moment it got home, they would need 200 MW.</p>
       <p class="beat" data-power="managed">Software that spreads the charging across the night brings that down to 71 MW.</p>
       <p class="beat">Even so, 3 depots fall short: Fuencarral, Entrevías, Sanchinarro. Fuencarral falls short under every one of the 7 connection readings we tested.</p>
@@ -477,7 +477,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="src">How we got it: NB2a, sections 2, 5 and 6 · What we found: File_3.csv · contracted power of four depots, read as the site's physical limit (an assumption, AS-004); La Elipa's connection is its planned substation · the shortfall against each depot's File 3 connection: solar_study.csv · 25.6 MW counts Sanchinarro's announced 8 MW (AS-121) · the grid costs 3.8 M EUR at the central cost per MW; with no grid cost or at twice it, S1 capex is 1,495.4 to 1,503.1 M EUR · charging from 23:00 to 06:00 on 100 kW chargers · Fuencarral, Entrevías, Sanchinarro</p>
     </article>
     <article id="ch-3" data-title="The plan" data-level="city" data-year="first" data-hour="4" data-play="decade" data-path="1" hidden>
-      <p class="eyebrow">Question 3 of 5 · The plan</p>
+      <p class="eyebrow">Question 3 of 6 · The plan</p>
       <h2>In what order, and when?</h2>
       <p class="beat">The plan converts one depot at a time, from Carabanchel in 2027 to La Elipa in 2032.</p>
       <p class="beat">No depot gets its buses before its grid connection is live, and no bus leaves service during the works.</p>
@@ -494,12 +494,12 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="src">How we got it: NB2b, sections 12 to 15; NB2a, section 9 · What we found: File_4.csv · order Carabanchel, Sanchinarro, Fuencarral, Entrevías, La Elipa · works at 15 % of places at a time, 100 % of buses usable · the year beside each depot is when the 2032 path has the electric buses for it (client_questions.py) · the map follows the 2032 path: a depot's lines turn green in the year beside it · who acts and the gate before each step: the report's Annex P</p>
     </article>
     <article id="ch-4" data-title="The cost" data-level="city" data-year="full" data-hour="13" data-play="day" hidden>
-      <p class="eyebrow">The cost of the 2032 path, and how to pay for it</p>
+      <p class="eyebrow">Question 4 of 6 · Cost</p>
       <h2>What it costs, and who pays</h2>
       <p class="beat">The plan costs 1,500 M EUR over ten years.</p>
       <p class="beat">About half, 822 M EUR, EMT would spend anyway: its old gas buses must be replaced with something.</p>
-      <p class="beat">The other half, 678 M EUR, is the extra cost of choosing electric. We propose that EMT borrows it.</p>
-      <p class="beat">Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about 34 M EUR a year.</p>
+      <p class="beat">The other half, 678 M EUR, is the extra cost of choosing electric. We propose that EMT borrows it. Its bus prices come from different years: the electric bus is the brief's 2026 price, the gas bus EMT's award of 2021.</p>
+      <p class="beat">Part of that loan pays for itself: electric buses are cheaper to run, which saves EMT about 34 M EUR a year. Most of that is maintenance, and its figures come from a single source: one 2018 study.</p>
       <p class="beat">The rest, 22 M EUR a year, would have to come from the City Council and the regional transport authority, 4.3 cents per bus trip: a condition of the plan, not yet agreed.</p>
       <ul class="ticks plain">
         <li data-b="0" data-u="0">Buses 1,254 M EUR</li>
@@ -515,10 +515,19 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
         <li data-b="4" class="gas" style="--w:64%"><span>From the city and the authority, a year<b>22 M EUR</b></span><i></i></li>
         <li data-b="4" class="key"><span><u><em style="--k:#9A9384"></em>Most owed, in 2031; all repaid by 2042</u><b>426 M EUR</b></span></li>
       </ul>
-      <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace with the renewal floor · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · running costs and the financing: client_questions.py, sourced prices, maintenance from one study (Hooftman, Messagie and Coosemans, 2018) · the extra is borrowed as it is spent, over 15 years at 4 % · the savings are at EMT's published km · going electric adds 678 M EUR to renewing with gas buses: 908 EUR per tonne of CO2 avoided on our path, 804 in 2030, 1,203 at today's pace with the renewal floor · S1 capex in 1,000 random draws: 1,442.6 to 1,583.8 M EUR</p>
+      <p class="src">How we got it: the ledger of NB2b run at 382 buses a year (path_2032.py), proved on today's pace with the renewal floor · limits: its CO2 is interpolated, its works and grid are timed as in the 2030 scenario · running costs and the financing: client_questions.py, sourced prices · the running saving rests on one maintenance study (Hooftman, Messagie and Coosemans, 2018), and no analysis table holds a range for it · the extra cost of going electric sets the brief's 2026 electric-bus price against EMT's 2021 award for a gas bus, prices of different years · the extra is borrowed as it is spent, over 15 years at 4 % · the savings are at EMT's published km · going electric adds 678 M EUR to renewing with gas buses: 908 EUR per tonne of CO2 avoided on our path, 804 in 2030, 1,203 at today's pace with the renewal floor · S1 capex in 1,000 random draws: 1,442.6 to 1,583.8 M EUR</p>
     </article>
-    <article id="ch-5" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
-      <p class="eyebrow">Question 4 of 5 · Checking ourselves</p>
+    <article id="ch-5" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
+      <p class="eyebrow">Question 5 of 6 · Benchmark</p>
+      <h2>Does the method travel, and what do other cities teach?</h2>
+      <p class="beat">The same method works for other cities.</p>
+      <p class="beat" data-peers="1">We ran its first step on Helsinki, Berlin, Brussels, Paris, using only their public timetables.</p>
+      <p class="beat">Their lessons fit Madrid: secure the grid first, as Helsinki and Paris did; manage charging depot by depot, as Berlin and Paris do; convert one depot at a time, as Brussels does; Paris took about three years to convert a depot in service.</p>
+      <p class="beat">And be wary of 2030: Berlin's 2030 target slipped to 2035.</p>
+      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv, nb3_lessons.csv · only the timetable step ran on the other cities; the method has 123 inputs: 96 a city supplies for the depot and cost steps, 27 fixed · target years: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target</p>
+    </article>
+    <article id="ch-6" data-title="Trust" data-level="city" data-year="full" data-hour="17" data-play="day" hidden>
+      <p class="eyebrow">Question 6 of 6 · Checking ourselves</p>
       <h2>Does it all agree, and survive a bad day?</h2>
       <p class="beat">How sure are we? These numbers rest on 200 assumptions: 61 on depots and grid, 44 on lines and timetable, 36 on other cities, 28 on roadmap and costs, 19 on the fleet, 12 on the simulation. They are things like which day stands for the year, how much power each depot has, how long a bus lasts and what a bus costs. 178 were tested.</p>
       <p class="beat">We wrote them all down and tested them. Three were wrong.</p>
@@ -542,16 +551,12 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       </ul>
       <p class="src">How we got it: NB4, sections 1 and 2; the assumptions register; the test tables of the notebooks · the bad days: client_questions.py · hot day: one modelled study for Valencia · old battery: 80 % of capacity, one maker's warranty · dark night: each bus keeps what its day left, 87 spare buses are full, any bus can take any duty of its size, so it is an upper bound · a hot-day top-up is 27 minutes of charging on average · the grid time is an assumption: the one study that covers Spain says "multiple years"</p>
     </article>
-    <article id="ch-6" data-title="Other cities" data-level="city" data-year="first" data-hour="12" data-play="day" hidden>
-      <p class="eyebrow">Question 5 of 5 · Benchmark</p>
-      <h2>Does the method travel, and what do other cities teach?</h2>
-      <p class="beat">The same method works for other cities.</p>
-      <p class="beat" data-peers="1">We ran its first step on Helsinki, Berlin, Brussels, Paris, using only their public timetables.</p>
-      <p class="beat">Their lessons fit Madrid: secure the grid first, as Helsinki and Paris did; manage charging depot by depot, as Berlin and Paris do; convert one depot at a time, as Brussels does; Paris took about three years to convert a depot in service.</p>
-      <p class="beat">And be wary of 2030: Berlin's 2030 target slipped to 2035.</p>
-      <p class="src">How we got it: NB3, sections 3, 8b and 13 · What we found: File_1.csv, nb3_lessons.csv · only the timetable step ran on the other cities; the method has 123 inputs: 96 a city supplies for the depot and cost steps, 27 fixed · target years: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target</p>
+    <article id="ch-7" data-title="" data-level="bus" data-year="2032" data-hour="10" data-play="day" data-dist="110" data-el="0.52" data-path="1" hidden>
+      <p class="eyebrow">The answer</p>
+      <h2>Zero-emission by 2032</h2>
+      <p class="beat" data-boom="1">Madrid's last gas bus leaves in 2032. If the orders or the grid commitments slip, the stop-loss is 2033.</p>
     </article>
-    <article id="ch-7" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
+    <article id="ch-8" data-title="Monday" data-level="city" data-year="first" data-hour="10" data-play="day" hidden>
       <p class="eyebrow">Next steps</p>
       <h2>What EMT does on Monday</h2>
       <p class="beat">On Monday, EMT should do five things. First, request the extra power for the three depots: 30.4 MW, or 25.6 MW with Sanchinarro's announced 8 MW.</p>
@@ -567,11 +572,6 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
         <li data-b="4">The money: the loan talks</li>
       </ol>
     </article>
-    <article id="ch-8" data-title="" data-level="bus" data-year="2032" data-hour="10" data-play="day" data-dist="110" data-el="0.52" data-path="1" hidden>
-      <p class="eyebrow">The answer</p>
-      <h2>Zero-emission by 2032</h2>
-      <p class="beat" data-boom="1">Then Madrid's last gas bus leaves in 2032.</p>
-    </article>
     <article id="ch-9" data-title="Questions" data-level="city" data-year="last" data-hour="12" data-play="day" hidden>
       <p class="eyebrow">If you ask</p>
       <h2>The questions behind the numbers</h2>
@@ -579,7 +579,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat">Does electric pay for itself? Not fully: over its life, a bus saves 72 % of what it costs extra.</p>
       <p class="beat">Is the cash a problem? Yes: the highest year is 6.0 times what EMT invested in 2025. That is why the plan needs a loan.</p>
       <p class="beat" data-hour="26">What if the depots lose power for a night? At least 66 % of the next day's trips still run.</p>
-      <p class="beat" data-hour="12">How long does the grid take? About 2 years, so all three requests go in 2026.</p>
+      <p class="beat" data-hour="12">How long does the grid take? About 2 years. The plan requests all three in 2026, so they are reinforced by 2028; each depot's latest date is the last moment a request still keeps the 2032 path.</p>
       <p class="beat">Is the CO2 figure fair? It is on the low side. With the gas supply chain and the batteries, our path avoids 841 to 875 kt, not 746.</p>
       <p class="beat">Cleaner air? Worth only 4 to 12 M EUR, because gas buses are already clean. But the legal NO2 limit halves from 2030, and Madrid is above it.</p>
       <p class="beat">The battery? Guaranteed 10 years of a 12-year life. A new one costs up to 77 k EUR.</p>
@@ -695,381 +695,27 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
         <button type="button" class="sbtn" data-lens="depots" aria-pressed="false">(ii) Depots</button>
         <button type="button" class="sbtn" data-lens="cities" aria-pressed="false">(iii) Other cities</button>
       </span>
-      <a class="down story-only" href="#appendix-top" id="appendix">Appendix: the topics, the four views and the files ↓</a>
       <button type="button" class="sbtn bi-show" id="s-more" aria-expanded="false">More controls</button>
       <a class="down bi-only" href="#files">The four files ↓</a>
     </div>
   </div>
 </section>
 
-<nav class="nav" aria-label="Sections">
-  <b>Madrid bus transition</b>
-  <a href="#stage" class="story-only">The stage</a>
-  <a href="#topic-lines" class="story-only" style="--c:var(--lines)"><i></i>Lines</a>
-  <a href="#topic-depots" class="story-only" style="--c:var(--depots)"><i></i>Depots</a>
-  <a href="#topic-plan" class="story-only" style="--c:var(--plan)"><i></i>The plan</a>
-  <a href="#topic-benchmark" class="story-only" style="--c:var(--bench)"><i></i>Benchmark</a>
-  <a href="#connections" class="story-only">How they connect</a>
-  <a href="#view-i" class="story-only">Views (i) to (iv)</a>
-  <a href="#answer" class="bi-only">The answer</a>
-  <a href="#view-i" class="bi-only">1 · Range, view (i)</a>
-  <a href="#view-ii" class="bi-only">2 · Depot power, view (ii)</a>
-  <a href="#msg-pace" class="bi-only">3 · The pace</a>
-  <a href="#view-iv" class="bi-only">4 · 2032, view (iv)</a>
-  <a href="#view-iii" class="bi-only">5 · The method, view (iii)</a>
-  <a href="#stage" class="bi-only">Explore it yourself</a>
-  <a href="#files">The four files</a>
-</nav>
 
-<section class="sec bi-only" id="answer" aria-label="The answer">
-  <div class="ans">
-    <div>
-      <p class="eyebrow">BI visualisation · EMT Madrid's buses to zero emission · The Datathoners</p>
-      <h1>Zero-emission by 2032, with 2033 as the stop-loss</h1>
-      <p class="ans-line">Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
-      <p class="ans-how">Five findings follow, one chart each; then the simulation to explore and the four files. Every value is a row of the four files or of a named analysis table. Hover a line, a depot or a bar for its values.</p>
-    </div>
-    <div class="ans-nums">
-      <div class="stat bad"><b>71<small>MW</small></b><span>the depots' peak with managed charging, against 50.9 MW of connection today (30.9 MW contracted, 20 MW planned) · File 3</span></div>
-      <div class="stat bad"><b>483</b><span>new electric buses in one year that 100 % by 2030 needs (S1) · fleet_ledger_capex.csv</span></div>
-      <div class="stat go"><b>382</b><span>the most buses EMT has received in one year, in 2018: the pace of the 2032 path</span></div>
-    </div>
-  </div>
-  <ol class="msgs">
-    <li><a href="#view-i"><small>1 · View (i)</small>Battery range is not the limit</a></li>
-    <li><a href="#view-ii"><small>2 · View (ii)</small>Depot power is the limit</a></li>
-    <li><a href="#msg-pace"><small>3 · The pace</small>2030 cannot be delivered</a></li>
-    <li><a href="#view-iv"><small>4 · View (iv)</small>2032, with 2033 as the stop-loss</a></li>
-    <li><a href="#view-iii"><small>5 · View (iii)</small>The method travels</a></li>
-  </ol>
-</section>
 
-<section class="sec" id="appendix-top">
-  <div class="sec-head">
-    <p class="eyebrow">Appendix</p>
-    <h2>Where the numbers come from</h2>
-    <p class="lede">Everything the presentation shows is computed in the notebooks and saved in four files. This appendix follows the same order as the presentation. Each topic has three parts: how we got it, what we found, and the map or chart that belongs to it.</p>
-  </div>
-  <ol class="apx">
-    <li><a href="#topic-lines"><b>Lines</b></a><span>How hard each bus works · NB1 · File_2.csv</span></li>
-    <li><a href="#topic-depots"><b>Depots</b></a><span>Where buses sleep and whether the grid can charge them · NB2a · File_3.csv</span></li>
-    <li><a href="#topic-plan"><b>The plan</b></a><span>The order, the date and the cost · NB2b · File_4.csv</span></li>
-    <li><a href="#topic-benchmark"><b>Benchmark</b></a><span>The same timetable step on other cities · NB3 · File_1.csv</span></li>
-    <li><a href="#connections"><b>How they connect</b></a><span>Which result feeds which</span></li>
-    <li><a href="#view-i"><b>The four required views</b></a><span>The brief's views (i) to (iv), one per file</span></li>
-    <li><a href="#files"><b>The files</b></a><span>The four tables as delivered</span></li>
-  </ol>
-</section>
 
-<section class="sec topic" id="topic-lines" style="--c:var(--lines)">
-  <div class="sec-head">
-    <p class="eyebrow">Topic 1 of 4 · Lines</p>
-    <h2>Every line, measured from the timetable</h2>
-    <p>Before deciding which bus to replace, we need to know what each line asks of a bus in one day: how far it goes, how many buses it needs at its peak, and whether a battery charged overnight lasts the whole day.</p>
-  </div>
-  <div class="topic-grid">
-    <div class="half">
-      <h3>How we got it <span class="badge">NB1 Lines and fleet</span></h3>
-      <ol>
-        <li>EMT's published timetable for the reference weekday, 18 November 2026: only the trips that run that day.</li>
-        <li>Each trip measured along its route shape; trips chained into duties, one bus's day from leaving the depot to returning.</li>
-        <li>Peak buses from EMT's official supply file of 30 September 2026.</li>
-        <li>Energy with the brief's fixed values: 1.30 kWh per km for a Standard bus, 1.85 for an Articulated one; range 300 and 240 km.</li>
-        <li>Duties that run short of battery are re-cut: trips are handed between buses so that each bus finishes its day.</li>
-      </ol>
-    </div>
-    <div class="half">
-      <h3>What we found <span class="badge out">File_2.csv · one row per line</span></h3>
-      <div class="kpis">
-        <div class="kpi"><b>234</b><span>bus lines on the reference weekday</span></div>
-        <div class="kpi"><b>338,944.68</b><span>km run a day</span></div>
-        <div class="kpi"><b>93 → 0</b><span>S1 2030 duties short of battery, before and after the re-cut</span></div>
-        <div class="kpi"><b>17</b><span>extra buses the re-cut needs, taken from buses that run no duty today; the fleet stays at 2,210</span></div>
-      </div>
-      <p>Most lines last the day on a night charge at the depot. Lines 88, 112, 164, 179, 200, 203 run further than the range and are marked Opportunity: they would need a top-up at the end of the route.</p>
-      <p class="feeds">Feeds <b>Depots</b> (each line's energy and depot), <b>the plan</b> (the order lines convert) and <b>the simulation</b> (every duty on the map).</p>
-    </div>
-    <div class="visual">
-      <svg class="map" id="mini-lines" role="img" aria-label="The network coloured by charging strategy"></svg>
-      <div class="legend" id="mini-lines-legend"></div>
-      <p class="cap">Every line, coloured by the charging strategy in File 2.</p>
-    </div>
-  </div>
-</section>
 
-<section class="sec topic" id="topic-depots" style="--c:var(--depots)">
-  <div class="sec-head">
-    <p class="eyebrow">Topic 2 of 4 · Depots</p>
-    <h2>Where the buses sleep, and whether the grid can charge them</h2>
-    <p>Every bus charges overnight at its depot, from 23:00 to 06:00. The question is whether each depot's grid connection can deliver that energy, and how to rebuild depots without stopping the service.</p>
-  </div>
-  <div class="topic-grid">
-    <div class="half">
-      <h3>How we got it <span class="badge">NB2a Depots</span></h3>
-      <ol>
-        <li>Each line belongs to its nearest depot, within the depot's capacity.</li>
-        <li>Night energy: the energy of the depot's lines, with 90 % charging efficiency.</li>
-        <li>Peak power two ways: every bus plugged in at once on a 100 kW charger, and managed charging spread over 23:00 to 06:00.</li>
-        <li>Connection: the power EMT has contracted for each site at night (Evidenced); reading it as the site's physical limit is an assumption (AS-004). At La Elipa a planned substation (Estimated). In all 50.9 MW: 30.9 MW contracted and 20 MW planned.</li>
-        <li>Depot works tested year by year: buses moved to another depot, places, trips and extra empty km.</li>
-      </ol>
-    </div>
-    <div class="half">
-      <h3>What we found <span class="badge out">File_3.csv · one row per depot</span></h3>
-      <div class="kpis">
-        <div class="kpi"><b>447.1</b><span>MWh a night across the 5 depots</span></div>
-        <div class="kpi"><b>71.0</b><span>MW peak with managed charging</span></div>
-        <div class="kpi"><b>3</b><span>depots Critical: Fuencarral, Entrevías, Sanchinarro</span></div>
-        <div class="kpi"><b>100 %</b><span>of buses usable in every year of depot works</span></div>
-      </div>
-      <p>With works phased so that a depot loses at most 15 % of its places at a time, at most 2 depots are under works in one year, 100 % of displaced buses find a place and 100 % of trips are covered. The extra empty km cost 1,462,686 EUR over the decade. Unphased (26 % of places at once), the targets are missed in 2027 (93.0 % of buses usable, 92.7 % of trips covered), 2028 (93.5 % of buses usable, 93.5 % of trips covered).</p>
-      <p class="feeds">Feeds <b>the plan</b> (depots convert in order, by depot) and <b>the simulation</b> (night load against each connection).</p>
-    </div>
-    <div class="visual">
-      <svg class="map" id="mini-depots" role="img" aria-label="Lines coloured by depot, with the five depots"></svg>
-      <div class="legend" id="mini-depots-legend"></div>
-      <p class="cap">Every line coloured by its depot in File 2; the depot mark shows readiness in File 3.</p>
-    </div>
-  </div>
-</section>
 
-<section class="sec topic" id="topic-plan" style="--c:var(--plan)">
-  <div class="sec-head">
-    <p class="eyebrow">Topic 3 of 4 · The plan</p>
-    <h2>Depot by depot, year by year: two paths to 2035</h2>
-    <p>S0 is today's pace with the renewal floor. Unadjusted, the 2021-2025 pace is 77.2 zero-emission buses a year; it is adjusted for EMT's budgeted 70 and 65 buses in 2026 and 2027, and for the renewal floor: EMT buys no more gas buses, so every gas bus that reaches the end of its life is replaced by an electric one. S1 makes the fleet fully zero-emission by 2030. We recommend 2032: at EMT's best delivery year, 382 buses, that is when the last gas bus leaves. The plan says which depot converts when, what the fleet looks like each year, and what it costs and saves.</p>
-  </div>
-  <div class="topic-grid">
-    <div class="half">
-      <h3>How we got it <span class="badge">NB2b Roadmap</span></h3>
-      <ol>
-        <li>Depots convert in order, by depot: Carabanchel, Sanchinarro, Fuencarral, Entrevías, La Elipa; Carabanchel goes first, in 2027.</li>
-        <li>Within a depot, lines follow their priority rank in File 2.</li>
-        <li>A fleet ledger each year: gas buses retired, electric buses bought at the brief's 615,000 EUR (Standard) and 800,000 EUR (Articulated), chargers, depot works and grid.</li>
-        <li>Electricity, gas and CO2 from each year's fleet; CO2 avoided against the fleet of 2025.</li>
-        <li>Three conversion orders compared: depot by depot (chosen), the whole city at once, and a fixed depot order.</li>
-      </ol>
-    </div>
-    <div class="half">
-      <h3>What we found <span class="badge out">File_4.csv · scenario × year</span></h3>
-      <div class="kpis">
-        <div class="kpi"><b>100.0 %</b><span>zero-emission in 2030 under S1; S0 reaches 55.5 %</span></div>
-        <div class="kpi"><b>2030</b><span>S1 fully zero-emission; S0 only in 2035</span></div>
-        <div class="kpi"><b>1,499.2</b><span>M EUR invested 2026-2035 in S1, 1,442.6 to 1,583.8 in 1,000 random draws (1,500.1 in S0)</span></div>
-        <div class="kpi"><b>842,956</b><span>t CO2e avoided 2026-2035 in S1 (563,546 in S0)</span></div>
-      </div>
-      <p>S1 avoids the most CO2: in 2030 the fleet emits 19,536 t under S1 against 75,966 t under S0. At the brief's flat prices it costs about the same money, but the costs of going faster that are not priced fall mostly on S1, and it needs 483 new buses in one year against EMT's best year of 382. So we recommend 2032, because it can be delivered.</p>
-      <p class="feeds">Feeds <b>Lines</b> (each line's electrification year, written back to File 2) and <b>the simulation</b> (which buses are electric in each year).</p>
-    </div>
-    <div class="visual">
-      <svg class="chart" id="mini-plan" role="img" aria-label="Zero-emission share by year, S0 and S1"></svg>
-      <div class="legend" id="mini-plan-legend"></div>
-      <p class="cap">Zero-emission share of the fleet at year-end, File 4.</p>
-    </div>
-  </div>
-</section>
 
-<section class="sec topic" id="topic-benchmark" style="--c:var(--bench)">
-  <div class="sec-head">
-    <p class="eyebrow">Topic 4 of 4 · Benchmark</p>
-    <h2>Madrid against four European cities, measured the same way</h2>
-    <p>A benchmark is only fair if every city is measured with the same method. It also shows whether the method works outside Madrid.</p>
-  </div>
-  <div class="topic-grid">
-    <div class="half">
-      <h3>How we got it <span class="badge">NB3 Benchmark</span></h3>
-      <ol>
-        <li>The timetable engine that measured Madrid ran on the published timetables of Helsinki, Berlin, Brussels and Paris.</li>
-        <li>Fleets, zero-emission buses and targets from each operator's own reports; grid CO2 from the European Environment Agency.</li>
-        <li>Values without an exact published figure are marked proxy.</li>
-        <li>The lines step and the night-charge test re-run on a second city with only its inputs swapped: the recipe other cities can follow.</li>
-      </ol>
-    </div>
-    <div class="half">
-      <h3>What we found <span class="badge out">File_1.csv · one row per city</span></h3>
-      <div class="kpis">
-        <div class="kpi"><b>20.9 %</b><span>of Madrid's 2,210 buses zero-emission at the end of 2025 (462 buses)</span></div>
-        <div class="kpi"><b>440.6</b><span>MWh a day if every Madrid bus were electric</span></div>
-      </div>
-      <p>Zero-emission share at the end of 2025: Helsinki 46.0 %, Berlin 18.1 %, Brussels 10.8 %, Paris 23.4 %. Targets: Madrid 2030; Helsinki 2035; Berlin no dated target; Brussels 2035; Paris no dated target.</p>
-      <p>Madrid's grid emits 108.4 g CO2e per kWh: the factor the plan uses for every electric bus.</p>
-      <p class="feeds">Feeds <b>the plan</b> (how ambitious 2030 is next to its peers) and <b>the framework</b> (the same steps on any city's timetable).</p>
-    </div>
-    <div class="visual">
-      <svg class="chart" id="mini-bench" role="img" aria-label="Zero-emission share by city"></svg>
-      <p class="cap">Zero-emission share of the bus fleet, end 2025, File 1. Hatched: rests on a proxy value.</p>
-    </div>
-  </div>
-</section>
 
-<section class="sec" id="connections">
-  <div class="sec-head">
-    <p class="eyebrow">How the topics connect</p>
-    <h2>Four notebooks, four files, one model</h2>
-    <p>Each topic hands the next one a file. The simulation (NB4) checks that the four files agree with each other (81 cross-checks pass), then replays every duty of a weekday in every year of both scenarios.</p>
-  </div>
-  <div class="conn">
-    <svg viewBox="0 0 1200 624" role="img" aria-label="How the four topics connect">
-      <defs>
-        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5D6670"/></marker>
-      </defs>
-      <g class="node" transform="translate(40,40)"><rect width="260" height="96" rx="10" stroke="var(--lines)"/><text class="t" x="18" y="40" fill="var(--lines)">Lines</text><text class="s" x="18" y="68">NB1 → File_2.csv</text></g>
-      <g class="node" transform="translate(900,40)"><rect width="260" height="96" rx="10" stroke="var(--depots)"/><text class="t" x="18" y="40" fill="var(--depots)">Depots</text><text class="s" x="18" y="68">NB2a → File_3.csv</text></g>
-      <g class="node" transform="translate(900,464)"><rect width="260" height="96" rx="10" stroke="var(--plan)"/><text class="t" x="18" y="40" fill="var(--plan)">The plan</text><text class="s" x="18" y="68">NB2b → File_4.csv</text></g>
-      <g class="node" transform="translate(40,464)"><rect width="260" height="96" rx="10" stroke="var(--bench)"/><text class="t" x="18" y="40" fill="var(--bench)">Benchmark</text><text class="s" x="18" y="68">NB3 → File_1.csv</text></g>
-      <g class="node" transform="translate(440,236)"><rect width="320" height="128" rx="64" stroke="var(--sim)" style="fill:var(--ink)"/><text class="t" x="160" y="58" text-anchor="middle" fill="#fff">The city simulation</text><text class="s" x="160" y="88" text-anchor="middle" style="fill:#C9D3DC">NB4 · every duty, 2026 to 2035</text></g>
 
-      <path class="edge" d="M300 80 H900" stroke="var(--lines)" marker-end="url(#arr)"/>
-      <text class="lab" x="600" y="66" text-anchor="middle">each line's energy and depot: File 2 → night energy of File 3</text>
-      <path class="edge" d="M1030 136 V464" stroke="var(--depots)" marker-end="url(#arr)"/>
-      <text class="lab" x="1046" y="290">conversion year</text><text class="lab m" x="1046" y="308">of each depot</text>
-      <path class="edge" d="M900 512 H300" stroke="var(--plan)" marker-start="url(#arr)" style="stroke-dasharray:6 5"/>
-      <text class="lab" x="600" y="500" text-anchor="middle">Benchmark puts the plan's 2030 target next to the peers' targets</text>
-      <path class="edge" d="M170 464 V136" stroke="var(--bench)" marker-end="url(#arr)" style="stroke-dasharray:6 5"/>
-      <text class="lab" x="186" y="290">File 1's Madrid row =</text><text class="lab m" x="186" y="308">File 2's lines and km</text>
-      <path class="edge" d="M1100 560 V592 H16 V100 H40" stroke="var(--plan)" marker-end="url(#arr)" style="opacity:.7"/>
-      <text class="lab" x="600" y="612" text-anchor="middle" style="fill:var(--plan)">The plan writes each line's electrification year back into File 2</text>
 
-      <path class="edge" d="M300 110 L470 250" stroke="#5D6670" marker-end="url(#arr)"/>
-      <path class="edge" d="M900 110 L730 250" stroke="#5D6670" marker-end="url(#arr)"/>
-      <path class="edge" d="M900 490 L730 350" stroke="#5D6670" marker-end="url(#arr)"/>
-      <path class="edge" d="M300 490 L470 350" stroke="#5D6670" marker-end="url(#arr)"/>
-      <text class="lab m" x="380" y="215" text-anchor="end">duties and routes</text>
-      <text class="lab m" x="835" y="400">which buses are electric each year</text>
-      <text class="lab m" x="360" y="400" text-anchor="end">the same steps, any city</text>
-      <text class="lab m" x="790" y="215">night load against connection</text>
-    </svg>
-  </div>
-</section>
 
-<section class="sec view" id="view-i">
-  <div class="sec-head msg-head bi-show">
-    <p class="eyebrow"><span class="num">1</span>View (i) · the routes · File 2</p>
-    <h2>Battery range is not the limit</h2>
-    <p class="claim">Re-cutting the timetable takes the electric duties short of battery in 2030 from 93 to 0, with 17 spare buses EMT already owns. Each route is coloured by the year it turns electric, or by how it charges.</p>
-  </div>
-  <div class="sec-head story-only">
-    <p class="eyebrow">View (i) · File 2</p>
-    <h2>EMT routes by electrification year and charging strategy</h2>
-    <p>Each line in the year it turns electric under S1, or by how it charges. Hover a line for its row of File 2.</p>
-  </div>
-  <div class="vgrid">
-    <div class="card">
-      <div class="seg" role="group" aria-label="Colour the routes by" id="v1-mode"><button type="button" data-mode="year" aria-pressed="true">Electrification year</button><button type="button" data-mode="strategy" aria-pressed="false">Charging strategy</button></div>
-      <svg class="map" id="v1-map" role="img" aria-label="Map of EMT routes"></svg>
-      <div class="legend" id="v1-legend"></div>
-    </div>
-    <div class="card bi-show"><h3>Duties short of battery, S1 2030</h3><p class="sub">of 2,098 electric duties on the reference weekday · frozen_results.csv (NB1 re-cut)</p>
-      <ul class="hbars"><li><span>As timetabled</span><i style="--w:100%"></i><b>93</b></li><li class="ok"><span>After the re-cut</span><i style="--w:0%"></i><b>0</b></li></ul>
-      <p class="note">The re-cut hands trips from a bus that would run out to a spare bus, so every bus finishes its day on a night charge. Lines 88, 112, 164, 179, 200, 203 run further than one charge allows and are marked Opportunity.</p>
-    </div>
-    <div class="card story-only"><h3>What the colours say</h3><p class="sub">The plan converts depot by depot, so the colours come in areas: Carabanchel first, in 2027. Opportunity lines (88, 112, 164, 179, 200, 203) run further than one charge allows.</p><svg class="chart" id="v1-chart" role="img" aria-label="Electric buses by year, S1"></svg><p class="note">Battery-electric buses at year-end under S1, File 4.</p></div>
-  </div>
-  <p class="means bi-show"><b>For the plan:</b> buy buses with the brief's standard batteries and re-cut the timetable; range does not set the year.</p>
-  <p class="src-line bi-show">Sources: File_2.csv (the map) · frozen_results.csv (duties short before and after the re-cut)</p>
-</section>
 
-<section class="sec view" id="view-ii">
-  <div class="sec-head msg-head bi-show">
-    <p class="eyebrow"><span class="num">2</span>View (ii) · the depots · File 3</p>
-    <h2>Depot power is the limit</h2>
-    <p class="claim">With charging managed over the night the depots need 71 MW; File 3 connects 50.9 MW. 3 depots fall short: Fuencarral, Entrevías, Sanchinarro.</p>
-  </div>
-  <div class="sec-head story-only">
-    <p class="eyebrow">View (ii) · File 3</p>
-    <h2>Depots: lines, buses, power, connection and readiness</h2>
-    <p>Green = Ready, amber = Upgrade, red = Critical. A solid ring marks a connection evidenced from EMT's contracted power; a dashed ring an estimated one. Hover a depot for the source of its connection value.</p>
-  </div>
-  <div class="vgrid">
-    <div class="card"><svg class="map" id="v2-map" role="img" aria-label="Map of depots and their assigned lines"></svg><div class="legend" id="v2-legend"></div></div>
-    <div class="card" id="v2-chart-card"><h3>Managed peak against connection</h3><p class="sub">MW, File 3</p><svg class="chart" id="v2-chart" role="img" aria-label="Managed peak and connection by depot"></svg><div class="legend bi-show" id="v2-chart-legend"></div><div class="tw" id="v2-table"></div></div>
-  </div>
-  <p class="means bi-show"><b>For the plan:</b> request the grid first: 30.4 MW more for Fuencarral, Entrevías, Sanchinarro. A connection takes about 2 years, so all three requests go in 2026.</p>
-  <p class="src-line bi-show">Sources: File_3.csv (peaks, connections, readiness, evidence) · solar_study.csv (the shortfall against each depot's connection)</p>
-</section>
 
-<section class="sec view" id="view-iii">
-  <div class="sec-head msg-head bi-show">
-    <p class="eyebrow"><span class="num">5</span>View (iii) · the benchmark · File 1</p>
-    <h2>The method travels</h2>
-    <p class="claim">The method's first step ran on Helsinki, Berlin, Brussels, Paris from their public timetables alone, so every city is measured the same way as Madrid. Their lessons fit Madrid's plan.</p>
-  </div>
-  <div class="sec-head story-only">
-    <p class="eyebrow">View (iii) · File 1</p>
-    <h2>Benchmark: Madrid against selected European cities</h2>
-    <p>Lines and daily km from each city's timetable with the same method as Madrid; fleets from the operators. Hatched bars rest on a proxy value.</p>
-  </div>
-  <div class="v3grid bi-show">
-    <div class="card"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to 2025, then S0 and S1 (File 4). The other cities at the end of 2025 and their published target year (File 1).</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
-    <div class="card"><h3>The cities side by side</h3><p class="sub">File 1, one row per city · hatched: rests on a proxy value</p><div id="v3-table"></div></div>
-  </div>
-  <div class="card wide story-only"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
-  <div class="cgrid story-only">
-    <div class="card"><h3>Zero-emission share of the fleet</h3><p class="sub">%, end 2025</p><svg class="chart" id="v3-share" role="img" aria-label="Zero-emission share by city"></svg></div>
-    <div class="card"><h3>Buses in the fleet</h3><p class="sub">end 2025</p><svg class="chart" id="v3-fleet" role="img" aria-label="Fleet by city"></svg></div>
-    <div class="card"><h3>Bus km a day</h3><p class="sub">reference weekday timetable</p><svg class="chart" id="v3-km" role="img" aria-label="Daily km by city"></svg></div>
-    <div class="card"><h3>Energy if every bus were electric</h3><p class="sub">MWh a day</p><svg class="chart" id="v3-energy" role="img" aria-label="Energy by city"></svg></div>
-    <div class="card"><h3>Grid CO2</h3><p class="sub">g CO2e per kWh</p><svg class="chart" id="v3-grid" role="img" aria-label="Grid CO2 by city"></svg></div>
-    <div class="card"><h3>Zero-emission target year</h3><p class="sub">as published by each city</p><div class="tw" id="v3-targets"></div></div>
-  </div>
-  <p class="means bi-show"><b>For the plan:</b> secure the grid first, as Helsinki and Paris did; manage charging depot by depot, as Berlin and Paris do; convert one depot at a time, as Brussels does.</p>
-  <p class="src-line bi-show">Sources: File_1.csv (the cities) · File_4.csv and fleet_history.csv (Madrid's path) · nb3_lessons.csv (the lessons)</p>
-</section>
 
-<section class="sec bi-only" id="msg-pace">
-  <div class="sec-head msg-head">
-    <p class="eyebrow"><span class="num">3</span>The pace · roadmap analysis</p>
-    <h2>2030 cannot be delivered</h2>
-    <p class="claim">S1 needs 483 new electric buses in one year; the most EMT has received is 382, in 2018, and its best gain in zero-emission buses is 115. The 2032 path holds 382 a year from 2028.</p>
-  </div>
-  <div class="card paceCard"><h3>Electric buses added each year, in place of gas buses</h3><p class="sub">EMT's record to 2025, then the three paths to 2035; the dashed line is EMT's best year</p><svg class="chart" id="m3-chart" role="img" aria-label="Electric buses added each year under S1, the 2032 path and S0, against EMT's best year"></svg><div class="legend" id="m3-legend"></div></div>
-  <p class="means"><b>For the plan:</b> the 2028 tender must secure 382 electric buses a year. At 300 a year the last gas bus leaves in 2033, the stop-loss.</p>
-  <p class="src-line">Sources: fleet_ledger_capex.csv (S0, S1) · path_2032_by_year.csv (the 2032 path) · fleet_history.csv (EMT's record) · roadmap_assumption_tests.csv (EMT's best year)</p>
-</section>
 
-<section class="sec view" id="view-iv">
-  <div class="sec-head msg-head bi-show">
-    <p class="eyebrow"><span class="num">4</span>View (iv) · the two scenarios · File 4</p>
-    <h2>2032, with 2033 as the stop-loss: money does not separate the paths</h2>
-    <p class="claim">At the brief's prices S1 invests 1,499.2 M EUR over the decade, S0 1,500.1 M EUR and the 2032 path 1,500 M EUR: every gas bus is replaced once in ten years on any path. What separates them is what can be delivered.</p>
-  </div>
-  <div class="sec-head story-only">
-    <p class="eyebrow">View (iv) · File 4</p>
-    <h2>The two scenarios, 2026 to 2035</h2>
-    <p>S0, today's pace with the renewal floor (unadjusted, the 2021-2025 pace is 77.2 zero-emission buses a year; the adjustment adds EMT's budgeted 70 and 65 buses in 2026 and 2027 and replaces every gas bus at the end of its life with an electric one), against S1, fully zero-emission by 2030. Over the decade S1 invests 1,499.2 M EUR (1,442.6 to 1,583.8 in 1,000 random draws) against 1,500.1 M EUR and avoids 842,956 t CO2e against 563,546 t. At the brief's flat prices the money is about the same, but the costs of going faster that are not priced fall mostly on S1, and S1 needs 483 new buses in one year against EMT's best year of 382. We recommend 2032 because it can be delivered.</p>
-    <p><b>Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</b></p>
-  </div>
-  <div class="v4grid bi-show">
-    <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share-bi" role="img" aria-label="Zero-emission share by year, S0, S1 and the 2032 path"></svg></div>
-    <div class="card"><h3>Investment</h3><p class="sub">M EUR a year</p><svg class="chart" id="v4-capex-bi" role="img" aria-label="Investment by year, S0, S1 and the 2032 path"></svg></div>
-    <div class="card"><h3>Fleet CO2</h3><p class="sub">t CO2e a year</p><svg class="chart" id="v4-co2-bi" role="img" aria-label="CO2 by year"></svg></div>
-    <div class="card"><h3>CO2 avoided</h3><p class="sub">t CO2e a year, against the fleet of 2025</p><svg class="chart" id="v4-av-bi" role="img" aria-label="CO2 avoided by year"></svg></div>
-  </div>
-  <div class="legend bi-show" id="v4-legend-bi"></div>
-  <p class="means bi-show">Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.</p>
-  <p class="src-line bi-show">Sources: File_4.csv (S0 and S1, all four charts) · path_2032_by_year.csv (the 2032 line on the share and investment charts: our recommendation, roadmap analysis, not File 4)</p>
-  <div class="cgrid story-only">
-    <div class="card"><h3>Zero-emission share</h3><p class="sub">% of fleet at year-end</p><svg class="chart" id="v4-share" role="img" aria-label="Zero-emission share by year"></svg></div>
-    <div class="card"><h3>Investment</h3><p class="sub">M EUR a year</p><svg class="chart" id="v4-capex" role="img" aria-label="Investment by year"></svg></div>
-    <div class="card"><h3>Fleet CO2</h3><p class="sub">t CO2e a year</p><svg class="chart" id="v4-co2" role="img" aria-label="CO2 by year"></svg></div>
-    <div class="card"><h3>CO2 avoided</h3><p class="sub">t CO2e a year, against the fleet of 2025</p><svg class="chart" id="v4-av" role="img" aria-label="CO2 avoided by year"></svg></div>
-  </div>
-  <div class="legend story-only" id="v4-legend"></div>
-</section>
-
-<section class="sec" id="files">
-  <div class="sec-head">
-    <p class="eyebrow">The four files</p>
-    <h2>Every value on this page comes from these files</h2>
-    <p>The four files exactly as the notebooks saved them.<span class="bi-show"> Click a file to open it. The 2032 path, the buses added each year and EMT's record come from the analysis tables named under each chart.</span><span class="story-only"> The simulation adds the day replay of NB4, a modelled supplement that never changes the files.</span></p>
-  </div>
-  <details open><summary>File_1.csv · benchmark</summary><div class="tw" id="t1"></div></details>
-  <details><summary>File_2.csv · lines</summary><div class="tw" id="t2"></div></details>
-  <details open><summary>File_3.csv · depots</summary><div class="tw" id="t3"></div></details>
-  <details open><summary>File_4.csv · scenarios</summary><div class="tw" id="t4"></div></details>
-</section>
-
-<footer>Built 26 November 2026, 21:48 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
+<footer>Built 26 November 2026, 22:48 from the frozen files and analysis tables.<span class="story-only"> The day replay is modelled on the timetable of 18 November 2026.</span></footer>
 
 <div class="tipbox" id="tip" hidden></div>
 
@@ -1204,6 +850,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ topic visuals
 (function topics() {
+  if (!$('#topic-lines')) return; // the story page has no appendix (D-078); the parts live on the BI page
   netMap($('#mini-lines'), { w: 600, h: 520, width: 1.1, colour: (l) => STRAT_COL[l.charging_strategy] || COL.cng, tip: (l) => ['Line ' + l.line_id + ' ' + l.name, l.charging_strategy.replace('_', ' ') + ' · ' + num(l.km_per_bus_day, 1) + ' km per bus a day'] });
   legend($('#mini-lines-legend'), Object.keys(STRAT_COL).map((k) => ({ c: STRAT_COL[k], t: k.replace('_', ' ') })));
   const md = netMap($('#mini-depots'), { w: 600, h: 520, width: 1.1, colour: (l) => depotColour[l.depot_name] || COL.cng });
@@ -1216,6 +863,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ view (i): routes by year or strategy
 (function viewOne() {
+  if (!$('#view-i')) return;
   let mode = 'year';
   const years = Array.from(new Set(F2.map((r) => r.electrification_year))).sort();
   const yc = (y) => YEAR_COL[Math.max(0, Math.min(YEAR_COL.length - 1, years.indexOf(y)))];
@@ -1230,6 +878,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ view (ii): depots
 (function viewTwo() {
+  if (!$('#view-ii')) return;
   const BIP = document.body.classList.contains('bi');
   const m = netMap($('#v2-map'), { w: BIP ? 700 : 900, h: BIP ? 560 : 620, width: 1.4, opacity: 0.75, colour: (l) => depotColour[l.depot_name] || COL.cng, tip: (l) => ['Line ' + l.line_id + ' ' + l.name, 'Assigned to ' + l.depot_name] });
   DEP.forEach((d) => {
@@ -1258,6 +907,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ view (iii): benchmark
 (function viewThree() {
+  if (!$('#view-iii')) return;
   const rows = (key, d, unit, proxyKeys) => F1.map((r) => ({ label: r.city, v: r[key], c: r.city === 'Madrid' ? COL.ink : COL.bench, proxy: (proxyKeys || [key]).some((k) => isProxy(r.city, k)), txt: num(r[key], d) + (unit || '') }));
   barChart($('#v3-share'), rows('ze_share_pct', 1, ' %', ['ze_fleet', 'fleet_total']), { w: 420 });
   barChart($('#v3-fleet'), rows('fleet_total', 0, ''), { w: 420 });
@@ -1289,6 +939,7 @@ const isProxy = (city, field) => (PACK.proxy[city] || []).indexOf(field) >= 0;
 
 // ------------------------------------------------------------------ view (iv): scenarios
 (function viewFour() {
+  if (!$('#view-iv')) return;
   const two = (key) => [{ name: 'S0', c: S0C, v: f4s(0, key) }, { name: 'S1', c: S1C, v: f4s(1, key) }];
   seriesChart($('#v4-share'), two('ze_share_pct'), { ymax: 100, unit: ' %', d: 1, fmtY: (v) => num(v) + ' %' });
   seriesChart($('#v4-capex'), two('capex_meur'), { bars: true, unit: ' M EUR', d: 1 });
@@ -1345,8 +996,10 @@ function tableInto(box, rows, cols) {
   rows.forEach((r) => { const tr = el('tr'); cols.forEach((c) => { const v = r[c]; const td = el('td', typeof v === 'number' ? null : 'txt', v == null ? '' : String(v)); tr.append(td); }); tb.append(tr); });
   t.append(tb); box.textContent = ''; box.append(t);
 }
-tableInto($('#t1'), F1.map((r) => Object.assign({}, r, { source_urls: (r.source_urls || '').split(';').length + ' sources' })));
-tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
+if ($('#files')) {
+  tableInto($('#t1'), F1.map((r) => Object.assign({}, r, { source_urls: (r.source_urls || '').split(';').length + ' sources' })));
+  tableInto($('#t2'), F2); tableInto($('#t3'), F3); tableInto($('#t4'), F4);
+}
 
 // ------------------------------------------------------------------ the stage: one bus, its depot, the city (T-039)
 // Everything drawn is read from the pack. The camera, sizes and colours are layout, not results.
@@ -2095,7 +1748,7 @@ $('#poster').addEventListener('click', next);
 $('#v-explore').addEventListener('click', () => setExplore(!stage.classList.contains('explore')));
 // the BI page keeps year, play, scenario and lens in view; the rest opens with More controls (D-077)
 $('#s-more').addEventListener('click', (e) => { const on = !stage.classList.contains('more'); stage.classList.toggle('more', on); e.target.setAttribute('aria-expanded', String(on)); e.target.textContent = on ? 'Fewer controls' : 'More controls'; });
-$('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('appendix-top').scrollIntoView({ behavior: 'smooth' }); });
+if ($('#appendix')) $('#appendix').addEventListener('click', (e) => { e.preventDefault(); document.body.classList.add('appendix'); window.dispatchEvent(new Event('resize')); document.getElementById('appendix-top').scrollIntoView({ behavior: 'smooth' }); });
 $('#s-yr').min = YEARS[0]; $('#s-yr').max = LASTY;
 $('#s-hour').addEventListener('input', (e) => setHour(+e.target.value));
 $('#s-yr').addEventListener('input', (e) => setYear(+e.target.value));

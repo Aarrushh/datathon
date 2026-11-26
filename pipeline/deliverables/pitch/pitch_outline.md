@@ -4,7 +4,7 @@
 
 The pitch is given from the story page `pipeline/output/Madrid_Simulation.html` (D-070): one sentence per step, the simulation behind it. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
-The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
+The spoken lines are 690 words: 4:56 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
 
 | # | Time | Part | Serves |
 |---|---|---|---|
@@ -13,26 +13,26 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 | 3 | 1:10-1:45 | The depots: power is the limit | Evidence, conditions, investment |
 | 4 | 1:45-2:05 | The plan | Path, conditions |
 | 5 | 2:05-3:00 | The cost, and who pays | Investment |
-| 6 | 3:00-3:55 | Trust: what failed, and the bad days | Assumptions, conditions |
-| 7 | 3:55-4:15 | Other cities: the method and what it needs | Evidence |
-| 8 | 4:15-4:45 | Monday | Investment, implementation |
+| 6 | 3:00-3:20 | Other cities: the method and what it needs | Evidence |
+| 7 | 3:20-4:15 | Trust: what failed, and the bad days | Assumptions, conditions |
+| 8 | 4:15-4:25 | The answer | Path |
+| 9 | 4:25-4:55 | Monday | Investment, implementation |
 
 ---
 
 ## 1. The answer: 2032, and why not 2030 (0:00-0:40)
 
-**On the page:** The opening: one bus, the city, then bars for the CO2 of the three paths, the buses 2030 needs, and the most EMT has received in a year
+**On the page:** The opening: one bus, the city, then bars for the buses 2030 needs against EMT's best year for all buses, the depots' managed peak against the power contracted today, and the answer
 
-**The numbers behind it:** 2,210 buses, 234 lines, 5 depots. 2030 needs 483 new buses in one year; EMT's best year is 382; at 382 a year the last gas bus leaves in 2032. CO2 avoided over the decade: 2030 843 thousand tonnes, 2032 746 thousand, today's pace with the renewal floor 564 thousand (unadjusted, the 2021-2025 pace is 77.2 buses a year; the adjustment adds the budgeted 70 and 65 buses of 2026 and 2027 and replaces every gas bus at the end of its life with an electric one). Ten-year cost: 1,499.2, 1,500.1 and 1,500.1 M€. Madrid's published target (File 1): 2030, in wording that covers the buses in service, not the whole fleet; EMT's chief executive has since given 2033.
+**The numbers behind it:** 2,210 buses, 234 lines, 5 depots. 2030 needs 483 new buses in one year; EMT's best year for all buses is 382; at 382 a year the last gas bus leaves in 2032. The depots' managed peak is 71 MW against 30.9 MW contracted today and La Elipa's 20 MW planned. CO2 avoided over the decade: 2030 843 thousand tonnes, 2032 746 thousand, today's pace with the renewal floor 564 thousand (unadjusted, the 2021-2025 pace is 77.2 buses a year; the adjustment adds the budgeted 70 and 65 buses of 2026 and 2027 and replaces every gas bus at the end of its life with an electric one). Ten-year cost: 1,499.2, 1,500.1 and 1,500.1 M€. Madrid's published target (File 1): 2030, in wording that covers the buses in service, not the whole fleet; EMT's chief executive has since given 2033.
 
 **Say:**
 - This is one bus in Madrid, driving its real timetable.
 - EMT runs 2,210 of them, on 234 lines, from 5 depots, and most burn gas.
 - Can every one be zero-emission by 2030?
-- We compared three paths: finishing in 2030, in 2032, or at today's pace with the renewal floor in 2035.
-- At the brief's prices all three cost about 1,500 million euros: every gas bus is replaced once on any path.
-- Money does not decide, though 2030 avoids the most CO2; its unpriced costs of going faster are the highest.
-- And 2030 cannot be delivered: it needs 483 new buses in a year against EMT's best of 382, grid power at 3 depots by 2028, and La Elipa by mid-2029.
+- No: 2030 cannot be delivered. It needs 483 new buses in one year; EMT's best year for all buses is 382.
+- And the depots: with charging managed they need 71 megawatts, against 30.9 contracted today and La Elipa's 20 planned.
+- 2032 can be delivered, at 382 buses a year, for about the same money: at the brief's prices every path costs about 1,500 million euros.
 - Our answer: 100 % zero-emission by 2032; if the 2028-2031 electric-bus orders (about 382 a year) or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027, EMT moves to 2033 at 300 buses a year.
 
 ## 2. The bus: range is not the limit (0:40-1:10)
@@ -70,7 +70,7 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 **Say:**
 - The plan converts one depot at a time, from Carabanchel in 2027 to La Elipa in 2032.
 - No depot gets its buses before its grid connection is live, and no bus leaves service during the works.
-- From 2028 the plan replaces 382 gas buses a year, EMT's best year ever; the 2028 tender must show makers can deliver that many electric ones.
+- From 2028 the plan replaces 382 gas buses a year, EMT's best year for all buses; the 2028 tender must show makers can deliver that many electric ones.
 - Ours is below EMT's own figure of more than 2,000 million: it leaves out VAT, escalation, contingency and unpriced costs.
 
 ## 5. The cost, and who pays (2:05-3:00)
@@ -86,22 +86,7 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 - Cheaper running repays part of it: about 34 million euros a year.
 - The rest, 22 million a year, would have to come from the city and the transport authority: a condition, not yet agreed.
 
-## 6. Trust: what failed, and the bad days (3:00-3:55)
-
-**On the page:** Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life
-
-**The numbers behind it:** 200 assumptions in the register: 61 on depots and grid, 44 on lines and timetable, 36 on other cities, 28 on roadmap and costs, 19 on the fleet, 12 on the simulation; 178 tested, the others decided or verified. 81 cross-checks of NB4 pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed; latest request Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, so all three go in now. At 300 buses a year the last gas bus leaves in 2033. Bus life: at 12 years today's pace with the renewal floor costs 1,500.1 M€ and 2030 1,499.2; at 15 years, 1,044.7 and 1,378.7 M€, which is why the case rests on delivery, not on cost.
-
-**Say:**
-- These numbers rest on 200 assumptions, from depot power and bus life to bus prices and which day stands for the year.
-- We tested 178. Three were wrong.
-- We had ignored the drive to the depot; counting it is why we rearranged the timetable.
-- We had assumed rooftop solar could supply the missing power; it cannot, so the grid request stays.
-- And one line's bus size came from Wikipedia, so we treat that line as uncertain.
-- On a very hot day air conditioning takes 20 % of the battery, and 312 of 2,123 buses need a midday recharge.
-- Bus life matters most: at 15 years, not 12, going slowly is cheaper, so our case rests on delivery.
-
-## 7. Other cities: the method and what it needs (3:55-4:15)
+## 6. Other cities: the method and what it needs (3:00-3:20)
 
 **On the page:** Chapter 'Other cities': the method passes over four city maps
 
@@ -113,9 +98,33 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 - Their lessons fit Madrid: grid first, charging managed depot by depot, one depot at a time.
 - And be wary of 2030: Berlin's 2030 target slipped to 2035.
 
-## 8. Monday (4:15-4:45)
+## 7. Trust: what failed, and the bad days (3:20-4:15)
 
-**On the page:** Chapter 'Monday', then the close on the bus
+**On the page:** Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life
+
+**The numbers behind it:** 200 assumptions in the register: 61 on depots and grid, 44 on lines and timetable, 36 on other cities, 28 on roadmap and costs, 19 on the fleet, 12 on the simulation; 178 tested, the others decided or verified. 81 cross-checks of NB4 pass. Hot day: 20 % of the range lost, 312 of 2,123 buses short, 27 minutes of top-up on average; with a battery at 80 % as well, 757. Night without grid: 66 % of trips run all electric, 85 % in 2028. Grid connection: 2 years assumed. The plan requests all three in 2026, so they are reinforced by 2028; the latest dates, Sanchinarro by 2026, Fuencarral by 2028, Entrevías by 2029, are the last moment a request still keeps the 2032 path. At 300 buses a year the last gas bus leaves in 2033, the stop-loss. Bus life: at 12 years today's pace with the renewal floor costs 1,500.1 M€ and 2030 1,499.2; at 15 years, 1,044.7 and 1,378.7 M€, which is why the case rests on delivery, not on cost.
+
+**Say:**
+- These numbers rest on 200 assumptions, from depot power and bus life to bus prices and which day stands for the year.
+- We tested 178. Three were wrong.
+- We had ignored the drive to the depot; counting it is why we rearranged the timetable.
+- We had assumed rooftop solar could supply the missing power; it cannot, so the grid request stays.
+- And one line's bus size came from Wikipedia, so we treat that line as uncertain.
+- On a very hot day air conditioning takes 20 % of the battery, and 312 of 2,123 buses need a midday recharge.
+- Bus life matters most: at 15 years, not 12, going slowly is cheaper, so our case rests on delivery.
+
+## 8. The answer (4:15-4:25)
+
+**On the page:** The answer, on the bus: the last gas bus leaves
+
+**The numbers behind it:** The last gas bus leaves in 2032 at 382 buses a year; at 300 a year, in 2033, the stop-loss.
+
+**Say:**
+- Madrid's last gas bus leaves in 2032; if the orders or the grid commitments slip, the stop-loss is 2033.
+
+## 9. Monday (4:25-4:55)
+
+**On the page:** Chapter 'Monday': the five actions
 
 **The numbers behind it:** Five actions: the power Fuencarral, Entrevías, Sanchinarro are short, 30.4 MW (25.6 MW with Sanchinarro's announced 8 MW; 3.8 M€); 382 electric buses a year; managed charging; the re-cut with 17 reserve buses; the loan talks, with 22 M€ a year from the city and the Consorcio as a condition.
 
@@ -125,7 +134,6 @@ The spoken lines are 700 words: 5:00 at 140 words a minute, the pitch's limit is
 - Switch on the charging software at the first converted depot.
 - Rearrange the timetable with the 17 spare buses.
 - And open loan talks with the city and the transport authority.
-- Then Madrid's last gas bus leaves in 2032.
 
 ## To prepare
 

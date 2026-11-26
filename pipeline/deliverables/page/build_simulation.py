@@ -853,6 +853,8 @@ TEXT = {
     "w_s0_kt": width(path_s0["co2_avoided_t"], path_s1["co2_avoided_t"]),
     "w_p32_kt": width(path_ours["co2_avoided_t"], path_s1["co2_avoided_t"]),
     "w_best": width(best_rate, s1_max_buy),
+    "w_contracted": width(contracted_mw, managed_mw),
+    "w_planned": width(planned_mw, managed_mw),
     "w_short_after": width(
         fz("S1 2030 duties short after the re-cut (home depot)"),
         fz("S1 2030 duties short before the re-cut"),
@@ -1170,8 +1172,52 @@ page = page.replace(
     "__PACK__",
     json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
 )
+# the story page carries no appendix (D-078): the four views, where the numbers come from, the topics, how
+# they connect and the four files are on the BI page (Deliverable 3), so they leave the story page, with
+# the parts only the BI page shows, the section bar and the appendix link; each chapter keeps its source line
+STORY_CUT = (
+    "answer",
+    "appendix-top",
+    "topic-lines",
+    "topic-depots",
+    "topic-plan",
+    "topic-benchmark",
+    "connections",
+    "view-i",
+    "view-ii",
+    "view-iii",
+    "msg-pace",
+    "view-iv",
+    "files",
+)
+story_page = page
+for part in STORY_CUT:
+    story_page, n_cut = re.subn(
+        rf'\n<section class="[^"]*" id="{part}".*?\n</section>\n',
+        "\n",
+        story_page,
+        count=1,
+        flags=re.S,
+    )
+    if n_cut != 1:
+        raise SystemExit(
+            f"the template has no section {part} to leave off the story page"
+        )
+story_page, n_nav = re.subn(
+    r'\n<nav class="nav".*?</nav>\n', "\n", story_page, count=1, flags=re.S
+)
+story_page, n_link = re.subn(
+    r'\s*<a class="down story-only" href="#appendix-top" id="appendix">.*?</a>',
+    "",
+    story_page,
+    count=1,
+)
+if (n_nav, n_link) != (1, 1):
+    raise SystemExit(
+        "the template has no section bar or appendix link to leave off the story page"
+    )
 OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(page, encoding="utf-8")
+OUT.write_text(story_page, encoding="utf-8")
 bi_page, n_title = re.subn(
     r"<title>.*?</title>", f"<title>{BI_TITLE}</title>", page, count=1
 )

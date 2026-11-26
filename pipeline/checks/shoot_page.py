@@ -1,18 +1,21 @@
-"""Proof V-15: a script opens the HTML file and saves a picture of the opening outline and title,
-each of the four topic introductions, the view of how the topics connect, the simulation in 2026
-and in 2035 by day and by night, and the brief's four required views.
+"""Proof V-15: a script opens the HTML files and saves a picture of the opening outline and title,
+the simulation in 2026 and in 2035 by day and by night and the question chapters (the story page),
+and the brief's four required views and the four files (the BI page). The story page has no appendix
+(D-078, Q-185): its topics and the view of how they connect are no longer pictured.
 
     python pipeline/checks/shoot_page.py
 
 Files looked for in pipeline/output/ (name patterns, the first in name order):
-    PAGE      *story*.html, Madrid_*.html   the story page (task T-028)
-    BI PAGE   EMT_BI_*.html                 the BI page (tasks T-047, T-050, T-057): its answer bar, its
-                                            five messages (views (i), (ii), (iv), (iii) and the pace), and
-                                            its simulation under each lens of the brief's views
+    PAGE      *story*.html, Madrid_*.html   the story page (tasks T-028, T-058): the simulation
+    BI PAGE   EMT_BI_*.html                 the BI page (tasks T-047, T-050, T-057, T-058): its answer bar,
+                                            its five messages (views (i), (ii), (iv), (iii) and the pace),
+                                            its simulation under each lens of the brief's views, and the
+                                            four files
 
 What the page must offer (the contract this check reads):
-    an element with each id in PARTS: the opening outline and title, the four topics, how the
-    topics connect, the simulation, and the four views (i) to (iv);
+    the story page: an element with each id in PARTS, the simulation with the opening outline and title;
+    the BI page: an element with each id in BI_PARTS, the four views (i) to (iv), the answer bar, the
+    pace message and the four files;
     the simulation shows the year and hour given in the address, as #simulation&year=YYYY&hour=HH.
 
 What it does: for each picture in SHOTS it opens the page at that address in a headless Chrome or
@@ -36,18 +39,7 @@ from pipeline.checks.check import check, finish, need_match
 OUTPUT = ROOT / "pipeline" / "output"
 PAGE = ("*story*.html", "Madrid_*.html")
 SHOTS_DIR = ROOT / "pipeline" / "checks" / "verdicts" / "reports" / "shots"
-PARTS = [
-    "stage",
-    "topic-lines",
-    "topic-depots",
-    "topic-plan",
-    "topic-benchmark",
-    "connections",
-    "view-i",
-    "view-ii",
-    "view-iii",
-    "view-iv",
-]
+PARTS = ["stage"]
 DAY_HOUR, NIGHT_HOUR = 12, 2
 SIM_YEARS = (2026, 2035)
 # the five questions are chapters 1, 2, 3, 6 and 5 of the stage (D-044, D-056)
@@ -65,21 +57,20 @@ SHOTS = {
         for name, hour in (("day", DAY_HOUR), ("night", NIGHT_HOUR))
     },
     **{f"chapter-{n}": f"stage&chapter={ch}" for n, ch in QUESTIONS.items()},
-    **{part: part for part in PARTS if part != "stage"},
 }
-# the BI page (T-047, T-050): the simulation it opens on, each lens of the brief's views on the map, and
-# the four views as charts below it
+# the BI page (T-047, T-050, T-058): the simulation it opens on, each lens of the brief's views on the map,
+# the four views as charts below it, and the four files (the story page no longer holds them, D-078)
 BI_PAGE = ("EMT_BI_*.html",)
 BI_LENSES = ("live", "year", "strategy", "depots", "cities")
-BI_PARTS = ("answer", "msg-pace")
+VIEWS = ("view-i", "view-ii", "view-iii", "view-iv")
+BI_PARTS = ("answer", "msg-pace", *VIEWS, "files")
 BI_SHOTS = {
     **{
         f"bi-{lens}": f"stage&lens={lens}&level=city&year=2030&hour={DAY_HOUR:02d}"
         for lens in BI_LENSES
     },
-    **{f"bi-{part}": part for part in PARTS if part.startswith("view-")},
-    # the answer bar and the message with no view of its own (T-057, D-077): with views (i), (ii), (iv)
-    # and (iii) above, a picture of each of the five messages
+    # the four views, the answer bar, the message with no view of its own (T-057, D-077) and the four
+    # files: with views (i), (ii), (iv) and (iii), a picture of each of the five messages
     **{f"bi-{part}": part for part in BI_PARTS},
 }
 WINDOW = "1440,900"
@@ -120,7 +111,7 @@ def main() -> None:
     check(
         "the page marks every part to picture",
         not absent,
-        f"no element with id: {absent}" if absent else "11 parts",
+        f"no element with id: {absent}" if absent else ", ".join(PARTS),
     )
     exe = browser()
     if not check(
@@ -133,7 +124,7 @@ def main() -> None:
     bi_html = bi_page.read_text(encoding="utf-8", errors="replace")
     absent_bi = [p for p in BI_PARTS if f'id="{p}"' not in bi_html]
     check(
-        "the BI page marks its answer bar and its pace message",
+        "the BI page marks its answer bar, its pace message, the four views and the files",
         not absent_bi,
         f"no element with id: {absent_bi}" if absent_bi else ", ".join(BI_PARTS),
     )
