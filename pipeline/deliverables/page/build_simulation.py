@@ -286,6 +286,60 @@ ze_gain_row = max(
     ),
     key=lambda r: r["ze_net_added"],
 )
+# depot power on the File 3 basis (D-079): the connection of every depot in File 3, the part that is
+# planned (La Elipa's substation, Estimated), and the shortfall of each Critical depot against its own
+# File 3 connection (solar_study.csv, extra_power_mw); the ledger's grid MW counts Sanchinarro's
+# announced connection (AS-121), the value of the answers table
+connection_mw = sum(d["connection_mw_estimate"] for d in file3)
+planned_mw = sum(
+    d["connection_mw_estimate"]
+    for d in file3
+    if d["connection_evidence"] == "Estimated"
+)
+shortfall_mw = sum(
+    r["extra_power_mw"]
+    for r in table(HAND / "solar_study.csv")
+    if r["readiness_status"] == "Critical"
+)
+planned_sanchinarro = float(ASKED["planned_mw", "Sanchinarro"])
+# S0 named for what it is (D-079): today's pace with the renewal floor, beside the unadjusted pace
+# (the pace used, in the words of the roadmap test table) and the two factors that adjust it
+pace_test = next(r for r in roadmap_tests if r["variable"] == "ze_stock_2020-12-31")
+s0_pace_unadj = re.search(r"pace used (\d+(?:\.\d+)?)", pace_test["measure"]).group(1)
+s0_budgeted = [
+    r["ze_added"]
+    for r in table(HAND / "fleet_ledger_capex.csv")
+    if r["scenario"] == 0 and r["year"] in (2026, 2027)
+]
+# the ranges the tables hold (D-079): S1 capex in the 1,000 random draws, and S1 capex with no grid
+# cost and at twice the central cost per MW (the sweep of the roadmap tests)
+mc_capex = next(
+    r
+    for r in table(HAND / "roadmap_mc_bands.csv")
+    if next(iter(r.values())) == "s1_capex_meur"
+)
+grid_sweep = sorted(
+    r["s1_capex_meur"]
+    for r in roadmap_tests
+    if r["variable"] == "grid_connection_cost_per_mw"
+)
+# what the register's assumptions are about (D-079 item 11): its rows by topic, counted
+REGISTER_TOPICS = {
+    "depots and grid": ("research-depots.csv", "nb2-depots.csv"),
+    "lines and timetable": ("nb1-lines.csv", "src-madrid.csv"),
+    "other cities": ("research-peers.csv", "nb3-benchmark.csv"),
+    "roadmap and costs": ("nb2-roadmap.csv",),
+    "the fleet": ("research-fleet.csv",),
+    "the simulation": ("nb4-simulation.csv",),
+}
+register_rows = table(PIPE / "register" / "assumptions_register.csv")
+topic_counts = {
+    topic: sum(r["source_file"] in files for r in register_rows)
+    for topic, files in REGISTER_TOPICS.items()
+}
+if sum(topic_counts.values()) != len(register_rows):
+    raise SystemExit("a register row has a source file outside REGISTER_TOPICS")
+register_tested = sum(str(r["status"]).startswith("tested") for r in register_rows)
 ranking = {r["ranking"]: r for r in table(HAND / "ranking_comparison.csv")}
 recut = {
     f"{r['scenario']}-{r['year']}": {
@@ -571,6 +625,19 @@ target_list = "; ".join(
     for r in file1
 )
 peer_share_list = ", ".join(f"{r['city']} {fmt(r['ze_share_pct'], 1)} %" for r in peers)
+# the answer as a target with a stop-loss (D-076), written once here for the story page and the BI
+# page: the orders, the grid commitments and the date by which both must be signed are its trigger
+STOP_LOSS = {
+    "orders": "2028-2031",
+    "grid": "the 2028 grid commitments for Fuencarral and Entrevías",
+    "by": "the end of 2027",
+}
+SLOW_YEAR = int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))
+ANSWER = (
+    f"Our answer: 100 % zero-emission by {int(credible_year)}; if the {STOP_LOSS['orders']} electric-bus orders"
+    f" (about {fmt(best_rate)} a year) or {STOP_LOSS['grid']} are not signed by {STOP_LOSS['by']},"
+    f" EMT moves to {SLOW_YEAR} at {fmt(SLOW_RATE)} buses a year."
+)
 
 TEXT = {
     "ref_date": ref_date,
@@ -632,6 +699,25 @@ TEXT = {
     "saved_mw": fmt(unmanaged_mw - managed_mw),
     "grid_mw": fmt(grid_mw, 1),
     "grid_meur": fmt(path_ours["grid_meur"], 1),
+    "connection_mw": fmt(connection_mw, 1),
+    "planned_mw": fmt(planned_mw),
+    "shortfall_mw": fmt(shortfall_mw, 1),
+    "sanchinarro_mw": fmt(planned_sanchinarro),
+    "grid_capex_none": fmt(grid_sweep[0], 1),
+    "grid_capex_twice": fmt(grid_sweep[-1], 1),
+    "mc_capex_low": fmt(mc_capex["low (p5)"], 1),
+    "mc_capex_high": fmt(mc_capex["high (p95)"], 1),
+    "s0_pace_unadj": s0_pace_unadj,
+    "s0_2026": fmt(s0_budgeted[0]),
+    "s0_2027": fmt(s0_budgeted[1]),
+    "reg_topics": ", ".join(f"{fmt(n)} on {t}" for t, n in topic_counts.items()),
+    "reg_tested": fmt(register_tested),
+    "electric_extra": fmt(asked("electric_extra_meur")),
+    "p32_extra_t": fmt(asked("electric_extra_eur_per_t", "2032 path")),
+    "s1_extra_t": fmt(asked("electric_extra_eur_per_t", "S1")),
+    "s0_extra_t": fmt(asked("electric_extra_eur_per_t", "S0")),
+    "madrid_target": str(int(madrid["ze_target_year"])),
+    "answer": ANSWER,
     "bus_meur": fmt(path_ours["bus_meur"]),
     "works_meur": fmt(path_ours["works_meur"]),
     "charger_meur": fmt(path_ours["charger_meur"]),

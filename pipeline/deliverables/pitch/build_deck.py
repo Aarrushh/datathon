@@ -118,6 +118,49 @@ recipe_fixed = n0((recipe["city_must_supply"] == "no").sum())
 brussels = night_charge[night_charge["city"] == "Brussels"]
 brussels_ok = n0(brussels["lasts_day_on_night_charge"].astype(bool).sum())
 capex = n1(p_32["capex_meur"])
+# depot power on the File 3 basis (D-079): the connection of every depot, the planned part (La Elipa),
+# and each Critical depot's shortfall against its own File 3 connection (solar_study.csv)
+connection = n1(f3["connection_mw_estimate"].sum())
+planned = n0(
+    f3.loc[f3["connection_evidence"] == "Estimated", "connection_mw_estimate"].sum()
+)
+solar = read_table(HANDOFF / "solar_study.csv")
+shortfall = n1(
+    solar.loc[solar["readiness_status"] == "Critical", "extra_power_mw"].sum()
+)
+# S0 named for what it is (D-079): the unadjusted pace in the words of the roadmap test table, and
+# the two factors that adjust it (the budgeted 2026 and 2027 buses, the renewal floor)
+pace_test = one(tests[tests["variable"] == "ze_stock_2020-12-31"], "the S0 pace test")
+s0_unadj = re.search(r"pace used (\d+(?:\.\d+)?)", pace_test["measure"]).group(1)
+s0_ledger = ledger[ledger["scenario"] == 0].set_index("year")["ze_added"]
+S0_NAME = "today's pace with the renewal floor"
+# the ranges the tables hold (D-079): S1 capex in the random draws and with no grid cost or twice it
+mc = read_table(HANDOFF / "roadmap_mc_bands.csv", index_col=0)
+mc_low, mc_high = (
+    n1(mc.loc["s1_capex_meur", "low (p5)"]),
+    n1(mc.loc["s1_capex_meur", "high (p95)"]),
+)
+grid_sweep = sorted(
+    tests.loc[tests["variable"] == "grid_connection_cost_per_mw", "s1_capex_meur"]
+)
+# what the register's assumptions are about (D-079 item 11): its rows by topic, counted
+REGISTER_TOPICS = {
+    "depots and grid": ("research-depots.csv", "nb2-depots.csv"),
+    "lines and timetable": ("nb1-lines.csv", "src-madrid.csv"),
+    "other cities": ("research-peers.csv", "nb3-benchmark.csv"),
+    "roadmap and costs": ("nb2-roadmap.csv",),
+    "the fleet": ("research-fleet.csv",),
+    "the simulation": ("nb4-simulation.csv",),
+}
+topic_counts = {
+    topic: int(register["source_file"].isin(files).sum())
+    for topic, files in REGISTER_TOPICS.items()
+}
+if sum(topic_counts.values()) != len(register):
+    raise SystemExit("a register row has a source file outside REGISTER_TOPICS")
+reg_topics = ", ".join(f"{n0(n)} on {k}" for k, n in topic_counts.items())
+reg_tested = n0(register["status"].astype(str).str.startswith("tested").sum())
+madrid_target = int(madrid["ze_target_year"])
 # what a client asks beyond capex (D-063): the answers of client_questions.py, by item and path
 ASKED = {(r.item, r.path): float(r.value) for r in asked_table.itertuples()}
 P32, NOW, EL = "2032 path", "2025 fleet kept", "all electric"
@@ -172,11 +215,17 @@ slow_rate = max(
     if k.startswith("last_cng_year_at_") and asked(k) == emt_target
 )
 # the answer as a target with a stop-loss, in the same words as the report, the story page and the BI page (D-076)
+STOP_LOSS = {
+    "orders": "2028-2031",
+    "grid": "the 2028 grid commitments for Fuencarral and Entrevías",
+    "by": "the end of 2027",
+}
 ANSWER = (
-    f"Our answer: 100 % zero-emission by {credible_year}; if the 2028-2031 electric-bus orders (about {best_rate} a year)"
-    " or the 2028 grid commitments for Fuencarral and Entrevías are not signed by the end of 2027,"
+    f"Our answer: 100 % zero-emission by {credible_year}; if the {STOP_LOSS['orders']} electric-bus orders (about {best_rate} a year)"
+    f" or {STOP_LOSS['grid']} are not signed by {STOP_LOSS['by']},"
     f" EMT moves to {emt_target} at {slow_rate} buses a year."
 )
+sanch_mw = n0(asked("planned_mw", "Sanchinarro"))
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
     f"{p} {int(v)}"
@@ -197,20 +246,23 @@ parts = [
         time="0:00-0:40",
         title=f"The answer: {credible_year}, and why not {s1_year}",
         serves="Path",
-        page="The opening: one bus, the city, then bars for the CO2 of the three paths, the buses 2030 needs, and EMT's own target",
+        page="The opening: one bus, the city, then bars for the CO2 of the three paths, the buses 2030 needs, and the most EMT has received in a year",
         numbers=(
             f"{n0(madrid['fleet_total'])} buses, {n0(madrid['n_bus_lines'])} lines, {n_depots} depots. "
             f"{s1_year} needs {most_in_a_year} new buses in one year; EMT's best year is {best_rate}; at {best_rate} a year the last gas bus leaves in {credible_year}. "
             f"CO2 avoided over the decade: {s1_year} {thousand(p_s1['co2_avoided_t'])} tonnes, {credible_year} {thousand(p_32['co2_avoided_t'])}, "
-            f"today's pace {thousand(p_s0['co2_avoided_t'])}. Ten-year cost: {n1(p_s1['capex_meur'])}, {capex} and {n1(p_s0['capex_meur'])} M€. EMT's own target: {emt_target}."
+            f"{S0_NAME} {thousand(p_s0['co2_avoided_t'])} (unadjusted, the 2021-2025 pace is {s0_unadj} buses a year; the adjustment adds the budgeted "
+            f"{n0(s0_ledger[2026])} and {n0(s0_ledger[2027])} buses of 2026 and 2027 and replaces every gas bus at the end of its life with an electric one). "
+            f"Ten-year cost: {n1(p_s1['capex_meur'])}, {capex} and {n1(p_s0['capex_meur'])} M€. Madrid's published target (File 1): {madrid_target}, "
+            f"in wording that covers the buses in service, not the whole fleet; EMT's chief executive has since given {emt_target}."
         ),
         say=[
             "This is one bus in Madrid, driving its real timetable.",
             f"EMT runs {n0(madrid['fleet_total'])} of them, on {n0(madrid['n_bus_lines'])} lines, from {n_depots} depots, and most burn gas.",
             f"Can every one be zero-emission by {s1_year}?",
-            f"We compared three paths: finishing in {s1_year}, in {credible_year}, or at today's pace in {last_year}.",
-            f"At the brief's prices all three cost about {n0(p_32['capex_meur'])} million euros, because every gas bus is replaced once in ten years on any path.",
-            f"So money does not decide, though {s1_year} avoids the most CO2; and the unpriced costs of going faster fall mostly on {s1_year}.",
+            f"We compared three paths: finishing in {s1_year}, in {credible_year}, or at {S0_NAME} in {last_year}.",
+            f"At the brief's prices all three cost about {n0(p_32['capex_meur'])} million euros: every gas bus is replaced once on any path.",
+            f"Money does not decide, though {s1_year} avoids the most CO2; its unpriced costs of going faster are the highest.",
             f"And {s1_year} cannot be delivered: it needs {most_in_a_year} new buses in a year against EMT's best of {best_rate}, grid power at {n_critical} depots by 2028, and La Elipa by mid-2029.",
             ANSWER,
         ],
@@ -225,8 +277,8 @@ parts = [
             f"which uses {reserve} reserve buses EMT already owns. The page shows the km of the bus on screen against its range."
         ),
         say=[
-            "The first worry is range, so we followed every bus through a normal weekday.",
-            f"This one has more kilometres to drive than its battery allows, so in the evening it stops. {short_before} of {duties_tt} electric buses would do the same.",
+            "The first worry is range, so we followed every bus through a weekday.",
+            f"This one has more kilometres to drive than its battery allows, so in the evening it stops, like {short_before} of {duties_tt} electric buses.",
             "The fix is not a bigger battery: a spare bus takes over some of its trips.",
             f"EMT already owns the {reserve} spare buses this needs. Range is not the problem.",
         ],
@@ -237,16 +289,19 @@ parts = [
         serves="Evidence, conditions, investment",
         page="Chapter 'The depots': the bars at each depot for today, all at once, managed, reinforced",
         numbers=(
-            f"{contracted} MW contracted today; {unmanaged} MW if every bus plugs in on arrival; {managed} MW with managed charging; "
-            f"{n_critical} of {n_depots} depots Critical ({critical}); reinforcement {grid_mw} MW for {n1(p_32['grid_meur'])} M€."
+            f"Connections in File 3: {connection} MW, of which {contracted} MW contracted today (contracted power; reading it as the site's physical limit "
+            f"is an assumption, AS-004) and La Elipa's {planned} MW planned; {unmanaged} MW if every bus plugs in on arrival; {managed} MW with managed charging; "
+            f"{n_critical} of {n_depots} depots Critical ({critical}), together {shortfall} MW short of their File 3 connection; {grid_mw} MW with "
+            f"Sanchinarro's announced {sanch_mw} MW (AS-121), {n1(p_32['grid_meur'])} M€ at the central cost per MW; with no grid cost or twice it, "
+            f"S1 capex is {n1(grid_sweep[0])} to {n1(grid_sweep[-1])} M€."
         ),
         say=[
             "The real problem is electricity at the depots, where the buses charge at night.",
-            f"Today the depots are connected for {contracted} megawatts.",
+            f"Today the depots have {contracted} megawatts contracted, and La Elipa {planned} planned.",
             f"If every bus began charging the moment it got home, they would need {unmanaged}.",
             f"Software that spreads the charging across the night brings that down to {managed}.",
-            f"Even so, {n_critical} depots fall short: {critical}. {always_critical} falls short under all {n_readings} connection readings we tested.",
-            f"They need {grid_mw} megawatts more: only {n1(p_32['grid_meur'])} million euros, but years to connect, so request it first.",
+            f"Even so, {n_critical} depots fall short: {critical}; {always_critical} under all {n_readings} connection readings we tested.",
+            f"Together they are {shortfall} megawatts short. That costs little, but takes years to connect, so request it first.",
         ],
     ),
     dict(
@@ -256,13 +311,13 @@ parts = [
         page="Chapter 'The plan': the decade plays on our path, each depot's lines turn green in its year; the roadmap beside it: the year, the depot, who acts and what must come first",
         numbers=(
             f"First depot: {first_depot['depot_name']}, {n0(num('depot works: lowest share of buses usable'))} % of buses usable during the works; "
-            f"{best_rate} electric buses a year; last gas bus out in {credible_year}. All electric on our path: {depot_years}."
+            f"{best_rate} electric buses a year from 2028 ({best_rate} is EMT's best year for all buses, {best_rate_year}); last gas bus out in {credible_year}. All electric on our path: {depot_years}."
         ),
         say=[
             f"The plan converts one depot at a time, from {path_first.rsplit(' ', 1)[0]} in {path_first.rsplit(' ', 1)[1]} to {path_last.rsplit(' ', 1)[0]} in {path_last.rsplit(' ', 1)[1]}.",
             "No depot gets its buses before its grid connection is live, and no bus leaves service during the works.",
-            f"Each year EMT replaces {best_rate} gas buses, its best year for all buses, in {best_rate_year}; the 2028 tender must show makers can deliver that many electric ones.",
-            f"Ours is below EMT's own {a('emt_own_cost_estimate_meur')} million because it leaves out VAT, escalation, contingency and unpriced costs of going faster.",
+            f"From 2028 the plan replaces {best_rate} gas buses a year, EMT's best year ever; the 2028 tender must show makers can deliver that many electric ones.",
+            f"Ours is below EMT's own figure of more than {a('emt_own_cost_estimate_meur')} million: it leaves out VAT, escalation, contingency and unpriced costs.",
         ],
     ),
     dict(
@@ -271,21 +326,25 @@ parts = [
         serves="Investment",
         page="Chapter 'The cost': the four parts of the cost, bars for the running cost, the payback and the cash peak, then one bar split in two (what gas buses would cost anyway, the extra that is borrowed) and bars for who repays it each year",
         numbers=(
-            f"Ten-year cost: today's pace {n1(p_s0['capex_meur'])} M€, our path {capex} M€, {s1_year} {n1(p_s1['capex_meur'])} M€. "
-            f"Cost per tonne: {n0(p_s0['eur_per_t'])}, {n0(p_32['eur_per_t'])} and {n0(p_s1['eur_per_t'])} €; on the net CO2 figure our path is {a('eur_per_t_net_low', P32)} to {a('eur_per_t_net_high', P32)} €. "
+            f"Ten-year cost: {S0_NAME} {n1(p_s0['capex_meur'])} M€, our path {capex} M€, {s1_year} {n1(p_s1['capex_meur'])} M€ "
+            f"({mc_low} to {mc_high} M€ in the random draws). "
+            f"Going electric adds {n0(asked('electric_extra_meur'))} M€ to renewing with gas buses: {a('electric_extra_eur_per_t', 'S0')}, "
+            f"{a('electric_extra_eur_per_t', P32)} and {a('electric_extra_eur_per_t', 'S1')} € per tonne of CO2 avoided. "
             f"Capex, energy and maintenance of the decade, discounted at {a('rate_4_pct')} %: {a('cost_discounted_4pct_meur', 'S0')}, {a('cost_discounted_4pct_meur', P32)} and {a('cost_discounted_4pct_meur', 'S1')} M€. "
-            f"Energy and maintenance: {a('running_meur_year', NOW, 1)} M€ a year today, {a('running_meur_year', EL, 1)} all electric. "
+            f"Energy and maintenance: {a('running_meur_year', NOW, 1)} M€ a year today, {a('running_meur_year', EL, 1)} all electric; maintenance from one study "
+            "(Hooftman, Messagie and Coosemans, 2018). "
             f"Highest year {n1(p_32['highest_year_meur'])} M€ against EMT's {a('emt_investment_2025_meur', d=1)} M€ of investment in 2025: {peak_times} times. "
             f"Financing: {a('renewal_anyway_meur', P32)} M€ is the same buses bought as gas buses; the extra {a('borrowed_extra_meur', P32)} M€ is borrowed as it is spent, "
             f"{a('loan_years')} years at {a('loan_rate_pct')} %. The debt peaks at {a('debt_peak_meur', P32)} M€ in {int(asked('debt_peak_year', P32))} and is cleared by {int(asked('loan_end_year', P32))} "
-            f"with {a('saving_meur_a_year', P32)} M€ a year of running cost saved (at EMT's published km) and {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
+            f"with {a('saving_meur_a_year', P32)} M€ a year of running cost saved (at EMT's published km) and, as a condition not yet agreed, "
+            f"{a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
         ),
         say=[
             f"The plan costs {n0(p_32['capex_meur'])} million euros over ten years.",
             f"About half, {a('renewal_anyway_meur', P32)} million, EMT would spend anyway on replacing old gas buses.",
             f"The other half, {a('borrowed_extra_meur', P32)} million, is the extra cost of choosing electric, and we propose that EMT borrows it.",
             f"Cheaper running repays part of it: about {a('saving_meur_a_year', P32)} million euros a year.",
-            f"The rest, {a('city_meur_a_year', P32)} million a year, would come from the city and the transport authority: {a('city_cent_per_trip', P32, 1)} cents per trip.",
+            f"The rest, {a('city_meur_a_year', P32)} million a year, would have to come from the city and the transport authority: a condition, not yet agreed.",
         ],
     ),
     dict(
@@ -294,23 +353,24 @@ parts = [
         serves="Assumptions, conditions",
         page="Chapter 'Trust': the three failed tests, then bars for a hot day and for the morning after a night without grid, then the time each grid request has to spare, and bars for bus life",
         numbers=(
-            f"{n0(len(register))} assumptions in the register, every one tested or decided; {n0(num('NB4 cross-checks that pass'))} cross-checks of NB4 pass. "
+            f"{n0(len(register))} assumptions in the register: {reg_topics}; {reg_tested} tested, the others decided or verified. "
+            f"{n0(num('NB4 cross-checks that pass'))} cross-checks of NB4 pass. "
             f"Hot day: {a('hot_day_range_loss_pct')} % of the range lost, {a('duties_short', 'hot day')} of {a('duties')} buses short, {a('topup_minutes_average', 'hot day')} minutes of top-up on average; "
             f"with a battery at {a('battery_soh_warranty_pct')} % as well, {a('duties_short', 'hot day, aged battery')}. "
             f"Night without grid: {a('trips_run_pct', EL)} % of trips run all electric, {a('trips_run_pct', str(mid_year))} % in {mid_year}. "
             f"Grid connection: {a('grid_connection_years')} years assumed; latest request {apply_years}, so all three go in now. "
             f"At {slow_rate} buses a year the last gas bus leaves in {emt_target}. "
-            f"Bus life: at {n0(life_used['life_years'])} years today's pace costs {n1(life_used['s0_capex_meur'])} M€ and {s1_year} {n1(life_used['s1_capex_meur'])}; "
-            f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€."
+            f"Bus life: at {n0(life_used['life_years'])} years {S0_NAME} costs {n1(life_used['s0_capex_meur'])} M€ and {s1_year} {n1(life_used['s1_capex_meur'])}; "
+            f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€, which is why the case rests on delivery, not on cost."
         ),
         say=[
-            f"These numbers rest on {n0(len(register))} assumptions, such as how much power each depot has and how long a bus lasts.",
-            "We wrote them all down and tested them. Three were wrong.",
+            f"These numbers rest on {n0(len(register))} assumptions, from depot power and bus life to bus prices and which day stands for the year.",
+            f"We tested {reg_tested}. Three were wrong.",
             "We had ignored the drive to the depot; counting it is why we rearranged the timetable.",
             "We had assumed rooftop solar could supply the missing power; it cannot, so the grid request stays.",
             "And one line's bus size came from Wikipedia, so we treat that line as uncertain.",
-            f"On a very hot day, air conditioning uses about {a('hot_day_range_loss_pct')} % of the battery: {a('duties_short', 'hot day')} of {a('duties')} buses need a midday recharge.",
-            f"Bus life matters most: we assumed {n0(life_used['life_years'])} years; at {n0(life_long['life_years'])}, going slowly becomes cheaper.",
+            f"On a very hot day air conditioning takes {a('hot_day_range_loss_pct')} % of the battery, and {a('duties_short', 'hot day')} of {a('duties')} buses need a midday recharge.",
+            f"Bus life matters most: at {n0(life_long['life_years'])} years, not {n0(life_used['life_years'])}, going slowly is cheaper, so our case rests on delivery.",
         ],
     ),
     dict(
@@ -335,11 +395,11 @@ parts = [
         serves="Investment, implementation",
         page="Chapter 'Monday', then the close on the bus",
         numbers=(
-            f"Five actions: {grid_mw} MW of reinforcement at {critical} ({n1(p_32['grid_meur'])} M€); {best_rate} electric buses a year; "
-            f"managed charging; the re-cut with {reserve} reserve buses; the loan talks and {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio."
+            f"Five actions: the power {critical} are short, {shortfall} MW ({grid_mw} MW with Sanchinarro's announced {sanch_mw} MW; {n1(p_32['grid_meur'])} M€); {best_rate} electric buses a year; "
+            f"managed charging; the re-cut with {reserve} reserve buses; the loan talks, with {a('city_meur_a_year', P32)} M€ a year from the city and the Consorcio as a condition."
         ),
         say=[
-            f"On Monday, EMT should do five things. Request the extra {grid_mw} megawatts for the three depots.",
+            "On Monday, EMT should do five things. Request the extra power for the three depots.",
             f"Launch a tender for {best_rate} electric buses a year.",
             "Switch on the charging software at the first converted depot.",
             f"Rearrange the timetable with the {reserve} spare buses.",
@@ -468,24 +528,28 @@ guide += [
     "",
     f"- **Why not {s1_year}?** It needs {most_in_a_year} electric buses in one year; EMT's best year is {best_rate}. No tested rate reaches {s1_year}.",
     f"- **Is {s1_year} not greener?** Yes: {thousand(p_s1['co2_avoided_t'])} tonnes avoided against {thousand(p_32['co2_avoided_t'])}. It also costs the same. It fails on delivery, not on merit, and it would scrap {n1(p_s1['early_value_meur'])} M€ of gas buses early.",
-    f"- **Why not just keep today's pace?** Same {n0(p_32['capex_meur'])} M€, but {thousand(p_s0['co2_avoided_t'])} tonnes avoided instead of {thousand(p_32['co2_avoided_t'])}, and gas buses until {int(p_s0['first_year_100_pct'])}.",
+    f"- **Why not just keep {S0_NAME}?** Same {n0(p_32['capex_meur'])} M€, but {thousand(p_s0['co2_avoided_t'])} tonnes avoided instead of {thousand(p_32['co2_avoided_t'])}, and gas buses until {int(p_s0['first_year_100_pct'])}.",
     f"- **What does {credible_year} cost?** {capex} M€ over ten years, against {n1(p_s1['capex_meur'])} M€ and {n1(p_s0['capex_meur'])} M€. "
     + LIMITS,
-    f"- **Is the grid in the cost?** Yes: {n1(p_32['grid_meur'])} M€ for {grid_mw} MW. It is small; the time it takes is the risk, so the request comes first.",
+    f"- **Is the grid in the cost?** Yes: {n1(p_32['grid_meur'])} M€ for {grid_mw} MW at the central cost per MW; the {grid_mw} MW counts Sanchinarro's announced {sanch_mw} MW, "
+    f"and against File 3 the three depots are {shortfall} MW short. With no grid cost or twice it, S1 capex is {n1(grid_sweep[0])} to {n1(grid_sweep[-1])} M€. "
+    "It is small; the time it takes is the risk, so the request comes first.",
     f"- **Where do the {reserve} buses come from?** EMT's reserve: buses it owns that are in no duty on the reference day. The fleet does not grow.",
-    "- **What is the connection number?** Contracted power from EMT's February 2025 electricity tender: a billing limit, not cable capacity. La Elipa's is its planned substation.",
+    "- **What is the connection number?** Contracted power from EMT's February 2025 electricity tender: a billing limit, not cable capacity; reading it as the site's physical limit is an assumption (AS-004). "
+    f"La Elipa's is its planned substation. In File 3 they add to {connection} MW: {contracted} MW contracted, {planned} MW planned.",
     f"- **Which assumptions failed?** Three tests: the depot runs were left out ({over_service} buses over range became {over_runs}), solar was taken as enough to cover the power gap, and one line's bus size rested on weak evidence. Each was fixed or replaced.",
-    f"- **What could change the answer?** Bus life. At {n0(life_long['life_years'])} years instead of {n0(life_used['life_years'])}, today's pace is cheaper: {n1(life_long['s0_capex_meur'])} M€ against {n1(life_long['s1_capex_meur'])} M€ for {s1_year}.",
+    f"- **What could change the answer?** Bus life. At {n0(life_long['life_years'])} years instead of {n0(life_used['life_years'])}, {S0_NAME} is cheaper: {n1(life_long['s0_capex_meur'])} M€ against {n1(life_long['s1_capex_meur'])} M€ for {s1_year}. "
+    "That is why our case rests on what can be delivered, not on cost.",
     f"- **Did the whole method run on the other cities?** No. The lines step did; the recipe lists the {recipe_city} inputs a city supplies for the depot and cost steps.",
-    f"- **What about running costs?** Outside capex, on sourced prices: {n1(asked('running_meur_year', NOW))} M€ a year today, {n1(asked('running_meur_year', EL))} M€ all electric. Our path saves {run_saving} M€ by {last_year}, {n0(asked('running_saving_meur_more_than_s0', P32))} M€ more than today's pace. The modelled gas bill is {n1(asked('gas_bill_meur_year', NOW))} M€; EMT paid {n1(asked('emt_gas_bill_2024_meur'))} M€ in 2024.",
-    f"- **Does it pay for itself?** Not quite. The extra price of an electric bus is repaid in {n1(asked('premium_payback_years'))} years; the bus lasts {bus_life_years}. The gap is about {n0(asked('premium_not_covered_meur'))} M€ for the whole fleet. Maintenance rests on one study, so say it is a proxy.",
-    f"- **Is the CO2 figure fair?** It is on the low side. It counts the gas at the tailpipe and already takes off the CO2 of the electricity the buses use, {a('electricity_pct_of_gas', P32)} % of the saving. It leaves out the gas supply chain ({n0(asked('gas_chain_pct'))} % more) and battery production. With both, our path avoids {n0(asked('avoided_with_both_low_kt', P32))} to {n0(asked('avoided_with_both_high_kt', P32))} kt, not {n0(p_32['co2_avoided_t'] / 1e3)} kt, so a tonne costs {a('eur_per_t_net_low', P32)} to {a('eur_per_t_net_high', P32)} €, not {n0(p_32['eur_per_t'])}. If Spain's grid reaches its 2030 target, {n0(asked('avoided_kt', P32))} kt before those two.",
+    f"- **What about running costs?** Outside capex, on sourced prices: {n1(asked('running_meur_year', NOW))} M€ a year today, {n1(asked('running_meur_year', EL))} M€ all electric. Our path saves {run_saving} M€ by {last_year}, {n0(asked('running_saving_meur_more_than_s0', P32))} M€ more than {S0_NAME}. The modelled gas bill is {n1(asked('gas_bill_meur_year', NOW))} M€; EMT paid {n1(asked('emt_gas_bill_2024_meur'))} M€ in 2024.",
+    f"- **Does it pay for itself?** Not quite. The extra price of an electric bus is repaid in {n1(asked('premium_payback_years'))} years; the bus lasts {bus_life_years}. The gap is about {n0(asked('premium_not_covered_meur'))} M€ for the whole fleet. Maintenance rests on one study (Hooftman, Messagie and Coosemans, 2018), so say it is a proxy.",
+    f"- **Is the CO2 figure fair?** It is on the low side. It counts the gas at the tailpipe and already takes off the CO2 of the electricity the buses use, {a('electricity_pct_of_gas', P32)} % of the saving. It leaves out the gas supply chain ({n0(asked('gas_chain_pct'))} % more) and battery production. With both, our path avoids {n0(asked('avoided_with_both_low_kt', P32))} to {n0(asked('avoided_with_both_high_kt', P32))} kt, not {n0(p_32['co2_avoided_t'] / 1e3)} kt. If Spain's grid reaches its 2030 target, {n0(asked('avoided_kt', P32))} kt before those two.",
     f"- **Does it clean Madrid's air?** A little: {n0(asked('nox_avoided_t', P32))} tonnes of NOx in the decade. Madrid's highest station is at {n0(asked('madrid_no2_highest_2025'))}: under today's limit of {n0(asked('madrid_no2_limit'))}, above the {n0(asked('eu_no2_limit_2030'))} that applies from 2030. So it helps, but the main case is CO2.",
     f"- **What is the cleaner air worth in euros?** Little, and we say so. At the European Commission's published damage costs the NOx and the particles avoided are worth {a('air_value_low_meur', P32)} to {a('air_value_high_meur', P32)} M€ in the decade, at most {a('air_value_high_pct_of_capex', P32, 1)} % of the plan. Modern gas buses are already clean at the tailpipe; our rates are from two new buses on a test bench, so it is a floor. Cleaner air does not pay for the plan. CO2 and the {n0(asked('eu_no2_limit_2030'))} limit from 2030 do.",
     f"- **Who does what, and when?** In 2026 EMT files the three grid requests, launches the tender and opens the loan talks with the City Council and the Consorcio; the distributor must answer in {a('grid_proposal_days')} days. The depots go all electric in this order: {depot_years}. One rule holds every year: no bus is delivered to a depot before its grid connection is in service. The loan is repaid by {int(asked('loan_end_year', P32))}. The report has the table, with the owner and the gate for each year.",
     "- **What is outside this study?** Four things that come next: the procurement strategy, staff training and the unions, the legal frame for the city's payment, and the end of life of the batteries. We sized the plan; we did not design its delivery. We would also check our figures against the data of the electric buses EMT already runs before the tender is written.",
     f"- **What about the batteries?** EMT asks for a {n0(asked('warranty_years'))}-year warranty; the bus lasts {bus_life_years}. A new battery is up to {n0(asked('pack_keur'))} thousand € a bus, and for buses bought from 2028 it falls after {last_year}.",
-    f"- **How is it paid for?** {a('renewal_anyway_meur', P32)} M€ is what the same buses would cost as gas buses: EMT renews its fleet anyway. The extra {a('borrowed_extra_meur', P32)} M€ is borrowed as it is spent. The debt peaks at {a('debt_peak_meur', P32)} M€ in {int(asked('debt_peak_year', P32))} and is cleared by {int(asked('loan_end_year', P32))}: the running cost saved repays {a('saving_meur_a_year', P32)} M€ a year once the fleet is electric, and the city and the Consorcio add {a('city_meur_a_year', P32)} M€ a year, {a('city_cent_per_trip', P32, 1)} cents a trip.",
+    f"- **How is it paid for?** {a('renewal_anyway_meur', P32)} M€ is what the same buses would cost as gas buses: EMT renews its fleet anyway. The extra {a('borrowed_extra_meur', P32)} M€ is borrowed as it is spent. The debt peaks at {a('debt_peak_meur', P32)} M€ in {int(asked('debt_peak_year', P32))} and is cleared by {int(asked('loan_end_year', P32))}: the running cost saved repays {a('saving_meur_a_year', P32)} M€ a year once the fleet is electric, and the city and the Consorcio would add {a('city_meur_a_year', P32)} M€ a year, {a('city_cent_per_trip', P32, 1)} cents a trip, a condition of the plan they have not yet agreed.",
     f"- **Is {a('renewal_anyway_meur', P32)} M€ really in EMT's budget?** It is {a('renewal_anyway_meur_a_year', P32)} M€ a year. EMT invested {a('emt_investment_2025_meur', d=1)} M€ in 2025 and {a('emt_investment_2024_meur')} M€ in 2024, and its draft 2027 budget has {a('emt_investment_2027_budget_meur', d=1)} M€. It is a cost EMT cannot avoid on any path, not money already set aside.",
     f"- **Why a loan, and from whom?** The EIB lends up to {a('eib_max_share_pct')} % of a project and lent EMT {a('eib_loan_meur')} M€ over {a('loan_years')} years in 2024. Our peak debt is {a('debt_peak_pct_of_capex', P32)} % of the plan. The rate, {a('loan_rate_pct')} %, is our assumption; the Madrid region paid {a('region_green_bond_coupon_pct', d=1)} % on a green bond in 2026.",
     f"- **Who has to agree?** The Consorcio, above all. It paid EMT {a('crtm_payment_2025_meur', d=1)} M€ in 2025; the City Council paid {a('city_contribution_2025_meur', d=1)} M€. If the Consorcio cuts what it pays per km as EMT's costs fall, the saving cannot repay the loan. That condition is the first thing to settle.",
@@ -505,13 +569,14 @@ guide += [
     f"- **What if a supplier cannot deliver?** At {slow_rate} a year the date is {emt_target}. Split the tender between makers, as EMT already does.",
     f"- **What does EMT get for the old gas buses?** Almost nothing. The only sale we found is {a('resale_lot_eur')} € for {a('resale_lot_buses')} broken gas vehicles in 2024, and in 2023 EMT gave {a('donated_buses_2023')} old buses away. At that price the {a('gas_buses_leaving', P32)} buses bring {a('resale_meur', 'floor', 1)} M€. Even at ten times that it is {a('resale_meur', 'ten times the floor', 1)} M€, under 1 % of the plan, so no number in the plan changes. The gas stations written off are not covered.",
     "- **What if the rules change?** A tighter air limit or an earlier EU date favours going faster; a cut in funds favours going slower. The yearly tender lets EMT speed up or slow down without changing the plan.",
-    f"- **You do not discount. Does that change the answer?** No. Take everything EMT pays in the decade, capex, energy and maintenance, and bring each year back to 2025 at {a('rate_4_pct')} %: {a('cost_discounted_4pct_meur', 'S0')} M€ at today's pace, {a('cost_discounted_4pct_meur', P32)} M€ on our path, {a('cost_discounted_4pct_meur', 'S1')} M€ for {s1_year}. They are within {a('cost_spread_4pct_pct', d=1)} % of each other: going faster spends earlier and saves on running costs sooner. At {a('rate_2_pct')} % our path is the cheaper one, at {a('rate_6_pct')} % today's pace is, by {a('cost_above_s0_6pct_meur', P32)} M€. So cost does not choose between the paths. CO2 does.",
+    f"- **You do not discount. Does that change the answer?** No. Take everything EMT pays in the decade, capex, energy and maintenance, and bring each year back to 2025 at {a('rate_4_pct')} %: {a('cost_discounted_4pct_meur', 'S0')} M€ at {S0_NAME}, {a('cost_discounted_4pct_meur', P32)} M€ on our path, {a('cost_discounted_4pct_meur', 'S1')} M€ for {s1_year}. They are within {a('cost_spread_4pct_pct', d=1)} % of each other: going faster spends earlier and saves on running costs sooner. At {a('rate_2_pct')} % our path is the cheaper one, at {a('rate_6_pct')} % {S0_NAME} is, by {a('cost_above_s0_6pct_meur', P32)} M€. So cost does not choose between the paths. CO2 does.",
     f"- **What does going electric cost per tonne, against simply renewing with gas buses?** The extra is {n0(asked('electric_extra_meur'))} M€: the higher bus price and the depots. That is {n0(asked('electric_extra_eur_per_t', P32))} € a tonne on our path, {n0(asked('electric_extra_eur_per_t_after_saving', P32))} € after the running cost saved.",
-    f"- **Is it really {best_rate} a year?** {best_rate} gas buses are replaced a year. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
+    f"- **Is it really {best_rate} a year?** From 2028 the plan replaces {best_rate} gas buses a year; {best_rate} is EMT's best year for all buses, in {best_rate_year}. With the renewal of old electric buses the path buys up to {n0(asked('buses_bought_most', P32))} in {int(asked('buses_bought_most_year', P32))}, a little above EMT's record. Say it before they find it.",
     "- **Why not biomethane in the gas buses?** The brief counts only battery and hydrogen buses as zero-emission, so it cannot reach 100 %. We did not cost it.",
     f"- **What is your weakest point?** One weekday stands for the whole year. The km EMT really runs are {a('km_published_pct_of_modelled')} % of that, so our totals of energy and CO2 run high. Every path carries the same factor, so the comparison holds. Say it before they find it.",
     f"- **Has another city tried {s1_year}?** Berlin did, and dropped it. Its lesson is ours: depots, not buses, set the pace. Staff shortage was also a stated cause there.",
-    f"- **How does this compare with EMT's own target?** EMT's chief executive has said {emt_target} and more than {a('emt_own_cost_estimate_meur')} M€. We find {credible_year} is possible at EMT's best delivery year, for {n1(p_32['capex_meur'])} M€ in 2026 to {last_year} at the brief's prices. The two figures do not cover the same things, so do not call ours cheaper.",
+    f"- **How does this compare with EMT's own target?** Madrid's published target is {madrid_target} (File 1), and its latest wording covers the buses in service, not the whole fleet. "
+    f"EMT's chief executive has since said {emt_target} and more than {a('emt_own_cost_estimate_meur')} M€. We find {credible_year} is possible at EMT's best delivery year, for {n1(p_32['capex_meur'])} M€ in 2026 to {last_year} at the brief's prices. The two figures do not cover the same things, so do not call ours cheaper.",
     f"- **What about the gas buses retired early?** On our path {n1(p_32['early_value_meur'])} M€ of their value is written off. It is not new spending, so it is shown beside capex, not in it.",
     "- **What is not covered?** Staff and workshop training, the gas stations written off, and how available electric buses are. Say so plainly.",
     "",

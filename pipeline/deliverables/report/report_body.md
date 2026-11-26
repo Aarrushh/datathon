@@ -134,7 +134,7 @@ Limitations:
 | Mid-2029 | La Elipa reopens as an all-electric depot with 20 MW. |
 | 2032 | Last CNG bus leaves service. |
 
-2032 is chosen because it can be delivered, not for its cost per tonne: S1 avoids CO2 more cheaply per tonne but needs deliveries EMT has never made. Our capex is below EMT's own figure (more than 2,000 M EUR) because it excludes VAT, price escalation, contingency and the items of Annex T; EMT's is a quoted order of size, not a costed plan.
+2032 is chosen because it can be delivered, not for its cost per tonne: going electric adds less per tonne of CO2 in S1, but S1 needs deliveries EMT has never made. Our capex is below EMT's own figure (more than 2,000 M EUR) because it excludes VAT, price escalation, contingency and the items of Annex T; EMT's is a quoted order of size, not a costed plan.
 
 <div class="pagebreak"></div>
 
