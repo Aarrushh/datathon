@@ -406,6 +406,17 @@ unphased = [
     and str(r["level_role"]).startswith("not phased")
     and str(r["all_targets_met"]) != "True"
 ]
+# each depot's grid connection by scenario and year (NB2b, D-074, T-055): the state the table gives, the
+# years its grid works are under construction and the first year the table shows it live; read, not calculated
+grid_rows = table(HAND / "depot_grid_timeline.csv")
+grid = {"state": defaultdict(dict), "works": defaultdict(lambda: defaultdict(list)), "live": defaultdict(dict)}
+for r in grid_rows:
+    s, d, y = int(r["scenario"]), r["depot"], int(r["year"])
+    grid["state"][f"{s}-{y}"][d] = r["grid_state"]
+    if r["grid_state"] == "under_construction":
+        grid["works"][s][d].append(y)
+    if r["grid_state"] == "live" and d not in grid["live"][s]:
+        grid["live"][s][d] = y
 sim_summary = defaultdict(dict)
 for r in table(SIMDIR / "sim_summary.csv"):
     sim_summary[f"{r['scenario']}-{r['year']}"][r["depot_name"]] = {
@@ -655,11 +666,30 @@ target_list = "; ".join(
 )
 peer_share_list = ", ".join(f"{r['city']} {fmt(r['ze_share_pct'], 1)} %" for r in peers)
 # the answer as a target with a stop-loss (D-076), written once here for the story page and the BI
-# page: the orders, the grid commitments and the date by which both must be signed are its trigger
+# page: the orders, the grid commitments and the date by which both must be signed are its trigger.
+# The years come from the tables (D-085): the orders are the years the 2032 path buys EMT's best year of
+# buses (path_2032_by_year.csv); the grid commitments are the depots whose grid works the timeline shows under
+# construction in the first of those years, on the S1 rows, which book the same grid as the 2032 path (checked
+# here against the ledger); the date by which both are signed is the D-076 answer's one constant.
+SIGN_BY_YEAR = 2027  # D-076: "Yes, end-2027", the user's decision, held by no table
+path_rows = table(HAND / "path_2032_by_year.csv")
+order_years = [int(r["year"]) for r in path_rows if r["ze_added"] == best_rate]
+s1_grid_eur = {
+    int(r["year"]): r["grid_eur"]
+    for r in table(HAND / "fleet_ledger_capex.csv")
+    if r["scenario"] == 1
+}
+if any(abs(r["grid_meur"] * 1e6 - s1_grid_eur[int(r["year"])]) > 1 for r in path_rows):
+    raise SystemExit("the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own")
+grid_commit = [
+    d["depot_name"]
+    for d in file3
+    if grid["state"][f"1-{order_years[0]}"].get(d["depot_name"]) == "under_construction"
+]
 STOP_LOSS = {
-    "orders": "2028-2031",
-    "grid": "the 2028 grid commitments for Fuencarral and Entrevías",
-    "by": "the end of 2027",
+    "orders": f"{order_years[0]}-{order_years[-1]}",
+    "grid": f"the {order_years[0]} grid commitments for {' and '.join(grid_commit)}",
+    "by": f"the end of {SIGN_BY_YEAR}",
 }
 SLOW_YEAR = int(asked(f"last_cng_year_at_{SLOW_RATE}_a_year"))
 ANSWER = (
@@ -1193,6 +1223,7 @@ pack = {
         "depot_load": depot_load,
         "recut": recut,
         "works": works,
+        "grid": grid,
         "summary": sim_summary,
     },
 }

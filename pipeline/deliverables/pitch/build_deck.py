@@ -42,6 +42,8 @@ night_charge = read_table(HANDOFF / "peer_run_night_charge.csv")
 register = read_table(ROOT / "pipeline" / "register" / "assumptions_register.csv")
 asked_table = read_table(HANDOFF / "client_questions.csv")
 depots_model = read_table(HANDOFF / "depots_model.csv")
+path_by_year = read_table(HANDOFF / "path_2032_by_year.csv")
+grid_timeline = read_table(HANDOFF / "depot_grid_timeline.csv")
 
 
 def one(frame, what):
@@ -216,11 +218,26 @@ slow_rate = max(
 )
 # the stop-loss year: the year the last gas bus leaves at the slower pace of slow_rate buses a year
 year_at_slow_rate = int(asked(f"last_cng_year_at_{slow_rate}_a_year"))
-# the answer as a target with a stop-loss, in the same words as the report, the story page and the BI page (D-076)
+# the answer as a target with a stop-loss, in the same words as the report, the story page and the BI page (D-076).
+# The years come from the tables (D-085): the orders are the years the 2032 path buys EMT's best year of buses
+# (path_2032_by_year.csv); the grid commitments are the depots whose grid works the timeline shows under
+# construction in the first of those years, on the S1 rows, which book the same grid as the 2032 path (checked
+# here against the ledger); the date by which both are signed is the D-076 answer's one constant.
+SIGN_BY_YEAR = 2027  # D-076: "Yes, end-2027", the user's decision, held by no table
+order_years = path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].astype(int).tolist()
+s1_grid_eur = ledger[ledger["scenario"] == 1].set_index("year")["grid_eur"]
+if ((path_by_year.set_index("year")["grid_meur"] * 1e6 - s1_grid_eur).abs() > 1).any():
+    raise SystemExit("the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own")
+under_works = grid_timeline[
+    (grid_timeline["scenario"] == 1)
+    & (grid_timeline["year"] == order_years[0])
+    & (grid_timeline["grid_state"] == "under_construction")
+]["depot"].tolist()
+grid_commit = [d for d in f3["depot_name"] if d in under_works]  # in File 3's order
 STOP_LOSS = {
-    "orders": "2028-2031",
-    "grid": "the 2028 grid commitments for Fuencarral and Entrevías",
-    "by": "the end of 2027",
+    "orders": f"{order_years[0]}-{order_years[-1]}",
+    "grid": f"the {order_years[0]} grid commitments for {' and '.join(grid_commit)}",
+    "by": f"the end of {SIGN_BY_YEAR}",
 }
 ANSWER = (
     f"Our answer: 100 % zero-emission by {credible_year}; if the {STOP_LOSS['orders']} electric-bus orders (about {best_rate} a year)"
@@ -245,7 +262,6 @@ grid_ready_year = re.match(
         "the reinforced year in the register",
     )["value_or_range"],
 ).group(1)
-path_by_year = read_table(HANDOFF / "path_2032_by_year.csv")
 full_rate_year = int(path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].min())
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(

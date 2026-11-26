@@ -72,6 +72,12 @@ BI_SHOTS = {
         f"bi-{lens}": f"stage&lens={lens}&level=city&year=2030&hour={DAY_HOUR:02d}"
         for lens in BI_LENSES
     },
+    # the depots in S1 in a year of grid works at Fuencarral and Entrevías, and the year after, when
+    # Fuencarral's grid is live (T-055, D-074: depot_grid_timeline.csv)
+    **{
+        f"bi-depots-grid-{name}": f"stage&lens=depots&level=city&scenario=1&year={year}&hour={DAY_HOUR:02d}"
+        for name, year in (("works", 2028), ("after", 2029))
+    },
     # the four views, the answer bar, the message with no view of its own (T-057, D-077) and the four
     # files: with views (i), (ii), (iv) and (iii), a picture of each of the five messages
     **{f"bi-{part}": part for part in BI_PARTS},

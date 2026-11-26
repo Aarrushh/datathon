@@ -1609,20 +1609,40 @@ function lensColour(l, n) {
   if (S.lens === 'depots') return depotColour[l.depot_name] || rgb(mixc(GAS[0], GAS[1], n), 0.6);
   return yearColour(lineYear(l), n);
 }
+// each depot's grid connection in the chosen timeline and year (depot_grid_timeline.csv, NB2b, D-074): not
+// needed, under construction in the years the ledger books its grid works, then live; the table holds S0 and S1
+// only, so while the map follows the 2032 path no grid state is drawn
+function gridOf(name) {
+  if (S.path) return null;
+  const s = (SIM.grid.state[key()] || {})[name], live = (SIM.grid.live[S.scen] || {})[name];
+  return s ? { state: s, live: live, works: (SIM.grid.works[S.scen] || {})[name] || [] } : null;
+}
+function gridText(g) {
+  if (g.state === 'not_needed') return g.works.length ? 'not needed yet, works from ' + g.works[0] : 'no works needed';
+  if (g.state === 'under_construction') return 'under construction' + (g.live ? ', live from ' + g.live : '');
+  return 'live since ' + g.live;
+}
 function depotLens(d, x, y, rad, ink, sky) {
-  const r = d.row;
+  const r = d.row, g = gridOf(r.depot_name);
   ctx.save(); ctx.strokeStyle = READY[r.readiness_status] || COL.muted; ctx.lineWidth = 4.5;
   ctx.setLineDash(r.connection_evidence === 'Evidenced' ? [] : [7, 5]);
-  ctx.beginPath(); ctx.arc(x, y, rad + 9, 0, 6.2832); ctx.stroke(); ctx.restore();
+  ctx.beginPath(); ctx.arc(x, y, rad + 9, 0, 6.2832); ctx.stroke();
+  // the grid: an amber broken ring while it is built, a full green ring once it is live (layout only)
+  if (g && g.state !== 'not_needed') {
+    ctx.strokeStyle = g.state === 'live' ? rgb(mixc(EL[0], EL[1], 1)) : rgb(AMBER); ctx.lineWidth = 3;
+    ctx.setLineDash(g.state === 'live' ? [] : [3, 4]); ctx.beginPath(); ctx.arc(x, y, rad + 15, 0, 6.2832); ctx.stroke();
+  }
+  ctx.restore();
   // the values go on the side away from the nearest depot, clear of the power bars (layout only)
   const tx = d.right ? x + rad + 52 : x - rad - 16, al = d.right ? 'left' : 'right';
   ctx.font = '700 12.5px "Segoe UI",Arial,sans-serif';
-  label(r.readiness_status, tx, y - 30, ink, sky, al);
+  label(r.readiness_status, tx, y - 45, ink, sky, al);
   ctx.font = '600 12px "Segoe UI",Arial,sans-serif';
   [num(r.n_lines_assigned) + ' lines · ' + num(r.buses_assigned) + ' buses',
     num(r.peak_mw_managed, 1) + ' MW managed',
     num(r.connection_mw_estimate, 2) + ' MW connection, ' + r.connection_evidence.toLowerCase()]
-    .forEach((t, i) => label(t, tx, y - 15 + i * 15, ink, sky, al));
+    .concat(g ? ['Grid: ' + gridText(g)] : [])
+    .forEach((t, i) => label(t, tx, y - 30 + i * 15, ink, sky, al));
 }
 let MPATH = null;
 function madridPaths() {
@@ -1732,6 +1752,7 @@ function stageLegend() {
     title('(ii) Depots (File 3):');
     add('Ready', COL.ok); add('Upgrade', COL.warn); add('Critical', COL.bad);
     add('Solid ring: connection evidenced', COL.muted); add('Dashed ring: connection estimated', COL.muted, true);
+    add('Outer ring: grid works under construction (S0, S1)', rgb(AMBER), true); add('Outer ring: grid live', rgb(mixc(EL[0], EL[1], 1)));
     F3.forEach((d) => add(d.depot_name + '\'s lines', depotColour[d.depot_name]));
   } else if (S.lens === 'cities') {
     title('(iii) Other cities (File 1):');
@@ -1971,6 +1992,8 @@ function depotCard() {
   t.textContent = '';
   row(t, 'Lines · buses assigned', num(r.n_lines_assigned) + ' · ' + num(r.buses_assigned));
   row(t, 'Connection (' + r.connection_evidence.toLowerCase() + ')', num(r.connection_mw_estimate, 2) + ' MW');
+  const g = gridOf(r.depot_name);
+  if (g) row(t, 'Grid connection in ' + S.year, gridText(g));
   row(t, 'Drawing now', num(loadAt(r.depot_name), 1) + ' MW');
   row(t, 'Electric duties in ' + S.year, num(s.duties));
   row(t, 'Night peak, all at once', num(s.peak_u, 1) + ' MW');
