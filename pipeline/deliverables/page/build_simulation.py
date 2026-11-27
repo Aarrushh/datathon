@@ -1261,106 +1261,113 @@ pack = {
     },
 }
 
-page = TEMPLATE.read_text(encoding="utf-8")
-missing = sorted(set(re.findall(r"\{\{(\w+)\}\}", page)) - set(TEXT))
-if missing:
-    raise SystemExit(f"template placeholders with no value: {missing}")
-page = re.sub(r"\{\{(\w+)\}\}", lambda m: TEXT[m.group(1)], page)
-page = page.replace(
-    "__PACK__",
-    json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
-)
-# the story page carries no appendix (D-078): the four views, where the numbers come from, the topics, how
-# they connect and the four files are on the BI page (Deliverable 3), so they leave the story page, with
-# the parts only the BI page shows, the section bar and the appendix link; each chapter keeps its source line
-STORY_CUT = (
-    "answer",
-    "appendix-top",
-    "topic-lines",
-    "topic-depots",
-    "topic-plan",
-    "topic-benchmark",
-    "connections",
-    "view-i",
-    "view-ii",
-    "view-iii",
-    "msg-pace",
-    "view-iv",
-    "files",
-)
-story_page = page
-for part in STORY_CUT:
-    story_page, n_cut = re.subn(
-        rf'\n<section class="[^"]*" id="{part}".*?\n</section>\n',
-        "\n",
+def write_pages():
+    """Fill the template and write the story page and the BI page. build_pptx.py runs this file without
+    calling it, to read TEXT and the pack (T-062): the pitch deck says the same values as the page."""
+    page = TEMPLATE.read_text(encoding="utf-8")
+    missing = sorted(set(re.findall(r"\{\{(\w+)\}\}", page)) - set(TEXT))
+    if missing:
+        raise SystemExit(f"template placeholders with no value: {missing}")
+    page = re.sub(r"\{\{(\w+)\}\}", lambda m: TEXT[m.group(1)], page)
+    page = page.replace(
+        "__PACK__",
+        json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+    )
+    # the story page carries no appendix (D-078): the four views, where the numbers come from, the topics, how
+    # they connect and the four files are on the BI page (Deliverable 3), so they leave the story page, with
+    # the parts only the BI page shows, the section bar and the appendix link; each chapter keeps its source line
+    STORY_CUT = (
+        "answer",
+        "appendix-top",
+        "topic-lines",
+        "topic-depots",
+        "topic-plan",
+        "topic-benchmark",
+        "connections",
+        "view-i",
+        "view-ii",
+        "view-iii",
+        "msg-pace",
+        "view-iv",
+        "files",
+    )
+    story_page = page
+    for part in STORY_CUT:
+        story_page, n_cut = re.subn(
+            rf'\n<section class="[^"]*" id="{part}".*?\n</section>\n',
+            "\n",
+            story_page,
+            count=1,
+            flags=re.S,
+        )
+        if n_cut != 1:
+            raise SystemExit(
+                f"the template has no section {part} to leave off the story page"
+            )
+    story_page, n_nav = re.subn(
+        r'\n<nav class="nav".*?</nav>\n', "\n", story_page, count=1, flags=re.S
+    )
+    story_page, n_link = re.subn(
+        r'\s*<a class="down story-only" href="#appendix-top" id="appendix">.*?</a>',
+        "",
         story_page,
         count=1,
-        flags=re.S,
     )
-    if n_cut != 1:
+    # the link to the four files belongs to the BI page, where the files are (T-061)
+    story_page, n_files_link = re.subn(
+        r'\s*<a class="down bi-only" href="#files">.*?</a>', "", story_page, count=1
+    )
+    if (n_nav, n_link, n_files_link) != (1, 1, 1):
         raise SystemExit(
-            f"the template has no section {part} to leave off the story page"
+            "the template has no section bar, appendix link or files link to leave off the story page"
         )
-story_page, n_nav = re.subn(
-    r'\n<nav class="nav".*?</nav>\n', "\n", story_page, count=1, flags=re.S
-)
-story_page, n_link = re.subn(
-    r'\s*<a class="down story-only" href="#appendix-top" id="appendix">.*?</a>',
-    "",
-    story_page,
-    count=1,
-)
-# the link to the four files belongs to the BI page, where the files are (T-061)
-story_page, n_files_link = re.subn(
-    r'\s*<a class="down bi-only" href="#files">.*?</a>', "", story_page, count=1
-)
-if (n_nav, n_link, n_files_link) != (1, 1, 1):
-    raise SystemExit(
-        "the template has no section bar, appendix link or files link to leave off the story page"
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(story_page, encoding="utf-8")
+    bi_page, n_title = re.subn(
+        r"<title>.*?</title>", f"<title>{BI_TITLE}</title>", page, count=1
     )
-OUT.parent.mkdir(parents=True, exist_ok=True)
-OUT.write_text(story_page, encoding="utf-8")
-bi_page, n_title = re.subn(
-    r"<title>.*?</title>", f"<title>{BI_TITLE}</title>", page, count=1
-)
-bi_page, n_body = re.subn(r"<body>", '<body class="appendix bi">', bi_page, count=1)
-# the BI page reads top to bottom (D-077): the answer and the five messages first, then the simulation
-# as "Explore it yourself", then the four files, closed until opened
-stage_part = re.search(r'<section id="stage".*?\n</section>\n', bi_page, flags=re.S)
-n_files = bi_page.count('<section class="sec" id="files">')
-if (n_title, n_body, n_files) != (1, 1, 1) or not stage_part:
-    raise SystemExit(
-        "the template has no <title>, <body>, stage or files part for the BI page"
+    bi_page, n_body = re.subn(r"<body>", '<body class="appendix bi">', bi_page, count=1)
+    # the BI page reads top to bottom (D-077): the answer and the five messages first, then the simulation
+    # as "Explore it yourself", then the four files, closed until opened
+    stage_part = re.search(r'<section id="stage".*?\n</section>\n', bi_page, flags=re.S)
+    n_files = bi_page.count('<section class="sec" id="files">')
+    if (n_title, n_body, n_files) != (1, 1, 1) or not stage_part:
+        raise SystemExit(
+            "the template has no <title>, <body>, stage or files part for the BI page"
+        )
+    bi_page = bi_page.replace(stage_part.group(0), "", 1).replace(
+        '<section class="sec" id="files">',
+        stage_part.group(0) + '\n<section class="sec" id="files">',
+        1,
     )
-bi_page = bi_page.replace(stage_part.group(0), "", 1).replace(
-    '<section class="sec" id="files">',
-    stage_part.group(0) + '\n<section class="sec" id="files">',
-    1,
-)
-bi_page = bi_page.replace("<details open><summary>File_", "<details><summary>File_")
-# message 5, the method travels (view (iii)), comes after message 4 (view (iv)) on the BI page
-view_three = re.search(
-    r'<section class="sec view" id="view-iii">.*?\n</section>\n', bi_page, flags=re.S
-)
-view_four = re.search(
-    r'<section class="sec view" id="view-iv">.*?\n</section>\n', bi_page, flags=re.S
-)
-if not (view_three and view_four):
-    raise SystemExit("the template has no view (iii) or view (iv) for the BI page")
-bi_page = bi_page.replace(view_three.group(0), "", 1).replace(
-    view_four.group(0), view_four.group(0) + "\n" + view_three.group(0), 1
-)
-OUT_BI.write_text(bi_page, encoding="utf-8")
+    bi_page = bi_page.replace("<details open><summary>File_", "<details><summary>File_")
+    # message 5, the method travels (view (iii)), comes after message 4 (view (iv)) on the BI page
+    view_three = re.search(
+        r'<section class="sec view" id="view-iii">.*?\n</section>\n', bi_page, flags=re.S
+    )
+    view_four = re.search(
+        r'<section class="sec view" id="view-iv">.*?\n</section>\n', bi_page, flags=re.S
+    )
+    if not (view_three and view_four):
+        raise SystemExit("the template has no view (iii) or view (iv) for the BI page")
+    bi_page = bi_page.replace(view_three.group(0), "", 1).replace(
+        view_four.group(0), view_four.group(0) + "\n" + view_three.group(0), 1
+    )
+    OUT_BI.write_text(bi_page, encoding="utf-8")
 
-print(
-    f"lines {len(file2)} | shapes {len(shapes)} | duties {len(duties)} | load steps {len(steps)}"
-)
-print(f"short duties by scenario-year: { {k: len(v) for k, v in short.items()} }")
-print(
-    f"lines at a temporary depot by scenario-year: { {k: len(v) for k, v in moved.items()} }"
-)
-print(f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}")
-print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)")
-print(
-    f"wrote {OUT_BI.relative_to(ROOT).as_posix()} ({OUT_BI.stat().st_size / 1e6:.2f} MB)"
-)
+    print(
+        f"lines {len(file2)} | shapes {len(shapes)} | duties {len(duties)} | load steps {len(steps)}"
+    )
+    print(f"short duties by scenario-year: { {k: len(v) for k, v in short.items()} }")
+    print(
+        f"lines at a temporary depot by scenario-year: { {k: len(v) for k, v in moved.items()} }"
+    )
+    print(f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}")
+    print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)")
+    print(
+        f"wrote {OUT_BI.relative_to(ROOT).as_posix()} ({OUT_BI.stat().st_size / 1e6:.2f} MB)"
+    )
+
+
+if __name__ == "__main__":
+    write_pages()

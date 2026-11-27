@@ -9,11 +9,14 @@ Files looked for (name patterns, the first in name order):
     REPORT   pipeline/deliverables/report/    Analytical_Report*.pdf          (task T-029)
     PITCH    pipeline/deliverables/pitch/     pitch_outline*.md               (tasks T-030, T-041:
                                                the pitch is spoken over the page, D-060)
+    DECK     pipeline/output/                 Pitch_*.pptx                    (task T-062, D-088: its slide
+                                               text and its speaker notes)
 Values: every number in pipeline/analysis/files/*.csv and in every table under
 pipeline/analysis/handoff/ (.csv and .json).
 
 What counts as a number shown: a number in the visible text (for HTML: the text outside <script>
-and <style> tags and outside tags; for the PDF: its text), with its thousands separators removed.
+and <style> tags and outside tags; for the PDF: its text; for the deck: the text of every slide and its
+notes), with its thousands separators removed.
 Left out, because they are names or dates and not results: a number joined to a letter, a hyphen
 or an underscore (H1, V-04, File_2, NB2, S1), a year from YEAR_LOW to YEAR_HIGH written without
 decimals, a date or a clock time, and a whole number up to SMALL (counts written in a sentence).
@@ -50,6 +53,7 @@ DOCUMENTS = {
         ("Analytical_Report*.pdf",),
     ),
     "pitch": (ROOT / "pipeline" / "deliverables" / "pitch", ("pitch_outline*.md",)),
+    "pitch deck": (ROOT / "pipeline" / "output", ("Pitch_*.pptx",)),
 }
 YEAR_LOW, YEAR_HIGH = 1990, 2100
 SMALL = 10
@@ -117,6 +121,17 @@ def visible_text(path: Path) -> str:
 
         with pymupdf.open(path) as doc:
             return "\n".join(page.get_text() for page in doc)
+    if path.suffix == ".pptx":
+        from pptx import Presentation
+
+        parts = []
+        for slide in Presentation(path).slides:
+            parts += [
+                shape.text_frame.text for shape in slide.shapes if shape.has_text_frame
+            ]
+            if slide.has_notes_slide:
+                parts.append(slide.notes_slide.notes_text_frame.text)
+        return "\n".join(parts)
     text = path.read_text(encoding="utf-8", errors="replace")
     text = re.sub(r"<(script|style)\b.*?</\1>", " ", text, flags=re.S | re.I)
     text = re.sub(r"<[^>]+>", " ", text)

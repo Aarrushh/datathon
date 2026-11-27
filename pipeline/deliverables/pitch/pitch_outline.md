@@ -2,7 +2,7 @@
 
 > Written by `build_deck.py` from the tables. Do not edit by hand: change the builder and run it again, so these notes, the page and the files never disagree.
 
-The pitch is given from the story page `pipeline/output/Madrid_Simulation.html` (D-070): one sentence per step, the simulation behind it. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
+The pitch is Deliverable 5, the native PowerPoint `pipeline/output/Pitch_The_Datathoners.pptx` (D-088), written by `build_pptx.py` from the story page, which is submitted beside it as the live version (`pipeline/output/Madrid_Simulation.html`): one sentence per step, the simulation behind it, and the spoken lines below in the deck's speaker notes. You speak as a consultant to EMT: each part says what to do, why, and what it costs. The brief asks the pitch to state the recommended path and its critical conditions, to show which assumptions matter, and to turn the analysis into investment and implementation choices. Each part is marked with the one it serves.
 
 The spoken lines are 691 words: 4:56 at 140 words a minute, the pitch's limit is 5:00, so rehearse it against a clock. The builder stops if the words go past five minutes.
 
