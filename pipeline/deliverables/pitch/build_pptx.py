@@ -71,6 +71,7 @@ GREY = "9A9384"
 RED = "D2553F"
 AMBER = "E0A43A"
 MAP_LINE = "6E685E"
+FAINT_MAP = 0.22  # the map's opacity under bars, ticks and steps (they have no panel of their own)
 SANS, SANS_BOLD, MONO = "Segoe UI", "Segoe UI Semibold", "Consolas"
 FONT_FILES = {
     SANS: "C:/Windows/Fonts/segoeui.ttf",
@@ -80,6 +81,9 @@ FONT_FILES = {
 NS_P = "http://schemas.openxmlformats.org/presentationml/2006/main"
 NS_A = "http://schemas.openxmlformats.org/drawingml/2006/main"
 LINE_HEIGHT = 1.24  # Segoe UI's line in PowerPoint, as a share of the font size (1.18 measured), with a margin
+HEAD_FILL = (
+    0.985  # the headline wraps as PowerPoint wraps it (the captions keep a 5 % margin)
+)
 
 CARD_X, CARD_Y, CARD_W = 0.55, 0.5, 4.95
 CARD_BOTTOM = 6.55
@@ -223,11 +227,20 @@ except (ImportError, OSError):  # no font files: a safe estimate per character
         return len(t) * size * (0.62 if font == MONO else 0.58)
 
 
-def wrap_lines(t, font, size, width_in):
+def tidy(t, font=SANS):
+    """Keep a number with its % (a no-break space) and a hyphenated word on one line (a no-break hyphen;
+    Consolas has none, so not in mono)."""
+    t = re.sub(r" %", " %", t)
+    return t if font == MONO else re.sub(r"(?<=[a-z])-(?=[a-z0-9])", "‑", t)
+
+
+def wrap_lines(t, font, size, width_in, fill=0.95):
     """The lines a text wraps to in a box `width_in` wide, as PowerPoint wraps at spaces (with a margin)."""
-    limit = width_in * 72 * 0.95
+    limit = width_in * 72 * fill
     lines, line = [], ""
-    for word in t.split():
+    for word in tidy(t, font).split(" "):
+        if not word:
+            continue
         trial = f"{line} {word}".strip()
         if line and text_width_pt(trial, font, size) > limit:
             lines.append(line)
@@ -237,8 +250,34 @@ def wrap_lines(t, font, size, width_in):
     return lines + ([line] if line else [])
 
 
-def text_height_in(t, font, size, width_in):
-    return len(wrap_lines(t, font, size, width_in)) * size * LINE_HEIGHT / 72
+def text_height_in(t, font, size, width_in, fill=0.95):
+    return len(wrap_lines(t, font, size, width_in, fill)) * size * LINE_HEIGHT / 72
+
+
+def split_beat(t, size, width_in, max_lines=4):
+    """A long caption as pieces of at most `max_lines` lines, cut only between sentences, then at a
+    semicolon, a colon or a comma; the pieces joined with spaces are the caption, word for word."""
+    lines = len(wrap_lines(t, SANS, size, width_in))
+    if lines <= max_lines:
+        return [t]
+    for cut in (r"(?<=[.!?]) (?=[A-Z0-9])", r"(?<=;) ", r"(?<=:) ", r"(?<=,) "):
+        if cut == r"(?<=,) " and lines <= max_lines + 1:
+            return [t]  # a clause is not cut at a comma for one line
+        parts = re.split(cut, t)
+        if len(parts) < 2:
+            continue
+        pieces, cur = [], ""
+        for part in parts:
+            trial = f"{cur} {part}".strip()
+            if cur and len(wrap_lines(trial, SANS, size, width_in)) > max_lines:
+                pieces.append(cur)
+                cur = part
+            else:
+                cur = trial
+        pieces.append(cur)
+        if len(pieces) > 1:
+            return [q for p in pieces for q in split_beat(p, size, width_in, max_lines)]
+    return [t]
 
 
 # ------------------------------------------------------------------ shapes
@@ -320,10 +359,24 @@ def add_text(
         if s < MIN_PT:
             raise SystemExit(f"text under {MIN_PT} pt: {name}")
         r = p.add_run()
-        r.text = t
+        r.text = tidy(t, f)
         r.font.name = f
         r.font.size = Pt(s)
         r.font.color.rgb = rgb(c)
+    return tb
+
+
+def add_paras(slide, name, x, y, w, h, paras, size, gap_pt, color=INK):
+    """One text box of paragraphs `gap_pt` apart: PowerPoint lays the lines out, so the gaps are even."""
+    tb = add_text(slide, name, x, y, w, h, paras[0], size, color=color)
+    for t in paras[1:]:
+        p = tb.text_frame.add_paragraph()
+        p.space_before = Pt(gap_pt)
+        r = p.add_run()
+        r.text = tidy(t)
+        r.font.name = SANS
+        r.font.size = Pt(size)
+        r.font.color.rgb = rgb(color)
     return tb
 
 
@@ -392,10 +445,38 @@ def emu(inches):
     return int(round(inches * 914400))
 
 
-def freeform(slide, name, polys, at, color, width=0.75, alpha=1.0, dash=None):
+def on_slide(polys, margin=0.3):
+    """The runs of each polyline that are on the slide (with one point beyond each end), for a zoomed map."""
+    out = []
+    for p in polys:
+        inside = [
+            -margin <= x <= W + margin and -margin <= y <= H + margin for x, y in p
+        ]
+        run = []
+        for i, pt in enumerate(p):
+            near = (
+                inside[i] or (i and inside[i - 1]) or (i + 1 < len(p) and inside[i + 1])
+            )
+            if near:
+                run.append(pt)
+            elif run:
+                out.append(run)
+                run = []
+        if run:
+            out.append(run)
+    return [r for r in out if len(r) >= 2]
+
+
+def freeform(
+    slide, name, polys, at, color, width=0.75, alpha=1.0, dash=None, clip=False
+):
     """Open polylines as one custom-geometry shape (its path written directly: python-pptx's builder is slow
     on the city's thousands of points)."""
     polys = [[at(px, py) for px, py in p] for p in polys if len(p) >= 2]
+    if clip:
+        polys = on_slide(polys)
+    if not polys:
+        return None
     xs = [x for p in polys for x, _ in p]
     ys = [y for p in polys for _, y in p]
     left, top = min(xs), min(ys)
@@ -496,22 +577,30 @@ TRANSITION = (
 )
 
 
+def target(spid):
+    """A shape, or (shape, paragraph) for one paragraph of a text box."""
+    if isinstance(spid, tuple):
+        return f'<p:spTgt spid="{spid[0]}"><p:txEl><p:pRg st="{spid[1]}" end="{spid[1]}"/></p:txEl></p:spTgt>'
+    return f'<p:spTgt spid="{spid}"/>'
+
+
 def add_clicks(slide, groups):
-    """Each group of shape ids fades in on one click, in order."""
+    """Each group of shapes (or paragraphs) fades in on one click, in order."""
     ids = itertools.count(3)
     clicks = []
     for group in groups:
         effects = []
         for j, spid in enumerate(group):
+            tgt = target(spid)
             effects.append(
                 f'<p:par><p:cTn id="{next(ids)}" presetID="10" presetClass="entr" presetSubtype="0" fill="hold" '
                 f'nodeType="{"clickEffect" if j == 0 else "withEffect"}">'
                 '<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
                 f'<p:set><p:cBhvr><p:cTn id="{next(ids)}" dur="1" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst></p:cTn>'
-                f'<p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst>'
+                f"<p:tgtEl>{tgt}</p:tgtEl><p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst>"
                 '</p:cBhvr><p:to><p:strVal val="visible"/></p:to></p:set>'
                 f'<p:animEffect transition="in" filter="fade"><p:cBhvr><p:cTn id="{next(ids)}" dur="500"/>'
-                f'<p:tgtEl><p:spTgt spid="{spid}"/></p:tgtEl></p:cBhvr></p:animEffect>'
+                f"<p:tgtEl>{tgt}</p:tgtEl></p:cBhvr></p:animEffect>"
                 "</p:childTnLst></p:cTn></p:par>"
             )
         outer, inner = next(ids), next(ids)
@@ -572,9 +661,11 @@ class Slide:
         self.click(key, tb)
         return tb
 
-    def click(self, key, shape):
-        if key is not None:
-            self.clicks.setdefault(key, []).append(shape.shape_id)
+    def click(self, key, shape, para=None):
+        if key is not None and shape is not None:
+            self.clicks.setdefault(key, []).append(
+                shape.shape_id if para is None else (shape.shape_id, para)
+            )
 
     def check(self, number):
         """Every text box on the slide, inside it, holding its text, and clear of every other text box."""
@@ -598,7 +689,15 @@ def item_shown(item, beats):
 
 
 def bars_panel(sl, items, first, x=6.45, w=6.1):
-    """The page's bars as on the page: the label, the value in mono, the bar under them (its width from --w)."""
+    """The page's bars as on the page: the label, the value in mono, the bar under them (its width from --w).
+    No panel behind them: the map under the bars is drawn faint instead (no dark band across it)."""
+    items = [dict(it) for it in items]
+    for prev, it in zip(items, items[1:]):
+        # a bare count under a count with its words ("312 need a midday recharge") takes the same words
+        words = re.fullmatch(r"[\d,.]+ ([a-z].*)", prev["value"])
+        if words and re.fullmatch(r"[\d,.]+", it["value"]):
+            it["value"] = f"{it['value']} {words.group(1)}"
+    has_three = any("three" in it["cls"] for it in items)
     vw = (
         max(text_width_pt(it["value"], MONO, 16) for it in items) / 72 / 0.94 + 0.05
     )  # the widest value
@@ -612,20 +711,15 @@ def bars_panel(sl, items, first, x=6.45, w=6.1):
     total = sum(r[4] for r in rows)
     sx, sy, sw, sh = STAGE
     y = sy + (sh - total) / 2
-    box(
-        sl.s,
-        "!!panel",
-        x - 0.3,
-        y - 0.3,
-        w + 0.6,
-        total + 0.5,
-        fill=BG,
-        alpha=0.85,
-        shape=MSO_SHAPE.ROUNDED_RECTANGLE,
-    )
     for i, (it, key, size, lab_h, row_h) in enumerate(rows):
         k = it["b"] if it["b"] not in (None, first) and it["b"] > first else None
-        if key:
+        if (
+            key and not has_three
+        ):  # the key of a split bar that is not on this slide: a plain row
+            sl.text(
+                f"bar{i}-label", x, y, lw, lab_h, it["label"], size, color=MUTED, key=k
+            )
+        elif key:
             colour = GREY if it["key"] == "#9A9384" else GREEN
             sl.click(k, box(sl.s, f"bar{i}-key", x, y + 0.06, 0.2, 0.2, fill=colour))
             sl.text(
@@ -705,17 +799,6 @@ def list_panel(sl, items, first, kind, x=6.45, w=6.1, size=18):
     total = sum(max(h, 0.45) + 0.2 for _, h in rows) - 0.2
     sx, sy, sw, sh = STAGE
     y = sy + (sh - total) / 2
-    box(
-        sl.s,
-        "!!panel",
-        x - 0.3,
-        y - 0.3,
-        w + 0.6,
-        total + 0.6,
-        fill=BG,
-        alpha=0.85,
-        shape=MSO_SHAPE.ROUNDED_RECTANGLE,
-    )
     for i, (it, h) in enumerate(rows):
         k = it["b"] if it["b"] > first else None
         if kind == "steps":
@@ -788,6 +871,7 @@ class Deck:
         self.parts, self.deck = deck["parts"], deck
         self.ch = chapters(self.T)
         self.city = City(self.pack)
+        self.city_fine = None  # the same routes in detail, for the zoomed-in bus (made when first needed)
         self.prs = Presentation()
         self.prs.slide_width, self.prs.slide_height = Inches(W), Inches(H)
         self.layout = self.prs.slide_layouts[6]
@@ -846,16 +930,16 @@ class Deck:
         y += eh + 0.14
         head = sl.head or c["head"]
         hs = 30
-        while len(wrap_lines(head, SANS_BOLD, hs, CARD_W)) > 2 and hs > 22:
+        while len(wrap_lines(head, SANS_BOLD, hs, CARD_W, HEAD_FILL)) > 2 and hs > 22:
             hs -= 2
-        hh = text_height_in(head, SANS_BOLD, hs, CARD_W)
-        sl.text("!!head", CARD_X, y, CARD_W, hh, head, hs, SANS_BOLD)
+        hh = text_height_in(head, SANS_BOLD, hs, CARD_W, HEAD_FILL)
+        sl.text("!!head", CARD_X, y, CARD_W, hh, head, hs, SANS_BOLD, needed=hh)
         y += hh + 0.2
         if sl.big:
-            value, label = sl.big
+            value, label, colour = (*sl.big, GREEN)[:3]
             vw = text_width_pt(value, MONO, 40) / 72 + 0.12
             sl.text(
-                "!!big", CARD_X, y, vw, 0.66, value, 40, MONO, color=GREEN, needed=0.62
+                "!!big", CARD_X, y, vw, 0.66, value, 40, MONO, color=colour, needed=0.62
             )
             lh = text_height_in(label, SANS, 15, CARD_W - vw - 0.15) if label else 0
             if label:
@@ -870,7 +954,9 @@ class Deck:
                     color=MUTED,
                 )
             y += max(0.66, lh) + 0.22
-        # the captions: the page's sentences of this slide; the first comes with the slide, each further one on a click
+        # the captions: the page's sentences of this slide, one paragraph each in one text box; a sentence
+        # longer than 4 lines is split into beats of at most 4 lines (between its sentences or clauses, no
+        # word cut). The first beat comes with the slide; each further one is a click.
         caps = (
             sl.captions
             if sl.captions is not None
@@ -878,19 +964,31 @@ class Deck:
         )
         room = CARD_BOTTOM - y
         for size in (18, 17, 16, 15, 14):
-            heights = [text_height_in(t, SANS, size, CARD_W) for t, _ in caps]
-            if sum(heights) + 0.16 * (len(caps) - 1) <= room:
+            beats = []  # (text, click key)
+            for i, (t, k) in enumerate(caps):
+                for j, piece in enumerate(split_beat(t, size, CARD_W)):
+                    beats.append(
+                        (piece, None if i == j == 0 else k if j == 0 else (k, j))
+                    )
+            gap = size * 0.55  # points between paragraphs
+            need = (
+                sum(text_height_in(t, SANS, size, CARD_W) for t, _ in beats)
+                + (len(beats) - 1) * gap / 72
+            )
+            if need <= room:
                 break
         else:
             raise SystemExit(
                 f"slide {len(self.slides)}: the captions do not fit the card at {MIN_PT} pt: {caps}"
             )
-        for i, ((t, k), hgt) in enumerate(zip(caps, heights)):
-            key = k if i else None
-            sl.text(f"cap{i}", CARD_X, y, CARD_W, hgt, t, size, key=key)
+        tb = add_paras(
+            sl.s, "caps", CARD_X, y, CARD_W, need, [t for t, _ in beats], size, gap
+        )
+        sl.texts.append(("caps", CARD_X, y, CARD_W, need, need))
+        for p, (_, key) in enumerate(beats):
             if key is not None:
+                sl.click(key, tb, para=p)
                 sl.order.append(key)
-            y += hgt + 0.16
         if c["src"]:
             self.src_line(sl, c["src"])
 
@@ -923,31 +1021,43 @@ class Deck:
 
     # ---------- the stages
     def map(self, sl, zoom=1.0, focus=None, colour_of=None, alpha=0.5):
+        """The routes, one shape per depot; zoomed in, the routes are drawn in detail and cut to the slide,
+        so they read as streets."""
         at = self.city.place(zoom, focus)
-        for depot in sorted(self.city.groups):
+        zoomed = zoom > 1
+        if zoomed and self.city_fine is None:
+            self.city_fine = City(self.pack, tol=3)
+        city = self.city_fine if zoomed else self.city
+        for depot in sorted(city.groups):
             colour = colour_of(depot) if colour_of else MAP_LINE
             freeform(
                 sl.s,
                 f"!!lines-{depot or 'none'}",
-                self.city.groups[depot],
+                city.groups[depot],
                 at,
                 colour,
-                0.75,
+                1.0 if zoomed else 0.75,
                 alpha,
+                clip=zoomed,
             )
         return at
 
-    def stage_bus(self, sl, body, battery=None, spare=False, electric=False):
-        """The bus close up on its route, as at the start of the page: the city zoomed in behind it."""
+    def stage_bus(
+        self, sl, body, battery=None, spare=False, electric=False, answer=False
+    ):
+        """The bus close up on its route, as at the start of the page: the city's streets faint behind it.
+        With `answer`, the answer stands large under the bus (the answer slide)."""
         self.map(
             sl,
-            zoom=9,
+            zoom=4,
             focus=self.bus_at,
             colour_of=(lambda d: GREEN) if electric else None,
-            alpha=0.6,
+            alpha=0.3,
         )
         sx, sy, sw, sh = STAGE
-        cx, cy = sx + sw / 2, sy + sh / 2 - 0.3
+        cx, cy = sx + sw / 2, sy + sh / 2 - (1.35 if answer else 0.3)
+        if answer:
+            self.answer_text(sl, cy + 1.05)
         if spare:
             draw_bus(sl.s, cx - 1.9, cy + 1.55, 2.6, GREEN, prefix="!!spare")
         draw_bus(sl.s, cx + (0.6 if spare else 0), cy, 4.6, body)
@@ -977,6 +1087,97 @@ class Deck:
                 fill=GREEN if battery > 0.2 else RED if battery <= 0.02 else AMBER,
             )
 
+    def answer_text(self, sl, y):
+        """The answer as the page's bar writes it, large: the year, then the stop-loss year under it."""
+        sx, sy, sw, sh = STAGE
+        T = self.T
+        sl.text(
+            "!!answer-year",
+            sx,
+            y,
+            sw,
+            1.5,
+            T["credible_year"],
+            88,
+            MONO,
+            color=GREEN,
+            align=PP_ALIGN.CENTER,
+            needed=1.45,
+        )
+        sl.text(
+            "!!answer-stop",
+            sx,
+            y + 1.55,
+            sw,
+            0.62,
+            f"stop-loss {T['slow_year']}",
+            36,
+            MONO,
+            color=INK,
+            align=PP_ALIGN.CENTER,
+            needed=0.6,
+        )
+        return y + 2.2
+
+    def stage_answer(self, sl):
+        """The opening's answer: large on the dimmed city, over the years the page names (the year that
+        cannot be delivered, the one that can, and the stop-loss)."""
+        self.map(sl, alpha=0.22)
+        sx, sy, sw, sh = STAGE
+        T = self.T
+        y = self.answer_text(sl, sy + 0.55)
+        marks = [
+            (int(T["s1_full_year"]), GAS, "cannot be delivered", False),
+            (int(T["credible_year"]), GREEN, "can be delivered", False),
+            (int(T["slow_year"]), AMBER, "stop-loss", True),
+        ]
+        ya, yb = marks[0][0] - 1, marks[-1][0] + 1
+        x0, x1, ly = sx + 0.6, sx + sw - 0.6, y + 1.35
+        box(sl.s, "!!answer-axis", x0, ly - 0.01, x1 - x0, 0.03, fill=MUTED)
+        for year, colour, words, above in marks:
+            x = x0 + (year - ya) / (yb - ya) * (x1 - x0)
+            box(
+                sl.s,
+                f"!!answer-dot-{year}",
+                x - 0.13,
+                ly - 0.13,
+                0.26,
+                0.26,
+                fill=colour,
+                shape=MSO_SHAPE.OVAL,
+            )
+            label_w = (
+                max(text_width_pt(words, SANS, 16), text_width_pt(str(year), MONO, 20))
+                / 72
+                + 0.2
+            )
+            top = ly - 0.3 - 0.36 - 0.32 if above else ly + 0.25
+            sl.text(
+                f"!!answer-y{year}",
+                x - label_w / 2,
+                top,
+                label_w,
+                0.36,
+                str(year),
+                20,
+                MONO,
+                color=colour,
+                align=PP_ALIGN.CENTER,
+                needed=0.35,
+            )
+            sl.text(
+                f"!!answer-w{year}",
+                x - label_w / 2,
+                top + 0.38,
+                label_w,
+                0.32,
+                words,
+                16,
+                color=MUTED,
+                align=PP_ALIGN.CENTER,
+                needed=0.28,
+            )
+
     def stage_city(self, sl, bus=True, alpha=0.5):
         at = self.map(sl, alpha=alpha)
         if bus:
@@ -1004,6 +1205,8 @@ class Deck:
                 "critical": (r["peak_mw_managed"], GREEN),
             }[mode]
             dia, cd = max(k * math.sqrt(value), 0.1), k * math.sqrt(conn)
+            if mode == "critical" and r["readiness_status"] == "Critical":
+                fill = AMBER  # a depot that falls short: a warning colour, not green
             box(
                 sl.s,
                 f"!!dep-{d}",
@@ -1268,19 +1471,20 @@ class Deck:
                 align=PP_ALIGN.CENTER,
                 needed=0.27,
             )
-        sl.text(
-            "!!axis-100",
-            x0 - 0.95,
-            y0 - 0.15,
-            0.85,
-            0.3,
-            "100 %",
-            14,
-            MONO,
-            color=MUTED,
-            align=PP_ALIGN.RIGHT,
-            needed=0.27,
-        )
+        for share, ty in (("100", y0 - 0.15), ("0", y0 + chh - 0.28)):
+            sl.text(
+                f"!!axis-{share}",
+                x0 - 0.95,
+                ty,
+                0.85,
+                0.3,
+                f"{share} %",
+                14,
+                MONO,
+                color=MUTED,
+                align=PP_ALIGN.RIGHT,
+                needed=0.27,
+            )
         series = [
             (
                 "Madrid",
@@ -1408,7 +1612,7 @@ def build(sim, deck):
         sl.notes = " ".join(say_line(P, ch, r) for r in say)
         return sl
 
-    def bars(ch, under=lambda sl: D.stage_city(sl, alpha=0.4)):
+    def bars(ch, under=lambda sl: D.stage_city(sl, bus=False, alpha=FAINT_MAP)):
         def stage(sl):
             under(sl)
             bars_panel(
@@ -1421,7 +1625,7 @@ def build(sim, deck):
 
     def ticks(kind="ticks"):
         def stage(sl):
-            D.stage_city(sl, bus=False, alpha=0.4)
+            D.stage_city(sl, bus=False, alpha=FAINT_MAP)
             list_panel(
                 sl,
                 [it for it in sl.ch[kind] if item_shown(it, sl.beats)],
@@ -1458,13 +1662,7 @@ def build(sim, deck):
         bars(0),
         big=(T["managed_mw"], "MW: the depots' peak, charging managed"),
     )
-    run(
-        0,
-        [6, 7],
-        ["5", "6"],
-        bars(0),
-        big=(T["credible_year"], f"stop-loss {T['slow_year']}"),
-    )
+    run(0, [6, 7], ["5", "6"], D.stage_answer)  # the answer large on the stage
     # scene 4, the bus and its battery bar
     run(
         1,
@@ -1528,7 +1726,7 @@ def build(sim, deck):
         [4, 5],
         ["4", "5"],
         lambda sl: D.stage_depots(sl, "critical"),
-        big=(T["shortfall_mw"], f"MW short at {T['n_critical']} depots"),
+        big=(T["shortfall_mw"], f"MW short at {T['n_critical']} depots", RED),
     )
     # scene 6, the plan through the years: each step of the page's roadmap on the slide of its year
     c3 = D.ch["ch-3"]
@@ -1599,13 +1797,7 @@ def build(sim, deck):
         big=(T["life_long"], f"years of bus life, not {T['life_used']}"),
     )
     # the answer: the same bus, now electric, in the recommended year (mirrors scene 1)
-    run(
-        7,
-        [0],
-        ["0"],
-        lambda sl: D.stage_bus(sl, GREEN, electric=True),
-        big=(T["credible_year"], f"stop-loss {T['slow_year']}"),
-    )
+    run(7, [0], ["0"], lambda sl: D.stage_bus(sl, GREEN, electric=True, answer=True))
     # what EMT does on Monday
     # (its five actions are the stage's numbered steps, so the card keeps its room for the five sentences)
     run(
@@ -1619,8 +1811,12 @@ def build(sim, deck):
     # the questions: an index whose items open one backup slide per question of the page, and come back
     c9 = D.ch["ch-9"]
     index = D.slide(9, [0], extra=True)
-    D.stage_city(index, bus=False, alpha=0.3)
+    D.stage_city(index, bus=False, alpha=FAINT_MAP)
     D.card(index)
+    # the NO2 values in the unit of their table (client_questions.csv: ug per m3)
+    for it in c9["bars"]:
+        if "NO2" in it["label"] or "highest station" in it["label"]:
+            it["value"] = f"{it['value']} µg/m³"
     index.notes = "After the five minutes: click a question to open its answer; the arrow on the answer comes back here."
     backups = []
     for b in range(1, len(c9["beats"])):
@@ -1629,16 +1825,20 @@ def build(sim, deck):
             r"[?:]", beat
         ).end()  # the question, or the heading before a colon ("Not covered:")
         answer = beat[q:].strip()
+        # a heading before a colon ("Not covered:") is asked as a question ("What is not covered?")
+        question = (
+            f"What is {beat[: q - 1].lower()}?" if beat[q - 1] == ":" else beat[:q]
+        )
         sl = D.slide(
             9,
             [b],
-            head=beat[:q],
+            head=question,
             captions=[(answer[:1].upper() + answer[1:], b)],
             extra=True,
         )
 
         def stage(sl, b=b):
-            D.stage_city(sl, bus=False, alpha=0.3)
+            D.stage_city(sl, bus=False, alpha=FAINT_MAP)
             if any(it["b"] == b for it in c9["bars"]):
                 bars_panel(sl, [it for it in c9["bars"] if it["b"] == b], b)
             elif any(it["b"] == b for it in c9["steps"]):
@@ -1660,7 +1860,7 @@ def build(sim, deck):
         )
         back.click_action.target_slide = index.s
         sl.notes = "After the five minutes, if asked: " + beat
-        backups.append((beat[:q], sl))
+        backups.append((question, sl))
     # the index's items, in two columns on the stage
     sx, sy, sw, sh = STAGE
     per_col = math.ceil(len(backups) / 2)

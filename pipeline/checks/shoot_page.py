@@ -157,7 +157,9 @@ def main() -> None:
     for doc, name, anchor in jobs:
         picture = SHOTS_DIR / f"{name}.png"  # the check's own report
         picture.unlink(missing_ok=True)  # an old report picture never counts
-        url = doc.resolve().as_uri() + "?still#" + anchor  # a capture: no "Show the whole page"
+        url = (
+            doc.resolve().as_uri() + "?still#" + anchor
+        )  # a capture: no "Show the whole page"
         try:
             subprocess.run(
                 [

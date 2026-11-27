@@ -109,7 +109,9 @@ def city_lines(path):
     ]
     shape_codes = {
         id(s): sorted(set(codes_of[sid]))
-        for s, (sid, p) in zip(shapes, ((k, v) for k, v in points.items() if len(v) > 1))
+        for s, (sid, p) in zip(
+            shapes, ((k, v) for k, v in points.items() if len(v) > 1)
+        )
     }
     middles = [s[len(s) // 2] for s in shapes]
     centre = (

@@ -224,10 +224,16 @@ year_at_slow_rate = int(asked(f"last_cng_year_at_{slow_rate}_a_year"))
 # construction in the first of those years, on the S1 rows, which book the same grid as the 2032 path (checked
 # here against the ledger); the date by which both are signed is the D-076 answer's one constant.
 SIGN_BY_YEAR = 2027  # D-076: "Yes, end-2027", the user's decision, held by no table
-order_years = path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].astype(int).tolist()
+order_years = (
+    path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"]
+    .astype(int)
+    .tolist()
+)
 s1_grid_eur = ledger[ledger["scenario"] == 1].set_index("year")["grid_eur"]
 if ((path_by_year.set_index("year")["grid_meur"] * 1e6 - s1_grid_eur).abs() > 1).any():
-    raise SystemExit("the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own")
+    raise SystemExit(
+        "the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own"
+    )
 under_works = grid_timeline[
     (grid_timeline["scenario"] == 1)
     & (grid_timeline["year"] == order_years[0])
@@ -256,9 +262,17 @@ plan_first_year = int(ledger["year"].min())
 # the Critical depots' grid works in stages (D-086): the first live in the earliest live year of S1's
 # grid timeline and the last in its latest (depot_grid_timeline.csv), and the first year the 2032 path
 # buys EMT's best year of buses (path_2032_by_year.csv)
-s1_live = grid_timeline[(grid_timeline["scenario"] == 1) & (grid_timeline["grid_state"] == "live")].groupby("depot")["year"].min()
+s1_live = (
+    grid_timeline[
+        (grid_timeline["scenario"] == 1) & (grid_timeline["grid_state"] == "live")
+    ]
+    .groupby("depot")["year"]
+    .min()
+)
 grid_first_live, grid_last_live = int(s1_live.min()), int(s1_live.max())
-full_rate_year = int(path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].min())
+full_rate_year = int(
+    path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].min()
+)
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
     f"{p} {int(v)}"

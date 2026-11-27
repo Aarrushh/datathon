@@ -310,7 +310,9 @@ planned_sanchinarro = float(ASKED["planned_mw", "Sanchinarro"])
 # the years the page names beside a price or a source, read from the answers table's own notes
 # (T-061): the year of EMT's award for a gas bus and the year of the one maintenance study
 NOTES = {r["item"]: str(r["note"]) for r in table(HAND / "client_questions.csv")}
-cng_price_year = re.search(r"award of ((?:19|20)\d\d)", NOTES["cng_bus_price_eur"]).group(1)
+cng_price_year = re.search(
+    r"award of ((?:19|20)\d\d)", NOTES["cng_bus_price_eur"]
+).group(1)
 maint_study_year = re.search(
     r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
 ).group(1)
@@ -321,7 +323,9 @@ REG_BY_VARIABLE = {
     r["variable"]: str(r["value_or_range"])
     for r in table(PIPE / "register" / "assumptions_register.csv")
 }
-elipa_year = re.match(r"((?:19|20)\d\d)", REG_BY_VARIABLE["La Elipa usable from"]).group(1)
+elipa_year = re.match(
+    r"((?:19|20)\d\d)", REG_BY_VARIABLE["La Elipa usable from"]
+).group(1)
 full_rate_year = min(
     int(r["year"])
     for r in table(HAND / "path_2032_by_year.csv")
@@ -333,6 +337,8 @@ def mw(value):
     """Depot power as the report and the pitch write it: one decimal, none when it is whole."""
     text = fmt(value, 1)
     return text[:-2] if text.endswith(".0") else text
+
+
 # S0 named for what it is (D-079): today's pace with the renewal floor, beside the unadjusted pace
 # (the pace used, in the words of the roadmap test table) and the two factors that adjust it
 pace_test = next(r for r in roadmap_tests if r["variable"] == "ze_stock_2020-12-31")
@@ -411,7 +417,11 @@ unphased = [
 # each depot's grid connection by scenario and year (NB2b, D-074, T-055): the state the table gives, the
 # years its grid works are under construction and the first year the table shows it live; read, not calculated
 grid_rows = table(HAND / "depot_grid_timeline.csv")
-grid = {"state": defaultdict(dict), "works": defaultdict(lambda: defaultdict(list)), "live": defaultdict(dict)}
+grid = {
+    "state": defaultdict(dict),
+    "works": defaultdict(lambda: defaultdict(list)),
+    "live": defaultdict(dict),
+}
 for r in grid_rows:
     s, d, y = int(r["scenario"]), r["depot"], int(r["year"])
     grid["state"][f"{s}-{y}"][d] = r["grid_state"]
@@ -686,7 +696,9 @@ s1_grid_eur = {
     if r["scenario"] == 1
 }
 if any(abs(r["grid_meur"] * 1e6 - s1_grid_eur[int(r["year"])]) > 1 for r in path_rows):
-    raise SystemExit("the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own")
+    raise SystemExit(
+        "the 2032 path's grid capex is not the S1 grid of the ledger: the S1 grid timeline is not its own"
+    )
 grid_commit = [
     d["depot_name"]
     for d in file3
@@ -789,9 +801,11 @@ TEXT = {
     "s0_extra_t": fmt(asked("electric_extra_eur_per_t", "S0")),
     "madrid_target": str(int(madrid["ze_target_year"])),
     "answer": ANSWER,
-    "bus_meur": fmt(path_ours["bus_meur"]),
-    "works_meur": fmt(path_ours["works_meur"]),
-    "charger_meur": fmt(path_ours["charger_meur"]),
+    # the cost's five parts, at the headline's precision so they add up to it on the page (D-091)
+    "bus_meur": fmt(path_ours["bus_meur"], 1),
+    "works_meur": fmt(path_ours["works_meur"], 1),
+    "charger_meur": fmt(path_ours["charger_meur"], 1),
+    "committed_meur": fmt(path_ours["committed_meur"], 1),
     "p32_capex": fmt(path_ours["capex_meur"], 1),
     "p32_peak": fmt(path_ours["highest_year_meur"]),
     "s1_peak": fmt(path_s1["highest_year_meur"]),
@@ -968,8 +982,18 @@ TEXT = {
     # benchmark
     "peer_shares": peer_share_list,
     # the cities NB3 models with Madrid's method (a target year in File 1) and those it does not (section 14b)
-    "peer_modelled_cities": " and ".join(sorted({r["city"] for r in peer_transition if r["tag"] == "A"}, key=[p["city"] for p in peers].index)),
-    "peer_unmodelled_cities": " and ".join(sorted({r["city"] for r in peer_transition if r["tag"] != "A"}, key=[p["city"] for p in peers].index)),
+    "peer_modelled_cities": " and ".join(
+        sorted(
+            {r["city"] for r in peer_transition if r["tag"] == "A"},
+            key=[p["city"] for p in peers].index,
+        )
+    ),
+    "peer_unmodelled_cities": " and ".join(
+        sorted(
+            {r["city"] for r in peer_transition if r["tag"] != "A"},
+            key=[p["city"] for p in peers].index,
+        )
+    ),
     "targets": target_list,
     "grid_co2": fmt(madrid["grid_co2_g_kwh"], 1),
     # the replay
@@ -1180,7 +1204,9 @@ pack = {
             "city": r["city"],
             "year": int(r["year"]),
             "ze_share_pct": r["ze_share_pct"],
-            "lines_converted": None if r["lines_converted"] is None else int(r["lines_converted"]),
+            "lines_converted": None
+            if r["lines_converted"] is None
+            else int(r["lines_converted"]),
             "tag": r["tag"],
             "note": r["note"],
         }
@@ -1261,6 +1287,7 @@ pack = {
     },
 }
 
+
 def write_pages():
     """Fill the template and write the story page and the BI page. build_pptx.py runs this file without
     calling it, to read TEXT and the pack (T-062): the pitch deck says the same values as the page."""
@@ -1271,7 +1298,9 @@ def write_pages():
     page = re.sub(r"\{\{(\w+)\}\}", lambda m: TEXT[m.group(1)], page)
     page = page.replace(
         "__PACK__",
-        json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
+        json.dumps(pack, ensure_ascii=False, separators=(",", ":")).replace(
+            "</", "<\\/"
+        ),
     )
     # the story page carries no appendix (D-078): the four views, where the numbers come from, the topics, how
     # they connect and the four files are on the BI page (Deliverable 3), so they leave the story page, with
@@ -1343,7 +1372,9 @@ def write_pages():
     bi_page = bi_page.replace("<details open><summary>File_", "<details><summary>File_")
     # message 5, the method travels (view (iii)), comes after message 4 (view (iv)) on the BI page
     view_three = re.search(
-        r'<section class="sec view" id="view-iii">.*?\n</section>\n', bi_page, flags=re.S
+        r'<section class="sec view" id="view-iii">.*?\n</section>\n',
+        bi_page,
+        flags=re.S,
     )
     view_four = re.search(
         r'<section class="sec view" id="view-iv">.*?\n</section>\n', bi_page, flags=re.S
@@ -1362,8 +1393,12 @@ def write_pages():
     print(
         f"lines at a temporary depot by scenario-year: { {k: len(v) for k, v in moved.items()} }"
     )
-    print(f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}")
-    print(f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)")
+    print(
+        f"lines without a shape: {[lid for lid, s in sim_lines.items() if not s['sh']]}"
+    )
+    print(
+        f"wrote {OUT.relative_to(ROOT).as_posix()} ({OUT.stat().st_size / 1e6:.2f} MB)"
+    )
     print(
         f"wrote {OUT_BI.relative_to(ROOT).as_posix()} ({OUT_BI.stat().st_size / 1e6:.2f} MB)"
     )
