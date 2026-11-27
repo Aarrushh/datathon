@@ -78,6 +78,12 @@ BI_SHOTS = {
         f"bi-depots-grid-{name}": f"stage&lens=depots&level=city&scenario=1&year={year}&hour={DAY_HOUR:02d}"
         for name, year in (("works", 2028), ("after", 2029))
     },
+    # the cities lens in the first and the last year (T-056, D-074 (2)): the modelled cities' lines turn
+    # green year by year (peer_line_years.csv)
+    **{
+        f"bi-cities-{year}": f"stage&lens=cities&level=city&year={year}&hour={DAY_HOUR:02d}"
+        for year in (2026, 2035)
+    },
     # the four views, the answer bar, the message with no view of its own (T-057, D-077) and the four
     # files: with views (i), (ii), (iv) and (iii), a picture of each of the five messages
     **{f"bi-{part}": part for part in BI_PARTS},

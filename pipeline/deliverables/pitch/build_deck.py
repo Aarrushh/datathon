@@ -253,15 +253,11 @@ maint_study_year = re.search(
     r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
 ).group(1)
 plan_first_year = int(ledger["year"].min())
-# the year the Critical depots are reinforced, as the register holds it (AS-120), and the first year
-# the 2032 path buys EMT's best year of buses (path_2032_by_year.csv)
-grid_ready_year = re.match(
-    r"((?:19|20)\d\d)",
-    one(
-        register[register["variable"] == "Critical depots reinforced and usable from"],
-        "the reinforced year in the register",
-    )["value_or_range"],
-).group(1)
+# the Critical depots' grid works in stages (D-086): the first live in the earliest live year of S1's
+# grid timeline and the last in its latest (depot_grid_timeline.csv), and the first year the 2032 path
+# buys EMT's best year of buses (path_2032_by_year.csv)
+s1_live = grid_timeline[(grid_timeline["scenario"] == 1) & (grid_timeline["grid_state"] == "live")].groupby("depot")["year"].min()
+grid_first_live, grid_last_live = int(s1_live.min()), int(s1_live.max())
 full_rate_year = int(path_by_year.loc[path_by_year["ze_added"] == int(best_rate), "year"].min())
 grid_first = min((v, p) for (k, p), v in ASKED.items() if k == "apply_by_year")[1]
 depot_years = ", ".join(
@@ -411,7 +407,7 @@ parts = [
             f"Hot day: {a('hot_day_range_loss_pct')} % of the range lost, {a('duties_short', 'hot day')} of {a('duties')} buses short, {a('topup_minutes_average', 'hot day')} minutes of top-up on average; "
             f"with a battery at {a('battery_soh_warranty_pct')} % as well, {a('duties_short', 'hot day, aged battery')}. "
             f"Night without grid: {a('trips_run_pct', EL)} % of trips run all electric, {a('trips_run_pct', str(mid_year))} % in {mid_year}. "
-            f"Grid connection: {a('grid_connection_years')} years assumed. The plan requests all {n_critical} in {plan_first_year}, so they are reinforced by {grid_ready_year}; the latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path. "
+            f"Grid connection: {a('grid_connection_years')} years assumed. The plan requests all {n_critical} in {plan_first_year}; the works come in stages, the first live in {grid_first_live} and the last in {grid_last_live}; the latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path. "
             f"At {slow_rate} buses a year the last gas bus leaves in {year_at_slow_rate}, the stop-loss. "
             f"Bus life: at {n0(life_used['life_years'])} years {S0_NAME} costs {n1(life_used['s0_capex_meur'])} M€ and {s1_year} {n1(life_used['s1_capex_meur'])}; "
             f"at {n0(life_long['life_years'])} years, {n1(life_long['s0_capex_meur'])} and {n1(life_long['s1_capex_meur'])} M€, which is why the case rests on delivery, not on cost."
@@ -608,7 +604,7 @@ guide += [
     f"- **What if there is no grid for a night?** Each bus keeps what its day left in the battery, and {a('spare_buses')} spare buses are full. All electric, up to {a('trips_run_pct', EL)} % of the next day's trips still run; in {mid_year}, with gas buses, {a('trips_run_pct', str(mid_year))} %. It is an upper bound: it lets any bus take any duty of its size. Until {credible_year} the gas buses are the reserve; after that each depot needs a second grid feed, as Carabanchel has. In the blackout of 2025, which lasted up to {a('blackout_2025_hours', d=1)} hours, EMT's buses carried about {a('emt_passengers_blackout_day_m')} million people, a record.",
     f"- **What about a very hot or cold day?** A hot day takes {a('hot_day_range_loss_pct')} % of the range (one study, Valencia): {a('duties_short', 'hot day')} of {a('duties')} buses fall short, by {a('topup_km_average', 'hot day')} km on average. A cold day is about the same: {a('duties_short', 'cold day')}. The fix is a top-up at midday ({a('topup_minutes_average', 'hot day')} minutes of charging on average, plus the drive to the depot), which needs a summer re-cut, and a tender that states the range on the worst day.",
     f"- **And when the battery is old?** At {a('battery_soh_warranty_pct')} % of capacity, {a('duties_short', 'aged battery')} buses fall short on a normal day and {a('duties_short', 'hot day, aged battery')} on a hot one. That is why the tender asks for the range at the end of the warranty, and why the new battery is in the risk list.",
-    f"- **What if the grid connection is late?** We assume {a('grid_connection_years')} years; the one study that covers Spain says 'multiple years'. By law the distributor answers in {a('grid_proposal_days')} days; the works take the time. The plan requests all {n_critical} in {plan_first_year}, so they are reinforced by {grid_ready_year}. The latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path; only the first has no time to spare. Until the power arrives a depot charges what its connection allows and keeps gas buses.",
+    f"- **What if the grid connection is late?** We assume {a('grid_connection_years')} years; the one study that covers Spain says 'multiple years'. By law the distributor answers in {a('grid_proposal_days')} days; the works take the time. The plan requests all {n_critical} in {plan_first_year}; the works come in stages, the first live in {grid_first_live} and the last in {grid_last_live}. The latest dates, {apply_years}, are the last moment a request still keeps the {credible_year} path; only the first has no time to spare. Until the power arrives a depot charges what its connection allows and keeps gas buses.",
     f"- **Which depot when, on your path?** {depot_years}. The works keep the dates of the {s1_year} scenario, so each depot is ready before its buses arrive.",
     f"- **What if electricity gets dearer?** It must rise {a('electricity_breakeven_pct')} %, to {a('electricity_breakeven_eur_mwh')} € per MWh, before energy stops being cheaper than gas. Maintenance still saves {a('maintenance_saving_meur_year', EL)} M€ a year. A 20 % rise takes the yearly saving from {a('running_saving_meur_year', EL)} to {a('saving_meur_year_electricity_+20pct', EL)} M€.",
     f"- **What if a depot fails, or a charger?** In the works test a depot can lose up to {a('places_lost_all_placed_pct')} % of its places and every bus still finds a place at another depot. A failed charger is a spare charger; a failed depot is that same move.",

@@ -447,7 +447,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat" data-level="city" data-year="first" data-hour="10">EMT runs {{fleet_total}} of them, on {{n_lines}} lines, from {{n_depots}} depots. Most burn gas.</p>
       <p class="beat">Can every one be zero-emission by {{s1_full_year}}?</p>
       <p class="beat">No: {{s1_full_year}} cannot be delivered. It needs {{s1_max_buy}} new buses in one year; EMT's best year for all buses is {{best_rate}}.</p>
-      <p class="beat">And the depots: with charging managed over the night they need {{managed_mw}} MW, against {{contracted_mw}} MW contracted today and La Elipa's {{planned_mw}} MW planned. {{s1_full_year}} needs more grid power at {{n_critical}} depots by {{grid_ready_year}} and La Elipa open before mid-{{elipa_year}}.</p>
+      <p class="beat">And the depots: with charging managed over the night they need {{managed_mw}} MW, against {{contracted_mw}} MW contracted today and La Elipa's {{planned_mw}} MW planned. {{s1_full_year}} needs more grid power at {{n_critical}} depots, all requested in {{first_year}}: the first live in {{grid_first_live}}, the last in {{grid_last_live}}; and La Elipa open before mid-{{elipa_year}}.</p>
       <p class="beat">{{credible_year}} can be delivered, at {{best_rate}} buses a year, for about the same money: at the brief's prices every path costs about {{p32_capex}} M EUR, because every gas bus is replaced once in ten years.</p>
       <p class="beat">{{answer}}</p>
       <ul class="bars">
@@ -584,7 +584,7 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <p class="beat">Does electric pay for itself? Not fully: over its life, a bus saves {{premium_pct}} % of what it costs extra.</p>
       <p class="beat">Is the cash a problem? Yes: the highest year is {{peak_times}} times what EMT invested in {{base_year}}. That is why the plan needs a loan.</p>
       <p class="beat" data-hour="26">What if the depots lose power for a night? At least {{night_run}} % of the next day's trips still run.</p>
-      <p class="beat" data-hour="12">How long does the grid take? About {{grid_years}} years. The plan requests all {{n_critical}} in {{first_year}}, so they are reinforced by {{grid_ready_year}}; each depot's latest date is the last moment a request still keeps the {{credible_year}} path.</p>
+      <p class="beat" data-hour="12">How long does the grid take? About {{grid_years}} years. The plan requests all {{n_critical}} in {{first_year}}; the works come in stages, the first live in {{grid_first_live}} and the last in {{grid_last_live}}; each depot's latest date is the last moment a request still keeps the {{credible_year}} path.</p>
       <p class="beat">Is the CO2 figure fair? It is on the low side. With the gas supply chain and the batteries, our path avoids {{both_low}} to {{both_high}} kt, not {{p32_kt}}.</p>
       <p class="beat">Cleaner air? Worth only {{air_low}} to {{air_high}} M EUR, because gas buses are already clean. But the legal NO2 limit halves from {{s1_full_year}}, and Madrid is above it.</p>
       <p class="beat">The battery? Guaranteed {{warranty}} years of a {{life_used}}-year life. A new one costs up to {{pack_keur}} k EUR.</p>
@@ -654,12 +654,12 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
       <svg class="chart" id="f-bench" role="img" aria-label="Madrid this year against peer cities"></svg>
     </div>
     <div class="g-pane" id="c-cities" hidden>
-      <p class="eyebrow">View (iii) · the other cities · File 1 and File 4</p>
-      <h3>Madrid's path, and where the others stand</h3>
-      <svg class="chart" id="c-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg>
+      <p class="eyebrow">View (iii) · the other cities · File 1, File 4 and NB3's modelled paths</p>
+      <h3>Madrid's path, and the others' modelled paths</h3>
+      <svg class="chart" id="c-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025, their target years and their modelled paths"></svg>
       <div class="legend dark" id="c-trans-legend"></div>
       <table id="c-table"></table>
-      <p class="fine">Every city is measured with the same timetable method (NB3). Only Madrid has a year-by-year path; for the others the files hold the share at the end of 2025 and the published target year, so no year between is drawn.</p>
+      <p class="fine">Every city is measured with the same timetable method (NB3). Madrid's path is File 4. {{peer_modelled_cities}}: modelled (A) with Madrid's method, not the city's plan: an even pace from File 1's 2025 share to 100 % in File 1's target year, the lines with the most in-service km first, a line's share of the buses taken as its share of the km (NB3 section 14b). {{peer_unmodelled_cities}}: no target year in File 1, not modelled.</p>
     </div>
   </aside>
 
@@ -1005,10 +1005,10 @@ body.bi #stage:not(.more) .g-legend{bottom:112px}
     <p>Lines and daily km from each city's timetable with the same method as Madrid; fleets from the operators. Hatched bars rest on a proxy value.</p>
   </div>
   <div class="v3grid bi-show">
-    <div class="card"><h3>One method for every city: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to {{base_year}}, then S0 and S1 (File 4). The other cities, each measured from its own timetable by the same first step as Madrid, at the end of 2025 and their published target year (File 1).</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
+    <div class="card"><h3>One method for every city: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid: EMT's records to {{base_year}}, then S0 and S1 (File 4). The other cities, each measured from its own timetable by the same first step as Madrid, at the end of 2025 and their published target year (File 1). Dashed, {{peer_modelled_cities}}: modelled (A) with Madrid's method, not the city's plan: an even pace to 100 % in the target year, the lines with the most km first (NB3 section 14b). {{peer_unmodelled_cities}}: no target year in File 1, not modelled.</p><svg class="chart" id="v3-trans-bi" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025, their target years and their modelled paths"></svg><div class="legend" id="v3-trans-bi-legend"></div></div>
     <div class="card"><h3>The cities side by side, measured the same way</h3><p class="sub">File 1, one row per city: lines and bus km from each city's timetable by the same method · hatched: rests on a proxy value</p><div id="v3-table"></div></div>
   </div>
-  <div class="card wide story-only"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); no year between is drawn.</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025 and their target years"></svg><div class="legend" id="v3-trans-legend"></div></div>
+  <div class="card wide story-only"><h3>The transition: Madrid's path and where the other cities stand</h3><p class="sub">Zero-emission share of the bus fleet, %. Madrid from EMT's fleet records to 2025, then S0 and S1 year by year (File 4). Each other city at the end of 2025 and its published target year (File 1); dashed, {{peer_modelled_cities}}: modelled (A) with Madrid's method, not the city's plan (NB3 section 14b).</p><svg class="chart" id="v3-trans" role="img" aria-label="Zero-emission share: Madrid by year, the other cities at the end of 2025, their target years and their modelled paths"></svg><div class="legend" id="v3-trans-legend"></div></div>
   <div class="cgrid story-only">
     <div class="card"><h3>Zero-emission share of the fleet</h3><p class="sub">%, end 2025</p><svg class="chart" id="v3-share" role="img" aria-label="Zero-emission share by city"></svg></div>
     <div class="card"><h3>Buses in the fleet</h3><p class="sub">end 2025</p><svg class="chart" id="v3-fleet" role="img" aria-label="Fleet by city"></svg></div>
@@ -1555,8 +1555,29 @@ function powerBars(i, x, y, r, live, ink, n) {
   ctx.strokeRect(x, y - P.c * k, w, P.c * k); ctx.setLineDash([]);
   ctx.fillStyle = rgb(ink, 0.75); ctx.textAlign = 'right'; ctx.fillText(num(P.c, 1), x + w, y - P.c * k - 5); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
 }
-const PEERS = PACK.peers, PEERP = {};
-if (PEERS) for (const name in PEERS) { const p = new Path2D(); PEERS[name].forEach((a) => { p.moveTo(a[0], a[1]); for (let i = 2; i < a.length; i += 2) p.lineTo(a[i], a[i + 1]); }); PEERP[name] = p; }
+const PEERS = PACK.peers, PEERP = {}, PEERSH = {}, PYEARS = PACK.peer_years || {};
+// each peer's shapes as one path, and one path per shape with the modelled conversion year of the line it
+// draws (peer_line_years.csv, NB3 section 14b; Q-188); a city with no modelled years has none
+if (PEERS) for (const name in PEERS) {
+  const p = new Path2D(), ys = PYEARS[name];
+  PEERSH[name] = [];
+  PEERS[name].lines.forEach((a, k) => {
+    const q = new Path2D(); p.moveTo(a[0], a[1]); q.moveTo(a[0], a[1]);
+    for (let i = 2; i < a.length; i += 2) { p.lineTo(a[i], a[i + 1]); q.lineTo(a[i], a[i + 1]); }
+    const c = (PEERS[name].codes[k] || []).find((x) => ys && ys[x] != null);
+    PEERSH[name].push({ p: q, y: c != null ? ys[c] : null });
+  });
+  PEERP[name] = p;
+}
+// a modelled city's row of peer_transition.csv for a year: the row of that year, or its first or last row
+// outside the modelled years; a city that is not modelled has its one 2025 row (File 1)
+// (function declarations, so the charts drawn before this point can use them)
+function peerAt(name, y) {
+  const rows = (PACK.peer_path || []).filter((r) => r.city === name);
+  if (!rows.length) return null;
+  return rows.find((r) => r.year === y) || (y < rows[0].year ? rows[0] : rows[rows.length - 1]);
+}
+function peerModelled(name) { return (PACK.peer_path || []).some((r) => r.city === name && r.tag === 'A'); }
 let peerT0 = 0;
 // the same method passing over four cities: their lines turn green as it goes by
 function drawPeers(ink, sky, n) {
@@ -1651,8 +1672,10 @@ function madridPaths() {
   return MPATH;
 }
 // Madrid and the other cities side by side: each network drawn from its published timetable (NB3). Madrid's
-// lines turn green in the year they convert in the chosen timeline; for another city the green part of its
-// network is its fleet share at the end of 2025 (File 1): no table says which of its lines are electric.
+// lines turn green in the year they convert in the chosen timeline. A city with a target year in File 1 is
+// modelled with Madrid's method (NB3 section 14b, tagged A): each drawn line turns green in its modelled
+// conversion year. A city with no target year is not modelled: the green part of its network is its fleet
+// share at the end of 2025 (File 1), since no table says which of its lines are electric.
 function drawCities(ink, sky, n) {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.fillStyle = rgb(sky, 0.97); ctx.fillRect(0, 0, W, H);
@@ -1667,6 +1690,11 @@ function drawCities(ink, sky, n) {
       const sc = R / (SPAN / 2);
       ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.translate(-CX, -CY); ctx.lineWidth = 1.3 / sc;
       for (const o of madridPaths()) { const t = techOf(o.l); ctx.strokeStyle = t === 'C' ? rgb(gas, 0.45) : t === 'H' ? rgb(mixc(HY[0], HY[1], n), 0.9) : rgb(green, 0.95); ctx.stroke(o.p); }
+    } else if (peerModelled(name)) {
+      const sc = R / 13500;
+      ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 1 / sc; ctx.strokeStyle = rgb(gas, 0.45); ctx.stroke(PEERP[name]);
+      ctx.lineWidth = 1.5 / sc; ctx.strokeStyle = rgb(green, 0.95);
+      for (const o of PEERSH[name]) if (o.y != null && o.y <= S.year) ctx.stroke(o.p);
     } else {
       const sc = R / 13500, share = Math.max(0, Math.min(1, (f1.ze_share_pct || 0) / 100));
       ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 1 / sc; ctx.strokeStyle = rgb(gas, 0.45); ctx.stroke(PEERP[name]);
@@ -1674,25 +1702,33 @@ function drawCities(ink, sky, n) {
       ctx.translate(cx, cy); ctx.scale(sc, -sc); ctx.lineWidth = 1.5 / sc; ctx.strokeStyle = rgb(green, 0.95); ctx.stroke(PEERP[name]);
     }
     ctx.restore();
-    const share = mad ? f4.ze_share_pct : f1.ze_share_pct, bw = Math.min(2 * R, cw - 24);
+    const pm = !mad && peerModelled(name), pr = pm ? peerAt(name, S.year) : null, plast = pm ? peerAt(name, 9999) : null;
+    const share = mad ? f4.ze_share_pct : pm ? pr.ze_share_pct : f1.ze_share_pct, bw = Math.min(2 * R, cw - 24);
     let y = cy + R + 34;
     ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
     ctx.fillStyle = rgb(ink); ctx.font = '600 21px "Palatino Linotype",Palatino,Georgia,serif'; ctx.fillText(name, cx, y);
     y += 12; ctx.fillStyle = rgb(gas, 0.35); ctx.fillRect(cx - bw / 2, y, bw, 8);
     ctx.fillStyle = rgb(green); ctx.fillRect(cx - bw / 2, y, bw * Math.max(0, Math.min(1, (share || 0) / 100)), 8);
-    ctx.font = '600 15px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink); ctx.fillText(num(share, 1) + ' % zero-emission', cx, y + 28);
+    ctx.font = '600 15px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink); ctx.fillText(num(share, 1) + ' % zero-emission' + (pm ? ' · modelled (A)' : ''), cx, y + 28);
     ctx.font = '500 12.5px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink, 0.72);
-    ctx.fillText((mad ? S.year + (S.scen ? ' · S1' : ' · S0') : 'end of ' + f1.fleet_data_year) + ' · ' + num(mad ? f4.fleet_total : f1.fleet_total) + ' buses', cx, y + 46);
-    ctx.fillText(f1.ze_target_year ? 'Target: ' + f1.ze_target_year : 'No published target year', cx, y + 63);
+    if (pm) {
+      ctx.fillText(pr.year + ' · ' + num(pr.lines_converted) + ' of ' + num(plast.lines_converted) + ' lines converted, modelled', cx, y + 46);
+      ctx.fillText('Target: ' + f1.ze_target_year + ' (File 1)', cx, y + 63);
+    } else {
+      ctx.fillText((mad ? S.year + (S.scen ? ' · S1' : ' · S0') : 'end of ' + f1.fleet_data_year) + ' · ' + num(mad ? f4.fleet_total : f1.fleet_total) + ' buses', cx, y + 46);
+      ctx.fillText(mad ? 'Target: ' + f1.ze_target_year : 'No target year in File 1, not modelled', cx, y + 63);
+    }
   });
   ctx.textAlign = 'left'; ctx.font = '500 13px "Segoe UI",Arial,sans-serif'; ctx.fillStyle = rgb(ink, 0.7);
   const ty = cy + R + 140;
   ctx.fillText('Every network is drawn from its own published timetable, measured with the same method as Madrid (NB3).', 24, ty);
-  ctx.fillText('Madrid\'s lines turn green in the year they convert in the timeline chosen below. For the other cities the green part of the', 24, ty + 18);
-  ctx.fillText('network is their fleet share at the end of 2025 (File 1): no table says which of their lines are electric, and no year after it is drawn.', 24, ty + 36);
+  ctx.fillText('Madrid\'s lines turn green in the year they convert in the timeline chosen below. The cities with a target year in File 1 are modelled (A)', 24, ty + 18);
+  ctx.fillText('with Madrid\'s method, not the city\'s plan: an even pace from the 2025 share to 100 % in the target year, lines with the most km first.', 24, ty + 36);
+  ctx.fillText('The cities with no target year are not modelled: the green part of their network is their fleet share at the end of 2025 (File 1).', 24, ty + 54);
 }
 // Madrid's zero-emission share by year (the fleet history up to 2025, then File 4 for S0 and S1) beside each
-// other city's share at the end of 2025 and its published target year (File 1). Nothing between is drawn.
+// other city's share at the end of 2025 and its published target year (File 1), and, dashed, each modelled
+// city's path between them (peer_transition.csv, NB3 section 14b, tagged A: Madrid's method, not its plan).
 function transitionChart(svg, o) {
   const W = o.w || 900, H = o.h || 340, fs = o.fs || 12, m = { l: 46, r: 24, t: 14, b: fs + 20 }, dark = !!o.dark, hist = PACK.hist || [];
   const x0 = hist.length ? hist[0].year : YEARS[0], x1 = Math.max.apply(null, [YEARS[YEARS.length - 1]].concat(F1.map((r) => r.ze_target_year || 0)));
@@ -1716,6 +1752,12 @@ function transitionChart(svg, o) {
   line(hist.map((r) => [r.year, r.ze_share_pct]), inkc, 2.8);
   hist.forEach((r) => mark(X(r.year), Y(r.ze_share_pct), 3.2, inkc, ['Madrid · end of ' + r.year, num(r.ze_share_pct, 1) + ' % zero-emission (EMT fleet records)']));
   const peers = F1.filter((r) => r.city !== 'Madrid');
+  peers.forEach((r, k) => {
+    if (!peerModelled(r.city)) return;
+    const P = (PACK.peer_path || []).filter((q) => q.city === r.city), c = PEER_COL[k % PEER_COL.length];
+    line(P.map((q) => [q.year, q.ze_share_pct]), c, 1.8, '5 4');
+    P.forEach((q) => { if (q.year !== r.fleet_data_year && q.year !== r.ze_target_year) mark(X(q.year), Y(q.ze_share_pct), 2.2, c, [r.city + ' · ' + q.year + ' · modelled (A)', num(q.ze_share_pct, 1) + ' % zero-emission · ' + num(q.lines_converted) + ' lines converted', q.note]); });
+  });
   F1.forEach((r) => {
     const k = peers.indexOf(r), c = k < 0 ? inkc : PEER_COL[k % PEER_COL.length], dx = k < 0 ? 0 : (k - (peers.length - 1) / 2) * 7;
     if (k >= 0) mark(X(r.fleet_data_year) + dx, Y(r.ze_share_pct), 5, c, [r.city + ' · end of ' + r.fleet_data_year, num(r.ze_share_pct, 1) + ' % zero-emission · ' + num(r.fleet_total) + ' buses (File 1)']);
@@ -1724,7 +1766,9 @@ function transitionChart(svg, o) {
 }
 function transLegend() {
   return [{ c: COL.ink, t: 'Madrid, EMT fleet records' }, { c: S1C, t: 'Madrid S1' }, { c: S0C, t: 'Madrid S0', dash: true }]
-    .concat(F1.filter((r) => r.city !== 'Madrid').map((r, k) => ({ c: PEER_COL[k % PEER_COL.length], t: r.city + (r.ze_target_year ? '' : ' (no target year)'), pt: true })))
+    .concat(F1.filter((r) => r.city !== 'Madrid').map((r, k) => (peerModelled(r.city)
+      ? { c: PEER_COL[k % PEER_COL.length], t: r.city + ', modelled (A) with Madrid\'s method', dash: true }
+      : { c: PEER_COL[k % PEER_COL.length], t: r.city + ' (no target year in File 1, not modelled)', pt: true })))
     .concat([{ c: COL.muted, t: 'Diamond: the published target year', pt: true, dash: true }]);
 }
 let citiesKey = '';
@@ -1734,7 +1778,14 @@ function citiesCard() {
   legend($('#c-trans-legend'), transLegend());
   const t = $('#c-table'), f4 = F4.find((q) => q.scenario === S.scen && q.year === S.year) || {}; t.textContent = '';
   const hr = el('tr'); ['City', 'Zero-emission', 'Buses', 'Target'].forEach((x) => hr.append(el('th', null, x))); t.append(hr);
-  F1.forEach((r) => { const tr = el('tr'), mad = r.city === 'Madrid'; tr.append(el('td', null, mad ? 'Madrid ' + S.year : r.city + ' ' + r.fleet_data_year), el('td', null, num(mad ? f4.ze_share_pct : r.ze_share_pct, 1) + ' %'), el('td', null, num(mad ? f4.fleet_total : r.fleet_total)), el('td', null, r.ze_target_year ? String(r.ze_target_year) : '–')); t.append(tr); });
+  F1.forEach((r) => {
+    const tr = el('tr'), mad = r.city === 'Madrid', pm = !mad && peerModelled(r.city), pr = pm ? peerAt(r.city, S.year) : null;
+    tr.append(el('td', null, mad ? 'Madrid ' + S.year : pm ? r.city + ' ' + pr.year + ', modelled (A)' : r.city + ' ' + r.fleet_data_year),
+      el('td', null, num(mad ? f4.ze_share_pct : pm ? pr.ze_share_pct : r.ze_share_pct, 1) + ' %'),
+      el('td', null, num(mad ? f4.fleet_total : r.fleet_total) + (mad ? '' : ' (' + r.fleet_data_year + ')')),
+      el('td', null, r.ze_target_year ? String(r.ze_target_year) : '–'));
+    t.append(tr);
+  });
 }
 // the legend under the map follows the lens and the timeline
 function stageLegend() {
@@ -1755,8 +1806,9 @@ function stageLegend() {
     add('Outer ring: grid works under construction (S0, S1)', rgb(AMBER), true); add('Outer ring: grid live', rgb(mixc(EL[0], EL[1], 1)));
     F3.forEach((d) => add(d.depot_name + '\'s lines', depotColour[d.depot_name]));
   } else if (S.lens === 'cities') {
-    title('(iii) Other cities (File 1):');
+    title('(iii) Other cities (File 1; modelled paths, A):');
     add('Zero-emission', '#1F8A4C'); add('Gas or not yet zero-emission', '#9AA4AE');
+    add('A city with a target year: each line green in its modelled year (Madrid\'s method, not the city\'s plan)', '#1F8A4C', true);
   } else {
     [['Electric line and bus', '#1F8A4C'], ['Gas (CNG) line and bus', '#9AA4AE'], ['Hydrogen', '#ff8a50'], ['Bus short of battery', '#ff3b30'], ['Depot load within connection', '#35c27a'], ['Depot load over connection', '#ff3b30'], ['Depot under works', '#e6a312']].forEach((it) => add(it[0], it[1]));
   }

@@ -122,6 +122,11 @@ file3 = table(FILES / "File_3.csv")
 file4 = table(FILES / "File_4.csv")
 madrid = next(r for r in file1 if r["city"] == SETTINGS["CITY"])
 peers = [r for r in file1 if r["city"] != SETTINGS["CITY"]]
+# the other cities' modelled transitions (NB3 section 14b, D-074 (2), D-087): each modelled city's share and
+# lines converted by year, and the year each of its lines converts; tagged A, modelled with Madrid's method,
+# not the city's plan. A city with no target year in File 1 has one row, its 2025 share, and no line years.
+peer_transition = table(HAND / "peer_transition.csv")
+peer_line_years = table(HAND / "peer_line_years.csv", dtype={"line": str})
 
 
 def f4(scenario, year):
@@ -309,16 +314,13 @@ cng_price_year = re.search(r"award of ((?:19|20)\d\d)", NOTES["cng_bus_price_eur
 maint_study_year = re.search(
     r"study, ((?:19|20)\d\d) prices", NOTES["maintenance_bev_eur_km"]
 ).group(1)
-# the years of the plan's steps, as the tables hold them (T-061): the year the Critical depots are
-# reinforced and La Elipa is usable (the register, AS-120 and AS-122), and the first year the 2032 path
-# buys EMT's best year of buses
+# the years of the plan's steps, as the tables hold them (T-061): the year La Elipa is usable (the
+# register, AS-122) and the first year the 2032 path buys EMT's best year of buses. The Critical depots'
+# grid works are read in stages from depot_grid_timeline.csv below (D-086), not from AS-120
 REG_BY_VARIABLE = {
     r["variable"]: str(r["value_or_range"])
     for r in table(PIPE / "register" / "assumptions_register.csv")
 }
-grid_ready_year = re.match(
-    r"((?:19|20)\d\d)", REG_BY_VARIABLE["Critical depots reinforced and usable from"]
-).group(1)
 elipa_year = re.match(r"((?:19|20)\d\d)", REG_BY_VARIABLE["La Elipa usable from"]).group(1)
 full_rate_year = min(
     int(r["year"])
@@ -417,6 +419,10 @@ for r in grid_rows:
         grid["works"][s][d].append(y)
     if r["grid_state"] == "live" and d not in grid["live"][s]:
         grid["live"][s][d] = y
+# the Critical depots' grid works in stages (D-086): requested in the plan's first year, the first live in
+# the earliest live year of S1's timeline and the last in its latest, as the table holds them
+grid_first_live = min(grid["live"][1].values())
+grid_last_live = max(grid["live"][1].values())
 sim_summary = defaultdict(dict)
 for r in table(SIMDIR / "sim_summary.csv"):
     sim_summary[f"{r['scenario']}-{r['year']}"][r["depot_name"]] = {
@@ -764,7 +770,8 @@ TEXT = {
     "sanchinarro_mw": mw(planned_sanchinarro),
     "cng_price_year": cng_price_year,
     "maint_study_year": maint_study_year,
-    "grid_ready_year": grid_ready_year,
+    "grid_first_live": grid_first_live,
+    "grid_last_live": grid_last_live,
     "elipa_year": elipa_year,
     "full_rate_year": str(full_rate_year),
     "grid_capex_none": fmt(grid_sweep[0], 1),
@@ -960,6 +967,9 @@ TEXT = {
     "s0_co2_2030": fmt(fz("S0 CO2 2030")),
     # benchmark
     "peer_shares": peer_share_list,
+    # the cities NB3 models with Madrid's method (a target year in File 1) and those it does not (section 14b)
+    "peer_modelled_cities": " and ".join(sorted({r["city"] for r in peer_transition if r["tag"] == "A"}, key=[p["city"] for p in peers].index)),
+    "peer_unmodelled_cities": " and ".join(sorted({r["city"] for r in peer_transition if r["tag"] != "A"}, key=[p["city"] for p in peers].index)),
     "targets": target_list,
     "grid_co2": fmt(madrid["grid_co2_g_kwh"], 1),
     # the replay
@@ -1130,7 +1140,8 @@ PEER_LINES = PIPE / "evidence" / "tables" / "peer_city_lines.json"
 
 
 def peer_layer():
-    """The bus lines of the four peer cities, in metres from the middle of each network; layout only."""
+    """The bus lines of the four peer cities, in metres from the middle of each network, each shape with the
+    public code of the line it draws (Q-188); layout only."""
     if not PEER_LINES.is_file():
         print("no peer city lines file: the other cities are shown by name only")
         return None
@@ -1141,19 +1152,41 @@ def peer_layer():
             continue
         lon0, lat0 = cities[city]["centre"]
         kx = math.cos(math.radians(lat0)) * 111_320
-        out[city] = [
-            [
-                round(v)
-                for i in range(0, len(line), 2)
-                for v in ((line[i] - lon0) * kx, (line[i + 1] - lat0) * 110_540)
-            ]
-            for line in cities[city]["lines"]
-        ]
+        out[city] = {
+            "lines": [
+                [
+                    round(v)
+                    for i in range(0, len(line), 2)
+                    for v in ((line[i] - lon0) * kx, (line[i + 1] - lat0) * 110_540)
+                ]
+                for line in cities[city]["lines"]
+            ],
+            "codes": cities[city]["line_codes"],
+        }
+    return out
+
+
+def peer_years():
+    out = {}
+    for r in peer_line_years:
+        out.setdefault(r["city"], {})[r["line"]] = int(r["conversion_year"])
     return out
 
 
 pack = {
     "peers": peer_layer(),
+    "peer_path": [
+        {
+            "city": r["city"],
+            "year": int(r["year"]),
+            "ze_share_pct": r["ze_share_pct"],
+            "lines_converted": None if r["lines_converted"] is None else int(r["lines_converted"]),
+            "tag": r["tag"],
+            "note": r["note"],
+        }
+        for r in peer_transition
+    ],
+    "peer_years": peer_years(),
     # Madrid's zero-emission share at each year-end up to the base year (EMT's fleet records), for the
     # transition chart of the BI page beside File 4 and File 1 (D-070)
     "hist": [

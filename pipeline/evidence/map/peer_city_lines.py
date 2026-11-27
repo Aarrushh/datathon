@@ -5,7 +5,8 @@ Usage (from the project root):
 
 Reads the timetable feeds already saved under pipeline/evidence/data_raw/peers/ (listed in
 SOURCES_peers.csv); nothing is downloaded. For each city: one shape per bus route, kept when it
-lies within KEEP_KM of the middle of the network, thinned.
+lies within KEEP_KM of the middle of the network, thinned, with the public line code of the
+routes it draws (so the page can colour a line by its modelled conversion year, Q-188).
 
 Writes pipeline/evidence/tables/peer_city_lines.json. The shapes are drawn only; no number of the
 plan is read from them, and the page does not say which operator runs a line.
@@ -75,11 +76,12 @@ def thin(points, tol):
 
 def city_lines(path):
     with zipfile.ZipFile(path) as feed:
-        buses = {
-            r["route_id"]
+        code = {
+            r["route_id"]: (r.get("route_short_name") or "").strip() or r["route_id"]
             for r in rows(feed, "routes.txt")
             if is_bus(r["route_type"].strip())
         }
+        buses = set(code)
         shape_of = {}
         for trip in rows(feed, "trips.txt"):
             if (
@@ -99,9 +101,16 @@ def city_lines(path):
                         float(r["shape_pt_lat"]),
                     )
                 )
+    codes_of = {}
+    for route, sid in shape_of.items():
+        codes_of.setdefault(sid, []).append(code[route])
     shapes = [
         [(lon, lat) for _, lon, lat in sorted(p)] for p in points.values() if len(p) > 1
     ]
+    shape_codes = {
+        id(s): sorted(set(codes_of[sid]))
+        for s, (sid, p) in zip(shapes, ((k, v) for k, v in points.items() if len(v) > 1))
+    }
     middles = [s[len(s) // 2] for s in shapes]
     centre = (
         statistics.median(m[0] for m in middles),
@@ -121,6 +130,9 @@ def city_lines(path):
         "centre": [round(centre[0], 5), round(centre[1], 5)],
         "bus_routes": len(buses),
         "lines": lines,
+        # the public line code (route_short_name, else route_id) of the routes each shape draws, in
+        # the order of "lines": the code peer_run_lines.csv and peer_line_years.csv use (Q-188)
+        "line_codes": [shape_codes[id(s)] for s in near[:MOST]],
     }
 
 
