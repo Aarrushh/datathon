@@ -1,5 +1,7 @@
 # Team overview
 
+> **Historical page.** It was written on 17 November 2026 for a planned team of four. They dropped out by 19 November 2026, and the project was carried out as a solo project (decision D-037). It is kept as a record of the plan.
+
 This page is for the four teammates. You work only on the four notebooks (NB1 to NB4) and the four files (File_1 to File_4). You do not work in the GitHub repository: you work in Google Colab, in one shared Google Drive folder called `Datathon` (decisions D-032 and D-034). Read `START_HERE.md` in that folder first. Then read the first three sections of this page, the section for your notebook, and the overlap section at the end. The first cell of your notebook is your complete to-do list.
 
 Everything here is copied from the plan the user decided. Where the plan has not decided something, this page says "not decided yet" and does not guess. The numbers under "already done" are the state on 16 and 17 November 2026.

@@ -1,8 +1,8 @@
-# The Datathoners: Madrid bus transition
+# Madrid bus transition
 
-Kearney × IE Sustainability Datathon. The question: how should EMT Madrid move its bus fleet to zero emissions in the way that costs least, serves the people of Madrid best, and is quickest to install and roll out?
+A solo project for the Kearney × IE Sustainability Datathon. The question: how should EMT Madrid move its bus fleet to zero emissions in the way that costs least, serves the people of Madrid best, and is quickest to install and roll out?
 
-**Our answer: 2032, with 2033 as the stop-loss.** If the bus orders or the grid commitments are not signed by the end of 2027, switch to 2033.
+**The answer: 2032, with 2033 as the stop-loss.** If the bus orders or the grid commitments are not signed by the end of 2027, switch to 2033.
 
 ## Open the presentation
 
