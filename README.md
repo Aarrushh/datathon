@@ -1,14 +1,30 @@
 # Madrid bus transition
 
-**Can all of Madrid's city buses be zero-emission by 2030? Not realistically. By 2032, yes, for about the same money.**
+**Can all of Madrid's city buses be emission-free by 2030? Not realistically. By 2032, yes, for about the same money.**
 
-Madrid's bus company, EMT, runs 2,210 buses, and at the end of 2025 about four in five still ran on gas. A date nobody can deliver doesn't clean the air. So I looked for the earliest date that can really be delivered, and what has to be signed to get there.
-
-This was my solo entry for the Kearney × IE Sustainability Datathon in November 2026. (Some files carry the entry's team name, "The Datathoners".)
+Energy, transport · Solo entry, Kearney x IE Sustainability Datathon · November 2026
 
 [![The pace needed: going zero-emission by 2030 takes 483 new electric buses in 2028, against EMT's best year of 382. The 2032 path stays at 382.](pipeline/checks/verdicts/reports/shots/bi-msg-pace.png)](https://raw.githack.com/Aarrushh/datathon/main/pipeline/output/Madrid_Simulation.html)
 
 ▶ **[Open the presentation in your browser](https://raw.githack.com/Aarrushh/datathon/main/pipeline/output/Madrid_Simulation.html)**. A page called "One more step" comes up first. Click **Open the page** and the presentation starts.
+
+## The idea
+
+Madrid's bus company, EMT, runs 2,210 buses. At the end of 2025, about four in five still ran on gas.
+
+Making them all emission-free sounds like a question of buying new buses. It's bigger than that. Every electric bus needs a depot with enough power to charge it overnight, and a battery that lasts the whole day. And the buses have to arrive fast enough.
+
+So I planned it the way a consultant would. What does it cost? Do people still get their bus every day? Can it really be built by then?
+
+2030 turned out not to be realistic. A date nobody can deliver doesn't clean the air, so I looked for the earliest date that works, and what has to be signed to get there.
+
+## What I did
+
+- Planned how Madrid could make its 2,210 buses emission-free, weighing cost, convenience and feasibility as a consultant would; found 2032 was realistic
+- Built a visual simulation of the buses, depots and charging
+- Listed all 201 assumptions behind the plan, with how each one was tested or decided
+
+I entered alone. Some files carry the entry's team name, "The Datathoners".
 
 ## What I found
 
